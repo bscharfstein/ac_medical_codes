@@ -1,0 +1,40 @@
+{
+  "code": "0538U",
+  "short_description": "Onc sol tum ngts ffpe 600gen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0538U is a PLA (proprietary laboratory) code that represents a comprehensive next‑generation sequencing (NGS) oncology panel performed on formalin‑fixed, paraffin‑embedded (FFPE) tumor tissue that interrogates up to ~600 cancer‑relevant genes. The service includes sequencing, bioinformatic analysis, and a clinical report identifying somatic variants (e.g., SNVs, indels, CNAs, selected fusions) used for therapeutic decision‑making, prognostication, or clinical trial matching.",
+  "clinical_context": "This large multigene tumor profiling assay is ordered for patients with solid tumors where broad molecular characterization may identify actionable alterations, resistance mechanisms, or biomarkers (e.g., TMB, MSI) to guide targeted therapy, immunotherapy, or enrollment in clinical trials. It is most useful in advanced, recurrent, metastatic, or otherwise treatment‑refractory cancers and complements histopathology and single‑gene tests.",
+  "common_use_cases": [
+    "Comprehensive molecular profiling of an advanced/metastatic solid tumor to identify actionable genomic alterations for targeted therapy selection or clinical trial enrollment.",
+    "Assessment of a tumor after progression on standard therapy to detect acquired resistance mutations that may guide a change in systemic therapy.",
+    "Characterization of a carcinoma of unknown primary (CUP) when broad genomic profiling may provide diagnostic clues or actionable targets.",
+    "Initial molecular workup for patients with rare or histologically ambiguous tumors where multiple potential drivers need evaluation."
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old with metastatic non–small cell lung adenocarcinoma who progressed after first‑line chemoimmunotherapy — broad NGS panel ordered on FFPE biopsy to search for uncommon EGFR, MET, RET, or other actionable alterations and to determine tumor mutational burden.",
+    "A 55‑year‑old with metastatic colorectal cancer whose disease progressed on anti‑EGFR therapy — NGS panel on archived FFPE primary tumor to evaluate RAS/RAF pathway mutations, HER2 amplification, and potential resistance mechanisms.",
+    "A 47‑year‑old with carcinoma of unknown primary where immunohistochemistry was inconclusive — comprehensive 600‑gene panel ordered on FFPE tissue to identify tissue‑of‑origin signals and potential targeted therapy options."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "C18.9 — Malignant neoplasm of colon, unspecified",
+    "C50.912 — Malignant neoplasm of unspecified site of left female breast",
+    "C61 — Malignant neoplasm of prostate",
+    "C80.1 — Malignant (primary) neoplasm, unspecified (used for metastatic/advanced disease when primary unclear)"
+  ],
+  "billing_considerations": "0538U is a PLA/proprietary lab code and may be payer‑specific; many payers require prior authorization and strict documentation of medical necessity (advanced/metastatic disease, potential to change treatment). Medicare has NGS coverage criteria (coverage for certain FDA‑approved tests and NGS for patients with advanced solid tumors under NCD guidance) — check current NCD/LCD and local coverage. Avoid double billing: do not bill another overlapping NGS or molecular panel for the same specimen/time frame without clear medical necessity and documentation. Common denial reasons include: lack of documentation that results would affect management, testing on inadequate specimen, test performed at a non‑CLIA laboratory, or billing both the PLA code and other molecular CPT/HCPCS codes for identical services. Some payers may require the performing laboratory’s CLIA number and the lab’s name to be present on claims or reports.",
+  "documentation_requirements": "Medical record should include: diagnosis and stage, clinical indication/ reason for testing (e.g., metastatic disease, progression, trial eligibility), source of specimen and date of collection, pathology/cytology report confirming tumor and adequacy of FFPE tissue, informed consent if required, prior lines of therapy when relevant, and the laboratory report with test methodology, genes/regions analyzed, analytic sensitivity, specimen adequacy, detected variants with clinical interpretation/actionability, and recommendations. For Medicare/other payers, documentation that testing would be used to guide current or future therapy and that testing was ordered by the treating physician should be present. The performing lab’s CLIA/CAP accreditation should be documented.",
+  "common_modifiers": [
+    "26 — Professional component (only if the laboratory/reporting separates and the payer allows physician billing for interpretation separate from technical component; uncommon for PLA codes but possible in some arrangements)",
+    "TC — Technical component (if technical portion separated and billed by a performing lab different from interpreting entity)",
+    "91 — Repeat clinical diagnostic laboratory test (used if same test is repeated within a short interval due to clinical reasons; verify payer policy)",
+    "59 — Distinct procedural service (rarely appropriate; used only when another separately identifiable service is provided on same day and supported in documentation)"
+  ],
+  "frequency_limitations": "Frequency and coverage rules are payer‑specific. Medicare/NCDs generally limit coverage to situations where results will inform therapy for advanced/metastatic solid tumors and often do not cover routine repeat testing unless there is a new clinical indication (e.g., progression, new treatment decision). Many commercial payers restrict coverage to one comprehensive panel per clinical decision point and require prior authorization or evidence of medical necessity; some payers limit testing to FDA‑approved/cleared assays or specific labs.",
+  "typical_settings": [
+    "Reference/central commercial molecular diagnostic laboratory (testing performed offsite)",
+    "Hospital or academic medical center molecular pathology laboratory",
+    "Hospital outpatient oncology clinic (specimen collection and ordering)",
+    "Specialty oncology clinics that collect FFPE tumor biopsies and send to the performing lab"
+  ]
+}

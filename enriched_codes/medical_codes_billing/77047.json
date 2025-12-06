@@ -1,0 +1,42 @@
+{
+  "code": "77047",
+  "short_description": "Mri breast c-bilateral",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 77047 represents a bilateral magnetic resonance imaging (MRI) examination of the breasts. The code is used for imaging both breasts (one session) and typically includes acquisition, interpretation and reporting; breast MRI is commonly performed with intravenous contrast to evaluate enhancement characteristics.",
+  "clinical_context": "Breast MRI provides high-resolution soft-tissue contrast and functional information (contrast enhancement) to detect, characterize and stage breast disease. It is used for high-risk screening, problem-solving after inconclusive mammography/ultrasound, preoperative planning to assess extent of known breast cancer or multifocal/multicentric disease, and evaluation of implant integrity or postoperative/therapy response. MRI complements but does not routinely replace mammography/ultrasound.",
+  "common_use_cases": [
+    "Annual screening MRI for patients at high lifetime risk of breast cancer (e.g., pathogenic BRCA1/2 mutation carriers or equivalent risk by family/personal history).",
+    "Diagnostic workup after an abnormal mammogram/ultrasound when extent of disease or additional occult lesions are suspected.",
+    "Preoperative staging in a patient with newly diagnosed breast cancer to evaluate multifocal or contralateral disease.",
+    "Assessment of suspected silicone or saline implant rupture and peri-implant complications.",
+    "Monitoring tumor response to neoadjuvant chemotherapy (baseline and interval assessments)."
+  ],
+  "example_scenarios": [
+    "A 35-year-old woman with a known BRCA1 pathogenic variant presents for annual high-risk breast cancer screening — a bilateral breast MRI (77047) is ordered.",
+    "A 52-year-old patient has a suspicious 1.8 cm lesion on diagnostic mammogram and ultrasound that underestimates disease; surgeon requests bilateral breast MRI to evaluate for multicentric disease and contralateral lesions prior to lumpectomy.",
+    "A 48-year-old with bilateral silicone implants reports pain and palpable irregularity; ordering clinician requests bilateral breast MRI to assess implant integrity and peri-implant fluid/complications."
+  ],
+  "related_diagnoses": [
+    "Z15.01 — Genetic susceptibility to malignant neoplasm of breast (BRCA carrier)",
+    "C50.912 — Malignant neoplasm of left breast, unspecified site (breast cancer)",
+    "D05.91 — Lobular carcinoma in situ (LCIS)/ductal carcinoma in situ (DCIS) as an indication for further imaging",
+    "N63 — Unspecified lump in breast (palpable mass prompting diagnostic MRI)",
+    "Z12.31 — Encounter for screening mammogram for malignant neoplasm of breast (used in screening contexts; pair with high-risk documentation)"
+  ],
+  "billing_considerations": "77047 is the bilateral breast MRI code and should be billed once for an exam of both breasts; do not bill two unilateral codes in place of the bilateral code unless payer requires. Contrast material and administration (contrast agent HCPCS/J‑codes or IV infusion/administration codes) are billed separately. The CPT code has professional (26) and technical (TC) components — many facilities bill the global service while radiologists bill the professional component. Common denials occur for lack of documented medical necessity (especially for screening MRIs in patients who do not meet high‑risk criteria), missing prior imaging comparisons, or incorrect use of unilateral vs bilateral codes. Prior authorization is commonly required by commercial payers.",
+  "documentation_requirements": "Indication/clinical reason for the MRI (e.g., high-risk status with documented risk calculation or specific diagnostic question); relevant history and prior imaging results (mammogram/ultrasound reports and dates); informed consent for contrast if administered; description of MRI technique (bilateral breast, magnet strength, sequences, with/without IV contrast), contrast agent and dose, any complications; detailed findings with comparison to prior studies when available; clear impression and recommended next steps; radiologist signature and date.",
+  "common_modifiers": [
+    "26 — Professional component (interpretation) when billed separately from technical component",
+    "TC — Technical component when the facility bills only the technical portion",
+    "76 — Repeat procedure by same physician (e.g., repeat MRI within same day for technical reasons)",
+    "77 — Repeat procedure by another physician (if applicable)",
+    "50/RT/LT — Generally NOT appended when a bilateral CPT code exists (use 77047 for bilateral studies rather than adding -50); use RT/LT only if payer specifically requests separate laterality reporting"
+  ],
+  "frequency_limitations": "Many payers limit screening breast MRI to patients who meet high‑risk criteria (e.g., documented BRCA mutation, lifetime risk ≥20%–25% based on risk models). Screening MRI is often authorized annually for eligible patients. Diagnostic MRIs are subject to medical necessity review — repeat MRIs (surveillance/response monitoring) may require intervals justified in the chart. Always check individual payer policies and preauthorization requirements to avoid denials.",
+  "typical_settings": [
+    "Hospital outpatient radiology department (hospital outpatient imaging)",
+    "Freestanding imaging center/breast imaging center",
+    "Comprehensive breast centers affiliated with cancer centers",
+    "Outpatient physician-owned imaging facility with MRI capability"
+  ]
+}

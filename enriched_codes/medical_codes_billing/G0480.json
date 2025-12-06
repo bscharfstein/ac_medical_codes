@@ -1,0 +1,42 @@
+{
+  "code": "G0480",
+  "short_description": "Drug test def 1-7 classes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "G0480 is a HCPCS G-code for a definitive/confirmatory drug test covering 1–7 drug classes, typically performed using definitive analytical methods such as gas chromatography/mass spectrometry (GC/MS) or liquid chromatography–tandem mass spectrometry (LC-MS/MS). It represents the laboratory service of definitive identification and/or quantification of drugs or drug metabolites in a patient specimen (urine, blood, or other), and is reported when a confirmatory test is performed rather than a presumptive immunoassay screen.",
+  "clinical_context": "Definitive drug testing is performed to confirm positive or unexpected results from an initial screening test, to guide clinical management (for example, opioid therapy monitoring), to evaluate suspected overdose or intoxication, and for substance use disorder treatment monitoring or forensic/medico-legal purposes. The definitive methods provide greater specificity and allow identification of particular drugs or metabolites and, where applicable, quantitative levels that inform diagnosis, treatment decisions, and compliance evaluation.",
+  "common_use_cases": [
+    "Confirming a positive or ambiguous result from an immunoassay urine drug screen (e.g., pain clinic monitoring after a positive screen for opioids or benzodiazepines).",
+    "Emergency department evaluation of suspected overdose or altered mental status where precise identification of the intoxicant is needed for treatment.",
+    "Routine monitoring in medication-assisted treatment (e.g., buprenorphine program) or substance use disorder programs to confirm adherence or detect undisclosed substances.",
+    "Pre-employment or occupational/forensic testing when definitive confirmation is required for legal or regulatory purposes.",
+    "Pre- or post-operative testing when a known exposure or drug use could impact anesthesia or perioperative management."
+  ],
+  "example_scenarios": [
+    "A 46-year-old patient on chronic opioid therapy has a routine urine immunoassay screen that is positive for an unexpected benzodiazepine. The clinician orders a definitive LC-MS/MS confirmatory test (G0480) to identify the specific benzodiazepine metabolite and rule out cross-reactivity.",
+    "A 28-year-old presents to the emergency department with decreased consciousness after ingestion of unknown substances. A blood specimen is sent for definitive GC/MS testing (G0480) to identify the specific drugs and guide antidote/management decisions.",
+    "A patient enrolled in an opioid use disorder treatment program has an initial presumptive urine test positive for fentanyl. The program orders definitive testing (G0480) to confirm fentanyl presence and quantify levels for clinical documentation and program compliance."
+  ],
+  "related_diagnoses": [
+    "F11.20 - Opioid use disorder, unspecified (common in chronic opioid monitoring and SUD treatment)",
+    "F10.20 - Alcohol use disorder, unspecified (when monitoring for polysubstance use or overlap)",
+    "T40.2X1A - Poisoning by heroin, accidental (example for overdose/ED evaluations)",
+    "M54.5 - Low back pain (a common diagnosis where long-term opioid therapy monitoring is performed)",
+    "Z79.899 - Long term (current) use of other medications (often used when documenting chronic opioid therapy or other controlled medications)"
+  ],
+  "billing_considerations": "Confirm payer policy before billing: some payers require CPT definitive drug testing codes (e.g., 80305-80307) rather than G-codes or have transitioned Medicare mapping — check local Medicare Administrative Contractor (MAC) guidance. Definitive tests are typically billed only when a confirmatory test is medically necessary (e.g., positive/ambiguous screen) or when definitive testing is explicitly ordered; routine screening without medical necessity may be denied. Avoid billing both a screening immunoassay and a definitive test for the same specimen without documentation of medical necessity; some payers allow both if both were medically indicated, others bundle. Common denials arise from lack of a physician order, insufficient documentation of medical necessity, use of the wrong code set for the payer, or submitting a confirmatory test when only a presumptive screen was done and confirmatory testing was not clinically justified. Forensic/chain-of-custody testing may require separate coding and documentation; if testing is performed for workplace/forensic purposes, follow payer and agency-specific rules for separate billing and reporting.",
+  "documentation_requirements": "The medical record must include a signed physician/provider order with the reason for testing, clinical indication or symptoms (e.g., suspected overdose, verification of therapy adherence, unexpected screen result), relevant history and medication list (including prescribed controlled substances), results of any prior screening test if confirmatory testing was done because of a positive/ambiguous screen, the specimen source and collection date/time, test method (if known) and lab report showing definitive results, and interpretation/clinical action taken based on results. For legal/forensic testing, chain-of-custody documentation and specific consent/ordering documentation are required.",
+  "common_modifiers": [
+    "TC - Technical component, when billing only the laboratory technical component (rare for independent labs but used if separated from professional interpretation).",
+    "26 - Professional component, when billing only the professional interpretation/analysis separate from the technical component (used in limited settings).",
+    "59 - Distinct procedural service, when two separate laboratory services are legitimately distinct (use cautiously and only when supported by documentation).",
+    "91 - Repeat clinical diagnostic laboratory test (used when a repeat test is medically necessary and payer allows reporting of repeats)"
+  ],
+  "frequency_limitations": "Coverage and allowed frequency vary by payer. Many payers (including Medicare contractors) require medical necessity documentation for repeat definitive testing and may limit coverage to situations such as changed/positive screens, clinical signs of intoxication, or specific treatment monitoring protocols. Repeated daily testing without clear justification is commonly denied. Check payer/local MAC policies for numeric frequency limits, required supporting diagnoses, and whether confirmatory tests require prior positive screens.",
+  "typical_settings": [
+    "Independent/Reference clinical laboratories",
+    "Hospital clinical laboratories (inpatient and outpatient/hospital outpatient departments)",
+    "Emergency departments (hospital labs or sent-out to reference labs)",
+    "Substance use disorder clinics and opioid treatment programs (OTPs)",
+    "Pain management clinics and some ambulatory/office-based practices with access to definitive testing or send-out arrangements"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "A4641",
+  "short_description": "Radiopharm dx agent noc",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A4641 is an HCPCS Level II code that describes a diagnostic radiopharmaceutical agent not otherwise classified (non-specific radiopharmaceutical). It is reported to bill the drug/agent itself (the radiolabeled compound) used to perform nuclear medicine diagnostic imaging when there is no specific HCPCS code assigned to that particular radiopharmaceutical.",
+  "clinical_context": "Radiopharmaceuticals are radioactive compounds administered to a patient to enable nuclear imaging (SPECT, PET or other gamma camera studies) that provide physiologic, molecular, or functional information for diagnosis, staging, localization of disease, or treatment monitoring. A4641 is used in clinical contexts where a less-common, novel, or otherwise uncoded diagnostic radiotracer is administered as part of an imaging exam and the tracer does not have a dedicated HCPCS code.",
+  "common_use_cases": [
+    "Billing for a novel or recently introduced PET/SPECT tracer that has no specific HCPCS/J-code published yet.",
+    "Use for a less-common diagnostic radiopharmaceutical (e.g., specialized infection imaging, novel oncologic tracers) where no specific code exists.",
+    "Reporting the radiopharmaceutical drug component separately from the imaging procedure when the agent lacks a unique HCPCS code.",
+    "Billing for a commercially supplied radiopharmaceutical kit/compound used in a single diagnostic administration that is not otherwise classified."
+  ],
+  "example_scenarios": [
+    "A patient with rising PSA after prostatectomy undergoes a PET scan with a new investigational prostate-targeted radiotracer that does not yet have a unique HCPCS code; the facility bills A4641 for the radiopharmaceutical and the appropriate CPT nuclear medicine imaging codes for the scan and interpretation.",
+    "A patient with suspected occult osteomyelitis receives a radiolabeled leukocyte imaging agent supplied under a product name that lacks a specific HCPCS; the imaging center reports A4641 for the radiopharmaceutical and the SPECT imaging CPT for the acquisition and interpretation.",
+    "A patient with a neuroendocrine tumor is imaged with a specialized somatostatin receptor tracer (not assigned its own HCPCS); the hospital outpatient department bills A4641 for the tracer and separate CPT codes for PET/SPECT acquisition and reading."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate (e.g., staging/biochemical recurrence workup)",
+    "C79.51 - Secondary malignant neoplasm of bone (metastatic disease workup)",
+    "I26.99 - Other pulmonary embolism (when using nuclear V/Q or perfusion imaging agents)",
+    "G30.9 - Alzheimer's disease, unspecified (when performing amyloid PET imaging with uncoded tracers)",
+    "M86.9 - Osteomyelitis, unspecified (when localizing infection with radiolabeled WBC or other infection agents)"
+  ],
+  "billing_considerations": "A4641 represents the drug component only and should be billed separately from the nuclear medicine imaging procedure (CPT codes) and interpretation. Verify whether the payer requires the radiopharmaceutical to be billed as part of the procedure or as a separately payable drug—Medicare and commercial payers may have differing policies and some radiopharmaceuticals have pass-through or separate payment status under OPPS. Common denials arise from: lack of medical necessity documentation, use of A4641 when a specific HCPCS code exists (which can result in under/overpayment), missing NDC/lot number or dose information, incorrect units reported (report per payer-required unit), and lack of preauthorization for novel or investigational agents. Always confirm whether the payer requires prior authorization or has specific coverage determinations for the agent used.",
+  "documentation_requirements": "Medical record must include: the ordering provider’s indication and clinical rationale (medical necessity) for the specific radiopharmaceutical, the exact drug name and manufacturer (if available), NDC and lot number if supplied, dose and units administered (e.g., mCi), date/time of administration, route of administration, patient weight (if dose based), name of administering clinician/technologist, signed procedure consent when required, contemporaneous imaging acquisition documentation, and the interpreting physician’s report correlating findings with the indication. For investigational or off-label tracer use, documentation of trial enrollment or institutional approval and informed consent should be present.",
+  "common_modifiers": [
+    "26/TC - Applied to the CPT imaging code (not the A-code) to separate professional and technical components when applicable; helps delineate physician interpretation (26) vs. facility/technical component (TC).",
+    "JW - 'Drug amount discarded/not administered' modifier may be used for discarded portions of single-use radiopharmaceutical vials when payer policy permits; confirm whether the payer accepts JW on A-codes.",
+    "59 (or X{E,P,S}) - Distinct procedural service modifier may be used on associated procedure codes when appropriate to indicate separate and distinct services provided the documentation supports it; rarely applied to the drug code itself.",
+    "Q0 or Q1 - If the radiopharmaceutical is used as part of a clinical research protocol and payer requires an investigational modifier (Q0 indicates clinical trial service that is not routine care); check payer-specific guidance."
+  ],
+  "frequency_limitations": "Frequency and medical necessity limits vary by payer and by the specific clinical indication. Medicare and many commercial carriers may require preauthorization for novel radiopharmaceuticals and may restrict repeat studies without clear clinical justification. There is no universal numeric frequency limit for A4641; providers should document the clinical reason for repeat dosing/imaging and verify payer policies (some therapies/agents may only be allowed once per episode or require interval justification).",
+  "typical_settings": [
+    "Hospital outpatient radiology/nuclear medicine departments",
+    "Independent or hospital-affiliated nuclear medicine/PET imaging centers",
+    "Physician offices with on-site nuclear medicine capabilities (office-based imaging)",
+    "Academic medical centers and research institutions (for novel or investigational tracers)"
+  ]
+}

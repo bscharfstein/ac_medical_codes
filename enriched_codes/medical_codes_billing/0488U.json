@@ -1,0 +1,40 @@
+{
+  "code": "0488U",
+  "short_description": "Ob fetal ag nipt cfdna alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0488U is a CPT/HCPCS laboratory code that describes a noninvasive prenatal test (NIPT) that analyzes cell-free fetal DNA (cfDNA) in maternal plasma to determine fetal red blood cell antigen status (fetal antigen genotyping) such as RhD and other clinically relevant blood group antigens. The test is used to predict fetal antigen status without invasive sampling by sequencing or targeted molecular analysis of cfDNA in maternal blood.",
+  "clinical_context": "This service is performed primarily for obstetric management when the mother is alloimmunized or is RhD-negative and there is a clinical need to know fetal antigen status to guide administration of anti-D immunoglobulin or to assess risk for hemolytic disease of the fetus/newborn. It helps avoid unnecessary anti-D prophylaxis in pregnancies where the fetus is antigen-negative and informs monitoring and interventions when the fetus is antigen-positive in the setting of maternal antibodies.",
+  "common_use_cases": [
+    "RhD-negative pregnant woman to determine fetal RhD status to guide anti-D immunoglobulin administration",
+    "Pregnant patient with known alloantibodies (e.g., anti-Kell, anti-c) to determine whether the fetus carries the corresponding antigen and is at risk for hemolytic disease",
+    "Assessment after an antibody screen is positive to stratify fetal risk and determine need for enhanced surveillance (MCA Doppler, serial ultrasounds)",
+    "Avoiding invasive diagnostic procedures (CVS/amniocentesis) solely for fetal antigen determination when noninvasive cfDNA testing is available"
+  ],
+  "example_scenarios": [
+    "A 28-year-old G2P1 at 12 weeks gestation is RhD-negative with no prior history of isoimmunization. Her obstetrician orders fetal RhD NIPT (0488U) to determine whether routine anti-D prophylaxis is indicated.",
+    "A 32-year-old pregnant patient with a positive maternal anti-Kell antibody at 14 weeks undergoes cfDNA fetal antigen testing (0488U) to determine if the fetus is Kell-positive and therefore at risk for hemolytic disease, which would prompt serial monitoring.",
+    "A RhD-negative mother with a prior child who required treatment for hemolytic disease receives fetal antigen cfDNA testing (0488U) in the first trimester to confirm fetal antigen status and guide intensive antenatal surveillance if positive."
+  ],
+  "related_diagnoses": [
+    "O36.012 - Maternal care for rhesus isoimmunization, second trimester (example subcode for Rh isoimmunization)",
+    "O36.5XX - Maternal care for known or suspected fetal abnormality (alloimmunization / blood group incompatibility)",
+    "O36.8XX - Other maternal care for fetal problems (used when alloimmunization risk is present)",
+    "Z34.90 - Encounter for supervision of normal pregnancy, unspecified (when NIPT done as part of antenatal care with appropriate indication)",
+    "O36.4XX - Maternal care for isoimmunization due to other blood group incompatibility (e.g., Kell)"
+  ],
+  "billing_considerations": "0488U is a laboratory analyte/service code and is typically billed by the performing/reference laboratory. Coverage, medical necessity criteria, and payer policy vary; many payers will cover fetal antigen NIPT for RhD-negative mothers or when maternal alloantibodies are present but may deny for routine screening without indication. Common denials arise from missing documentation of maternal Rh status or antibody screen, testing performed before the payer-defined gestational age (many labs/policies require ≥10 weeks), duplicate testing within the same pregnancy, or use for non‑medical purposes (e.g., fetal sex or paternity testing). Some payers require prior authorization or limit the test to one time per pregnancy; check individual payer policy for bundling rules and whether modifier 90 (reference lab) or 91 (repeat test) is required.",
+  "documentation_requirements": "Medical record should include maternal blood type and Rh status, current antibody screen/result, clear clinical indication for fetal antigen testing (e.g., maternal Rh-negative status, presence of specific alloantibody, prior affected pregnancy), gestational age at time of draw, signed order from authorized provider, informed consent when required by payer or state law, and the laboratory report/result with interpretation and recommended follow-up. If testing is performed by a reference lab, documentation of the sending/performing laboratory should be retained.",
+  "common_modifiers": [
+    "90 - Reference laboratory (used when specimen is sent to an outside/reference lab and payer requires this modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (used when the same test is repeated within a short interval and payer allows repeated testing)",
+    "26 - Professional component (if a separate physician interpretation/report is billed separately; uncommon for most commercial lab NIPT reports)",
+    "QW - CLIA waived test (rarely applicable; include only if the performing lab has CLIA-waived status and payer requires)"
+  ],
+  "frequency_limitations": "Most payers limit fetal antigen cfDNA testing to once per pregnancy unless a new clinical indication arises; many policies require testing after a minimum gestational age (commonly ≥10 weeks). Medical necessity documentation (maternal Rh-negative status or presence of specific maternal alloantibodies) is typically required. Prior authorization may be required by some commercial and state Medicaid plans.",
+  "typical_settings": [
+    "Reference or specialty molecular diagnostics laboratory (performing lab)",
+    "Hospital outpatient laboratory or hospital-based maternal–fetal medicine service",
+    "Obstetrician/gynecologist office or prenatal clinic (ordering provider; specimen collection)",
+    "Independent phlebotomy draw sites affiliated with reference labs"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "code": "0228U",
+  "short_description": "Onc prst8 ma molec prfl alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0228U is a Category III (temporary) code describing a proprietary molecular profiling algorithm performed on prostate tissue (usually biopsy or prostatectomy specimen) to analyze gene expression or other molecular markers and produce a prognostic or predictive score to inform prostate cancer management. The service covers the laboratory analytic process and algorithmic interpretation that yields a composite result used to estimate tumor aggressiveness, risk of adverse pathology, or likelihood of disease progression.",
+  "clinical_context": "This molecular profile is performed in the context of prostate cancer evaluation to improve risk stratification beyond clinical and histopathologic features (Gleason/Grade Group, PSA, clinical stage). Results help guide decisions such as active surveillance versus definitive local therapy, selection of additional diagnostic testing, or consideration of adjuvant/secondary therapies. It is most useful for men with localized prostate cancer or equivocal risk where individualized prognosis may change management.",
+  "common_use_cases": [
+    "A newly diagnosed, clinically localized prostate adenocarcinoma where clinicopathologic features produce uncertainty about active surveillance vs definitive treatment.",
+    "Patient with favorable-intermediate or intermediate-risk prostate cancer where molecular score informs the need for additional imaging, biopsy re-review, or escalation of therapy.",
+    "Post-biopsy decision-making to determine the aggressiveness of surveillance intervals or to justify more aggressive therapy based on higher molecular risk.",
+    "Cases where pathological features are borderline (e.g., Gleason 3+4 vs 4+3) and the clinician wants genomic data to refine prognosis."
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with PSA 7.8 ng/mL and biopsy showing Gleason 3+4 (Grade Group 2) in two cores; clinician orders the prostate molecular profile (0228U) to assess genomic risk to decide between active surveillance and definitive treatment.",
+    "A 68-year-old man with newly diagnosed localized prostate cancer, intermediate risk, and comorbidities: molecular profiling (0228U) is ordered to help determine the expected aggressiveness and whether to proceed with radiation plus androgen deprivation therapy.",
+    "A 59-year-old man with rising PSA after negative-to-indeterminate biopsy where a molecular assay on available tissue is used to characterize likelihood of clinically significant cancer to guide repeat biopsy planning."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "R97.20 - Elevated prostate specific antigen [PSA] (unspecified)",
+    "Z12.5 - Encounter for screening for malignant neoplasm of prostate",
+    "N40.0 - Benign prostatic hyperplasia with lower urinary tract symptoms",
+    "D07.5 - Carcinoma in situ of prostate (when applicable to biopsy findings)"
+  ],
+  "billing_considerations": "0228U is a Category III (temporary) CPT code for a proprietary molecular test; commercial payer coverage is highly variable and Medicare local coverage determinations (LCDs) may not cover Category III codes or may require specific clinical criteria and prior authorization. Common denial reasons include lack of documented medical necessity, use for screening rather than management decision-making, or provider billing instead of the performing/reference lab. Verify whether the performing laboratory expects direct billing (typical) or requires a modifier. Bundling: molecular profile results are generally reported as a single test (one code) and may not be billed in addition to a substantially similar molecular assay for the same indication. It may be denied as experimental/investigational if the insurer considers the technology not medically necessary.",
+  "documentation_requirements": "Order with clinical indication, relevant clinical history (PSA, clinical stage, prior biopsy/Gleason/Grade Group), signed specimen pathology report linking specimen to patient and test, informed consent if required by institution or payer, the laboratory final report with numeric score and interpretation, and clinician documentation showing how results were used in management decisions. If payer requires medical necessity rationale, include notes explaining why standard clinical-pathologic data are insufficient to guide care.",
+  "common_modifiers": [
+    {
+      "modifier": "26",
+      "when_to_use": "Use if the professional component (interpretation) is reported separately from the technical component; often not used when a single laboratory performs the entire test."
+    },
+    {
+      "modifier": "TC",
+      "when_to_use": "Use if only the technical component (laboratory analysis) is being billed separately and the professional interpretation is billed by another entity."
+    },
+    {
+      "modifier": "90",
+      "when_to_use": "Use when services are performed by a reference laboratory and billing provider needs to indicate reference lab reporting; payer-specific—some payers discourage or require it."
+    },
+    {
+      "modifier": "59",
+      "when_to_use": "Use rarely to indicate a distinct procedural service when another unrelated test is performed same day; use carefully and only when documentation supports distinct service to avoid denials."
+    }
+  ],
+  "frequency_limitations": "Payers commonly limit this type of molecular profiling to one test per clinical episode (e.g., once per diagnosis or per new tissue sample). Repeats are typically allowed only if there is a new specimen (e.g., subsequent biopsy or prostatectomy) or new clinical indication and must be justified as medically necessary. Many payers require prior authorization and specific clinical criteria (e.g., PSA value, Grade Group, or equivocal risk) before payment.",
+  "typical_settings": [
+    "Reference/commercial molecular diagnostic laboratories (most common performing and billing entity)",
+    "Hospital or academic medical center molecular pathology laboratories",
+    "Outpatient hospital laboratory (hospital outpatient department)",
+    "Specimen collection in physician office or outpatient clinic (analysis performed offsite)"
+  ]
+}

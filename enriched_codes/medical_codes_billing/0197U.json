@@ -1,0 +1,39 @@
+{
+  "code": "0197U",
+  "short_description": "Lw gnotyp icam4 exon 1",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0197U describes a molecular laboratory test that performs genotyping of the ICAM4 (LW) gene specifically targeting exon 1 to determine LW (Landsteiner–Wiener) blood group alleles. It is a proprietary/provisional PLA-style code used to report a targeted DNA-based assay used by blood banks, reference labs, and transfusion services for antigen/allele determination rather than routine serologic typing.",
+  "clinical_context": "ICAM4 genotyping is performed in transfusion medicine when serologic testing is inconclusive, when antibodies to LW antigens are identified, or when fetal/neonatal hemolytic disease due to LW alloimmunization is suspected. The result helps guide transfusion compatibility decisions, donor selection, and prenatal counseling/management when maternal alloantibodies could affect the fetus or neonate.",
+  "common_use_cases": [
+    "Resolution of serologic typing discrepancies when serologic reagents give weak or conflicting LW (LW/a, LW/b) results.",
+    "Evaluation of a pregnant patient with maternal anti-LW antibodies to assess fetal risk for hemolytic disease of the fetus and newborn (HDFN).",
+    "Pre-transfusion genotyping for patients with multiple alloantibodies or a history of transfusion reactions to identify compatible donor units.",
+    "Donor typing in specialized donor registries where molecular determination of LW alleles is required (rare donor programs)."
+  ],
+  "example_scenarios": [
+    "A pregnant woman has a positive antibody screen and a reagent panel showing an apparent anti-LW specificity; the laboratory orders ICAM4 exon 1 genotyping to determine fetal risk and guide obstetric management.",
+    "A patient with a history of multiple transfusions has discrepant serologic LW typing (weak/variable agglutination); the transfusion service orders ICAM4 genotyping to establish a definitive antigen profile for matching donors.",
+    "A neonate presents with hemolytic anemia and positive direct antiglobulin test; maternal and neonatal serology are inconclusive for LW involvement, so the reference lab performs ICAM4 exon 1 genotyping on parental and neonatal samples to clarify etiology."
+  ],
+  "related_diagnoses": [
+    "Alloimmune hemolytic disease of the fetus and newborn (clinical condition: HDFN due to maternal alloantibodies)",
+    "Transfusion reaction or history of multiple red cell alloantibodies (clinical problem requiring extended antigen typing)",
+    "Serologic blood group typing discrepancy or weak antigen expression on red blood cells",
+    "Investigation of hemolytic anemia when immune/alloimmune causes are suspected",
+    "Pre-transfusion testing for patients with complex transfusion needs or rare antigen profiles"
+  ],
+  "billing_considerations": "0197U is a proprietary/molecular laboratory code (U-code) and is billed as a distinct molecular/genotyping service. Verify payer coverage policies (many payers require documentation of medical necessity such as a positive antibody screen, discrepant serology, or obstetric concern). Some payers may bundle molecular genotyping with transfusion service panels or disallow separate payment if genotyping is considered part of a comprehensive consult or blood bank service—check local coverage determinations and payer-specific laboratory benefit rules. Common denials arise from lack of documented clinical indication, missing prior serologic testing results, or claims missing the performing laboratory/provider billing rules (e.g., correct use of reference-lab modifiers).",
+  "documentation_requirements": "Medical record must include: the clinical indication for testing (e.g., positive antibody screen, discrepancy in serologic typing, maternal anti-LW), prior serology/immunohematology reports, ordering clinician signature/authorization, specimen type and collection date/time, CLIA-certified performing lab name, and the molecular test result with interpretation and its impact on patient management (e.g., transfusion/donor selection or obstetric plan). For prenatal testing or genetic testing, document patient counseling/consent as required by facility/payer policy.",
+  "common_modifiers": [
+    "90 — Reference laboratory (use on physician/supplier claims when the test was performed by an outside laboratory and payer requires this modifier).",
+    "91 — Repeated clinical diagnostic laboratory test (use when the same test is repeated on the same date of service and payer requests a repeat-test modifier; check payer rules before appending).",
+    "59 — Distinct procedural service (rare; only when another unrelated procedure or test is billed on the same day and documentation supports a distinct service — use with caution and payer guidance)."
+  ],
+  "frequency_limitations": "Frequency limits are payer-dependent. Many payers will authorize ICAM4 genotyping once per clinically indicated episode (e.g., once per pregnancy for maternal antibody evaluation, or once to clarify a persistent serologic discrepancy) unless new clinical circumstances arise. Medicare/local coverage determinations may require demonstration of failed/indeterminate serologic testing or evidence of maternal/fetal risk; verify payer LCDs and medical necessity criteria prior to testing.",
+  "typical_settings": [
+    "Hospital transfusion service / hospital blood bank",
+    "Reference molecular diagnostic laboratory or specialized immunohematology reference lab",
+    "Regional blood center or rare donor program laboratory",
+    "Academic medical center clinical genetics or transfusion medicine laboratory"
+  ]
+}

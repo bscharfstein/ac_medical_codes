@@ -1,0 +1,39 @@
+{
+  "code": "0367U",
+  "short_description": "Onc bldr 10 flwg trurl rescj",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0367U is a proprietary molecular diagnostic laboratory test code describing a 10-gene expression assay (Oncotype® Bladder 10-gene) run on formalin-fixed paraffin-embedded (FFPE) tissue from a transurethral resection of bladder tumor (TURBT). The assay provides a numeric risk score that predicts likelihood of tumor recurrence (and/or progression) in non–muscle-invasive bladder cancer (NMIBC) to assist clinicians with risk stratification and management decisions.",
+  "clinical_context": "This test is performed in patients with newly resected or recurrent non–muscle-invasive urothelial carcinoma (Ta, T1, CIS) to refine recurrence/progression risk beyond standard clinicopathologic features. Results can influence decisions about need for intravesical therapy (e.g., induction/maintenance BCG), surveillance scheduling (cystoscopy intervals), repeat resection, or consideration of earlier radical therapy in higher-risk molecular profiles.",
+  "common_use_cases": [
+    "Risk stratification after TURBT for non–muscle-invasive bladder cancer (Ta/T1/CIS) when clinicopathologic risk is uncertain.",
+    "Deciding on adjuvant intravesical therapy (initiate/withhold BCG or chemotherapy) based on predicted recurrence risk.",
+    "Determining intensity or interval of surveillance cystoscopy and urine cytology/follow-up.",
+    "Assessing management for patients with recurrent low- or intermediate-grade tumors where molecular risk may alter treatment approach."
+  ],
+  "example_scenarios": [
+    "A 68-year-old male undergoes TURBT for a high-grade Ta tumor. Standard pathology shows intermediate-risk features and the urologist orders the 10-gene assay to better quantify recurrence risk before deciding on BCG induction versus close surveillance.",
+    "A 55-year-old female with multiple prior low-grade Ta recurrences presents after a new TURBT specimen. The clinician orders the assay to determine whether the molecular profile suggests a low-risk course (continue conservative management) or a higher risk that warrants intravesical therapy or repeat resection.",
+    "A 72-year-old patient with a newly diagnosed T1 lesion where pathology is equivocal for muscularis propria sampling. The molecular assay is used to support decision-making about early definitive therapy versus bladder-sparing strategies."
+  ],
+  "related_diagnoses": [
+    "C67.9 Malignant neoplasm of bladder, unspecified",
+    "C67.4 Malignant neoplasm of lateral wall of bladder",
+    "C67.2 Malignant neoplasm of dome of bladder",
+    "D09.0 Carcinoma in situ of bladder",
+    "D41.4 Neoplasm of uncertain behavior of bladder"
+  ],
+  "billing_considerations": "0367U is a proprietary (U-code) molecular diagnostic code that typically represents a single bundled laboratory charge (analytic and interpretive). Payers vary: many commercial insurers and some Medicare contractors require prior authorization and may consider the assay investigational or not medically necessary without clear documentation that results will change management. Common denial reasons include lack of medical necessity documentation, ordering for screening rather than post-resection risk stratification, missing supporting pathology (no TURBT/pathology report), or billing the test with inappropriate pathology CPT (do not double-bill the same service). If a payer does not recognize 0367U, labs historically billed with an unlisted or miscellaneous molecular pathology code (e.g., 81599) — verify payer-specific coding policy. Do not routinely append professional/technical modifiers (26/TC) for most high-complexity molecular assays because the single CPT usually covers both components; use modifier guidance from the performing laboratory and payer rules.",
+  "documentation_requirements": "Medical record must include: operative report for TURBT, surgical pathology report confirming urothelial carcinoma (stage/grade) and specimen accession, specific test order and clinical indication (e.g., risk stratification after TURBT), notes documenting how test results will influence management (treatment/surveillance decisions), informed consent if required by lab/payer, and lab report with methodology and interpretive score added to the chart. Retain correspondence for prior authorization and any peer-to-peer justification.",
+  "common_modifiers": [
+    "90 – Reference laboratory: used when specimen is sent to an outside/reference laboratory that performs the test on behalf of the ordering/sending provider.",
+    "91 – Repeat clinical diagnostic laboratory test: used when the exact same test is repeated on the same patient within a short interval and the payer requires denotation that this is a repeat.",
+    "RT/LT – Not typically applicable; anatomic modifiers are rarely used for molecular assay codes but follow payer guidance if required."
+  ],
+  "frequency_limitations": "Payers generally expect one assay per distinct tumor specimen or clinically meaningful event (new diagnosis or documented change in tumor behavior). Many payers limit repeat testing (e.g., not medically necessary to repeat within 6–12 months) unless there is a new resection, recurrence, or change in management rationale. Prior authorization and demonstration that results will impact treatment/surveillance are commonly required.",
+  "typical_settings": [
+    "Reference/central molecular diagnostics laboratory",
+    "Hospital outpatient pathology/molecular lab (specimen sent out)",
+    "Academic medical center molecular pathology service",
+    "Ambulatory surgical center or urology clinic (specimen collection and send-out testing)"
+  ]
+}

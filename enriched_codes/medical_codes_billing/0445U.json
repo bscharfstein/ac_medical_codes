@@ -1,0 +1,38 @@
+{
+  "code": "0445U",
+  "short_description": "Abeta42 & ptau181 eclia csf",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0445U is a proprietary laboratory analysis code for a combined cerebrospinal fluid (CSF) immunoassay that quantifies amyloid beta 1-42 (Aβ42) and phosphorylated tau at threonine 181 (p-tau181) using an electrochemiluminescence immunoassay (ECLIA) platform. The code represents a laboratory measurement performed on CSF collected via lumbar puncture to aid in the biochemical assessment of Alzheimer disease–related pathology.",
+  "clinical_context": "CSF Aβ42 and p-tau181 are biomarkers used to support the diagnosis of Alzheimer disease (AD) and to help distinguish AD from other neurodegenerative disorders. These analytes reflect core AD pathophysiology (amyloid plaque and tau phosphorylation) and are used alongside clinical assessment, cognitive testing, and neuroimaging to increase diagnostic confidence, select patients for disease-specific therapies or clinical trials, and occasionally for prognostic evaluation.",
+  "common_use_cases": [
+    "Evaluation of a patient with progressive cognitive decline or suspected Alzheimer disease when additional biomarker evidence is needed",
+    "Workup of mild cognitive impairment (MCI) to estimate likelihood of underlying Alzheimer pathology and risk of progression",
+    "Pre-screening or baseline biomarker assessment for enrollment in Alzheimer disease clinical trials or to determine eligibility for disease-modifying therapies",
+    "Differential diagnosis when distinguishing Alzheimer disease from other dementias (e.g., frontotemporal dementia, vascular dementia)"
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient presents with 2 years of progressive memory loss and impaired instrumental activities; MMSE 24 and brain MRI without clear alternative explanation — clinician orders CSF Aβ42 and p-tau181 (0445U) to support a diagnosis of Alzheimer's disease.",
+    "A 59-year-old with mild cognitive impairment (subjective concerns, MoCA 25) is being considered for enrollment in an anti-amyloid clinical trial that requires CSF biomarker confirmation of amyloid pathology; CSF Aβ42 and p-tau181 (0445U) are requested as part of screening.",
+    "A 72-year-old patient with rapid cognitive decline and atypical features needs differentiation between Alzheimer disease and an alternative neurodegenerative disorder; CSF Aβ42/p-tau181 (0445U) is ordered to assist diagnostic clarification."
+  ],
+  "related_diagnoses": [
+    "G30.9 - Alzheimer's disease, unspecified",
+    "G30.0 - Alzheimer's disease with early onset",
+    "G30.1 - Alzheimer's disease with late onset",
+    "G31.84 - Mild cognitive impairment, so stated"
+  ],
+  "billing_considerations": "0445U is a lab/PLA-type code and should be billed by the performing laboratory with correct specimen source (CSF) indicated. Coverage and reimbursement vary by payer — some payers may consider CSF AD biomarkers investigational or require prior authorization or clinical trial documentation. Common denials arise from missing documented medical necessity (no cognitive evaluation or supporting diagnosis), incorrect specimen type (billing for CSF test when plasma/serum provided), use of an uninsured/uncertified performing lab (CLIA requirements), or submitting the wrong code when an alternate platform/test is performed. Verify payer-specific coding/coverage policies and fee schedules, and whether the payer requires use of an analyte-specific PLA code or an alternative CPT/HCPCS code for reimbursement.",
+  "documentation_requirements": "Medical record must include: the clinical indication (symptoms, differential diagnosis), relevant neurologic/cognitive exam and testing (MMSE, MoCA or similar) or neuropsychology summary, date and details of CSF collection (date/time, collection site, tube type and volume), ordering provider's rationale linking test to patient care, consent when required, lab requisition and final lab report with method (ECLIA) and numeric results, and any prior authorization or trial eligibility documentation if required by payer.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (use when testing is performed by an outside/reference lab and payer requires modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (when test is legitimately repeated on same day for quality control or clinical reasons and payer accepts modifier)",
+    "26 or TC - Rarely used; professional (26) or technical (TC) components only if the reporting structure separates interpretation/professional component from technical testing (verify payer rules)"
+  ],
+  "frequency_limitations": "Frequency limits are payer-specific. Many payers restrict repeat CSF biomarker testing to situations where clinical management would change, or limit testing to once per diagnostic episode or at multi-month intervals; some payers require documentation of clinical change or trial enrollment for repeat testing. Prior authorization may be required for initial testing or repeats. Check local Medicare LCDs and commercial payer policies for explicit frequency and medical necessity criteria.",
+  "typical_settings": [
+    "Hospital outpatient laboratory or hospital-based clinical chemistry/molecular lab",
+    "Independent/reference clinical laboratory that performs specialized biomarker assays",
+    "Memory disorders or neurology clinics that coordinate CSF collection (lumbar puncture) and send specimens to reference labs",
+    "Academic medical centers and research centers conducting Alzheimer disease clinical trials"
+  ]
+}

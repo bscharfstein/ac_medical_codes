@@ -1,0 +1,41 @@
+{
+  "code": "A9510",
+  "short_description": "Tc99m disofenin",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9510 is a HCPCS Level II code for the radiopharmaceutical technetium-99m disofenin (Tc-99m disofenin), reported per study dose (historically described as up to 5 millicuries per study). It represents the drug/agent used to perform hepatobiliary (HIDA) nuclear medicine imaging studies and is billed in addition to the nuclear medicine service when the radiopharmaceutical is separately payable by the payer.",
+  "clinical_context": "Tc-99m disofenin is used in hepatobiliary scintigraphy to evaluate gallbladder and biliary tract function, assess cystic duct patency, detect acute or chronic cholecystitis, identify bile leaks after surgery, and evaluate neonatal cholestasis/biliary atresia. The radiopharmaceutical enables dynamic imaging of hepatic uptake and biliary excretion, providing functional information complementary to anatomic imaging (ultrasound/CT) and guiding clinical management such as urgent cholecystectomy or further surgical intervention for bile leak or biliary atresia.",
+  "common_use_cases": [
+    "Evaluation of suspected acute cholecystitis when ultrasound is equivocal",
+    "Detection/localization of postoperative bile leak after cholecystectomy or hepatic surgery",
+    "Assessment of cystic duct obstruction or biliary dyskinesia (gallbladder ejection fraction studies)",
+    "Workup of neonatal conjugated hyperbilirubinemia to assess for biliary atresia or biliary obstruction",
+    "Follow-up functional evaluation of biliary drainage after interventional procedures (stent, ERCP)"
+  ],
+  "example_scenarios": [
+    "A 45-year-old female with right upper quadrant pain, fever, leukocytosis and an equivocal RUQ ultrasound; clinician orders a HIDA scan using Tc-99m disofenin to confirm acute cholecystitis prior to surgery.",
+    "A 60-year-old male status-post laparoscopic cholecystectomy with persistent abdominal pain and bilious drainage from a surgical drain; a HIDA scan with Tc-99m disofenin is performed to localize a suspected postoperative bile leak.",
+    "A 3-week-old infant with persistent conjugated hyperbilirubinemia and pale stools; a HIDA scan with Tc-99m disofenin is performed to evaluate for biliary atresia vs. hepatocellular causes of cholestasis."
+  ],
+  "related_diagnoses": [
+    "K81.0 - Acute cholecystitis",
+    "K80.20 - Calculus of gallbladder without cholecystitis, unspecified",
+    "K83.1 - Obstruction of bile duct",
+    "R10.11 - Right upper quadrant pain",
+    "Q44.2 - Biliary atresia (congenital)"
+  ],
+  "billing_considerations": "A9510 represents the radiopharmaceutical only and is typically billed in addition to the appropriate CPT nuclear medicine procedure code for hepatobiliary imaging. Payer policies vary: some payers reimburse the radiopharmaceutical separately, others consider the drug included in the technical component/APC payment for the imaging service. Ensure you bill the radiopharmaceutical on the same claim date of service as the procedure and check payer-specific rules for packaging/bundling. Common reasons for denial include omission of the associated nuclear medicine CPT, failure to document medical necessity, incorrect units or mCi reported, missing lot number/NDC or administration details, and billing by a non-authorized supplier. For outpatient hospital claims, review Medicare Outpatient Prospective Payment System and commercial payer radiopharmaceutical policies as pass-through or packager status may change reimbursement.",
+  "documentation_requirements": "Medical record must include: clear clinical indication and medical necessity for hepatobiliary imaging; provider order for the HIDA scan specifying radiopharmaceutical; documentation of the radiopharmaceutical administered (agent name Tc-99m disofenin), dose in mCi, lot number/NDC (if available), expiration date, route and time of administration; signed final imaging report with findings and interpretation; comparison studies (e.g., ultrasound) if relevant; and clinician notes supporting why the study was needed (symptoms, labs, prior imaging). Retain pharmacy/radiopharmacy records that document preparation and dispensing for audit.",
+  "common_modifiers": [
+    "TC (Technical component) - applies to the imaging procedure CPT when the facility bills only the technical component; the radiopharmaceutical itself is typically billed separately but check payer rules",
+    "26 (Professional component) - applies to the professional read of the imaging study; does not normally modify the A9510 line item but is used on the associated CPT when services are split",
+    "JW (Drug amount discarded/not administered) - can be used when an amount of radiopharmaceutical is wasted/discarded, per payer rules for drug wastage reporting (verify payer acceptance for radiopharmaceuticals)",
+    "GA/GZ/KX (as applicable) - used for payer-specific prior authorization or ABN situations (e.g., GA for ABN on non-covered service) where required; use according to payer policy"
+  ],
+  "frequency_limitations": "There is no universal national frequency limit for A9510, but most payers require demonstration of medical necessity for each repeat study; many commercial policies and Medicare contractors will deny repeat HIDA scans within a short interval (commonly 30 days) unless new clinical information justifies repetition. Preauthorization may be required by some payers for certain indications (e.g., frequent repeats, elective functional studies). Always check specific Medicare Administrative Contractor (MAC) and commercial payer guidelines.",
+  "typical_settings": [
+    "Hospital outpatient radiology/nuclear medicine department",
+    "Freestanding nuclear medicine or radiology imaging centers",
+    "Academic medical centers and pediatric hospitals (neonatal biliary atresia evaluation)",
+    "Ambulatory surgical centers or clinic settings that perform nuclear medicine studies (if radiopharmacy support is available)"
+  ]
+}

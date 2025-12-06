@@ -1,0 +1,40 @@
+{
+  "code": "0309U",
+  "short_description": "Crd cv ds aly 4 prtn plm alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0309U describes a proprietary clinical laboratory test that uses a plasma-based protein algorithm analyzing four specific proteins to generate a cardiovascular disease risk assessment or score. The code is used to bill for the analytic and algorithmic processing of those 4 plasma proteins (a proteomic risk assay) performed by a clinical laboratory.",
+  "clinical_context": "This assay is intended to refine cardiovascular risk stratification beyond traditional risk calculators (age, lipids, blood pressure, smoking, diabetes) by measuring a small panel of circulating proteins and combining them into an algorithmic score that predicts current or future atherosclerotic/cardiovascular disease risk. It is typically used in primary prevention risk assessment or to clarify risk in patients with borderline or intermediate conventional risk, guiding intensity of preventive therapies or further diagnostic testing.",
+  "common_use_cases": [
+    "Asymptomatic adults with intermediate 10-year ASCVD risk where additional risk stratification may change management (statin initiation/intensification).",
+    "Patients with family history of premature coronary artery disease and unclear personal risk using conventional calculators.",
+    "When traditional risk markers are discordant (e.g., borderline LDL, unclear benefit of therapy) and a biomarker-based risk score will inform treatment decisions.",
+    "Pre-procedural or pre-operative cardiovascular risk stratification in select patients when guideline-directed testing is inconclusive."
+  ],
+  "example_scenarios": [
+    "A 56-year-old man with controlled hypertension and LDL 135 mg/dL has a calculated 10-year ASCVD risk of 7.5% (borderline). The clinician orders the 4-protein plasma algorithm to help decide whether to start a moderate-intensity statin.",
+    "A 48-year-old woman with a strong family history of early MI, otherwise low traditional risk, seeks more precise risk information. The provider orders the proteomic assay to assess personal cardiovascular risk and consider preventive interventions.",
+    "A 62-year-old patient with diabetes but conflicting risk assessments wants to know whether escalation to high-intensity statin therapy is warranted; the clinician orders the 4-protein algorithm to support decision-making."
+  ],
+  "related_diagnoses": [
+    "E78.5 — Hyperlipidemia, unspecified",
+    "I10 — Essential (primary) hypertension",
+    "E11.9 — Type 2 diabetes mellitus without complications",
+    "Z13.6 — Encounter for screening for cardiovascular disorders",
+    "I25.10 — Atherosclerotic heart disease of native coronary artery without angina pectoris"
+  ],
+  "billing_considerations": "0309U is a proprietary/temporary U-code for a laboratory-developed or specific commercial proteomic assay and is typically billed by the performing laboratory. Coverage and payment are highly payer-specific; many commercial and Medicare contractors consider novel biomarker panels investigational/experimental and will deny as not medically necessary unless prior-authorization or clinical justification is provided. Ensure the lab is CLIA-certified; if the test is sent out, use appropriate reference-lab reporting practices. Avoid billing this code concurrently with broader panel codes that would duplicate the same analyte measurement. Common denial reasons include lack of documented medical necessity, use without prior authorization when required, missing or non-specific ICD-10 codes, or billing by a provider that did not perform/interpret the test. Verify if the performing lab is enrolled as an ADLT (Advanced Diagnostic Laboratory Test) for Medicare and whether specific payment rules apply.",
+  "documentation_requirements": "Order must be documented in the chart with clear clinical indication (e.g., intermediate ASCVD risk needing further stratification), patient identifiers, specimen type (plasma), collection date/time, and the laboratory report with numeric score and interpretation. The medical record should include the pre-test risk assessment, rationale for the test (how results will change management), and post-test plan documenting how results influenced treatment. Maintain CLIA certificate and lab test method/validation documentation at the performing lab; if required by payer, retain manufacturer or lab validation and peer-reviewed evidence supporting clinical utility.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory: when the test is sent to and performed by an outside laboratory that bills separately.",
+    "91 — Repeat clinical diagnostic laboratory test: when an immediate repeat of the test is clinically indicated (document reason and timing).",
+    "QW — CLIA waived test: rarely applicable (only if the specific assay is CLIA-waived, which is uncommon for proteomic algorithms).",
+    "59 — Distinct procedural service: rarely used; only when medically necessary to indicate a distinct service not normally reported together (document thoroughly)."
+  ],
+  "frequency_limitations": "Frequency limits vary by payer. Many payers (including Medicare contractors) limit proprietary biomarker panels to once per year or only when a change in clinical status or management justification exists; some payers deny routinely as investigational. Prior authorization is frequently required. Follow manufacturer's guidelines for repeat testing intervals and document medical necessity for repeats.",
+  "typical_settings": [
+    "Reference/central commercial clinical laboratory (performing lab)",
+    "Hospital outpatient laboratory (specimen collection or processing when hospital lab performs testing)",
+    "Physician office or outpatient clinic (specimen collection with send-out to performing lab)",
+    "Independent diagnostic testing facilities / specialty labs"
+  ]
+}

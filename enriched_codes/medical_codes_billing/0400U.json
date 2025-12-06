@@ -1,0 +1,39 @@
+{
+  "code": "0400U",
+  "short_description": "Ob xpnd car scr 145 genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0400U describes a proprietary expanded obstetric carrier screening assay that interrogates 145 genes associated with autosomal recessive and X-linked inherited disorders to identify carrier status in reproductive-aged or pregnant individuals. The code represents the laboratory analysis (molecular/genetic testing) of multiple genes as a single proprietary panel, reported by the performing laboratory to identify carriers and assess reproductive risk.",
+  "clinical_context": "This expanded carrier screening is performed preconceptionally or during pregnancy to identify whether an individual carries pathogenic variants that could place offspring at risk for inherited disorders. It supports reproductive decision-making, genetic counseling, partner testing, and prenatal diagnostic planning when a pregnancy is ongoing or being contemplated. Results guide additional testing (partner testing, targeted prenatal diagnostic testing such as CVS/amniocentesis) and influence counseling about recurrence risk, pregnancy management, or assisted reproductive technology choices.",
+  "common_use_cases": [
+    "Routine preconception carrier screening for couples planning pregnancy or undergoing fertility treatments (e.g., IVF).",
+    "First trimester prenatal carrier screening ordered for a pregnant patient as part of comprehensive prenatal genetic assessment.",
+    "Targeted carrier screening when there is a positive family history, known ancestral risk, or prior child with a genetic disorder but provider prefers broad panel testing.",
+    "Partner follow-up testing after one partner is identified as a carrier on this panel to determine reproductive risk."
+  ],
+  "example_scenarios": [
+    "A 29-year-old woman at 8 weeks gestation requests comprehensive carrier screening; the clinician orders the expanded 145-gene panel to screen for a broad range of autosomal recessive and X-linked conditions and documents pretest genetic counseling.",
+    "A couple pursuing IVF elects expanded carrier screening preconception; the female’s sample is tested with the 145-gene panel (0400U). When she is found to be a carrier of an autosomal recessive disorder, the partner is reflex-tested for the same gene(s).",
+    "A patient with a family history of metabolic and neuromuscular disorders requests broad carrier testing instead of iterative single-gene tests; the clinician orders the 145-gene panel to efficiently assess multiple possible carrier states."
+  ],
+  "related_diagnoses": [
+    "Z31.83 (Encounter for carrier screening for genetic disease)",
+    "Z13.79 (Encounter for other screening for genetic and chromosomal anomalies)",
+    "Z34.90 (Supervision of normal pregnancy, unspecified, unspecified trimester)",
+    "Z84.81 (Family history of carrier of genetic disease)"
+  ],
+  "billing_considerations": "0400U is a Proprietary Laboratory Analysis (PLA) panel code and should be billed by the performing laboratory. Ensure the correct PLA code is used rather than unlisted molecular codes (e.g., 81479) to avoid denials. Coverage and medical necessity policies vary by payer: many private insurers cover expanded carrier screening when medically indicated or offered per professional guidelines (ACOG recommends offering carrier screening to all pregnant or reproductive-aged patients), while Medicare frequently considers routine carrier screening as non-covered screening for most beneficiaries. Common denial reasons include lack of documented medical necessity or genetic counseling, incorrect/missing ICD-10 on claim, duplicate testing, and billing both this panel and overlapping single-gene CPT codes for the same condition (avoid reporting multiple codes for the same analyte/test). Check payer-specific LCDs/NCDs and prior authorization requirements; some payers require prior auth or limit panels to specific conditions.",
+  "documentation_requirements": "Document the specific indication for testing (preconception, pregnant with gestational age, family history, infertility/IVF), the informed consent and pretest genetic counseling (who provided counseling and key counseling content), the ordering provider information, specimen collection date and ID, CLIA-certified performing laboratory name and test performed, a copy of the laboratory report with results and interpretation, and follow-up plan (partner testing, prenatal diagnostic testing if indicated). If a payer requires medical necessity, include notes that justify why expanded panel vs targeted testing was chosen (e.g., family history, ancestry, patient preference after counseling).",
+  "common_modifiers": [
+    "-TC (Technical component) — used when the billing entity is reporting only the technical component (rare for proprietary panels; typically the performing lab bills global).",
+    "-26 (Professional component) — used if a separate professional interpretation component is billed by a physician/lab (uncommon for most lab panels which are billed globally).",
+    "-90 (Reference laboratory) — used when the service is performed by another laboratory on behalf of the billing provider.",
+    "-91 (Repeat clinical diagnostic laboratory test) — used when repeat testing on the same specimen or repeat run is performed and billed separately (use per payer rules)."
+  ],
+  "frequency_limitations": "Payer policies vary: many payers allow one expanded carrier screen per pregnancy or one per reproductive episode; repeat testing is generally not covered unless there is a new indication (e.g., new pregnancy, different partner, variant of uncertain significance requiring confirmation). Prior authorization may be required; Medicare and some Medicaid programs may deny routine carrier screening as not medically necessary for beneficiaries. Always review specific payer LCD/NCD and policy language for frequency and coverage rules.",
+  "typical_settings": [
+    "Reference/commercial molecular genetics laboratory",
+    "Hospital outpatient laboratory",
+    "OB/GYN or prenatal clinic (specimen collection only; lab testing sent to reference lab)",
+    "Fertility clinic (preconception/IVF workup)"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "77523",
+  "short_description": "Proton trmt intermediate",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77523 is reported for the delivery of proton beam radiation therapy at the intermediate level of complexity and is billed per treatment session (per fraction). It represents the actual administration of proton therapeutic radiation to the patient and is distinct from planning, simulation, and dosimetry services.",
+  "clinical_context": "Proton beam therapy is used to treat malignant (and select benign) tumors where its physical dose-distribution advantages (reduced exit dose and sharper distal fall-off) can spare adjacent normal tissues. It is commonly used for tumors in anatomically constrained locations (e.g., brain, skull base, spine, eye) or in pediatric patients to minimize long-term toxicity; CPT 77523 denotes an intermediate-complexity delivery session within that treatment course.",
+  "common_use_cases": [
+    "Daily fraction delivery for an adult patient with a skull-base chordoma where multiple beams and some image-guidance are required (intermediate complexity).",
+    "Fractionated proton therapy for a pediatric brain tumor (e.g., medulloblastoma) when proton therapy is chosen to reduce dose to developing tissues.",
+    "Treatment sessions for a paraspinal sarcoma located close to the spinal cord requiring conformal proton fields and verification imaging.",
+    "Definitive or adjuvant proton therapy for selected head and neck cancers located near critical structures where normal tissue sparing is important."
+  ],
+  "example_scenarios": [
+    "A 9-year-old child with a newly diagnosed medulloblastoma receives craniospinal irradiation followed by focal boost to the posterior fossa using proton therapy. Each daily boost or craniospinal fraction is billed with CPT 77523 for intermediate-complexity delivery.",
+    "A 55-year-old patient with a residual skull-base chordoma after resection is scheduled for a course of fractionated proton therapy with multiple non-coplanar fields and daily image guidance — each treatment session is billed with 77523.",
+    "A 62-year-old patient has a paraspinal chondrosarcoma abutting the spinal cord; proton fields are used to limit spinal cord dose and each delivered fraction reflecting intermediate planning/delivery complexity is billed as 77523."
+  ],
+  "related_diagnoses": [
+    "C71.9 — Malignant neoplasm of brain, unspecified",
+    "C69.3 — Malignant neoplasm of choroid (ocular melanoma)",
+    "C41.0 — Malignant neoplasm of bones of skull and face",
+    "C41.2 — Malignant neoplasm of vertebral column",
+    "C61 — Malignant neoplasm of prostate"
+  ],
+  "billing_considerations": "77523 is reported per fraction (one unit per treatment session). Prior authorization is commonly required; many payers have specific coverage policies that limit proton therapy to particular indications (e.g., pediatric tumors, skull-base chordomas/chondrosarcomas, ocular melanomas) and may deny for indications such as routine prostate cancer. Do not double-bill delivery with treatment planning/simulation codes — planning (e.g., 77301/77336), dosimetry (77336), and image-guidance/verification codes are reported separately when supported. Confirm payer guidance on professional vs technical components — most payers treat proton delivery as a global/facility-delivery service and TC/26 modifiers are often not appropriate. Common denial reasons: lack of prior authorization, insufficient documentation of medical necessity or dose/field justification, incorrect selection of complexity level (simple/intermediate/complex), and attempting to bill photon IMRT delivery codes in addition to proton delivery for the same fraction.",
+  "documentation_requirements": "Radiation prescription (site, total dose, dose per fraction, number of fractions, fractionation schedule) signed by the radiation oncologist; simulation records and immobilization devices; complete treatment plan including target volumes (GTV/CTV/PTV), beam arrangement, DVH reports and dose constraints; daily treatment delivery records (fraction logs) documenting dose delivered, verification imaging and any setup shifts, and physician notes documenting on-treatment evaluations. Retain prior authorization documentation and any multidisciplinary tumor board notes if used to support medical necessity.",
+  "common_modifiers": [
+    "52 — Reduced services: when a fraction is delivered at a reduced dose or service is partially reduced (use per payer policy).",
+    "53 — Discontinued procedure: when treatment session is started but discontinued for medical reasons (document reason).",
+    "59 (or X{U,S,P} modifiers where accepted) — Distinct procedural service: rarely used; only when another distinct procedure/service is performed the same day and documentation clearly supports separateness. Check payer rules.",
+    "26/TC — Generally not applicable: delivery codes for radiation therapy are often global; verify payer guidance before appending professional (26) or technical (TC) modifiers."
+  ],
+  "frequency_limitations": "Bill one unit of 77523 per delivered treatment fraction. Payers frequently require justification for the total number of fractions and may limit coverage to established protocols/indications — prior authorization typically specifies allowed number of fractions. Unusual or hypofractionated regimens should be supported by clinical rationale and documentation. Rebilling on the same date of service for multiple units is generally not appropriate unless multiple distinct target sites were treated in separate sessions and payer policy allows.",
+  "typical_settings": [
+    "Freestanding proton therapy centers",
+    "Hospital outpatient departments (radiation oncology)",
+    "Academic medical centers with proton facilities",
+    "Comprehensive cancer centers/tertiary referral centers"
+  ]
+}

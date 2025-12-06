@@ -1,0 +1,40 @@
+{
+  "code": "79403",
+  "short_description": "Hematopoietic nuclear tx",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 79403 is a nuclear medicine/radiation therapy code used to report administration of a therapeutic radiopharmaceutical targeted to hematopoietic tissues (hematopoietic nuclear therapy) such as radioimmunotherapy or radiolabeled agents used for marrow ablation or conditioning prior to hematopoietic stem cell transplantation. The code represents the therapeutic administration portion (including dose delivered and immediate monitoring) of an unsealed radiopharmaceutical intended to affect the hematopoietic system.",
+  "clinical_context": "Hematopoietic nuclear therapy is performed to ablate or selectively target bone marrow/hematologic malignancies as part of conditioning regimens for autologous or allogeneic stem cell transplantation, or as definitive therapy for certain refractory hematologic cancers (for example, radioimmunotherapy for lymphoma). It plays a role in reducing disease burden, creating marrow niche space prior to transplant, or delivering targeted radiotherapy to hematopoietic malignancies when systemic chemotherapy alone is insufficient.",
+  "common_use_cases": [
+    "Radioimmunotherapy using radiolabeled antibodies to treat relapsed or refractory non-Hodgkin lymphoma as part of a therapeutic regimen.",
+    "Myeloablative radiopharmaceutical conditioning (marrow ablation) prior to autologous or allogeneic hematopoietic stem cell transplantation.",
+    "Targeted radiopharmaceutical therapy for hematologic malignancies (e.g., selected leukemias or lymphomas) when indicated by protocol or specialty practice.",
+    "Adjunctive therapeutic radiopharmaceutical administration when systemic treatments have failed or in transplant preparative regimens."
+  ],
+  "example_scenarios": [
+    "A 56-year-old patient with relapsed diffuse large B-cell lymphoma receives yttrium-90–labeled anti-CD20 radioimmunotherapy as part of a salvage treatment plan prior to planned autologous stem cell transplantation — 79403 is billed for the therapeutic radiopharmaceutical administration.",
+    "A 42-year-old patient with high-risk acute myeloid leukemia undergoes a conditioning regimen that includes a myeloablative radiolabeled agent to ablate marrow prior to allogeneic transplant; documentation supports administration details and monitoring for billing under 79403.",
+    "A 68-year-old patient with mantle cell lymphoma refractory to chemotherapy receives radioimmunotherapy as a standalone targeted treatment; the facility bills 79403 for the administration and immediate postadministration monitoring of the unsealed radiopharmaceutical."
+  ],
+  "related_diagnoses": [
+    "C91.0 – Acute lymphoblastic leukemia (ALL)",
+    "C92.0 – Acute myeloid leukemia (AML)",
+    "C83.9 – Non-Hodgkin lymphoma, unspecified",
+    "D46.9 – Myelodysplastic syndrome, unspecified",
+    "C90.0 – Multiple myeloma"
+  ],
+  "billing_considerations": "Ensure separation of professional (physician) and technical (facility) components when applicable (use 26/TC modifiers if required by payer). Radiopharmaceutical drug and administration charges may be billed separately: the drug itself may require a J- or C-code (or be included in APC/DRG depending on setting) while 79403 reports the therapeutic administration service. Many payers require prior authorization for high-cost radiopharmaceuticals or for transplant-conditioning regimens; failure to obtain authorization is a common denial reason. Check local Medicare/Medicaid and commercial payer rules for bundling — some payers may consider inpatient transplant conditioning as bundled into the transplant DRG, and outpatient administrations may be subject to site-specific bundling (e.g., with infusion center fees or radiation oncology global packages). Common denials arise from lack of documentation of the specific radiopharmaceutical and dose, missing physician supervision notes, or charging the drug under an incorrect HCPCS/CPT code.",
+  "documentation_requirements": "Medical record must include: clinical indication and diagnosis; documented medical necessity for hematopoietic radiopharmaceutical therapy; signed order specifying radiopharmaceutical name, isotope, activity (mCi or MBq) and route; lot numbers and expiration for drug(s); date/time of administration and start/end times; patient monitoring notes and any immediate adverse events; supervising physician name and signature; radiation safety instructions/clearance and any isolation room usage; prior authorization or justification when required. For transplant conditioning, link the administration to the transplant plan in the chart.",
+  "common_modifiers": [
+    "26 – Professional component (when physician interpretation/supervision is billed separately)",
+    "TC – Technical component (when facility bills the technical portion only)",
+    "59 or XU – Distinct procedural service modifier when a separate, unrelated service is performed on the same day (use per payer rules)",
+    "76/77 – Repeat procedure by same/different physician if the therapeutic administration must be repeated (document reason and times)"
+  ],
+  "frequency_limitations": "Frequency is determined by clinical protocol and medical necessity; many radiopharmaceutical hematopoietic therapies are single-course or limited by protocol (e.g., single administration or a defined series). Medicare and commercial payers often require prior authorization and may limit coverage to specific ICD-10 diagnoses or lines of therapy. Repeats without clear medical necessity or lacking documentation of response/progression are commonly denied. In inpatient settings, transplant-related administrations may be bundled into the transplant DRG — verify billing rules with the payer.",
+  "typical_settings": [
+    "Hospital outpatient department (radiation oncology or nuclear medicine infusion suites)",
+    "Inpatient hospital (hematology/oncology service, transplantation unit)",
+    "Specialized nuclear medicine or radiopharmacy centers affiliated with cancer centers",
+    "Academic medical centers performing transplant conditioning and radioimmunotherapy"
+  ]
+}

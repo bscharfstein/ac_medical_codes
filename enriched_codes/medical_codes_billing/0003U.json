@@ -1,0 +1,48 @@
+{
+  "code": "0003U",
+  "short_description": "Onc ovar 5 prtn ser alg scor",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0003U is a Category III code that describes a proprietary serum-based multianalyte algorithm that measures five specific proteins and calculates an algorithmic score to assess the probability that an adnexal/ovarian mass is malignant. The result is used as an adjunct to standard clinical evaluation (history, exam, imaging) to help triage patients for specialty referral or surgical management.",
+  "clinical_context": "This test is used in the preoperative evaluation of women with an adnexal or ovarian mass to improve risk stratification for malignancy. It supplements imaging (ultrasound, CT/MRI) and tumor markers (for example CA-125) when there is uncertainty about the likelihood of cancer, and can help determine whether referral to a gynecologic oncologist or referral for specialized surgical management is indicated.",
+  "common_use_cases": [
+    "Preoperative risk assessment for a woman with an indeterminate adnexal mass on pelvic ultrasound",
+    "Triage decision when primary gynecologist must decide whether to refer a patient with an ovarian/adnexal mass to a gynecologic oncologist versus manage conservatively or perform surgery locally",
+    "Adjunct testing when standard tumor markers and imaging are inconclusive in a peri- or postmenopausal patient with an ovarian mass",
+    "When a clinician needs additional objective data to support medical necessity for specialist referral or for preoperative planning"
+  ],
+  "example_scenarios": [
+    "A 62-year-old postmenopausal woman with a 6-cm complex adnexal mass on pelvic ultrasound and inconclusive CA-125 level; the clinician orders the five-protein serum algorithm to better estimate malignancy risk and determine need for gynecologic oncology referral.",
+    "A 38-year-old premenopausal patient presents with pelvic pain and an indeterminate ovarian mass on ultrasound; the physician orders the assay to help guide whether to schedule immediate surgical exploration or to follow conservatively with repeat imaging.",
+    "A 55-year-old patient with a history of benign ovarian cysts develops a new complex adnexal lesion; the surgeon orders the multianalyte serum test to decide if the patient should be referred to a tertiary center for anticipated oncologic staging."
+  ],
+  "related_diagnoses": [
+    "N83.20 - Unspecified ovarian cyst",
+    "N83.2 - Other ovarian cysts",
+    "N83.9 - Noninflammatory disorder of ovary, unspecified",
+    "R19.0 - Intra-abdominal and pelvic swelling, mass and lump",
+    "C56.9 - Malignant neoplasm of ovary, unspecified (used when malignancy is confirmed)"
+  ],
+  "billing_considerations": "0003U is a Category III (temporary) CPT code and may not be widely covered by all payers; coverage and reimbursement are payer-specific. The performing laboratory (not the ordering physician) typically bills for the test and must be CLIA-certified for the complexity of the assay; include the performing lab's CLIA number as required by carriers. Common denial reasons include lack of documented indication (no adnexal mass or non‑specific screening), incorrect ICD-10 linkage, or ordering the test for routine screening of asymptomatic patients. Check payer-specific Local Coverage Determinations (LCDs) and medical policies — some payers require prior authorization or limit testing to specific clinical scenarios. Because this is a standalone lab algorithm, it generally is not bundled with other chemistry/serology tests but confirm payer bundling rules and sequencing edits.",
+  "documentation_requirements": "Medical record must document the clinical indication for testing (e.g., imaging report showing adnexal/ovarian mass), symptoms and relevant history (menopausal status, prior ovarian disease), the specific reason the test is being ordered (triage, preoperative risk stratification), signed test order, date of specimen collection, performing laboratory name and CLIA number, and the laboratory report with algorithm result and interpretation. If the result is used to justify referral or surgery, documentation of that clinical decision should be present.",
+  "common_modifiers": [
+    {
+      "modifier": "90",
+      "usage": "Reference laboratory; used when another entity (e.g., the ordering physician) bills but a separate reference lab performed the test. Some payers discourage or do not accept 90 — the performing lab should usually bill."
+    },
+    {
+      "modifier": "91",
+      "usage": "Repeat clinical diagnostic laboratory test; used when a repeat run is clinically necessary and properly documented (e.g., to confirm unexpected result)."
+    },
+    {
+      "modifier": "59",
+      "usage": "Distinct procedural service; rarely applicable for lab tests, only when another distinct, separately reportable service is performed the same day and documentation supports separate processing."
+    }
+  ],
+  "frequency_limitations": "Frequency limits are payer-dependent. Many payers will expect the test to be ordered only once per clinical episode of an adnexal mass or prior to the planned surgery; repeat testing typically requires new clinical justification (e.g., interval change in imaging or symptoms). Medicare/Medicaid coverage for Category III codes varies and may require prior authorization or documentation of medical necessity; verify LCDs and individual payer policies.",
+  "typical_settings": [
+    "Independent clinical/reference laboratory (most common)",
+    "Hospital outpatient laboratory (blood draw performed in hospital outpatient setting)",
+    "Physician office or outpatient clinic (blood draw with specimen sent to reference lab)",
+    "Ambulatory diagnostic centers where preoperative evaluation is performed"
+  ]
+}

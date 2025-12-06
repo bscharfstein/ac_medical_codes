@@ -1,0 +1,41 @@
+{
+  "code": "73600",
+  "short_description": "X-ray exam of ankle",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 73600 describes a radiologic examination of the ankle performed as a complete series (minimum of three views). It represents the imaging procedure in which multiple plain-film radiographic projections of the ankle are obtained to evaluate bony alignment, fractures, dislocations, and gross joint abnormalities.",
+  "clinical_context": "Ankle x‑rays are ordered to evaluate acute trauma (suspected fractures or dislocations), assess persistent pain or swelling, monitor healing after reduction or fixation, and evaluate degenerative or infectious processes of the ankle joint. In patient care, plain radiographs are typically the first-line imaging study because they are quick, low-cost, and effective at demonstrating most fractures and gross osseous pathology; advanced imaging (CT/MRI) is used when x‑rays are inconclusive or further detail is required.",
+  "common_use_cases": [
+    "Acute ankle injury after a fall or twisting mechanism with localized bony tenderness or inability to bear weight (to rule out fracture).",
+    "Post-reduction or post-operative assessment to document alignment after closed reduction or surgical fixation of an ankle fracture.",
+    "Evaluation of chronic ankle pain, deformity, or suspected osteoarthritis when plain films are indicated.",
+    "Follow-up imaging to document callus formation or hardware position after fracture management."
+  ],
+  "example_scenarios": [
+    "A 28-year-old runner twisted her ankle playing soccer, has immediate swelling and cannot weight-bear; the ED orders a complete ankle x‑ray series (CPT 73600) to rule out malleolar fracture.",
+    "A 72-year-old man falls at home and presents with deformity and severe pain at the ankle; after closed reduction in the ED, a complete 3-view ankle x‑ray (73600) is obtained to confirm alignment.",
+    "A 45-year-old with chronic ankle pain and decreased range of motion is sent by orthopedics for a complete ankle radiographic series to evaluate for degenerative changes prior to considering advanced imaging."
+  ],
+  "related_diagnoses": [
+    "S93.401A - Sprain of unspecified ligament of ankle, initial encounter (ankle sprain)",
+    "S82.84xA / S82.85xA - Fracture of malleolus (medial/lateral) — use the appropriate fracture subcode and 7th character for encounter",
+    "M25.57 - Pain in ankle and joints of foot (ankle pain)",
+    "M19.97 - Posttraumatic osteoarthritis of ankle and foot (when evaluating chronic degenerative changes)",
+    "S82.601A / S82.611A (example patterns) - Other specified fractures about the ankle (use specific fracture code and laterality)"
+  ],
+  "billing_considerations": "CPT 73600 is the code for a 'complete' ankle series (minimum three views); do not bill 73600 if only two views were obtained (use 73610 for a two-view study). Separate professional (26) and technical (TC) components may be billed by different entities; ensure the entity billing TC actually performed/imaged and the entity billing 26 provided a documented interpretation. Avoid duplicate billing or submitting both 73600 and 73610 for the same encounter. Common denials arise when the documentation shows fewer than three views but 73600 is billed, missing laterality (RT/LT) when required by insurer, or when medical necessity for repeat or serial x‑rays is not documented. Some payers have local coverage/authorization rules for imaging and may require documentation of acute change or specific clinical findings for repeat imaging; check payer policies for frequency and preauthorization requirements.",
+  "documentation_requirements": "Order with clinical indication and symptoms (mechanism of injury, location of pain, inability to bear weight if trauma), specifying laterality (right/left). Record number and type of views obtained (e.g., AP, lateral, mortise), comparison images if used, date/time of study, and a signed radiology report with findings and impression. For follow-up or serial films, document clinical change or specific reason for repeat imaging. If billing separate professional/technical components, include documentation of who provided the interpretation and who performed the imaging.",
+  "common_modifiers": [
+    "26 - Professional component (radiologist interpretation) when billing interpretation only",
+    "TC - Technical component (equipment, technologist, image acquisition) when billing the technical portion",
+    "RT / LT - Right/Left laterality modifiers to identify which ankle was imaged (use per payer requirements)",
+    "76 / 77 - Repeat procedure modifiers (76 = repeat by same physician; 77 = repeat by another physician) when a repeat is medically necessary on same day (use per payer rules)",
+    "59 / XS (distinct procedural service) - rarely used; only when a separate, distinct radiologic service is performed that is not bundled (use with caution and meet strict documentation rules)"
+  ],
+  "frequency_limitations": "There is no single national Medicare frequency limit for ankle x‑rays, but payers commonly require medical necessity for repeat or routine serial films. Many commercial payers and Medicare Administrative Contractors expect documentation justification for repeats within short timeframes (e.g., repeats on same day or multiple studies within weeks) and may deny as not medically necessary if clinical change is not documented. For chronic conditions, document functional change or new symptoms to support repeat imaging.",
+  "typical_settings": [
+    "Hospital emergency department / hospital outpatient radiology",
+    "Freestanding outpatient imaging center / radiology clinic",
+    "Physician office or orthopedic clinic with on-site x‑ray capability",
+    "Urgent care centers"
+  ]
+}

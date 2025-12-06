@@ -1,0 +1,39 @@
+{
+  "code": "0492U",
+  "short_description": "Onc sol tum ctc slctn pd-l1",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0492U is a Proprietary Laboratory Analysis (PLA) code that describes a laboratory assay which isolates/enriches circulating tumor cells (CTCs) from a patient blood specimen and assesses PD‑L1 expression on those cells. The service covers the analytic processes to select/enrich CTCs and report PD‑L1 status used to inform immunotherapy treatment decisions.",
+  "clinical_context": "This test is used in oncology to determine PD‑L1 expression when tumor tissue is unavailable, insufficient, or when a less invasive approach is preferred. PD‑L1 on tumor cells or CTCs can help guide use of PD‑1/PD‑L1 immune checkpoint inhibitors, monitor emerging resistance or changes in biomarker status during therapy, and support clinical decision making in metastatic solid tumors.",
+  "common_use_cases": [
+    "Determining PD‑L1 status to guide eligibility for PD‑1/PD‑L1 checkpoint inhibitor therapy when archival tissue is not available or is inadequate.",
+    "Serial monitoring of PD‑L1 expression on CTCs during systemic immunotherapy to evaluate treatment response or emerging resistance.",
+    "Biomarker assessment in metastatic cancer patients where repeat tissue biopsy is high risk or impractical.",
+    "Supplemental biomarker testing when tissue PD‑L1 is discordant with clinical course or when clinicians seek a real‑time liquid biopsy."
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old patient with newly diagnosed metastatic non–small cell lung cancer (NSCLC) has no safe site for tumor biopsy. The oncologist orders 0492U on a blood specimen to determine PD‑L1 expression and consider first‑line pembrolizumab.",
+    "A 54‑year‑old patient with metastatic urothelial carcinoma progressing on chemotherapy has archival tissue PD‑L1 negative. The oncologist orders 0492U to evaluate current PD‑L1 status on circulating tumor cells prior to starting immunotherapy in a clinical setting.",
+    "A 72‑year‑old patient receiving PD‑1 inhibitor therapy for metastatic head and neck cancer undergoes periodic liquid biopsy with 0492U to monitor changes in CTC PD‑L1 expression associated with clinical progression."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified bronchus or lung",
+    "C50.912 — Malignant neoplasm of unspecified site of right female breast",
+    "C67.9 — Malignant neoplasm of bladder, unspecified",
+    "C61 — Malignant neoplasm of prostate",
+    "C80.1 — Malignant (primary) neoplasm, metastatic"
+  ],
+  "billing_considerations": "0492U is a PLA (proprietary) molecular/laboratory code; payment and coverage vary by payer and may be limited or denied as investigational. Ensure the performing laboratory is CLIA‑certified and that payer policies permit payment for novel or lab‑developed tests. Do not unbundle by billing other molecular or pathology technical components separately if the PLA report covers the analytic and reporting process. Common denials arise from lack of documented medical necessity, use when tissue testing was feasible but not attempted per payer policy, or when the test is considered investigational. Verify individual payer coverage, prior authorization requirements, and applicable fee schedules (MACs often assign local payment amounts for PLA codes).",
+  "documentation_requirements": "Physician order with clinical indication and diagnosis; contemporaneous clinical notes describing why tissue biopsy is unavailable/insufficient or why liquid biopsy is clinically indicated; specimen type and collection details (blood draw date/time, tube type); lab accession and CLIA/certification information; the laboratory report including methods, results (PD‑L1 quantitation/interpretation), and limitations; prior pathology or PD‑L1 results if relevant; documentation of discussion of results and impact on treatment plan. If used in research/experimental context, appropriate informed consent must be documented.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory: when the service is performed by a different laboratory than the billing provider (use per payer rules)",
+    "91 — Repeat clinical diagnostic laboratory test: when the exact test is repeated on the same day for quality control or verification (use per payer rules)",
+    "59 — Distinct procedural service: rarely used to indicate a distinct lab service when payer requires separation from another billed procedure (use with caution and supporting documentation)"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer. Many payers require medical necessity documentation and may allow testing once at diagnosis and again only for significant change in clinical status or therapy decision (e.g., disease progression or new therapy consideration). Medicare and commercial carriers may treat PLA codes case‑by‑case; preauthorization or clinical review is common. Repeats without documented clinical justification are common denial reasons.",
+  "typical_settings": [
+    "Reference commercial molecular diagnostic laboratories (central lab)",
+    "Hospital or health system molecular pathology/oncology laboratory",
+    "Outpatient oncology clinics that collect and send blood specimens",
+    "Academic medical centers and specialty cancer centers"
+  ]
+}

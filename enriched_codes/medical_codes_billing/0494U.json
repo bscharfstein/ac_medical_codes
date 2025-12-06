@@ -1,0 +1,38 @@
+{
+  "code": "0494U",
+  "short_description": "Rbc ag ftl rhd gene alys ngs",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0494U is a proprietary laboratory (PLA) code for a next‑generation sequencing (NGS) assay that determines fetal RHD genotype (RBC antigen fetal RHD gene analysis) from maternal plasma. The test identifies presence/absence of fetal RHD sequences noninvasively to guide management of Rh(D) incompatibility and Rh immune globulin administration during pregnancy.",
+  "clinical_context": "This assay is performed when the pregnant patient is Rh(D) negative or when there is concern for Rh incompatibility/alloimmunization. Determining the fetal RHD status helps clinicians decide whether administration of anti‑D immunoglobulin (Rho(D) immune globulin) is necessary and informs monitoring/management for hemolytic disease of the fetus and newborn (HDFN). It is typically used in prenatal care when paternal Rh status is positive or unknown or when prior pregnancies/children were affected by HDFN.",
+  "common_use_cases": [
+    "Pregnant patient with documented Rh(D) negative blood type to determine whether the fetus is Rh(D) positive and whether prophylactic Rho(D) immune globulin is indicated.",
+    "Management of pregnancies with prior history of hemolytic disease of the fetus/newborn to stratify risk and decide on monitoring intensity.",
+    "When paternal Rh(D) status is unknown or unreliable and fetal RHD status is needed to inform clinical decisions.",
+    "Clarifying fetal RhD status prior to invasive procedures (e.g., amniocentesis, CVS) or after potentially sensitizing events (trauma, bleeding) to decide on post‑exposure Rho(D) IG."
+  ],
+  "example_scenarios": [
+    "A 28‑year‑old woman at 12 weeks gestation with documented Rh(D) negative blood type and an unknown paternal Rh status. The clinician orders 0494U to determine fetal RHD genotype to decide on need for routine antenatal Rho(D) immune globulin prophylaxis.",
+    "A gravida with a prior infant affected by HDFN is seen at 20 weeks. Maternal RhD is negative; the provider orders the NGS fetal RHD assay (0494U) to determine if the current fetus is RhD positive and requires enhanced surveillance.",
+    "Following a second‑trimester abdominal trauma in an Rh(D) negative pregnant patient, the provider orders fetal RHD genotyping (0494U) to determine whether to administer Rho(D) immune globulin."
+  ],
+  "related_diagnoses": [
+    "O36.0 - Maternal care for rhesus isoimmunization (isoimmunization related to Rh status)",
+    "Z31.41 - Encounter for Rh incompatibility screening (when screening for fetal RHD status)",
+    "Z34.0–Z34.9 - Encounter for supervision of normal pregnancy (billing when test performed during routine prenatal care)",
+    "P55.0 - Hemolytic disease of fetus or newborn due to Rh isoimmunization (relevant for prior affected pregnancies)"
+  ],
+  "billing_considerations": "0494U is a PLA/laboratory code (not a typical CPT chemistry panel). Payers vary: many require maternal Rh(D) negativity and a documented clinical indication (e.g., decision about Rho(D) IG, prior HDFN). Common denials: lack of documentation of maternal Rh status or pregnancy, inappropriate use when mother is Rh positive, no provider order, or performing test outside gestational age windows specified by payer. Some payers limit testing to once per pregnancy or only when paternal status is unknown/positive. Because this is commonly sent to reference labs, use of modifier 90 (reference laboratory) and inclusion of performing lab CLIA number may be required. Verify local coverage determinations (LCDs) or payer policy before billing.",
+  "documentation_requirements": "Provider order with clinical indication; maternal ABO/Rh type and antibody screen results; gestational age and date of specimen collection; documentation that results will affect management (e.g., decision regarding Rho(D) IG or increased fetal surveillance); lab report with methodology (NGS) and result interpretation; chain‑of‑custody or specimen labeling per lab/payer requirements; CLIA certification and performing lab details if billing via reference lab.",
+  "common_modifiers": [
+    "90 - Reference laboratory service: when the test is performed by a separate reference laboratory (use per payer rules).",
+    "91 - Repeat clinical diagnostic laboratory test: when an immediate repeat is medically necessary and supported by documentation (use sparingly and document reason).",
+    "59 or XS - Distinct procedural service: rarely appropriate for single lab test; only used if payer requires to indicate distinct service when multiple unrelated services are billed on same day (verify payer policy)."
+  ],
+  "frequency_limitations": "Many payers permit fetal RHD genotyping once per pregnancy and require medical necessity (maternal Rh(D) negative + relevant clinical indication). Some policies restrict testing to certain gestational ages (commonly after 10–12 weeks gestation for reliable cell‑free fetal DNA signal); repeat testing may be denied unless clinically justified (e.g., new sensitizing event or prior inconclusive test). Always check payer LCDs/MAC policies for specific limits.",
+  "typical_settings": [
+    "Obstetrics/gynecology clinics (sample collection) with testing performed by reference or commercial molecular laboratories",
+    "Hospital outpatient laboratory or hospital obstetric services",
+    "Specialty prenatal testing/reference laboratories (molecular diagnostics labs)",
+    "Academic medical centers with prenatal diagnostic programs"
+  ]
+}

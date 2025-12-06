@@ -1,0 +1,40 @@
+{
+  "code": "0900T",
+  "short_description": "N-invas est aqmbf asstv cmr",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "0900T is a Category III CPT code describing a noninvasive, quantitative evaluation of myocardial blood flow (MBF) using cardiac magnetic resonance (CMR) perfusion techniques. The service provides absolute or regional MBF measurements (rest and typically stress) derived from CMR image acquisition and post-processing to assist in assessment of myocardial perfusion.",
+  "clinical_context": "This test is performed to evaluate myocardial ischemia, microvascular dysfunction, and to help localize regions of impaired perfusion in patients with suspected or known coronary artery disease (CAD). It is used when quantitative perfusion data (absolute blood flow values) from CMR can influence diagnosis, decisions about invasive coronary angiography or revascularization, or ongoing management of chest pain syndromes.",
+  "common_use_cases": [
+    "Evaluation of patients with chest pain and equivocal or intermediate noninvasive stress test results where quantitative perfusion assessment can affect management",
+    "Assessment of ischemia burden and localization prior to consideration of coronary angiography or revascularization",
+    "Investigation of suspected coronary microvascular dysfunction / ischemia with otherwise normal coronary angiography",
+    "Follow-up perfusion assessment after revascularization (PCI/CABG) when persistent symptoms or concern for residual ischemia exist"
+  ],
+  "example_scenarios": [
+    "A 58-year-old patient with exertional chest pain and an indeterminate nuclear stress test undergoes quantitative CMR perfusion (0900T) to measure regional myocardial blood flow and guide need for invasive angiography.",
+    "A 62-year-old with prior PCI who has recurrent angina and noninvasive imaging discrepancy: quantitative CMR MBF is performed to determine whether there is residual ischemia in the stented territory versus microvascular disease.",
+    "A 45-year-old woman with chest pain, non-obstructive coronaries on angiography, and suspected microvascular angina receives quantitative CMR perfusion to document reduced absolute myocardial blood flow consistent with microvascular dysfunction."
+  ],
+  "related_diagnoses": [
+    "I20.9 - Angina pectoris, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I21.3 - ST elevation (STEMI) myocardial infarction of unspecified site (post‑MI ischemia evaluation)",
+    "I50.9 - Heart failure, unspecified (when ischemia evaluation is indicated)",
+    "I99.89 - Other specified disorders of circulatory system (used when documenting microvascular dysfunction)"
+  ],
+  "billing_considerations": "0900T is a Category III (temporary) CPT code; many payers treat Category III codes as experimental/ investigational and may deny or require prior authorization. It may not map to an established CPT I payable service and therefore can be non-covered by Medicare/Medicaid depending on local contractor policy. Verify whether the technical (TC) and professional (26) components should be split or reported by the imaging facility and interpreting physician. Ensure this quantitative CMR service is not being double-billed with other CMR perfusion codes; some payers consider the quantitative processing/batch post-processing part of the global CMR study and may bundle it. Common denials occur for missing medical necessity documentation, failure to obtain prior authorization, or when the payer does not recognize the Category III code as payable.",
+  "documentation_requirements": "Documented clinical indication and symptoms (e.g., chest pain, dyspnea, equivocal prior testing), prior noninvasive test results if applicable, description of CMR acquisition protocol (stress agent used, rest and stress sequences), quantitative MBF values with regional localization, interpretation correlating perfusion findings with clinical context, image availability, and a signed final report by the interpreting physician. If billing TC and 26 separately, document which entity performed image acquisition vs interpretation. Include proof of informed consent when pharmacologic stress is used.",
+  "common_modifiers": [
+    "26 - Professional component (use when billing interpretation only)",
+    "TC - Technical component (use when billing imaging acquisition only)",
+    "59 - Distinct procedural service (use if a separate, distinct service is performed the same day and documentation supports distinctness)",
+    "Q0/GY (payer‑specific) - when service is participating clinical trial or non-covered (use per payer rules)"
+  ],
+  "frequency_limitations": "There is no universally accepted Medicare frequency limit for this Category III service; payers may impose local frequency limits or require demonstration of medical necessity for repeat testing (for example, a reasonable interval after prior revascularization or prior perfusion study). Many commercial payers require prior authorization and consider the service investigational without supporting clinical documentation.",
+  "typical_settings": [
+    "Hospital outpatient radiology / cardiac imaging center with CMR capability",
+    "Academic medical centers with advanced cardiac imaging programs",
+    "Large multispecialty cardiology clinics or imaging centers that perform stress CMR",
+    "Tertiary care centers performing advanced perfusion quantification and post-processing"
+  ]
+}

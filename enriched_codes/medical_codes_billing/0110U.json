@@ -1,0 +1,39 @@
+{
+  "code": "0110U",
+  "short_description": "Rx mntr 1+oral onc rx&sbsts",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0110U is a Proprietary Laboratory Analysis (PLA) code for a laboratory assay used to perform therapeutic drug monitoring of one or more oral oncologic agents and/or their relevant substrates/metabolites. The test typically quantifies plasma/serum concentrations (often by mass spectrometry) to guide dosing, assess adherence, or evaluate drug-drug interactions in patients receiving oral cancer therapies.",
+  "clinical_context": "Oral targeted therapies and cytotoxics (eg, tyrosine kinase inhibitors, antimetabolites, CDK4/6 inhibitors) have variable pharmacokinetics, narrow therapeutic windows, and clinically important interactions; this service is performed to optimize dosing, detect subtherapeutic or toxic levels, and support management of adverse effects or treatment failure. Results directly inform oncologists' decisions about dose adjustments, timing, switching therapy, or investigating causes of toxicity/nonresponse.",
+  "common_use_cases": [
+    "Dose adjustment when toxicity (eg, severe adverse effects, cytopenias, organ dysfunction) is suspected to be drug-level related",
+    "Assessment of adherence or unexpected treatment failure (subtherapeutic levels) in patients on oral oncolytics",
+    "Evaluation of potential drug-drug interactions that may increase or decrease oral oncolytic exposure",
+    "Therapeutic monitoring in patients with altered drug clearance (eg, hepatic or renal impairment) requiring individualized dosing"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient on imatinib for chronic myeloid leukemia develops persistent grade 3 hepatotoxicity; the oncologist orders the assay to quantify imatinib and metabolite levels to determine whether elevated concentrations are driving toxicity before reducing dose.",
+    "A 55-year-old patient with EGFR-mutant non–small cell lung cancer on erlotinib experiences disease progression; the clinician orders the test to check erlotinib plasma level to assess for nonadherence or subtherapeutic exposure possibly due to a drug interaction.",
+    "A 68-year-old patient starting palbociclib who has significant hepatic impairment is monitored with the assay after initial dosing to guide a safe maintenance dose based on measured drug concentrations."
+  ],
+  "related_diagnoses": [
+    "C92.1 - Chronic myelogenous leukemia",
+    "C34.90 - Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "C50.9 - Malignant neoplasm of breast of unspecified site",
+    "C25.9 - Malignant neoplasm of pancreas, unspecified"
+  ],
+  "billing_considerations": "0110U is a PLA (U-code) laboratory CPT code and must be billed by the performing laboratory; coverage and payment vary by payer and are frequently subject to medical necessity review or prior authorization. Common denials occur when the test is considered experimental/ investigational, when documentation fails to link the test to management decisions, or when payer-specific coverage criteria (eg, frequency limits, required diagnosis codes) are not met. If the test is sent out, submit the performing lab NPI and place-of-service correctly; modifier 90 (reference lab) may apply when appropriate. Verify local Medicare Administrative Contractor (MAC) and commercial payer policies because pricing and carrier edits for PLA codes differ widely.",
+  "documentation_requirements": "Medical record must include: indication/clinical rationale for testing, the specific oral agent(s) being monitored, relevant symptoms or lab abnormalities prompting the test, specimen source and collection time relative to dosing (eg, trough vs peak), test results with units/reference ranges, and documentation of how results affected treatment decisions (dose change, discontinuation, additional testing). Include any prior authorization or pre-approval documentation when required.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (use when specimen sent to an outside lab for testing)",
+    "91 - Repeat clinical diagnostic laboratory test (use when a repeat test is performed within a short timeframe and repeat reporting is clinically indicated)",
+    "26 - Professional component (rare; use only if a separate professional interpretation is billed by a physician)",
+    "TC - Technical component (rare; use only if technical component is billed separately)"
+  ],
+  "frequency_limitations": "There is no universally fixed Medicare frequency for this PLA code—frequency is determined by clinical necessity and payer policy. Many payers require documentation supporting baseline testing and interval monitoring only when results will change management (eg, dose adjustment, suspected toxicity); excessive repeat testing without clear justification risks denial. Check payer-specific medical policies for prior authorization requirements and for any specified retest intervals.",
+  "typical_settings": [
+    "Independent/reference clinical laboratories (most common performing location)",
+    "Hospital outpatient laboratory / hospital system reference lab",
+    "Specialty oncology clinics or academic medical center laboratories (send-out or in-house)",
+    "Physician office/clinic as a send-out test to a designated reference laboratory"
+  ]
+}

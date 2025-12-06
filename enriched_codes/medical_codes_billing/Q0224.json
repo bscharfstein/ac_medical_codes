@@ -1,0 +1,41 @@
+{
+  "code": "Q0224",
+  "short_description": "\"Inj, pemivibart, 4500 mg\"",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "Q0224 is an HCPCS Level II temporary code that describes the administration (billing unit) of the drug pemivibart, with each unit equal to 4,500 mg of the product. It is used to bill the acquisition cost of the biologic agent (a monoclonal antibody) when given for preventive immunotherapy / pre-exposure prophylaxis as indicated on the manufacturer label and payer policy.",
+  "clinical_context": "Pemivibart is a monoclonal antibody product used for passive immunization (preventive prophylaxis) against a specific infectious agent per its FDA indication. It is given to reduce risk of infection in patients at increased risk for severe disease (for example those who are immunocompromised or otherwise unable to mount an adequate vaccine response) and is part of a prevention strategy rather than treatment of active infection.",
+  "common_use_cases": [
+    "Administration for pre-exposure prophylaxis in an immunocompromised patient who cannot receive or is unlikely to respond to active vaccination",
+    "Outpatient infusion or injection for high-risk patients during a defined seasonal or outbreak period per public health guidance",
+    "Peri-transplant prophylaxis to protect an organ transplant recipient during the highest risk window immediately before or after transplant",
+    "Long-term care facility administration to protect residents during a documented outbreak when indicated by labeling/payer policy"
+  ],
+  "example_scenarios": [
+    "A 62-year-old solid-organ transplant recipient on chronic immunosuppression receives a single dose of pemivibart (4,500 mg vial) in the outpatient infusion center for pre-exposure prophylaxis against the targeted pathogen, billed using Q0224 (1 unit).",
+    "An oncology patient with chemotherapy-induced neutropenia who cannot mount an adequate vaccine response is given pemivibart during the relevant seasonal period; the clinic documents the order, administration, lot number, and medical necessity and bills Q0224 plus the appropriate infusion/administration CPT code.",
+    "A nursing home resident with multiple comorbidities and contraindication to active vaccination receives pemivibart during a facility outbreak as directed by public health and payer guidance; the facility bills Q0224 for the drug and an administration code for infusion."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization (use when the visit is for prophylaxis)",
+    "Z20.828 - Contact with and (suspected) exposure to other viral communicable diseases (when exposure risk is the reason for prophylaxis)",
+    "D84.9 - Primary immunodeficiency, unspecified (or other immunodeficiency codes when immunocompromise is the indication)",
+    "D70.9 - Neutropenia, unspecified (patients with treatment-induced neutropenia who may require prophylaxis)",
+    "Z94.0 (or other Z94.*) - Status post renal transplant (or other transplant status codes to indicate transplant recipient)"
+  ],
+  "billing_considerations": "Q0224 is a drug supply code; bill the drug line with the correct unit quantity (1 unit = 4,500 mg as defined by the descriptor). The drug acquisition code is typically billed separately from administration/infusion CPT codes (e.g., 96365/96366, 96372 or infusion codes 96413/96415 etc., or vaccine administration CPTs if applicable). Many payers require prior authorization and/or specific diagnosis linkage (medical necessity) for monoclonal prophylaxis; Medicare and some commercial payers may restrict coverage to defined high-risk groups. Common denial reasons include missing prior authorization, insufficient documentation of medical necessity, incorrect units billed (partial vial vs whole vial rules), missing NDC/lot number in claim or supporting documentation, and billing the drug without a separate administration code when required. Some payers require use of a J‑code rather than a Q‑code once a permanent code is assigned — verify current HCPCS guidance and payer edits.",
+  "documentation_requirements": "Order (signed by prescriber) with indication and dose, patient consent (if required), medical necessity rationale referencing risk factors or contraindication to vaccine, date/time of administration, route and site, lot number and exp date, NDC of product administered, total mg administered and units billed, documentation of any wasted portion (and JW/JZ handling), prior authorization number when required, and contemporaneous infusion/administration nursing notes and any adverse event monitoring.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/not administered to patient (when part of the vial is wasted and payer requires reporting of discarded drug)",
+    "JZ - No drug was wasted (when entire vial used and payer requires distinction)",
+    "59 or X{EPS,SC,SA} - Distinct procedural service modifiers when an unrelated procedure/E&M occurs on same day (use sparingly and per CCI guidance)",
+    "25 - Significant, separately identifiable E/M service on the same date as a procedure (when applicable)"
+  ],
+  "frequency_limitations": "Frequency limits are payer- and indication-dependent. Follow the FDA-approved dosing schedule and payer policies; many payers limit prophylactic monoclonal antibody dosing to specific intervals (e.g., once per season, single dose per X months) and to specified high-risk populations. Prior authorization/medical review often enforces these limits; repeated dosing without documented medical necessity or outside labeled interval is a common cause of denial.",
+  "typical_settings": [
+    "Hospital outpatient infusion center",
+    "Physician office / clinic capable of intravenous or intramuscular biologic administration",
+    "Ambulatory infusion center",
+    "Long-term care facility (when performed on-site under standing order or physician directive)",
+    "Outpatient pharmacy/infusion service (when permitted by state law and payer policy)"
+  ]
+}

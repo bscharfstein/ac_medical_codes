@@ -1,0 +1,39 @@
+{
+  "code": "0562U",
+  "short_description": "Onc sol tum tgsa 33gens snvs",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0562U is a Proprietary Laboratory Analysis (PLA) code for a targeted next‑generation sequencing (NGS) assay that detects single nucleotide variants (SNVs) across a defined 33‑gene panel in oncologic (solid tumor) specimens. The code represents the laboratory analytic and interpretive service that generates a report of detected somatic SNVs to inform targeted therapy, prognosis, or clinical trial eligibility.",
+  "clinical_context": "This test is ordered when clinicians need molecular profiling of a solid tumor to identify actionable somatic mutations (e.g., EGFR, KRAS, BRAF and others commonly included in small targeted panels) that can guide targeted therapy selection, predict resistance, or determine trial eligibility. It is typically performed on tumor tissue (FFPE) or on plasma cell‑free DNA if the assay is validated for liquid biopsy; results influence systemic treatment decisions in advanced, recurrent, or metastatic disease. Coverage and clinical utility are tied to demonstrating that results will alter management (initiation/change of targeted therapy, enrollment in genotype‑selected trials, or evaluation of resistance mechanisms).",
+  "common_use_cases": [
+    "Molecular profiling of an advanced or metastatic solid tumor to identify actionable somatic mutations for targeted therapy selection.",
+    "Investigation of treatment resistance or progression to identify secondary mutations after targeted therapy failure.",
+    "Enrollment screening for genotype‑directed clinical trials requiring confirmation of specific somatic SNVs.",
+    "Reflex testing when initial single‑gene testing is negative or insufficient and broader small‑panel testing is clinically indicated."
+  ],
+  "example_scenarios": [
+    "A 67‑year‑old patient with newly diagnosed metastatic colorectal adenocarcinoma requires testing for KRAS, NRAS, and BRAF mutations to determine anti‑EGFR therapy eligibility — the oncologist orders the 33‑gene targeted NGS panel to evaluate these and other actionable mutations.",
+    "A 58‑year‑old patient with metastatic non‑small cell lung cancer progressed on first‑line EGFR inhibitor. The oncologist orders the 33‑gene panel (validated for plasma or tissue) to look for acquired resistance mutations (e.g., T790M or other SNVs) to guide second‑line targeted therapy.",
+    "A 45‑year‑old patient with unresectable melanoma who is negative on limited single‑gene assays is referred for a small multi‑gene NGS panel to identify less common actionable SNVs and potential trial eligibility."
+  ],
+  "related_diagnoses": [
+    "C34.90 – Malignant neoplasm of unspecified part of right/left bronchus or lung (NSCLC/metastatic lung cancer)",
+    "C18.9 – Malignant neoplasm of colon, unspecified (colorectal cancer)",
+    "C50.912 – Malignant neoplasm of unspecified site of right breast (breast cancer with suspected actionable mutations)",
+    "C43.9 – Malignant melanoma of skin, unspecified",
+    "C61 – Malignant neoplasm of prostate (when molecular profiling of tumor is clinically indicated)"
+  ],
+  "billing_considerations": "0562U is a PLA (U‑code); payer coverage, payment and bundling vary widely. Verify commercial payer and Medicare MAC/MolDx policies — many payers require prior authorization and limit NGS testing to situations where results will change management. Avoid duplicate billing with other molecular tests that cover overlapping analytes; many labs bill the panel as a single code and do not allow separate billing of constituent single‑gene codes. Common denials arise from lack of documented medical necessity, insufficient specimen, invalid specimen type for the specific assay validation, or performing multiple overlapping panels without clear justification. Check whether local MACs recognize and pay the PLA code or require use of other molecular CPT codes; some payers may request additional documentation or require testing at accredited reference labs.",
+  "documentation_requirements": "Order with indication specifying cancer type, disease stage, and clinical question (e.g., treatment selection, resistance, trial eligibility); pathology report confirming tumor type and specimen source (FFPE block, slide, or blood for cfDNA); specimen collection date and adequacy (tumor cellularity or percent tumor fraction); prior molecular testing results if applicable; clinical notes documenting how results would influence management; report of test methodology, genes analyzed, results, variant interpretation (pathogenic/likely pathogenic/VOUS), and recommended clinical action. Retain consent documentation if the test may detect germline alterations or has implications for hereditary risk.",
+  "common_modifiers": [
+    "91 – Repeat clinical diagnostic laboratory test (used when the exact same test is repeated on the same date of service for quality control or verification, per payer policy)",
+    "90 – Reference (outside) laboratory (rarely used; some payers require to indicate testing performed by an outside lab when the billing provider is not the performing lab)",
+    "59 – Distinct procedural service (use cautiously and per payer guidance when billing this panel in addition to another distinct molecular test on the same day; must meet strict distinct procedural service criteria)"
+  ],
+  "frequency_limitations": "Many payers and Medicare MACs limit comprehensive molecular profiling panels to once per primary diagnosis, or when there is documented disease progression, new primary tumor, or when results would alter therapy. Prior authorization is commonly required; repeat testing is typically allowed only when there is clinical justification (e.g., progression after targeted therapy, new metastatic site) and must be supported in the medical record.",
+  "typical_settings": [
+    "Reference commercial molecular diagnostic laboratory (send‑out)",
+    "Hospital or academic molecular pathology laboratory (hospital outpatient or inpatient send‑out)",
+    "Cancer center / oncology clinic that sends specimens to a certified molecular lab",
+    "Independent commercial genetic testing laboratory (reported to ordering provider)"
+  ]
+}

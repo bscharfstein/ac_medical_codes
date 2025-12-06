@@ -1,0 +1,39 @@
+{
+  "code": "0435U",
+  "short_description": "Onc chemo rx cytox csc 14 rx",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT Category III code 0435U reports an in vitro chemosensitivity / cytotoxicity assay performed on a patient’s tumor specimen that evaluates tumor cell response to a panel of cytotoxic chemotherapy agents (panel of up to 14 drugs as indicated by the short description). The code represents the laboratory analytic service that generates a report intended to inform selection of cytotoxic chemotherapy agents for oncologic treatment planning.",
+  "clinical_context": "This service is performed when clinicians seek individualized information about how a patient's tumor cells respond to specific cytotoxic chemotherapy agents to help guide systemic therapy selection (for example, when multiple standard agents/regimens are possible, in recurrent or refractory disease, or when prior therapies have failed). These assays are adjunctive tools and are typically used in personalized oncology decision-making rather than as a replacement for established guideline-based testing; payers and guideline groups may consider some chemosensitivity assays investigational.",
+  "common_use_cases": [
+    "Patient with recurrent epithelial ovarian cancer after platinum therapy where clinician needs in vitro sensitivity data to choose a second‑line cytotoxic agent",
+    "Metastatic breast cancer (e.g., triple negative) where multiple cytotoxic chemotherapy options exist and a chemosensitivity panel is ordered to help prioritize agents",
+    "Metastatic colorectal cancer after progression on first‑line therapy to compare expected cytotoxic activity of alternative agents (e.g., irinotecan vs oxaliplatin)",
+    "Patient with rare solid tumor lacking clear standard second‑line chemotherapy where individualized chemosensitivity information may influence regimen selection"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old woman with recurrent high‑grade serous ovarian carcinoma after platinum‑based therapy. Her oncologist orders a chemosensitivity/cytotoxicity panel (0435U) on a recent tumor biopsy to evaluate relative in vitro sensitivity to a panel of 14 cytotoxic drugs to inform selection of second‑line chemotherapy.",
+    "A 48‑year‑old man with metastatic, refractory colorectal adenocarcinoma who progressed on FOLFOX. The oncology team orders the cytotoxic chemosensitivity assay to compare sensitivity to irinotecan, oxaliplatin, and other agents prior to choosing a subsequent chemotherapy regimen.",
+    "A 55‑year‑old woman with metastatic triple‑negative breast cancer who has exhausted hormonal and targeted options. The treating physician orders a chemosensitivity test to help prioritize which cytotoxic single agents or combinations to try next."
+  ],
+  "related_diagnoses": [
+    "C56.9 - Malignant neoplasm of ovary",
+    "C50.x - Malignant neoplasm of breast (e.g., C50.911)",
+    "C18.x - Malignant neoplasm of colon",
+    "C34.x - Malignant neoplasm of bronchus and lung",
+    "C79.x - Secondary malignant neoplasm (metastatic disease)"
+  ],
+  "billing_considerations": "0435U is a Category III (temporary) CPT code; many commercial payers and Medicare contractors treat new or Category III molecular/functional assays as investigational and may deny without prior authorization and strong medical necessity documentation. Verify payer policy and medical necessity criteria before ordering; many payers require supporting pathology, prior treatment history, and that results will change management. Ensure the performing laboratory is CLIA‑certified and credentialed with the payer. Common denial reasons: test considered experimental/investigational, lack of prior authorization, missing documentation linking the test to a change in management, or billing the test under the wrong provider/type of service. Do not duplicate-bill other lab procedures that are included in the assay (specimen processing, technical steps) and confirm whether professional interpretation is billed separately.",
+  "documentation_requirements": "Medical record must include: pathology report confirming malignancy and specimen source; documented clinical indication for the assay (e.g., recurrent or refractory disease, multiple therapeutic options); prior treatment history and rationale for pursuing chemosensitivity testing; signed test requisition and informed consent when required; specimen collection date and chain of custody; the laboratory report containing methods, drugs tested, results and interpretation; and clinical documentation demonstrating how results were used to select or exclude therapies (to support medical necessity). Retain CLIA certificate/performing lab details in billing records.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — used when the test is performed by an outside/independent laboratory (verify payer rules; some payers prefer performing lab NPI instead).",
+    "91 (Repeat clinical diagnostic laboratory test) — when an immediate repeat of the exact same test is medically necessary (document reason), subject to payer frequency rules.",
+    "59 (Distinct procedural service) — rarely used; only when the assay is distinctly separate from another billed procedure on the same day and documentation supports distinctness.",
+    "26 / TC — if a payer allows separate billing of professional interpretation (26) and technical component (TC) for the assay (many lab assays are billed globally, so confirm with payer)"
+  ],
+  "frequency_limitations": "Payers frequently limit coverage of chemosensitivity assays: many allow only a single test per new tumor or per course of management unless there is clear new clinical information (new biopsy, disease progression) to justify repeat testing. Medicare and many commercial payers often consider the assay experimental and may deny coverage entirely; prior authorization is commonly required. Check local Medicare Administrative Contractor (MAC) and individual commercial policies for frequency and medical necessity criteria.",
+  "typical_settings": [
+    "Independent diagnostic / reference laboratory (performed offsite after specimen is sent from treating facility)",
+    "Hospital outpatient laboratory (if hospital laboratory offers the assay or sends to reference lab)",
+    "Oncology clinic/physician office (orders the test and sends specimen to performing lab; results used in clinic to plan therapy)"
+  ]
+}

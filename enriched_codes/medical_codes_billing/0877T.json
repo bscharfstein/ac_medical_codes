@@ -1,0 +1,41 @@
+{
+  "code": "0877T",
+  "short_description": "Augmnt alys ch ct ild w/o ct",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "0877T is a Category III (temporary) CPT code for an augmented (computer-assisted/quantitative) analysis of chest CT images specifically focused on interstitial lung disease (ILD). It describes a software-driven post-processing service that analyzes previously acquired chest CT datasets to quantify and characterize ILD features (extent of fibrosis, reticulation, ground-glass, emphysema, lung volumes) and generate a structured quantitative report, billed when the augmented analysis is performed separate from (or in addition to) the CT image acquisition and routine interpretation.",
+  "clinical_context": "Augmented chest CT analysis for ILD is performed to provide objective, reproducible quantification of parenchymal abnormalities and to support diagnosis, prognosis, treatment decisions, and monitoring of disease progression or therapeutic response in patients with suspected or known interstitial lung disease. It supplements the radiologist’s qualitative interpretation and is often used in multidisciplinary ILD clinics, clinical trials, or when precise longitudinal measurements are required.",
+  "common_use_cases": [
+    "Baseline quantitative assessment of disease extent at the time of ILD diagnosis (e.g., idiopathic pulmonary fibrosis) to establish a numeric baseline.",
+    "Serial follow-up quantification to detect interval progression or response to antifibrotic or immunosuppressive therapy.",
+    "Objective quantification of regional lung involvement prior to treatment decisions, lung transplant evaluation, or enrollment/stratification in clinical trials.",
+    "Analysis of external or historical CT studies (performed at another facility) when only the images are available and a quantitative report is requested."
+  ],
+  "example_scenarios": [
+    "A 68-year-old with progressive dyspnea and HRCT showing reticular opacities; the pulmonologist orders an augmented analysis of the chest CT to quantify fibrosis percentage and compare with prior imaging to evaluate progression and guide initiation of antifibrotic therapy.",
+    "A 55-year-old with systemic sclerosis and suspected ILD has routine surveillance CT scans; the radiology group performs quantitative augmented analysis on the new CT to objectively measure change since the prior study and document stability versus progression.",
+    "A patient enrolled in an ILD clinical trial has CT images obtained at a community hospital; the core imaging lab performs software-based augmented analysis on the submitted CT dataset to generate standardized endpoints for the study."
+  ],
+  "related_diagnoses": [
+    "Idiopathic pulmonary fibrosis (IPF) — e.g., J84.112 (idiopathic pulmonary fibrosis)",
+    "Pulmonary fibrosis / interstitial pulmonary disease — e.g., J84.10 (pulmonary fibrosis, unspecified)",
+    "Nonspecific interstitial pneumonia (NSIP) / connective-tissue disease–associated ILD",
+    "Hypersensitivity pneumonitis / chronic HP",
+    "Sarcoidosis with pulmonary involvement"
+  ],
+  "billing_considerations": "0877T is a Category III code and payer recognition/reimbursement varies; many commercial and Medicare contractors may not separately pay for it or may consider the analysis bundled into the interpreted CT (e.g., CPT 71250/71260/71270 and their interpretations). Verify payer policy and obtain prior authorization when required. Common denial reasons: payer does not recognize Category III codes, failure to demonstrate medical necessity, billing the analysis concurrently with a primary CT interpretation without appropriate modifier/justification, or missing documentation that links the analysis to patient care decisions. When the augmented analysis is provided by a third-party vendor, ensure appropriate billing relationships and that the component billed reflects who provided the professional vs technical parts.",
+  "documentation_requirements": "Medical record must include: clinical indication and supporting symptoms/findings; copy of the CT study or accession number used for analysis; date of CT acquisition; name/version of software used for augmented analysis and whether it is FDA-cleared (if applicable); the quantitative analysis report with metrics and images/screenshots as appropriate; signature and credentials of the interpreting physician or qualified professional; comparison to prior studies when used for serial assessment; and documentation of how the results affected clinical management (if billing for medical necessity).",
+  "common_modifiers": [
+    "26 — professional component (use when billing for physician interpretation/overread of the augmented analysis report separate from technical work)",
+    "TC — technical component (use when billing for the technical performance of the analysis/software processing when billed separately from interpretation)",
+    "59 / XU / XS — distinct procedural service (use cautiously to indicate the augmented analysis is a separate service from the CT acquisition or interpretation if payer requires evidence of distinctness)",
+    "GA / GY / GZ — payer-specific notations (use per payer rules when service is investigational/non-covered or requires advanced notice)"
+  ],
+  "frequency_limitations": "No universal Medicare frequency limit exists for Category III codes; coverage and allowable frequency are payer-specific. Repeated analyses in short intervals (e.g., days to weeks) are often denied unless clearly justified by clinical change. Payers commonly require documented medical necessity for baseline and repeat quantitative analyses; for surveillance many payers expect interval justification (e.g., symptomatic change or change in therapy) prior to approving repeat analysis.",
+  "typical_settings": [
+    "Hospital outpatient imaging department / radiology",
+    "Independent diagnostic imaging centers (IDCs)",
+    "Teleradiology/remote image analysis vendors and specialty imaging cores",
+    "Academic medical centers and multidisciplinary ILD clinics",
+    "Pulmonology practices that use advanced imaging analytics (if validated workflow exists)"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "0286U",
+  "short_description": "Cep72 nudt15&tpmt gene alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0286U is a Proprietary Laboratory Analyses (PLA) molecular diagnostics code that describes a combined pharmacogenetic panel testing for variants in CEP72, NUDT15, and TPMT genes. The test detects germline genetic variants that affect chemotherapy toxicity risk and drug metabolism to help guide chemotherapy choice and dosing decisions.",
+  "clinical_context": "This panel is used in oncology and other specialties to predict risk of drug-related toxicities: CEP72 variants have been associated with increased risk of vincristine-induced peripheral neuropathy, while NUDT15 and TPMT variants predict risk of severe thiopurine (e.g., mercaptopurine, azathioprine)–related myelosuppression. Results are used to personalize chemotherapy dosing, select alternative agents, and reduce adverse events.",
+  "common_use_cases": [
+    "Pre-treatment pharmacogenetic evaluation for a patient with acute lymphoblastic leukemia (ALL) who will receive vincristine and/or thiopurines.",
+    "Assessment of thiopurine metabolism prior to initiating mercaptopurine or azathioprine for oncology or autoimmune indications.",
+    "Evaluation of increased risk for vincristine-induced neuropathy to inform dose modification or closer monitoring during therapy.",
+    "When prior unexplained severe myelosuppression occurs on thiopurine therapy and confirmation of actionable germline variants is needed."
+  ],
+  "example_scenarios": [
+    "A 6-year-old child newly diagnosed with B-precursor ALL is scheduled to start combination chemotherapy including vincristine and mercaptopurine. The oncologist orders CEP72/NUDT15/TPMT testing to identify variants that would warrant vincristine dose adjustment or thiopurine dose reduction.",
+    "A 45-year-old patient with inflammatory bowel disease is planned to start azathioprine. The gastroenterologist orders NUDT15 and TPMT testing (panel) to evaluate thiopurine tolerance and choose a safe starting dose.",
+    "An adolescent receiving maintenance chemotherapy develops early, severe peripheral neuropathy after vincristine; testing for CEP72 is ordered (with NUDT15/TPMT included by panel) to assess genetic predisposition and guide future dosing."
+  ],
+  "related_diagnoses": [
+    "C91.0 - Acute lymphoblastic leukemia (ALL)",
+    "Z51.11 - Encounter for antineoplastic chemotherapy",
+    "Z92.21 - Personal history of antineoplastic chemotherapy",
+    "K50.- / K51.- (Crohn's disease / Ulcerative colitis) when thiopurines are being considered",
+    "M05.- / M06.- (Rheumatoid arthritis) when thiopurines are considered or used"
+  ],
+  "billing_considerations": "0286U is a PLA (proprietary) molecular pathology/lab code and should be billed as a lab test; check payer-specific policies for coverage and payment. Many payers require documented medical necessity (diagnosis linking to planned chemotherapy or thiopurine therapy) and prior authorization in some cases. Common denial reasons include lack of appropriate ICD-10 diagnosis, absence of documentation showing planned therapy that would be altered by results, or billing a single-gene test code when a panel should be billed (or vice versa). Ensure CLIA-certified laboratory provider and correct ordering provider NPI on claim. Be cautious about bundling: some payers bundle single-gene tests into broader panels or consider overlapping molecular tests as inclusive — verify payer-specific bundling rules and local coverage determinations (LCDs).",
+  "documentation_requirements": "Medical record must include: indication and clinical rationale (e.g., diagnosis and planned chemotherapy or thiopurine therapy), relevant clinical history (prior drug reactions or abnormal counts), signed informed consent for genetic testing if required by state/payer, specimen type and collection date, test report with method, variants detected (including zygosity), interpretation, and specific, actionable recommendations (dose adjustments or alternative therapy). Retain communication of results to treating clinician in the chart.",
+  "common_modifiers": [
+    "26 - Professional component (only if the interpreting physician bills separately from the testing lab; uncommon because most labs bill globally)",
+    "TC - Technical component (if the lab bills technical component separately from professional interpretation)",
+    "90 - Reference laboratory (if specimen sent to another lab for testing)",
+    "91 - Repeat clinical diagnostic laboratory test (use when test is repeated on the same day for validation or confirmation)"
+  ],
+  "frequency_limitations": "Frequency and coverage are payer-specific. Typical clinical practice supports testing once prior to initiating vincristine or thiopurine therapy; repeats are generally covered only if there is a documented change in clinical status or a need to confirm results. Medicare/Medicaid local coverage determinations (LCDs) and commercial policies may require documented medical necessity and may deny routine or screening use. Always verify payer policy for medical necessity criteria and prior authorization requirements.",
+  "typical_settings": [
+    "Clinical reference / commercial molecular diagnostic laboratories (testing performed there; specimen collected in physician office)",
+    "Hospital outpatient laboratory or pathology services",
+    "Academic medical centers and specialty oncology clinics",
+    "Ambulatory physician offices or infusion centers (specimen collection and send-out to a CLIA-certified lab)"
+  ]
+}

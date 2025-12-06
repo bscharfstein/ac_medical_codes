@@ -1,0 +1,38 @@
+{
+  "code": "C9176",
+  "short_description": "Dom nonheu tc99m add-on/dose",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "C9176 is an HCPCS/CAP (Medicare outpatient) add-on code that represents an additional per‑dose charge for a domestic, non‑HEU (non‑highly‑enriched uranium) produced technetium‑99m (Tc‑99m) radiopharmaceutical dose. It is reported in conjunction with the primary Tc‑99m radiopharmaceutical administration or nuclear medicine procedure to capture an incremental supply/manufacturing cost for a single additional Tc‑99m dose.",
+  "clinical_context": "Tc‑99m radiopharmaceuticals are used across nuclear medicine (bone scans, myocardial perfusion imaging, renal scans, infection/white‑cell studies and others) to provide functional imaging and diagnostic information. This add‑on code is used when an extra administered dose of Tc‑99m (sourced from a domestic non‑HEU Mo‑99/Tc‑99m supply stream) is required and the facility seeks separate payment for that additional radiopharmaceutical dose under Medicare outpatient payment rules.",
+  "common_use_cases": [
+    "Billing an additional Tc‑99m dose for a nuclear medicine procedure when the first dose was inadequate (e.g., poor radiotracer uptake or extravasation) and a replacement dose is administered.",
+    "Reporting an extra per‑dose supply charge when multiple doses of a Tc‑99m radiopharmaceutical are given for serial imaging studies during the same encounter.",
+    "Capturing an incremental charge for Tc‑99m produced from domestic non‑HEU sources when payers recognize separate add‑on payment for non‑HEU material.",
+    "When manufacturer/supplier labeling or payer policy requires identifying non‑HEU sourced Tc‑99m doses separately from standard inventory on the outpatient claim."
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old scheduled for a Tc‑99m bone scan has extravasation of the first injection; the technologist administers a second Tc‑99m dose the same day — the facility bills the primary bone scan procedure plus C9176 for the extra Tc‑99m dose.",
+    "A patient undergoing myocardial perfusion imaging requires a stress and rest Tc‑99m sestamibi administration, and an additional rest dose is needed due to motion artifact; the imaging center bills the perfusion CPT codes and adds C9176 for the extra non‑HEU Tc‑99m dose."
+  ],
+  "related_diagnoses": [
+    "I25.10 — Atherosclerotic heart disease of native coronary artery (cardiac perfusion imaging)",
+    "C79.51 — Secondary malignant neoplasm of bone (bone scan for metastasis evaluation)",
+    "M86.9 — Osteomyelitis, unspecified (infection imaging / labeled WBC or bone scan)",
+    "N18.9 — Chronic kidney disease, unspecified (renal scintigraphy/functional renal study)",
+    "I26.99 — Other pulmonary embolism without acute cor pulmonale (ventilation/perfusion imaging)"
+  ],
+  "billing_considerations": "C9176 is an add‑on/C‑code intended to be reported with the primary radiopharmaceutical or nuclear medicine procedure; it often applies under Medicare OPPS rules. It should not be reported alone. Verify payer policy: some payers bundle radiopharmaceuticals into the primary procedure payment and will not pay add‑on codes or will only pay under hospital outpatient claims. Common denials occur when the add‑on code is submitted without the required primary procedure on the same claim, when documentation does not support an extra dose (e.g., no extravasation or repeat administration reason), when units billed exceed doses administered, or when the payer does not recognize non‑HEU add‑on codes. Ensure correct line item sequencing and linkage of the drug/biologic NDC or HCPCS mapping as required by the payer.",
+  "documentation_requirements": "Document the clinical indication for the nuclear medicine study, order and written/ electronic consent if required, specific radiopharmaceutical name, manufacturer, lot number, NDC (if applicable), date/time of each dose, administered activity (mCi), route of administration, person who prepared/administered the dose, reason for the additional dose (e.g., extravasation, inadequate imaging), and correlation to the imaging procedure report. Keep pharmacy/NUC MED inventory records and supplier invoices that identify the non‑HEU source if payer audit requires proof of domestic non‑HEU material.",
+  "common_modifiers": [
+    "JW — Drug amount discarded/not administered (use if partial vial discarded and payer requires reporting of wastage; follow payer policy)",
+    "59 / XE / XS — Distinct procedural service modifiers (rare; use only if the additional dose administration represents a separately identifiable service distinct from the primary procedure and supported by documentation)",
+    "26 / TC — Professional/technical component (generally NOT appended to add‑on drug codes; imaging procedure components use these modifiers on procedure lines when applicable)"
+  ],
+  "frequency_limitations": "Medicare and commercial payers may limit payment to doses that meet medical necessity (e.g., replacement doses due to extravasation or for serial imaging) and may restrict payment to a set number of doses per day/encounter. Some payers require prior authorization or documentation that the Tc‑99m is produced from non‑HEU sources to allow add‑on payment. Always check the payer's Local Coverage Determination (LCD) or policy for specific frequency/coverage rules.",
+  "typical_settings": [
+    "Hospital outpatient department (OPPS) – nuclear medicine / radiology",
+    "Freestanding outpatient imaging centers that bill under facility outpatient claims",
+    "Large multispecialty centers with nuclear medicine services",
+    "Occasionally in office settings or clinics that perform in‑office nuclear medicine and bill under appropriate payer rules"
+  ]
+}

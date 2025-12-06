@@ -1,0 +1,41 @@
+{
+  "code": "73220",
+  "short_description": "Mri uppr extremity w/o&w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 73220 describes a magnetic resonance imaging (MRI) study of the upper extremity (shoulder, humerus, elbow, forearm, wrist, and/or hand) performed both without and with intravenous contrast (gadolinium-based) during the same imaging session. The code represents the complete imaging procedure (technical acquisition and, unless separated by modifier, professional interpretation) that includes pre-contrast sequences followed by contrast-enhanced sequences to evaluate soft tissues, joints, bones, and neurovascular structures.",
+  "clinical_context": "This combined non-contrast and contrast MRI is used when additional tissue characterization is needed beyond unenhanced sequences — for example to better delineate soft-tissue masses, labral or rotator cuff tears, occult infection, bone marrow pathology, inflammatory or neoplastic processes, or vascularized/contrast-enhancing lesions. It plays a role in diagnosis, surgical planning, assessing extent of disease/injury, and in cases where prior imaging (X‑ray, CT, or ultrasound) is inconclusive.",
+  "common_use_cases": [
+    "Suspected rotator cuff tear or complex shoulder labral pathology when non-contrast MRI is indeterminate and contrast is needed to evaluate intra-articular structures or post-operative scarring.",
+    "Evaluation of a soft-tissue mass, infectious process (e.g., septic arthritis, osteomyelitis), or suspected tumor in the wrist/hand or forearm requiring contrast enhancement for characterization.",
+    "Assessment of suspected ligamentous or tendon injury with possible associated synovitis or joint capsule disruption where contrast helps to define extent.",
+    "Preoperative mapping for recurrent shoulder instability, complex wrist pathology (TFCC tears), or planning for orthopedic or hand surgery when both non-contrast and contrast sequences improve diagnostic accuracy."
+  ],
+  "example_scenarios": [
+    "A 45-year-old patient with persistent shoulder pain and weakness after an acute injury. Plain radiographs are normal and a non-contrast MRI is inconclusive for a partial versus full‑thickness rotator cuff tear; contrast-enhanced sequences are obtained to evaluate tendon integrity and intra-articular pathology (code 73220).",
+    "A 30-year-old patient with a painful, enlarging soft-tissue mass in the volar forearm. Clinical exam suggests a vascularized lesion; MRI without and with contrast is ordered to characterize lesion vascularity and involvement of adjacent structures (code 73220).",
+    "A 60-year-old diabetic patient with suspected septic arthritis of the wrist after prior negative x‑rays; combined non-contrast and contrast MRI is performed to evaluate joint effusion, synovial enhancement, and possible adjacent osteomyelitis (code 73220)."
+  ],
+  "related_diagnoses": [
+    "Rotator cuff tear / shoulder labral tear (e.g., M75.1x — shoulder lesion category)",
+    "Unexplained persistent shoulder/arm/wrist pain (e.g., M25.51 — pain in shoulder or analogous pain codes for elbow/wrist/hand)",
+    "Suspected osteomyelitis or septic arthritis (e.g., M86.x / M00.x categories)",
+    "Ligament or tendon injury of wrist/hand (S63.x / S66.x sprain/strain categories)",
+    "Suspicious soft-tissue mass or neoplasm in upper extremity (e.g., C49.x for connective/soft tissue neoplasms)"
+  ],
+  "billing_considerations": "73220 is the CPT code for combined MRI without and with contrast of the upper extremity; do not separately bill the 'without' and 'with' single-phase codes in addition to 73220 (i.e., avoid duplicate billing of component codes). Verify whether the payer considers contrast material as a separately billable supply — many payers bundle contrast into the imaging fee while some facilities may bill the contrast agent under specific HCPCS supply or J‑codes per payer policy. Use TC (technical component) and 26 (professional component) modifiers when reporting only one component. Common denials arise from lack of documented medical necessity/prior authorization, billing both contrast and non-contrast codes separately, missing laterality when required, or improper modifier use. Prior authorization is frequently required for MRI studies — check payer-specific policies and indications.",
+  "documentation_requirements": "Medical record should include: clinical indication and pertinent history (onset, mechanism of injury, symptoms), relevant physical exam findings, prior imaging and why MRI with contrast is needed, informed consent for contrast and allergy screen (renal function if required), MRI technique (magnet strength when relevant, sequences, planes), whether contrast was administered and agent used, comparison studies (if any), detailed findings with measurements, and a clear impression tying findings to the clinical question. If a professional and technical component are split, include separate interpretation and technical logs.",
+  "common_modifiers": [
+    "26 — professional component: use when reporting only the physician interpretation/reading service.",
+    "TC — technical component: use when reporting only the scanning/acquisition component by the facility.",
+    "RT / LT — right/left modifiers: use when laterality is required or when payer requires distinct laterality reporting for unilateral studies.",
+    "76 / 77 — repeat procedure by same or different physician: used for legitimately repeated MRI studies of the same region on the same day/source when clinically necessary (document clinical justification).",
+    "59 (or X{E,P,S,U}) — distinct procedural service: use cautiously and only if another paid procedure on the same day is truly separate and meets CMS/ payer rules; not typically appropriate to unbundle contrast from combined-code studies."
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require documentation of medical necessity for each MRI; routine repeat imaging without new/worsening symptoms or specific indications may be denied. Preauthorization is commonly required; repeat MRI of the same region may be limited to certain intervals unless justification (e.g., post-op complication, interval clinical change) is documented. For contrast-enhanced studies, check for renal function documentation when required by institutional policy or payer (some payers require eGFR documentation for gadolinium use in patients with renal impairment).",
+  "typical_settings": [
+    "Hospital outpatient radiology department (outpatient imaging center)",
+    "Independent freestanding MRI/diagnostic imaging centers",
+    "Ambulatory surgery centers (when MRI is performed there) or large multispecialty clinics with MRI capability",
+    "Inpatient hospital (for hospitalized patients requiring MRI)"
+  ]
+}

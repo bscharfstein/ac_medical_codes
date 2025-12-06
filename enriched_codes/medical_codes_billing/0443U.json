@@ -1,0 +1,40 @@
+{
+  "code": "0443U",
+  "short_description": "Neurflmnt lt chn ultrsens ia",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0443U is an HCPCS Level II proprietary laboratory (PLA/U) code that describes an ultrasensitive immunoassay for quantification of neurofilament light chain (NfL), a neuronal cytoskeletal protein released into cerebrospinal fluid (CSF) and blood with axonal injury. The code is used to report the laboratory measurement (typically from serum/plasma or CSF) of NfL concentration using an ultrasensitive platform (eg, single-molecule array or equivalent) for clinical assessment or monitoring of neuroaxonal damage.",
+  "clinical_context": "Neurofilament light chain testing is used as a biomarker of neuroaxonal injury and neurodegeneration. It can assist in assessment of disease activity, prognosis, and treatment response in conditions such as multiple sclerosis, amyotrophic lateral sclerosis, traumatic brain injury, and some dementias; it is not diagnostic by itself and must be interpreted in the clinical context alongside imaging, exam findings, and other tests. Use is evolving and payers may consider many indications investigational or require documentation of medical necessity.",
+  "common_use_cases": [
+    "Assessing disease activity or treatment response monitoring in multiple sclerosis (suspected relapse or change in therapy).",
+    "Prognostic evaluation and disease monitoring in suspected or confirmed amyotrophic lateral sclerosis (ALS) when correlating clinical progression.",
+    "Biomarker assessment after moderate-to-severe traumatic brain injury to support evaluation of ongoing neuronal injury.",
+    "Supporting differential diagnosis and progression assessment in neurodegenerative disorders (eg, Alzheimer disease vs other causes of cognitive decline) as an adjunctive test.",
+    "Monitoring for neurotoxicity or treatment-related neuronal injury in patients receiving neurotoxic chemotherapy or immunotherapies (select, documented cases)."
+  ],
+  "example_scenarios": [
+    "A 32-year-old patient with relapsing–remitting multiple sclerosis presents with new neurologic symptoms; the neurologist orders serum NfL to help determine whether there is active axonal injury to guide escalation of disease-modifying therapy.",
+    "A 60-year-old patient with progressive limb weakness is evaluated for motor neuron disease; CSF and serum NfL levels are ordered to support the clinical suspicion of ALS and help with prognosis and counseling.",
+    "A 45-year-old athlete with recent moderate traumatic brain injury has persistent cognitive and vestibular complaints; serum NfL is measured to evaluate the extent of ongoing neuronal injury and assist in return-to-play/rehabilitation planning."
+  ],
+  "related_diagnoses": [
+    "G35 (Multiple sclerosis)",
+    "G12.21 (Amyotrophic lateral sclerosis)",
+    "S06.0X0A / S06.9X (Concussion / intracranial injury — traumatic brain injury codes as appropriate with 7th character)",
+    "G30.9 (Alzheimer disease, unspecified) / other neurodegenerative dementia codes",
+    "R41.3 / R41.84 (Cognitive deficits / memory and other cognitive symptoms) as supportive clinical signs"
+  ],
+  "billing_considerations": "0443U is a PLA/U-code and should be billed exactly as reported by the performing laboratory — do not substitute generic CPT codes for an assay-specific PLA code. Many payers treat NfL testing as investigational for some indications; expect medical necessity review and possible prior authorization or denial if documentation is insufficient. Common denials arise from lack of documented neurologic indication, absence of relevant clinical notes/imaging, or use for routine screening. Ensure the performing lab's CLIA number is included on claims when required; for reference lab billing arrangements, modifier 90 may be applicable per payer rules. Verify payer-specific bundling rules and LCDs (local coverage determinations) because coverage and allowed frequency vary widely. Avoid billing both a local non-proprietary quantitative assay code and this PLA code for the same specimen/time — that can trigger denial as duplicate testing.",
+  "documentation_requirements": "The medical record should include: a clear clinical indication and history supporting medical necessity (symptoms, neurologic exam, imaging results); order with test name and specimen source (serum/plasma or CSF) and collection date/time; the laboratory report with numeric result, units, reference/normal ranges and method (ultrasensitive immunoassay), and the performing laboratory's CLIA ID; interpretation or plan demonstrating how the result will affect management (eg, change in therapy, monitoring plan). Retain documentation of prior authorizations or payer communications if obtained.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — when billing provider is different from performing laboratory and payer requires reference lab modifier.",
+    "91 (Repeat clinical diagnostic laboratory test) — when a repeat test on the same day is clinically necessary and payer allows; use according to payer rules.",
+    "59 / XU (Distinct procedural service) — rarely used; only when separate, distinct services are performed the same day and supported by documentation (use with caution; follow payer guidance)."
+  ],
+  "frequency_limitations": "There is no universal Medicare national coverage for NfL testing; many payers consider the test investigational for some indications and may impose frequency limits or require supporting documentation of clinical change before repeat testing. Typical payer practice is to allow testing for diagnostic or monitoring purposes with documented clinical justification and to limit routine surveillance testing absent new symptoms; confirm frequency limits, prior-authorization and LCD/NCD applicability with the specific payer.",
+  "typical_settings": [
+    "Reference clinical laboratory / specialty neurology laboratory (performing lab)",
+    "Hospital outpatient laboratory (neurodiagnostics or clinical pathology)",
+    "Neurology clinic or specialty physician office (specimen collection; testing performed by external lab)",
+    "Academic medical center / research-affiliated clinical labs (often early adopters for advanced biomarker testing)"
+  ]
+}

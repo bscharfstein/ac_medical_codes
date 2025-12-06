@@ -1,0 +1,56 @@
+{
+  "code": "0946T",
+  "short_description": "Ortho impl mvmt alys pair ct",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "0946T is a CPT Category III code that describes quantitative analysis of orthopedic implant movement using paired CT image sets (comparison of two CT studies) to measure and report migration/translation/rotation of an implanted device. The service covers the post-processing/analysis step (software-assisted and/or manual) that registers the two CT datasets and generates numeric measurements and a formal report of implant motion relative to the surrounding bony anatomy.",
+  "clinical_context": "This analysis is performed to evaluate suspected implant loosening, migration, instability or progressive displacement after joint arthroplasty or other internal fixation; it supplements clinical exam and conventional imaging and helps guide decisions about revision surgery, surveillance, or conservative management. It is typically used when standard radiographs are inconclusive or when precise quantification of implant movement is required for longitudinal follow-up or medicolegal documentation.",
+  "common_use_cases": [
+    "Assessment of suspected loosening or progressive migration of a hip or knee prosthesis when radiographs are equivocal",
+    "Objective follow-up measurement of implant position after complex revision arthroplasty to document stability over time",
+    "Evaluation of suspected mechanical failure or instability of an internal fixation device (e.g., intramedullary nail, plate) after trauma",
+    "Pre-revision planning when precise implant displacement/rotation data are needed to guide operative approach"
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient with progressive groin pain 2 years after total hip arthroplasty; plain radiographs show subtle cup tilt. A baseline postoperative CT and a current CT are analyzed with 0946T to quantify cup migration and rotation to determine need for revision.",
+    "A 75-year-old patient with increasing knee instability after total knee arthroplasty; serial CT exams are registered and compared using this analysis to document tibial component subsidence and rotation that correlate with symptoms and support surgical revision.",
+    "A 62-year-old patient with a previously implanted proximal femoral nail who presents with new pain after a fall; paired CT analysis quantifies displacement of the implant relative to bone to evaluate for failure versus expected post-injury alignment changes."
+  ],
+  "related_diagnoses": [
+    "Periprosthetic joint loosening/implant migration (clinical diagnosis)",
+    "Post-arthroplasty pain and instability",
+    "Periprosthetic fracture",
+    "Mechanical complication/failure of internal fixation or orthopedic implant",
+    "Surveillance after revision arthroplasty or complex reconstructive surgery"
+  ],
+  "billing_considerations": "0946T is a Category III (temporary) CPT code; payer coverage and reimbursement vary widely. Many payers consider image-processing/measurement codes experimental or not separately payable, so prior authorization or prepayment verification is advisable. Determine whether the analysis is considered inclusive to the CT acquisition and interpretation (bundled) by the payer—some payers bundle post-processing into the CT global or professional fee. The code may be billed with TC/26 modifiers to separate technical and professional components when appropriate. Common denials occur when the provider fails to document medical necessity, when the analysis is performed without appropriate paired CT studies, or if payer policy excludes Category III services. Check local and national coverage determinations; if denied, be prepared to submit a detailed report and clinical rationale.",
+  "documentation_requirements": "Record must include: (1) clinical indication and reason why standard radiographs/interpretation are inadequate; (2) identifiers and dates of both CT studies used for comparison; (3) CT acquisition parameters (slice thickness, reconstruction algorithm) demonstrating that datasets meet software/analysis requirements; (4) description of the registration method/software used and version; (5) quantitative measurements (translation in mm, rotation in degrees, direction) and comparison to prior values; (6) formal signed interpretation/report by the analyzing physician including clinical interpretation and recommendations; (7) time/date stamps and technologist/analyst identifiers when applicable.",
+  "common_modifiers": [
+    {
+      "modifier": "26",
+      "when_to_use": "Professional component — use when reporting the physician's interpretation/analysis separate from the technical acquisition (if payer allows split billing)."
+    },
+    {
+      "modifier": "TC",
+      "when_to_use": "Technical component — use when an imaging facility or vendor provides only the technical processing/software and not the professional interpretation."
+    },
+    {
+      "modifier": "59",
+      "when_to_use": "Distinct procedural service — use cautiously when the implant movement analysis is performed on a different anatomic region or separate service not normally bundled; ensure documentation supports distinctness."
+    },
+    {
+      "modifier": "76/77",
+      "when_to_use": "Repeat procedure by same/another physician — use if an analysis is repeated on the same day and payer policy requires these modifiers."
+    },
+    {
+      "modifier": "RT/LT",
+      "when_to_use": "Right/Left — use if the analysis is side-specific and payer requires laterality coding for the service."
+    }
+  ],
+  "frequency_limitations": "There is no universal Medicare frequency limit for this Category III service, but many payers will limit repetition and require documented medical necessity for repeat analyses (e.g., baseline and clinically indicated follow-up or when symptoms change). Because this is often considered advanced/experimental imaging post-processing, insurers commonly require prior authorization and will deny routine or surveillance use without clear clinical justification.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Free-standing imaging center or diagnostic CT facility",
+    "Orthopedic specialty clinic with access to CT and advanced post-processing software",
+    "Academic medical centers and tertiary referral centers where quantitative implant analysis is available"
+  ]
+}

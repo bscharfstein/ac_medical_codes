@@ -1,0 +1,42 @@
+{
+  "code": "78122",
+  "short_description": "Blood volume",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 78122 is billed for a quantitative measurement of a patient’s total blood volume (and sometimes component plasma or red cell mass) using an indicator-dilution or radiolabeled technique. The procedure provides an objective calculation of circulating blood volume by measuring how a tracer or indicator disperses in the bloodstream and is reported as a laboratory diagnostic test result.",
+  "clinical_context": "Blood volume testing is performed when clinicians need objective data about intravascular volume or red cell mass to guide diagnosis and treatment — for example, to differentiate true polycythemia from relative (hemoconcentration), to quantify blood loss or hemodilution, or to evaluate unexplained anemia or suspected over/under-transfusion. It complements clinical exam and other laboratory studies (CBC, electrolytes) and can directly affect fluid management, transfusion decisions, and workup for hematologic disorders.",
+  "common_use_cases": [
+    "Evaluation of suspected polycythemia versus hemoconcentration (to determine true red cell mass elevation).",
+    "Quantification of blood loss or hemodilution in complex perioperative or trauma patients when estimated blood loss is unclear.",
+    "Assessment of unexplained anemia when red cell mass measurement is needed to distinguish decreased production from dilutional anemia.",
+    "Preoperative or pre-transplant evaluation when precise blood volume information will alter perioperative fluid or transfusion planning.",
+    "Monitoring patients with chronic heart or renal disease where accurate intravascular volume measurements guide therapy."
+  ],
+  "example_scenarios": [
+    "A 58-year-old man with elevated hemoglobin on routine labs (Hgb 19.2 g/dL). His hematologist orders a blood volume/red cell mass study to determine if the elevation represents true polycythemia vera versus relative hemoconcentration prior to deciding on phlebotomy.",
+    "A 34-year-old woman after complicated obstetric hemorrhage has uncertain ongoing blood loss despite normalizing hemoglobin; the team orders a blood volume study to quantify residual blood volume deficit to guide transfusion and resuscitation.",
+    "A 72-year-old patient with chronic kidney disease and persistently low hemoglobin despite iron and EPO therapy: clinician orders blood volume measurement to assess whether the anemia is dilutional (increased plasma volume) versus true decreased red cell mass."
+  ],
+  "related_diagnoses": [
+    "D45 - Polycythemia vera",
+    "D62 - Acute posthemorrhagic anemia",
+    "D50.9 - Iron deficiency anemia, unspecified (as an example of anemia workup)",
+    "E86.0 - Dehydration (for evaluation of intravascular volume status)",
+    "R71.8/R71.9 - Other abnormality of red blood cells/unspecified abnormality of red blood cells (depending on local coding practices)"
+  ],
+  "billing_considerations": "Confirm payer policy: some payers treat blood volume testing as a specialized laboratory or nuclear medicine procedure and may require prior authorization or documentation of medical necessity. Verify whether the test is performed in-house or sent to a reference lab (modifier 90 may apply for reference lab billing). Venipuncture (CPT 36415) is often bundled and should not be billed separately unless payer allows. If the procedure uses radiolabeled material and has separate professional (interpretation) and technical components, bill using appropriate components (26/TC) per payer rules. Common denials occur for lack of documented medical necessity, incorrect coding (confusing with red cell mass codes), missing ordering provider signature, or when the payer considers the test investigational or not covered for the indication provided.",
+  "documentation_requirements": "The chart should contain: a signed physician order with clinical indication and relevant history; description of the method used (indicator-dilution vs radiolabeled tracer), including tracer type and dose if applicable; times of injection and specimen collection; labeling and chain-of-custody as required; raw measurements and the calculated total blood volume or red cell mass with units; interpreting clinician’s report and how the result impacted patient management. If prior authorization is required by the payer, include approval documentation in the record.",
+  "common_modifiers": [
+    "26 - Professional component (use when physician interpretation/analysis billed separately from facility technical component).",
+    "TC - Technical component (use when facility bills for performance of the test but not physician interpretation).",
+    "90 - Reference laboratory (use when test performed by outside/reference lab and payer requires this modifier).",
+    "91 - Repeat clinical diagnostic laboratory test (used when the same test is repeated on the same day to confirm results; only when payer permits).",
+    "59 - Distinct procedural service (rare; use only if another distinct, separately identifiable service is performed the same day and documentation supports separate work)"
+  ],
+  "frequency_limitations": "There is no universal CPT-level frequency limit, but many payers, including Medicare contractors, require documented medical necessity for repeats and may limit repeat testing to intervals based on clinical scenario (for example, not repeating within days unless clinical change). Prior authorization may be required for initial testing or for repeats. Repeats performed solely for quality control without clinical change are commonly denied.",
+  "typical_settings": [
+    "Hospital inpatient or hospital outpatient laboratory (including nuclear medicine departments if radiolabeled techniques used)",
+    "Large reference clinical laboratories with capability for indicator-dilution or radiolabel studies",
+    "Specialty hematology clinics or tertiary care centers",
+    "Preoperative assessment clinics for complex surgical patients"
+  ]
+}

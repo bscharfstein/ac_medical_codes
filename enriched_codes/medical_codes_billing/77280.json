@@ -1,0 +1,37 @@
+{
+  "code": "77280",
+  "short_description": "Set radiation therapy field",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77280 describes a simple simulation/set-up for external beam radiation therapy in which a physician or radiation therapist defines and documents the treatment fields and patient positioning using conventional simulation techniques (non‑complex). It covers field localization, basic immobilization/set-up, and documentation required to reproduce the treatment geometry for delivery of radiation therapy.",
+  "clinical_context": "Simulation is performed before delivery of external beam radiation to localize tumor/target volumes, establish reproducible patient positioning and immobilization, and define beam portals and blocking. It is performed for many malignant and certain non-malignant conditions requiring radiotherapy and is a key step that directly impacts accuracy of dose delivery and patient safety.",
+  "common_use_cases": [
+    "Palliative single- or few-field set-up for symptomatic bone metastasis where a simple field arrangement is used",
+    "Localized superficial tumor or skin lesion requiring straightforward gantry/field placement and simple immobilization",
+    "Basic set-up for many common tumor sites (e.g., breast tangents, single-port spine) where no complex 3D/IMRT simulation is required"
+  ],
+  "example_scenarios": [
+    "An 68-year-old man with metastatic prostate cancer and painful single lumbar vertebral metastasis requires palliative external beam radiation. The radiation oncologist performs a simple simulator set-up to localize a single posterior field and documents immobilization and field borders (CPT 77280).",
+    "A 55-year-old woman following lumpectomy for early-stage breast cancer requires tangential whole-breast radiation. The therapist performs a conventional simulator set-up to mark tangents, position the patient in a supine breast board and document field borders and blocking for reproducible daily treatment (CPT 77280)."
+  ],
+  "related_diagnoses": [
+    "C50.912 - Malignant neoplasm of unspecified site of right female breast",
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung",
+    "C71.9 - Malignant neoplasm of brain, unspecified",
+    "C79.51 - Secondary malignant neoplasm of bone",
+    "C61 - Malignant neoplasm of prostate"
+  ],
+  "billing_considerations": "77280 describes a simple simulation; higher complexity simulations should be coded with 77285 (intermediate) or 77290 (complex). Many payers allow one simulation per course of radiation therapy; repeat simulations are typically only payable when there is a documented, clinically necessary change in the treatment plan (e.g., tumor shrinkage, change in target or setup). Verify whether professional (26) and technical (TC) components are billed separately — simulation often has distinct professional and technical components depending on provider contracts. Do not duplicate-bill simulation when included in a bundled planning or delivery service as specified by the payer. Common denials occur for lack of medical necessity, insufficient documentation of reproducible positioning/field definition, billing a simple simulation when documentation supports a higher complexity, or billing a repeat simulation without clear justification.",
+  "documentation_requirements": "Medical record must include: treating radiation oncologist's order and indication; description of simulation procedure and technique used; images or diagrams of field placement and beam orientation; specification of immobilization devices and reproducibility measures; field borders, beam energy/type, and any blocks or bolus used; date/time and identity of personnel performing the simulation; statement that simulation will be used to guide treatment delivery. If only professional or technical component billed, documentation must support which component was provided.",
+  "common_modifiers": [
+    "26 — Professional component (use when physician documents and bills only the professional interpretation/planning portion)",
+    "TC — Technical component (use when facility bills only the technical portion of simulation e.g., simulator equipment and technologist time)",
+    "59 — Distinct procedural service (rare; may be used if payer requires to indicate a separate, distinct simulation not ordinarily bundled)",
+    "76/77 — Repeat procedure by same/another physician (use when a repeat simulation is performed and payer accepts repeat billing)"
+  ],
+  "frequency_limitations": "Most Medicare and commercial payers permit one simulation per course of radiation therapy; additional simulations require documentation of a new course or a clinically necessary change. Payers often require medical necessity documentation that justifies a repeat simulation or simulation of higher complexity. Check local payer policy for precise frequency and documentation rules.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology center (radiation therapy clinic)",
+    "Comprehensive cancer center radiation therapy suite"
+  ]
+}

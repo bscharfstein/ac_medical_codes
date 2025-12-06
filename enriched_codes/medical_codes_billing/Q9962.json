@@ -1,0 +1,38 @@
+{
+  "code": "Q9962",
+  "short_description": "\"HOCM 300-349mg/ml iodine,1ml\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "Q9962 is a HCPCS Level II temporary supply code that describes a high-osmolar iodinated contrast media (HOCM) with iodine concentration of 300–349 mg iodine per mL, reported per 1 mL. It is used to report the actual iodinated contrast agent (volume in mL) administered or supplied for radiology/imaging procedures when the payer requires a Q‑code for contrast media.",
+  "clinical_context": "Iodinated contrast media enhance radiographic visualization of vascular structures and soft tissues during X‑ray, fluoroscopic and CT imaging. HOCM agents historically were used for angiography, myelography and other radiographic exams requiring intravascular or intraluminal contrast; the contrast choice and concentration affect image quality and patient safety (renal risk, allergic reactions). Reporting the specific contrast product and volume documents medical necessity and supports separate reimbursement where allowed.",
+  "common_use_cases": [
+    "Intravenous contrast administration for CT angiography (e.g., CT pulmonary angiogram) where iodinated contrast is required",
+    "Intra-arterial contrast injection during conventional catheter angiography/fluoroscopy",
+    "Contrast administration for CT abdomen/pelvis to evaluate acute abdominal pain, tumors or trauma",
+    "Contrast-enhanced myelography or cystography in settings where HOCM is used"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old with sudden onset dyspnea and suspected pulmonary embolism undergoes a CT pulmonary angiogram. The imaging department documents administration of 100 mL of a 320 mg I/mL iodinated contrast agent; Q9962 is used to report the contrast volume (per mL) when billing the supply separately.",
+    "A 55‑year‑old with critical limb ischemia undergoes digital subtraction angiography with intra‑arterial injection of iodinated contrast. The interventional radiology record documents the product (HOCM 300–349 mg/mL) and 50 mL administered; Q9962 is reported per milliliter to reflect contrast usage when required by the payer."
+  ],
+  "related_diagnoses": [
+    "I26.99 – Other pulmonary embolism without acute cor pulmonale (indication for CT pulmonary angiography)",
+    "R10.9 – Unspecified abdominal pain (indication for contrast-enhanced CT abdomen/pelvis)",
+    "R31.9 – Hematuria, unspecified (indication for CT urography/cystography)",
+    "I70.229 – Atherosclerosis of native arteries of the right leg with rest pain (indication for peripheral angiography)",
+    "I63.9 – Cerebral infarction, unspecified (indication for CT/CTA head/neck)"
+  ],
+  "billing_considerations": "Payer policies vary widely: some payers (and some Medicare contractors) allow separate reimbursement for contrast media reported with a HCPCS Q‑code, others consider contrast supplies bundled into the radiology procedure reimbursement. On institutional claims, contrast may also be reported on the UB‑04 using the appropriate revenue code (check local Medicare Administrative Contractor guidance). Common denials arise from missing documentation of agent name/concentration/volume, bundling edits when the payer bundles contrast with the imaging procedure, or use of an obsolete/non‑preferred contrast class. Confirm whether the payer requires Q‑codes versus J‑codes for contrast and whether the specific HOCM product is covered; many facilities now use low‑osmolar contrast agents which may have different codes.",
+  "documentation_requirements": "Record the contrast product name and manufacturer, iodine concentration (mg I/mL), total volume administered in mL, route of administration (IV, intra‑arterial, intrathecal, etc.), date/time of administration, clinical indication and ordering clinician, patient consent (if required), and any adverse reactions and their management. For billing and audits include lot number and vial sizes where institution/payer policy requires. Tie the contrast administration to the imaging procedure in the record (procedure note, imaging report) to support medical necessity.",
+  "common_modifiers": [
+    "JW — Used when a single‑use vial is partially used and the discarded portion is reported (check payer policy; JW is commonly applied to single‑use drugs/biologicals when allowed).",
+    "JZ — Used to indicate no amount of single‑use drug was wasted (if the payer accepts JW/JZ for the Q‑code).",
+    "No professional/technical component modifiers (26/TC) are typically applicable to supply Q‑codes, but use site‑of‑service modifiers as required by payer rules."
+  ],
+  "frequency_limitations": "There is no universal frequency limit tied to Q9962 itself; frequency and medical necessity are governed by the clinical indication and payer medical policies. Many payers require documentation of changing clinical condition to justify repeat contrast studies within short intervals, and some may limit coverage for repeated contrast exposures because of cumulative renal risk. Always check specific payer and Medicare Administrative Contractor policies for limits, documentation standards, and whether contrast is separately payable or bundled.",
+  "typical_settings": [
+    "Hospital outpatient radiology departments (including catheterization and interventional suites)",
+    "Freestanding imaging centers/diagnostic radiology clinics",
+    "Physician offices that perform office‑based imaging or procedures requiring iodinated contrast",
+    "Ambulatory surgery centers (ASCs) when contrast is required for a billed procedure"
+  ]
+}

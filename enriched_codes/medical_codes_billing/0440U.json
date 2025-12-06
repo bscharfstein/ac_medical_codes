@@ -1,0 +1,39 @@
+{
+  "code": "0440U",
+  "short_description": "Crd chd dna alys 10 snp 6dna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0440U is a proprietary laboratory (PLA) code describing a targeted genetic assay for coronary heart disease (CHD) risk assessment that analyzes a panel of single nucleotide polymorphisms (SNPs) (short description: \"Crd chd dna alys 10 snp 6dna\" — i.e., a 10‑SNP panel across specified loci). The code represents the performance of the laboratory test (analytic processing and reporting) by a CLIA‑certified laboratory rather than a generic molecular pathology CPT code.",
+  "clinical_context": "This service is used to evaluate inherited genetic risk markers associated with coronary artery disease/CHD to support risk stratification in asymptomatic or symptomatic patients when genetic risk information could influence prevention or management decisions. It is supplemental to traditional risk assessment (lipids, blood pressure, diabetes status, ASCVD risk scores) and does not diagnose acute ischemic events.",
+  "common_use_cases": [
+    "Risk stratification in an asymptomatic adult with a family history of premature coronary artery disease to help decide intensity of preventive therapy.",
+    "Further risk evaluation in a patient with intermediate calculated 10‑year ASCVD risk where genetic risk might change clinical management (e.g., initiation of statin therapy).",
+    "Clinical or research evaluation of polygenic risk contribution in patients with unexplained early-onset CHD."
+  ],
+  "example_scenarios": [
+    "A 48‑year‑old man with intermediate 10‑year ASCVD risk (Pooled Cohort Equations) and a father who had an MI at age 49. The clinician orders the 10‑SNP CHD DNA analysis (0440U) to refine risk and guide statin decision.",
+    "A 38‑year‑old woman with otherwise normal lipid levels but multiple first‑degree relatives with premature coronary disease. The provider orders the CHD SNP panel to assess genetic predisposition as part of a comprehensive prevention plan.",
+    "A 55‑year‑old with atypical chest pain and a strong family history of early coronary disease—used adjunctively (not as an acute diagnostic test) to determine long‑term preventive strategies after ischemia workup is complete."
+  ],
+  "related_diagnoses": [
+    "Z13.6 - Encounter for screening for cardiovascular disorders",
+    "Z82.49 - Family history of ischemic heart disease and other diseases of the circulatory system",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "E78.5 - Hyperlipidemia, unspecified",
+    "I20.9 - Angina pectoris, unspecified"
+  ],
+  "billing_considerations": "0440U is a PLA/proprietary laboratory code; reimbursement policies vary widely by payer. Many commercial and Medicare contractors treat new PLA codes as investigational or not reasonable/necessary unless specific coverage criteria are met — prior authorization is often required. Common denials occur for lack of documented medical necessity, use for routine screening without risk factors, or when a payer expects different molecular pathology CPT codes. Confirm whether the performing laboratory expects a single consolidated charge (no TC/26 split) or requires modifiers. Do not bill this code in combination with overlapping genetic panel codes without clear documentation — panel bundling and unbundling rules may apply. Check for local LCDs or payer policies on genetic testing and any specific coding guidance from the test manufacturer.",
+  "documentation_requirements": "Order with clear clinical indication linking to symptoms, family history, or risk‑stratification rationale; documentation that results will affect management (e.g., influence statin initiation/intensity, further testing, or referral); signed patient consent if required by state law or institutional policy for genetic testing; specimen type and collection date; laboratory final report with methodology, SNP list/variants analyzed, interpretation, and performing CLIA‑certified lab name and CLIA number. Retain prior authorization documentation if required.",
+  "common_modifiers": [
+    "26 (professional component) — if the professional interpretation/report is billed separately from the performing lab (rare for reference lab genetic tests).",
+    "TC (technical component) — when only the technical component is billed by the lab and professional component is split (use cautiously and per payer rules).",
+    "90 (reference laboratory) — sometimes used to indicate testing performed by a reference lab on behalf of the billing provider (payer‑specific).",
+    "59 (distinct procedural service) — occasionally used when separating this assay from another lab service that might be considered bundled, but use only with clear documentation of distinct service."
+  ],
+  "frequency_limitations": "Many payers require clinical justification for repeat testing and view this type of germline risk panel as a one‑time or infrequently repeated test unless there is a new clinical indication or updated assay. Medicare and commercial payers frequently treat these proprietary risk panels as experimental/investigational; check individual payer medical policies and local coverage determinations (LCDs) — prior authorization is commonly required. There is no universal Medicare frequency limit published for PLA codes; follow payer guidance.",
+  "typical_settings": [
+    "Independent/reference molecular diagnostic laboratories (testing performed and billed by lab)",
+    "Hospital outpatient laboratory/molecular pathology departments",
+    "Cardiology clinics or preventive cardiology programs (ordering clinicians)",
+    "Genetics clinics or specialty clinics that coordinate testing"
+  ]
+}

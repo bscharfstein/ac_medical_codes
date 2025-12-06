@@ -1,0 +1,41 @@
+{
+  "code": "76821",
+  "short_description": "Middle cerebral artery echo",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 76821 describes a transcranial Doppler (TCD) ultrasound study specifically targeting the middle cerebral artery (MCA) to assess blood flow velocities, direction, and Doppler waveform characteristics. The service covers performance of Doppler sampling of the MCA (unilateral or bilateral as documented), interpretation of velocity measurements and hemodynamic findings, and recording of representative images/waveforms.",
+  "clinical_context": "Transcranial Doppler of the MCA is used to evaluate intracranial hemodynamics — detecting arterial stenosis or occlusion, vasospasm (particularly after subarachnoid hemorrhage), microembolic signals, and to screen for elevated stroke risk in conditions such as sickle cell disease. It is a noninvasive bedside tool that augments clinical evaluation, neuroimaging (CT/MR), and guides acute and longitudinal management decisions (e.g., need for further vascular imaging, intervention, or transfusion therapy).",
+  "common_use_cases": [
+    "Evaluation for MCA stenosis or occlusion in patients with suspected acute ischemic stroke or transient ischemic attack (TIA).",
+    "Monitoring for cerebral vasospasm after aneurysmal subarachnoid hemorrhage (SAH) in the ICU or neuro step-down unit.",
+    "Screening children with sickle cell disease for elevated cerebral blood velocity to assess stroke risk and need for chronic transfusion therapy.",
+    "Intraoperative or peri-procedural monitoring for microembolic signals or changes in MCA flow during carotid endarterectomy, cardiac surgery or endovascular procedures."
+  ],
+  "example_scenarios": [
+    "A 9-year-old child with sickle cell anemia (HbSS) undergoes annual TCD screening; elevated MCA mean velocities are detected, prompting hematology to consider chronic transfusion referral.",
+    "A 58-year-old patient admitted with sudden left-sided weakness receives a TCD to evaluate for right MCA occlusion/stenosis as part of the acute stroke workup when CT angiography is inconclusive or not immediately available.",
+    "A 45-year-old patient in the neuro-ICU following aneurysmal SAH is monitored daily with TCD to detect evolving MCA vasospasm; rising velocities trigger angiography/vasospasm therapy."
+  ],
+  "related_diagnoses": [
+    "I63.x - Cerebral infarction (acute ischemic stroke)",
+    "I60.x - Subarachnoid hemorrhage (used when monitoring for vasospasm)",
+    "D57.x - Sickle-cell disorders (screening for stroke risk via TCD)",
+    "I65.x/I66.x - Occlusion and stenosis of precerebral or cerebral arteries (without/with infarction)",
+    "G45.x - Transient cerebral ischemic attacks and related syndromes"
+  ],
+  "billing_considerations": "Separate billing of professional (26) and technical (TC) components may be required when the facility and interpreting physician bill separately. Ensure the procedure is not inappropriately bundled with other intracranial vascular studies; TCD is distinct from extracranial carotid duplex (CPT 93880/93882) and should be billed separately when both are medically necessary. Common denials arise from insufficient medical necessity (no documented indication), lack of ordering provider or signed interpretation, billing the wrong code (confusing with carotid duplex codes), or missing appropriate modifiers (e.g., failing to split 26/TC). Some commercial payers and Medicare Administrative Contractors may require prior authorization or limit repetitive studies without new clinical indication — check local payer policies. If the study is performed for screening (e.g., sickle cell), ensure payer covers screening per their policy and document guideline-based rationale.",
+  "documentation_requirements": "Record of the ordering/referring provider and clinical indication; date/time of exam; laterality and arteries sampled (right/left MCA); technique (transcranial approach, probe frequency, insonation windows); quantitative measurements (peak systolic, end diastolic, mean velocities, pulsatility index), calculated ratios when applicable (e.g., Lindegaard ratio), presence/absence of microembolic signals, comparison to prior studies when available, impression/interpretation with clinical correlation, and the interpreting clinician's signature and credentials. For sickle cell screening, document patient age and that screening follows evidence-based protocol.",
+  "common_modifiers": [
+    "26 - Professional component (billed when physician/sonologist provides interpretation only)",
+    "TC - Technical component (billed when facility/sonographer performs the acquisition only)",
+    "RT / LT - Right or left side modifiers (used to indicate laterality when applicable/documented)",
+    "59 / XE - Distinct procedural service (rarely used if another unrelated procedure provided same day and documentation supports distinct service)"
+  ],
+  "frequency_limitations": "Frequency is driven by clinical need and payer policy. For sickle cell disease, guideline-based screening is typically annual for children ages ~2–16 and payers commonly accept annual frequency; repeat or serial TCDs for vasospasm monitoring may be performed daily or as clinically necessary in the acute SAH period. Medicare/commercial payers may deny repeated exams without documentation of new/worsening signs or ongoing clinical indication — always document medical necessity and the time interval between studies.",
+  "typical_settings": [
+    "Hospital inpatient (ICU / neuro-ICU) for monitoring and acute stroke care",
+    "Hospital outpatient vascular or neurosonology laboratory",
+    "Emergency department (point-of-care or diagnostic imaging) for acute stroke evaluation",
+    "Ambulatory imaging centers and physician offices with vascular ultrasound capability",
+    "Pediatric hematology clinic (sickle cell screening) or specialized stroke clinics"
+  ]
+}

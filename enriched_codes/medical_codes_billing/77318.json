@@ -1,0 +1,40 @@
+{
+  "code": "77318",
+  "short_description": "Brachytx isodose complex",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77318 describes the preparation of a complex brachytherapy isodose plan — a dosimetric plan that defines the spatial distribution of radiation dose from implanted or intracavitary sources using advanced planning techniques (e.g., 3D image-based planning, multiple dwell positions, optimization). This code is reported for the professional dosimetry work that results in isodose curves, dose-volume analysis and a finalized treatment plan used to guide brachytherapy source placement and dwell times.",
+  "clinical_context": "Brachytherapy is used to deliver high radiation dose directly to a tumor or tumor bed while limiting dose to adjacent normal tissues. A complex isodose plan is required when anatomy, applicator geometry, implant density, or treatment goals require sophisticated planning (CT/MR image-guided, multiple catheters/needles, dwell time optimization) to assure adequate target coverage and organ-at-risk (OAR) protection. The plan guides source loading/dwell positions and provides objective dose metrics (DVH, isodose lines) for safe, effective treatment.",
+  "common_use_cases": [
+    "Image-guided high-dose-rate (HDR) intracavitary brachytherapy for cervical cancer requiring multiple dwell positions and optimization",
+    "Interstitial prostate brachytherapy (HDR or complex LDR postimplant dosimetry with multiple needles/seeds and 3D planning)",
+    "Breast partial-breast brachytherapy (multi-catheter or balloon techniques requiring CT-based dose optimization)",
+    "Ocular plaque or head/neck interstitial implants where custom geometry and steep dose gradients require detailed isodose calculations"
+  ],
+  "example_scenarios": [
+    "A 58-year-old woman with stage IB2 cervical cancer undergoes CT-based HDR intracavitary brachytherapy. The physicist/physician performs 3D image registration, identifies HR-CTV and OARs, and generates an optimized isodose plan with multiple dwell positions — CPT 77318 is billed for the complex brachytherapy isodose planning.",
+    "A 68-year-old man receives interstitial HDR brachytherapy for a recurrent tongue tumor. Multiple interstitial needles are placed and a complex isodose plan with dose–volume histogram analysis and dwell time optimization is required to protect the mandible and tongue — CPT 77318 supports the planning work.",
+    "A 62-year-old woman receives LDR 103Pd seed implant for prostate cancer. Postimplant CT-based dosimetry requires 3D reconstruction, seed localization and complex isodose/coverage analysis to confirm target dose and organ constraints — billing 77318 documents this complex brachytherapy planning."
+  ],
+  "related_diagnoses": [
+    "C53.9 — Malignant neoplasm of cervix uteri, unspecified",
+    "C61 — Malignant neoplasm of prostate",
+    "C50.911 — Malignant neoplasm of unspecified site of right female breast (or other breast codes for partial-breast brachytherapy)",
+    "C69.9 — Malignant neoplasm of eye, unspecified",
+    "C32.9 — Malignant neoplasm of larynx, unspecified (example for head & neck brachytherapy)"
+  ],
+  "billing_considerations": "77318 reports the complex isodose planning portion of brachytherapy and should be billed only when the planning work meets the complexity criteria (image-based 3D planning, multiple dwell positions/needles, optimization). Verify payer policies for technical/professional component payment — some payers expect the facility to bill the technical component and the physician to bill the professional component (use of -TC/-26 may be required). Do not duplicate-bill planning services that are considered inclusive with the brachytherapy procedure or global package per payer rules; common denials arise from lack of documentation of 3D/image-based planning, billing 77318 in addition to other treatment planning codes for the same plan without medical necessity, or billing multiple times for the same course of treatment without evidence of re-planning. Confirm whether the plan should be billed once per implant, once per course, or repeated only when significant changes/new simulation occur.",
+  "documentation_requirements": "Medical record must document: indication for brachytherapy; type of implant/applicator and source (HDR/LDR), imaging used for planning (CT/MRI/US), target and OAR delineation, description of planning method (3D image-based, optimization parameters), isodose distributions and dose-volume histograms, source strengths and dwell times or seed positions, rationale for complexity (multiple catheters/needles, optimization), dated and signed treatment plan and physician/physicist review, and note if a new plan was created (with reason) for repeat billing.",
+  "common_modifiers": [
+    "26 — Professional component: append when billing only the physician/planner professional portion and payer requires separation from the facility technical component",
+    "TC — Technical component: append when the facility is billing for the technical resources (computing/planning software, dosimetry staff) and the professional component is billed separately",
+    "59 — Distinct procedural service: use with caution if reporting 77318 on the same day as other unrelated radiation planning services; only when documentation supports a distinct and separate service",
+    "CG or other payer-specific modifiers — some payers have unique modifier requirements for brachytherapy planning or to indicate a complex service; always check payer-specific billing guidance"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer. Medicare and many commercial plans expect 77318 to be billed once per course of brachytherapy or once per implant unless a new, medically necessary plan is created because of applicator repositioning, anatomical change, or new simulation. Repeated billing for each fraction without re-planning documentation is a common reason for denial. Always obtain pre-authorization when required for brachytherapy courses and check the payer’s definitions of a 'course' and re-planning criteria.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology center / comprehensive cancer center",
+    "Ambulatory surgery center (for implant procedures when supported by facility policy)",
+    "Inpatient hospital setting (for intraoperative or inpatient brachytherapy procedures)"
+  ]
+}

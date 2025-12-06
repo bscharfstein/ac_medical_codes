@@ -1,0 +1,40 @@
+{
+  "code": "78452",
+  "short_description": "Ht muscle image spect mult",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78452 describes myocardial perfusion imaging performed with tomographic single-photon emission computed tomography (SPECT) when multiple SPECT studies are performed (for example rest and stress). The code includes image acquisition and image interpretation (professional and technical components may be reported separately with modifiers) and typically includes quantitative/functional analysis when performed.",
+  "clinical_context": "This nuclear cardiology study evaluates regional myocardial perfusion and ventricular function to detect ischemia, infarction, or assess myocardial viability. It is used to diagnose or risk-stratify patients with suspected or known coronary artery disease, to evaluate persistent or recurrent chest pain, and to guide clinical decision-making such as revascularization or medical therapy changes.",
+  "common_use_cases": [
+    "Evaluation of suspected ischemia in a patient with exertional chest pain using rest and stress SPECT imaging",
+    "Assessment of myocardial perfusion and viability in a patient with prior myocardial infarction to determine need for revascularization",
+    "Risk stratification / pre-operative cardiac evaluation for a patient with multiple cardiac risk factors prior to non-cardiac surgery",
+    "Evaluation of new or worsening exertional symptoms in a patient with known CAD to assess for ischemia"
+  ],
+  "example_scenarios": [
+    "A 62-year-old male with exertional chest pain and an equivocal exercise ECG undergoes pharmacologic stress SPECT (rest and stress) to localize ischemia and guide referral for coronary angiography.",
+    "A 71-year-old female with prior inferior MI and persistent dyspnea undergoes rest and stress SPECT to assess scar versus viable myocardium before considering CABG.",
+    "A 68-year-old diabetic patient scheduled for major non-cardiac surgery undergoes nuclear myocardial perfusion imaging (rest and stress SPECT) for perioperative cardiac risk stratification after a concerning history and limited functional capacity."
+  ],
+  "related_diagnoses": [
+    "I20.9 — Angina pectoris, unspecified",
+    "I25.10 — Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I21.9 — Acute myocardial infarction, unspecified",
+    "R07.9 — Chest pain, unspecified",
+    "I50.9 — Heart failure, unspecified (when evaluating ischemic contribution)"
+  ],
+  "billing_considerations": "Report professional (26) and technical (TC) components separately when appropriate. Ensure you select 78452 only when multiple SPECT studies are performed (e.g., rest and stress); single SPECT study uses the single-study CPT (verify current CPT descriptors). Radiopharmaceuticals and supply costs may be billed separately under HCPCS (or included depending on payer). Do not double-bill for stress ECG services incorrectly—stress ECG (exercise/stress test CPTs) is billed separately by the physician performing it; documentation must support separate services. Common denials occur for lack of documented medical necessity, billing a rest AND stress SPECT when only one acquisition was performed, missing prior authorization when required, or incorrect use of modifiers. Check payer-specific edits for bundling with attenuation correction, gated SPECT add-ons, and for whether quantitative processing is separately payable.",
+  "documentation_requirements": "Indication and pertinent history supporting medical necessity; signed order for the study; documentation of stress protocol (exercise vs pharmacologic), agent and dose used, and hemodynamic response; radiopharmaceutical name, dose, lot/time; acquisition details (rest and stress times, SPECT acquisition parameters), attenuation-correction/gating performed if applicable; interpreter’s dictated report with findings, quantitative results (ejection fraction, perfusion defects), impression comparing any prior studies, and plan or recommendations.",
+  "common_modifiers": [
+    "26 — Professional component (use when only physician interpretation is billed)",
+    "TC — Technical component (use when only facility/equipment/procedural component is billed)",
+    "59 — Distinct procedural service (use cautiously and only when two separate procedures meet criteria)",
+    "76/77 — Repeat procedure by same/different physician (use if a repeat imaging study is performed during same encounter and is clinically necessary)"
+  ],
+  "frequency_limitations": "Payers (including Medicare) generally require documented medical necessity for repeat myocardial perfusion imaging; routine repeats without clinical change are often denied. Many payers require interval criteria (for example, not repeating within 3 months) unless new or worsening symptoms or clinical events justify it. Prior authorization may be required by some commercial payers for myocardial perfusion imaging.",
+  "typical_settings": [
+    "Hospital outpatient imaging / nuclear cardiology lab",
+    "Freestanding outpatient cardiac imaging center",
+    "Ambulatory surgical center with nuclear cardiology capability (less common)",
+    "Physician office-based nuclear cardiology practice (if credentialed and equipped)"
+  ]
+}

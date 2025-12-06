@@ -1,0 +1,40 @@
+{
+  "code": "0163U",
+  "short_description": "Onc clrct scr 3 prtn alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0163U is a Category III clinical laboratory code that describes a laboratory-performed colorectal cancer screening assay that reports a result based on a three‑protein algorithm. It represents a proprietary or emerging diagnostic test (laboratory/molecular or protein-based) performed on a patient specimen to aid in detection/triage for colorectal neoplasia.",
+  "clinical_context": "This assay is used as a noninvasive adjunct or alternative to traditional colorectal cancer screening methods (e.g., colonoscopy, FIT, stool DNA) to identify patients at increased likelihood of colorectal neoplasia who may require diagnostic colonoscopy or further workup. It may be used for population screening, triage after an indeterminate/positive screening test, or in patients who decline colonoscopy. Because 0163U is a Category III (emerging) code, clinical adoption and payer coverage vary and the test is typically performed in a CLIA-certified clinical laboratory.",
+  "common_use_cases": [
+    "Average‑risk adult colorectal cancer screening when a patient prefers a noninvasive blood/stool protein assay instead of colonoscopy",
+    "Triage of patients with a positive fecal immunochemical test (FIT) or other indeterminate stool testing to prioritize those who should proceed to colonoscopy",
+    "Evaluation of symptomatic patients (e.g., unexplained iron deficiency anemia, rectal bleeding, change in bowel habits) when used as part of a diagnostic workup",
+    "Adjunct surveillance in patients with prior colorectal neoplasia when used according to a lab/payer policy (if permitted)"
+  ],
+  "example_scenarios": [
+    "A 52‑year‑old average‑risk patient declines colonoscopy and the clinician orders a noninvasive colorectal cancer screening assay that uses a three‑protein algorithm; the performing lab bills CPT 0163U.",
+    "A 66‑year‑old patient had a borderline positive FIT; provider orders the three‑protein algorithm test to help risk‑stratify the patient before scheduling colonoscopy; lab performs the assay and bills 0163U.",
+    "A 59‑year‑old with new iron deficiency anemia and intermittent rectal bleeding: clinician orders the colorectal protein algorithm test as part of initial diagnostic evaluation while arranging colonoscopy; the CLIA‑certified lab bills 0163U."
+  ],
+  "related_diagnoses": [
+    "Z12.11 (Encounter for screening for malignant neoplasm of colon)",
+    "Z12.12 (Encounter for screening for malignant neoplasm of rectum)",
+    "C18.9 (Malignant neoplasm of colon, unspecified)",
+    "Z80.0 (Family history of malignant neoplasm of digestive organs)",
+    "K92.1 (Melena) — for symptomatic workups"
+  ],
+  "billing_considerations": "0163U is a Category III (temporary) CPT code. Many commercial payers and Medicare may treat Category III codes as experimental/ investigational and deny payment unless there is an explicit medical policy or coverage determination. Verify payer policy and local coverage determinations (LCDs) before billing. The test must be billed by the performing laboratory (often a reference lab); if a provider submits the claim but the test was performed by an outside lab, use modifier 90 (reference laboratory) per payer rules. Common denials arise from: lack of medical necessity (screening vs diagnostic intent not supported), absence of a covered diagnosis code (use appropriate screening or diagnostic ICD‑10), and use of Category III codes without payer recognition. Because the code is specific to a proprietary algorithm, some payers require prior authorization, pretest documentation of symptoms or prior screening results, or consider it investigational.",
+  "documentation_requirements": "Medical record should include: (1) signed physician order/request for the specific test, (2) clinical indication and pertinent history (screening vs diagnostic; symptoms, prior FIT/FIT‑DNA results, family history), (3) patient informed consent if required by facility or payer policy, (4) specimen type and collection details (date/time, source), (5) performing laboratory name and CLIA certification status, (6) test result with interpretation and how result affected the plan of care (referral for colonoscopy, surveillance interval, etc.). Retain any payer prior authorization documentation when required.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — when the performing lab is different from the billing provider and payer requires identification of outside lab testing",
+    "91 (Repeat clinical diagnostic laboratory test) — when the same test is repeated on the same date to confirm a result (use per payer rules)",
+    "QW (CLIA waived test) — only if the specific assay is CLIA‑waived and payer accepts QW (verify local payer rules)",
+    "RT/LT — generally not applicable to this type of laboratory assay"
+  ],
+  "frequency_limitations": "No universal Medicare frequency limit exists for Category III codes; frequency and medical necessity are subject to payer medical policies. Payers that adopt coverage may impose age limits (commonly screening begins at ages 45–50) and intervals (some noninvasive screening tests are covered every 1–3 years depending on test type). Prior authorization may be required for repeat testing. Always consult the specific payer policy and local coverage determinations for interval limits and eligibility.",
+  "typical_settings": [
+    "Independent/reference clinical laboratory (most common performing site)",
+    "Hospital outpatient laboratory",
+    "Physician office or clinic (specimen collection with testing sent to reference lab)",
+    "Commercial/diagnostic laboratory network"
+  ]
+}

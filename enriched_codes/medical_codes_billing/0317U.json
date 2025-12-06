@@ -1,0 +1,39 @@
+{
+  "code": "0317U",
+  "short_description": "Onc lung ca 4-prb fish assay",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0317U is a proprietary/PLA laboratory code that describes a qualitative fluorescence in situ hybridization (FISH) assay for lung cancer that uses four probes to detect gene rearrangements and/or copy-number changes relevant to non-small cell lung carcinoma. The code represents the analytic service (laboratory testing and reporting) performed on a tumor specimen to identify actionable genetic alterations that can guide targeted therapy selection.",
+  "clinical_context": "This FISH panel is performed in patients with suspected or confirmed non-small cell lung cancer (NSCLC) to identify oncogenic rearrangements or amplifications that define eligibility for targeted therapies (for example, ALK/ROS1/RET and other actionable drivers commonly evaluated by FISH). It plays a role in initial molecular workup at diagnosis when tissue is available, in cases where next-generation sequencing (NGS) is unavailable or inconclusive, or when specific single-gene FISH testing is required to confirm a driver alteration to direct therapy.",
+  "common_use_cases": [
+    "Newly diagnosed metastatic non-small cell lung cancer requiring molecular profiling to determine eligibility for targeted therapy",
+    "Insufficient tissue for comprehensive NGS but enough for focused FISH testing for specific gene rearrangements",
+    "Confirmatory testing of a suspected gene rearrangement identified by IHC or other screening methods",
+    "Re-biopsy at progression to evaluate for new actionable rearrangements or copy-number changes when clinically indicated"
+  ],
+  "example_scenarios": [
+    "A 63-year-old patient with newly diagnosed metastatic lung adenocarcinoma: surgical core biopsy specimen submitted for molecular testing. The oncologist orders a 4-probe FISH panel to identify ALK or ROS1 rearrangements because targeted therapy will change first-line treatment.",
+    "A 55-year-old patient previously treated with chemotherapy has disease progression and limited residual tissue; pathologist performs FISH 4-probe assay to confirm a suspected RET rearrangement flagged by RNA-based testing that was inconclusive due to low input material.",
+    "A 70-year-old patient’s small bronchoscopic biopsy is insufficient for broad NGS; clinician requests a FISH 4-probe panel to evaluate the most likely actionable rearrangements to rapidly guide therapy decisions."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung, unspecified",
+    "C34.11 - Malignant neoplasm of upper lobe, right bronchus or lung",
+    "C34.31 - Malignant neoplasm of lower lobe, right bronchus or lung",
+    "C34.91 - Malignant neoplasm of upper lobe, left bronchus or lung",
+    "C78.01 - Secondary malignant neoplasm of right lung (when testing metastatic lesion)"
+  ],
+  "billing_considerations": "0317U is a PLA/unique lab code and payer policies vary widely. Many payers require supporting pathology and documentation of medical necessity and may prefer NGS panels over single-gene or limited FISH testing—obtain prior authorization when required. Claims may be denied for lack of documentation of NSCLC, inadequate specimen, or if the payer considers the test investigational. The test may not be separately payable if bundled with other laboratory services by the same provider; confirm whether the PLA code represents a global lab service or requires modifier reporting for professional/technical components. Include specimen source, pathology accession number, and diagnosis pointer on the claim as required by the payer.",
+  "documentation_requirements": "Order and indication specifying suspected/confirmed NSCLC and reason for targeted testing, pathology report confirming tumor type and specimen source, specimen adequacy and accession details, test result report with methodology and interpretation, clinician notes documenting how results will impact treatment, and any prior authorization or medical necessity documentation required by the payer.",
+  "common_modifiers": [
+    "90 - Reference laboratory (use when testing is performed by an outside/reference lab and billing rules require this modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (use when exact same test is repeated on the same date for verification, per payer rules)",
+    "26 - Professional component (rare; use only if a separate professional interpretation component is billed distinct from the technical component and payer allows split billing)"
+  ],
+  "frequency_limitations": "There is no universal CPT frequency limit for PLA molecular tests; frequency is governed by medical necessity and payer-specific policies. Medicare and many commercial plans typically allow molecular testing at initial diagnosis and may allow repeat testing at progression or if new clinical information arises — prior authorization is often required. Check local coverage determinations (LCDs) and payer molecular testing policies for restrictions.",
+  "typical_settings": [
+    "Reference/central molecular pathology laboratories",
+    "Hospital outpatient laboratory or pathology department",
+    "Academic medical center molecular diagnostic lab",
+    "Specialty oncology clinics submitting specimens to commercial reference laboratories"
+  ]
+}

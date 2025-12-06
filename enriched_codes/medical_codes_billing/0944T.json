@@ -1,0 +1,38 @@
+{
+  "code": "0944T",
+  "short_description": "3d cntr simula trgt lvr les",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "0944T is a Category III (temporary) code that reports three-dimensional (3D) computerized simulation/target localization and treatment planning specifically for liver lesions. The service includes target (tumor) and normal tissue (organs-at-risk) segmentation and generation of 3D datasets used to guide radiation therapy delivery (for example SBRT or conformal RT planning) for hepatic lesions.",
+  "clinical_context": "This service is performed when precise 3D localization and segmentation of liver tumors and adjacent critical structures are required to design a radiotherapy treatment plan that delivers a therapeutic dose to the lesion while minimizing dose to normal liver and nearby organs (stomach, bowel, kidneys). It is commonly used in stereotactic body radiotherapy (SBRT), stereotactic ablative radiotherapy (SABR), and in complex conformal or image-guided radiation therapy for primary or metastatic liver disease.",
+  "common_use_cases": [
+    "Simulation and 3D segmentation for SBRT planning of a solitary hepatocellular carcinoma (HCC) lesion",
+    "Target localization and treatment planning for stereotactic treatment of a limited number of colorectal liver metastases",
+    "Re-planning/simulation for a liver lesion after prior local therapies (e.g., ablation) when anatomy or tumor position has changed",
+    "Pre-transplant bridging therapy planning where precise liver dosimetry is required to spare functional liver tissue"
+  ],
+  "example_scenarios": [
+    "A 68-year-old with a 3.2 cm hepatocellular carcinoma unsuitable for resection is referred for SBRT. The radiation oncologist orders a 3D simulation with contouring of the gross tumor volume (GTV), clinical target volume (CTV), planning target volume (PTV), and organs at risk (stomach, small bowel, kidneys, remaining liver) to develop a safe high-dose ablative plan.",
+    "A 55-year-old with a single metastatic lesion from colorectal cancer in segment VII of the liver after systemic therapy. A CT simulation with 3D liver and lesion segmentation is performed to create a stereotactic plan that delivers ablative dose to the metastasis while protecting normal liver function.",
+    "A 72-year-old with recurrent cholangiocarcinoma in the liver previously treated with radiofrequency ablation. Anatomy has changed and a new 3D simulation and re-contouring are required to re-plan targeted radiotherapy."
+  ],
+  "related_diagnoses": [
+    "C22.0 - Liver cell carcinoma (hepatocellular carcinoma)",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct",
+    "C22.1 - Intrahepatic bile duct carcinoma (cholangiocarcinoma)",
+    "Z85.038 - Personal history of malignant neoplasm of liver and intrahepatic bile ducts"
+  ],
+  "billing_considerations": "0944T is a Category III (temporary) code and payer recognition varies. Many commercial payers and Medicare contractors may not separately reimburse or may bundle this service into other radiation therapy planning/simulation or treatment delivery codes (for example established CPT simulation or planning codes). Common denials occur for lack of medical necessity, absence of distinct documentation of 3D segmentation and target volumes, or when the service is considered included in a global radiation therapy episode. Verify individual payer policy; if a payor does not recognize Category III codes, a related CPT I equivalent planning/simulation code may be required. Avoid double-billing when global RT planning and delivery codes are reported — check bundling edits (NCCI) and local coverage determinations.",
+  "documentation_requirements": "Medical record must include: indication and diagnosis justifying radiation, imaging used for simulation (CT/MRI/PET) with dates, signed simulation report, clear contouring/segmentation of GTV/CTV/PTV and organs-at-risk, description of immobilization/respiratory management (e.g., gating, breath-hold), dose constraints and planning objectives, name and signature of the radiation oncologist approving contours and plan, and justification for repeat simulation if applicable.",
+  "common_modifiers": [
+    "26 - Professional component (use when billing only the physician's professional component separate from technical component)",
+    "TC - Technical component (use when billing only the technical component—for example if an imaging center provides the service and the physician bills separately)",
+    "59 - Distinct procedural service (rare; only when another distinct, separate service is performed that is not bundled)",
+    "52 - Reduced services (if a reduced level of service was provided, document reason for reduction)"
+  ],
+  "frequency_limitations": "There are no universally mandated frequency limits in CPT for 0944T, but payers commonly expect this level of planning/simulation once per radiation therapy course; repeat simulations must be medically necessary (e.g., tumor/anatomic change, new immobilization) and clearly documented. Medicare and some commercial payers may not separately reimburse Category III codes — verify medical necessity and local coverage policies prior to billing.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation therapy center/cancer center",
+    "Academic medical centers with specialized RT planning facilities"
+  ]
+}

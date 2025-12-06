@@ -1,0 +1,39 @@
+{
+  "code": "90635",
+  "short_description": "H5n1 vacc drv cll cul adj im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 90635 identifies the vaccine product for Influenza A (H5N1) vaccine that is cell culture–derived and adjuvanted, reported per dose for intramuscular administration. This code describes the vaccine itself (the biological product) and does not include administration — administration is reported separately with the appropriate immunization administration CPT or payer-specific administration/G-code.",
+  "clinical_context": "This vaccine is used to provide active immunization against avian Influenza A (H5N1) strains, typically in the setting of increased risk (e.g., occupational exposure, travel to affected areas, or public health pandemic response). Its role is prophylactic: to induce protective immunity in individuals at risk of H5N1 infection or in targeted populations during an H5N1 outbreak or public health vaccination campaign.",
+  "common_use_cases": [
+    "Vaccination of laboratory or animal health workers with occupational exposure to H5N1 virus during a known exposure risk period.",
+    "Mass vaccination campaign organized by public health authorities during an H5N1 outbreak/pandemic targeting high-risk groups.",
+    "Prophylactic vaccination of travelers or deployed military personnel going to a region with active H5N1 transmission when recommended by public health authorities."
+  ],
+  "example_scenarios": [
+    "A 34-year-old research technologist who works in a high-containment virology lab is offered an H5N1 vaccine by occupational health during an institutional risk mitigation program; 90635 is billed for the vaccine product and 90471 for the administration.",
+    "Public health clinic administers H5N1 vaccine to healthcare workers during a localized avian influenza outbreak; each dose is recorded with 90635 for the product and 90471/90472 as appropriate for administration.",
+    "A traveler preparing for extended work in an affected region receives the H5N1 vaccine as part of travel medicine services; 90635 is billed for the vaccine and the claim includes the travel-related diagnosis and NDC/lot information."
+  ],
+  "related_diagnoses": [
+    "Z23 — Encounter for immunization",
+    "Z20.828 — Contact with and (suspected) exposure to other viral communicable diseases (use if documented exposure risk)",
+    "J09 — Influenza due to certain identified influenza viruses (use appropriate J09.x subcode if patient presents with H5N1 disease)",
+    "Z71.89 — Other specified counseling (when immunization counseling is documented)"
+  ],
+  "billing_considerations": "90635 is a vaccine product code and should be billed separately from administration codes (e.g., CPT 90471/90472 or payer-specific administration G-codes). Many payers require reporting of vaccine NDC/lot/manufacturer on the claim line in addition to CPT. Coverage and payment vary: H5N1 vaccines may not be part of routine immunization schedules and might be covered only under public health programs, employer/laboratory occupational health, or during declared public health emergencies; verify payer policy and need for prior authorization. Common denials arise from missing administration code, lack of appropriate diagnosis (Z23), failure to include NDC/lot/manufacturer information when required, or billing to Medicare Part B when the vaccine is not covered under Part B rules. Do not duplicate billing the vaccine product as both CPT and HCPCS if payer requires one format.",
+  "documentation_requirements": "Medical record must document the indication for vaccination, informed consent or counseling (if applicable), vaccine product name (match CPT 90635), manufacturer, NDC, lot number, dose administered, route (IM), anatomical site (e.g., right deltoid), date and time of administration, name and title of person who administered the vaccine, and any adverse reactions observed. If administering during the same visit as an E/M service, documentation must support a separate, significant, and medically necessary E/M service if billing modifier 25.",
+  "common_modifiers": [
+    "25 — Significant, separately identifiable E/M on same day (use when E/M is documented and separate from vaccine counseling)",
+    "GA — Waiver of liability statement on file (use when Medicare coverage is expected to be denied but patient accepted financial responsibility via an ABN equivalent)",
+    "GY — Item or service statutorily excluded or does not meet the definition of any Medicare benefit (use when Medicare will not cover the vaccine product)",
+    "59 — Distinct procedural service (rare; use only when another service/procedure is distinct and documentation supports separate reporting)"
+  ],
+  "frequency_limitations": "Influenza vaccines are generally administered once per influenza season; payers commonly limit routine influenza vaccine coverage to one dose per season per patient. H5N1 vaccine coverage may be further limited to specific populations, occupational indications, or declared public health responses; prior authorization or documentation of occupational risk/exposure may be required. Always check payer policy for coverage, frequency, and medical necessity criteria.",
+  "typical_settings": [
+    "Physician office / primary care clinic",
+    "Public health clinics and mass vaccination sites",
+    "Occupational health clinics and hospital employee health",
+    "Travel medicine clinics and outpatient specialty clinics",
+    "Pharmacies (where allowed by payer/state law) and community immunization events"
+  ]
+}

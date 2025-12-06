@@ -1,0 +1,41 @@
+{
+  "code": "0211U",
+  "short_description": "Onc pan-tum dna&rna gnrj seq",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0211U describes a comprehensive next‑generation sequencing (NGS) laboratory assay that performs combined DNA and RNA sequencing across a pan‑tumor gene panel to detect somatic genomic alterations (single nucleotide variants, indels, copy number changes, gene fusions, and transcript-level events) and genomic signatures relevant to oncology. The test is used to generate a consolidated molecular profile from tumor tissue (or validated liquid biopsy specimen) to inform targeted therapy selection, clinical trial enrollment, and prognostic/diagnostic decision making.",
+  "clinical_context": "This pan‑tumor DNA+RNA NGS panel is ordered when broad molecular profiling is needed for patients with advanced, recurrent, metastatic, or otherwise high‑risk solid tumors (or cancers of unknown primary) to identify actionable or resistance alterations, biomarkers such as tumor mutational burden (TMB) or microsatellite instability (MSI), and gene fusions that may be missed by DNA‑only assays. It plays a central role in precision oncology by matching patients to approved targeted agents or clinical trials and by clarifying mechanisms of therapeutic resistance.",
+  "common_use_cases": [
+    "Initial comprehensive molecular profiling for newly diagnosed advanced/metastatic solid tumor to identify targetable alterations.",
+    "Re‑biopsy or repeat testing at disease progression to identify acquired resistance mutations or new actionable fusions.",
+    "Characterization of carcinoma of unknown primary to identify tissue‑of‑origin markers or actionable alterations for therapy selection.",
+    "When previous single‑gene or limited panel testing was negative/inconclusive and broader DNA+RNA profiling is needed.",
+    "Enrollment screening for biomarker‑selected clinical trials requiring DNA and fusion detection."
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old patient with newly diagnosed metastatic non‑small cell lung adenocarcinoma—physician orders a pan‑tumor DNA+RNA NGS panel to detect EGFR, ALK/ROS1/RET fusions, MET exon 14 skipping, BRAF, KRAS, and other actionable alterations to guide first‑line targeted therapy.",
+    "A 57‑year‑old patient with metastatic colorectal cancer who progressed on standard chemotherapy—ordering the DNA+RNA panel to assess for acquired RAS mutations, HER2 amplification, BRAF V600E, and MSI/TMB status for immunotherapy or targeted options.",
+    "A 45‑year‑old patient with metastatic carcinoma of unknown primary—broad DNA and RNA profiling ordered to identify tissue‑specific markers or actionable gene fusions that could direct therapy or clinical trial eligibility."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung",
+    "C18.9 — Malignant neoplasm of colon, unspecified",
+    "C50.919 — Malignant neoplasm of unspecified site of right female breast",
+    "C80.1 — Disseminated malignant neoplasm, unspecified (advanced/metastatic disease)",
+    "C80.9 — Malignant neoplasm, unspecified (used in unknown primary or unspecified sites)"
+  ],
+  "billing_considerations": "0211U is a proprietary/PLA style laboratory code for a comprehensive DNA+RNA NGS assay. Payers often require prior authorization and documentation of medical necessity (advanced/metastatic disease or management‑changing intent). Common denials arise from lack of documented advanced stage, prior testing redundancy (duplicate panels within a non‑permitted interval), inadequate specimen/insufficient tumor content, or billing a panel in addition to single‑gene tests (which may be considered bundled). Some payers/Medicare contractors use specific local coverage determinations (LCDs) for NGS tests—ensure the test meets those LCD criteria and that the performing lab is CLIA‑certified. Verify whether the laboratory bills globally or requires separation of technical and professional components for the payer.",
+  "documentation_requirements": "Order must include clinical indication and intent (e.g., advanced/metastatic disease, progression, trial screening), relevant pathology report confirming malignant diagnosis and tumor site, specimen type and collection date, tumor cellularity/percent tumor nuclei (if tissue), prior relevant molecular test results (to avoid duplicate testing), and clinician rationale for testing. The laboratory report should include methodology (platform, DNA/RNA inputs), analytic sensitivity, list of genes/regions interrogated, detected variants with classification/actionability, recommended therapeutic/clinical trial implications, and limitations of the assay.",
+  "common_modifiers": [
+    "26 — Professional component: used if the ordering/interpretive physician bills separately for the professional interpretation (rare for reference labs; only if payer allows separate PC billing).",
+    "TC — Technical component: used if the performing laboratory or facility bills only the technical processing and another entity bills interpretation (uncommon for single‑lab claims).",
+    "90 — Reference laboratory: sometimes used by facilities when testing is performed by an outside reference lab (payer‑specific; many payers discourage or ignore modifier 90).",
+    "91 — Repeat clinical diagnostic test: used when the same test is repeated on the same date for quality control or verification; use cautiously—payers often deny duplicate testing without clear medical necessity."
+  ],
+  "frequency_limitations": "Many payers, including Medicare contractors under NGS coverage policies, restrict broad NGS panel reimbursement to patients with advanced, recurrent, refractory, metastatic solid tumors where the results will guide treatment and/or trial enrollment. Repeat testing is generally covered when there is disease progression, new primary tumor, new therapy decision point, or inadequate prior assay (e.g., insufficient tumor content); routine periodic re‑testing without clinical justification is likely to be denied. Always check payer‑specific LCDs and prior authorization rules for frequency and clinical criteria.",
+  "typical_settings": [
+    "Reference/central clinical molecular laboratories (commercial or academic) performing NGS testing",
+    "Hospital outpatient laboratories and cancer center molecular pathology labs",
+    "Specimen collection in outpatient oncology clinics or hospital ambulatory care with testing performed at a reference lab",
+    "Academic medical centers and large integrated health systems offering comprehensive cancer profiling"
+  ]
+}

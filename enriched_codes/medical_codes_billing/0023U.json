@@ -1,0 +1,40 @@
+{
+  "code": "0023U",
+  "short_description": "Onc aml dna detcj/nondetcj",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0023U is a Category III (temporary) CPT molecular laboratory code describing a qualitative test for detection or nondetection of acute myeloid leukemia (AML)–associated DNA variants in a patient specimen (reporting detected vs not detected). The assay is typically performed by a clinical molecular laboratory using targeted next‑generation sequencing (NGS) or allele‑specific PCR designed to identify residual disease or actionable somatic mutations for AML management.",
+  "clinical_context": "This test is used in the diagnosis, molecular characterization, and measurable residual disease (MRD) monitoring of patients with suspected or established acute myeloid leukemia. Results inform initial mutation profiling (to guide targeted therapies such as FLT3 or IDH inhibitors), assess treatment response or remission status after induction/consolidation therapy or hematopoietic cell transplant, and support early detection of relapse.",
+  "common_use_cases": [
+    "Initial molecular workup at diagnosis of AML to identify somatic mutations that impact prognosis and targeted therapy selection",
+    "Post‑treatment MRD surveillance to determine molecular remission (detected vs nondetected) following induction/consolidation chemotherapy or transplant",
+    "Monitoring high‑risk MDS or evolving myeloid neoplasm for clonal evolution toward AML",
+    "Assessment of suspected clinical relapse when peripheral blood or bone marrow morphology is equivocal"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old patient newly diagnosed with AML: bone marrow shows blasts; clinician orders DNA mutation testing to identify NPM1, FLT3, IDH1/2 mutations to guide targeted therapy—0023U billed for the qualitative detection result.",
+    "A 45‑year‑old patient in apparent morphological remission 30 days after induction chemotherapy: ordering physician requests molecular MRD testing to determine if leukemia‑specific DNA variants are still detectable—0023U billed and reported as 'not detected' supporting remission.",
+    "A 58‑year‑old post‑allogeneic stem cell transplant patient with rising peripheral blasts: molecular testing is ordered to detect recurrence of patient‑specific AML DNA variants—0023U used to report detection of disease indicating relapse."
+  ],
+  "related_diagnoses": [
+    "C92.0 - Acute myeloblastic leukemia (AML)",
+    "C92.11 - Acute myelogenous leukemia, in remission (used when monitoring MRD during remission)",
+    "C92.12 - Acute myelogenous leukemia, in relapse (used when evaluating suspected relapse)",
+    "D46.9 - Myelodysplastic syndrome, unspecified (used when monitoring high‑risk MDS for progression to AML)",
+    "Z51.11 - Encounter for antineoplastic chemotherapy (when testing is ordered to guide therapy)"
+  ],
+  "billing_considerations": "0023U is a Category III temporary CPT code; coverage and reimbursement policies vary widely by payer. Many commercial payers and Medicare contractors require explicit medical necessity documentation (diagnosis, prior test results and how result will influence management) and some may not pay Category III codes or may require use of proprietary test HCPCS/other billing pathways. Common denial reasons: lack of supporting diagnosis, absence of prior baseline mutation to track, missing clinical rationale for MRD testing, or bundling with other molecular tests/panels. Avoid billing duplicate molecular panel codes for the same sample; check payer policy for whether the test is considered part of a larger panel or separately payable. When the laboratory bills separate professional (interpretive) and technical components, append TC or 26 as appropriate per payer rules.",
+  "documentation_requirements": "Medical record must include: ordering provider’s indication and clinical question (diagnosis and purpose such as baseline profiling, MRD surveillance, or suspected relapse), relevant prior test results or known index mutation (if MRD monitoring), specimen type and collection date, treatment status (dates of induction/ consolidation/ transplant), informed consent for genetic/molecular testing when required, and final laboratory report with methodology, sensitivity/limit of detection, result (detected vs not detected), and interpretation commenting on clinical significance.",
+  "common_modifiers": [
+    "TC - Technical component: used when billing only the lab’s technical component and payer allows componentized billing",
+    "26 - Professional component: used when billing only the pathologist/molecular geneticist interpretation if separated by the laboratory",
+    "91 - Repeat clinical diagnostic laboratory test: used if the same test is repeated on same patient on same day for medical reasons (check payer policies)",
+    "59 - Distinct procedural service: rarely used; only if test is truly separate and unrelated to another billed procedure and payer requires it"
+  ],
+  "frequency_limitations": "Frequency limits vary by payer; many insurers require MRD testing to be limited to clinically justified intervals (for example, at key post‑treatment timepoints or when clinical suspicion exists) rather than routine daily/weekly repeats. Medicare contractors may not have a national coverage determination for Category III codes—prior authorization and documentation of necessity (e.g., baseline positive mutation and planned management changes based on results) are common requirements. Repeated testing without documented clinical rationale commonly triggers denials.",
+  "typical_settings": [
+    "Reference or specialty molecular diagnostic laboratories (commercial or hospital‑based)",
+    "Hospital outpatient laboratories and academic medical center molecular pathology labs",
+    "Oncology clinics ordering send‑out tests for AML management",
+    "Bone marrow transplant programs for post‑transplant MRD surveillance"
+  ]
+}

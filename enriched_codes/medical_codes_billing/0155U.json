@@ -1,0 +1,40 @@
+{
+  "code": "0155U",
+  "short_description": "Onc brst ca dna pik3ca gene",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0155U is a proprietary laboratory (PLA/temporary) molecular diagnostic code that describes a test for PIK3CA gene alterations in DNA from a breast cancer specimen (tumor tissue or circulating tumor DNA). The assay detects activating PIK3CA mutations that can be used as a predictive biomarker to guide targeted therapy decisions in patients with hormone receptor–positive, HER2‑negative advanced/metastatic breast cancer.",
+  "clinical_context": "PIK3CA mutation testing is performed to identify patients who may benefit from PI3K inhibitors (for example, alpelisib) in combination with endocrine therapy and to inform targeted therapy selection in advanced or metastatic breast cancer. It may be used on tumor tissue or as a liquid biopsy (ctDNA) when tissue is unavailable or to assess mutation status at progression; results directly influence systemic therapy planning.",
+  "common_use_cases": [
+    "Molecular profiling of HR+/HER2‑ metastatic breast cancer to determine eligibility for PI3K‑targeted therapy (alpelisib) after endocrine resistance",
+    "Testing when archival tumor tissue is not available or insufficient, using plasma ctDNA (liquid biopsy) to detect PIK3CA mutations",
+    "At disease progression to identify acquired PIK3CA mutations that may open targeted therapy options",
+    "Companion diagnostic testing when required by drug labeling or prior authorization policies"
+  ],
+  "example_scenarios": [
+    "A postmenopausal woman with HR+/HER2‑ metastatic breast cancer progressing on an aromatase inhibitor; provider orders PIK3CA testing on a recent tumor biopsy to determine eligibility for alpelisib plus fulvestrant.",
+    "A patient with recurrent metastatic breast cancer with no recent tissue available; clinician orders ctDNA PIK3CA testing (0155U) to noninvasively assess for actionable mutations to guide systemic therapy.",
+    "A patient with prior negative tissue testing has new progression; repeat PIK3CA testing on plasma is ordered to evaluate for an acquired PIK3CA mutation that could change treatment."
+  ],
+  "related_diagnoses": [
+    "C50.911 — Malignant neoplasm of right female breast",
+    "C50.912 — Malignant neoplasm of left female breast",
+    "C50.919 — Malignant neoplasm of breast, unspecified",
+    "Z85.3 — Personal history of malignant neoplasm of breast",
+    "C79.89 / C79.xx — Secondary malignant neoplasm (metastatic disease codes as applicable)"
+  ],
+  "billing_considerations": "PLA/temporary molecular test codes like 0155U are lab‑specific; payers may require prior authorization, medical necessity documentation, and may limit payment to certain clinical contexts (e.g., HR+/HER2‑ metastatic disease). Common denials arise from lack of documentation that results will impact treatment, use of incorrect specimen type (serum vs plasma vs tissue), testing too frequently for surveillance without documented change in management, or when an FDA‑cleared companion diagnostic is required but a non‑approved assay was used. Confirm CLIA certification of the performing lab and payer policies for PLA/novel molecular tests. Check whether the payer expects an alternative CPT molecular pathology (M) panel code or an NCD/LCD applies; some payers bundle molecular testing into broader panels and may deny separate payment if covered elsewhere in the claim.",
+  "documentation_requirements": "Medical record must include: indication for testing (clinical stage, HR/HER2 status if relevant), specimen source and date (tissue block/biopsy site or plasma and collection method), specific test ordered and rationale (e.g., to assess eligibility for PI3K inhibitor), signed test report with method and result (mutation identified or not), documentation that results affected or will affect treatment decisions (treatment plan or order), and evidence of informed consent when required by institutional or payer policy.",
+  "common_modifiers": [
+    "No professional component/technical component split typically applicable — laboratory tests are generally billed as a global service; modifiers -26 and -TC rarely apply.",
+    "-91 (Repeat clinical diagnostic laboratory test) — when the exact same test is repeated on the same day and payer allows repeat testing, include when permitted by payer rules.",
+    "-90 (Reference laboratory) — used by billing provider when test performed by an outside independent lab and payer or billing practice requires identification of reference lab services.",
+    "-59 (Distinct procedural service) — rarely used; may be applied only if payer allows distinct reporting of multiple unrelated lab services on same day and documentation supports distinctness."
+  ],
+  "frequency_limitations": "Many payers (including Medicare contractors) limit PIK3CA testing to situations where results will direct therapy (e.g., initial metastatic work‑up, at progression) and do not cover routine serial surveillance testing; check local coverage determinations (LCDs) and payer policy for frequency restrictions and requirements for treatment impact documentation. Preauthorization may be required for repeat or reflex testing.",
+  "typical_settings": [
+    "Independent clinical molecular diagnostic or reference laboratory (sent-out testing)",
+    "Hospital or health system clinical laboratory (molecular pathology lab)",
+    "Outpatient oncology clinic ordering with specimen sent to a central lab",
+    "Hospital outpatient department or ambulatory infusion/oncology center (ordering location); testing performed in the external lab"
+  ]
+}

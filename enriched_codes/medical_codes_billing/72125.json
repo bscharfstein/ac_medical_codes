@@ -1,0 +1,42 @@
+{
+  "code": "72125",
+  "short_description": "Ct neck spine w/o dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 72125 represents a computed tomography (CT) examination of the cervical spine performed WITHOUT intravenous contrast material. It covers acquisition of axial images (with/without reformats) for evaluation of the bony cervical spine and adjacent structures, and does not include contrast-enhanced phases or separate interpretation codes (professional and technical components billed separately as applicable).",
+  "clinical_context": "CT C-spine without contrast is most often used to evaluate bony injury (fracture), acute trauma, suspected cervical instability, or to better visualize osseous detail when MRI is contraindicated or not required. It complements clinical exam and plain radiographs and is frequently the imaging modality of choice in the emergency setting for high-risk trauma or preoperative bony assessment.",
+  "common_use_cases": [
+    "Acute cervical spine trauma evaluation for suspected fracture after motor vehicle collision or fall",
+    "Elderly fall with focal cervical tenderness or neurologic symptoms where rapid bony assessment is needed",
+    "Preoperative planning to assess bony anatomy and degenerative changes prior to cervical spine surgery",
+    "Evaluation of suspected cervical spine degenerative disease with prominent bony osteophytes or facet arthropathy when MRI is contraindicated"
+  ],
+  "example_scenarios": [
+    "A 45-year-old man after a high-speed motor vehicle collision arrives to the ED with neck pain and midline cervical tenderness; clinician orders CT cervical spine without contrast to assess for fracture and instability.",
+    "An 82-year-old woman who fell at home and has new-onset neck pain and focal bony tenderness; a CT C-spine without contrast is performed to evaluate for acute vertebral fracture given osteoporosis and equivocal X-rays.",
+    "A 60-year-old patient with pacemaker (MRI-incompatible) has progressive upper extremity radiculopathy; CT C-spine without contrast is obtained to evaluate foraminal narrowing and osseous pathology prior to surgical decision-making."
+  ],
+  "related_diagnoses": [
+    "S12.0XXA - Fracture of first cervical vertebra (atlas), initial encounter",
+    "S12.1XXA - Fracture of second cervical vertebra (axis), initial encounter",
+    "M50.10 - Cervical disc disorder with radiculopathy, unspecified cervical region",
+    "M47.812 - Spondylosis without myelopathy or radiculopathy, cervical region (or M47.812 variant for spondylosis with radiculopathy as appropriate)",
+    "M48.02 - Spinal stenosis, cervical region"
+  ],
+  "billing_considerations": "Separate professional and technical components exist: append modifier -26 for professional (interpretation) and -TC for technical (facility/equipment) when billed separately. If both non-contrast and contrast-enhanced phases are performed, report CPT 72127 (CT cervical spine without and with contrast) rather than billing 72125 + 72126. Many payers require clear medical necessity documentation or prior authorization for non-emergent outpatient CTs; lack of documented indication or using CT when a less costly test would suffice are common denial reasons. Avoid unbundling: do not bill CPT 72125 together with another CT of the same cervical region for the same encounter unless distinct and supported by documentation. Ensure coding matches actual procedure performed (no-contrast vs with-contrast).",
+  "documentation_requirements": "Written order with clinical indication and relevant history (e.g., mechanism of injury, focal deficits); documentation of exam performed (non-contrast), date/time, and any reason for not using contrast if relevant; radiologist’s report with findings and comparison to prior imaging if available; for trauma, documentation of assessment (midline tenderness, neuro status) supporting need for CT. If separate professional and technical components billed, ensure documentation supports both services (facility charge and interpretation). If prior authorization was required, include approval documentation.",
+  "common_modifiers": [
+    "26 - Professional component (use when billing the radiologist's interpretation separately)",
+    "TC - Technical component (use when facility bills for equipment/technologist/radiology suite)",
+    "50/RT/LT - Typically not used for single-region axial imaging but RT/LT may be used if payer requires side modifiers for procedures that are side-specific (rare for CT C-spine)",
+    "76/77 - Repeat procedure by same/other physician if the exact study is repeated for a separate reason during the same course of care (document reason)",
+    "52 - Reduced services (rare; only when a reduced study was performed and properly documented)"
+  ],
+  "frequency_limitations": "No single national Medicare CPT frequency limit, but many local coverage determinations (LCDs) and commercial payers require demonstration of medical necessity for repeat imaging and may limit frequency (for example, denials for multiple CT C-spine exams within a short interval without new clinical findings). Prior authorization may be required for non-urgent outpatient CTs. Trauma/emergent indications are generally allowable without prior authorization.",
+  "typical_settings": [
+    "Hospital emergency department / hospital outpatient radiology",
+    "Freestanding outpatient imaging center (diagnostic radiology facility)",
+    "Inpatient hospital (when patient is admitted)",
+    "Urgent care or trauma centers with on-site CT capability (less common)",
+    "Preoperative evaluation clinics where CT is arranged at an imaging facility"
+  ]
+}

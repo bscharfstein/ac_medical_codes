@@ -1,0 +1,39 @@
+{
+  "code": "0348U",
+  "short_description": "Rx metab/pcx dna 25 gen alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0348U describes a multi-gene pharmacogenomic/metabolism DNA test that analyzes 25 genes related to drug metabolism, transport, and pharmacodynamics to predict medication response and guide prescription selection or dosing. The service typically includes extraction of patient DNA, targeted genotyping or sequencing of the 25-gene panel, analytic interpretation and a clinical report that links genotype to drug-specific prescribing recommendations.",
+  "clinical_context": "This panel is used to identify inherited variants in drug-metabolizing enzymes and related pathways (for example CYP, TPMT, SLCO1B1 and others) that affect efficacy, toxicity or required dose of commonly prescribed medications. Clinicians order the test to personalize therapy (e.g., choose an antidepressant, antiplatelet, analgesic or antipsychotic) or to explain prior adverse drug reactions or treatment failures; the results may influence initial drug choice, dose adjustments or monitoring plans.",
+  "common_use_cases": [
+    "Pre-treatment pharmacogenomic assessment for psychiatric medications (antidepressants, antipsychotics) to reduce trial-and-error prescribing",
+    "Guiding analgesic/opioid selection or dose adjustments when pain control is inadequate or there is concern for adverse effects",
+    "Informing antiplatelet therapy selection (e.g., clopidogrel metabolism) in patients undergoing PCI or with cardiovascular disease",
+    "Evaluating causes of unexpected severe adverse drug reactions or lack of therapeutic effect on chronic therapies",
+    "Polypharmacy review in older adults to reduce drug–gene interactions and optimize medication regimens"
+  ],
+  "example_scenarios": [
+    "A 42-year-old woman with major depressive disorder who has failed two selective serotonin reuptake inhibitors; clinician orders the 25-gene pharmacogenomic panel to identify enzyme variants that might explain poor response and to guide selection of a third-line antidepressant.",
+    "A 68-year-old man with recent percutaneous coronary intervention (PCI) who needs antiplatelet therapy; the cardiologist orders the panel to assess CYP2C19 status and decide between clopidogrel and alternative agents.",
+    "A 55-year-old patient on multiple chronic medications with recurrent adverse drug reactions; a primary care physician orders the 25-gene test to detect clinically significant pharmacogenetic variants and reduce future medication-related harms."
+  ],
+  "related_diagnoses": [
+    "F32.9 - Major depressive disorder, single episode, unspecified",
+    "F33.1 - Major depressive disorder, recurrent, moderate",
+    "G89.29 - Other chronic pain",
+    "I48.91 - Unspecified atrial fibrillation (or use other cardiac ischemic/PCI codes when assessing antiplatelet therapy)",
+    "Z79.899 - Other long term (current) drug therapy (as a supporting code for ongoing medication management)"
+  ],
+  "billing_considerations": "0348U is a PLA/proprietary molecular diagnostic code billed by the performing laboratory; payers vary widely in coverage of multi-gene PGx panels. Common billing issues include: lack of medical necessity documentation (leading to denials), payer policies that cover single-gene PGx tests but exclude large panels, and absence of a covered ICD-10 code tied to medication management. Some payers require prior authorization or limit coverage to specific clinical indications (e.g., initial therapy decisions or after treatment failure). Ensure the performing lab's CLIA certification and payer enrollment are documented. Do not bundle this code with routine chemistry or global visit codes—laboratory PLA codes are billed separately by the lab; some payers may require modifier 90 when the ordering provider and performing lab relationships require it.",
+  "documentation_requirements": "Order must include clinical indication and relevant medication history (current/past medications and treatment failures or adverse reactions). The chart should document informed consent for genetic testing when required, the specimen source and collection date, the lab performing the test (CLIA-certified), the test report with genotype and interpreted phenotype, and a clinical plan indicating how results will affect medication selection or dosing. For payer audits, include rationale for testing (e.g., failed therapies, planned therapy with known gene–drug interactions), and any prior authorization records.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: when reporting that the service was performed by an outside (reference) lab (used per payer policy)",
+    "91 - Repeat clinical diagnostic laboratory test: for immediate repeat testing on same patient when clinically justified (check payer rules)",
+    "59 - Distinct procedural service: rarely used with standalone lab PLA codes but may be applied when bundling edits incorrectly combine services (use cautiously and only when appropriate)"
+  ],
+  "frequency_limitations": "Frequency limits depend on payer policy; many payers restrict broad pharmacogenomic panels to once per lifetime or only when there is a change in therapy or unexplained adverse reaction. Medicare and some commercial payers may consider large multi-gene panels investigational or not covered except in narrow indications; prior authorization is commonly required. Re-testing is typically disallowed unless there is documented change in indication or test technical failure.",
+  "typical_settings": [
+    "Independent clinical reference laboratory or commercial molecular diagnostics lab",
+    "Outpatient specialty clinics (psychiatry, cardiology, pain management) ordering the test",
+    "Hospital outpatient or ambulatory surgery centers when pre-procedure medication planning is required"
+  ]
+}

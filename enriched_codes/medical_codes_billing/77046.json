@@ -1,0 +1,42 @@
+{
+  "code": "77046",
+  "short_description": "Mri breast c-unilateral",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 77046 reports magnetic resonance imaging (MRI) of a single (unilateral) breast. The code covers MRI acquisition and interpretation of one breast and may be reported with or without intravenous contrast when clinically indicated.",
+  "clinical_context": "Breast MRI is performed to characterize indeterminate findings on mammography/ultrasound, assess the extent of known breast cancer, evaluate suspected recurrence after treatment, and screen high‑risk patients. Because MRI has high sensitivity for invasive disease and implant evaluation, it plays a key role in preoperative planning, problem solving when other modalities are inconclusive, and surveillance in specific high‑risk populations.",
+  "common_use_cases": [
+    "Preoperative extent-of-disease evaluation for a known malignancy in the remaining breast after contralateral mastectomy (unilateral imaging).",
+    "Problem-solving when mammogram/ultrasound show an indeterminate or suspicious lesion in one breast.",
+    "Surveillance of the remaining breast in a patient with prior unilateral mastectomy for cancer or radiation therapy.",
+    "Assessment of suspected local recurrence confined to one breast after breast-conserving therapy or reconstruction.",
+    "Evaluation of one symptomatic breast (e.g., persistent palpable mass) when imaging questions are limited to a single side."
+  ],
+  "example_scenarios": [
+    "A 52-year-old woman with prior left mastectomy for breast cancer presents with a new palpable lump in the right breast after an abnormal diagnostic mammogram and ultrasound — physician orders MRI of the right (unilateral) breast to evaluate lesion extent prior to biopsy and surgical planning.",
+    "A 38-year-old BRCA1 carrier had prophylactic left mastectomy previously and now undergoes annual MRI of the right (remaining) breast for high‑risk surveillance — MRI is performed and billed as unilateral (77046).",
+    "A 60-year-old patient treated with lumpectomy and radiation to the left breast has persistent localized enhancement on follow-up mammography suggesting possible recurrence; an MRI of the left breast is ordered to clarify the finding and guide management."
+  ],
+  "related_diagnoses": [
+    "C50.911 - Malignant neoplasm of unspecified site of right female breast (or other C50.x for laterality as applicable)",
+    "Z85.3 - Personal history of malignant neoplasm of breast",
+    "Z15.01 - Genetic susceptibility to malignant neoplasm of breast (BRCA carrier) or Z80.3 - Family history of malignant neoplasm of breast when screening high-risk",
+    "R92.8 - Other abnormal and inconclusive findings on diagnostic imaging of breast",
+    "N63 - Unspecified lump in breast"
+  ],
+  "billing_considerations": "77046 is the unilateral breast MRI code; bilateral exams should be reported with CPT 77047. Use laterality modifiers (RT/LT) to match the documented side. Payers commonly scrutinize breast MRI for medical necessity — screening MRI coverage is often limited to documented high‑risk patients (BRCA mutation, strong family history, prior chest irradiation) or specific diagnostic indications. Contrast agent administration may be billed separately depending on payer rules; some payers bundle contrast and supplies into the MRI payment. Common denials occur for: lack of documented medical necessity (e.g., routine screening without high‑risk criteria), missing laterality or mismatch between order and claim, and using unilateral code when both breasts were imaged. Verify payer-specific preauthorization requirements and coverage policies (many commercial and Medicare Advantage plans require prior auth for breast MRI).",
+  "documentation_requirements": "Order or request including clinical indication and laterality; relevant history (e.g., prior cancer, surgeries, genetic risk, abnormal mammogram/US findings); prior imaging reports for comparison (if available); informed consent (especially if contrast will be administered); technical details (sequences performed, contrast agent and dose if used, IV access); complete radiologist interpretation with comparison, findings, impression, and recommended next steps (biopsy, follow-up). If billed as screening for high-risk, documentation supporting high-risk status (genetic test result, family history, prior chest irradiation) must be in the chart.",
+  "common_modifiers": [
+    "-26 (Professional component) — when reporting only the physician interpretation separate from the facility technical component.",
+    "-TC (Technical component) — when reporting only the facility/technical portion of the study.",
+    "-RT / -LT — indicate side examined; ensure the ICD-10 laterality matches the modifier.",
+    "-76 (Repeat procedure by same physician) / -77 (Repeat procedure by another physician) — when the MRI is repeated on the same day for technical or clinical reasons.",
+    "-52 (Reduced services) — limited MRI performed (use only when documentation supports reduced service and payer allows)."
+  ],
+  "frequency_limitations": "Coverage and frequency vary by payer. Many payers (including Medicare Advantage plans and many commercial insurers) authorize annual screening MRI for women meeting high‑risk criteria; diagnostic MRIs are authorized as clinically indicated with no set frequency but must be supported by documentation. Routine annual MRI for average‑risk screening is generally not covered. Always check payer policy for preauthorization, time‑based frequency rules, and whether unilateral exams require specific justification (e.g., prior mastectomy).",
+  "typical_settings": [
+    "Hospital outpatient radiology/imaging department",
+    "Freestanding outpatient imaging center or breast imaging center",
+    "Hospital outpatient surgery center with imaging services",
+    "Physician office-based imaging suite (if MRI equipment available and accredited)"
+  ]
+}

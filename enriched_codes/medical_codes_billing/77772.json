@@ -1,0 +1,39 @@
+{
+  "code": "77772",
+  "short_description": "Hdr rdncl ntrstl/icav brchtx",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77772 describes high dose rate (HDR) remote afterloading brachytherapy delivered to an interstitial or intracavitary site, reported per day or per fraction of HDR treatment. It represents the radiation delivery portion of HDR brachytherapy using a remote afterloading device and does not in itself describe the surgical insertion or removal of applicators unless those services are separately reportable.",
+  "clinical_context": "HDR interstitial/intracavitary brachytherapy is used to deliver a high radiation dose locally with rapid fall-off to adjacent tissues; it is commonly used for gynecologic malignancies (for example cervix or vaginal tumors), selected prostate cancers, and certain head & neck or soft-tissue tumors. The procedure is part of a radiation oncologist's definitive or adjuvant treatment plan when precise localized dose escalation and tissue sparing are desired.",
+  "common_use_cases": [
+    "Intracavitary HDR brachytherapy for cervical cancer (tandem and ovoid/tandem and ring applications) billed per fraction/day",
+    "Interstitial HDR brachytherapy for prostate cancer using transperineal needle implants with remote afterloader",
+    "Vaginal cuff or vaginal vault HDR therapy for recurrent gynecologic malignancy",
+    "Interstitial HDR placement for soft tissue or head and neck tumor boost where an afterloader is used"
+  ],
+  "example_scenarios": [
+    "A 48-year-old woman with stage IIB cervical cancer receives external beam radiation followed by HDR intracavitary brachytherapy. The radiation oncologist delivers one HDR fraction via remote afterloader on a treatment day — 77772 is billed for that HDR delivery.",
+    "A 65-year-old man with locally recurrent prostate cancer undergoes an HDR interstitial implant with a remote afterloader; each day a fraction is delivered over 2 days — 77772 is reported for each day of HDR delivery.",
+    "A patient with a recurrent vaginal cuff tumor undergoes insertion of an applicator and receives HDR intracavitary brachytherapy in three daily fractions; 77772 is billed for each treatment day that the afterloaded HDR source is delivered."
+  ],
+  "related_diagnoses": [
+    "C53.9 - Malignant neoplasm of cervix uteri, unspecified",
+    "C61 - Malignant neoplasm of prostate",
+    "C54.1 - Malignant neoplasm of endometrium",
+    "C52 - Malignant neoplasm of vagina",
+    "C76.2 - Malignant neoplasm of head and neck region (site-specific codes for head/neck primaries depending on location)"
+  ],
+  "billing_considerations": "77772 is typically reported per HDR fraction/day and is separate from codes for applicator/insertion procedures, anesthesia, or operating room services which may be reported separately when supported by documentation. Many payers require distinction between the technical and professional components (modifiers 26/TC) for radiation services — check payer policies. Dosimetry, treatment planning, and physics services (e.g., 77336, 77295/77301 depending on service) may be billed in addition when performed and documented; however, some elements may be bundled into HDR delivery by payer rules. Common denials arise from lack of documentation of fractionation/dates, failure to submit the appropriate implant or removal procedure codes separately if applicable, incorrect use of professional/technical modifiers, and billing more than one 77772 per day if payer allows only one delivery per calendar day.",
+  "documentation_requirements": "Medical record should include: radiation prescription (dose per fraction, total dose, number of fractions), treatment plan and dose distribution, applicator/implant insertion and removal notes (if performed), consent for brachytherapy, simulation/imaging used for planning (CT/MR/fluoroscopy), physics quality assurance reports and afterloader treatment logs (source times/dwell positions), treatment delivery date/time and fraction number, and radiation oncologist's daily treatment note verifying delivery.",
+  "common_modifiers": [
+    "26 - Professional component (when payer requires splitting professional/technical components and the physician bills only the professional portion)",
+    "TC - Technical component (if the facility or technical service bills separately)",
+    "59 - Distinct procedural service (when an independent procedure or separate anatomical site is treated on the same day and payer requires separation)",
+    "76/77 - Repeat procedure by same/different physician (if an additional HDR delivery is provided and payer policy requires these modifiers rather than multiple units of 77772)"
+  ],
+  "frequency_limitations": "Medicare and commercial payers expect 77772 to be reported per fraction/day; verify payer-specific rules on billing multiple fractions per calendar day or combining fraction counts. Medical necessity must be established by the radiation oncologist's prescription and treatment plan; some payers require preauthorization for brachytherapy courses or for certain indications. Failure to document fractionation schedule and rationale for the number of treatments is a common reason for retrospective denials.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Free-standing radiation oncology center / freestanding brachytherapy clinic",
+    "Ambulatory surgery center or operating room (radiation delivery portion may occur in OR or treatment suite depending on workflow)"
+  ]
+}

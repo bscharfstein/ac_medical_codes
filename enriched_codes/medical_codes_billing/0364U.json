@@ -1,0 +1,40 @@
+{
+  "code": "0364U",
+  "short_description": "Onc hl neo gen seq alys alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0364U is a proprietary/temporary CPT clinical laboratory code used to report a genomic sequencing analysis algorithm that identifies tumor-specific neoantigens or oncogenic neoepitopes by comparing tumor and normal DNA/RNA sequences. The service covers the laboratory sequencing and bioinformatic algorithm that calls somatic variants, predicts neoantigen peptides, and delivers an interpreted report to guide immunotherapy decision-making or enrollment in neoantigen-directed clinical trials.",
+  "clinical_context": "This test is performed in patients with malignant solid tumors to characterize tumor mutational profile and predict neoantigens that may be targetable by personalized immunotherapies (e.g., neoantigen vaccines, adoptive T‑cell therapies) or to assess tumor mutational burden and immunogenicity. It complements standard genomic profiling by focusing on peptide-level predictions and immune relevance rather than only driver mutation identification. Results are used by oncologists and multidisciplinary tumor boards to inform therapeutic strategy, clinical trial eligibility, and patient counseling about immune-based approaches.",
+  "common_use_cases": [
+    "Workup of a metastatic solid tumor patient being evaluated for a personalized neoantigen vaccine or adoptive T-cell therapy",
+    "Advanced cancer patient with progression after standard therapy where neoantigen profiling is considered for experimental immunotherapy clinical trial enrollment",
+    "Patients with tumors of uncertain immunogenicity where neoantigen burden and predicted epitopes may influence checkpoint inhibitor consideration or combination strategies",
+    "Research or translational oncology protocols at academic centers requiring algorithmic neoantigen identification from paired tumor-normal sequencing"
+  ],
+  "example_scenarios": [
+    "A 58-year-old with metastatic melanoma progressed after anti-PD-1 therapy; the oncologist orders tumor-normal sequencing with neoantigen prediction to design a personalized neoantigen vaccine under a clinical trial.",
+    "A 65-year-old with recurrent non‑small cell lung cancer and limited standard options undergoes tumor biopsy; the lab performs sequencing and neoantigen algorithm analysis to evaluate suitability for adoptive T‑cell therapy targeting patient-specific neoepitopes.",
+    "A 72-year-old with metastatic colorectal cancer has multiplex genomic testing showing multiple nonsynonymous mutations; the team orders neoantigen prediction to prioritize candidate peptides for a phase I vaccine study."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung",
+    "C43.9 - Malignant melanoma of skin, unspecified",
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C50.919 - Malignant neoplasm of unspecified site of right female breast",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct"
+  ],
+  "billing_considerations": "0364U is billed as a clinical laboratory/genomic proprietary test and payer handling varies: some payers treat U-codes as temporary Category III (proprietary) codes while others require use of a PLA/host-specific code or deny as experimental. Common denials arise from lack of prior authorization, classification as investigational/experimental, or absence of medical necessity documentation. Check for bundling with other molecular sequencing or interpretation services (CPT molecular pathology codes 81200–81479, or other lab sequencing codes); some payers will not separately reimburse overlapping molecular sequencing activities. Ensure the performing lab is CLIA-certified; some commercial payers require testing be performed in a CPT/PLA-recognized lab or under contract with the payer.",
+  "documentation_requirements": "Medical record must contain: (1) clinical indication and relevant diagnosis supporting medical necessity; (2) prior standard testing results (e.g., prior tumor panel, IHC, MSI/TMB if available); (3) specimen source, collection date/time, and pathology confirmation of tumor content; (4) signed informed consent for genomic testing when required by institution/payer; (5) copy of the laboratory report with methodology (tumor and normal sequencing, coverage metrics), bioinformatics pipeline description, variant/neoantigen findings and interpreted recommendations; and (6) documentation of ordering provider discussion of results and treatment plan.",
+  "common_modifiers": [
+    "TC (Technical component) - when billing only the lab's technical work is separated by contract/payer",
+    "26 (Professional component) - when billing only the professional/interpretive component, where accepted by payer",
+    "90 (Reference laboratory) - when the test is performed by an outside reference laboratory and payer requires reference lab reporting",
+    "91 (Repeat clinical diagnostic lab test) - if the same test is repeated on the same day for quality control or verification, per payer rules (use cautiously and document reason)"
+  ],
+  "frequency_limitations": "Many payers require prior authorization and will limit frequency to clinically necessary intervals (e.g., new analysis only when there is new progression, change in therapy, or new tissue sample). Medicare and commercial payers commonly consider comprehensive neoantigen prediction/tests investigational unless linked to an FDA‑cleared indication or supported by a local coverage determination; expect case-by-case review and potential denials without strong medical necessity and documentation. Rebilling for repeats generally requires documentation of changed clinical status or new specimen.",
+  "typical_settings": [
+    "Reference/centralized molecular diagnostic laboratory",
+    "Hospital outpatient laboratory associated with an academic medical center",
+    "Specialty oncology clinics coordinating with commercial genomic labs",
+    "Clinical trial or translational research laboratories (when ordered per trial protocol)"
+  ]
+}

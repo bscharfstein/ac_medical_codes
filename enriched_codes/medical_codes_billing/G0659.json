@@ -1,0 +1,41 @@
+{
+  "code": "G0659",
+  "short_description": "Drug test def simple all cl",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "G0659 is a Medicare-level HCPCS G‑code that represents a definitive (confirmatory) drug test reported as a “simple” definitive procedure covering all drug classes for the specimen. It is used to report laboratory testing that identifies and quantifies specific drugs/metabolites by definitive methodologies (for example, GC/MS or LC/MS) rather than presumptive immunoassay screens.",
+  "clinical_context": "Definitive drug testing is performed to confirm and specify the presence and concentration of drugs or metabolites after a positive or inconclusive presumptive screen, in clinical management of substance use disorders, pain management programs, or forensic/occupational testing when precise identification is required. The result can guide treatment decisions (dose adjustments, medication changes, compliance determination) and provides legally defensible results when chain-of-custody procedures are used.",
+  "common_use_cases": [
+    "Confirmatory testing after a positive urine/blood presumptive (immunoassay) screen in pain management or opioid treatment programs",
+    "Monitoring adherence or diversion in patients on chronic opioid therapy or MAT (medication-assisted treatment)",
+    "Forensic/occupational testing where definitive identification and quantification of specific drugs/metabolites is needed",
+    "When a provider requests specific analyte confirmation to guide clinical decision-making (e.g., differentiating between drugs with cross-reactivity on screens)"
+  ],
+  "example_scenarios": [
+    "A 45-year-old patient on chronic opioid therapy has a urine immunoassay screen that is positive for opioids; the clinician orders a definitive LC‑MS/MS test to confirm the specific opioid(s) and quantify levels before changing therapy — G0659 would be billed for the confirmatory test.",
+    "A patient enrolled in an opioid treatment program has an unexpected presumptive screen showing amphetamines; the sample is sent for definitive GC‑MS confirmation with chain-of-custody documentation for program compliance and possible disciplinary action — G0659 is appropriate for the definitive assay.",
+    "An emergency department patient with altered mental status has an initial toxicology screen that is non‑specific; the clinician orders definitive testing to identify and quantify specific sedative/hypnotic agents to guide treatment — the lab bills G0659 for the definitive analysis."
+  ],
+  "related_diagnoses": [
+    "Z51.81 - Encounter for therapeutic drug monitoring",
+    "F11.20 - Opioid dependence, uncomplicated",
+    "F19.20 - Other psychoactive substance dependence, uncomplicated",
+    "T40.2X5A - Poisoning by other opioids, initial encounter (example acute intoxication)",
+    "Z71.41 - Screening and counseling for substance use"
+  ],
+  "billing_considerations": "Do not bill a presumptive screen (e.g., CPT 80305/80306/80307 or equivalent) and a definitive test for the same specimen as if they are duplicative services inappropriately—many payers will allow a definitive test only when a presumptive test is positive or clinical necessity is documented. Medicare/MACs may require use of specific CPT/HCPCS mappings (definitive drug testing commonly maps to CPT codes in the 80320–80377 range) and may substitute local G‑codes for billing; verify your MAC policy. Chain-of-custody specimens for forensic testing can require different billing or documentation and may be denied if custody is not documented. Common denials occur for lack of medical necessity, missing provider order, or failure to show that a presumptive screen produced a positive/inconclusive result warranting confirmation. Also verify whether the performing lab is CLIA-certified for the methodology used—non‑CLIA or waived-test rules differ and can affect payment.",
+  "documentation_requirements": "Medical record must include: provider order for the definitive test with clinical indication; source and type of specimen and collection date/time; results of any prior presumptive screens (if applicable) and rationale for confirmation; methodology used (when relevant, e.g., LC‑MS/MS, GC‑MS); chain-of-custody documentation for forensic/occupational testing; interpretation of results and how results impacted clinical management; performer/lab name and CLIA certification number when required by payer.",
+  "common_modifiers": [
+    "91 - Repeat clinical diagnostic laboratory test (used when same test is repeated on the same day for a new specimen; check payer rules)",
+    "90 - Reference (outside) laboratory (used to indicate testing performed by an outside lab when required by payer)",
+    "59 (or X{E,B,U}) - Distinct procedural service (rarely used; only when multiple distinct lab services on same day meet modifier criteria and payer allows)",
+    "QW - CLIA waived test (not typically used with definitive tests; included to emphasize that QW is for waived presumptive tests only)"
+  ],
+  "frequency_limitations": "Coverage is based on medical necessity; Medicare and many commercial payers will limit payment to situations where a presumptive screen is positive/inconclusive or where clinical justification for definitive testing is documented. Payers may limit the number of tests per time period for routine surveillance (e.g., periodic monitoring) and require documentation for each test beyond typical intervals. Check specific MAC/local payor policies for yearly or per‑episode frequency caps and prior authorization requirements for high-volume testing.",
+  "typical_settings": [
+    "Clinical/independent reference laboratory (outpatient lab)",
+    "Hospital outpatient laboratory",
+    "Physician office or clinic sending specimens to a reference lab",
+    "Substance abuse treatment programs / opioid treatment programs",
+    "Occupational medicine/forensic testing centers"
+  ]
+}

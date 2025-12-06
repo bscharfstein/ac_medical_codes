@@ -1,0 +1,39 @@
+{
+  "code": "0196U",
+  "short_description": "Lu gnotyp bcam exon 3",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0196U is a proprietary laboratory analysis (PLA) code for a targeted molecular genotyping assay performed on lung-derived specimens that interrogates sequence variants in exon 3 of the gene indicated in the short description (exon-targeted genotyping). The test reports detected single-nucleotide variants/indels in that exon to inform tumor characterization and potential therapeutic or investigational decision-making.",
+  "clinical_context": "This molecular test is ordered as part of tumor molecular profiling for patients with suspected or confirmed lung cancer (commonly non–small cell lung cancer) to identify mutations in a specific exon that can have diagnostic, prognostic, or predictive implications. Results are used to guide targeted therapy selection, determine eligibility for clinical trials, or explain atypical tumor behavior; it can be ordered on formalin-fixed paraffin-embedded (FFPE) tissue, cytology specimens, or, when validated, plasma (liquid biopsy).",
+  "common_use_cases": [
+    "Initial molecular profiling of a newly diagnosed advanced non–small cell lung cancer to identify actionable mutations.",
+    "Testing of a progressing or recurrent lung tumor to identify resistance mutations after targeted therapy.",
+    "Reflex testing from a pathology laboratory when histology suggests a tumor subtype associated with exon 3 variants.",
+    "Enrollment/eligibility testing for a clinical trial requiring identification of a specific exon 3 variant."
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient with biopsy-proven adenocarcinoma of the lung (stage IV) — oncologist orders exon 3 genotyping to identify potential actionable mutations before selecting first-line targeted therapy.",
+    "A 57-year-old patient previously treated with targeted therapy for lung cancer experiences disease progression; physician orders exon 3 genotyping on a new biopsy to look for secondary/resistance mutations.",
+    "A patient with a small biopsy sample and limited tumor tissue needs focused testing for exon 3 variants to conserve tissue while obtaining key molecular information for treatment planning."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "C34.11 - Malignant neoplasm of upper lobe, right bronchus or lung",
+    "C34.12 - Malignant neoplasm of upper lobe, left bronchus or lung",
+    "C78.00 - Secondary malignant neoplasm of unspecified lung",
+    "Z85.118 - Personal history of malignant neoplasm of bronchus and lung"
+  ],
+  "billing_considerations": "0196U is a PLA code and should be billed by the performing laboratory; coverage and payment are payer-specific and often subject to local coverage determinations (LCDs) or medical policy for molecular testing. Confirm whether the payer requires prior authorization or limits testing to specific clinical indications. Common denials arise from lack of documented medical necessity (no supporting diagnosis), incomplete pathology/specimen documentation, duplicate testing without justification, or billing the test under an inappropriate CPT/PLA code. If the laboratory performs only the technical component or refers testing to another lab, use appropriate modifiers (see modifiers section) per payer rules. Do not bundle with other molecular tests unless payer allows; many payers expect separate line items for distinct assays.",
+  "documentation_requirements": "The medical record must include: clinical indication for the test (diagnosis and clinical rationale), pathology/cytology report confirming specimen origin and adequacy, specimen type and collection date, written test order or request, informed consent when germline testing is possible, test methodology and performance characteristics (in laboratory report), and a clear interpretation of results with implications for treatment or further testing. Retain chain-of-custody/quality information for the specimen and any documentation of prior molecular test results if relevant.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (when another laboratory performs the test for the billing lab)",
+    "91 - Repeat clinical diagnostic laboratory test (when an identical test is repeated on the same day for validation or QC, per payer rules)",
+    "TC / 26 - Technical component (TC) or Professional component (26) may be used only if payer requires separate reporting of components; many clinical laboratories bill globally and do not append these modifiers"
+  ],
+  "frequency_limitations": "There is no universal Medicare frequency limit for PLA molecular assays; coverage and repeat-testing intervals are payer-specific and often governed by medical necessity (e.g., re-test on progression, new primary, or insufficient prior sample). Some payers require documentation showing clinical change (progression or treatment change) to justify repeat testing. Check applicable LCDs, local medical policy, and any prior authorization requirements before billing.",
+  "typical_settings": [
+    "Independent clinical molecular diagnostic laboratory / reference laboratory",
+    "Hospital outpatient laboratory (molecular pathology lab)",
+    "Academic medical center or cancer center molecular diagnostics lab",
+    "Pathology/cytology laboratory that performs reflex or panel testing"
+  ]
+}

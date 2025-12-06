@@ -1,0 +1,40 @@
+{
+  "code": "0298U",
+  "short_description": "Onc pan tum whl trns seq rna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0298U describes a laboratory proprietary/PLA service for pan-tumor whole-transcriptome RNA sequencing performed on tumor tissue to assess gene expression, gene fusions, and transcript variants across the whole transcriptome. The assay is used to generate a comprehensive RNA profile from a tumor specimen, producing a clinical report with actionable findings (e.g., fusions, expression-based biomarkers) to inform diagnosis, targeted therapy selection, or clinical trial eligibility.",
+  "clinical_context": "Whole-transcriptome RNA sequencing is performed when more comprehensive transcript-level information is needed than is available from targeted DNA panels or single-gene tests. It addresses clinical situations such as identification of actionable gene fusions, detection of expressed oncogenic drivers, tumor classification/diagnostic clarification, and guidance for targeted therapies or enrollment in biomarker-driven clinical trials. In oncology care, it is commonly applied for advanced, recurrent, or metastatic solid tumors or unclear primary site cancers where transcriptomic data may change management.",
+  "common_use_cases": [
+    "Advanced or metastatic solid tumor where prior targeted DNA testing was inconclusive and additional fusion/expression data may identify targeted therapy options",
+    "Tumor of unknown primary — to aid in tumor classification and possible site-of-origin determination using expression signatures",
+    "Suspected gene fusion–driven cancers (e.g., sarcomas, select lung cancers) where RNA sequencing can detect fusions missed by DNA-only methods",
+    "Patient being considered for enrollment in a biomarker-driven clinical trial that requires whole-transcriptome or fusion status"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with metastatic lung adenocarcinoma who is negative for common DNA driver mutations on targeted NGS; clinician orders whole-transcriptome RNA sequencing to search for rare or novel ALK/ROS1/RET or NTRK fusions that would indicate targeted therapy or trial eligibility.",
+    "A 45-year-old with high-grade soft tissue sarcoma where immunohistochemistry and morphology are inconclusive; the oncologist orders whole-transcriptome RNA sequencing to detect characteristic fusion transcripts that confirm tumor subtype and direct therapy.",
+    "A 70-year-old with metastatic carcinoma of unknown primary after standard workup; whole-transcriptome RNA profiling is ordered to help predict tissue of origin and identify potential tissue-specific actionable targets."
+  ],
+  "related_diagnoses": [
+    "C80.1 - Malignant (primary) neoplasm, unspecified",
+    "C34.90 - Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct",
+    "C50.912 - Malignant neoplasm of unspecified site of right female breast",
+    "C76.9 - Malignant neoplasm of other and ill-defined sites"
+  ],
+  "billing_considerations": "0298U is a proprietary/PLA laboratory code and may be subject to payer-specific coverage, prior authorization, and billing rules. Many commercial payers and lab benefit managers require documentation of advanced/metastatic disease or that results will change management; Medicare contractors may limit coverage under Molecular Diagnostic (MolDx) LCDs — check the applicable LCD and local policy. Common denial reasons include lack of documented medical necessity, missing prior testing that would be required (e.g., absence of prior standard-of-care mutation testing), or missing pathology/biopsy documentation. Ensure the performing lab's CLIA number and NPI are on the claim, use the lab's published test name and proprietary code mapping (if payer requires), and append appropriate modifiers only when required by payer (see modifiers below). Avoid double billing: do not bill overlapping targeted RNA/DNA panel CPTs for the same specimen when payers consider them inclusive; verify bundling rules.",
+  "documentation_requirements": "Medical record must include: treating physician's order with clinical indication, relevant history (stage, prior therapies), pathology report and specimen source (biopsy or resection and tumor cellularity/purity), date of specimen collection, prior molecular testing results (if applicable), documentation of how results will influence treatment or trial eligibility, and the lab report with methodology, limitations, and interpreted results. For audit defense, retain pathology slides/blocks/FFPE block identifiers and chain-of-custody for the specimen. If payer requires, include evidence of informed consent for genomic testing.",
+  "common_modifiers": [
+    "TC — Technical component: used if the technical component (sequencing/processing) is billed separately by a performing laboratory that is different from the billing provider",
+    "26 — Professional component: used if a separate billing provider bills only the professional interpretation of the test report (rare for most commercial reference labs)",
+    "90 — Reference laboratory: sometimes used when specimen is sent to an outside reference lab (payer-specific; many payers discourage routine use)",
+    "GA/GR/GY — Preauthorization/ABN modifiers: GA (no expected coverage, ABN on file) or GY (statutory exclusion) or GR (Medicare auto-denial after prior auth) where applicable per payer rules"
+  ],
+  "frequency_limitations": "Coverage and frequency vary: many payers limit whole-transcriptome or pan-tumor sequencing to a single event per primary tumor or once per disease progression unless a new biopsy or disease progression is documented. Medicare/MolDx jurisdictions may require evidence of clinical necessity and may restrict repetitive testing unless management would change (e.g., new biopsy at progression). Always check the individual payer's molecular diagnostics policy and obtain prior authorization when required.",
+  "typical_settings": [
+    "Reference/central clinical molecular laboratories (sent-out testing from clinics)",
+    "Hospital outpatient laboratory or pathology department (for samples processed in-house)",
+    "Academic medical centers and comprehensive cancer centers",
+    "Oncology clinics that collect specimens and send to commercial/academic labs"
+  ]
+}

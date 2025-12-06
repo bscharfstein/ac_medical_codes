@@ -1,0 +1,38 @@
+{
+  "code": "75635",
+  "short_description": "Ct angio abdominal arteries",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 75635 describes computed tomographic angiography (CTA) of the abdominal arteries — a CT study performed with intravenous contrast and image postprocessing to visualize the abdominal aorta and its major visceral and renal arterial branches. The code includes contrast administration, multiphase imaging as indicated, and any required image reconstruction/3D postprocessing used to evaluate vessel lumen, stenosis, aneurysm, dissection, or traumatic injury.",
+  "clinical_context": "CTA abdomen is performed to noninvasively evaluate vascular pathology of the abdominal aorta and branch vessels (renal, mesenteric, iliac arteries) when there is clinical concern for aneurysm, dissection, stenosis, occlusion, embolic or thrombotic disease, mesenteric ischemia, or vascular trauma. It plays a central role in diagnosis, preoperative planning (for example EVAR planning), surveillance after endovascular repair, and urgent assessment in acute abdominal/vascular presentations.",
+  "common_use_cases": [
+    "Evaluation and sizing of an abdominal aortic aneurysm (AAA) for surgical or endovascular planning",
+    "Workup of suspected acute or chronic mesenteric ischemia (postprandial pain, weight loss, acute abdomen)",
+    "Assessment of renal artery stenosis in the setting of resistant hypertension or declining renal function",
+    "Trauma/penetrating injury with concern for vascular injury to abdominal vessels",
+    "Post-endovascular aneurysm repair (EVAR) surveillance to assess for endoleak or graft integrity"
+  ],
+  "example_scenarios": [
+    "A 72-year-old man with known 4.5 cm abdominal aortic aneurysm presents for preoperative planning; CTA abdomen (75635) is ordered to measure aneurysm diameter, aortic neck morphology, and iliac access for EVAR.",
+    "A 65-year-old woman with severe postprandial abdominal pain and weight loss undergoes CTA abdomen (75635) to evaluate for mesenteric arterial stenosis/occlusion and to identify appropriate revascularization targets.",
+    "A 58-year-old man after a motor vehicle collision with hypotension and abdominal tenderness; CTA abdomen (75635) is performed emergently to look for active arterial bleeding or vascular injury to the aorta and visceral branches."
+  ],
+  "related_diagnoses": [
+    "I71.3 - Abdominal aortic aneurysm, without rupture",
+    "I71.4 - Abdominal aortic aneurysm, ruptured",
+    "K55.0 - Acute vascular disorders of intestine (acute mesenteric ischemia)"
+  ],
+  "billing_considerations": "75635 is a CTA-specific code that includes contrast and postprocessing; do not also bill routine nonvascular CT of the abdomen (74150/74160/74170) for the same anatomical service unless there is separate, documentable clinical necessity for a nonvascular study — in which case append modifier 59 (or appropriate X{EPSU} modifier per payer rules) and document clear distinct indications. Use -TC and -26 to split technical and professional components when applicable. Common denials arise from lack of documented medical necessity, missing renal function/contrast safety documentation, or bundling edits when both nonvascular CT and CTA are billed without appropriate modifiers. Some payers require prior authorization for CTA for surveillance or elective indications; verify payer policies for frequency and indications.",
+  "documentation_requirements": "Order and indication in the medical record documenting why vascular imaging is needed; relevant clinical history and symptoms (e.g., pulsatile mass, postprandial pain, trauma); pre-procedure contrast safety (e.g., recent eGFR/creatinine, allergy assessment) and informed consent for contrast if required by institution; technique description (contrast volume, phases, scanner/parameters, postprocessing/3D reconstructions); comparison studies if available; and a signed radiologist report with findings, measurements, impression, and recommendations.",
+  "common_modifiers": [
+    "26 — Professional component (interpretation) when billing only the physician interpretation",
+    "TC — Technical component when billing only the facility/scanner (no interpretation)",
+    "59 or XU/XE/XS — Distinct procedural service when CTA is separate from another CT study on same day (use per payer guidance; document distinct clinical reasons)",
+    "RT/LT — Right/Left (rarely used for vascular CTA unless payer requires side-specific reporting for discrete procedures)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require documentation of medical necessity for repeat CTA studies. Surveillance intervals are often dictated by clinical guidelines (e.g., post-EVAR imaging commonly at 1 month, 6 months, 12 months then annually) — however payer-specific prior authorization may be required for repeated contrast CTs. Repeated CTA within short intervals without change in clinical status or clear justification is a common reason for denial.",
+  "typical_settings": [
+    "Hospital outpatient radiology department / outpatient imaging center",
+    "Emergency department / inpatient hospital (for urgent or trauma indications)",
+    "Ambulatory surgery center or specialized vascular imaging center (less common for CTA due to IV contrast and monitoring requirements)"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "P9612",
+  "short_description": "Catheterize for urine spec",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "P9612 describes the performance of catheterization specifically for the purpose of obtaining a urine specimen (typically via straight/intermittent catheterization) for laboratory testing. It is a HCPCS/P-code used to identify the service of obtaining a sterile or otherwise clinically indicated urine specimen when other collection methods (e.g., clean-catch) are not possible or appropriate.",
+  "clinical_context": "This service is performed when a sterile or reliable urine specimen is required for diagnostic testing (e.g., urinalysis, urine culture, cytology) and the patient cannot provide an uncontaminated midstream sample. It is commonly used in infants, non‑toilet‑trained children, incontinent or immobilized adults, or when collection via catheter port is medically necessary; collecting an uncontaminated specimen helps direct appropriate antimicrobial therapy and guides further diagnostic work-up.",
+  "common_use_cases": [
+    "Infant or toddler with fever where a sterile urine culture is needed and clean‑catch is not feasible",
+    "Patient with altered mental status or severe mobility limitations who cannot provide a midstream specimen",
+    "Pre‑antibiotic urine culture in a patient with suspected UTI who is incontinent or catheterized and requires a replacement/port specimen",
+    "Obtaining a specimen for cytology or specialized testing when contamination would invalidate results"
+  ],
+  "example_scenarios": [
+    "A 9‑month‑old presents to the ED with fever and no focal source; the clinician orders a urine culture. A straight catheterization is performed to obtain a sterile sample for culture because the child cannot provide a clean‑catch specimen.",
+    "An 82‑year‑old nursing home resident with dementia and new onset fever cannot cooperate with a midstream collection. A nurse performs catheterization to collect urine for urinalysis and culture prior to initiating antibiotics.",
+    "A hospitalized patient with an indwelling Foley has suspected catheter‑associated infection. The Foley is changed and a catheterized specimen from the newly placed catheter is obtained for culture to guide therapy."
+  ],
+  "related_diagnoses": [
+    "N39.0 — Urinary tract infection, site not specified",
+    "R31.0 — Gross hematuria (visible hematuria) / Hematuria",
+    "R33.9 — Retention of urine, unspecified",
+    "R65.20 / A41.x — Sepsis due to urinary source (when urine source suspected, code sepsis plus underlying infection)",
+    "R82.72 / R82.71 — Abnormal urine findings (e.g., pyuria, bacteriuria) or suspected bacteriuria (documentation dependent)"
+  ],
+  "billing_considerations": "Payer policies vary: some pay separately for catheterization for specimen collection while others bundle it into the laboratory collection fee or the visit/room charge. Many denials occur because documentation does not support medical necessity (no reason why clean‑catch was not used) or because the catheterization is considered part of another billed procedure (e.g., insertion of an indwelling catheter, surgery). Verify local payer rules and lab contracts—some labs include collection in their fee schedule while Medicare contractors may not allow separate payment in certain settings. Ensure the service is not incorrectly billed when an indwelling catheter is already in place and a routine port draw is performed (different rules apply).",
+  "documentation_requirements": "Medical record must include: a physician or authorized practitioner order for urine specimen collection by catheter; clinical indication explaining why a non‑catheter (midstream) specimen is not possible or appropriate; documentation of informed consent when required; who performed the catheterization and their credentials; date/time of procedure; type of catheter and sterile technique used; and labeling/chain‑of‑custody/transport details for the specimen if applicable (especially for cultures or legal testing).",
+  "common_modifiers": [
+    "59 (Distinct procedural service) — when catheterization is a separate and distinct service from other procedures performed at the same encounter (use with caution and per payer rules)",
+    "XE/XS/XU (Medicare HCPCS modifier alternatives to 59) — when meeting the specific requirements for distinct procedural services under Medicare",
+    "25 (Significant, separately identifiable E/M) — if a separate E/M is provided at the same visit and meets documentation requirements (apply per CPT/HCPCS guidance)",
+    "76/77 (Repeat procedure) — where a repeated catheterization is medically necessary and must be reported as a repeat procedure (follow payer-specific rules)"
+  ],
+  "frequency_limitations": "No universal CPT/HCPCS frequency limit, but payers commonly review repeated or frequent catheterizations for medical necessity due to infection risk. Medicare and other payers may deny repetitive billing if documentation does not justify repeated collections within a short time frame; some payers require prior authorization or additional documentation for repeated specimen catheterizations. Follow payer-specific LCD/NCD guidance.",
+  "typical_settings": [
+    "Emergency department",
+    "Physician office / outpatient clinic",
+    "Inpatient hospital (when performed outside bundled procedure) or on admission if medically necessary",
+    "Skilled nursing facility / long‑term care (by qualified staff with order)",
+    "Clinical laboratory collection sites affiliated with hospitals or independent labs (per lab/payer arrangements)"
+  ]
+}

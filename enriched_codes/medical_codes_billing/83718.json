@@ -1,0 +1,39 @@
+{
+  "code": "83718",
+  "short_description": "Assay of lipoprotein [only when billed with ICD-10-CM code Z13.6]",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 83718 is a clinical laboratory assay code used to report a direct lipoprotein measurement performed to evaluate lipoprotein concentrations relevant to cardiovascular risk (commonly a direct LDL or specific lipoprotein fraction measurement). When reported as a preventive screening test it is typically billed in conjunction with ICD-10-CM code Z13.6 (encounter for screening for cardiovascular disorders).",
+  "clinical_context": "This test is ordered to assess a patient’s atherogenic lipoprotein burden for cardiovascular risk stratification, to screen asymptomatic patients, or to clarify lipid status when standard lipid panel results are inaccurate or cannot be used (for example, non-fasting samples or patients with hypertriglyceridemia). It supports diagnostic and treatment decisions such as initiating or adjusting lipid-lowering therapy and guiding lifestyle interventions.",
+  "common_use_cases": [
+    "Preventive cardiovascular screening in an asymptomatic adult (billed with Z13.6)",
+    "Evaluation of LDL or specific atherogenic lipoprotein fractions when fasting triglycerides are very high and calculated LDL is unreliable",
+    "Baseline or monitoring measurement in patients with known hyperlipidemia when a direct lipoprotein assay is indicated",
+    "Assessment in patients with a strong family history of premature coronary artery disease or familial hypercholesterolemia"
+  ],
+  "example_scenarios": [
+    "A 52-year-old asymptomatic man attends a preventive visit; clinician orders a direct lipoprotein assay to screen cardiovascular risk and bills 83718 with diagnosis Z13.6.",
+    "A 45-year-old woman with triglycerides of 650 mg/dL has an unreliable calculated LDL; the clinician orders a direct LDL/lipoprotein assay to guide therapy (83718) and documents medical necessity.",
+    "A patient with known familial hypercholesterolemia is being evaluated for therapy effectiveness; a direct lipoprotein measurement (83718) is ordered to monitor lipoprotein levels and treatment response."
+  ],
+  "related_diagnoses": [
+    "Z13.6 (Encounter for screening for cardiovascular disorders)",
+    "E78.0 (Pure hypercholesterolemia)",
+    "E78.2 (Mixed hyperlipidemia)",
+    "E78.01 (Familial hypercholesterolemia)",
+    "E78.5 (Hyperlipidemia, unspecified)"
+  ],
+  "billing_considerations": "Verify payer policy before billing as payers vary on coverage and preventive screening criteria. Do not bill 83718 in duplicate with an overlapping lipid panel (CPT 80061) when payers consider the lipoprotein assay included — many payers bundle direct LDL with a lipid panel or disallow duplicate lipid tests on the same date of service. For preventive screening, include Z13.6 or the payer-specified screening diagnosis; failure to use the correct diagnosis or to meet age/risk criteria commonly triggers denials. If the test is performed by a reference lab, follow payer rules for reporting (some require modifier 90). Common denial reasons: absence of order, missing diagnosis, test billed too frequently, or billing when a standard lipid panel already reported equivalent analytes.",
+  "documentation_requirements": "Document a signed lab order with clinical rationale (screening vs diagnostic), indication and associated diagnosis code (e.g., Z13.6 or specific hyperlipidemia code), specimen source and collection date/time, result values, and clinician interpretation or follow-up plan (counseling, medication changes). For preventive screening, document patient eligibility (age, risk factors) and that the encounter was a screening visit. If test was ordered because calculated LDL was invalid, document the reason (eg, high triglycerides) to support medical necessity.",
+  "common_modifiers": [
+    "91 (Repeat clinical diagnostic laboratory test) — when the same test is repeated on the same day for valid clinical reasons",
+    "90 (Reference (outside) laboratory) — when another laboratory performed the test and payer requires identification of reference lab billing",
+    "26 / TC — generally not used for most clinical laboratory tests because labs bill globally; may be used only if payer specifically allows separate professional (26) or technical (TC) component billing for this assay"
+  ],
+  "frequency_limitations": "Frequency limits depend on payer. Many commercial plans and Medicare have preventive screening intervals or age-based criteria; Medicare historically limits routine lipid screening at defined intervals and may require specific risk criteria — always confirm current payer guidelines. Repeats should be medically justified (eg, to confirm unexpectedly high values or to guide treatment changes); overuse can lead to denials.",
+  "typical_settings": [
+    "Hospital outpatient laboratory",
+    "Independent / reference clinical laboratory",
+    "Physician office with on-site lab or point-of-care testing (if CLIA-certified)",
+    "Ambulatory clinic or health system outpatient lab"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "Q2034",
+  "short_description": "Agriflu vaccine",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "Q2034 is an HCPCS Level II (Q-code) that identifies a specific influenza vaccine product (product-specific code for the Agriflu influenza vaccine). It is used to report the vaccine product itself on medical claims; the vaccine administration (the act of giving the shot) is reported separately with the appropriate CPT immunization administration code.",
+  "clinical_context": "This code is used when administering the seasonal influenza vaccine to prevent influenza infection and its complications. Influenza vaccination reduces morbidity and mortality, is recommended annually for most patients (including high-risk groups such as the very young, elderly, pregnant people, and those with chronic medical conditions), and is part of routine preventive care and public health immunization efforts.",
+  "common_use_cases": [
+    "Annual seasonal influenza vaccination for adults and children when the Agriflu product is administered",
+    "Vaccination clinics (office, pharmacy, public health) offering product-specific doses where product is billed separately from administration",
+    "Immunizing high-risk patients (e.g., chronic lung disease, diabetes, immunocompromised) to reduce risk of influenza complications",
+    "Pediatric initial two-dose series in children <9 years when Agriflu is the product used for one or both doses"
+  ],
+  "example_scenarios": [
+    "A 68-year-old Medicare beneficiary presents to a primary care clinic for their annual influenza vaccine; the clinic documents administration and bills Q2034 for the Agriflu vaccine product and the appropriate CPT code for administration.",
+    "A 4-year-old child who has never received influenza vaccine requires two doses this season; the practice documents both doses and bills Q2034 for each vaccine product dose given on the applicable dates along with the administration codes.",
+    "A pregnant patient at 24 weeks gestation receives the seasonal influenza shot during a prenatal visit; the clinic documents vaccine name, lot number, route/site, and administers and bills Q2034 (vaccine product) plus the administration CPT code."
+  ],
+  "related_diagnoses": [
+    "Z23 (Encounter for immunization)",
+    "J45.909 (Unspecified asthma, uncomplicated)",
+    "J44.9 (Chronic obstructive pulmonary disease, unspecified)",
+    "E11.9 (Type 2 diabetes mellitus without complications)",
+    "N18.9 (Chronic kidney disease, unspecified)"
+  ],
+  "billing_considerations": "Q2034 bills for the vaccine product only; administration is billed separately (commonly CPT 90471–90474 or the payer-specific immunization administration codes). Payers vary: some require HCPCS product code plus NDC and unit of measure on the claim or in electronic fields; others may require only the NDC. Medicare typically covers one influenza vaccine per season (Part B) and pays for both the product and administration when billed correctly. Common denial reasons include missing NDC/lot number on the claim or in supporting documentation, duplicate billing (more than allowed doses per season), billing administration when the vaccine was state-provided (state-supplied vaccines may require a special modifier or different billing process), or failing to add modifier 25 when an E/M visit was billed the same day without being separately identifiable. Verify yearly payer bulletins since product-specific codes and coverage rules change seasonally.",
+  "documentation_requirements": "Medical record must show date of immunization, vaccine name and manufacturer (or HCPCS product code), lot number, expiration date (if available), NDC (if collected and payer requires), dosage given, route (e.g., IM) and site (e.g., left deltoid), name and title of person administering the vaccine, informed consent or counseling documentation (if required), and indication/diagnosis code (e.g., Z23). For pediatric two-dose schedules, document reason for second dose (e.g., first-season two-dose recommendation) and the interval between doses.",
+  "common_modifiers": [
+    "25 — Significant, separately identifiable E/M service on the same day as vaccination (when applicable)",
+    "LT/RT — Left or right site modifiers when payer requires laterality for injection site documentation (rare)",
+    "59 — Distinct procedural service (use sparingly; only if payer requires to show separation of services)",
+    "SL — State-supplied vaccine indicator (used by some payers/Medicaid programs to show the vaccine was provided at no cost by the state; check local rules)"
+  ],
+  "frequency_limitations": "Most payers, including Medicare Part B, allow one seasonal influenza vaccine per influenza season per beneficiary. Exception: children younger than 9 years receiving influenza vaccine for the first time may need two doses in the same season (document medical necessity and follow ACIP guidance). Some payers require medical necessity documentation for additional doses or off-season vaccinations.",
+  "typical_settings": [
+    "Primary care / physician offices",
+    "Retail pharmacies and pharmacy-based clinics",
+    "Public health clinics / community vaccination events",
+    "Hospital outpatient clinics and ambulatory care centers"
+  ]
+}

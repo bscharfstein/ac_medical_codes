@@ -1,0 +1,40 @@
+{
+  "code": "78104",
+  "short_description": "Bone marrow imaging body",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78104 represents a nuclear medicine bone marrow imaging study of the body that evaluates distribution and function of bone marrow using a radiopharmaceutical and gamma camera imaging techniques. The service typically includes image acquisition (planar and/or tomographic/SPECT as clinically indicated), interpretation by a qualified physician, and generates a report describing marrow uptake patterns and any focal or diffuse abnormalities.",
+  "clinical_context": "Bone marrow imaging is performed to assess marrow distribution and function, detect marrow involvement by malignancy (primary marrow neoplasms or metastatic disease), evaluate suspected marrow infarction or reconversion, and to help differentiate causes of abnormal bone scans (for example to distinguish osteomyelitis from neuroarthropathy). It is an adjunct to other clinical information (labs, biopsy, cross‑sectional imaging) and guides diagnosis, staging, and treatment planning.",
+  "common_use_cases": [
+    "Evaluation for bone marrow involvement or infiltration in patients with lymphoma, leukemia, multiple myeloma, or metastatic cancer when marrow status will affect staging or therapy.",
+    "Assessment of suspected marrow infarction or avascular necrosis (for example in sickle cell disease or steroid use).",
+    "Adjunct to bone and leukocyte imaging to help distinguish osteomyelitis from Charcot/neuroarthropathy in the diabetic foot.",
+    "Investigation of unexplained cytopenias or suspected marrow replacement when biopsy is inconclusive or when a noninvasive assessment of marrow distribution is helpful."
+  ],
+  "example_scenarios": [
+    "A 58-year-old patient with newly diagnosed non-Hodgkin lymphoma undergoes bone marrow imaging to evaluate for marrow involvement as part of staging because initial peripheral smear is inconclusive and the treating team needs noninvasive information prior to biopsy scheduling.",
+    "A 45-year-old sickle cell patient presents with severe bone pain in the femur; clinicians order a bone marrow scan to evaluate for marrow infarction vs osteomyelitis to guide urgent medical vs surgical management.",
+    "A 70-year-old diabetic patient with a chronic foot ulcer and abnormal three‑phase bone scan has a marrow imaging study to help distinguish osteomyelitis from neuropathic (Charcot) changes by assessing marrow uptake patterns."
+  ],
+  "related_diagnoses": [
+    "Bone marrow involvement by malignancy (e.g., lymphoma, leukemia, metastatic solid tumor to bone)",
+    "Multiple myeloma or plasma cell disorders",
+    "Suspected osteomyelitis vs neuroarthropathy in diabetic foot (used with bone or WBC imaging)",
+    "Marrow infarction or avascular necrosis (eg, sickle cell disease)",
+    "Unexplained cytopenias / suspected marrow replacement (clinical concern for aplastic anemia or myelofibrosis)"
+  ],
+  "billing_considerations": "Nuclear medicine bone marrow imaging typically has separate professional (26) and technical (TC) components; billers must submit the correct component modifier if only one component is performed. Radiopharmaceuticals and their handling/dispensing are usually billed separately (HCPCS A‑codes) or may be included by the facility—verify payer rules. Common denials arise from lack of medical necessity documentation, missing physician interpretation/signature, or incorrect bundling (e.g., incorrectly billing technical component when a contracted supplier bills the radiopharmaceutical). Check payer LCDs and prior authorization requirements—some payers require prior authorization for repeat studies or certain indications. Do not report this code in place of bone scintigraphy codes; if bone scan and marrow imaging are both performed, ensure correct codes and that payer allows separate payment.",
+  "documentation_requirements": "Medical record must include: clinical indication and problem list supporting the test (symptoms, lab abnormalities, suspected diagnosis), prior relevant imaging/biopsy results, specific radiopharmaceutical used and administered dose, date/time of injection and imaging, technique (planar, SPECT, regions imaged), study findings and comparison to prior studies if available, physician interpretation and signature, and any contraindications or adverse events. If only professional or technical component is billed, documentation must support which component was provided.",
+  "common_modifiers": [
+    "26 — Professional component: when only the interpreting physician bills for the interpretation",
+    "TC — Technical component: when only the facility or imaging center bills for equipment, technologist, and radiopharmaceutical administration",
+    "59 — Distinct procedural service: rarely used; only when another distinct, separate procedure is performed the same day and documentation supports distinct service (use cautiously and per payer guidance)",
+    "GQ/QW (if applicable) — telemedicine/remote interpretation modifiers only if the payer requires specific telemedicine reporting modifiers for interpretation (verify payer-specific rules)"
+  ],
+  "frequency_limitations": "There is no single national frequency edit for CPT 78104, but many payers and Medicare LCDs require clear medical necessity for repeat studies; prior authorization may be required for multiple studies in a short timeframe. Reimbursement may be limited if the clinical indication does not meet local coverage determination criteria. Always document why repeat imaging is necessary (change in clinical status, inconclusive prior study, new symptoms).",
+  "typical_settings": [
+    "Hospital outpatient radiology/nuclear medicine department",
+    "Freestanding imaging centers or outpatient nuclear medicine clinics",
+    "Academic medical centers (inpatient and outpatient nuclear medicine)",
+    "Some large multispecialty physician groups with nuclear medicine capability"
+  ]
+}

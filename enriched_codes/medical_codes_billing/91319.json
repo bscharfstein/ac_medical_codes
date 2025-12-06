@@ -1,0 +1,37 @@
+{
+  "code": "91319",
+  "short_description": "Sarscv2 vac 10mcg trs-suc im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "91319 is a CPT vaccine product code that represents a SARS‑CoV‑2 (COVID‑19) mRNA vaccine product supplied as a 10 microgram (mcg) dose for intramuscular (IM) administration. It is reported to identify the specific vaccine product/strength given (the vaccine itself), and is billed in addition to the appropriate immunization administration code and any required reporting elements (e.g., NDC, lot, manufacturer).",
+  "clinical_context": "This vaccine product is used to produce active immunization against SARS‑CoV‑2 to prevent COVID‑19 disease; the 10 mcg dose strength is the pediatric formulation commonly used for younger age groups per public health guidance. Vaccination reduces risk of symptomatic infection, severe disease, hospitalization and death and is administered according to national/state immunization schedules and CDC/ACIP recommendations (primary series and authorized boosters for eligible ages).",
+  "common_use_cases": [
+    "Administration of a pediatric/child COVID‑19 vaccine dose as part of a recommended primary series for eligible children (e.g., ages per current CDC guidance).",
+    "Provision of an age‑appropriate booster dose when patient meets interval and eligibility criteria.",
+    "Vaccination delivered in a pediatrician’s office, school‑ or community‑based immunization clinic, or pharmacy to comply with routine immunization schedules.",
+    "Mass vaccination event where the 10 mcg pediatric vaccine formulation is being administered to eligible children."
+  ],
+  "example_scenarios": [
+    "A 7‑year‑old child presents to their pediatrician for the first dose of the COVID‑19 primary series. The clinic documents consent, administers the 10 mcg intramuscular vaccine, records lot/NDC/manufacturer and bills CPT 91319 (vaccine product) plus the appropriate administration code.",
+    "A 10‑year‑old who completed the primary series months earlier returns for a CDC‑recommended booster; the clinic documents eligibility and administers the 10 mcg booster dose and bills 91319 with the correct admin code and vaccine reporting fields."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization (most common primary code when vaccinating for prevention)",
+    "Z00.129 - Routine child health examination, unspecified (well‑child visit where vaccine given)",
+    "Z20.822 - Contact with and (suspected) exposure to COVID‑19 (may be used when documenting post‑exposure prophylaxis context or counseling)",
+    "Z71.89 - Other specified counseling (vaccine counseling documented when relevant)"
+  ],
+  "billing_considerations": "91319 is a product code only and must be billed along with an appropriate vaccine administration CPT/HCPCS code (and in many cases an age‑specific admin code). Payers frequently require NDC, manufacturer, lot number, and expiration date on the claim and may require the CVX code for public health reporting. Common denials arise from: missing or incorrect administration code, absent or mismatched NDC/lot/manufacturer data, billing for an ineligible patient age or dosing interval, duplicate billing for the vaccine product, or failure to follow payer‑specific billing guidance (e.g., state vaccine programs that provide vaccine at no charge). Verify payer policies for coverage (Medicare, Medicaid, and commercial plans differ on allowances, documentation and reporting requirements).",
+  "documentation_requirements": "Document patient identity, informed consent, date/time of administration, vaccine product name/strength (91319), dose amount, route (IM), anatomical site, lot number, manufacturer, NDC and expiration date, VIS or equivalent information provided and date given, name/title/signature of person administering, indication/eligibility (e.g., age, booster interval), any patient counseling and observed adverse events. If administration occurs alongside an E/M visit, document medical necessity for both services if billing an E/M with modifier 25.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable E/M service on the same day as the vaccination when an E/M visit is medically necessary and separately documented.",
+    "SL (or other payer‑specific modifiers) - when required by state vaccine programs or payer rules to identify state‑supplied vaccine (verify payer guidance).",
+    "59, XU, or XP - rarely applicable but may be used per payer rules to unbundle services if a distinct procedural service is provided the same day; use with caution and only when documentation supports distinct services."
+  ],
+  "frequency_limitations": "Coverage is governed by CDC/ACIP recommended schedules and payer policies. Do not bill more doses than recommended within specified minimum intervals (e.g., primary series intervals and booster timing). Some payers (and state vaccine programs) restrict payment when vaccine is provided through government supply programs; others require medical necessity documentation for doses given outside recommended intervals or age groups. Verify Medicare/Medicaid/Commercial plan policy for age eligibility, dose counts and whether cost‑sharing applies.",
+  "typical_settings": [
+    "Pediatrician or family medicine physician office",
+    "Pharmacy or retail clinic (where permitted by state law and payer policy)",
+    "Hospital outpatient clinic or ambulatory care center",
+    "Community mass vaccination events or public health clinics"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "0434U",
+  "short_description": "Rx metab advrs vrnt alys 25",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0434U is a Proprietary Laboratory Analyses (PLA) code for a multi-gene pharmacogenomic laboratory assay that detects genetic variants associated with medication-related metabolic adverse events (panel of 25 genes/variants). The service typically uses sequencing or targeted genotyping to identify inherited variants in drug metabolism and transport genes to predict risk of metabolic adverse drug reactions and to inform medication selection and dosing.",
+  "clinical_context": "This test is performed to identify patient-specific genetic variants (commonly in CYP450 and other pharmacokinetic/pharmacodynamic genes) that alter drug metabolism, increase risk of toxic metabolite accumulation, or reduce clearance — information used to avoid or adjust medications that can cause metabolic adverse events. It is used in precision prescribing across specialties (e.g., cardiology, psychiatry, primary care) where medication choice or dosing carries risk for serious metabolic toxicity or when prior adverse reactions have occurred.",
+  "common_use_cases": [
+    "Pre-prescription pharmacogenomic screening when selecting medications with narrow therapeutic indices or known metabolism-related toxicities (e.g., prior to initiating certain anticoagulants, anticonvulsants, or psychotropics).",
+    "Evaluation of unexplained or severe medication-related metabolic adverse events (e.g., recurrent drug-induced liver injury, severe hyper/hypoglycemia related to drug therapy, or suspected drug toxicity) to identify a genetic predisposition.",
+    "Guiding dose adjustments or alternative drug selection in patients with polypharmacy or known polymorphisms affecting drug metabolism.",
+    "Clinical decision support when prior standard dosing produced intolerance or treatment failure and a genetic cause is suspected.",
+    "Medication reconciliation and optimization in elderly or medically complex patients at higher risk for adverse metabolic drug events."
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with hyperlipidemia experiences severe muscle toxicity and markedly elevated ALT after starting a statin; the clinician orders the 25-gene pharmacogenomic panel to evaluate for variants that impair statin metabolism and increase risk of metabolic adverse effects.",
+    "A 45-year-old patient with major depressive disorder has failed two SSRI trials and experienced dose-related adverse metabolic effects on a third agent; the provider orders the test to identify pharmacokinetic variants (CYP2D6/CYP2C19 etc.) to guide selection of an antidepressant and dosing strategy.",
+    "A 78-year-old with atrial fibrillation and multiple comorbidities is being considered for an anticoagulant known to have metabolism-based bleeding risk; the team orders the panel to identify gene variants that would necessitate adjusted dosing or alternative therapy."
+  ],
+  "related_diagnoses": [
+    "T88.7XXA – Unspecified adverse effect of drug or medicament, initial encounter (adverse drug reaction)",
+    "E78.5 – Hyperlipidemia, for patients being considered for statin therapy and at risk for statin-related metabolic toxicity",
+    "F32.9 – Major depressive disorder, single episode, unspecified (context: antidepressant pharmacogenomic testing)",
+    "I48.91 – Unspecified atrial fibrillation (context: anticoagulant pharmacogenomic guidance)",
+    "Z13.79 – Encounter for screening for other suspected diseases and conditions (used for pre-therapeutic pharmacogenomic screening)"
+  ],
+  "billing_considerations": "0434U is a PLA (U-code) and billed as an independent lab test; coverage and reimbursement are payer-specific and frequently limited. Common issues: many payers consider broad multi-gene pharmacogenomic panels investigational or not medically necessary unless specific clinical criteria are met, so prior authorization and documented medical necessity are often required. Do not bill duplicative pharmacogenomic tests for the same gene content; submitting multiple overlapping genetic tests can trigger denials as duplicate testing. Ensure CLIA-certified laboratory reporting. Common denials result from insufficient documentation of indication, lack of prior authorization, or payer policy excluding multi-gene panels. Check payers' specific policies regarding panel vs single-gene testing and domestic/reference lab rules.",
+  "documentation_requirements": "Order must include clinical indication and specific medications or adverse events prompting testing. Document patient history of adverse drug reactions, medication trials and failures, relevant lab abnormalities, and how results will change management (i.e., anticipated therapeutic decision-making). Include signed lab requisition, informed consent if required by state/payer, CLIA-certified lab report with method and variant interpretation, and clinician note documenting review of results and treatment plan changes.",
+  "common_modifiers": [
+    "TC (Technical component) – when only the laboratory technical component is billed by the performing lab (rare; most labs bill global PLA code).",
+    "26 (Professional component) – when only the professional interpretation/reporting component is billed by a consulting laboratory or pathologist.",
+    "90 (Reference laboratory) – when the ordering facility bills and the test was performed by an external reference lab (payer-dependent acceptance).",
+    "91 (Repeat clinical diagnostic test) – used when a medically necessary repeat of the same test is performed within a timeframe specified by payer policy (use cautiously and per payer rules)."
+  ],
+  "frequency_limitations": "Most payers restrict repeat multi-gene pharmacogenomic testing — commonly one lifetime test per patient for the same gene panel unless there is new clinical information or a different test with non-overlapping genes is justified. Medicare and many commercial carriers often deem multi-gene panels investigational or require documentation that results will change management; prior authorization is commonly required. Check individual payer policies for specific frequency and medical necessity criteria.",
+  "typical_settings": [
+    "Hospital outpatient laboratory or pathology service",
+    "Independent CLIA-certified reference laboratory (ordered from ambulatory clinics)",
+    "Physician office or specialty clinic (psychiatry, cardiology, primary care) as an ordered send-out test",
+    "Academic medical center or genetic counseling clinics"
+  ]
+}

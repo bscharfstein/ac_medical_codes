@@ -1,0 +1,41 @@
+{
+  "code": "78830",
+  "short_description": "Rp loclzj tum spect w/ct 1",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 78830 describes radiopharmaceutical localization of tumor lesions using single photon emission computed tomography with concurrently acquired computed tomography (SPECT/CT) for a single anatomic area. The code represents acquisition and interpretation of hybrid nuclear medicine imaging where the CT is used for attenuation correction and anatomic localization of radiotracer uptake for tumor detection or localization.",
+  "clinical_context": "SPECT/CT tumor localization is performed to detect, localize, stage, or restage neoplastic lesions and to improve anatomic localization of radiotracer uptake seen on planar or SPECT images. It is commonly used when planar imaging is insufficiently specific (e.g., to differentiate osseous metastasis from degenerative change, to localize parathyroid adenomas, or to localize neuroendocrine tumor activity) and plays a role in treatment planning, biopsy guidance, and monitoring therapeutic response.",
+  "common_use_cases": [
+    "Localization of suspected bone metastasis (e.g., focal uptake on a whole-body bone scan) to determine if uptake corresponds to metastasis or benign disease",
+    "Preoperative localization of parathyroid adenoma with Tc-99m sestamibi SPECT/CT in primary hyperparathyroidism",
+    "Localization/staging of neuroendocrine tumors using radiolabeled somatostatin analogs or other tumor-specific radiopharmaceuticals",
+    "Clarification of indeterminate focal radiotracer uptake seen on planar nuclear studies to guide biopsy or surgical planning",
+    "Restaging or targeted surveillance when cross-sectional imaging is inconclusive or discordant with functional imaging"
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with prostate cancer and rising PSA has a focal area of increased uptake on a Tc-99m bone scan of the pelvis; SPECT/CT (CPT 78830) of the pelvis is performed to determine whether this represents an osseous metastasis versus degenerative change.",
+    "A 55-year-old woman with primary hyperparathyroidism has equivocal planar sestamibi imaging; Tc-99m sestamibi SPECT/CT (CPT 78830) of the neck is performed to localize a suspected parathyroid adenoma prior to minimally invasive parathyroidectomy.",
+    "A 47-year-old patient with a known neuroendocrine tumor has new symptoms and a focal uptake on planar octreotide imaging; In-111 pentetreotide SPECT/CT (CPT 78830) of the abdomen is used to localize disease for surgical planning."
+  ],
+  "related_diagnoses": [
+    "C79.51 - Secondary malignant neoplasm of bone",
+    "C73 - Malignant neoplasm of thyroid (used when localizing suspected thyroid/parathyroid tumors)",
+    "C61 - Malignant neoplasm of prostate (for osseous metastasis localization)",
+    "E21.0 - Primary hyperparathyroidism (for parathyroid adenoma localization)",
+    "Neuroendocrine tumor (NET) - use site-specific C-code based on primary site (e.g., C7A.xx or C7A.0x depending on location)"
+  ],
+  "billing_considerations": "78830 is a hybrid nuclear medicine SPECT/CT code that includes the concurrently acquired CT used for attenuation correction/anatomic localization; do not routinely bill a separate diagnostic CT for the same acquisition. The radiopharmaceutical agent and its administration are billed separately with the appropriate HCPCS/J-code or A-code as required. Report technical (TC) and professional (26) components separately only if facility and physician bill separately and payer allows separate components. Common denials arise from billing the CT portion separately, lack of documented medical necessity, wrong area count (single vs multiple area codes; use 78831 for multiple areas if applicable), missing radiopharmaceutical HCPCS, or lack of prior authorization when required. Check payer-specific policies and local coverage determinations (LCDs) for tracer-specific coverage and frequency limits.",
+  "documentation_requirements": "Order with clinical indication and relevant history; documentation of prior imaging that prompted SPECT/CT (e.g., planar scan with indeterminate focus); radiopharmaceutical name, dose, lot and route, and time of administration; technical parameters of SPECT and CT (area imaged, imaging protocol, CT acquisition parameters if diagnostic CT was performed); completed imaging report with description of findings, anatomic localization, impression, and correlation to clinical concern; signed interpretation by the physician. If billing professional (26) and technical (TC) components separately, separate documentation must support each component (facility technical logs, physician interpretive report).",
+  "common_modifiers": [
+    "26 - Professional component: use when billing the physician interpretation separately from the facility/technical component",
+    "TC - Technical component: use when the facility bills for equipment, technologist, and supplies separately from the interpreting physician",
+    "59 or X{E,S,U} modifiers - Rarely used to indicate a distinct procedural service if a separate, unrelated imaging procedure is performed during the same session (use cautiously and only when policy supports)",
+    "RT/LT - Laterality modifiers are generally not applicable to SPECT/CT; use per payer/local requirements only if specifically requested"
+  ],
+  "frequency_limitations": "Frequency and medical necessity are payer-dependent. Medicare and many commercial payers require documentation of clinical necessity and may limit repeat SPECT/CT imaging to situations where results will change management; repeated studies usually require new symptoms, progression, or changed clinical question. Certain tracers and indications may require prior authorization or meet specific LCD criteria—verify payer policies before scheduling.",
+  "typical_settings": [
+    "Hospital outpatient imaging department / nuclear medicine department",
+    "Freestanding outpatient imaging centers with SPECT/CT capability",
+    "Academic medical centers and specialty cancer centers",
+    "Hospital inpatient setting when clinically indicated and equipment available"
+  ]
+}

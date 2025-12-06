@@ -1,0 +1,40 @@
+{
+  "code": "73590",
+  "short_description": "X-ray exam of lower leg",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 73590 describes a radiographic (X‑ray) examination of the lower leg focusing on the tibia and fibula, typically consisting of two views. The code represents the imaging procedure (technical component) and the radiologic exam itself; reporting should reflect the number of views performed and whether the professional (26) or technical (TC) component is being billed separately.",
+  "clinical_context": "This study is used to evaluate acute trauma (suspected fracture), follow-up of known tibial/fibular fractures, or chronic complaints such as localized pain, infection or bony lesion in the lower leg. It assists clinicians in diagnosis, treatment planning (splinting/casting/surgery) and monitoring healing or complications (malalignment, nonunion, hardware position).",
+  "common_use_cases": [
+    "Acute injury after fall, direct blow or twisting mechanism with localized lower leg pain and swelling to rule out tibia/fibula fracture",
+    "Initial evaluation in the emergency department or urgent care for suspected non-displaced tibial or fibular fracture",
+    "Follow-up radiograph to assess progress of fracture healing or check position of cast/splint/hardware",
+    "Evaluation of new focal bone tenderness or concern for osteomyelitis or bony lesion in the tibia/fibula"
+  ],
+  "example_scenarios": [
+    "A 28-year-old male presents to the ED after a soccer injury with pain, swelling and inability to bear weight on the lower leg. Provider orders X‑ray tibia and fibula, 2 views — bill CPT 73590.",
+    "A 72-year-old female tripped and has focal tenderness over the distal fibula. ED documents exam and orders lower leg radiographs, 2 views; imaging and interpretation reported under 73590 with appropriate laterality modifier.",
+    "A patient with a known mid-shaft tibial fracture returns for a cast check; two-view tibia/fibula X‑rays are performed to assess alignment and callus formation — CPT 73590 is appropriate if two views obtained."
+  ],
+  "related_diagnoses": [
+    "S82.201A - Nondisplaced fracture of shaft of tibia, initial encounter for closed fracture",
+    "S82.301A - Nondisplaced fracture of shaft of fibula, initial encounter for closed fracture",
+    "S82.40xA - Fracture of both bones of lower leg, initial encounter (use appropriate 7th character)",
+    "M79.606 / M79.601 - Pain in lower leg (site-specific codes for left/right/unspecified) for non-fracture pain evaluations"
+  ],
+  "billing_considerations": "Report the code that corresponds to the number of views performed (73590 commonly denotes two views). Use separate CPT codes when other distinct anatomic areas are imaged (e.g., ankle or knee radiographs). Append modifier -26 for professional interpretation only or -TC for technical component only if billing separately; use RT/LT or -50 per payer policy for bilateral studies (many payers prefer RT/LT over -50). Common denials arise from: lack of documented order or medical necessity, billing a repeat study without justification, incorrect modifier usage (e.g., billing both global and TC/26 incorrectly), or bundling disputes when multiple extremity images are submitted. Verify payer-specific LCDs/NCDs and fee schedule rules for imaging frequency and bilateral reporting.",
+  "documentation_requirements": "Documented written or electronic order specifying study (tibia/fibula X‑ray), indication/clinical reason (trauma, pain, follow-up), anatomical site and laterality, number of views performed, date/time of exam, signed radiology report with findings and impression, comparison studies if used, and technologist notes (contrast used—not typical—or complications). For separate billing of TC and 26, documentation must support both components and include a signed report for interpretation.",
+  "common_modifiers": [
+    "26 - professional component (interpretation) when billed separately from technical component",
+    "TC - technical component when the facility/clinic provides imaging only",
+    "RT / LT or 50 - to denote laterality or bilateral studies (follow payer preference; many prefer RT/LT instead of 50)",
+    "76 / 77 - repeat procedure by same or different provider (when a repeat study is clinically necessary)",
+    "59 - distinct procedural service in rare cases when another unrelated service is performed the same day (use per payer rules and with caution)"
+  ],
+  "frequency_limitations": "Payers (including Medicare) often require documentation of medical necessity for repeated radiographs; routine repeat imaging without clinical change may be denied. Local Coverage Determinations (LCDs) may specify timeframe limitations for follow-up imaging of fractures—obtain current payer LCDs. For bilateral studies, some payers expect one unit with RT/LT modifiers rather than two line items.",
+  "typical_settings": [
+    "Hospital emergency department / hospital outpatient radiology",
+    "Freestanding imaging center / radiology clinic",
+    "Physician office with on‑site X‑ray capability",
+    "Urgent care center"
+  ]
+}

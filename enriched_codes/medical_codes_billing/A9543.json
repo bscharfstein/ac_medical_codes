@@ -1,0 +1,41 @@
+{
+  "code": "A9543",
+  "short_description": "\"Y90 ibritumomab, rx\"",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "HCPCS A9543 represents the radiopharmaceutical therapeutic agent Y-90 ibritumomab (radioimmunotherapy) provided as a drug product per dose. It is the HCPCS Level II code used to report the administered radiolabeled monoclonal antibody preparation (the radioactive drug) and is distinct from codes for administration, professional radiation oncology services, or technical components.",
+  "clinical_context": "Y-90 ibritumomab tiuxetan is used in radioimmunotherapy to deliver targeted radiation to CD20-positive B‑cell non‑Hodgkin lymphomas (commonly follicular/low‑grade B‑cell lymphomas). It is typically used for patients with relapsed or refractory disease or as consolidation following chemotherapy, where the radiolabeled antibody binds CD20 on malignant B cells and delivers beta radiation to tumor sites while sparing more normal tissues.",
+  "common_use_cases": [
+    "Treatment of relapsed or refractory follicular lymphoma or other CD20‑positive low‑grade B‑cell non‑Hodgkin lymphoma after prior rituximab/chemotherapy",
+    "Consolidation therapy following successful induction chemotherapy in CD20-positive follicular lymphoma",
+    "Radioimmunotherapy when localized radiotherapy or repeat systemic chemotherapy is not appropriate due to prior toxicity or comorbidities",
+    "Treatment of select patients with transformed or bulky low‑grade B‑cell lymphoma when indicated by treating physician and per payer policy"
+  ],
+  "example_scenarios": [
+    "A 64‑year‑old patient with relapsed follicular lymphoma (progression after CHOP + rituximab) with adequate marrow reserve and platelet/ANC counts, receiving a single therapeutic dose of Y‑90 ibritumomab as salvage radioimmunotherapy — bill A9543 for the radiopharmaceutical and separate codes for administration and radiation oncology services.",
+    "A 58‑year‑old with stage III follicular lymphoma in partial response after chemotherapy who receives Y‑90 ibritumomab for consolidation because further systemic chemotherapy is contraindicated — A9543 reported for the drug dose with supporting documentation of indication and prior therapy.",
+    "A 70‑year‑old with CD20‑positive low‑grade non‑Hodgkin lymphoma refractory to multiple lines of therapy, meeting institutional criteria for radioimmunotherapy; a therapeutic dose of Y‑90 ibritumomab is prepared and administered — A9543 billed for the radiopharmaceutical."
+  ],
+  "related_diagnoses": [
+    "C82.0 - Follicular lymphoma grade I (representative of low‑grade follicular lymphoma)",
+    "C82.4 - Follicular lymphoma grade 3",
+    "C83.3 - Diffuse large B‑cell lymphoma (when clinically appropriate/approved by payer and documented)",
+    "C85.9 - Non‑Hodgkin lymphoma, unspecified",
+    "C83.7 - Non‑follicular lymphoma of lymph nodes (as applicable)"
+  ],
+  "billing_considerations": "A9543 reports only the radiopharmaceutical drug product; administration, radiation oncology professional/technical services, and dosimetry/infusion services must be billed separately using the appropriate CPT/HCPCS/radiation oncology codes. Verify payer policy for coverage, prior authorization, and whether the drug is payable under Medicare Part B when furnished in the outpatient setting. Report JW (discarded drug) modifier when applicable for wasted portions and follow payer rules for single‑use vial reporting. Common denials occur for missing prior authorization, insufficient documentation of diagnosis or prior therapies, absent marrow reserve data (platelets/ANC/bone marrow biopsy), and incorrect bundling (billing the drug when payer expects it included in a packaged radiation therapy payment). Check facility billing rules about revenue center coding (hospital outpatient UB‑04) and whether handling/disposal fees are separately billable.",
+  "documentation_requirements": "Medical record must contain: specific indication and ICD‑10 diagnosis; treating physician order for Y‑90 ibritumomab; documentation of prior therapies (e.g., rituximab, chemotherapy) when required by FDA/payer coverage; baseline labs (platelet count, ANC, renal/hepatic function); bone marrow biopsy/aspirate results or documentation of acceptable marrow reserve; informed consent discussing radioimmunotherapy risks; drug lot number, dose, activity (mCi) prepared and administered, date/time, route; radiation safety handling logs; administration/monitoring notes and any adverse events; and evidence of prior authorization when required.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/not administered to any patient (use when part of the vial/dose is wasted and payer requires reporting of waste)",
+    "JZ - No drug was wasted (used where payer accepts this modifier to indicate entire single‑use vial/dose was administered)",
+    "26 - Professional component (used on radiation oncology professional service CPT codes when billing separately for physician interpretation/management; not used on the drug code itself)",
+    "TC - Technical component (used on facility/technical radiation oncology services; the drug A9543 is billed separately and not reported with 26/TC but these modifiers apply to associated service codes)",
+    "59 or XU - Distinct procedural service (used rarely when separate procedures or services on same day must be reported as distinct from radiation therapy services; use per modifier guidance and payer rules)"
+  ],
+  "frequency_limitations": "Coverage and frequency are payer‑specific. Many payers require prior authorization and will limit use to documented indications (e.g., relapsed/refractory CD20‑positive low‑grade NHL) with documentation of prior therapies. Radioimmunotherapy with Y‑90 is generally administered as a single therapeutic course per treatment episode; repeat courses require documented medical necessity and prior authorization. Medicare Local Coverage Determinations or individual payer policies may specify additional limits—verify before billing.",
+  "typical_settings": [
+    "Hospital outpatient department (radiation oncology/nuclear medicine)",
+    "Outpatient cancer center/infusion center with nuclear medicine capability",
+    "Physician office specializing in oncology/nuclear medicine (if licensed to handle radiopharmaceuticals)",
+    "Specialty radiopharmacy that supplies the dose (drug billed by supplier or facility depending on arrangement)"
+  ]
+}

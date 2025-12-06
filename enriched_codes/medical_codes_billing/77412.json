@@ -1,0 +1,40 @@
+{
+  "code": "77412",
+  "short_description": "Radiation tx delivery lvl 3",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77412 describes radiation treatment delivery for a single treatment fraction at a level-3 complexity (per treatment session). It is used to report the technical act of delivering external beam radiation therapy for one fraction when the treatment setup and delivery meet the definition of a level-3 delivery under payer/CPT guidance.",
+  "clinical_context": "This code is used in the context of external beam radiation therapy (EBRT) for malignant and certain benign conditions where fractionated radiation is indicated (curative, adjuvant, boost or palliative). It documents the day-to-day treatment delivery after simulation and treatment planning have established the target, dose and fractionation, and it plays a central role in executing the radiotherapy plan to achieve local tumor control or symptom relief.",
+  "common_use_cases": [
+    "Daily fraction of external beam radiation therapy for a cancer patient where the setup and complexity meet level-3 criteria (multiple portals/fields, immobilization, field adjustments).",
+    "Boost fraction delivered after a planned course of radiation (e.g., tumor bed boost after whole-breast tangential fields).",
+    "Palliative fraction for symptomatic metastatic disease when the delivery requires more than basic/simple setup procedures."
+  ],
+  "example_scenarios": [
+    "A 62-year-old male with intermediate-risk prostate adenocarcinoma receives his daily external beam fraction on a linear accelerator using immobilization devices and multiple field arrangements per the physician-approved plan — each daily delivery is billed as 77412 when the facility classifies the delivery at level 3 complexity.",
+    "A 55-year-old woman completing a course of breast radiotherapy receives a boost fraction to the lumpectomy bed that requires custom immobilization, custom field shaping and image verification prior to treatment — the clinic bills 77412 for that daily boost fraction if it meets level-3 definitions.",
+    "A 68-year-old patient with painful left femoral bone metastasis receives a palliative EBRT fraction with daily image guidance and daily field adjustments due to positioning challenges — the department bills 77412 for that fraction when complexity corresponds to level 3."
+  ],
+  "related_diagnoses": [
+    "C61 — Malignant neoplasm of prostate",
+    "C50.919 — Malignant neoplasm of unspecified site of right/left breast (use appropriate laterality/subsite)",
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung",
+    "C79.51 — Secondary malignant neoplasm of bone (or use site-specific bone metastasis codes)",
+    "C01.9 or other head/neck malignancy codes (use specific ICD-10 for head and neck primary)"
+  ],
+  "billing_considerations": "77412 is a per-fraction delivery code and should be billed for each treatment session that meets level-3 complexity. Confirm payer definitions of 'level-3' as commercial payers or Medicare contractors may define complexity categories differently. Do not bill 77412 in addition to codes that already bundle treatment delivery (for example, certain simulation/planning codes such as 77261-77370 are reported separately; review local LCDs for bundling rules). Common denials stem from unclear fraction counts, missing daily treatment records, or use of an incorrect delivery level (simple vs intermediate vs complex). Some payers require prior authorization for courses of radiation therapy; verify authorization and expected number of fractions before billing. If services are split into professional and technical components, check whether the payer allows modifier -26 (professional) or -TC (technical) on 77412; many institutions bill it as a technical service and physicians bill the professional sign-off elsewhere.",
+  "documentation_requirements": "Medical record must include: a signed radiation treatment plan (physician-approved prescription including total dose and dose per fraction), initial simulation and immobilization records, daily treatment record/flow sheet documenting date, fraction number (e.g., fraction 3 of 30), machine used, beam energy/field parameters or notation referencing the approved plan, image-guidance/verification documentation if used, any changes to setup, and the treating physician's notes or attestations per institutional and payer rules. Retain consent for radiotherapy and documentation of medical necessity/indication.",
+  "common_modifiers": [
+    "26 — Professional component (if payer permits splitting professional/technical components and provider is billing the physician interpretation/oversight separately).",
+    "TC — Technical component (if facility bills only the technical delivery and payer allows component billing).",
+    "76 — Repeat procedure by same physician (use if a fraction or treatment delivery had to be repeated on the same day for the same patient).",
+    "77 — Repeat procedure by another physician (if another physician repeats the delivery procedure on the same date).",
+    "59 — Distinct procedural service (rare; only when payer-specific guidance indicates treatment delivery is separate and distinct from another billed service on same date)"
+  ],
+  "frequency_limitations": "Medicare and many payers reimburse radiation delivery codes per fraction; there is no blanket per-day limit other than one delivery per fraction per day unless medically necessary repeats occur and are documented. Payers may limit the total number of fractions or require prior authorization for nonstandard fractionation schedules (hypofractionation or extended courses). Denials commonly occur if billed fractions exceed the physician-approved plan, the authorized number, or if documentation of medical necessity for additional fractions is missing.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology centers / cancer centers",
+    "Physician-owned radiation therapy suites (office-based LINAC)",
+    "Large Academic medical centers with radiation therapy departments"
+  ]
+}

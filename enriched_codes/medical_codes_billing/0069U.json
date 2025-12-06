@@ -1,0 +1,39 @@
+{
+  "code": "0069U",
+  "short_description": "Onc clrct microrna mir-31-3p",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0069U identifies a proprietary laboratory analysis that measures expression of microRNA miR-31-3p in colorectal cancer tissue. The test is a molecular diagnostic assay performed on tumor tissue (typically FFPE) to quantify miR-31-3p expression and report it as a result used to inform prognosis or predict likelihood of benefit from anti‑EGFR therapy in colorectal cancer.",
+  "clinical_context": "miR-31-3p expression has been studied as a predictive biomarker in colorectal cancer, especially in the metastatic, RAS/BRAF wild‑type setting, where it can help identify patients more or less likely to respond to EGFR inhibitors (cetuximab, panitumumab). It is ordered when clinicians need additional molecular information beyond standard RAS/BRAF testing to guide systemic therapy selection or to provide prognostic information for treatment planning.",
+  "common_use_cases": [
+    "Metastatic colorectal adenocarcinoma (RAS/BRAF wild‑type) when considering anti‑EGFR monoclonal antibody therapy to help predict likelihood of benefit.",
+    "Patients with recurrent or progressive colorectal cancer when additional molecular stratification may change systemic therapy choices.",
+    "When tumor tissue is available and the oncologist requests miR‑31‑3p testing to refine prognosis or support a treatment decision documented in the chart.",
+    "Cases where a targeted molecular panel does not include miR‑31‑3p and the clinician requests this specific single‑analyte test."
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old patient with newly diagnosed metastatic colon adenocarcinoma is RAS/BRAF wild‑type by standard testing. The oncologist orders miR‑31‑3p (0069U) on the diagnostic FFPE block to help decide whether to use cetuximab in first‑line therapy.",
+    "A 55‑year‑old patient with metastatic rectal cancer progressed on initial chemotherapy. The care team requests miR‑31‑3p testing on a recent biopsy to provide additional predictive information before starting second‑line anti‑EGFR therapy.",
+    "A pathology lab receives an order for miR‑31‑3p on an archived surgical specimen for a patient with recurrent colon cancer; the sample meets tumor content and RNA quality requirements and the reference lab performs 0069U."
+  ],
+  "related_diagnoses": [
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C19 - Malignant neoplasm of rectosigmoid junction",
+    "C20 - Malignant neoplasm of rectum",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile ducts (common metastasis site in mCRC)",
+    "Z85.038 - Personal history of malignant neoplasm of large intestine"
+  ],
+  "billing_considerations": "0069U is a PLA (proprietary laboratory) code and must be billed by the performing laboratory. Coverage and reimbursement are payer‑specific; many payers (including Medicare contractors) require documentation of medical necessity (e.g., metastatic disease, intent to use result to guide anti‑EGFR therapy, prior RAS/BRAF testing). Common denial reasons: test considered experimental/investigational by payer, lack of clinical indication or supporting documentation, inadequate/unsuitable specimen, or duplicate testing when the analyte is part of an already‑billed panel. If miR‑31‑3p is included within a broader panel that was billed, do not separately bill 0069U for the same analysis (risk of bundling/duplicate payment denial). Labs must follow PLA reporting and pricing rules required by payers (including submission of PLA code on claims). Ensure CLIA certification information is available if requested by payer.",
+  "documentation_requirements": "Medical record must include: (1) an order/request for the specific miR‑31‑3p test with signature/date and clinical indication; (2) documented diagnosis supporting medical necessity (e.g., metastatic colorectal cancer); (3) prior RAS/BRAF mutation testing results if relevant; (4) pathology report identifying specimen source and adequacy (FFPE block/biopsy), tumor content and date of collection; (5) documentation of how the test result will influence patient management (e.g., consideration of anti‑EGFR therapy); (6) lab accession, report of results, and method/assay description retained in the record.",
+  "common_modifiers": [
+    "TC - technical component (used if the performing laboratory bills only the technical portion and payer allows split billing)",
+    "26 - professional component (used if a physician/pathologist bills only the interpretation component and payer allows split billing)",
+    "90 - reference laboratory (sometimes used to indicate services performed by a separate laboratory; payer policies vary)"
+  ],
+  "frequency_limitations": "There is no universal national coverage frequency for PLA code 0069U; coverage and frequency limits are payer‑dependent. Medicare/contractors and many commercial payers will require medical necessity documentation and generally cover the test once per treatment decision (e.g., at diagnosis of metastatic disease or prior to initiating anti‑EGFR therapy). Repeat testing typically requires a new clinical indication (e.g., new tumor specimen, changed clinical scenario) and may be denied if ordered routinely without justification.",
+  "typical_settings": [
+    "Independent reference molecular pathology laboratory (most common)",
+    "Hospital outpatient/central laboratory with molecular diagnostics capability",
+    "Academic medical center molecular pathology lab",
+    "Occasionally physician office or hospital anatomic pathology lab if certified and performing the assay"
+  ]
+}

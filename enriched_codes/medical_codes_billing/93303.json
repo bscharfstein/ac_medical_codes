@@ -1,0 +1,41 @@
+{
+  "code": "93303",
+  "short_description": "Echo transthoracic",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 93303 describes a transthoracic echocardiography (TTE) exam performed in real time with 2-dimensional imaging documentation (with or without M‑mode) representing a complete study without spectral Doppler or color flow Doppler. It covers acquisition of diagnostic 2D images and measurements and the physician interpretation/report when billed as the global service, or the technical/ professional components when split-billed.",
+  "clinical_context": "A complete 2D transthoracic echo without Doppler is performed to visualize cardiac structure and function (chambers, walls, valves, pericardium) when Doppler assessment of flow velocities or valve gradients is not required. It is commonly used to evaluate suspected cardiomyopathy, ventricular function, chamber size, pericardial effusion, or to follow known structural abnormalities when flow quantification is not part of the immediate clinical question.",
+  "common_use_cases": [
+    "Evaluation of unexplained dyspnea or suspected heart failure to assess left ventricular size and systolic function when Doppler flow quantification is not necessary",
+    "Work-up of a new or changing cardiac murmur where 2D structural assessment (chamber size, valve morphology) is the primary need and Doppler will not change immediate management",
+    "Baseline imaging to document structural heart disease (e.g., cardiomyopathy, chamber enlargement) for comparison in follow-up visits when no Doppler quantification is required",
+    "Assessment for pericardial effusion or gross valvular anatomy in an outpatient or inpatient setting when hemodynamic assessment via Doppler is not indicated"
+  ],
+  "example_scenarios": [
+    "A 68-year-old presents with progressive exertional dyspnea. The clinician orders a complete transthoracic 2D echocardiogram to assess LV size and global systolic function; no Doppler measurements are required at this time — bill 93303.",
+    "A 55-year-old with known dilated cardiomyopathy returns for routine imaging to document chamber size and wall thickness for longitudinal comparison; a complete 2D study without Doppler is sufficient — bill 93303.",
+    "A 72-year-old is found to have a new, soft systolic murmur on exam but is hemodynamically stable; the provider requests structural 2D imaging to evaluate valve morphology before considering further Doppler studies — bill 93303."
+  ],
+  "related_diagnoses": [
+    "I50.9 - Heart failure, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina (used when ischemic cardiomyopathy suspected)",
+    "I34.0/I34.1 - Nonrheumatic mitral (regurgitation/stensosis) or other valvular disease (depending on specific valvular diagnosis)",
+    "I42.0 - Dilated cardiomyopathy",
+    "R09.89 - Other specified symptoms and signs involving the circulatory and respiratory systems (e.g., dyspnea on exertion)"
+  ],
+  "billing_considerations": "93303 is a 2D transthoracic echo complete study without spectral or color Doppler. If any Doppler (spectral or color) is performed and used diagnostically, bill 93306 (complete with spectral and color Doppler) instead — billing 93303 plus 93306 for the same encounter is inappropriate and will be denied as mutually exclusive/duplicative. Stress echo codes (e.g., 93350/93351) and transesophageal echo codes are separate; do not report 93303 with stress echo when the stress echo code includes imaging. The code may be billed globally or split into professional (modifier 26) and technical (modifier TC) components depending on arrangement; facilities typically bill the TC and physicians bill 26. Common denials arise from inadequate documentation of medical necessity, performance of Doppler without billing the appropriate Doppler-inclusive code, and submitting both Doppler and non-Doppler echo codes for the same service. Verify specific payer LCD/NCDs for medical necessity and frequency guidelines.",
+  "documentation_requirements": "The medical record should include: clinical indication and relevant symptoms or change in clinical status; reason for the exam; the exam performed (explicitly note 2D images and whether M‑mode or Doppler were performed or not); number and type of images acquired and measurements (e.g., chamber dimensions, wall thickness, qualitative/quantitative ejection fraction); description of valve morphology and presence/absence of effusion; comparison to prior studies if available; the interpreting physician’s findings, impression/diagnosis and signature with credentials, and the date/time of the exam. If split-billing, documentation must identify who performed the technical component and who provided the interpretation.",
+  "common_modifiers": [
+    "26 — Professional component (interpretation) when the physician bills separately from the performing facility",
+    "TC — Technical component when the facility or performing site bills for equipment and technologist services",
+    "76 — Repeat procedure by same physician (use when a second identical service is performed later same day) or 77 when performed by a different physician",
+    "52 — Reduced services (rare; only when a diminished study is documented and payer allows)",
+    "59 — Distinct procedural service (use cautiously; typically not appropriate to bypass mutually exclusive edits between echo codes)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require documentation of medical necessity for each echocardiogram. There is no universal numeric frequency limit, but repeat studies (especially within 30 days) often require documentation of clinical change or new findings to justify repetition; local coverage determinations (LCDs) may specify more stringent requirements. Prior authorization may be required by some payers for elective/repeat imaging.",
+  "typical_settings": [
+    "Physician office / outpatient cardiology clinic",
+    "Hospital outpatient department (radiology/cardiology lab)",
+    "Inpatient hospital (bedside TTE performed in wards/ICU)",
+    "Ambulatory imaging centers or diagnostic cardiac labs"
+  ]
+}

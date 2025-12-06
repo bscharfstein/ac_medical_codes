@@ -1,0 +1,39 @@
+{
+  "code": "78278",
+  "short_description": "Acute GI blood loss imaging",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78278 describes a nuclear medicine gastrointestinal bleeding localization study (commonly a Tc-99m labeled red blood cell scan) performed to detect and localize active GI tract hemorrhage. The service includes radiotracer administration, timed imaging/serial scintigraphy to identify the site of bleeding, and interpretation to guide further diagnostic or therapeutic interventions.",
+  "clinical_context": "This study is used when a patient has signs of active or recurrent GI bleeding (hematochezia, melena, unexplained drop in hemoglobin) and the bleeding source is not identified or is intermittent and not captured by endoscopy. It is particularly useful for slow or intermittent bleeding that may be missed by angiography and can help localize a bleeding site for targeted angiographic embolization or surgical management.",
+  "common_use_cases": [
+    "Patient with intermittent hematochezia and nondiagnostic colonoscopy—used to localize active lower GI bleeding.",
+    "Elderly patient on anticoagulation with new-onset melena and dropping hemoglobin where endoscopy is inconclusive or nondiagnostic.",
+    "Persistent or recurrent GI bleeding after negative or inconclusive endoscopic and/or angiographic evaluation, to help plan surgical or interventional radiology management."
+  ],
+  "example_scenarios": [
+    "A 78-year-old on warfarin presents with bright red blood per rectum; colonoscopy is nondiagnostic; a Tc-99m labeled RBC scan (78278) is ordered to localize intermittent bleeding prior to possible embolization.",
+    "A 55-year-old with recurrent melena and transfusion-dependent anemia has negative EGD and colonoscopy; nuclear bleeding scan is performed to try to localize a slow small-bowel bleed for intraoperative identification.",
+    "A postoperative patient with dropping hemoglobin and suspected intraluminal GI hemorrhage where endoscopy cannot be performed immediately; nuclear localization scan used to identify the likely bleeding segment."
+  ],
+  "related_diagnoses": [
+    "K92.2 Gastrointestinal hemorrhage, unspecified",
+    "K92.1 Melena",
+    "K92.0 Hematemesis",
+    "K25.0 Gastric ulcer with hemorrhage, acute",
+    "K57.32 Diverticulitis of large intestine with hemorrhage"
+  ],
+  "billing_considerations": "78278 is a nuclear medicine imaging procedure; depending on payer it may be billed as global, or split into technical (TC) and professional (26) components when appropriate. Radiopharmaceuticals or tagged red blood cells may be billed separately using the appropriate HCPCS codes or supply charges — verify payer rules. Common denials stem from lack of documented medical necessity (no evidence of active bleeding or inadequate prior workup), missing documentation of radiopharmaceutical/dose/timing, or bundling with other nuclear medicine services performed the same day. Check local coverage determinations (LCDs) for specific Medicare medical necessity criteria and any required prior authorization.",
+  "documentation_requirements": "Record must include the clinical indication (symptoms, vital signs, hemoglobin trend, transfusion requirement), referring/ordering physician's request, informed consent if required by facility, radiopharmaceutical used and dose, time of injection, imaging protocol and timing (serial images), clear imaging findings with localization and degree of activity, comparison with prior studies if available, and the interpreting physician's signed report. For split billing, document who performed technical vs professional components.",
+  "common_modifiers": [
+    "26 — Professional component: use when reporting only the interpretation/physician component",
+    "TC — Technical component: use when reporting only facility/equipment/technologist component",
+    "59 or XS — Distinct procedural service: when multiple imaging procedures performed same day and documentation supports separate, distinct services",
+    "GA/GY/GF — Payer-specific modifiers for ABN or coverage status when applicable (use per payer policy)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require documentation of medical necessity (evidence of active bleeding or recurrent unexplained GI bleeding) and may deny repeat scans without new clinical indication. There is no universal numeric frequency limit but repeated studies are scrutinized; obtain prior authorization when repeat or closely timed studies are planned. Local coverage determinations may specify more detailed criteria.",
+  "typical_settings": [
+    "Hospital nuclear medicine or radiology department (inpatient and hospital outpatient)",
+    "Emergency department (when rapid localization is needed and nuclear medicine available)",
+    "Outpatient imaging center with nuclear medicine capability",
+    "Interventional radiology or pre-procedural planning setting"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "70545",
+  "short_description": "Mr angiography head w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 70545 describes a contrast-enhanced magnetic resonance angiography (MRA) of the head — an MRI-based study of intracranial arteries performed using intravenous contrast material (gadolinium-based) to enhance arterial visualization. This code is reported when the examination is performed with contrast sequences (single-phase or dynamic contrast-enhanced sequences) to evaluate cerebral vasculature.",
+  "clinical_context": "Contrast-enhanced head MRA is performed to evaluate the intracranial arterial circulation for aneurysms, arterial stenosis/occlusion, arteriovenous malformations (AVMs), dissections, or other vascular abnormalities. It is used when improved vessel lumen detail is required beyond non-contrast MRA/CTA or when iodinated contrast/CT is contraindicated; it informs diagnosis, acute stroke/TIA workup, pre-surgical planning and longitudinal surveillance of known vascular lesions.",
+  "common_use_cases": [
+    "Evaluation of suspected intracranial aneurysm or follow-up of a previously treated aneurysm when high-resolution vessel imaging is needed",
+    "Investigation of unexplained focal neurological deficit or transient ischemic attack to assess intracranial arterial stenosis or occlusion",
+    "Assessment of suspected arteriovenous malformation (AVM) or dural arteriovenous fistula when vascular mapping is required",
+    "Vascular imaging when CTA is contraindicated (iodine allergy or borderline renal function) but gadolinium-based contrast is acceptable"
+  ],
+  "example_scenarios": [
+    "A 58-year-old female with new-onset severe thunderclap headache and non-contrast CT negative for hemorrhage — ordered contrast-enhanced MRA head to evaluate for small aneurysm not seen on CT.",
+    "A 72-year-old male with recurrent transient ischemic attacks and carotid imaging showing no extracranial stenosis — contrast MRA head requested to look for intracranial arterial stenosis in the circle of Willis.",
+    "A 35-year-old patient with a previously treated AVM undergoing interval surveillance imaging to assess for residual nidus or recurrence; contrast-enhanced MRA head performed for high-resolution vascular follow-up."
+  ],
+  "related_diagnoses": [
+    "I63.9 - Cerebral infarction, unspecified",
+    "G45.9 - Transient cerebral ischemic attack, unspecified",
+    "I60.9 - Subarachnoid hemorrhage, unspecified",
+    "I67.1 - Cerebral aneurysm, nonruptured",
+    "Q28.2 / I77.6 - Arteriovenous malformation (congenital or acquired AVM)"
+  ],
+  "billing_considerations": "Report 70545 when contrast-enhanced MRA of the head only is performed. If both non-contrast and contrast-enhanced MRA sequences are performed in the same session, CPT 70546 (without and with contrast) is the correct code instead of 70545. Do not bill duplicate MRI brain codes (70551-70553) for the same vascular sequences — check payer guidance for bundling between brain MRI and MRA codes. Many payers require prior authorization and specific documentation of medical necessity; common denials occur for lack of documented indication, performing a contrast study in a patient with unaddressed severe renal impairment or lacking eGFR documentation, and incorrect code selection when both non-contrast and contrast studies were done. Technical (facility) and professional (interpretation) components may be billed separately using -TC and -26 as appropriate per payer.",
+  "documentation_requirements": "The medical record must include the clinical indication/pertinent history and symptoms, prior relevant imaging and comparison (if available), informed consent for contrast administration (if required by facility), documentation of renal function (e.g., recent eGFR) and contrast allergy status, the specific contrast agent and dose administered, IV access details, complete imaging protocol/technique (contrast-enhanced sequences noted), image availability/storage, a signed radiologist report with findings and impression, and any complications or immediate post-procedure notes.",
+  "common_modifiers": [
+    "26 - Professional component: used when reporting only the physician/radiologist interpretation",
+    "TC - Technical component: used when reporting only the imaging/technical portion provided by the facility",
+    "59 or XU/XS - Distinct procedural service: in rare cases to report a separately identifiable service when payer allows (use cautiously and per payer policy)",
+    "76/77 - Repeat procedure by same/another physician: when the same procedure is repeated for medical reasons in the same session or on the same day"
+  ],
+  "frequency_limitations": "There is no single national frequency limit for 70545, but Medicare and many commercial payers expect imaging to be medically reasonable and necessary; repeated imaging without new symptoms or documented justification is frequently denied. Some payers require intervals for routine surveillance (for example, post-treatment aneurysm surveillance intervals vary) and/or prior authorization for repeat studies. Document clear clinical rationale for repeat or surveillance imaging and obtain preauthorization when required.",
+  "typical_settings": [
+    "Hospital outpatient radiology/imaging department",
+    "Freestanding outpatient MRI/imaging center",
+    "Inpatient hospital setting (when ordered for admitted patients)",
+    "Ambulatory surgery center or comprehensive stroke center imaging suite (less common)"
+  ]
+}

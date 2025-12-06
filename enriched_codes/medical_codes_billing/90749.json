@@ -1,0 +1,37 @@
+{
+  "code": "90749",
+  "short_description": "Unlisted vaccine/toxoid [only when used to identify a COVID-19 vaccine]",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 90749 is an unlisted vaccine/toxoid product code intended to report a vaccine product that does not have an assigned CPT/HCPCS product code. Historically this code has been used only to identify a COVID-19 vaccine product when no specific vaccine product code (CPT/HCPCS) existed; it represents the vaccine itself (the drug/biological), not the act of administration.",
+  "clinical_context": "This code is used in the context of immunization against SARS‑CoV‑2 when a specific product code is not available; vaccination prevents COVID‑19 infection and complications and is part of public‑health and individual preventive care. The vaccine product code is paired with separate vaccine administration coding and is used to document the specific product given, support reimbursement when an assigned code is lacking, and allow tracking of lot/NDC for safety surveillance.",
+  "common_use_cases": [
+    "Reporting a COVID‑19 vaccine product that does not yet have a dedicated CPT/HCPCS product code (e.g., early availability of a new manufacturer/product prior to assignment of a permanent code).",
+    "Billing when a temporary or investigational COVID‑19 vaccine product is administered and no other product code applies.",
+    "Situations where an unusual formulation/manufacturer is used and payer instructions permit use of an unlisted vaccine code rather than refusing service."
+  ],
+  "example_scenarios": [
+    "A 55‑year‑old patient receives a newly distributed COVID‑19 vaccine from a manufacturer that has emergency use authorisation but has not yet been assigned a specific CPT/HCPCS product code. The clinic reports 90749 for the vaccine product and an appropriate vaccine administration code for the injection.",
+    "During an early mass vaccination campaign a clinic administers a clinical trial/expanded access COVID‑19 vaccine lot for which a permanent billing code is not yet published; 90749 is used to identify the vaccine product and the clinic supplies NDC, manufacturer, lot number, and invoice on request."
+  ],
+  "related_diagnoses": [
+    "Z23 — Encounter for immunization",
+    "U07.1 — COVID-19",
+    "Z20.822 — Contact with and (suspected) exposure to COVID-19",
+    "J12.82 — Pneumonia due to coronavirus disease 2019",
+    "Z71.89 — Other specified counseling (e.g., vaccine counseling)"
+  ],
+  "billing_considerations": "90749 is a product (vaccine) code only; administration must be reported separately using the appropriate vaccine administration CPT code(s). Many payers and Medicare will require submission of the vaccine NDC, manufacturer, lot number, dosage, and invoice and may deny payment if a product‑specific CPT/HCPCS code exists—use of 90749 when a designated code is available is a frequent cause of denial. Government‑purchased vaccines (e.g., supplied free by federal/state programs) must not be billed to payers; confirm payer rules for COVID‑19 vaccine supplies. Unlisted codes commonly trigger manual review — be prepared to supply supporting documentation and medical justification. Check payer policy: many payers established specific COVID‑19 coding and payment rules that supersede use of unlisted codes.",
+  "documentation_requirements": "Document vaccine name, manufacturer, NDC, lot number, expiration date, dose (amount), route, anatomical administration site, date/time of administration, name and credentials of administering clinician, informed consent/EUA documentation if required, indication (e.g., routine immunization, exposure), whether vaccine was purchased by the provider or supplied by government program, and any counseling or adverse reaction information. For 90749 specifically include a brief narrative describing why an unlisted vaccine code is used and attach invoice or acquisition documentation if requested by payer.",
+  "common_modifiers": [
+    "25 — Significant, separately identifiable E/M service on the same day (use if E/M is billed in addition to vaccine administration)",
+    "59 or X{E,P,S,U} modifiers — To indicate a distinct procedural service when payer requires separation of services performed same day (use cautiously and per payer policy)",
+    "GA — Notice of liability issued (rare; when patient signed ABN/waiver and payer requires it)"
+  ],
+  "frequency_limitations": "Coverage and allowed frequency are determined by CDC/ACIP recommendations and payer policy (primary series and booster schedules). Many payers will deny payment for doses outside recommended intervals or for unnecessary repeat doses without medical justification. During public health emergency periods payer cost‑sharing was frequently waived for COVID‑19 vaccination; check current payer/Medicare guidance for any changes and documentation required to support medical necessity for off‑schedule dosing.",
+  "typical_settings": [
+    "Physician office / primary care clinic",
+    "Pharmacy and retail vaccination clinics (subject to payer/pharmacy billing rules)",
+    "Public health/mass vaccination sites",
+    "Hospital outpatient clinics"
+  ]
+}

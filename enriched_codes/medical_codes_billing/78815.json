@@ -1,0 +1,40 @@
+{
+  "code": "78815",
+  "short_description": "PET image w/ct skull-thigh",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78815 describes a whole-body positron emission tomography (PET) study performed from the skull base to mid-thigh where PET data are acquired concurrently with a CT scan used for attenuation correction and anatomic localization. The code represents the imaging procedure and interpretation (or the technical/professional component when appropriately split) of PET/CT imaging rather than a separate diagnostic CT exam.",
+  "clinical_context": "Skull-base to mid-thigh PET/CT is most commonly used in oncology for initial staging, restaging, detection of metastatic disease, and assessment of treatment response because FDG (and other PET tracers) identify metabolically active tumor foci while the CT provides anatomic localization. It may also be used selectively in infection/inflammation workups and for some neuroendocrine or prostate imaging when appropriate tracers and coverage are specified.",
+  "common_use_cases": [
+    "Initial staging of non-small cell lung cancer to evaluate mediastinal nodes and distant metastases",
+    "Restaging or surveillance in lymphoma to assess treatment response or detect recurrence",
+    "Evaluation of suspected metastatic melanoma/colorectal cancer when whole‑body metabolic survey is needed",
+    "Assessment of metastatic workup for malignancies with a high likelihood of systemic spread"
+  ],
+  "example_scenarios": [
+    "A 62-year-old smoker with a newly diagnosed 3.5 cm right upper lobe lung mass undergoes PET/CT (skull base to mid‑thigh) for staging to evaluate for nodal and distant metastatic disease prior to surgical planning.",
+    "A 45-year-old patient with diffuse large B-cell lymphoma completes chemotherapy and requires an interim PET/CT (skull base to mid‑thigh) to assess metabolic response and determine if further therapy is indicated.",
+    "A 58-year-old with history of malignant melanoma and rising tumor markers presents with unexplained weight loss; PET/CT (skull base to mid‑thigh) is ordered to search for occult metastatic disease."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung",
+    "C81.90 — Hodgkin lymphoma, unspecified",
+    "C43.9 — Malignant melanoma of skin, unspecified",
+    "C18.9 — Malignant neoplasm of colon, unspecified",
+    "C79.9 — Secondary malignant neoplasm of unspecified site (metastatic disease)"
+  ],
+  "billing_considerations": "78815 includes PET acquisition and the concurrently acquired CT for attenuation correction/anatomic localization; the CT component is generally considered non‑diagnostic for separate reporting. If a diagnostic-quality CT (separate x‑ray parameters, contrast, and a distinct diagnostic interpretation) is performed and documented, many payers may allow separate reporting of the diagnostic CT (appropriate CT CPT) in addition to 78815, but this is payer‑specific and often requires strong documentation and/or prior authorization. Common denials occur when payers believe a diagnostic CT was billed in addition to 78815 without documentation supporting a separate diagnostic CT, when medical necessity/coverage criteria are not met per local coverage determinations (LCDs), or when required prior authorization is missing. Radiopharmaceutical supply and administration may be billed separately depending on payer/HCPCS rules — verify payer policy.",
+  "documentation_requirements": "Order with clinical indication and relevant history, prior imaging and why PET/CT is necessary; date/time of service; radiopharmaceutical used, dose, lot number, route, and time of administration; anatomic coverage statement (skull base to mid‑thigh) and any deviations; technical parameters of PET and CT (including use of IV/oral contrast if performed); complete set of images archived; signed interpretive report with comparison to prior studies when available and an assessment linking findings to the clinical question; documentation of medical necessity per payer/LCD; and any prior authorization documentation if required.",
+  "common_modifiers": [
+    "26 — Professional component (use when only the physician interpretation is billed separately)",
+    "TC — Technical component (use when only the facility/technical portion is billed)",
+    "59 (or X{E,P,S}U) — Distinct procedural service (rare; used when a separately reportable diagnostic CT is performed and documentation supports distinct service — use with caution and per payer rules)",
+    "76/77 — Repeat procedure by same/different physician (use when a repeat PET/CT is medically necessary and documented)"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer and by diagnosis. Many Medicare LCDs and private payers require documentation of specific indications (e.g., staging of certain cancers, evaluation of suspected recurrence, or assessment of treatment response) and may limit repeat whole‑body PET/CTs without new or changed clinical findings. Prior authorization is commonly required for staging/restaging studies; check the applicable LCD/NCD and payer policy for frequency and medical necessity criteria.",
+  "typical_settings": [
+    "Hospital outpatient imaging center / radiology department",
+    "Freestanding PET/CT imaging center",
+    "Academic medical center / cancer center",
+    "Large ambulatory care centers with PET/CT capability"
+  ]
+}

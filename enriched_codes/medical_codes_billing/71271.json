@@ -1,0 +1,38 @@
+{
+  "code": "71271",
+  "short_description": "Ct thorax lung cancer scr c-",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 71271 represents a low-dose computed tomography (LDCT) scan of the thorax performed specifically for lung cancer screening in asymptomatic, high-risk patients. This code describes a non-contrast, low-radiation CT acquisition optimized to detect early pulmonary nodules and lung cancer for screening purposes rather than diagnostic workup.",
+  "clinical_context": "LDCT lung cancer screening is performed to detect early-stage lung cancer in asymptomatic individuals at elevated risk due to tobacco exposure. It is part of preventative care for eligible patients and can lead to earlier diagnosis and improved outcomes; screening is separate from diagnostic CTs ordered for symptoms, abnormal chest x-ray, or known pulmonary disease, which should be coded as diagnostic CT (standard-dose) rather than 71271.",
+  "common_use_cases": [
+    "Annual screening LDCT for an asymptomatic patient with significant smoking history (meets payer age and pack-year criteria).",
+    "Baseline enrollment LDCT when a patient first qualifies for a lung cancer screening program.",
+    "Repeat annual LDCT for surveillance of high-risk former smokers who quit within payer-specified interval."
+  ],
+  "example_scenarios": [
+    "62-year-old current smoker with a 40 pack-year history, no respiratory symptoms, referred for annual low-dose CT lung cancer screening — bill CPT 71271 (ensure SDM & counseling documented).",
+    "55-year-old former smoker who quit 8 years ago with a 30 pack-year history presents for enrollment in screening program — LDCT screening without contrast is performed and reported with CPT 71271.",
+    "68-year-old asymptomatic patient with 25 pack-year history requesting lung cancer screening — if payer criteria are met (age and pack-year), order and document shared decision-making and perform CPT 71271."
+  ],
+  "related_diagnoses": [
+    "Z12.2 - Encounter for screening for malignant neoplasm of respiratory organs",
+    "Z87.891 - Personal history of nicotine dependence",
+    "F17.210 - Nicotine dependence, cigarettes, uncomplicated",
+    "Z71.6 - Tobacco abuse counseling (encounter for counseling about tobacco use)",
+    "Z72.0 - Tobacco use (as a risk factor documented in chart)"
+  ],
+  "billing_considerations": "Check payer rules: some payers (including Medicare historically) use or require HCPCS G0297 for LDCT lung cancer screening; others accept CPT 71271 — verify local payer preference. 71271 is for non-contrast, low-dose screening only; do not bill 71271 if a diagnostic CT (standard dose or with IV contrast) is performed the same encounter — use appropriate diagnostic CPT (e.g., 71250/71260/71270) instead. Many payers limit screening to once every 12 months and require documentation of eligibility (age range, pack-year history, current or recent smoker). Common denial reasons: lack of documented pack-year calculation or quit date, missing shared decision-making (SDM) note, ordering provider did not document preventive intent, use of diagnostic CT code when patient is asymptomatic (or vice versa), or submitting CPT 71271 when payer requires G0297. If professional and technical components are billed separately, use 26 (professional) and TC (technical) as appropriate.",
+  "documentation_requirements": "Order for LDCT specifying that it is for lung cancer screening; detailed smoking history including pack-years (document calculation: packs per day × years smoked) and quit date if former smoker; patient meets payer eligibility (age and smoking criteria) documented in chart; shared decision-making (SDM) visit note that documents counseling on risks/benefits of screening and smoking cessation resources (per payer requirements); documentation of prior LDCT dates/results if applicable; clear statement that patient is asymptomatic for pulmonary disease — if symptoms or abnormal chest imaging present, document diagnostic rationale and code appropriately.",
+  "common_modifiers": [
+    "26 - Professional component (report when interpreting physician bills separately from facility/technical component).",
+    "TC - Technical component (report when facility/technical services billed separately).",
+    "33 - Preventive service (some payers accept modifier 33 to indicate preventive/screening service when CPT is used instead of a G-code; check payer rules before use).",
+    "59 - Distinct procedural service (rarely used if a separate, unrelated radiology service is performed same day; use with caution and document distinctness)."
+  ],
+  "frequency_limitations": "Most payers authorize LDCT lung cancer screening once every 12 months for eligible patients; the screening must be medically necessary and patient must meet age and smoking history criteria. Medicare historically had stricter criteria (e.g., age and 30 pack-year requirement) and required annual SDM and counseling documentation; many private payers follow the USPSTF recommendation (current as of 2021: annual screening for adults 50–80 years with a 20 pack-year history who currently smoke or have quit within the past 15 years), but policies vary — verify current payer/NCD/LCD policies and prior authorization rules.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding imaging center/diagnostic imaging facility",
+    "Large multispecialty clinic/ambulatory imaging center"
+  ]
+}

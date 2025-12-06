@@ -1,0 +1,41 @@
+{
+  "code": "0065U",
+  "short_description": "Syfls tst nontreponemal antb",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0065U is a Proprietary Laboratory Analyses (PLA) code that represents a laboratory assay for detection and/or quantitation of non-treponemal antibodies used in the evaluation of syphilis. The code is used to bill for a specific commercial/brand laboratory test (not a generic panel) that measures non-treponemal antibodies (e.g., antibodies to cardiolipin) typically used for initial screening or monitoring response to therapy.",
+  "clinical_context": "Non-treponemal syphilis tests detect antibodies that correlate with disease activity and are commonly used for screening and for monitoring treatment effectiveness by titer changes. They are complementary to treponemal tests (which detect specific anti-Treponema pallidum antibodies) and play a central role in diagnosing syphilis (primary, secondary, latent) and assessing response to therapy over time. In prenatal care, public health screening and symptomatic evaluation of sexually transmitted infections, non-treponemal testing is an essential diagnostic tool.",
+  "common_use_cases": [
+    "Initial syphilis screening in symptomatic patients (genital ulcer, rash, systemic symptoms) where a non-treponemal assay is ordered.",
+    "Prenatal screening for syphilis as part of routine prenatal labs or repeat third-trimester screening in high-risk pregnancies.",
+    "Monitoring treatment response after syphilis therapy by documenting falling non-treponemal titers (quantitative testing).",
+    "Public health contact tracing and evaluation of exposed individuals where quick serologic screening is required.",
+    "Reflex testing algorithms where a non-treponemal test is performed first and followed by treponemal testing or confirmatory testing as indicated."
+  ],
+  "example_scenarios": [
+    "A 28-year-old pregnant woman at her first prenatal visit has routine STI screening ordered; the clinic orders the proprietary non-treponemal assay (0065U) as the syphilis screen.",
+    "A 34-year-old man presents with a painless genital ulcer and generalized rash; the clinician orders non-treponemal testing (0065U) as part of initial evaluation for primary/secondary syphilis.",
+    "A 45-year-old patient treated for secondary syphilis six months ago returns for follow-up; the clinician orders the same proprietary non-treponemal assay (0065U) to obtain quantitative titers to document a four-fold decline in titer."
+  ],
+  "related_diagnoses": [
+    "A50.0 (Congenital syphilis, presenting code examples may vary) — (Note: use the most specific ICD-10 code available)",
+    "A51.0-A51.9 (Primary and secondary syphilis subcategories)",
+    "A52.9 (Late syphilis, unspecified)",
+    "A53.9 (Syphilis, unspecified)",
+    "Z11.3 (Encounter for screening for infections with a predominantly sexual mode of transmission)"
+  ],
+  "billing_considerations": "0065U is a PLA (proprietary) laboratory code; payers may adjudicate it differently than generic CPT lab codes. Verify each payer's coverage policy for proprietary assays and whether the payer expects reporting under a different CPT or local code. Common issues: claims denied when the payer expects the standard non-treponemal CPT rather than a PLA code; missing or incorrect linking ICD-10 codes to establish medical necessity; bundling with panels (some payers bundle syphilis testing into STI panels or preventive lab panels); reflex testing—if the laboratory automatically performs a reflex treponemal test, check whether that second test has a separate code and whether bundling rules apply. Denials also commonly occur if CLIA certification or performing laboratory information (CLIA ID, lab NPI) is missing or incorrect on the claim.",
+  "documentation_requirements": "Medical record must include the clinical indication (signs/symptoms, prenatal screening status, exposure history or monitoring following treatment), ordering provider name and signature, date/time of specimen collection, specimen type, the name of the specific proprietary test performed (match the PLA description), test result including numeric titer if quantitative, interpretation/comments, and follow-up plan. For monitoring, documentation should show prior baseline titers and dates to justify repeat/serial testing. The performing lab's CLIA certification and NPI should be available in the administrative record for payer review.",
+  "common_modifiers": [
+    "90 — Reference laboratory: use when the service was performed by a laboratory other than the billing laboratory/provider.",
+    "91 — Repeat clinical diagnostic laboratory test: use when a repeat test was medically necessary and performed on the same day or within a specified short interval per payer rules.",
+    "QW — CLIA waived test: use only if the specific proprietary assay is CLIA-waived and payer requires this modifier (rare for PLA molecular/serologic assays)."
+  ],
+  "frequency_limitations": "Payer policies vary. Many payers allow one screening per pregnancy (first trimester) and may allow an additional third-trimester screen for high-risk patients; documentation of risk factors is required for repeat screening. Monitoring after treatment is typically covered when justified by prior positive test and documented treatment; expected follow-up intervals (e.g., 3, 6, 12 months) should be supported in the chart. Commercial plans may limit routine screening frequency (e.g., annual) absent medical necessity. Always check payer-specific lab benefit rules and medical necessity criteria.",
+  "typical_settings": [
+    "Hospital outpatient laboratory",
+    "Independent reference laboratory",
+    "Clinics/public health sexually transmitted infection (STI) clinics",
+    "Physician office laboratory (POL) or clinic-based lab (if CLIA-certified)",
+    "Prenatal clinic / obstetrics office"
+  ]
+}

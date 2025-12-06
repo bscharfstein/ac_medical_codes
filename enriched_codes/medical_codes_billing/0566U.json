@@ -1,0 +1,39 @@
+{
+  "code": "0566U",
+  "short_description": "Onc lng qpcr-bsd alys 13dmrs",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0566U is a proprietary laboratory (PLA) code for a quantitative PCR (qPCR)-based molecular assay that interrogates a predefined panel of 13 differentially methylated regions (DMRs) in a lung tumor or circulating specimen. The test algorithm uses methylation patterns detected by qPCR to provide a tumor classification/diagnostic/prognostic signature specific to lung cancer (reporting method, numeric/qualitative result, and an interpretive comment).",
+  "clinical_context": "This assay is used in the molecular characterization of suspected or confirmed lung cancer to aid diagnosis, tumor classification, risk stratification, and sometimes to inform prognosis or surveillance decisions. DNA methylation profiling can complement histopathology and other molecular tests (EGFR, ALK, ROS1, PD-L1, etc.) when morphology is ambiguous or when an epigenetic signature provides additional clinical information relevant to management.",
+  "common_use_cases": [
+    "Workup of a newly diagnosed or suspected non–small cell lung cancer (NSCLC) when additional molecular/epigenetic information is needed to support diagnosis or subclassification.",
+    "Evaluation of an indeterminate pulmonary nodule or small biopsy/cytology specimen where methylation profiling helps distinguish malignant from benign processes.",
+    "Post‑resection or post‑therapy surveillance/monitoring for minimal residual disease or early recurrence (if the assay is validated for circulating tumor DNA or serial monitoring).",
+    "When histology is inconclusive (e.g., small/poorly preserved biopsy) and an adjunct molecular signature can clarify tumor origin or subtype."
+  ],
+  "example_scenarios": [
+    "A 67-year-old current smoker has a core needle biopsy of a 2.5 cm lung mass. Morphology is suspicious but not definitive for adenocarcinoma; the oncologist orders the qPCR 13‑DMR methylation assay to provide molecular evidence supporting a diagnosis of lung primary.",
+    "A 59-year-old patient with a solitary indeterminate pulmonary nodule on CT undergoes a bronchoscopic biopsy yielding scant tissue. The clinician orders the lung methylation qPCR panel to help determine the likelihood that the nodule is malignant to guide management (surveillance vs resection).",
+    "A 72-year-old with previously resected NSCLC now has rising tumor markers and an indeterminate PET/CT. The provider orders the assay (if validated for circulating DNA) to assess for molecular evidence of recurrence prior to initiating systemic therapy."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "C34.11 - Malignant neoplasm of upper lobe, right bronchus or lung (example specific site for NSCLC)",
+    "R91.8 - Other nonspecific abnormal finding of lung field (indeterminate pulmonary nodule)",
+    "Z85.118 - Personal history of malignant neoplasm of bronchus and lung (for surveillance/recurrence monitoring)",
+    "C78.00 - Secondary malignant neoplasm of unspecified lung (metastatic evaluation context)"
+  ],
+  "billing_considerations": "0566U is a PLA/proprietary molecular diagnostic code and should be billed exactly as assigned by the performing laboratory. Common payer issues: many commercial payers require prior authorization and documentation of medical necessity; Medicare/local coverage determinations (LCDs) may or may not explicitly cover proprietary methylation panels — check the applicable LCD/NCD. Do not substitute generic molecular CPT codes (e.g., 81479 or unlisted codes) if a PLA code is available; some payers still deny PLA codes or require mapping to other molecular codes. Common denials arise from lack of a covered diagnosis, missing documentation that the test result will affect management, or billing the test more frequently than allowed. When multiple molecular assays are performed on the same specimen, ensure each test is clinically indicated; payers may consider testing redundant and deny payment. Verify whether the lab is CLIA-certified for high-complexity molecular testing — non-CLIA labs cannot bill Medicare.",
+  "documentation_requirements": "Medical record must include: a dated test order with clinical indication and relevant history; supporting documentation that the result will influence patient management (e.g., staging/therapy decision, ambiguous histology); specimen source, collection date/time and adequacy; copy of the laboratory report with method (qPCR), gene/DMR targets, numeric/qualitative results, interpretive comment, and the testing laboratory's CLIA identification and accreditation; pathologist/genetics expert signature when applicable; evidence of prior molecular testing if pertinent (to show distinct necessity). If the assay has germline implications or patient counseling requirements per lab policy, documentation of informed consent or genetic counseling should be present.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (may be used when the performing lab is an outside/reference lab; payer acceptance varies)",
+    "91 - Repeat clinical diagnostic laboratory test (use when the same test is repeated on the same patient for confirmation and payer allows repeat testing; follow payer rules for timing)",
+    "59 - Distinct procedural service (rare for lab tests; used only if payer requires demonstration that services/tests are distinct and separately billable)"
+  ],
+  "frequency_limitations": "Frequency and coverage are payer-specific. Many payers limit high-cost tumor profiling tests to one baseline/initial profiling per primary diagnosis of cancer and permit repeat testing only for documented disease progression, recurrence, or new primary. Medicare coverage will depend on local coverage determinations (LCDs); if no LCD, medical necessity documentation is critical. Always check commercial payer policy for molecular diagnostic panels and obtain prior authorization when required.",
+  "typical_settings": [
+    "Independent/referral molecular diagnostic laboratory (reference lab)",
+    "Hospital-based molecular pathology laboratory",
+    "Academic medical center or specialized cancer center laboratory",
+    "Oncology clinics or pathology services sending out specimens to a CLIA-certified lab"
+  ]
+}

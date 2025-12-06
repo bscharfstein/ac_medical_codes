@@ -1,0 +1,43 @@
+{
+  "code": "36415",
+  "short_description": "Routine venipuncture",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 36415 describes the collection of venous blood by venipuncture for laboratory testing. It is a procedure-level code used to report the act of drawing blood from a vein (not capillary or arterial) to obtain specimens for clinical analysis.",
+  "clinical_context": "Venipuncture is performed to obtain blood specimens for diagnostic testing, therapeutic monitoring, pre-procedural evaluation, or disease surveillance. It supports diagnosis and management across nearly all medical specialties (e.g., metabolic panels, complete blood counts, coagulation studies, drug levels) and is an essential step in outpatient and ambulatory patient care pathways.",
+  "common_use_cases": [
+    "Routine outpatient laboratory testing ordered during a primary care or specialty visit (BMP/CMP, CBC, lipid panel)",
+    "Monitoring of chronic disease or medication therapy (INR for anticoagulation, drug level monitoring, glucose/HbA1c for diabetes)",
+    "Pre-operative or pre-procedural lab collection ordered prior to surgery or invasive procedures",
+    "Collection of blood samples for panel testing sent to a reference or hospital laboratory",
+    "Repeat venipuncture when initial specimen is unacceptable (hemolyzed, clotted) and a recollection is required"
+  ],
+  "example_scenarios": [
+    "A 55-year-old patient with type 2 diabetes presents for a routine follow-up. The physician orders a basic metabolic panel and HbA1c. A phlebotomist performs venipuncture and collects blood specimens—report 36415 for the collection.",
+    "A 70-year-old patient on warfarin attends an anticoagulation clinic for INR monitoring. A nurse draws venous blood for the INR assay—36415 would be reported for the venipuncture when payer policy allows separate billing.",
+    "An outpatient undergoing chemotherapy requires routine CBC and CMP prior to treatment. The clinic draws blood by venipuncture before infusion—36415 documents the specimen collection event."
+  ],
+  "related_diagnoses": [
+    "E11.9 — Type 2 diabetes mellitus without complications",
+    "I10 — Essential (primary) hypertension (frequent lab monitoring for medication effects)",
+    "N18.9 — Chronic kidney disease, unspecified (renal function monitoring)",
+    "Z51.11 — Encounter for antineoplastic chemotherapy (pre-infusion laboratory monitoring)",
+    "R79.89 — Other specified abnormal findings of blood chemistry (laboratory abnormalities prompting repeat/diagnostic tests)"
+  ],
+  "billing_considerations": "Payer policies vary: many commercial payers and Medicare consider venipuncture bundled into the clinical laboratory test payment when the performing laboratory furnishes the test, and will deny separate payment for 36415 if the lab already received payment for specimen collection. Facilities should not bill 36415 separately for inpatient hospital services because inpatient payments are generally global; similarly, venipuncture performed by facility nursing staff may be included in facility reimbursement. Documentation must support medical necessity for separate billing (for example, collection performed by an independent phlebotomy service or when payer expressly allows separate payment). Common denials include lack of physician order, duplicate billing when lab already billed for collection, missing CLIA/provider information when required, and billing 36415 for capillary or arterial draws (which are different services). If multiple separate venipunctures are medically necessary the same day, apply repeat-procedure modifiers per payer rules and provide justification.",
+  "documentation_requirements": "Medical record must include: an explicit physician or authorized provider order for the laboratory tests, date/time of specimen collection, identity of person who performed the draw (name and credentials), collection site and method (venipuncture), number/type of attempts if relevant, specimen labeling and disposition (sent to lab/reference lab), reason for repeat collection if applicable (e.g., hemolysis), and correlation to the ordered tests/diagnoses. For home or outsourced phlebotomy, include contractual or billing relationship documentation if requested by payer.",
+  "common_modifiers": [
+    "59 — Distinct procedural service: use only when a separate, distinct venipuncture is unrelated/beyond the usual bundled service and payer allows (use cautiously and document medical necessity)",
+    "76 — Repeat procedure by same provider: when a second venipuncture is required and performed by the same provider on the same day",
+    "77 — Repeat procedure by another provider: use if another clinician repeats the venipuncture same day for medical necessity",
+    "90 — Reference (outside) laboratory: used when testing is performed by a reference laboratory (check payer policy for applicability)",
+    "XE/XU/XP (subset of 59-like modifiers) — may be accepted by some payers to indicate distinct circumstances (use per payer guidance and with documentation)"
+  ],
+  "frequency_limitations": "No universal frequency limit specifically for 36415; frequency is governed by medical necessity and the frequency limits of the ordered laboratory tests. Many payers will not pay separately for multiple draws in a short time without clear documentation of clinical necessity (e.g., inadequate specimen, stat vs routine draws). For repeat same-day collections, document justification and apply repeat-procedure modifiers as required by payer policy.",
+  "typical_settings": [
+    "Physician office/clinic ambulatory setting",
+    "Independent or hospital outpatient laboratory/phlebotomy site",
+    "Hospital outpatient department (ambulatory care) when specimens are collected prior to lab testing",
+    "Anticoagulation/infusion clinics and oncology clinics",
+    "Home health/skilled nursing facility (when phlebotomy is provided as a billable service by a qualified provider and payer permits separate billing)"
+  ]
+}

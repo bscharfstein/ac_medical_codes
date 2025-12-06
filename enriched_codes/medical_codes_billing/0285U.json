@@ -1,0 +1,40 @@
+{
+  "code": "0285U",
+  "short_description": "Onc ds prog&rspse mntr radj",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0285U is a Proprietary Laboratory Analyses (PLA) code for an oncology-focused laboratory assay used to monitor disease progression and treatment response. It typically denotes a molecular or genomic test (for example, circulating tumor DNA or other tumor-derived biomarkers) that quantifies tumor burden or detects emerging resistance variants to guide ongoing cancer management.",
+  "clinical_context": "This service is used in the longitudinal management of patients with known malignancy to assess response to systemic therapy, detect minimal residual disease (MRD) or early recurrence, and identify molecular changes that may indicate resistance to therapy. It complements imaging and clinical assessment by providing molecular-level information that can influence decisions such as continuing, switching, or stopping systemic therapy and planning additional interventions.",
+  "common_use_cases": [
+    "Monitoring circulating tumor DNA (ctDNA) levels in a patient with metastatic colorectal cancer during chemotherapy to gauge response.",
+    "Surveillance for molecular evidence of recurrence after definitive surgery for stage II–III solid tumors (MRD monitoring).",
+    "Assessing emergence of resistance-associated mutations in a patient on targeted therapy for non–small cell lung cancer to inform change of targeted agent or addition of therapies.",
+    "Serial molecular monitoring in a patient on immunotherapy to help interpret atypical radiographic findings (pseudoprogression vs true progression)."
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with metastatic colorectal cancer started on FOLFOX and bevacizumab; baseline ctDNA is high. The oncologist orders the assay (0285U) at 6-week intervals to document drop in ctDNA correlating with radiographic partial response and to support continuation of current therapy.",
+    "A 55-year-old patient underwent resection for stage IIIB lung adenocarcinoma. Post-operative imaging is negative. The oncologist orders periodic MRD testing (0285U) every 3 months to detect molecular recurrence earlier than imaging would.",
+    "A 68-year-old patient with EGFR-mutant non–small cell lung cancer on osimertinib develops clinical progression. The clinician orders the assay (0285U) to detect secondary resistance mutations (e.g., C797S) that would direct next-line therapy choices."
+  ],
+  "related_diagnoses": [
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung",
+    "C50.912 - Malignant neoplasm of unspecified site of left female breast",
+    "C61 - Malignant neoplasm of prostate",
+    "C77.9 - Secondary malignant neoplasm of lymph nodes, unspecified"
+  ],
+  "billing_considerations": "0285U is a PLA (proprietary/lab-specific) code; payer acceptance varies. The test is generally billed by the performing CLIA-certified laboratory as a standalone molecular pathology/lab service. Common payer issues: (1) lack of a published local or national coverage determination (LCD/NCD) may lead to denial as experimental/investigational; (2) insufficient medical necessity documentation (no documented diagnosis, prior therapy, or intended clinical action) often results in denials; (3) duplicate testing or simultaneous ordering of multiple overlapping genomic assays for the same indication may be downcoded or denied; (4) some payers require prior authorization; (5) Medicare contractors may instruct mapping PLA codes to established CPT molecular codes or may not recognize certain PLA codes—verify with the payer. Ensure the performing lab's billing practices (global vs technical only) and any contract-specific rules are followed.",
+  "documentation_requirements": "Medical record must include: (1) specific diagnosis and staging or metastatic site, (2) clinical rationale for testing (monitoring response, MRD surveillance, suspected resistance), (3) relevant prior treatments and dates, (4) baseline test or imaging results if used for comparison, (5) signed laboratory order with indication, (6) specimen source and collection date/time, (7) interpretive result report with quantitative values/variants and clinical interpretation, and (8) documentation of how results will or did affect clinical management (treatment decisions, additional testing, or surveillance changes). The performing lab must maintain CLIA certification and test validation documentation.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (when the test is performed by an outside lab and billed by the ordering provider in limited scenarios)",
+    "91 - Repeat clinical diagnostic laboratory test (when the same test is repeated on the same day for verification/serial monitoring; check payer rules)",
+    "59 or XU - Distinct procedural service (rare; use only when demonstrably distinct from other services billed same day and payer allows)",
+    "RT/LT - Right/Left (usually not applicable for molecular blood-based tests but applicable if laterality is relevant for tissue-based specimens)"
+  ],
+  "frequency_limitations": "Frequency and medical necessity requirements vary by payer. Many commercial and Medicare contractors limit surveillance molecular testing to specific intervals (commonly every 4–12 weeks during active treatment or less frequently during surveillance) and require documentation that results will influence management. Reimbursement may be denied for routine or undirected serial testing without documented clinical indication. Prior authorization may be required for each episode of testing.",
+  "typical_settings": [
+    "Independent/reference molecular diagnostic laboratory",
+    "Hospital outpatient laboratory/health system molecular lab",
+    "Oncology clinic with specimen collection and send-out testing",
+    "Ambulatory infusion center or cancer center (specimen collection; testing performed by external lab)"
+  ]
+}

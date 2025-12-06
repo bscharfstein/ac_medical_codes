@@ -1,0 +1,40 @@
+{
+  "code": "78015",
+  "short_description": "Thyroid met imaging",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78015 describes a nuclear medicine thyroid imaging study (thyroid scintigraphy) that uses a radiopharmaceutical (commonly I-123 or Tc-99m pertechnetate) to obtain functional images of the thyroid gland. The code generally covers planar/static thyroid imaging with or without quantitative uptake measurements and includes acquisition of images and physician interpretation.",
+  "clinical_context": "Thyroid scintigraphy is performed to assess thyroid morphology and function—differentiating 'hot' (functioning) versus 'cold' (nonfunctioning) nodules, evaluating causes of thyrotoxicosis (eg, toxic nodular disease vs Graves) and helping to plan management such as biopsy, medical therapy, or radioiodine treatment. It complements laboratory testing (TSH, T4/T3) and ultrasound by providing physiologic information about iodine or pertechnetate uptake.",
+  "common_use_cases": [
+    "Evaluation of a solitary thyroid nodule or multinodular goiter to determine functional status (hot vs cold) prior to fine-needle aspiration or surgery",
+    "Workup of hyperthyroidism to differentiate causes (eg, toxic multinodular goiter, toxic adenoma, Graves disease)",
+    "Pre-therapy planning for radioiodine treatment (assessing gland size and uptake) or post-therapy assessment of residual functioning tissue",
+    "Assessment of ectopic thyroid tissue or congenital thyroid abnormalities when anatomy and function need evaluation"
+  ],
+  "example_scenarios": [
+    "45-year-old woman with suppressed TSH and palpated solitary thyroid nodule on exam — thyroid scintigraphy performed to determine whether the nodule is hyperfunctioning (hot) and therefore less likely to require FNA.",
+    "60-year-old man with atrial fibrillation and biochemical hyperthyroidism — thyroid scan ordered to distinguish toxic multinodular goiter from Graves disease to guide definitive therapy selection.",
+    "Patient with prior partial thyroidectomy and persistent elevated uptake — scan performed to evaluate residual functioning thyroid tissue prior to consideration of radioiodine ablation."
+  ],
+  "related_diagnoses": [
+    "E05.90 — Thyrotoxicosis, unspecified (hyperthyroidism)",
+    "E04.1 — Nontoxic single thyroid nodule",
+    "E04.2 — Nontoxic multinodular goiter",
+    "C73 — Malignant neoplasm of thyroid (when evaluating suspected recurrent or residual disease)",
+    "R22.1 — Localized swelling, mass and lump, neck (clinical finding prompting evaluation)"
+  ],
+  "billing_considerations": "This nuclear medicine procedure may have separate professional (26) and technical (TC) components—bill the appropriate component(s) based on whether the facility or the interpreting physician is billing. Radiopharmaceuticals and their handling/administration may be billed separately under HCPCS or supplier codes depending on payer rules; document NDC, dose, and lot. Uptake measurement may be included in the imaging code; do not bill duplicate codes for uptake unless a payer specifically requires a distinct code. Common denials arise from lack of medical necessity (no appropriate clinical indication or abnormal labs), missing documentation of radiopharmaceutical dose or administration, incorrect use of 26/TC (double-billing), or attempting to bill a whole-body thyroid metastatic scan when a different code is required. Prior authorization may be required by some payers for certain radionuclides or repeat exams.",
+  "documentation_requirements": "Order with clinical indication and relevant labs (TSH, T4/T3) showing reason for functional imaging; signed informed consent if required; radiopharmaceutical name, dose, lot number, route and time of administration; imaging acquisition details (views, timing); numeric uptake values if performed and method used; comparison to prior studies when available; final signed interpretive report with impressions and recommendation. For component billing, document whether the facility provided technical services and whether the physician provided interpretation (to support TC vs 26).",
+  "common_modifiers": [
+    "26 — Professional component (interpretation) when physician bills separately from facility",
+    "TC — Technical component when facility or imaging center bills for equipment, technologist and supplies",
+    "59 or XS/XU — Distinct procedural service when a separate, distinct imaging study is performed on the same day (use cautiously per payer guidance)",
+    "76/77 — Repeat procedure by same/different physician when the study must be repeated during the same operative day or admission"
+  ],
+  "frequency_limitations": "There is no single national CPT frequency limit; frequency and coverage are payer-specific. Medicare and other payers expect documentation of medical necessity for repeat studies (eg, change in clinical status, pre/post therapy planning). Some payers may limit repeat thyroid scans within a short interval unless justified; prior authorization may be required for repeat or therapeutic-related studies.",
+  "typical_settings": [
+    "Hospital outpatient radiology/nuclear medicine department",
+    "Freestanding outpatient imaging center or nuclear medicine clinic",
+    "Endocrinology clinic or physician office with nuclear medicine capability",
+    "Ambulatory surgery center that offers diagnostic nuclear medicine (less common)"
+  ]
+}

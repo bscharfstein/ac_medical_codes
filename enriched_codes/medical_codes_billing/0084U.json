@@ -1,0 +1,41 @@
+{
+  "code": "0084U",
+  "short_description": "Rbc dna gnotyp 10 bld groups",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0084U is a proprietary laboratory analytic (PLA) code that describes molecular (DNA-based) red blood cell (RBC) genotyping for a panel of 10 blood group antigens. The assay predicts RBC antigen status from DNA (rather than serology) to inform transfusion compatibility and antibody workups. Results are used to match donor blood for patients with complex transfusion needs or serologic typing limitations.",
+  "clinical_context": "RBC DNA genotyping is performed when serologic phenotyping is unreliable (for example, recent transfusion, positive direct antiglobulin test, or lack of viable RBCs) or when extended antigen matching is needed to prevent alloimmunization in chronically transfused patients (e.g., sickle cell disease, thalassemia). It helps identify patient antigen genotype across multiple clinically relevant blood group systems to guide selection of antigen-negative donor units and manage hemolytic disease of the fetus/newborn or complex antibody identification.",
+  "common_use_cases": [
+    "Chronic transfusion management (sickle cell disease, thalassemia) to provide extended antigen-matched blood and reduce alloimmunization risk.",
+    "Pre-transfusion testing when serologic typing is unreliable due to recent transfusion or a positive direct antiglobulin test (DAT).",
+    "Workup of patients with multiple or unidentified RBC alloantibodies to determine true antigen status.",
+    "Pregnant patients with a history of isoimmunization or unclear serologic results to assess fetal/maternal antigen status (when maternal/fetal DNA is used).",
+    "Newborns or infants with hemolytic disease where serologic testing is limited and DNA-based typing aids antigen determination."
+  ],
+  "example_scenarios": [
+    "A 22-year-old woman with sickle cell disease who has received multiple transfusions; her transfusion service orders RBC DNA genotyping for a 10-antigen panel to identify antigen-negative donor units and reduce risk of new alloantibodies.",
+    "A 29-year-old pregnant patient with a positive antibody screen and indeterminate serologic phenotype after recent transfusion. The blood bank orders 0084U to determine maternal RBC antigen genotype to guide prenatal management.",
+    "A neonate with suspected hemolytic disease and a positive DAT where serologic phenotyping is inconclusive; RBC DNA genotyping is ordered to identify the infant's antigen status for targeted transfusion decisions."
+  ],
+  "related_diagnoses": [
+    "D57.0 - Sickle-cell anemia with crisis (chronic transfusion indication / alloimmunization prevention)",
+    "D56.1 - Alpha thalassemia (chronic transfusion management)",
+    "P55.1 - Hemolytic disease of fetus and newborn due to Rh isoimmunization (prenatal/newborn antibody management)",
+    "Z51.3 - Encounter for blood transfusion (pre-transfusion testing and antigen matching)",
+    "D67 - Hereditary factor VIII deficiency? (included here only as example of hematology-related codes) "
+  ],
+  "billing_considerations": "0084U is a PLA/HCPCS-level laboratory code; coverage, reimbursement, and billing practices vary by payer. Verify payer policies and any local Medicare contractor or LCD/LCA determinations for molecular RBC genotyping. Common denials are for lack of documented medical necessity, duplicate testing (repeat testing too soon), or billing when serologic testing would have sufficed. This test is billed as a laboratory service (technical component) by the performing laboratory; facilities must not also bill separate routine blood bank typing charges for the same service unless payer policy allows. Some payers require prior authorization or limit testing frequency; private payers may have specific molecular/genetic testing policies. Ensure appropriate use of place-of-service codes and that the lab is CLIA-certified for high-complexity molecular testing.",
+  "documentation_requirements": "Order must include clinical indication and rationale (e.g., recent transfusion, positive DAT, history of alloimmunization, chronic transfusion plan). Medical record should contain prior serologic testing results, transfusion history (dates/units), antibody identification results if present, and how genotyping results will affect clinical management (e.g., selection of antigen-negative units). Laboratory accession, specimen source and collection date/time, informed consent if required by institution for genetic testing, and final lab report with interpretation and signature must be retained. For prenatal/fetal testing, documentation of maternal/fetal relationship and counseling may be required by some payers.",
+  "common_modifiers": [
+    "TC - Technical component (used if billing entity provides only the technical component and payer allows separation)",
+    "26 - Professional component (rare for lab tests; used if reporting only professional interpretation when payer accepts it)",
+    "91 - Repeat clinical diagnostic laboratory test (used when identical test is repeated on same day for verification; follow payer rules)",
+    "90 - Reference laboratory (used by some payers when specimen sent to an outside/reference lab; check payer-specific guidance)"
+  ],
+  "frequency_limitations": "No universal Medicare national frequency limit; coverage and frequency limits are payer-specific. Many payers allow one baseline RBC genotype per lifetime unless there is a change in clinical status (new transfusion, new antibody, transplantation, or pregnancy) that justifies repeat testing. Prior authorization may be required for repeat or panel testing. Document new clinical indications for repeats to avoid denials.",
+  "typical_settings": [
+    "Hospital transfusion service / blood bank (inpatient or hospital outpatient)",
+    "Reference commercial molecular/transfusion specialty laboratories",
+    "Academic medical centers and tertiary care hospitals with hematology/transfusion programs",
+    "Outpatient hematology clinics that manage chronically transfused patients"
+  ]
+}

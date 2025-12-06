@@ -1,0 +1,38 @@
+{
+  "code": "0425U",
+  "short_description": "Genom rpd seq alys ea cmprtr",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0425U is a proprietary laboratory analytical (PLA) code that describes a rapid genomic sequencing analysis focused on comparative bioinformatic interpretation for one comparator sample. In practice this code is reported by the performing laboratory to cover the computational/interpretive component that compares the index patient’s genomic sequence to a single comparator (for example a parental sample or a matched normal) to identify clinically relevant variants in a rapid-turnaround setting.",
+  "clinical_context": "This service is performed when rapid genetic diagnosis is needed to inform acute management, typically in critically ill neonates/infants or in time-sensitive oncology or transplant/infectious disease situations. The comparator analysis helps distinguish de novo germline variants, inherited variants (trio or duo analysis), or somatic tumor-specific variants by comparing the patient’s sequence to another sample, thereby improving diagnostic accuracy and therapeutic decision-making.",
+  "common_use_cases": [
+    "Rapid whole-genome or whole-exome sequencing in a critically ill neonate with unexplained seizures or multi-system failure where a parental sample is used as the comparator to identify de novo pathogenic variants.",
+    "Tumor-normal matched rapid sequencing in an oncology patient to identify actionable somatic mutations for targeted therapy selection.",
+    "Urgent transplant infectious-disease or host-genetics assessment where the patient sequence is compared to a known reference or donor sample to detect clinically relevant differences.",
+    "Rapid duo/trio analysis where one comparator (one parent or one normal tissue sample) is used to expedite result interpretation for acute inpatient care."
+  ],
+  "example_scenarios": [
+    "A 4-day-old newborn in the NICU develops refractory seizures and metabolic instability. Rapid whole-exome sequencing is ordered with the mother’s DNA as the comparator to detect de novo or inherited pathogenic variants that could change management; the lab bills 0425U for the comparator analysis.",
+    "A 56-year-old patient with aggressive metastatic cancer requires urgent molecular profiling to determine eligibility for a targeted therapy. The pathology lab performs rapid tumor sequencing and a matched normal blood sample is analyzed as the comparator; the laboratory reports 0425U for the comparator analytic component."
+  ],
+  "related_diagnoses": [
+    "P90.9 (Newborn affected by unspecified maternal condition) — used for neonatal genomic workups (note: pick more specific neonatal codes as applicable)",
+    "R56.9 (Unspecified convulsions) — common presentation prompting rapid sequencing in infants/children",
+    "C80.1 (Malignant neoplasm, metastatic) — scenario prompting tumor-normal rapid sequencing",
+    "P36.9 (Neonatal sepsis, unspecified) — severe neonatal illness that may prompt genomic evaluation",
+    "G40.909 (Epilepsy, unspecified, not intractable) — seizure disorders where genetic etiology is considered"
+  ],
+  "billing_considerations": "0425U is a PLA (proprietary laboratory) code and payers vary in coverage and payment policies. Key considerations: (1) This code typically represents the analytic/interpretive component and may be billed separately from sequencing/technical CPT codes—verify whether the performing lab is expected to consolidate charges or bill components separately. (2) Payers often require prior authorization and demonstration of medical necessity for rapid genomic testing; lack of pre-auth is a common denial reason. (3) Medicare and many commercial plans may limit payment to CLIA-certified performing laboratories and may not recognize some PLA codes — some payers require billing under existing molecular pathology CPT codes or may request submission of testing methodology and validation. (4) Avoid double-billing the comparator analysis with other interpretation codes; check payer guidance for bundling with sequencing (e.g., codes for sequencing, specimen handling, or reporting). (5) Claims may be denied if documentation does not clearly identify the comparator specimen or if the test is considered investigational by the payer.",
+  "documentation_requirements": "Medical record should include: (1) a clear clinical indication and rationale for rapid genomic testing (e.g., acute NICU presentation, refractory seizures, rapidly progressive malignancy) demonstrating medical necessity; (2) informed consent for genomic testing if required by institution/payer; (3) identification and provenance of both index and comparator specimens (source, collection date/time, unique IDs); (4) laboratory report detailing methods, sequencing platform, bioinformatic pipeline, comparator used, variants found, interpretation and clinical significance, and turnaround time; (5) CLIA/CAP certification information for the performing laboratory if requested by payer; (6) documentation of any prior authorization or payer communication supporting testing.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — when the performing laboratory is a reference lab and billing is being done by another provider/lab that sent the specimen out (payer-specific usage).",
+    "91 (Repeat clinical diagnostic laboratory test) — when a repeat of the identical test is clinically indicated within a defined short interval and payer allows the repeat; use per payer rules.",
+    "None/Not typically 26 or TC — as this is a laboratory analytic PLA code, professional/technical component modifiers (26/TC) are not commonly appended; confirm with payer."
+  ],
+  "frequency_limitations": "Many payers require demonstration of medical necessity and will limit frequency to once per acute inpatient episode or only as clinically justified (e.g., repeated testing requires explanation of new findings or clinical change). Prior authorization is commonly required and repeat testing without justification or pre-authorization is a frequent cause for denial. Medicare/local coverage determinations may vary; confirm with individual payer medical policies.",
+  "typical_settings": [
+    "Hospital inpatient (especially NICU or PICU) for rapid diagnostic needs",
+    "Hospital outpatient/rapid response clinics for time-sensitive oncology or transplant cases",
+    "Reference/clinical molecular laboratories and academic medical centers performing rapid NGS assays",
+    "Specialty diagnostic labs contracted by hospitals for rapid genomic services"
+  ]
+}

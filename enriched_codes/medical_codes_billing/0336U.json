@@ -1,0 +1,40 @@
+{
+  "code": "0336U",
+  "short_description": "Rare ds whl gen seq bld/slv",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT code 0336U describes clinical whole genome sequencing (WGS) performed on a blood or saliva specimen specifically to evaluate patients for rare genetic diseases. The service includes high-throughput sequencing of the entire genome with bioinformatic analysis and a clinical interpretation aimed at identifying sequence variants (single nucleotide variants, indels, structural variants) relevant to a suspected Mendelian or rare disorder.",
+  "clinical_context": "Whole genome sequencing is used when a broad, unbiased genetic test is needed to diagnose patients with unexplained congenital anomalies, neurodevelopmental disorders, multisystem phenotypes, or when prior targeted testing (gene panels, chromosomal microarray, single-gene testing) has been non-diagnostic. WGS can detect single nucleotide variants, small insertions/deletions, copy-number and structural variants, and noncoding variants in some implementations, and therefore plays a role in establishing a molecular diagnosis that guides prognosis, management, genetic counseling, and family testing.",
+  "common_use_cases": [
+    "Pediatric patient with global developmental delay or intellectual disability and multiple congenital anomalies after negative chromosomal microarray and targeted gene testing",
+    "Infant or child with early-onset epilepsy or hypotonia of unclear etiology where rapid diagnosis could impact management",
+    "Adult with progressive unexplained neuromuscular or neurodegenerative phenotype in whom prior targeted testing was non-diagnostic",
+    "Family with a strong history of suspected Mendelian disease where prior single-gene or panel testing failed to identify a causative variant"
+  ],
+  "example_scenarios": [
+    "6-month-old infant with hypotonia, dysmorphic facial features, and feeding difficulties. Chromosomal microarray and metabolic testing are unrevealing; provider orders WGS (0336U) on blood to identify a possible monogenic syndrome.",
+    "4-year-old with severe global developmental delay and refractory seizures. Prior epilepsy gene panel negative. Clinician orders whole genome sequencing on saliva to search for pathogenic variants that could alter treatment.",
+    "28-year-old with progressive peripheral neuropathy and ataxia; neurologic workup including nerve conduction studies and targeted gene tests are non-diagnostic. WGS ordered to evaluate for rare inherited neurodegenerative disorders."
+  ],
+  "related_diagnoses": [
+    "R62.0 - Delayed milestone (global developmental delay)",
+    "F84.0 - Autistic disorder (used when autism with comorbid developmental concerns prompts genetic evaluation)",
+    "G40.9 - Epilepsy, unspecified (early-onset or refractory epilepsy prompting genomic testing)",
+    "R56.9 - Unspecified convulsions (seizure disorders in infants/children)",
+    "Q87.8 - Other specified congenital malformation syndromes (syndromic presentations)"
+  ],
+  "billing_considerations": "0336U is a laboratory genomics code and may be classified as a Category I/III or proprietary laboratory test by payers; reimbursement is highly payer-dependent. Many payers consider WGS investigational or require step-wise testing (for example, chromosomal microarray and targeted panels first) and prior authorization. Labs must avoid double-billing or bundling errors when also reporting exome or panel tests; payers often deny when documentation does not show prior testing or medical necessity. Medicare contractors may locally determine coverage; some Medicare Administrative Contractors deny WGS as not reasonable and necessary. Coordinate billing with reference lab modifiers (e.g., 90) if the performing lab differs from ordering provider, and ensure not to split professional/technical components incorrectly if the code is designated as a single laboratory service.",
+  "documentation_requirements": "Medical record should include: (1) clinical indication and detailed phenotype (developmental history, physical findings, neurologic exam, family history), (2) documentation of prior genetic/metabolic testing and results (e.g., CMA, gene panels) and rationale for proceeding to WGS, (3) informed consent for genomic testing and disclosure/management of incidental findings per institutional policy, (4) genetic counseling notes (pre- and/or post-test) when available, (5) test order specifying specimen source (blood or saliva) and whether parental/family samples are requested, and (6) final laboratory report with methodology, gene/variant findings, ACMG classification, interpretation and recommended follow-up.",
+  "common_modifiers": [
+    "90 - Reference laboratory; use when test performed and billed by an outside/reference lab",
+    "91 - Repeat clinical diagnostic test/same method; use if an immediate repeat is performed for confirmation/quality reasons (document reason)",
+    "59 - Distinct procedural service; rarely used but may apply when billing multiple distinct genetic tests on the same date (use with caution and strong documentation)",
+    "26/TC - Typically NOT applicable for CLIA laboratory tests like WGS since professional/technical split is usually not reported separately; verify with payer and lab billing policy"
+  ],
+  "frequency_limitations": "Many commercial and public payers limit WGS to a single clinically indicated episode (often one-time per lifetime or per diagnostic episode) and require prior authorization. Payers often require exhaustion of indicated first-line tests (chromosomal microarray, targeted panels) before approving WGS, and may restrict coverage to pediatric patients or to cases where results would change management. Claims may be denied as experimental/ investigational without documentation of medical necessity and prior authorization.",
+  "typical_settings": [
+    "Clinical molecular genetics/reference laboratory (primary performing setting)",
+    "Hospital outpatient laboratories / academic medical centers",
+    "Pediatric genetics clinics and tertiary care centers",
+    "Specialty clinics (neurology, metabolic/genetics) ordering testing; specimen collected in physician office or outpatient phlebotomy"
+  ]
+}

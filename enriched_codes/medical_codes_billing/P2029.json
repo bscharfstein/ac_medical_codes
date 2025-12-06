@@ -1,0 +1,39 @@
+{
+  "code": "P2029",
+  "short_description": "Congo red blood test",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "P2029 describes a clinical laboratory test in which Congo red staining is applied to a blood-derived specimen to detect amyloid or amyloid-like protein deposits. The assay uses the Congo red histochemical dye and evaluation (usually including polarized light examination for apple‑green birefringence) to support the presence of amyloid in a submitted blood-related specimen.",
+  "clinical_context": "Congo red staining is used as part of the diagnostic workup for suspected systemic or localized amyloidosis and to help characterize abnormal protein deposits. It is ordered when clinicians suspect amyloid involvement based on symptoms (cardiomyopathy, nephrotic syndrome, neuropathy, unexplained hepatomegaly, or macroglossia) or laboratory/imaging findings, and it informs downstream testing (typing of amyloid subunit by immunohistochemistry, mass spectrometry or serum/urine protein studies).",
+  "common_use_cases": [
+    "Initial screening for amyloid in a submitted blood-derived or cytology specimen when systemic amyloidosis is suspected",
+    "Adjunct test in the evaluation of unexplained restrictive cardiomyopathy or HFpEF with low-voltage ECG and ventricular wall thickening",
+    "Workup of nephrotic-range proteinuria or unexplained renal dysfunction when amyloid nephropathy is in the differential",
+    "Evaluation of peripheral/autonomic neuropathy or unexplained multisystem findings (e.g., macroglossia, hepatosplenomegaly) suspicious for amyloidosis"
+  ],
+  "example_scenarios": [
+    "Elderly patient with progressive dyspnea, preserved ejection fraction, ventricular thickening on echo and low-voltage ECG: Congo red stain ordered on submitted marrow/fat pad/blood-derived specimen to evaluate for cardiac amyloidosis.",
+    "Patient with new-onset nephrotic syndrome and negative autoimmune workup: clinician orders Congo red staining on a submitted specimen (fat pad aspirate or blood-derived cytology) as part of an amyloid workup.",
+    "Patient with progressive peripheral neuropathy and monoclonal protein on serum immunofixation: Congo red stain requested on available biopsy/cytology specimen to detect amyloid deposits prior to amyloid typing."
+  ],
+  "related_diagnoses": [
+    "Systemic amyloidosis (clinical suspicion) — e.g., amyloidosis (E85.*) or listed as 'amyloidosis, unspecified' when exact subtype unknown",
+    "Cardiac amyloidosis / cardiomyopathy (clinical presentation suggesting involvement)",
+    "Nephrotic syndrome / proteinuria of unclear etiology when amyloid nephropathy is suspected",
+    "Peripheral or autonomic neuropathy with features suggestive of amyloid involvement",
+    "Monoclonal gammopathy or plasma cell dyscrasia being evaluated for associated amyloid (e.g., MGUS / multiple myeloma)"
+  ],
+  "billing_considerations": "P2029 is a clinical laboratory (HCPCS P‑code) entry and payer policies vary; some payers may prefer a CPT pathology or laboratory CPT equivalent or require testing to be performed by an accredited/reference laboratory. Common denial reasons include lack of documented medical necessity (no signs/symptoms or clinical rationale), incorrect specimen type, or use of an investigational/unlisted test code where payers require more specific methodology (e.g., mass spectrometry for amyloid typing). Confirm whether the payer requires prior authorization, whether the test must be performed at a reference lab, and whether additional coding for amyloid typing (if performed) is required. Avoid billing duplicate tests on the same specimen without documentation of a separate medical indication.",
+  "documentation_requirements": "Medical record must document the clinical indication for testing (signs, symptoms, or test/imaging findings suggesting amyloidosis), the specimen source and collection date, the method used (Congo red staining and polarized-light evaluation), the interpreter/pathology report with result and interpretation (presence/absence of apple‑green birefringence), and any subsequent plans (e.g., amyloid typing or hematology referral). If the test is repeated, documentation must justify the repeat (e.g., new specimen, quality issues with prior specimen, clinical change).",
+  "common_modifiers": [
+    "90 — Reference laboratory (use if the test was sent to an outside/reference lab and payer requires this modifier)",
+    "91 — Repeat clinical diagnostic laboratory test (use when an identical test is repeated on the same day for verification and documentation supports repeat testing)",
+    "RT/LT — Generally not applicable to lab assay codes but may be used if reporting laterality is required by payer for an associated anatomic procedure (rare)"
+  ],
+  "frequency_limitations": "There are no universally published Medicare national frequency limits specific to P2029, but most payers will consider Congo red staining medically necessary only when there is an appropriate clinical indication; routine or repeated surveillance without new clinical findings is frequently denied. Prior authorization and local coverage determinations (LCDs) for amyloid-related testing or for specialized laboratory procedures may impose further limits. Repeats typically require documented justification.",
+  "typical_settings": [
+    "Hospital outpatient laboratory / pathology department",
+    "Reference or specialty clinical laboratory (amyloid center or academic pathology lab)",
+    "Inpatient hospital (pathology review of submitted specimens)",
+    "Ambulatory surgical center or physician office only if specimen collection is performed and the sample is sent to a qualified laboratory"
+  ]
+}

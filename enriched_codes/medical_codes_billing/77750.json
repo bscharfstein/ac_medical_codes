@@ -1,0 +1,42 @@
+{
+  "code": "77750",
+  "short_description": "Infuse radioactive materials",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77750 describes the infusion/administration of a radiopharmaceutical (radioactive material) to a patient for localization and/or imaging purposes and includes monitoring of uptake when performed. This code reports the act of delivering the radiopharmaceutical (and immediate monitoring) rather than the diagnostic imaging interpretation or the supply of the radiopharmaceutical itself.",
+  "clinical_context": "This service is performed when a radiopharmaceutical must be administered to localize disease, map lymphatic drainage, or evaluate organ function prior to, during, or after therapy. It supports diagnostic localization (for example sentinel node mapping, parathyroid localization, or tumor localization) and may be part of planning or delivery of radiation therapy or nuclear medicine procedures. The administration is often done in nuclear medicine, radiation oncology, or interventional radiology settings and is coordinated with imaging and physician interpretation.",
+  "common_use_cases": [
+    "Sentinel lymph node mapping for breast cancer or melanoma using Tc‑99m radiotracer.",
+    "Parathyroid adenoma localization (sestamibi) prior to surgery.",
+    "Radioiodine administration for thyroid uptake studies or therapy planning (I‑123/I‑131 uptake monitoring when used diagnostically).",
+    "Administration of radiolabeled agents for tumor localization prior to targeted therapy or intraoperative localization."
+  ],
+  "example_scenarios": [
+    "A 58‑year‑old woman with newly diagnosed breast cancer receives a preoperative injection of Tc‑99m sulfur colloid in the breast to localize the sentinel lymph node. Nuclear medicine administers the tracer and monitors uptake prior to lymphoscintigraphy—report 77750 for the administration/monitoring.",
+    "A 64‑year‑old man with primary hyperparathyroidism undergoes sestamibi scanning. The nuclear medicine technologist administers the sestamibi radiopharmaceutical and monitors the patient while uptake images are obtained—report 77750 for the infusion/administration service.",
+    "A 45‑year‑old patient with recurrent thyroid cancer undergoes radioactive iodine whole‑body scanning using I‑123; the radiopharmaceutical is administered and uptake is monitored prior to imaging—report 77750 for administration/monitoring (separate from the imaging interpretation code)."
+  ],
+  "related_diagnoses": [
+    "C50.912 - Malignant neoplasm of unspecified site of right female breast (breast cancer)",
+    "C73 - Malignant neoplasm of thyroid gland (thyroid cancer / radioiodine studies)",
+    "D44.3 / N/A - Parathyroid neoplasm / primary hyperparathyroidism (localization studies with sestamibi)",
+    "C43.9 - Malignant melanoma of skin, unspecified (sentinel node mapping)",
+    "C78.7 - Secondary malignant neoplasm of liver (tumor localization prior to directed therapy)"
+  ],
+  "billing_considerations": "Do not double‑bill the radiopharmaceutical supply; the drug/supply is typically billed separately with the appropriate HCPCS/J‑code or A‑code for the radiopharmaceutical. Verify payer-specific bundling edits: some payers bundle radiopharmaceutical administration with the imaging study (nuclear medicine study codes such as 78014, 78800 series) or with interventional services. Preauthorization may be required for therapeutic agents (e.g., Y‑90, Ra‑223, high‑dose I‑131). Common denials occur for missing separate drug codes, lack of medical necessity documentation, incorrect place of service, or billing both the technical and professional components without the appropriate modifiers. Verify units and whether the payer expects one unit per administration or per dose/ML.",
+  "documentation_requirements": "Medical record must include: signed order and indication for the radiopharmaceutical; agent name, dose, lot number and NDC (or HCPCS when applicable); route and site of administration; date/time of administration; monitoring notes (vital signs and uptake monitoring as applicable); informed consent (if required by institution/payer); any imaging performed and correlation/interpretation by the physician; name of administering provider/technologist and supervising physician. For therapeutic administrations include radiation safety documentation and post‑therapy instructions.",
+  "common_modifiers": [
+    "26 - Professional component (when reporting physician interpretation separately)",
+    "TC - Technical component (when reporting only the technical administration/monitoring by facility/technologist)",
+    "59 - Distinct procedural service (if administration is distinct from another separately reportable procedure)",
+    "76 / 77 - Repeat procedure by same / different physician (if an administration is repeated during the same day/session)",
+    "RT / LT - Right/Left (if localization is side specific and payer requires laterality)"
+  ],
+  "frequency_limitations": "Frequency and medical necessity depend on the specific radiopharmaceutical. Payers may limit the number of therapeutic administrations (e.g., I‑131, Y‑90, Ra‑223) and often require supporting documentation or prior authorization for repeat treatments. Check Medicare MUEs and individual payer policies for allowed units per day; diagnostic localization doses are typically billed per administration but confirm payer edits.",
+  "typical_settings": [
+    "Hospital outpatient department (radiation oncology / nuclear medicine)",
+    "Free‑standing nuclear medicine or imaging center",
+    "Radiation oncology clinic",
+    "Ambulatory infusion center or interventional radiology suite",
+    "Some physician offices that are licensed for radiopharmaceutical handling and administration"
+  ]
+}

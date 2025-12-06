@@ -1,0 +1,42 @@
+{
+  "code": "0511U",
+  "short_description": "Onc sol tum 3dmicroenvir 36+",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0511U is a proprietary laboratory test code that describes a multianalyte oncology assay profiling a tumor and its three-dimensional tumor microenvironment using 36 or more biomarkers. The service typically generates molecular and/or multiplex immuno-profiling data used to provide prognostic and predictive information to inform treatment selection and clinical trial eligibility in oncology patients.",
+  "clinical_context": "This assay is performed when clinicians need a deeper characterization of a solid tumor’s biology and immune microenvironment beyond standard histopathology — for example to assess biomarkers associated with response to immunotherapy, to refine prognosis, or to identify patients who may qualify for targeted or investigational therapies. It is used as an adjunct to pathology and genomic testing in management of advanced or metastatic solid tumors and complex cases where microenvironment features influence therapeutic decisions.",
+  "common_use_cases": [
+    "Evaluation of tumor immune microenvironment in advanced/metastatic solid tumors to guide immunotherapy decisions",
+    "Comprehensive tumor profiling when standard biomarker testing is inconclusive or insufficient for treatment planning",
+    "Assessment for clinical trial eligibility that requires multiplex biomarker or immune microenvironment data",
+    "Characterization of recurrent or progressive disease to inform next-line systemic therapy",
+    "Adjunctive testing in tumors with heterogeneous histology or mixed response to prior therapies"
+  ],
+  "example_scenarios": [
+    "A 65-year-old with metastatic non–small cell lung cancer progressing after platinum doublet chemotherapy — clinician orders the assay to evaluate immune infiltrates and multiple biomarkers (36+) to determine candidacy for checkpoint inhibitor therapy or combination approaches.",
+    "A 47-year-old patient with triple-negative breast cancer (recurrent) where PD-L1 and standard biomarkers are equivocal — the oncologist orders the 36+ microenvironment panel to better define immune activation status and potential eligibility for an immunotherapy trial.",
+    "A 58-year-old with metastatic melanoma after targeted therapy failure — the multidisciplinary tumor board requests comprehensive tumor microenvironment profiling to decide whether to pursue combination immunotherapy or enrollment in a biomarker-driven study."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung",
+    "C50.919 - Malignant neoplasm of unspecified site of unspecified female breast",
+    "C43.9 - Malignant melanoma of skin, unspecified",
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C79.9 - Secondary malignant neoplasm of unspecified site (metastatic disease)"
+  ],
+  "billing_considerations": "0511U is a proprietary/PLA-style clinical laboratory code; coverage and payment are payer-dependent. Common issues include: payer denial for investigational/experimental determination (many carriers consider novel multiplex assays investigational), lack of prior authorization when required, and incorrect billing of professional vs technical components. Labs must bill using proper provider identifiers (CLIA-certified lab, NPI) and ensure correct ordering physician documentation. Medicare contractors may have local coverage determinations (LCDs) that restrict coverage; if Medicare noncoverage is expected an Advance Beneficiary Notice (ABN) or GA modifier may be required. Avoid bundling errors by not billing this code when another panel expressly includes identical analytes per payer policy. Common denials arise from missing clinical indication, absence of prior therapy or metastatic disease documentation, specimen issues, or use of an inappropriate diagnosis code.",
+  "documentation_requirements": "Medical record must include: (1) a signed physician order specifying the test and clinical reason, (2) relevant clinical history (diagnosis, staging, prior treatments and dates), (3) pathology report and specimen source/collection details, (4) informed consent if required by institution/IRB for use of data in research, (5) lab accession number and final test report with interpretive comments, and (6) any prior authorization or payer-specific documentation. For Medicare or noncovered tests, an ABN or documentation of clinical trial enrollment should be retained as applicable.",
+  "common_modifiers": [
+    "26 - Professional component (when separate physician/patient interpretation is billed separately from the performing laboratory)",
+    "TC - Technical component (when the laboratory bills only the performing component)",
+    "90 - Reference (if another laboratory performed the test and billing needs to indicate reference lab)",
+    "GA - Waiver of liability statement issued (signed ABN) indicating expected noncoverage by Medicare",
+    "GZ - Item or service expected to be denied as not reasonable and necessary (no ABN on file) — used per payer rules"
+  ],
+  "frequency_limitations": "There is no intrinsic CPT-defined frequency limit for 0511U, but payers frequently impose medical necessity criteria and limits (for example, once per disease progression or only for advanced/metastatic disease). Medicare and commercial carriers may require documentation that testing will change management and may deny repeat tests without new clinical indication; prior authorization is commonly required. Always check the relevant LCD/NCD and payer policy for specific frequency or eligibility restrictions.",
+  "typical_settings": [
+    "Independent/reference clinical diagnostic laboratories (specialty molecular/companion diagnostic labs)",
+    "Academic medical center pathology or translational research laboratories",
+    "Hospital outpatient laboratory or molecular diagnostics department",
+    "Outpatient oncology clinics (specimen collection; testing performed by a reference lab)"
+  ]
+}

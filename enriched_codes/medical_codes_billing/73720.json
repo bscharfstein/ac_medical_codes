@@ -1,0 +1,40 @@
+{
+  "code": "73720",
+  "short_description": "Mri lwr extremity w/o&w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 73720 describes magnetic resonance imaging (MRI) of the lower extremity performed using both non-contrast and contrast-enhanced sequences (i.e., imaging obtained without and then with intravenous contrast material). It covers the imaging procedure, acquisition of multiplanar/multisequence MR images, and the interpretation of those images for a single lower-extremity joint/region when both non-contrast and contrast studies are performed in the same session.",
+  "clinical_context": "This service is used to evaluate internal joint structures (menisci, ligaments, cartilage), bone marrow, soft tissues, and periarticular structures when non-contrast imaging alone is insufficient and contrast enhancement is needed to characterize pathology (e.g., to detect synovitis, infection/osteomyelitis, tumor, or postoperative changes). It plays a role in diagnostic workup, surgical planning, assessment of complex or indeterminate findings on prior imaging, and evaluation of suspected occult infection or neoplasm.",
+  "common_use_cases": [
+    "Suspected complex internal derangement of the knee (meniscal tear, cruciate or collateral ligament injury) where additional contrast is needed to evaluate postoperative scarring vs recurrent tear or synovitis.",
+    "Evaluation of a soft-tissue mass or bone lesion in the thigh, calf, or foot where contrast helps differentiate neoplasm from benign/reactive processes or abscess.",
+    "Assessment of suspected osteomyelitis or deep soft-tissue infection (e.g., diabetic foot) where contrast helps delineate abscess, phlegmon, and marrow involvement.",
+    "Indeterminate findings on non-contrast MRI or other imaging (XR/CT/US) that require contrast for better characterization or staging prior to surgery."
+  ],
+  "example_scenarios": [
+    "A 28-year-old soccer player with persistent knee pain and mechanical symptoms after a prior arthroscopic partial meniscectomy: non-contrast sequences show ambiguous signal in the meniscal repair area, so MRI without and with contrast (73720) is ordered to distinguish recurrent tear from postoperative scar.",
+    "A 65-year-old diabetic patient with a chronic plantar ulcer and increasing foot pain and swelling. Plain radiographs are inconclusive; MRI without and with contrast is ordered to evaluate for osteomyelitis and to identify any enhancing abscess.",
+    "A 45-year-old patient with a palpable, enlarging soft-tissue mass in the proximal lower leg. Non-contrast MRI suggests a heterogeneous lesion; MRI with and without contrast is performed to assess vascularity, margins, and involvement of neurovascular structures prior to biopsy."
+  ],
+  "related_diagnoses": [
+    "S83.2- series (Tear of meniscus of knee) — e.g., S83.241A bucket-handle tear of medial meniscus",
+    "S83.5- / S83.5xx (Injury to cruciate ligament of knee/ACL tear)",
+    "M86.9 (Osteomyelitis, unspecified)",
+    "M17.- (Osteoarthritis of knee) — for preoperative or complex degenerative assessment",
+    "C49.- / D48.- (Neoplasm of soft tissue / neoplasm of uncertain behavior) — when evaluating masses"
+  ],
+  "billing_considerations": "CPT 73720 is a combined non-contrast and contrast MRI code; do not bill 73718/73719 in addition for the same session (those represent single-phase studies). Many payers allow separate billing of the technical (TC) and professional (26) components — submit modifiers as required. Documented medical necessity is commonly required; many commercial plans and Medicare contractors require prior authorization for MRI of the lower extremity. Common denials arise from lack of medical necessity documentation, incorrect use of single-phase codes when both phases were performed (or vice versa), missing or incorrect modifiers (e.g., failing to append 26/TC when applicable), and billing contrast agent incorrectly per payer rules. When imaging bilateral limbs, follow payer rules for reporting laterality (RT/LT vs bilateral modifier) rather than billing the code twice without modifiers.",
+  "documentation_requirements": "Order with clear clinical indication and relevant history (mechanism of injury, symptoms, prior surgeries, prior imaging results). Explicit documentation that both non-contrast and contrast-enhanced imaging were clinically indicated. Radiology report with complete description of technique (sequences, planes), laterality, contrast agent used (agent name, dose, route, lot if required), findings, impression, and comparison to prior studies. Documentation of informed consent and contrast allergy screening, and any adverse reaction records. For professional/technical split claims, include facility/service location details and the interpreting radiologist's signed report.",
+  "common_modifiers": [
+    "26 — Professional component (interpretation) when only interpretation is billed separately by the physician",
+    "TC — Technical component when facility bills only the technical portion (scanner, technologist, supplies)",
+    "RT / LT — Right or Left laterality modifiers when applicable (use per payer preference rather than modifier 50 for bilateral radiology services)",
+    "59 / XU / XS — Unrelated CPT distinct procedural service modifiers only in specific situations (use with caution and payer-specific policy for distinct procedural services)"
+  ],
+  "frequency_limitations": "No universal CPT frequency limit, but Medicare and many commercial payers require documented medical necessity for repeat MRI studies and may deny repeat imaging performed within short intervals without clear clinical justification. Prior authorization is commonly required; follow local MAC and commercial payer policies (some require specific indications or time intervals for repeat studies).",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Independent or hospital-based outpatient imaging center / ambulatory imaging center",
+    "Orthopedic clinic imaging suite (when MRI-capable)",
+    "Inpatient hospital setting when ordered for admitted patients"
+  ]
+}

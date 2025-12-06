@@ -1,0 +1,37 @@
+{
+  "code": "0232U",
+  "short_description": "Cstb full gene analysis",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0232U describes a targeted molecular diagnostic service: full-gene analysis of the CSTB (cystatin B) gene, typically including sequence analysis for point variants and small indels and often reflex or concurrent analysis for copy-number variants (deletions/duplications) across the entire gene. This test is used to detect pathogenic variants in CSTB that cause progressive myoclonic epilepsy (Unverricht–Lundborg disease) and related genetic epilepsies.",
+  "clinical_context": "Testing of the CSTB gene is performed when a patient presents with myoclonic seizures, progressive myoclonic epilepsy, or a family history suggestive of an inherited epilepsy syndrome; results guide diagnosis, prognosis, family counseling, and genetic counseling/testing of relatives. Identification of pathogenic CSTB variants confirms a molecular diagnosis of Unverricht–Lundborg disease (EPM1), can end the diagnostic odyssey, and influences surveillance and counseling but does not typically change acute seizure management.",
+  "common_use_cases": [
+    "Evaluation of a patient with adolescent-onset or childhood-onset myoclonic seizures and progressive ataxia or cognitive decline when EPM1 is suspected",
+    "Genetic workup for unexplained progressive myoclonic epilepsy or refractory myoclonic seizures after initial metabolic and imaging workup is non-diagnostic",
+    "Diagnostic confirmation for a patient with a family history of Unverricht–Lundborg disease or known CSTB pathogenic variant",
+    "Pre-test or cascade testing for at-risk relatives when a pathogenic CSTB variant was identified in a proband"
+  ],
+  "example_scenarios": [
+    "A 12-year-old previously healthy child develops action-induced myoclonus and generalized tonic-clonic seizures with progressive gait disturbance over 1 year; neurologist orders full CSTB gene analysis to confirm suspected Unverricht–Lundborg disease.",
+    "A 20-year-old with a history of childhood-onset myoclonic seizures and worsening cognitive impairment with a positive family history of similar symptoms - provider orders full-gene CSTB sequencing plus deletion/duplication to identify an inheritable cause and enable family testing."
+  ],
+  "related_diagnoses": [
+    "Progressive myoclonic epilepsy / Unverricht–Lundborg disease (clinical condition)",
+    "Seizure disorder / myoclonic epilepsy (e.g., R56.9 - Unspecified convulsions when exact epilepsy code not specified)",
+    "Epilepsy, family history or genetic epilepsy (family history of neurologic disease / clinical context)",
+    "Neurodevelopmental disorder with seizures (developmental delay with refractory seizures)"
+  ],
+  "billing_considerations": "0232U is a lab/molecular test code (a proprietary/temporary PLA/trackable code) and payers may treat it as a high-complexity molecular pathology test. Verify payer coverage policy — many commercial and Medicare contractors require documented medical necessity, prior authorization, or only cover specific indications. Common denials are for lack of supporting ICD-10 diagnosis, insufficient documentation (no description of phenotype or family history), or when the payer requires a different CPT/PLA code or bundled testing policy. Some payers bundle reflex testing (e.g., sequence plus duplication analysis) into one payable service or may require separate sequencing and copy-number CPT codes; confirm whether the lab’s charge for combined analysis is payable under a single code. If testing is sent to a reference lab, ensure the ordering and performing NPI/TIN are correctly reported and that the lab’s billing practices (global vs. TC/26 split) meet payer rules.",
+  "documentation_requirements": "Medical record must include: detailed clinical indication (symptoms, onset, progression), neurologic exam findings, relevant imaging/EEG results, family history of similar neurologic disease, informed consent for genetic testing (often required by payers), documentation of genetic counseling (pre- and/or post-test) when required, the specific test ordered (full CSTB gene analysis), and the laboratory report with interpretation and methodology (sequencing platform, coverage, and CNV detection method). For prior authorization, attach relevant clinic notes and prior test results showing medical necessity.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — when test is performed by an outside/reference laboratory and payer requires reporting of reference lab modifier (check payer rules)",
+    "91 (Repeat clinical diagnostic laboratory test) — for repeated testing on same sample for quality control or confirmatory repeat where applicable (use sparingly and with documentation)",
+    "TC/26 — rarely used for standalone lab tests; may apply if professional (interpretive) and technical components are separately billed (most reference labs bill globally). Verify payer guidance before appending."
+  ],
+  "frequency_limitations": "Many payers require medical necessity documentation for each test and may limit coverage to once per lifetime per diagnosis, once per symptomatic episode, or only when results will affect management; prior authorization is commonly required. Medicare contractors and some commercial plans may cover genetic testing for epilepsy only when specific clinical criteria are met (e.g., early-onset, progressive course, family history) — check individual payer guidance. Repeat testing without new clinical indications is frequently denied.",
+  "typical_settings": [
+    "Reference molecular diagnostic laboratory (external lab)",
+    "Hospital outpatient laboratory/molecular pathology department",
+    "Academic medical center genetic or epilepsy clinics",
+    "Neurology or geneticist outpatient clinics ordering testing (sample collected in clinic and sent to specialized lab)"
+  ]
+}

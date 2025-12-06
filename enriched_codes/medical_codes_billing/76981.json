@@ -1,0 +1,40 @@
+{
+  "code": "76981",
+  "short_description": "Use parenchyma",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 76981 reports ultrasound elastography (for example, transient elastography such as FibroScan) — a noninvasive ultrasound-based technique that measures tissue stiffness to help assess fibrosis or other changes in parenchymal organs. The code is used for the elastography procedure itself (measurement and immediate interpretation) rather than for a standard diagnostic ultrasound image set.",
+  "clinical_context": "Elastography is performed to evaluate tissue stiffness as a surrogate for fibrosis, scarring, or tumor characterization; it is most commonly used for staging liver fibrosis in patients with chronic liver disease (viral hepatitis, NAFLD/NASH, alcoholic liver disease). The results inform prognosis, need for further invasive testing (liver biopsy), and treatment planning or monitoring.",
+  "common_use_cases": [
+    "Noninvasive liver fibrosis staging in chronic hepatitis C or B",
+    "Fibrosis assessment and monitoring in nonalcoholic fatty liver disease (NAFLD/NASH)",
+    "Assessment of suspected cirrhosis in patients with abnormal liver tests or imaging",
+    "Adjunct characterization of focal lesions in organs (breast, thyroid, prostate) when elastography technology is available and supported by payer policy"
+  ],
+  "example_scenarios": [
+    "A 52-year-old patient with chronic hepatitis C and persistently elevated transaminases undergoes transient elastography to stage hepatic fibrosis before initiating antiviral therapy.",
+    "A 48-year-old patient with metabolic syndrome and newly identified hepatic steatosis on ultrasound receives elastography to determine degree of fibrosis and to guide monitoring intervals and lifestyle/medical therapy.",
+    "A patient with prior imaging suggesting cirrhosis has elastography ordered to quantify liver stiffness and support clinical management without immediate biopsy."
+  ],
+  "related_diagnoses": [
+    "K76.0 - Fatty (change of) liver, not elsewhere classified (NAFLD)",
+    "B18.2 - Chronic viral hepatitis C",
+    "K74.60 - Unspecified cirrhosis of liver",
+    "K70.30 - Alcoholic cirrhosis of liver without ascites",
+    "R74.0 - Nonspecific elevations of levels of transaminase and lactic dehydrogenase (abnormal liver enzymes)"
+  ],
+  "billing_considerations": "Payer policies vary: some payers cover CPT 76981 when medically necessary for fibrosis staging (e.g., chronic viral hepatitis, NAFLD) but may deny it as investigational or screening in other settings. Elastography may be considered separate from, or bundled with, a diagnostic ultrasound of the same organ depending on payer rules and whether the services are distinct; when billed together, document the separate medical necessity and distinct procedures. Common denials arise from lack of medical necessity documentation, billing with conflicting ultrasound codes without appropriate modifiers, or missing numeric elastography results. Verify Medicare/local coverage determinations and commercial payer policies before billing.",
+  "documentation_requirements": "Order with clinical indication and relevant history; the elastography report must document device/technique (transient vs. shear-wave), anatomic site, number of valid measurements obtained, median stiffness value (kPa) and/or other quantitative metric, interquartile range (IQR) and success rate when applicable, interpretation (staging or diagnostic impression), comparison to prior studies if available, performer and supervising physician signatures, and any complications.",
+  "common_modifiers": [
+    "26 - professional component (when billing physician interpretation separate from technical component)",
+    "TC - technical component (when billing only equipment/technologist portion)",
+    "59 (or X{EPSU} modifiers) - distinct procedural service if elastography is reported separately from another ultrasound of the same anatomic region and payer allows separation; use cautiously and per payer guidance",
+    "52/53 - reduced/discontinued service when only partial elastography was completed (document reason)"
+  ],
+  "frequency_limitations": "Coverage and frequency limits are payer-specific. Many payers require medical necessity (chronic liver disease) and may limit routine elastography to once per year or only when a clinical change warrants repeat testing; others allow repeat testing more frequently when monitoring therapy or rapid clinical change. Check local coverage determinations (LCDs) and commercial policies for numeric frequency limits and required supporting diagnoses.",
+  "typical_settings": [
+    "Hospital outpatient radiology or imaging department",
+    "Hepatology, gastroenterology, or liver clinic (office-based FibroScan)",
+    "Ambulatory imaging centers",
+    "Specialty clinics (breast, thyroid, urology) when elastography-capable ultrasound equipment is available"
+  ]
+}

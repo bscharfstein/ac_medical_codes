@@ -1,0 +1,52 @@
+{
+  "code": "0122U",
+  "short_description": "Sc dis p-selectin whl blood",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0122U is a Proprietary Laboratory Analysis (PLA) clinical laboratory code used to report a laboratory assay that measures P‑selectin (CD62P) in whole blood — typically reported as surface expression on platelets or as a whole‑blood P‑selectin assay. The test is usually performed by specialized/reference laboratories (often using flow cytometry or similar methods) to quantify platelet activation or P‑selectin–related biology for clinical or investigational purposes.",
+  "clinical_context": "P‑selectin is a marker of platelet and endothelial activation and plays a role in thrombosis and inflammatory cell adhesion. Measurement of whole‑blood P‑selectin is performed to evaluate platelet activation state, help assess thrombotic or inflammatory risk, support management or monitoring in conditions (or trials) involving anti–P‑selectin therapies (for example sickle cell disease therapy development), and in research/diagnostic workups where platelet activation is relevant (acute vascular events, hypercoagulable states, some inflammatory disorders).",
+  "common_use_cases": [
+    "Assessment of platelet activation in a patient with unexplained/recurrent thrombotic events when standard hypercoagulable testing is non‑diagnostic",
+    "Baseline and on‑treatment monitoring in clinical trials or specialty care when using anti–P‑selectin biologic therapy (e.g., trials of P‑selectin inhibitors in sickle cell disease)",
+    "Research or specialized diagnostic evaluation of inflammatory or prothrombotic states (e.g., severe COVID‑19, systemic inflammatory disorders) where P‑selectin is of pathophysiologic interest",
+    "Specialty consultation when flow cytometric platelet activation profiling, including P‑selectin, is requested by hematology or coagulation specialists"
+  ],
+  "example_scenarios": [
+    "A 28‑year‑old with sickle cell disease experiencing frequent vaso‑occlusive crises is being considered for anti–P‑selectin monoclonal antibody therapy; baseline whole‑blood P‑selectin is ordered to document pre‑treatment activation status and later compared to post‑treatment values.",
+    "A 55‑year‑old with recurrent unprovoked deep vein thromboses despite standard anticoagulation; hematology orders specialized platelet activation testing including whole‑blood P‑selectin to investigate an activation‑driven thrombotic mechanism.",
+    "A hospitalized 62‑year‑old with severe COVID‑19 and progressive oxygenation failure; treating team orders specialized coagulation/platelet activation assays (including P‑selectin) as part of an institutional protocol to assess thromboinflammatory status and guide adjunctive therapy or trial enrollment."
+  ],
+  "related_diagnoses": [
+    "D57.0 — Sickle cell anemia with crisis (commonly associated when monitoring anti–P‑selectin therapy)",
+    "I82.4x — Acute embolism and thrombosis of deep veins (recurrent/unexplained venous thromboembolism workup)",
+    "I21.x — Acute myocardial infarction (assessment of platelet activation in acute arterial thrombosis contexts)",
+    "I63.x — Cerebral infarction (stroke) where platelet activation assessment may be considered",
+    "R79.89 — Other abnormal blood findings (used when ordering specialized lab panels pending a specific diagnosis)"
+  ],
+  "billing_considerations": "0122U is a PLA/specialty lab code and many commercial payers and Medicare contractors may treat it as investigational or non‑covered unless specific medical necessity criteria are met; prior authorization is commonly required. Coverage and allowed amounts vary by payer — verify local Medicare Administrative Contractor (MAC) or payer policy and any Local Coverage Determinations (LCDs). Common denial reasons include: lack of documented medical necessity, performance in a non‑CLIA certified lab, incorrect specimen type or timing, or use for routine screening rather than targeted diagnostic/monitoring use. If the test is performed by a reference laboratory, check payer guidance on reporting/reference lab modifiers or filing requirements; avoid bundling errors where payer expects the test to be included in a panel or in global services.",
+  "documentation_requirements": "Order/medical record must include a clear clinical indication and rationale for the P‑selectin test (signs/symptoms, diagnostic question, or trial protocol), specimen type and collection time, prior and concomitant therapies (e.g., antiplatelet or biologic agents), physician/provider order and signature, laboratory report with method and result (with interpretation if clinically actionable), and documentation of CLIA certification for the performing laboratory. For repeat testing, document why repeat measurement is medically necessary (e.g., therapy monitoring, significant clinical change).",
+  "common_modifiers": [
+    {
+      "modifier": "90",
+      "when_to_use": "Reference (outside) laboratory — use per payer rules when a laboratory test is performed by a separate/reference laboratory (payer practices vary; some payers discourage or ignore modifier 90)."
+    },
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic laboratory test — use when the same test is performed on the same patient within a short time period and payer requires explicit indication for repeat testing (check payer rules)."
+    },
+    {
+      "modifier": "59",
+      "when_to_use": "Distinct procedural service — rarely used for lab tests but may be applied if payer requires separation of services that would otherwise bundle; use only when documentation supports distinct service and payer accepts 59 for labs."
+    },
+    {
+      "modifier": "26 / TC",
+      "when_to_use": "Professional (26) / Technical (TC) components — most clinical lab PLA codes incorporate both components; only use if payer specifically allows separate billing for technical and professional components and the lab/provider actually splits components."
+    }
+  ],
+  "frequency_limitations": "There is no universal Medicare national frequency limit specific to 0122U; frequency and medical necessity limits are payer‑specific. Many payers require justification for repeat testing (e.g., clinical change, therapy monitoring) and may deny routine or screening repetition. For clinical trials, billing may be restricted to research budgets — ensure correct payer responsibility and obtain any required pre‑authorizations.",
+  "typical_settings": [
+    "Reference or specialty clinical laboratories (performing flow cytometry or specialized assays)",
+    "Hospital outpatient laboratory (specialty coagulation/hematology labs)",
+    "Academic medical centers / translational research laboratories (when used clinically or under trial protocols)",
+    "Selected commercial molecular/specialty labs contracted by hospitals or physician groups"
+  ]
+}

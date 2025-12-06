@@ -1,0 +1,42 @@
+{
+  "code": "78645",
+  "short_description": "CSF shunt evaluation",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78645 describes a radionuclide (nuclear medicine) cerebrospinal fluid (CSF) shunt evaluation — a diagnostic imaging procedure in which a radiopharmaceutical is introduced into the shunt system (typically via the reservoir or lumbar/cisternal puncture) and serial imaging is performed to evaluate shunt patency and CSF flow. The study documents transit of tracer through the shunt tubing and distal drainage site and provides dynamic and/or delayed images with a formal interpreted report.",
+  "clinical_context": "This test is performed when there is clinical suspicion of shunt obstruction, malfunction, or failure (e.g., changes in neurologic status, headache, vomiting, altered consciousness, enlarging head circumference in infants) or to document flow after shunt revision. It helps determine whether a ventriculoperitoneal/ventriculoatrial/ventriculopleural shunt is patent, partially obstructed, or discontinued, and thus guides urgent surgical or conservative management.",
+  "common_use_cases": [
+    "Evaluation of suspected ventriculoperitoneal (VP) shunt obstruction when patient presents with signs/symptoms of increased intracranial pressure",
+    "Postoperative assessment to confirm distal flow after shunt placement or revision",
+    "Assessment of intermittent/partial shunt malfunction when imaging (CT/MRI) is inconclusive",
+    "Determining distal flow destination in atypical shunt configurations (e.g., ventriculoatrial shunts)"
+  ],
+  "example_scenarios": [
+    "Pediatric patient with VP shunt presents with progressive vomiting, lethargy, and increasing head circumference; nuclear medicine CSF shunt study (78645) is ordered to evaluate for distal obstruction.",
+    "Adult with a history of normal-pressure hydrocephalus and prior VP shunt develops worsening gait disturbance and urinary incontinence; CT shows no clear change — 78645 ordered to assess shunt patency.",
+    "Patient 48 hours after shunt revision with persistent symptoms; 78645 performed to confirm tracer traverses the shunt to the peritoneum indicating distal patency."
+  ],
+  "related_diagnoses": [
+    "G91.9 - Hydrocephalus, unspecified",
+    "G91.2 - Normal pressure hydrocephalus (NPH)",
+    "Q03.9 - Congenital hydrocephalus, unspecified",
+    "Shunt malfunction/obstruction (clinical diagnosis; may map to T85.- series for mechanical complications of internal prosthetic devices)",
+    "Shunt infection/complication (clinical diagnosis; may map to relevant T85.- or T81.- codes depending on encounter)"
+  ],
+  "billing_considerations": "78645 is a nuclear medicine procedure; radiopharmaceuticals and supply charges may be billed separately or bundled depending on payer policy—verify whether the radiopharmaceutical HCPCS/A-code should be reported and whether the imaging technical and professional components are separately payable. Use of professional (26) and technical (TC) modifiers may be necessary. Common denials arise from lack of documented medical necessity (no signs/symptoms of shunt malfunction), missing documentation of injection technique or radiopharmaceutical, or billing an inpatient imaging study to outpatient facility fees without appropriate facility/provider split. If other imaging (CT/MRI) is performed the same day, some payers may consider 78645 duplicative unless documentation justifies additive value. Prior authorization may be required by some commercial plans.",
+  "documentation_requirements": "Indication for the study (signs/symptoms or postoperative status), date/time and route of tracer administration (shunt reservoir tap vs lumbar/cisternal), radiopharmaceutical used and administered dose, imaging technique and time points (dynamic and delayed images), findings describing tracer transit (e.g., flow to peritoneum, stasis, extravasation), comparison to prior studies if available, interpretation/diagnostic impression, and performing/interpreting provider signature. For procedures done through a reservoir, document that sterile technique and consent were obtained and any complications.",
+  "common_modifiers": [
+    "26 - Professional component (when only interpretation/reporting is billed by physician)",
+    "TC - Technical component (when only the imaging equipment and technologist services are billed by facility)",
+    "59 - Distinct procedural service (rare; use only if another unrelated procedure that day is distinct and documentation supports it)",
+    "76/77 - Repeat procedure by same/another physician (if study is repeated the same day for valid clinical reasons)",
+    "QW - Clinical laboratory improvement amendments (CLIA) waiver (not typically applicable; include only if payer requires specific modifier for certain radiopharmaceutical handling)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require medical necessity documentation for each occurrence; routine screening is not allowed. There is no universal CMS frequency edit specific to 78645, but repeat studies without new/change in clinical status are commonly denied; prior authorization may be required by some plans for nonemergent studies. Repeats are typically justified only for new or worsening symptoms, postprocedure verification, or technical failure of the initial study.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department",
+    "Independent outpatient imaging center (nuclear medicine)",
+    "Inpatient hospital (nuclear medicine or radiology service)",
+    "Children's hospital or pediatric imaging center",
+    "Emergency department with access to nuclear medicine (often coordinated with inpatient service)"
+  ]
+}

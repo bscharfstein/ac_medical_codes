@@ -1,0 +1,39 @@
+{
+  "code": "0478U",
+  "short_description": "Onc nsclc dna&rna dpcr 9gens",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0478U is a Proprietary Laboratory Analysis (PLA) molecular pathology code that describes a targeted droplet digital PCR (ddPCR) assay detecting DNA and RNA alterations across a 9-gene panel relevant to non–small cell lung cancer (NSCLC). The test identifies somatic mutations, fusions, or transcript-level events used to inform targeted therapy selection and disease monitoring.",
+  "clinical_context": "This assay is used in the molecular characterization of NSCLC to detect actionable driver mutations and gene fusions (DNA and RNA targets) that guide targeted therapies and clinical trial eligibility. It is useful when precise, sensitive detection of low-frequency variants (including in plasma/ctDNA or small tissue samples) is required for initial treatment selection, detection of acquired resistance, or minimal residual disease/monitoring decisions.",
+  "common_use_cases": [
+    "Initial molecular profiling of newly diagnosed advanced (stage III/IV) NSCLC to identify actionable mutations or fusions for targeted therapy selection",
+    "Testing when tissue is insufficient or inadequate for broad NGS panels (using ddPCR on tissue or plasma/ctDNA as an alternative)",
+    "Detection of known resistance mutations (for example during progression on a targeted agent) to guide second-line targeted therapy",
+    "Rapid reflex testing for a limited set of clinically actionable NSCLC targets to expedite treatment decisions or trial enrollment"
+  ],
+  "example_scenarios": [
+    "A 67-year-old patient with newly diagnosed metastatic lung adenocarcinoma where a 9-gene ddPCR panel is ordered on plasma because core biopsy had insufficient material for NGS; results identify an actionable EGFR exon 19 deletion.",
+    "A 59-year-old patient with EGFR-mutant NSCLC who progressed on first-line EGFR TKI; a ddPCR DNA/RNA panel on plasma is ordered to detect T790M or other resistance alterations to determine eligibility for next-line targeted therapy.",
+    "A patient with suspected NSCLC and a limited biopsy specimen: clinician orders a focused 9-gene ddPCR panel (DNA and RNA) to rapidly detect common drivers (e.g., ALK fusion, ROS1 fusion, EGFR mutation) to guide immediate treatment decisions."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified bronchus or lung, unspecified",
+    "C34.11 - Malignant neoplasm of upper lobe, right bronchus or lung (example site-specific primary lung cancer codes applicable)",
+    "C34.12 - Malignant neoplasm of middle lobe, right bronchus or lung (other site variants of lung malignancy)",
+    "Z85.118 - Personal history of other malignant neoplasm of bronchus and lung (for surveillance/monitoring contexts)",
+    "R91.8 - Other nonspecific abnormal finding of lung field (when ordered after suspicious imaging prior to definitive diagnosis)"
+  ],
+  "billing_considerations": "0478U is a PLA code specific to a proprietary laboratory test; payers vary in recognition and reimbursement — verify payer policies and coverage (medical necessity and prior authorization). Avoid billing duplicate molecular tests for the same indication and time period; many payers consider broad NGS panels and focused PLA assays duplicative if they test overlapping targets. Common denials occur for lack of documented medical necessity, testing already performed, incorrect ICD-10 linkage, or non-covered experimental indications. Ensure CLIA certification of performing lab; some payers require testing in a qualified molecular laboratory or have specific laboratory/network requirements.",
+  "documentation_requirements": "Order must include clinical indication and relevant diagnosis; documentation of pathologic diagnosis (biopsy/cytology) or imaging findings supporting testing; prior treatment history (e.g., targeted therapy exposure) if testing for resistance; specimen type, collection date/time, and chain-of-custody where applicable; signed test requisition and consent if required by payer; final molecular report filed in the medical record with interpretation and how results inform management.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: sometimes used by providers when the test is performed by an outside lab (payer-dependent)",
+    "91 - Repeat clinical diagnostic laboratory test: used when the same test is repeated on the same day for quality control or verification (use sparingly and per payer rules)",
+    "59 or XU/XE - Distinct procedural service: rarely used but may be applicable if this assay is billed on the same day as a separate, distinct diagnostic service that is not normally reported together (use only with documentation supporting distinct service)"
+  ],
+  "frequency_limitations": "Frequency is payer- and LCD-specific; common policies allow initial molecular testing at diagnosis and repeat testing when there is disease progression, suspected resistance, or new clinical indication. Routine repeat testing without new clinical rationale is often denied. Prior authorization may be required for repeat or reflex testing.",
+  "typical_settings": [
+    "Reference/central molecular diagnostic laboratories (commercial or academic molecular labs)",
+    "Hospital outpatient molecular pathology laboratories",
+    "Oncology clinics or physician offices (specimen collection with testing sent to a reference lab)",
+    "Comprehensive cancer centers and specialized diagnostic laboratories"
+  ]
+}

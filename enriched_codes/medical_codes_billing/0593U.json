@@ -1,0 +1,39 @@
+{
+  "code": "0593U",
+  "short_description": "Nfct ds gu pthgn dna 46trgt",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "A multiplex infectious-disease molecular assay that qualitatively detects and identifies DNA from a panel of up to 46 genitourinary (GU) pathogen targets. The service represents a high-complexity clinical laboratory test (typically multiplex NAAT or targeted NGS) that analyzes a GU specimen (eg, urine, urethral/cervical/vaginal swab) to detect multiple bacterial, viral and/or parasitic DNA targets in a single run.",
+  "clinical_context": "This test is used to evaluate patients with suspected genitourinary infections (eg, urethritis, cervicitis, vaginitis, pelvic inflammatory disease, recurrent or complicated urinary tract infections) when broad pathogen coverage is needed to identify etiologic agents and guide targeted antimicrobial therapy. It is also utilized in outbreak/investigation settings or when initial limited panels are negative but clinical suspicion remains high. Results can change management (choice of antibiotic/antiparasitic, public health reporting, partner tracing).",
+  "common_use_cases": [
+    "Evaluation of symptomatic urethritis or cervicitis when initial single-target tests (eg, NAAT for Chlamydia/gonorrhea) are negative or additional pathogens are suspected",
+    "Workup of pelvic inflammatory disease or complicated/recurrent urinary symptoms where polymicrobial or atypical organisms (eg, Mycoplasma genitalium, Trichomonas, anaerobes) may be present",
+    "Testing in sexual health/STD clinics for broad STI pathogen detection in high-risk patients or during outbreaks",
+    "Investigation of persistent genitourinary symptoms after empiric therapy to identify resistant or uncommon pathogens"
+  ],
+  "example_scenarios": [
+    "A 24-year-old female with lower abdominal pain, fever, and purulent cervical discharge after a negative Chlamydia and Gonorrhea NAAT — provider orders the 46-target GU DNA panel to identify atypical or multiple pathogens that could be causing PID.",
+    "A 28-year-old male with profuse urethral discharge and dysuria who tested negative for GC/CT; clinician orders the multiplex 46-target DNA assay to identify Mycoplasma genitalium, Trichomonas vaginalis, or other bacterial causes.",
+    "A sexual-health clinic receives several cases of persistent vaginitis unresponsive to empiric therapy; the clinic orders the broad GU pathogen DNA panel to detect bacterial vaginosis-associated organisms and other less common pathogens for epidemiologic investigation and targeted treatment."
+  ],
+  "related_diagnoses": [
+    "N34.1 - Urethritis, unspecified",
+    "N76.0 - Acute vaginitis",
+    "N72 - Inflammatory disease of cervix",
+    "N39.0 - Urinary tract infection, site not specified",
+    "Z11.3 - Encounter for screening for infections with a predominantly sexual mode of transmission"
+  ],
+  "billing_considerations": "This is a high-complexity, proprietary multiplex molecular test and payers frequently apply strict medical-necessity review or local coverage determinations (LCDs). Verify payer policy for U-codes/PLA-like molecular assays and whether the specific 46-target panel is covered; many payers limit coverage to symptomatic patients or require prior authorization. Common denial reasons: lack of documented medical necessity (eg, asymptomatic screening without risk factors), duplicate testing with overlapping panels on same specimen or day, missing or incorrect diagnosis linkage, and use of non-CLIA/uncertified labs. Because the code describes a single ordered panel, do not bill additional individual single-target NAATs with overlapping targets unless clinically justified and documented. Modifier 26/TC are not applicable to most laboratory CPT codes — check payer rules for reporting (some payers require reporting only the lab performing the test).",
+  "documentation_requirements": "Medical record must include: ordering provider name and signature, clear clinical indication/medical necessity (signs, symptoms, suspected diagnoses), specimen type and collection date/time, prior test results (if used to justify expanded testing), treatment history (eg, prior antibiotics relevant to persistent symptoms), informed consent for STI testing where required, and final laboratory report with method and interpretation. Retain any pre-authorization documentation if required by payer.",
+  "common_modifiers": [
+    "91 - Repeat clinical diagnostic laboratory test (use when repeat testing on a separate specimen/sample is performed and medically necessary)",
+    "59 - Distinct procedural service (rare; only if documentation supports that a separate distinct test/service was furnished and payer accepts modifier 59 for lab services)",
+    "RT/LT - typically NOT used for this code (anatomic modifiers are not standard for clinical lab CPT codes)"
+  ],
+  "frequency_limitations": "Frequency limits are payer-specific. Many commercial payers and Medicare contractors limit multiplex panels to once per illness episode or require clinical justification for repeat testing within a short interval; routine asymptomatic population screening may be non-covered or limited to specific high-risk indications. Prior authorization may be required for initial or repeat testing. Check the payer's LCD/NCD and policy for new technology/proprietary molecular tests.",
+  "typical_settings": [
+    "Reference/central clinical laboratories (sent-out testing)",
+    "Hospital outpatient laboratories (hospital-based lab performing multiplex molecular testing)",
+    "Public health and sexual-health clinics (specimen collection with testing by a reference lab)",
+    "Urgent care or physician office (specimen collected in-office and sent to a certified lab)"
+  ]
+}

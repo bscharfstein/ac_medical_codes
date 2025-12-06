@@ -1,0 +1,41 @@
+{
+  "code": "76506",
+  "short_description": "Echo exam of head",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 76506 describes a limited real-time ultrasound examination of the head (typically a transfontanelle exam in neonates) with image documentation. It is used for focused evaluation or follow-up imaging rather than a complete/diagnostic study and documents sonographic images and a brief interpretation.",
+  "clinical_context": "This service is used primarily in neonatal and infant care to visualize intracranial structures through the open fontanelle for detection and follow-up of hemorrhage, hydrocephalus/ventricular size changes, congenital abnormalities, and other intracranial pathology. It plays a key role in early detection and monitoring of conditions that affect management in the NICU and outpatient neonatal follow-up.",
+  "common_use_cases": [
+    "Follow-up scan to assess size/change of a previously documented intraventricular hemorrhage (IVH) in a preterm infant",
+    "Limited evaluation of ventricles/head circumference in an infant with rapidly increasing head size (suspected hydrocephalus)",
+    "Targeted scan to rule out hemorrhage in a preterm neonate with respiratory instability or suspected sepsis-related coagulopathy",
+    "Repeat limited exam for clinical change (e.g., new apnea, seizures) when prior complete exam already exists"
+  ],
+  "example_scenarios": [
+    "A 28-week preterm newborn in the NICU with respiratory distress undergoes a limited transfontanelle ultrasound (76506) to evaluate for germinal matrix/intraventricular hemorrhage after an acute clinical deterioration.",
+    "A 3-week-old infant with increasing head circumference and tense anterior fontanelle is brought to clinic; the clinician orders a limited head ultrasound to assess ventricular enlargement as a follow-up to a previous complete study.",
+    "A neonate with known grade II IVH has a short-interval limited scan to document evolution/resolution of hemorrhage and ventricular size prior to discharge planning."
+  ],
+  "related_diagnoses": [
+    "P52.0 - Subependymal (germinal matrix) hemorrhage of newborn (or related P52.x codes for neonatal intracranial hemorrhage)",
+    "P52.2 - Intracranial nontraumatic hemorrhage of newborn",
+    "G91.9 - Hydrocephalus, unspecified (used for infants/children with ventriculomegaly)",
+    "R56.9 - Unspecified convulsions (indication for urgent cranial imaging in infants)",
+    "P07.3 - Preterm newborn (prematurity as a risk factor prompting cranial ultrasound surveillance)"
+  ],
+  "billing_considerations": "76506 is a limited/head ultrasound code and should not be billed with a complete head ultrasound (e.g., 76507 if present) for the same encounter unless clinically distinct and separately documented. Many payers allow professional (26) and technical (TC) component reporting—use modifiers 26 and TC when billing split services. Common denials arise from lack of documented medical necessity (no indication or change in clinical status), missing interpretation/signature, or duplicate billing (billing limited and complete on same day without distinct reason). Verify payer-specific rules for neonatal head ultrasound coverage (some payers require specific gestational age or indications). If a repeat limited study is performed on the same day, use appropriate repeat modifiers (76/77) per payer rules; do not inappropriately append 59 to indicate repeat imaging. Avoid unbundled charges for imaging interpretations that are included in global/radiology packages under facility billing rules.",
+  "documentation_requirements": "The medical record must include clinical indication/medical necessity (reason for exam and symptoms or risk factors), relevant history (gestational age, birth weight, prior imaging), description of the limited nature of the exam and the reason it was limited, date/time of study, images stored in PACS, written or electronic interpretation with measurements and comparison to prior studies when available, performing sonographer/technologist name and credentials (if applicable), and the interpreting physician’s signature and credentials. For split billing, documentation must support separate professional and technical components.",
+  "common_modifiers": [
+    "26 - Professional component (use when billing only the physician’s interpretation)",
+    "TC - Technical component (use when billing only equipment/technologist/facility portion)",
+    "76 - Repeat procedure or service by same physician/provider (use if the same provider repeats the limited scan)",
+    "77 - Repeat procedure by another physician/provider (use when a different provider repeats the study)",
+    "52 - Reduced services (use if the study was intentionally reduced/limited in scope and documented as such)"
+  ],
+  "frequency_limitations": "There is no universally fixed frequency limit; medically necessary repeats are allowable. Payers often require clear documentation of clinical change to support repeated exams. For neonatal surveillance protocols (preterm infants), many institutions perform scheduled ultrasounds at defined postnatal intervals—confirm payer policies for routine surveillance coverage and any limits. Some commercial payers require justification for multiple scans within short intervals and may audit for overuse.",
+  "typical_settings": [
+    "Neonatal Intensive Care Unit (NICU) / inpatient hospital",
+    "Hospital radiology / pediatric imaging department",
+    "Children’s hospital outpatient imaging centers",
+    "Physician office or clinic with neonatal ultrasound capability (when available)"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "0027U",
+  "short_description": "Jak2 gene trgt seq alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0027U is a proprietary/laboratory-developed test (LDT) code for targeted sequencing analysis of the JAK2 gene. It describes a laboratory service that sequences one or more targeted regions of the JAK2 gene to detect somatic variants (for example V617F and exon 12 mutations) used in the diagnosis and characterization of myeloproliferative neoplasms.",
+  "clinical_context": "JAK2 targeted sequencing is performed when a clinician suspects a myeloproliferative neoplasm (MPN) such as polycythemia vera, essential thrombocythemia, or primary myelofibrosis — conditions commonly driven by activating JAK2 mutations. Results aid diagnosis, guide classification of MPNs, and can affect treatment selection and prognostic assessment. Testing is typically performed on peripheral blood or bone marrow specimens and interpreted in the context of blood counts, bone marrow morphology, and clinical findings.",
+  "common_use_cases": [
+    "Initial molecular workup of suspected myeloproliferative neoplasm (e.g., unexplained erythrocytosis, thrombocytosis, or leukocytosis) to detect JAK2 activating mutations",
+    "Differentiating causes of erythrocytosis (polycythemia vera vs secondary causes) when low serum erythropoietin or clinical suspicion exists",
+    "Characterization of a previously diagnosed MPN for prognostic or therapeutic decision-making (e.g., determining eligibility for JAK2-targeted therapies)",
+    "Evaluation of persistent or recurrent abnormal blood counts and splenomegaly when a clonal myeloid disorder is suspected",
+    "Reflex or reflex-to-sequencing following a positive single-site mutation screen, when broader targeted sequencing of JAK2 coding regions is required"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man presents with persistent elevated hemoglobin/hematocrit and low serum EPO. The clinician orders a JAK2 targeted sequencing test to confirm suspected polycythemia vera.",
+    "A 48-year-old woman has sustained unexplained platelet counts >600 x10^9/L and bone marrow tri-lineage proliferation; the hematologist orders JAK2 targeted sequencing to evaluate for essential thrombocythemia.",
+    "A 70-year-old patient with progressive splenomegaly, anemia, and leukoerythroblastosis undergoes JAK2 targeted sequencing to help classify suspected primary myelofibrosis and inform prognosis"
+  ],
+  "related_diagnoses": [
+    "D45 — Polycythemia vera",
+    "D47.3 — Essential (primary) thrombocythemia",
+    "D47.1 — Chronic myeloproliferative disease",
+    "D47.4 — Osteomyelofibrosis (primary myelofibrosis)"
+  ],
+  "billing_considerations": "0027U is a proprietary/PLA/U code and many payers require mapping to their test registries or prior authorization before payment; check payer LDT/PLA policies. Do not bill overlapping molecular codes for the same analytic content—if a single-site assay and this targeted sequencing cover the same variants, reporting both may be inappropriate and lead to denials. Common denials arise from lack of documented medical necessity (no clinical suspicion or supporting labs), missing or incorrect ICD-10 linkage, or billing duplicative tests within payer-defined timeframes. Labs should follow molecular pathology coding guidance regarding reporting of multiple tests on the same specimen and avoid inappropriate use of unlisted molecular codes (e.g., 81479) when a PLA code exists. Specimen collection (e.g., CPT 36415) and professional interpretation (if billed separately by a physician/pathologist) may require separate billing and appropriate modifiers or POS placement; verify payer rules for laboratory vs physician billing and for reference laboratory (modifier 90) billing practices.",
+  "documentation_requirements": "Medical record must support medical necessity: reason for testing (clinical note with symptoms and relevant labs such as Hgb/Hct, platelet count, EPO level), ordering provider, specimen type and collection date/time, signed test requisition. The laboratory report must include method (e.g., targeted NGS, Sanger), regions sequenced, analytic sensitivity/limit of detection, detected variants with standardized nomenclature (HGVS), clinical interpretation (somatic vs germline relevance), specimen accession, report date, and CLIA certification of performing laboratory. If testing is for monitoring (not diagnostic), documentation must justify clinical rationale for repeat testing.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory (when the ordering provider bills and indicates testing performed by an outside lab) — use only per payer rules",
+    "91 — Repeat clinical diagnostic laboratory test (used when a repeat test is performed on the same patient during the same encounter when payer allows; confirm payer rules)",
+    "59 — Distinct procedural service (rarely used; may be applicable when two separate and distinct molecular tests are performed on the same date for unrelated indications but use cautiously and document why services are distinct)"
+  ],
+  "frequency_limitations": "No universal CMS national frequency limit; coverage/frequency limits are payer-specific. Many payers and LCDs permit JAK2 testing once for initial diagnostic workup and will restrict routine repeat testing unless there is a new clinical indication, disease progression, or a change in management. Prior authorization may be required by some payers. Always check local coverage determinations (LCDs) or payer policies for specific limits and medical necessity criteria.",
+  "typical_settings": [
+    "Clinical molecular/reference laboratory (commercial or academic)",
+    "Hospital outpatient laboratory / hospital system molecular diagnostics",
+    "Specialty hematology/oncology clinics sending specimens to reference labs",
+    "Academic medical centers with in-house molecular pathology laboratories"
+  ]
+}

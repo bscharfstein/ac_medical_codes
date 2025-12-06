@@ -1,0 +1,42 @@
+{
+  "code": "93307",
+  "short_description": "Tte w/o doppler complete",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 93307 describes a complete transthoracic echocardiogram (TTE) performed with real‑time two‑dimensional imaging and image documentation (including M‑mode when performed) without color flow or spectral Doppler evaluation. This code represents the global service for acquisition and interpretation of a complete 2D TTE study when Doppler flow assessment is not performed or not indicated.",
+  "clinical_context": "A complete 2D TTE without Doppler is used to evaluate cardiac anatomy and left/right ventricular size, global and regional wall motion, chamber dimensions, and to detect pericardial effusion or structural abnormalities when quantification of blood flow velocities or valvular gradients is not required. It supports diagnosis and management of structural heart disease, cardiomyopathy, suspected pericardial disease, or initial assessment when Doppler assessment is unnecessary or will be performed separately. Because Doppler provides hemodynamic data, 93307 is not appropriate when valve stenosis/regurgitation quantification or intracardiac shunt assessment is required; in those cases a Doppler‑inclusive code (e.g., 93306) should be used.",
+  "common_use_cases": [
+    "Initial assessment of global left ventricular function in a patient with new cardiomyopathy symptoms when Doppler flow data is not needed",
+    "Evaluation for pericardial effusion or tamponade physiology primarily by 2D imaging",
+    "Follow‑up imaging to document changes in chamber size or wall motion where prior Doppler data are available and flow quantification is not required",
+    "Preoperative structural survey (anatomic assessment) where Doppler measurements are not ordered",
+    "Emergency evaluation focused on ventricular function and effusion where rapid 2D imaging is prioritized over Doppler"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old patient with newly noted decreased ejection fraction on prior imaging is referred for a repeat transthoracic 2D study to document chamber size and global systolic function; no Doppler measurements are requested — 93307 is appropriate.",
+    "A 45‑year‑old presents to the ED with hypotension and suspected pericardial effusion. A rapid complete 2D transthoracic exam to document effusion and cardiac motion is performed without Doppler — bill 93307.",
+    "A patient undergoing cardiotoxic chemotherapy has routine 2D imaging ordered to monitor LV size and global function; the oncologist did not request Doppler flow assessment — 93307 can be used for the complete 2D study."
+  ],
+  "related_diagnoses": [
+    "I50.9 - Heart failure, unspecified",
+    "I21.9 - Acute myocardial infarction, unspecified",
+    "I42.0 - Dilated cardiomyopathy",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "R07.9 - Chest pain, unspecified"
+  ],
+  "billing_considerations": "Key considerations: if any spectral or color Doppler (including quantitative Doppler velocities, gradients, or color flow evaluation) is performed/documented, code 93306 (complete with Doppler) must be used instead of 93307 — do not report both for the same encounter. Report professional (modifier 26) and technical (modifier TC) components per payer rules when billed separately. Common denials occur when documentation contradicts the billed code (e.g., Doppler findings present but 93307 billed), when images/interpretation are missing, or when repeated studies lack clear medical necessity. Verify payer policies for bundling with stress echocardiography, contrast administration, or other cardiac procedures; prior authorization may be required for repeat echos within short intervals.",
+  "documentation_requirements": "The medical record should include: clinical indication and pertinent history; reason Doppler was not performed if relevant; complete study report with image documentation and measurements (LV dimensions, wall motion, estimated ejection fraction or measurement method, atrial/ventricular sizes, pericardial assessment); any M‑mode measurements if obtained; interpretation/impression signed and dated by the interpreting physician; time/date of service and identity of sonographer/performer. For repeat studies, documentation must justify medical necessity for the interval between exams.",
+  "common_modifiers": [
+    "26 — Professional component when only the physician interpretation is billed",
+    "TC — Technical component when only the technical component (equipment/sonographer) is billed",
+    "52 — Reduced services (use rarely if a significantly reduced study was performed and no appropriate limited code applies)",
+    "76 / 77 — Repeat procedure by same / different physician (when a repeat TTE is medically necessary on same day)",
+    "59 — Distinct procedural service (rare; only when supported by documentation that a separately identifiable, distinct echo service was performed)"
+  ],
+  "frequency_limitations": "There is no universal CPT frequency limit for 93307, but payers (including Medicare Advantage and commercial insurers) often require documentation of medical necessity for repeat echocardiograms within months of a prior study. Many payers scrutinize repeats performed within 30–90 days; prior authorization may be required for frequent imaging. Always check specific payer coverage policies for timeframes and indications that justify repeat testing.",
+  "typical_settings": [
+    "Hospital outpatient echocardiography lab",
+    "Cardiology/physician office with echo capability",
+    "Inpatient hospital (cardiology consult or ICU/ward)",
+    "Emergency department"
+  ]
+}

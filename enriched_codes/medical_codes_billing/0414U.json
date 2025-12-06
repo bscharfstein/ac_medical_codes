@@ -1,0 +1,39 @@
+{
+  "code": "0414U",
+  "short_description": "Onc lng aug alg aly whl sld8",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT Category III code 0414U represents a laboratory/pathology service that uses a computational (augmented/AI) algorithm to analyze digitized whole‑slide images of lung (pulmonary) tissue for oncologic assessment. The service produces quantified image‑based outputs (for example tumor classification, biomarker quantification, or risk/response predictions) to support pathologist interpretation and clinical decision making.",
+  "clinical_context": "This service is performed when digitized histology (whole‑slide) images from lung biopsies or resection specimens require algorithmic analysis to assist in tumor classification, biomarker scoring, prognosis, or prediction of therapeutic response (e.g., immunotherapy or targeted therapy selection). It augments conventional histopathology by providing reproducible image analytics and decision support that can affect staging, treatment selection, and trial eligibility.",
+  "common_use_cases": [
+    "Ancillary algorithmic analysis of whole‑slide images from a lung biopsy to quantify tumor features or biomarker expression to guide therapy selection.",
+    "Digital pathology tumor classification/segmentation to aid differential diagnosis between primary lung carcinoma subtypes (e.g., adenocarcinoma vs squamous).",
+    "Objective quantification of tumor‑infiltrating lymphocytes or other image‑derived features used as a predictive biomarker for immunotherapy.",
+    "Support for enrollment or stratification in a clinical trial where a specific image‑based algorithmic score is required."
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old patient undergoes CT‑guided core needle biopsy of a lung nodule. The pathologist requests an FDA‑cleared/validated AI whole‑slide algorithm to quantify PD‑L1–like spatial features to inform whether the patient should be considered for first‑line immunotherapy; code 0414U is reported for the algorithmic analysis of the digitized slide.",
+    "A 59‑year‑old with a peripheral lung mass has a surgical wedge resection. The lab digitizes the H&E slide and runs an augmented algorithm to produce tumor segmentation and subtype probability to aid in differentiating adenocarcinoma from squamous cell carcinoma; the institution bills 0414U for the computational analysis."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung",
+    "C34.11 — Malignant neoplasm of upper lobe, right bronchus or lung",
+    "R91.1 — Solitary pulmonary nodule",
+    "Z85.118 — Personal history of malignant neoplasm of bronchus and lung",
+    "D49.1 — Neoplasm of uncertain behavior of respiratory and intrathoracic organs"
+  ],
+  "billing_considerations": "0414U is a CPT Category III (temporary) code used to track emerging technologies; payer coverage and reimbursement are variable. Many payers (including Medicare contractors) may consider such services investigational and deny reimbursement — check payer policies and local coverage determinations before billing. Ensure the service is not double‑billed with the pathologist’s interpretive CPT codes; document whether the algorithm output is part of the professional interpretation or a separate technical service. The performing laboratory must be CLIA‑certified for high‑complexity testing when applicable. If the service is performed by a reference lab, report appropriate reference lab modifiers per payer rules. Common denial reasons: lack of documented medical necessity, absence of a signed order, missing CLIA certification, and bundling with other pathology services without clear separation of algorithmic analysis.",
+  "documentation_requirements": "Medical record must include: written order/indication for the algorithmic analysis, specimen type and accession, date/time of digitization and analysis, name and version of the algorithm, manufacturer or laboratory performing the analysis, the algorithm output/result and how it was used in the pathology report, pathologist’s correlation and signed final report, and evidence of CLIA certification for the performing lab if required. Retain archived whole‑slide images and logs showing algorithm execution for audit.",
+  "common_modifiers": [
+    "26 — Professional component (when reporting only the pathologist’s interpretive portion separate from the technical image acquisition/analysis, if payer accepts split billing)",
+    "TC — Technical component (when reporting only the technical image acquisition/algorithm processing performed by the lab/instrument)",
+    "90 — Reference laboratory (when the test/analysis is performed by an outside lab; follow payer guidance for reporting reference lab work)",
+    "91 — Repeat clinical diagnostic test (when the same algorithmic analysis is legitimately repeated on the same specimen and payer rules permit; use with caution and document medical necessity)"
+  ],
+  "frequency_limitations": "No universal Medicare national frequency limit exists for Category III codes — frequency and medical necessity limits are payer‑specific. Many payers will restrict use to once per diagnostic episode, once per specimen, or require justification for repeats (e.g., new specimen or changed clinical question). Prior authorization or test‑specific coverage criteria may be required by commercial payers; verify coverage and authorization before performing.",
+  "typical_settings": [
+    "Hospital outpatient pathology laboratory (digital pathology service line)",
+    "Independent/reference clinical laboratory offering computational pathology",
+    "Academic medical center pathology department",
+    "Specialty diagnostic company or central lab supporting clinical trials"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "98980",
+  "short_description": "Rtm tx mgmt 1st 20 min",
+  "category": "Physical/Occupational Therapy & Speech-Language Pathology",
+  "detailed_description": "CPT 98980 is the code for remote therapeutic monitoring (RTM) treatment management services representing the first 20 minutes of clinical staff/physician/other qualified health care professional time spent in a calendar month managing a patient’s care using data collected from RTM devices. It covers review/interpretation of transmitted therapeutic data (e.g., musculoskeletal or respiratory sensors), communication with the patient, and modification of the treatment plan based on that data.",
+  "clinical_context": "RTM treatment management is used when patients perform therapeutic exercises or use home therapeutic devices that generate objective data (movement, muscle activity, respiration-related metrics) which clinicians use to monitor progress and adjust therapy remotely. It supports chronic musculoskeletal conditions, post‑operative rehabilitation, respiratory therapy training, and other conditions where ongoing remote monitoring of therapeutic activity improves adherence, safety, and outcomes.",
+  "common_use_cases": [
+    "Home exercise program with wearable sensors for chronic low back pain where the clinician reviews motion/exercise compliance data and adjusts the plan",
+    "Postoperative shoulder rehabilitation where range-of-motion and exercise adherence data from an RTM device are reviewed and therapy progressed",
+    "Respiratory muscle training where device-derived breathing metrics are monitored and the respiratory therapy regimen is modified",
+    "Chronic knee osteoarthritis with remotely-monitored exercise sessions and clinician-guided progression of intensity"
+  ],
+  "example_scenarios": [
+    "A 58-year-old patient with chronic low back pain uses a wearable sensor for prescribed strengthening exercises. The therapist spends 25 minutes in the month reviewing transmitted exercise logs, documents reduced adherence and increases exercise cueing and home program modifications — bill 98980 for the first 20 minutes and 98981 for the extra 5 minutes if payer allows partial units.",
+    "A 67-year-old post rotator-cuff repair patient performs home ROM and strengthening with an RTM system. The physician reviews the weekly data, contacts the patient to progress resistance and documents 20 minutes of treatment management in the calendar month — bill 98980 in conjunction with the setup/supply RTM code (e.g., 98975/98977)."
+  ],
+  "related_diagnoses": [
+    "M54.5 - Low back pain",
+    "M25.50 - Pain in joint, unspecified",
+    "M75.100 - Unspecified rotator cuff tear or tendinopathy of unspecified shoulder",
+    "M17.9 - Osteoarthritis of knee, unspecified",
+    "J44.9 - Chronic obstructive pulmonary disease, unspecified (for respiratory RTM)"
+  ],
+  "billing_considerations": "98980 is time-based (first 20 minutes) and is typically billed in the same calendar month in which the management time occurred; additional 20-minute increments use 98981. It is normally billed in conjunction with RTM device/setup/data codes (CPT 98975–98977). Payers vary on coverage — some require documentation of transmitted device data and patient consent; others may deny if RTM device codes were not billed or if the service duplicates in-person therapy. Common denials arise from missing device data, inadequate documentation of time spent, billing 98980 without the required RTM setup/supply code, or attempting to bill RTM concurrently with RPM codes for the same services. Check each payer/MAC policy for coverage, allowed providers (which clinicians may bill), and bundling edits.",
+  "documentation_requirements": "Documented evidence should include: patient consent for remote monitoring (if required by the payer), type of RTM device/sensor used, dates and ranges of data reviewed, objective summary of transmitted data, exact time spent (start/stop or total minutes) performing treatment management in the calendar month, clinical interpretation and how the data changed the treatment plan or clinical decisions, communications with the patient (phone, secure message, telehealth) and any new orders or follow up, and linkage to a diagnosis supporting medical necessity.",
+  "common_modifiers": [
+    "25 — Significant, separately identifiable E/M service on the same day (use only if an E/M was performed and fully documented separately from the RTM management activity)",
+    "59 or XS/XU — Rarely used; may be applied if payer requires to indicate a distinct procedural service (use cautiously and only if supported by documentation and payer guidance)",
+    "RT or LT — Not typically applicable to RTM (device-specific laterality is usually captured in diagnosis/procedure details rather than modifiers for 98980)",
+    "GA/GZ — Use if payer requires an advanced beneficiary notice (ABN) for anticipated noncoverage by Medicare/other payers"
+  ],
+  "frequency_limitations": "Billing is per calendar month: 98980 represents the first 20 minutes of treatment management in that month and 98981 covers each additional 20-minute increment. Payer-specific medical necessity rules apply; some payers may require a minimum amount of device-derived data during the billing period or limit total monthly units. Verify local Medicare Administrative Contractor (MAC) and commercial payer policies — coverage and frequency limits vary.",
+  "typical_settings": [
+    "Physician or non-physician practitioner offices (outpatient)",
+    "Physical therapy or occupational therapy clinics providing remote monitoring services",
+    "Home health / remote patient management programs (patient at home, clinician billing from clinic/office)",
+    "Hospital outpatient departments or rehabilitation programs that offer RTM as part of follow-up care"
+  ]
+}

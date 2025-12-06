@@ -1,0 +1,40 @@
+{
+  "code": "0074U",
+  "short_description": "Cyp2d6 nonduplicated gene",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0074U is a proprietary laboratory (PLA) molecular test that identifies CYP2D6 genotypes in samples that do not show gene duplication, reporting specific variant alleles and inferred metabolizer phenotype (e.g., poor, intermediate, normal). The assay is used for pharmacogenomic interpretation to guide drug selection and dosing for medications primarily metabolized by the CYP2D6 enzyme.",
+  "clinical_context": "CYP2D6 testing is performed to predict a patient’s ability to metabolize CYP2D6-substrate drugs (opioids such as codeine/tramadol, many antidepressants, some antipsychotics, and tamoxifen). The result informs personalized prescribing to reduce adverse drug reactions, avoid therapeutic failure, and select alternative therapies or dose adjustments. It is commonly ordered in psychiatry, pain management, oncology, and primary care when drug response or safety is a concern.",
+  "common_use_cases": [
+    "Pre-prescription pharmacogenetic testing before initiating drugs primarily metabolized by CYP2D6 (e.g., certain SSRIs, TCAs, codeine, tramadol, tamoxifen).",
+    "Evaluation after unexpected poor response or adverse drug reaction suspected to be related to CYP2D6 metabolism (e.g., lack of analgesic effect or excessive sedation/toxicity).",
+    "Oncology decision support for tamoxifen therapy in estrogen receptor–positive breast cancer (to assess activation of prodrug tamoxifen).",
+    "Medication reconciliation or pharmacogenomic profiling when switching psychiatric medications due to side effects or therapeutic failure.",
+    "Pre-emptive pharmacogenomic paneling in patients with polypharmacy risk or chronic pain management planning."
+  ],
+  "example_scenarios": [
+    "A 52-year-old woman with ER+ breast cancer is planned for tamoxifen; oncologist orders CYP2D6 genotyping to determine if she is an extensive, intermediate, or poor metabolizer to guide tamoxifen use or consider alternative endocrine therapy.",
+    "A 28-year-old man with recurrent major depressive disorder had poor response and intolerable side effects on multiple SSRIs. Psychiatrist orders CYP2D6 genotyping to help select an antidepressant less affected by CYP2D6 metabolism.",
+    "A 45-year-old scheduled for outpatient minor surgery where codeine was considered for postoperative analgesia; anesthesiologist orders CYP2D6 testing due to family history of abnormal reactions to opioids and prior adverse events."
+  ],
+  "related_diagnoses": [
+    "F32.9 - Major depressive disorder, single episode, unspecified",
+    "C50.919 - Malignant neoplasm of unspecified site of breast",
+    "M54.5 - Low back pain (example chronic pain indication where opioid choice may be influenced)",
+    "G89.29 - Other chronic pain",
+    "Z13.79 - Encounter for other genetic and familial risk counseling and screening (pharmacogenetic testing context)"
+  ],
+  "billing_considerations": "0074U is a proprietary laboratory analysis (PLA) code; payer coverage is highly variable and frequently requires documented medical necessity or prior authorization. Medicare and many commercial payers may deny as \"not medically necessary\" for routine screening or preemptive testing unless tied to a treatment decision; check individual payer policies. Avoid duplicate billing if the same gene/allele testing was previously performed—some payers reimburse only once per lifetime or per clinical change. If part of a multi-gene panel, confirm whether payer requires individual PLA codes or bundled reporting; improper unbundling (billing both panel and single-gene codes) can trigger denials. Ensure the performing laboratory is CLIA-certified and that any lab-to-lab billing relationships are properly coded and documented.",
+  "documentation_requirements": "Signed clinician order with specific clinical indication and relevant medication history, documentation of how results will affect prescribing (e.g., drug to be started, stopped, or dose-adjusted), informed consent for genetic testing when required by payer or state law, date/time of specimen collection and accession, full laboratory report with genotype and phenotype interpretation, and clinician note documenting review of results and the clinical action taken or planned based on the result.",
+  "common_modifiers": [
+    "90 - Reference laboratory: use when the service is performed by a lab other than the billing provider (payer dependent).",
+    "91 - Repeat clinical diagnostic laboratory test: use when the exact test is repeated on the same patient on the same date of service for verification (follow payer rules).",
+    "59 - Distinct procedural service: rarely used to indicate a separate test when multiple molecular assays are performed the same day; use cautiously and only when clinical criteria for distinct service are met (payers scrutinize modifier 59)."
+  ],
+  "frequency_limitations": "Coverage/frequency rules vary by payer. Many payers will only cover CYP2D6 genotyping once per lifetime or only when it will directly impact an active treatment decision; repeat testing is usually not covered unless there is a documented clinical reason (e.g., transplant, sample contamination, new evidence of variant not previously assessed). Prior authorization is commonly required. Medicare Local Coverage Articles/policies may restrict routine pharmacogenetic testing—verify MAC and commercial payer policies before ordering.",
+  "typical_settings": [
+    "Reference clinical molecular laboratory (testing performed and billed by specialty lab)",
+    "Hospital outpatient laboratory or pathology departments",
+    "Physician offices/clinics (orders placed by psychiatry, oncology, pain management, primary care; testing performed off-site)",
+    "Specialty clinics (oncology infusion centers, behavioral health clinics, pain management centers)"
+  ]
+}

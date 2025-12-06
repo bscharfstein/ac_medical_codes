@@ -1,0 +1,38 @@
+{
+  "code": "0581U",
+  "short_description": "Trnspl med antb nohla 39trgt",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0581U is a Proprietary Laboratory Analyses (PLA) / CPT temporary code for a multiplex laboratory assay that detects and reports non-HLA antibodies relevant to transplantation across 39 specific antigen targets. The code represents a laboratory test that identifies non-HLA allo- or auto-antibodies (beyond classical HLA donor-specific antibodies) that have been associated with risk of antibody-mediated injury to a transplanted organ.",
+  "clinical_context": "Non-HLA antibodies are tested as part of pre-transplant risk assessment and post-transplant evaluation when antibody-mediated rejection or unexplained allograft dysfunction is suspected. Detection of these antibodies supplements HLA antibody testing to help stratify immunologic risk, guide desensitization or immunosuppression strategies, and inform clinical decision-making about donor selection or treatment of suspected rejection.",
+  "common_use_cases": [
+    "Pre-transplant sensitization workup for transplant candidates to assess immunologic risk beyond HLA antibodies",
+    "Evaluation of a transplant recipient with rising graft markers (e.g., creatinine in kidney transplant) or clinical signs concerning for antibody-mediated rejection",
+    "Surveillance in high-immunologic-risk recipients (e.g., prior graft loss, multiple transplants, sensitizing events) where non-HLA antibodies may affect management",
+    "Investigation of unexplained graft dysfunction or biopsy findings suspicious for antibody-mediated injury when donor-specific HLA antibodies are absent or insufficient to explain the injury"
+  ],
+  "example_scenarios": [
+    "A 52-year-old kidney transplant recipient develops progressive creatinine elevation and proteinuria 18 months post-transplant. HLA donor-specific antibody testing is negative; the transplant team orders the 39-target non-HLA antibody panel (0581U) to look for non-HLA antibodies that could explain antibody-mediated injury.",
+    "A 29-year-old with prior pregnancies and blood transfusions is undergoing pre-transplant evaluation before a living-donor kidney transplant. The transplant center orders the non-HLA 39-target panel (0581U) as part of a broader immunologic risk assessment to inform donor selection and perioperative immunosuppression planning.",
+    "A heart transplant recipient presents with new graft dysfunction and biopsy changes suggestive but not definitive for antibody-mediated rejection. The team orders the 0581U non-HLA antibody panel to identify potential non-HLA antibodies contributing to the clinical picture."
+  ],
+  "related_diagnoses": [
+    "Status post solid organ transplant (e.g., kidney, heart) — transplant-related condition/encounter (use the appropriate Z94.x transplant status code)",
+    "Suspected or documented antibody-mediated rejection / allograft rejection (clinical descriptors: antibody-mediated rejection, allograft rejection, post-transplant graft dysfunction)",
+    "End-stage organ disease / pre-transplant evaluation (conditions leading to transplant candidacy, e.g., end-stage renal disease)",
+    "Complication of transplanted organ (clinical complication codes under T86.x as appropriate)"
+  ],
+  "billing_considerations": "0581U is a PLA (U) code; check payer policies because many private payers and Medicare contractors treat PLA codes variably — some consider them investigational or require prior authorization or additional documentation. Ensure the performing/reference laboratory CLIA number and address are on claims as required by payers. Watch for duplicate testing denials if another non-HLA panel or overlapping antibody assays were billed for the same encounter (bundling/duplication). Medicare local coverage determinations (LCDs) or policy for transplant antibody testing may restrict coverage to specific clinical indications; if the test is billed as experimental/investigational, expect denials. Submit the correct diagnosis code(s) that justify medical necessity and avoid using HLA antibody codes or general immunoassay codes in place of the PLA code. Some payers require the ordering clinician’s documentation demonstrating how the result will change management.",
+  "documentation_requirements": "Order requisition with clinical indication and diagnosis; the specimen type and collection date/time; clear documentation of transplant type and whether test is pre- or post-transplant; prior HLA antibody/DQB/DSA results (if available) and rationale for non-HLA testing; signed laboratory report with methodology (e.g., multiplex bead assay), targets tested (the 39 antigens), qualitative/quantitative results, interpretation and clinical implications; ordering provider name/NPI and CLIA number of performing lab. For coverage, document how results will affect patient management (e.g., change in immunosuppression, donor selection).",
+  "common_modifiers": [
+    "None typically required for a laboratory PLA code when billed by the performing laboratory (most labs bill as a global lab service).",
+    "-91 (Repeat/duplicate diagnostic test) — when a repeat test is performed on the same specimen or within a clinically appropriate short interval and payer allows a repeat modifier.",
+    "-90 (Reference laboratory) or -26/-TC — only when payer rules or local billing practices require separating professional and technical components (rare for most commercial reference lab billing; check payer guidance)."
+  ],
+  "frequency_limitations": "There is no universal national Medicare frequency rule specific to 0581U; coverage and frequency limits are payer-dependent. Many payers require specific clinical triggers (new/unexplained graft dysfunction, pre-transplant risk assessment, change in clinical status) to justify repeat testing. Routine surveillance without clinical indication may be denied as not medically necessary. Always check payer-specific LCDs or coverage policies for molecular/serologic transplant testing and obtain prior authorization if required.",
+  "typical_settings": [
+    "Independent/reference clinical molecular or immunology laboratories",
+    "Hospital outpatient laboratory / transplant center laboratory",
+    "Academic medical centers with transplant programs",
+    "Specialized transplant clinics that send specimens to a central reference lab"
+  ]
+}

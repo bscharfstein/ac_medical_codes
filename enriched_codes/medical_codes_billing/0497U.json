@@ -1,0 +1,48 @@
+{
+  "code": "0497U",
+  "short_description": "Onc prst8 mrna rt-pcr 6genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0497U is a proprietary molecular diagnostic laboratory test reported as a PLA/‘U’ code that measures mRNA expression of a six‑gene panel from prostate tissue using RT‑PCR. The assay generates a numeric or categorical result intended to provide prognostic or risk‑stratification information to assist clinicians in management decisions for patients with suspected or confirmed prostate pathology.",
+  "clinical_context": "This test is used in the context of prostate disease—most commonly to refine risk assessment for patients with newly diagnosed prostate cancer or indeterminate histology and to inform decisions such as active surveillance versus definitive treatment. The result complements standard clinical information (PSA, Gleason score, stage, imaging) by providing biologic tumor behavior data that can change management plans or support medical necessity for a particular treatment approach.",
+  "common_use_cases": [
+    "Risk stratification for a patient with newly diagnosed, low‑ to intermediate‑risk prostate adenocarcinoma (to decide between active surveillance and definitive therapy).",
+    "Triage of men with borderline Gleason scores (e.g., 3+3 vs 3+4) where additional prognostic information will affect treatment selection.",
+    "Post‑diagnosis counseling when patient and clinician seek genomic data to inform shared decision‑making about surgery, radiation, or surveillance.",
+    "When pathology shows limited cancer on biopsy and clinician needs additional biologic information to justify surveillance or to support escalation of therapy."
+  ],
+  "example_scenarios": [
+    "62‑year‑old man with PSA 6.8 ng/mL and biopsy showing Gleason 3+3 in two cores; clinician orders the 6‑gene RT‑PCR panel to assess biological aggressiveness before recommending active surveillance versus definitive therapy.",
+    "68‑year‑old man diagnosed with Gleason 3+4 prostate adenocarcinoma, organ‑confined on imaging; patient and physician want molecular prognostic data to decide between radical prostatectomy and radiation therapy with ADT.",
+    "A patient with elevated PSA and atypical or limited diagnostic biopsy results where additional molecular testing is used to clarify risk and guide the need for repeat biopsy or treatment."
+  ],
+  "related_diagnoses": [
+    "C61 (Malignant neoplasm of prostate)",
+    "R97.1 (Elevated prostate specific antigen [PSA])",
+    "Z12.5 (Encounter for screening for malignant neoplasm of prostate)",
+    "Z85.46 (Personal history of malignant neoplasm of prostate)",
+    "N40.0 (Benign prostatic hyperplasia with lower urinary tract symptoms)"
+  ],
+  "billing_considerations": "0497U is a PLA (proprietary laboratory) code and payer coverage, reimbursement method (crosswalk, gap‑fill, or CLFS), and medical‑necessity policies vary by payer. Verify local coverage determinations and individual payer policies before ordering. Common denial reasons include: lack of documented indication (no prostate diagnosis or insufficient clinical data), use of wrong specimen type, missing pathology confirmation, or testing performed more frequently than payer allows. As a laboratory test, it is typically billed by the performing laboratory; do not duplicate billing for the same service. Check whether the payer requires prior authorization, and whether results must be used to support a specific treatment decision to meet medical necessity criteria.",
+  "documentation_requirements": "The medical record should include: the signed test order with clinical indication; recent pathology report (biopsy or surgical specimen) showing prostate tissue and Gleason score; relevant clinical data such as PSA, clinical stage, imaging reports, and comorbidities; documentation of how the test result will be used to influence management (e.g., surveillance vs treatment); specimen type and collection date; and the laboratory report with interpretation. Maintain documentation supporting why repeat testing is clinically indicated if performed.",
+  "common_modifiers": [
+    {
+      "modifier": "90",
+      "when_to_use": "Reference laboratory; use when another laboratory performed the test and payer requires modifier to identify reporting lab."
+    },
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic laboratory test; use when the exact same test is repeated on the same patient to confirm results and payer allows repeat billing."
+    },
+    {
+      "modifier": "59",
+      "when_to_use": "Distinct procedural service; rarely applicable for single molecular test but may be used per payer rules when multiple distinct laboratory services are performed the same day and documentation supports distinctness."
+    }
+  ],
+  "frequency_limitations": "Frequency and coverage are payer‑specific. Many payers will only consider the assay reasonable and necessary once per diagnostic episode (initial treatment decision) or when a new tissue specimen is obtained; repeat testing is generally discouraged unless there is new pathology or clinically meaningful change. Medicare and some commercial payers may require documentation of how results will change management and may require prior authorization.",
+  "typical_settings": [
+    "Reference/central molecular diagnostic laboratory (send‑out testing)",
+    "Hospital or academic medical center molecular pathology laboratory",
+    "Outpatient urology or oncology clinic (ordering site; sample sent to reference lab)",
+    "Specialty pathology laboratories that process prostate biopsy specimens"
+  ]
+}

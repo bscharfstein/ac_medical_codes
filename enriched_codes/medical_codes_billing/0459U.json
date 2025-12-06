@@ -1,0 +1,40 @@
+{
+  "code": "0459U",
+  "short_description": "Abeta42 & ttau eclia csf",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0459U is a proprietary clinical laboratory analyte code for measurement of cerebrospinal fluid (CSF) amyloid beta 1-42 (Aβ42) and total tau (t-tau) using an electrochemiluminescence immunoassay (ECLIA) method. The code represents a quantitative laboratory test performed on CSF to generate biomarker values used in the diagnostic workup of neurodegenerative cognitive disorders, primarily Alzheimer disease (AD).",
+  "clinical_context": "CSF Aβ42 and t-tau testing is performed to assist in the evaluation of patients with cognitive impairment, mild cognitive impairment (MCI), or dementia when Alzheimer pathology is suspected or needs to be differentiated from other causes of cognitive decline. Lower CSF Aβ42 and elevated t-tau are biomarkers that increase the likelihood of AD pathology and are used together with clinical assessment, neuroimaging, and neuropsychological testing to inform diagnosis, prognosis, and management planning.",
+  "common_use_cases": [
+    "Diagnostic workup of progressive cognitive decline where Alzheimer disease is a diagnostic consideration (e.g., differentiate AD from frontotemporal dementia or vascular cognitive impairment).",
+    "Evaluation of patients with mild cognitive impairment (MCI) to estimate likelihood of progression to Alzheimer disease.",
+    "When amyloid PET is unavailable, contraindicated, or inconclusive, CSF Aβ42/t-tau testing is used as a surrogate biomarker test for amyloid and tau pathology.",
+    "Specialty clinic assessments (memory clinic or behavioral neurology) to support clinical decision-making prior to initiating AD-specific therapies or clinical trial enrollment.",
+    "Clarifying atypical presentations of cognitive impairment (rapid progression or mixed features) where CSF biomarkers may change management."
+  ],
+  "example_scenarios": [
+    "An outpatient neurology clinic: a 68-year-old with 18 months of progressive episodic memory loss and MoCA 20/30. MRI shows mild hippocampal atrophy; clinician orders CSF Aβ42 and t-tau by ECLIA (0459U) to support a diagnosis of Alzheimer disease.",
+    "A 60-year-old with new-onset behavior change and executive dysfunction where frontotemporal dementia versus early-onset Alzheimer disease is considered; CSF Aβ42/t-tau testing is ordered to help differentiate underlying pathology before recommending therapy or research enrollment.",
+    "A patient with mild cognitive impairment (G31.84) being evaluated for clinical trial eligibility requires biomarker confirmation of amyloid pathology; CSF Aβ42 (with t-tau) by ECLIA is performed to meet inclusion criteria."
+  ],
+  "related_diagnoses": [
+    "G30.9 - Alzheimer's disease, unspecified",
+    "G30.0 - Alzheimer's disease with early onset",
+    "G31.84 - Mild cognitive impairment, so stated",
+    "F02.80 - Dementia in other diseases classified elsewhere without behavioral disturbance",
+    "R41.3 - Other amnesia and cognitive disturbances (e.g., unspecified cognitive symptoms when used as supporting clinical reason)"
+  ],
+  "billing_considerations": "0459U is a laboratory-specific analyte code and is billed as a standalone clinical laboratory service. Verify payer policy: many commercial and Medicare contractors consider CSF AD biomarker testing investigational or establish specific medical necessity criteria (e.g., documented cognitive testing, neurologist evaluation, and prior imaging). Common denial reasons include lack of documented medical necessity, absence of supporting cognitive testing or specialist evaluation, billing duplicate/similar analyte tests for the same encounter (e.g., other CSF Aβ assays or amyloid tests), and failure to send to a CLIA-certified laboratory. If the specimen is referred to an outside reference laboratory, use modifier 90 (reference laboratory) per payer rules; some payers require prior authorization or restrict coverage to certain providers or clinical settings.",
+  "documentation_requirements": "Medical record must document clinical indication for testing (history of cognitive symptoms, duration, and differential diagnosis), results of cognitive screening or neuropsychological testing (MoCA, MMSE, or equivalent), relevant neurologic exam findings, prior imaging results (MRI/CT/PET) if performed, and the ordering provider's rationale for CSF biomarker testing. Documentation of lumbar puncture details (date/time, performer, collection site, CSF tube labeling, specimen volume, handling and transport conditions) and the laboratory assay report (method = ECLIA, analyte numeric values and reference ranges) should be retained. For payer medical necessity review, include documentation that less invasive tests (e.g., routine labs, imaging) were considered or performed when applicable.",
+  "common_modifiers": [
+    "90 - Reference laboratory (use when the testing is performed by a separate outside reference laboratory per payer rules).",
+    "91 - Repeat clinical diagnostic laboratory test (use when a repeat measurement is performed on the same day to confirm results; support with documentation).",
+    "59 - Distinct procedural service (rare for lab tests; use only if billing indicates a distinct service and payer allows; usually not appropriate for routine lab analytes)."
+  ],
+  "frequency_limitations": "Coverage and frequency are payer-specific. Many payers do not have an established periodicity and may cover one baseline CSF biomarker panel per diagnostic episode; repeat testing is generally considered only with documented change in clinical status or for monitoring in research/therapy contexts and requires justification. Prior authorization is commonly required and Medicare contractors may limit coverage to cases meeting strict medical necessity criteria or consider testing investigational — check local coverage determinations (LCDs) and commercial policies before billing.",
+  "typical_settings": [
+    "Hospital outpatient laboratory / hospital outpatient clinic",
+    "Independent reference laboratory (sample sent from clinic or hospital)",
+    "Neurology or memory disorder clinics (specimen collected onsite and sent out)",
+    "Academic medical centers and specialty centers conducting diagnostics or clinical trials"
+  ]
+}

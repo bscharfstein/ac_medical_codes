@@ -1,0 +1,38 @@
+{
+  "code": "32701",
+  "short_description": "Thorax stereo rad targetw/tx",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "This code label (32701: \"Thorax stereo rad targetw/tx\") appears to represent stereotactic radiotherapy directed to a thoracic target with treatment delivery. It reads like an internal/organization-specific or payor-specific code for stereotactic body radiotherapy (SBRT) or stereotactic radiosurgery (SRS) to a lesion in the thorax rather than a standard CPT numeric description from the AMA CPT code set.",
+  "clinical_context": "Stereotactic radiotherapy to the thorax is used to deliver high-dose, highly conformal radiation to a well-defined intrathoracic target (primary lung tumor, pulmonary metastasis, or select mediastinal/pleural lesions) while minimizing dose to surrounding normal tissues. This service is performed when patients have small, discrete tumors or oligometastatic disease not amenable to surgery or when a noninvasive definitive/local control approach is preferred; it requires precise immobilization, image guidance, and a documented physics treatment plan.",
+  "common_use_cases": [
+    "Primary early-stage non-small cell lung cancer (inoperable or patient declines surgery) treated with SBRT",
+    "Solitary or oligometastatic pulmonary metastasis treated with stereotactic radiotherapy for local control",
+    "Re-irradiation of a discrete thoracic lesion with stereotactic technique when prior conventional radiation was previously delivered and careful dose constraints are required",
+    "Stereotactic treatment of a solitary chest wall or paraspinal thoracic lesion where high precision is required"
+  ],
+  "example_scenarios": [
+    "A 72-year-old with a 2.5 cm peripheral stage I NSCLC and poor pulmonary reserve undergoes CT simulation and a 3-fraction SBRT course to the thoracic lesion; the radiation oncology department documents immobilization, GTV/CTV/PTV, dose/fractionation and daily image guidance.",
+    "A 58-year-old with a solitary 1.8 cm pulmonary metastasis from colorectal cancer undergoes stereotactic body radiation therapy (5 fractions) with physics chart check, cone-beam CT for daily localization, and physician daily treatment notes supporting each fraction."
+  ],
+  "related_diagnoses": [
+    "C34.x — Malignant neoplasm of bronchus and lung (e.g., C34.11, C34.12, C34.9)",
+    "C78.01 / C78.02 — Secondary malignant neoplasm of right/left lung (pulmonary metastasis)",
+    "Z85.118 — Personal history of malignant neoplasm of bronchus and lung (when documenting surveillance or recurrent disease evaluation)",
+    "D49.1 — Neoplasm of uncertain behavior of respiratory and intrathoracic organs (when applicable)"
+  ],
+  "billing_considerations": "Because 32701 as presented is not a standard AMA CPT descriptor, verify whether this is a local/internal billing code (hospital charge code) or a payer-specific code. Map local codes to the correct national CPT/HCPCS codes for billing: stereotactic treatment delivery, treatment planning, simulation, physics/review, and image guidance are typically billed as separate CPT/HCPCS items per payer rules. Common pitfalls include: billing treatment delivery without separate, supported planning/simulation charges; failing to count fractions correctly; missing image-guidance (IGRT) or physics QA documentation; and double-billing technical and professional components when payer expects global billing. Many payers require prior authorization for SBRT and have specific allowed diagnosis and fractionation rules—check payer policy. Medicare may have distinct requirements and may deny if documentation does not support medical necessity or if services are bundled per National Correct Coding Initiative edits.",
+  "documentation_requirements": "Medical record must include: (1) indication with relevant staging or prior treatment history and rationale for SBRT, (2) signed treatment consent and a radiation oncology consultation, (3) CT simulation and immobilization records, (4) clearly delineated target volumes and dose/fractionation (GTV/CTV/PTV), (5) detailed treatment plan and physics chart check/QC, (6) daily image guidance records and on-treatment visit notes (physician daily/weekly documentation depending on fractionation), (7) verification of delivered fractions (treatment delivery logs), and (8) correspondence of billed line items to the documentation (e.g., simulation CPT, planning CPT, delivery CPT, IGRT CPT).",
+  "common_modifiers": [
+    "26 — Professional component (use if billing physician interpretation/management separate from facility technical component)",
+    "TC — Technical component (use if billing facility technical portion separate from physician services)",
+    "59 or XS (or appropriate PTP modifier per payer) — Distinct procedural service when a separate, unrelated procedure or treatment course is provided on the same day (use carefully and only when documentation supports separate services)",
+    "76 / 77 — Repeat procedure by same/another provider when a fraction or procedure is repeated and payer rules permit",
+    "GA / GY / GZ — Medicare-specific modifiers for waived services, statutorily non-covered (GY), or expected denial (GZ) when applicable (use per Medicare/contract rules)"
+  ],
+  "frequency_limitations": "No universal numeric frequency limit applies to a code labeled like this; instead, payers usually authorize a defined course (common SBRT hypofractionation courses are 1–5 fractions or up to 8–10 fractions depending on protocol). Prior authorization is frequently required for SBRT; Medicare/local contractors and commercial payers may limit re-treatment intervals and require documentation of medical necessity for repeat courses. Denials commonly occur for inadequate documentation of target localization, lack of prior authorization, or if payer policy restricts SBRT for particular diagnoses or tumor sizes/locations.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology centers / cancer centers",
+    "Academic medical centers with stereotactic capability"
+  ]
+}

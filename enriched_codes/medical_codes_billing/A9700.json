@@ -1,0 +1,45 @@
+{
+  "code": "A9700",
+  "short_description": "Echocardiography contrast",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9700 is an HCPCS Level II supply code that reports echocardiography (ultrasound) contrast agent on a per-milliliter basis. It is used to bill for the injectable microbubble contrast material administered intravenously to enhance ultrasound visualization of cardiac structures (for example, endocardial border delineation and left ventricular cavity opacification).",
+  "clinical_context": "Ultrasound contrast agents are used when standard transthoracic or stress echocardiography provides suboptimal images, to improve assessment of left ventricular function, detect intracardiac thrombus, identify perfusion defects during stress testing, and sometimes to detect right-to-left shunts. Contrast improves diagnostic accuracy and can change immediate clinical management (e.g., need for further imaging, anticoagulation, or intervention).",
+  "common_use_cases": [
+    "Poor acoustic window on transthoracic echocardiogram (obesity, lung disease, chest wall deformity) where endocardial border definition is inadequate",
+    "Assessment of left ventricular ejection fraction and regional wall motion during resting or stress echo when standard images are non-diagnostic",
+    "Evaluation for suspected left ventricular thrombus after myocardial infarction or in dilated cardiomyopathy",
+    "Contrast-enhanced stress echocardiography to improve detection of inducible ischemia when baseline image quality is suboptimal",
+    "Evaluation for intracardiac shunt (agitated saline contrast or specialized microbubble techniques)"
+  ],
+  "example_scenarios": [
+    "An obese 68-year-old male with acute dyspnea undergoes a transthoracic echo; initial images are nondiagnostic for LV function so 2 mL of microbubble contrast (A9700 billed per mL) is administered to opacify the left ventricle and permit accurate EF measurement.",
+    "A 55-year-old female post-STEMI has a bedside echo to assess for left ventricular thrombus; baseline imaging is inconclusive and intravenous echocardiographic contrast is given to delineate a suspected apical thrombus.",
+    "A 72-year-old male undergoing stress echocardiography for chest pain has poor endocardial visualization at rest and with stress; contrast is administered to improve detection of inducible wall motion abnormalities."
+  ],
+  "related_diagnoses": [
+    "I50.9 - Heart failure, unspecified",
+    "I21.9 - Acute myocardial infarction, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina",
+    "R07.9 - Chest pain, unspecified",
+    "R06.02 - Shortness of breath"
+  ],
+  "billing_considerations": "A9700 is reported per milliliter and units billed must reflect the actual volume administered (or discarded if reporting JW). Payers vary on whether contrast is separately payable or considered inclusive to the echocardiogram; many Medicare contractors and commercial payers will pay separately when medical necessity is documented. Common denials occur for lack of documentation of non-diagnostic baseline images, failure to document volume administered, billing units that do not match the medication administration record, or when the payer’s local coverage determination excludes separate payment. Ensure you bill the contrast HCPCS (A9700) in addition to the appropriate echocardiography CPT code when permitted and follow payer-specific bundling rules and claim submission instructions.",
+  "documentation_requirements": "Medical record must document the clinical indication for contrast, reason baseline (non-contrast) images were inadequate (or specific indication such as suspected thrombus), informed consent (if required locally), name/manufacturer and lot number of the contrast agent, exact volume administered (in mL) and units billed, time of administration, patient response/adverse events, and the imaging findings pre- and post-contrast (or a statement that contrast improved diagnostic quality). For discarded portions of single-dose vials, documentation must support the amount administered and amount discarded if reporting JW.",
+  "common_modifiers": [
+    {
+      "modifier": "JW",
+      "when_to_use": "Used to report the discarded amount of a single-dose vial when a portion is not administered; document administered and discarded amounts. Applicable to HCPCS drug/biologic units billed per mL when payer permits JW reporting."
+    },
+    {
+      "modifier": "None (typically)",
+      "when_to_use": "Contrast HCPCS is usually billed without professional/technical modifiers; professional (26) and technical (TC) modifiers apply to echo CPTs, not typically to the A9700 supply code."
+    }
+  ],
+  "frequency_limitations": "There is no universal Medicare frequency limit for A9700; coverage is determined by medical necessity for each echo exam. Many payers expect contrast only when standard imaging is inadequate or when a specific clinical indication exists. Local Coverage Determinations (LCDs) or payer policies may require prior authorization or limit repeat administration within a set period unless new clinical justification is provided.",
+  "typical_settings": [
+    "Hospital outpatient radiology or cardiology echo laboratory",
+    "Physician office-based cardiology or echo clinic",
+    "Inpatient hospital wards/ICU when bedside echo is required",
+    "Cardiac catheterization or procedural areas when intra-procedural echo is used"
+  ]
+}

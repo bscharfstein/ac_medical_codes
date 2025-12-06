@@ -1,0 +1,38 @@
+{
+  "code": "77331",
+  "short_description": "Special radiation dosimetry",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77331 (Special radiation dosimetry) describes non-routine medical physics dosimetry services that require specialized measurement, calibration, and calculation to determine the radiation dose delivered to a target and to critical structures. This code is used when complexity of the procedure or atypical delivery geometry (for example, total body irradiation, total skin electron therapy, intraoperative or complex brachytherapy set-ups) necessitates physics measurements and custom calculations beyond routine treatment planning and QA.",
+  "clinical_context": "Special radiation dosimetry is performed to ensure accurate dose delivery and patient safety for radiation treatments with nonstandard geometries, unconventional beam arrangements, or unique patient setups that routine planning algorithms or standard QA processes do not cover. It is used for complex therapeutic situations (e.g., total skin electron therapy, intraoperative radiation, interstitial/high‑dose‑rate brachytherapy, TBI) where precise dosimetric measurements and calibrations directly affect treatment decisions and critical-organ dose limits.",
+  "common_use_cases": [
+    "High‑dose‑rate (HDR) or interstitial brachytherapy with irregular source geometry where in‑phantom measurements or custom calculation are required",
+    "Total skin electron therapy (TSET) for cutaneous lymphoma requiring multiple field measurements and bolus/angle adjustments",
+    "Total body irradiation (TBI) before hematopoietic stem cell transplant requiring nonstandard patient positioning and compensator design with dose verification",
+    "Intraoperative radiation therapy (IORT) or complex electron beam treatments requiring bespoke dosimetric assessment"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old woman with recurrent vaginal cuff carcinoma undergoes interstitial HDR brachytherapy with an irregular implant geometry; the medical physicist performs specialized dosimetry measurements and calculations to verify dwell times and dose to bladder/rectum prior to treatment (77331).",
+    "A 45‑year‑old patient with mycosis fungoides is planned for total skin electron therapy; the physics team performs field mapping, in‑phantom measurements and patient surface dose measurements to customize beam angles and bolus thickness (77331).",
+    "A pediatric patient scheduled for preparative total body irradiation before bone marrow transplant requires customized compensators and in‑vivo verification of dose homogeneity; special dosimetry measurements and calculations are performed and documented (77331)."
+  ],
+  "related_diagnoses": [
+    "Cutaneous T‑cell lymphoma / mycosis fungoides (condition often treated with TSET)",
+    "Gynecologic malignancies requiring interstitial brachytherapy (e.g., recurrent vaginal or cervical cancer)",
+    "Malignancies treated with stereotactic or complex brachytherapy procedures",
+    "Preparative regimens for hematopoietic stem cell transplant requiring total body irradiation (TBI)"
+  ],
+  "billing_considerations": "77331 represents specialized dosimetry and should NOT be reported for routine machine QA, routine treatment planning, or standard fractionated treatment that is covered by planning/treatment codes. Payers frequently scrutinize this code — common denials cite lack of medical necessity or insufficient documentation that the dosimetry was ‘‘special’’ and not routine. Check local payer policies for bundling: many payers consider some dosimetry activities bundled into facility technical fees or into other physics/planning services; others allow separate billing when clearly distinct services were performed. If both professional and technical components are billed separately by different entities, apply the appropriate -26 (professional) or -TC (technical) modifier. Avoid duplicate billing with other physics codes (e.g., 77336, 77370) by documenting the distinct nature of the service.",
+  "documentation_requirements": "The medical record must document justification for special dosimetry (why routine methods were inadequate), patient identifiers, date of service, detailed description of measurements and calculations performed, dosimetry equipment used and calibration status, raw measurement data and summarized results, statements of how results affected the treatment plan (e.g., adjustments to dwell time, beam modifiers, compensators), the name and credential of the physicist performing the work, and signature/date. Include any in‑vivo measurement reports, treatment setup photographs or diagrams if relevant, and copies of calibration certificates when applicable.",
+  "common_modifiers": [
+    "26 — Professional component (apply when a physician/physicist bills only the professional component and the facility bills the technical component)",
+    "TC — Technical component (apply when the facility or department bills only the technical component)",
+    "59 or XU — Distinct procedural service (use when the special dosimetry is separate and distinct from other billed services on the same date; follow payer guidance and use of newer X‑modifiers when required)"
+  ],
+  "frequency_limitations": "There is no universal CMS national frequency limit specifically codified for 77331; however, many payers will only allow billing when clinically necessary and may limit frequency to once per treatment course unless new clinical circumstances or significant changes in setup/geometry justify repeat special dosimetry. Re‑billing for each fraction is generally inappropriate unless documented changes necessitate repeat dosimetric verification. Always verify commercial and Medicare Administrative Contractor (MAC) policies for payer‑specific frequency/medical necessity rules.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology centers/clinics",
+    "Academic medical centers and tertiary care hospitals (complex/brachytherapy/IORT cases)",
+    "Pediatric hospitals or transplant centers (when TBI is performed)"
+  ]
+}

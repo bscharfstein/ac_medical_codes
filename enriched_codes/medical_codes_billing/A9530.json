@@ -1,0 +1,39 @@
+{
+  "code": "A9530",
+  "short_description": "\"I131 iodide sol, rx\"",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "HCPCS code A9530 represents the radiopharmaceutical Iodine-131 (I-131) iodide therapeutic preparation supplied as a prescription oral solution for radioactive thyroid therapy. The code is used to bill the drug component (the radiopharmaceutical) itself when I-131 iodide is dispensed for therapeutic use (for example, thyroid ablation or treatment of metastatic thyroid carcinoma).",
+  "clinical_context": "I-131 therapy is used to ablate thyroid tissue, treat hyperthyroidism (e.g., Graves' disease, toxic nodular goiter) and to treat or palliate differentiated thyroid carcinoma that takes up iodine. It is part of definitive therapy for certain thyroid conditions and often follows surgery (thyroidectomy) for remnant ablation, or is used when antithyroid medications fail or are contraindicated. The radiopharmaceutical dose and need for isolation/radiation safety precautions are integral to patient management.",
+  "common_use_cases": [
+    "Radioiodine ablation of residual thyroid tissue following thyroidectomy for differentiated thyroid cancer",
+    "Definitive radioactive iodine therapy for hyperthyroidism (e.g., Graves' disease) when antithyroid drugs are inadequate or not tolerated",
+    "Palliative I-131 therapy for iodine-avid metastatic differentiated thyroid carcinoma",
+    "Diagnostic/preparatory therapeutic dose administered in conjunction with pre- and post-therapy nuclear imaging to document uptake"
+  ],
+  "example_scenarios": [
+    "A 52-year-old woman status post total thyroidectomy for papillary thyroid carcinoma is scheduled for I-131 remnant ablation; the nuclear medicine department dispenses the prescribed oral I-131 solution and bills the radiopharmaceutical under A9530.",
+    "A 38-year-old man with refractory Graves' disease who failed methimazole undergoes definitive radioiodine therapy; the clinic dispenses a therapeutic oral solution of I-131 and the drug is billed using A9530.",
+    "A 65-year-old patient with metastatic, iodine-avid follicular thyroid carcinoma receives a high-dose oral I-131 solution for palliative cytoreduction; the administered radiopharmaceutical product is reported with A9530."
+  ],
+  "related_diagnoses": [
+    "C73 — Malignant neoplasm of thyroid gland",
+    "E05.00 / E05.9 — Thyrotoxicosis/Hyperthyroidism (e.g., Graves' disease)",
+    "E05.20 — Toxic uninodular goiter / E05.21 — Toxic multinodular goiter",
+    "Z90.1 — Acquired absence of thyroid gland (when documenting prior thyroidectomy status relevant to ablation)"
+  ],
+  "billing_considerations": "A9530 represents the radiopharmaceutical product and does not include administration, facility, or professional services, which must be billed separately. Payers may require reporting of units consistent with how they define the HCPCS unit (confirm whether billing per dose or per mCi is required by the payer). Common pitfalls include: missing or incorrect unit reporting, failure to include NDC/lot number when required, omission of physician order or indication, and billing the drug when payer policy considers it bundled into a procedure or inpatient stay. Many commercial and governmental payers require prior authorization or specific documentation of medical necessity for therapeutic I-131; Medicare contractors and some commercial carriers have specific local coverage policies. Denials commonly occur for lack of documentation of prior treatments, missing dose details, or for services deemed not medically necessary.",
+  "documentation_requirements": "The medical record should include: a written physician order specifying indication and prescribed I-131 dose (including units — e.g., millicurie if required by payer), consent for radioactive therapy, pre-therapy evaluation (labs, pregnancy test if applicable), documentation of prior therapies (e.g., antithyroid drugs, surgery), nuclear medicine uptake/imaging reports if used for planning, date/time of dispensing and administration, lot number and NDC of the radiopharmaceutical (if payer requires), radiation safety instructions given to patient, and post-therapy follow-up plans. If a portion of dose is discarded, documentation of amount discarded and reason should be present for JW/JZ modifier use.",
+  "common_modifiers": [
+    "JW — Drug amount discarded/not administered (use when a portion of the radiopharmaceutical dose is discarded and payer accepts JW)",
+    "JZ — No drug amount discarded (use to indicate no portion discarded when payer requires differentiation)",
+    "GA — Used when an ABN-like waiver is on file for Medicare (physician signed waiver for noncovered service), where applicable",
+    "GZ or GX — Where payer-specific advance notice/authorization or attestation is required (use per payer guidelines)"
+  ],
+  "frequency_limitations": "Frequency and coverage vary by payer and indication. Medicare and many commercial carriers require medical necessity documentation and may restrict repeat high-dose I-131 courses (e.g., justification for additional ablation or metastatic treatments). Some payers require failure/intolerance of antithyroid drugs before approving therapy for hyperthyroidism. Prior authorization is commonly required for high-dose or repeat treatments and for metastatic disease therapy; check payer-specific policies and local coverage determinations.",
+  "typical_settings": [
+    "Hospital-based nuclear medicine department (outpatient or inpatient)",
+    "Academic medical centers and specialty endocrine / nuclear medicine clinics",
+    "Outpatient ambulatory care facilities with appropriate radiation safety accreditation",
+    "Inpatient settings when isolation or higher-dose therapy requires hospital admission"
+  ]
+}

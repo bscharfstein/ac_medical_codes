@@ -1,0 +1,39 @@
+{
+  "code": "0807T",
+  "short_description": "Pulm tiss vntj alys prev ct",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "0807T is a Category III CPT code for quantitative pulmonary tissue ventilation analysis performed using CT-based imaging and post-processing techniques. The service provides a three-dimensional, regional assessment of lung ventilation (functional mapping) derived from CT data (for example dual-energy CT or xenon-enhanced CT) to support preprocedural planning and functional evaluation of lung parenchyma.",
+  "clinical_context": "This test is used to evaluate regional lung ventilation and identify well-ventilated versus poorly ventilated lung regions to guide clinical decisions such as patient selection and target localization for lung volume reduction procedures (endobronchial valves, coils), surgical lung volume reduction, radiation therapy planning to spare functional lung, or assessment prior to lung transplantation. It complements anatomic CT and pulmonary function testing by providing spatially-resolved functional information that can change procedural planning and risk–benefit assessment.",
+  "common_use_cases": [
+    "Preprocedural mapping to select target lobes for bronchoscopic lung volume reduction (endobronchial valves or coils) in severe emphysema/COPD patients.",
+    "Surgical planning for lung volume reduction surgery (LVRS) to locate nonfunctional hyperinflated regions.",
+    "Radiation therapy planning to identify and spare well-ventilated lung tissue when creating treatment fields for thoracic malignancies.",
+    "Assessment of regional ventilation as part of lung transplant evaluation or to quantify disease heterogeneity in advanced COPD/emphysema."
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient with severe heterogeneous emphysema and persistent dyspnea despite optimal medical therapy is referred for evaluation for endobronchial valve placement; 0807T is performed to identify poorly ventilated target lobes and quantify the expected gain in ventilation of adjacent lobes.",
+    "A 72-year-old patient with stage I non-small cell lung cancer scheduled for stereotactic body radiotherapy (SBRT); CT-based pulmonary ventilation analysis is used to map functional lung to minimize dose to high-function regions.",
+    "A 55-year-old with advanced COPD being evaluated for lung transplantation undergoes CT ventilation mapping to document regional lung function and guide listing and perioperative planning."
+  ],
+  "related_diagnoses": [
+    "J43.9 — Emphysema, unspecified",
+    "J44.9 — Chronic obstructive pulmonary disease, unspecified",
+    "R06.02 — Shortness of breath (dyspnea)",
+    "Z87.01 — Personal history of nicotine dependence (smoking history relevant to evaluation)"
+  ],
+  "billing_considerations": "0807T is a Category III/temporary code; payer coverage is variable and many payers (including Medicare local contractors) may consider it investigational or deny without prior authorization. Typical billing scenarios: the CT acquisition (chest CT CPT code such as 71260/71270 or appropriate DECT codes) is billed separately (technical and professional components as appropriate), and 0807T is billed for the specialized post-processing/analysis — check payer rules for whether the analysis is bundled into the CT. Advanced post-processing CPT codes (e.g., 76376/76377) may overlap or be considered inclusive; some payers will not allow separate payment for 76376/76377 with 0807T. Common denials occur for lack of documented medical necessity, missing supporting CT images/technique, billing the analysis without the companion CT, or payer policy deeming the service experimental.",
+  "documentation_requirements": "Medical record must include: clinical indication and justification for the study (e.g., evaluation for lung volume reduction), prior studies and PFTs if relevant, documentation of the CT acquisition protocol (type of CT — DECT or xenon, contrast use if any), description of post-processing technique, quantitative results and maps with interpretation, how the results impact patient management (e.g., target lobe selection or radiation planning), and a signed radiology report. If billing professional and technical components separately, documentation must show which provider/facility provided each component.",
+  "common_modifiers": [
+    "26 — Professional component (use when reporting only the interpreting physician service)",
+    "TC — Technical component (use when reporting only the facility or imaging equipment component)",
+    "59 — Distinct procedural service (rare; use only if payer requires to indicate distinct separate service)",
+    "RT / LT — Right or left (use only if payer requires laterality reporting for specific claims; not usually applicable for whole-lung analyses)"
+  ],
+  "frequency_limitations": "No universal Medicare national frequency limit exists; coverage and allowed frequency are payer-specific. Many payers require strong clinical justification for repeat studies (repeat CT ventilation analysis is typically only medically necessary if clinical status or procedural plan changes). Prior authorization is recommended because many carriers consider the procedure experimental or require documented criteria (e.g., failed medical therapy, specific PFT thresholds) before approval.",
+  "typical_settings": [
+    "Hospital outpatient radiology or imaging center (advanced tertiary centers)",
+    "Academic medical centers with thoracic surgery and interventional pulmonology programs",
+    "Stand-alone advanced CT imaging centers or multi‑slice DECT-capable facilities",
+    "Comprehensive cancer centers (when used for radiation therapy planning)"
+  ]
+}

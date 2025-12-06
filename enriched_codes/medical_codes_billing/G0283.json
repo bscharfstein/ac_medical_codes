@@ -1,0 +1,40 @@
+{
+  "code": "G0283",
+  "short_description": "Elec stim other than wound",
+  "category": "Physical/Occupational Therapy & Speech-Language Pathology",
+  "detailed_description": "G0283 is an HCPCS G‑code used to report unattended electrical stimulation (e.g., TENS/NMES applied without continuous one‑on‑one therapist contact) provided for indications other than wound care as part of a therapy plan of care. It represents the modality/equipment application per session and is intended to document the use of an electrotherapy modality when billed to payers that require the G‑code instead of the CPT unattended e‑stim code.",
+  "clinical_context": "Unattended electrical stimulation is used in physical and occupational therapy to reduce pain, modulate neuromuscular activity, and promote muscle re‑education/strengthening when direct continuous therapist time is not required. It is applied as one modality within a broader skilled therapy plan of care for conditions such as musculoskeletal pain, neurologic weakness or spasticity, and post‑operative rehabilitation. The service should be part of a skilled, documented plan with measurable functional goals.",
+  "common_use_cases": [
+    "Clinic provides an unattended NMES unit to stimulate a weak quadriceps muscle during a supervised therapy session to augment muscle activation for gait training.",
+    "TENS unit applied for chronic low back pain relief as part of a physical therapy treatment session where the therapist sets parameters and checks intermittently (unattended during stimulation periods).",
+    "Use of unattended e‑stim modality to decrease shoulder pain/spasm after rotator cuff repair as one component of an active therapy plan."
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old with chronic low back pain receives PT twice weekly. The therapist applies a TENS unit with set parameters and electrodes placed over the lumbar region; the device runs while the therapist supervises but is not continuously at bedside. G0283 is billed for the unattended e‑stim modality session.",
+    "A 55‑year‑old stroke survivor presents with left quadriceps weakness. During a rehab visit the therapist places NMES electrodes to the left anterior thigh and programs the device to deliver repeated contractions while the patient practices sit‑to‑stand. Because the stimulation runs without continuous hands‑on contact, G0283 is reported as part of the therapy visit.",
+    "A patient after shoulder surgery receives an unattended e‑stim application (TENS) focused on pain control so they can participate in a supervised range‑of‑motion exercise program during the same visit. G0283 is used for the e‑stim portion, with documentation linking it to the overall plan of care."
+  ],
+  "related_diagnoses": [
+    "M54.5 - Low back pain",
+    "M54.2 - Cervicalgia",
+    "G81.90 - Hemiplegia, unspecified (post‑stroke weakness/rehab)",
+    "M62.81 - Muscle weakness (generalized or localized)",
+    "M75.1 - Rotator cuff tear / shoulder pain (post‑operative or chronic)"
+  ],
+  "billing_considerations": "Verify payer policy: some payers (notably Medicare Part B) require G0283 instead of CPT 97014; others accept CPT 97014. Distinguish unattended (G0283/97014) from attended/manual e‑stim (CPT 97032) — do not bill both for the same time period on the same body area. G0281 is the separate G‑code for e‑stim specifically for wound healing — do not interchange. Common denials arise from lack of medical necessity, missing signed plan of care/physician order, inadequate documentation of skilled need, or billing unattended when therapist provided continuous skilled hands‑on treatment. Use of modifiers may be required to indicate therapy discipline (GP/GO) or ABN status (GA/GZ) for Medicare. Confirm local coverage determinations (LCDs) for frequency/coverage limits.",
+  "documentation_requirements": "Record must include a current, physician‑signed plan of care with diagnosis, objective measurable goals, frequency and duration; therapist evaluation and progress notes describing rationale/skilled need for e‑stim, device settings (mode, intensity, frequency, pulse width), electrode placement, treatment start/stop times or duration, patient response/tolerance, and supervision level (document that stimulation was unattended vs attended). If Medicare, include documentation of functional progress and medical necessity consistent with applicable LCDs.",
+  "common_modifiers": [
+    "GP - Services provided under a physical therapy plan of care (use per payer guidance)",
+    "GO - Services provided under an occupational therapy plan of care (use per payer guidance)",
+    "RT / LT - Right or left laterality when applicable and allowed by payer",
+    "59 or XU - Distinct procedural service when e‑stim is separate and distinct from other services on same date (use with caution and payer guidance)",
+    "GA / GZ - Medicare ABN modifiers indicating whether Notice of Noncoverage was obtained (GA = ABN on file; GZ = no ABN and expected noncoverage)"
+  ],
+  "frequency_limitations": "Coverage and frequency vary by payer. Medicare and some MACs require documented medical necessity and functional improvement; many LCDs limit payment when e‑stim is primarily for comfort/pain without skilled therapy justification. There may be limits on number of e‑stim sessions per week/month or requirements that modalities be part of a comprehensive therapy plan. Always check the local payer LCD/NCD and commercial policy for specific numeric limits and prior‑authorization requirements.",
+  "typical_settings": [
+    "Outpatient physical therapy / occupational therapy clinics",
+    "Hospital outpatient departments (HOPD)",
+    "Skilled nursing facilities (SNF) as part of therapy services",
+    "Home health (when furnished under a skilled therapy plan of care, subject to payer rules)"
+  ]
+}

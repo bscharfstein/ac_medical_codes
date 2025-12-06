@@ -1,0 +1,41 @@
+{
+  "code": "0236U",
+  "short_description": "Smn1&smn2 full gene analysis",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0236U is a proprietary laboratory test code that describes full-gene analysis of the SMN1 and SMN2 genes. The service typically includes comprehensive evaluation such as sequencing for point variants and small indels plus copy-number analysis (deletion/duplication and gene copy number quantification) to detect pathogenic variants and SMN2 copy number relevant to spinal muscular atrophy (SMA).",
+  "clinical_context": "This test is performed to diagnose or confirm spinal muscular atrophy (SMA), to determine carrier status in families, and to guide prognosis and treatment decisions because SMN2 copy number influences disease severity and eligibility for gene-targeted therapies. It is used after an abnormal newborn screen, in infants/children with hypotonia or motor delay, and for preconception/prenatal risk assessment when there is a family history of SMA.",
+  "common_use_cases": [
+    "Confirmatory testing after an abnormal newborn metabolic/genetic screen suggestive of SMA",
+    "Diagnostic workup of an infant or child with hypotonia, progressive weakness, or delayed motor milestones",
+    "Carrier screening in prospective parents when one or both partners have family history of SMA or are known carriers",
+    "Pre- or prenatal testing for families with a known pathogenic SMN1 variant",
+    "Triage/assessment to determine SMN2 copy number for prognosis and treatment planning in a newly diagnosed SMA patient"
+  ],
+  "example_scenarios": [
+    "A 4-week-old infant presents with poor feeding, hypotonia and decreased spontaneous movements. The newborn screen flagged possible SMA; the clinician orders full SMN1/SMN2 gene analysis to confirm homozygous SMN1 deletion and establish SMN2 copy number for prognosis.",
+    "A pregnant woman with a brother diagnosed with SMA requests carrier testing; the clinician orders comprehensive SMN1/SMN2 analysis to determine her carrier status and to quantify SMN2 if needed for family planning.",
+    "A 2-year-old with progressive muscle weakness and delayed motor milestones without prior genetic testing undergoes full SMN1/SMN2 analysis to diagnose SMA and to inform eligibility for disease-modifying therapies."
+  ],
+  "related_diagnoses": [
+    "G12.0 - Infantile spinal muscular atrophy, type I (Werdnig-Hoffmann)",
+    "G12.21 - Spinal muscular atrophy, type I",
+    "G12.22 - Spinal muscular atrophy, type II",
+    "Z13.79 - Encounter for screening for other genetic and congenital disorders (used for screening/confirmatory testing)",
+    "Z31.5 - Encounter for genetic counseling (when counseling is performed prior to/with testing)"
+  ],
+  "billing_considerations": "This is a proprietary/PLA-style genomic test code and payers may have specific coverage and prior authorization requirements. Medical necessity must be documented (e.g., abnormal newborn screen, clinical signs, family history) — routine population screening without indication may be denied. Common denials arise from lack of documentation of indication, missing prior auth, or billing when a less comprehensive test would be more appropriate (e.g., reflex single-deletion assay). Verify whether the lab reports sequencing and copy-number analysis in one service; do not bill separately for components already included. Some payers require use of modifier 90 (reference lab) or payer-specific modifiers or claims attachments; others do not recognize modifier 90 — check payer policy. If testing is performed by a reference lab, ensure the ordering/performing lab relationship is clear to avoid duplicate billing. For Medicare and some payers, a PLA/U-code may have limited or delayed fee schedule assignment; some payers map to unlisted molecular pathology codes if not covered.",
+  "documentation_requirements": "The medical record should include: a signed test order with the specific test name/description and indication; clinical documentation of signs/symptoms (e.g., hypotonia, developmental delay) or family history; newborn screen result if applicable; informed consent for genetic testing when required by state/ payer; pre- and/or post-test genetic counseling notes if applicable; the laboratory report containing methodology (sequencing + copy-number methods), result interpretation, and recommendations; and any prior genetic testing reports to justify testing scope.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (used when the test is performed by an independent/reference laboratory; payer acceptance varies)",
+    "91 - Repeat clinical diagnostic laboratory test (for repeat testing on same specimen or same day when clinically indicated)",
+    "59 - Distinct procedural service (rarely used; only when a distinct and separate service is performed the same day and documentation supports it)",
+    "KX - Requirement met (used with Medicare Advantage/other payers when prior authorization criteria are satisfied; use only per payer rules)"
+  ],
+  "frequency_limitations": "No universal Medicare frequency limit — payers commonly allow one comprehensive SMN1/SMN2 analysis per diagnostic episode or per lifetime for carrier status; repeat testing is generally unnecessary unless results are inconclusive or there is a new clinical indication. Many payers require prior authorization for molecular/genetic testing and will limit coverage to cases with documented medical necessity (abnormal newborn screen, clinical symptoms, or relevant family history). For prenatal or pregnancy-related testing, some payers restrict frequency to once per pregnancy or per partner depending on indications.",
+  "typical_settings": [
+    "Reference molecular/genetics laboratories (commercial or academic)",
+    "Hospital outpatient laboratory / molecular pathology lab",
+    "Specialty genetics clinics or tertiary care centers",
+    "Physician office or clinic when specimens are sent to a reference lab"
+  ]
+}

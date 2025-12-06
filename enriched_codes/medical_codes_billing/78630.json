@@ -1,0 +1,41 @@
+{
+  "code": "78630",
+  "short_description": "Cerebrospinal fluid scan",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78630 describes a nuclear medicine cerebrospinal fluid (CSF) scan (radionuclide cisternography) that evaluates CSF flow dynamics and/or detects and localizes CSF leaks by administering a radiopharmaceutical into the CSF (typically via lumbar puncture) and obtaining early and delayed imaging. The service includes radiotracer administration, serial imaging (planar and/or SPECT as indicated), and interpretation of the distribution of the radiopharmaceutical within the neuraxis and extracranial spaces.",
+  "clinical_context": "This study is performed when there is clinical suspicion of CSF leak (rhinorrhea/otorrhea), to evaluate shunt patency or dysfunction, or to assess CSF flow abnormalities such as normal pressure hydrocephalus (NPH) versus other causes of dementia/gait disturbance. It plays a role in guiding surgical repair of skull base defects, confirming suspected CSF fistulae, and helping neurosurgeons and neurologists decide on shunt revision or CSF diversion procedures.",
+  "common_use_cases": [
+    "Localization of suspected CSF rhinorrhea or otorrhea after head trauma or spontaneous leak to guide surgical repair",
+    "Evaluation of ventriculoperitoneal (VP) shunt patency or flow when shunt malfunction is suspected",
+    "Assessment of CSF flow dynamics in patients with suspected normal pressure hydrocephalus (NPH) to help differentiate from neurodegenerative causes",
+    "Investigation of persistent post-surgical or spontaneous CSF leak where β-2 transferrin testing is positive but imaging localization is needed"
+  ],
+  "example_scenarios": [
+    "A 45-year-old patient with intermittent clear unilateral nasal drainage after a motor vehicle collision. Beta-2 transferrin is positive; 78630 is ordered to localize the site of skull base CSF leak prior to endoscopic repair.",
+    "A 68-year-old patient with progressive gait difficulty and cognitive slowing. MRI is inconclusive. Radionuclide cisternography (78630) is performed to evaluate CSF flow consistent with normal pressure hydrocephalus to determine candidacy for ventricular shunting.",
+    "A 12-year-old patient with a history of VP shunt presents with headaches and increasing ventricle size on CT. A CSF flow study (78630) is requested to assess shunt patency and CSF transit before planning shunt revision."
+  ],
+  "related_diagnoses": [
+    "G96.0 - Cerebrospinal fluid leak",
+    "G91.2 - Normal pressure hydrocephalus",
+    "T85.01XA (or other T85.x) - Mechanical complication of ventricular shunt (shunt malfunction) [when applicable]",
+    "S02.2x (skull base fracture) or traumatic skull base defect (trauma-related skull base fracture) - when leak follows trauma",
+    "R26.9 - Gait abnormality (used when evaluating gait disturbance potentially due to NPH)"
+  ],
+  "billing_considerations": "78630 is a nuclear medicine procedure and may be reported with separate professional (26) and technical (TC) components depending on who provides and bills the interpretation versus the imaging equipment and radiopharmaceutical. Radiopharmaceuticals and supply costs are usually billed separately using the appropriate HCPCS codes; verify payer-specific HCPCS requirements. Common denials arise from lack of documented medical necessity (e.g., no supporting signs/symptoms or prior testing), failure to document tracer administration route (lumbar puncture), missing imaging time points or images, and incorrect bundling (some payers may bundle related nuclear medicine procedures). If a lumbar puncture is performed as a distinct service, check local payer rules—some payers may allow separate billing for the LP (CPT 62270/62272 or other applicable codes) while others consider it integral; document carefully. When combined with other imaging (CT/MRI) be aware of NCCI edits and payer-specific bundling rules.",
+  "documentation_requirements": "Medical record must include: clinical indication and prior tests supporting need for cisternography; informed consent for lumbar puncture and radiotracer administration; the specific radiopharmaceutical name, dose, lot number, and route/site of administration; procedural note for the lumbar puncture if performed (site, technique, fluoroscopic guidance if used, complications); exact imaging times (early and delayed images), modality used (planar, SPECT), comparison studies if available; detailed interpretation with localization of leak or description of CSF flow patterns and a signed report by the interpreting physician. If both technical and professional components are billed, documentation must demonstrate who provided each component.",
+  "common_modifiers": [
+    "26 - Professional component (use when billing only the interpretation/reading)",
+    "TC - Technical component (use when billing only equipment/tech/contrast/radiopharmaceutical costs and image acquisition)",
+    "59 - Distinct procedural service (use cautiously when another non-bundled, distinct procedure is performed same day; ensure documentation supports distinct service)",
+    "76/77 - Repeat procedure by same/another physician (when study is repeated on same day or different day as appropriate)",
+    "RT/LT - If laterality coding is required by payer for any associated procedures (not typically applicable to cisternography itself but may apply to concurrent services)"
+  ],
+  "frequency_limitations": "There is no national CPT-imposed frequency limitation for 78630, but Medicare and many commercial payers require medical necessity justification for repeats and may deny routine or surveillance scans without new symptoms or change in clinical status. Repeated studies should be documented with changed clinical indications (e.g., new leak suspected, post-repair persistent symptoms, new shunt dysfunction). Check payer policies for preauthorization requirements, especially for elective evaluations or repeat studies.",
+  "typical_settings": [
+    "Hospital outpatient radiology/nuclear medicine department",
+    "Dedicated outpatient nuclear medicine or imaging center",
+    "Inpatient hospital (for acute trauma or shunt evaluation)",
+    "Tertiary care centers with neurosurgery and ENT services where surgical planning is performed"
+  ]
+}

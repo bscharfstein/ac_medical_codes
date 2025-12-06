@@ -1,0 +1,38 @@
+{
+  "code": "75573",
+  "short_description": "Ct hrt w/3d image congen",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 75573 describes three-dimensional (3D) image post-processing for CT imaging of the heart performed to evaluate congenital heart disease. It is used to report advanced image reconstruction and rendering (e.g., 3D volume rendering, multiplanar reformatting, curved planar reformatting) that supplement the primary CT heart study and help clarify complex cardiac anatomy.",
+  "clinical_context": "This service is performed when standard axial CT datasets require additional 3D post-processing to define complex congenital cardiac anatomy, vascular relationships, or surgical planning details. It assists cardiologists and cardiothoracic surgeons in preoperative planning, assessment of postoperative anatomy, and evaluation of anomalous vessels or complex intracardiac connections that are not fully characterized by routine 2D images.",
+  "common_use_cases": [
+    "Preoperative planning for complex congenital heart defects (e.g., Tetralogy of Fallot, truncus arteriosus) to depict spatial relationships",
+    "Assessment of postoperative anatomy after congenital heart surgery or device placement to evaluate repair integrity and residual lesions",
+    "Evaluation of suspected anomalous coronary or pulmonary venous connections where 3D visualization clarifies vessel origin and course",
+    "Detailed mapping prior to catheter-based interventions (e.g., device closure of septal defects, stent placement)"
+  ],
+  "example_scenarios": [
+    "A 6-month-old infant with Tetralogy of Fallot scheduled for corrective surgery — the cardiothoracic team requests CT with 3D post-processing to visualize the pulmonary arteries, coronary artery course, and severity of RVOT obstruction for surgical planning.",
+    "A 25-year-old adult with repaired transposition of the great arteries now presenting with progressive symptoms — CT heart with 3D reconstructions is performed to assess conduit anatomy and stenosis prior to reintervention.",
+    "A newborn with oxygen saturation abnormalities and suspected total anomalous pulmonary venous return — CT with 3D rendering is used to delineate pulmonary venous drainage pathways for urgent operative planning."
+  ],
+  "related_diagnoses": [
+    "Congenital heart disease (e.g., atrial septal defect, ventricular septal defect, Tetralogy of Fallot, transposition of the great arteries, anomalous pulmonary venous return)",
+    "Anomalous coronary artery origin or course",
+    "Postoperative evaluation of congenital heart repairs",
+    "Complex intracardiac shunts or vascular rings"
+  ],
+  "billing_considerations": "75573 is a 3D post-processing code intended to be reported in addition to the appropriate primary CT heart code for congenital heart disease (it should not be billed alone). Some payers may consider 3D post-processing bundled into the primary CT or deny separate payment without clear documentation of medical necessity. Always append professional (26) or technical (TC) component modifiers as appropriate. Common denials arise when the add-on code is submitted without the principal CT code, when documentation lacks medical necessity, or when the post-processing is routine (not sufficiently complex) for separate reporting.",
+  "documentation_requirements": "The record should include: clinical indication and diagnostic question, order and date/time, description of the primary CT heart study performed, specifics of the 3D post-processing performed (technique and software, e.g., volume rendering, MPRs, curved reformats), findings from the 3D reconstructions, correlation with 2D images, name/credentials of the interpreting physician, and justification of why 3D post-processing was medically necessary for diagnosis or management. For pediatrics, document weight-based contrast dosing and sedation/anesthesia details if applicable.",
+  "common_modifiers": [
+    "26 — Professional component (when reporting the physician interpretation of the post-processing separately from the technical component)",
+    "TC — Technical component (when billing the facility/equipment/technologist portion separately)",
+    "59 or X{EPSU} — Distinct procedural service (rare; only when documentation supports a separate and distinct service and payer accepts modifier use)",
+    "52 — Reduced services (if only partial 3D post-processing performed)"
+  ],
+  "frequency_limitations": "There is no universal numeric frequency limit; medical necessity must be demonstrated for repeat studies. Some payers may limit repeat 3D post-processing or deny separate reimbursement if identical post-processing was recently performed without interval change in clinical status. Check individual payer policies for specific timeframes and precertification requirements, especially for pediatric and preoperative imaging.",
+  "typical_settings": [
+    "Hospital outpatient radiology / tertiary care children’s hospital imaging center",
+    "Independent or hospital-based outpatient imaging center (CT angiography suite)",
+    "Academic medical centers for preoperative planning and multidisciplinary congenital heart programs"
+  ]
+}

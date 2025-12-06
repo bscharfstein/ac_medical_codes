@@ -1,0 +1,40 @@
+{
+  "code": "77081",
+  "short_description": "Dxa bone density/peripheral",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 77081 describes dual-energy X-ray absorptiometry (DXA) bone density measurement performed at peripheral site(s) (for example radius/forearm, wrist, heel). It reports a peripheral bone mineral density study using DXA technology for one or multiple peripheral sites and may be reported with technical (TC) or professional (26) components as applicable.",
+  "clinical_context": "Peripheral DXA is used to assess bone mineral density (BMD) at non-central sites when central (hip/spine) scanning is unavailable, impractical, or when a peripheral screening test is preferred. It assists in fracture-risk screening, initial evaluation of suspected low bone mass or osteoporosis, and can be used in population screening or to prompt further central DXA testing; however, central DXA (CPT 77080) is generally preferred for definitive diagnosis and treatment monitoring.",
+  "common_use_cases": [
+    "Community or office-based osteoporosis screening events using peripheral sites (heel, forearm) when central DXA is not available",
+    "Patient unable to tolerate central DXA (cannot lie supine) or too large for central scanner, so peripheral site measured instead",
+    "Initial evaluation of postmenopausal woman or older man with clinical risk factors to identify patients who need central DXA or further assessment",
+    "Follow-up screening in remote/primary care settings where only peripheral DXA is available to monitor trends or determine need for referral"
+  ],
+  "example_scenarios": [
+    "A 68-year-old postmenopausal woman with no prior DXA and risk factors (low BMI, family history of hip fracture) attends a primary-care screening clinic that offers peripheral heel DXA to identify patients needing full central DXA.",
+    "A 75-year-old man with severe kyphosis cannot lie flat for a spine/hip DXA. A peripheral forearm DXA (77081) is performed to obtain an objective BMD assessment and guide further management.",
+    "A 55-year-old female long-term corticosteroid user is evaluated in a rural clinic; the clinic uses peripheral DXA to screen bone density and determine urgency of referral for central DXA and specialty care."
+  ],
+  "related_diagnoses": [
+    "M81.0 — Age-related osteoporosis without current pathological fracture",
+    "Z13.820 — Encounter for osteoporosis screening",
+    "M80.00 - Osteoporosis with current pathological fracture (use with appropriate site/sequencing and extensions)",
+    "M83.0 - Adult-onset osteomalacia (or metabolic bone disease codes where bone density testing may be indicated)"
+  ],
+  "billing_considerations": "77081 is specific to peripheral DXA and should not be used for central axial scans (use CPT 77080 for spine/hip). Report TC (technical component) or 26 (professional component) when applicable; some suppliers bill global. Many payers (including Medicare) have frequency and medical necessity rules — common denials occur when documentation lacks indication, when performed more frequently than allowed without justification, or when a payer prefers central DXA for diagnosis/monitoring. Do not bill both 77080 and 77081 for the same anatomic site on the same day without clear medical necessity. Verify payer-specific coverage policies for peripheral DXA (some payers limit use or require prior authorization).",
+  "documentation_requirements": "Medical record should include: clinical indication/medical necessity (screening, monitoring, symptoms, risk factors), relevant history (e.g., menopause, steroid use, prior fracture), the specific peripheral site(s) scanned, procedure date and report, measured BMD values with T-score and Z-score, comparison to prior studies if available, the name/signature of interpreting clinician, and notation of component billed (TC vs 26) if separated.",
+  "common_modifiers": [
+    "TC — Technical component when only equipment/technician services billed",
+    "26 — Professional component when only physician interpretation billed",
+    "RT / LT — Right / Left when payer requires laterality reporting for peripheral unilateral sites",
+    "25 — Significant, separately identifiable E/M service on same day when a physician documents and performs separate evaluation/management",
+    "59 — Distinct procedural service (use rarely and only when truly distinct; follow payer rules)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers commonly limit DXA screening to once every 24 months for routine screening, with exceptions allowed for medical necessity (e.g., recent fracture, initiation or significant change of osteoporosis therapy, long-term glucocorticoid use). Payers vary — document rationale if performed more frequently than standard intervals and check local policy for specific allowable intervals or conditions that permit earlier repeat testing.",
+  "typical_settings": [
+    "Hospital outpatient radiology/imaging departments",
+    "Freestanding diagnostic imaging centers",
+    "Physician office-based imaging (primary care, rheumatology, endocrinology, orthopedics)",
+    "Mobile screening units and community screening events"
+  ]
+}

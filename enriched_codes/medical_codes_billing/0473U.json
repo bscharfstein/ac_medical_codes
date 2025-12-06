@@ -1,0 +1,39 @@
+{
+  "code": "0473U",
+  "short_description": "Onc sld tum bld/slv 648 gene",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0473U is a Proprietary Laboratory Analytic (PLA) molecular oncology test code that represents a comprehensive next‑generation sequencing (NGS) assay performed on solid tumor tissue or liquid biopsy (blood or saliva) to detect genomic alterations across a 648‑gene panel. The service includes extraction of nucleic acid, sequencing, bioinformatic analysis and a clinical report summarizing clinically actionable somatic variants, copy number changes, fusions, and tumor mutation profile relevant to targeted therapy, resistance mechanisms, and clinical trial eligibility.",
+  "clinical_context": "This test is used in precision oncology to identify actionable somatic alterations that guide targeted therapy selection, predict resistance mechanisms, stratify prognosis, and determine eligibility for genomically‑matched clinical trials. It is typically ordered for patients with advanced, recurrent, or metastatic solid tumors, or when tissue is unavailable/uninformative and a blood or saliva liquid biopsy is desired. The assay complements histopathology and other molecular tests to inform treatment decisions and change management in oncology care.",
+  "common_use_cases": [
+    "Initial molecular profiling of a newly diagnosed metastatic solid tumor to identify targeted therapy options or clinical trial eligibility",
+    "Assessment of disease progression or acquired resistance to targeted therapy (e.g., testing for new resistance mutations)",
+    "When tumor tissue is insufficient or inaccessible and a blood or saliva (liquid biopsy) sample is used for somatic profiling",
+    "Comprehensive genomic profiling to support enrollment in genotype‑driven clinical trials or expanded access programs"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old patient with newly diagnosed metastatic non‑small cell lung cancer (NSCLC) where broad NGS of tumor or plasma is ordered to detect EGFR, ALK, ROS1, BRAF, MET and other actionable mutations for first‑line targeted therapy selection.",
+    "A 54‑year‑old patient with metastatic colorectal cancer progressing on anti‑EGFR therapy; liquid biopsy is ordered to detect emerging RAS mutations or other resistance mechanisms to guide next therapy.",
+    "A 47‑year‑old patient with metastatic cancer of unknown primary where a 648‑gene panel on tumor tissue is ordered to identify tumor‑specific alterations that could indicate tissue of origin or actionable targets for treatment."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified part of right/left bronchus or lung (use appropriate laterality code for NSCLC)",
+    "C50.912 — Malignant neoplasm of unspecified site of right female breast (breast cancer)",
+    "C18.9 — Malignant neoplasm of colon, unspecified (colorectal cancer)",
+    "C79.9 — Secondary malignant neoplasm of unspecified site (metastatic disease)",
+    "C80.1 — Malignant (primary) neoplasm, unspecified (when primary is unknown at time of testing)"
+  ],
+  "billing_considerations": "0473U is a PLA code and should be billed exactly as reported by the performing laboratory; many commercial payers and Medicare contractors treat comprehensive NGS panels differently than single‑gene tests and may require prior authorization and medical necessity documentation. Common denial reasons include lack of documentation of metastatic/advanced disease, use of an inappropriate diagnosis code, duplicate/overlapping genomic testing billed for the same clinical indication, or testing considered investigational by the payer. Do not split into technical/professional components (TC/26) unless payer guidance specifically permits it—most labs bill PLA codes as a single packaged service. Verify individual payer policies for coverage criteria, allowed frequency (often limited to once per diagnosis or at progression), and any required ICD‑10 justification.",
+  "documentation_requirements": "The medical record should include a written order specifying clinical indication and specimen type, pertinent history (diagnosis, stage, prior therapies and response), objective documentation of advanced/metastatic disease or rationale for testing, pathology report (if tissue used), informed consent when required, specimen collection details, and the laboratory report with interpretation and recommended clinical implications. Documentation must connect how the results could reasonably affect treatment selection or trial enrollment to support medical necessity.",
+  "common_modifiers": [
+    "90 — Reference (outside) lab; used when applicable to indicate testing performed by another laboratory (check payer rules)",
+    "91 — Repeat clinical diagnostic laboratory test; used if a repeat test is medically necessary within a short timeframe (document reason)",
+    "59 — Distinct procedural service; occasionally used when billing multiple different genomic tests on the same date to indicate distinct services (use cautiously and support with documentation)"
+  ],
+  "frequency_limitations": "Many payers limit broad NGS panels to once per course of disease or once per substantial change in management (for example, at initial metastatic diagnosis and/or on progression). Medicare Administrative Contractors and commercial payers have variable policies—some allow repeat testing only at progression or when new therapies/trials are being considered. Prior authorization and demonstration of medical necessity (e.g., metastatic disease, change in therapy intent) are commonly required.",
+  "typical_settings": [
+    "Reference/central commercial molecular diagnostic laboratory (testing performed in CLIA‑certified lab)",
+    "Hospital outpatient or academic medical center molecular pathology laboratory",
+    "Oncology clinic or physician office (blood or saliva specimen collection and shipment)",
+    "Infusion center or ambulatory care site (specimen collection for liquid biopsy prior to therapy)"
+  ]
+}

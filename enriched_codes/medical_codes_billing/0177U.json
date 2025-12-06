@@ -1,0 +1,39 @@
+{
+  "code": "0177U",
+  "short_description": "Onc brst ca dna pik3ca 11",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0177U is a CPT Category III (temporary) code describing a targeted molecular diagnostic assay that detects a panel of PIK3CA gene hotspot mutations (an 11-variant PIK3CA DNA assay) in breast cancer specimens (tumor tissue or circulating tumor DNA/plasma). The test reports presence/absence of actionable PIK3CA activating mutations used to guide targeted PI3K inhibitor therapy selection and clinical decision-making in patients with breast cancer.",
+  "clinical_context": "This assay is performed to identify PIK3CA activating mutations in patients with breast cancer—most commonly in hormone receptor–positive (HR+) / HER2-negative advanced or metastatic disease—to determine eligibility for PI3K inhibitors (for example, alpelisib) and to inform targeted therapy choices and prognosis. It may be ordered at the time of metastatic diagnosis, at progression on endocrine therapy, or when tumor tissue is unavailable and plasma-based genotyping is being used for treatment selection.",
+  "common_use_cases": [
+    "Testing metastatic HR+/HER2- breast cancer patients to determine eligibility for PI3K inhibitor therapy after progression on endocrine therapy.",
+    "Reflex or companion diagnostic testing on a biopsy of a metastatic lesion to identify actionable PIK3CA mutations to guide systemic therapy.",
+    "Plasma (cfDNA) testing when tissue biopsy is not feasible to detect PIK3CA mutations for therapy selection or rapid decision-making.",
+    "Confirmation of a PIK3CA mutation detected by another screening method (depending on payer/local lab protocols) when a definitive report is required for treatment authorization."
+  ],
+  "example_scenarios": [
+    "A 62-year-old woman with ER+/PR+/HER2- metastatic breast cancer progresses on fulvestrant; clinician orders the PIK3CA 11-variant assay (0177U) on a recent liver biopsy to determine eligibility for alpelisib plus endocrine therapy.",
+    "A 55-year-old woman with metastatic HR+/HER2- disease and inaccessible tumor for re-biopsy undergoes plasma cfDNA testing using the 11-variant PIK3CA assay; a PIK3CA H1047R mutation is identified and recorded to support starting targeted therapy.",
+    "A patient with recurrent breast cancer has suspect progression; the oncologist orders the targeted PIK3CA panel on archived tumor tissue to clarify mutation status before applying for payer pre-authorization for a PI3K inhibitor."
+  ],
+  "related_diagnoses": [
+    "C50.911 — Malignant neoplasm of unspecified site of right female breast",
+    "C50.912 — Malignant neoplasm of unspecified site of left female breast",
+    "Z85.3 — Personal history of malignant neoplasm of breast",
+    "C79.89 — Secondary malignant neoplasm of other specified sites (used when metastasis site is coded generically)"
+  ],
+  "billing_considerations": "0177U is a Category III (temporary) code and coverage/payment are payer-dependent; many commercial payers and Medicare contractors evaluate the test as molecular/companion diagnostic and may require prior authorization or consider it investigational. Ensure you do not inappropriately duplicate billing for the same molecular assay under multiple CPT codes; some payers may require the lab to bill as a single proprietary/Category III code rather than molecular pathology stacking codes. Common denial reasons include lack of documented medical necessity (no documentation of HR/HER2 status or prior endocrine therapy when required by policy), missing specimen source or inadequate specimen, and repeat testing without rationale. Documentation of clinical intent to use test results to guide therapy improves chances of payment. Confirm CLIA certification of performing laboratory and payer-specific MolDx/LDT policies before billing.",
+  "documentation_requirements": "Medical record should include: clinical indication (e.g., metastatic HR+/HER2- breast cancer, progression on endocrine therapy), pathology/pathologist report and specimen source (primary tumor, metastatic biopsy, or plasma), date of specimen collection, test ordered (PIK3CA 11-variant assay) and method, signed test report with detected variants and interpretation, treatment plan showing how results will affect management (e.g., planned PI3K inhibitor), prior therapies and dates, and any pre-authorization or medical necessity documentation required by payer.",
+  "common_modifiers": [
+    "26 — Professional component (use when physician interprets/report component is billed separately)",
+    "TC — Technical component (use when the laboratory bills only the technical component and professional component billed by physician)",
+    "91 — Repeat clinical diagnostic laboratory test (use when same test repeated on same day for same patient, per payer rules; follow payer guidance)",
+    "90 — Reference (laboratory) service (used when a laboratory performs the analysis for another provider who bills; confirm payer acceptance)"
+  ],
+  "frequency_limitations": "Frequency limits vary by payer; many payers permit testing once at metastatic diagnosis or at documented disease progression and may restrict repeat testing unless there is a clear change in clinical situation (e.g., new metastasis, treatment change or discordant results). Prior authorization or documented trial of indicated prior therapies (for example, prior endocrine therapy in HR+ disease) may be required. Always check payer-specific molecular testing policies, MolDx, and local coverage determinations.",
+  "typical_settings": [
+    "Independent/referent molecular diagnostic and reference laboratories (commercial labs)",
+    "Hospital outpatient pathology/molecular labs",
+    "Academic medical centers with molecular oncology laboratories",
+    "Oncology clinics that collect specimens and send to reference labs (ordering location)"
+  ]
+}

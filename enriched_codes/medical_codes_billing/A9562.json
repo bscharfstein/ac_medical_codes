@@ -1,0 +1,39 @@
+{
+  "code": "A9562",
+  "short_description": "Tc99m mertiatide",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9562 is an HCPCS Level II code for the radiopharmaceutical technetium-99m mertiatide (Tc-99m MAG3), reported for the radiopharmacy supply of the diagnostic radiopharmaceutical used in renal nuclear medicine studies. It represents the tracer dose furnished for dynamic renal imaging (renography) and related procedures and is billed in addition to the imaging procedure when the radiopharmaceutical is supplied separately.",
+  "clinical_context": "Tc-99m mertiatide (MAG3) is used for dynamic renal scintigraphy to assess renal perfusion, tubular function, differential (split) renal function, and urinary outflow/obstruction. It is commonly used for suspected obstructive uropathy, evaluation of suspected renal artery stenosis (when used with ACE inhibitor protocols), assessment of renal transplant perfusion and function, and preoperative evaluation of relative kidney function prior to nephrectomy.",
+  "common_use_cases": [
+    "Diuretic renography (MAG3 + furosemide) to evaluate suspected urinary tract obstruction/hydronephrosis.",
+    "Baseline dynamic renal scan to determine split renal function before partial or total nephrectomy.",
+    "ACE inhibitor renography (MAG3 with captopril) to evaluate for renovascular hypertension from renal artery stenosis.",
+    "Post-transplant renogram to assess graft perfusion and function when acute dysfunction is suspected."
+  ],
+  "example_scenarios": [
+    "A 45-year-old with colicky flank pain and ultrasound showing hydronephrosis. A MAG3 diuretic renogram is ordered to determine whether the hydronephrosis is due to obstructing ureteral calculus or nonobstructive dilation — A9562 billed for the Tc-99m MAG3 dose supplied for the study.",
+    "A 60-year-old with poorly controlled hypertension and an atrophy of one kidney on ultrasound. A captopril-augmented MAG3 renogram is performed to evaluate for renal artery stenosis and differential function — A9562 billed along with the renography procedure.",
+    "A 35-year-old renal transplant recipient with rising creatinine and concern for acute rejection vs. perfusion problem. A dynamic MAG3 renogram is obtained to assess perfusion and drainage of the graft — A9562 billed for the radiopharmaceutical."
+  ],
+  "related_diagnoses": [
+    "N13.30 - Obstructive and reflux uropathy, unspecified (hydronephrosis/obstruction workup)",
+    "N20.0 - Calculus of kidney (nephrolithiasis with suspected obstruction)",
+    "N18.9 - Chronic kidney disease, unspecified (assessment of differential function)",
+    "Z94.0 - Kidney transplant status (post-transplant perfusion/function evaluation)",
+    "I12.9 or I15.0 (as clinical context) - Hypertensive kidney disease / secondary hypertension when evaluating renovascular disease"
+  ],
+  "billing_considerations": "A9562 is a radiopharmaceutical supply code and is often billed by the radiopharmacy or facility in addition to the CPT nuclear medicine procedure; payer policies vary on separate payment vs packaging. Common issues: failure to bill the radiopharmaceutical when the supplier expects it, billing incorrect units (units must reflect the per-study dose per payer rules), and denials where the radiopharmaceutical is considered bundled into the technical component or APC payment in hospital outpatient settings. Verify payer-specific lists of separately payable radiopharmaceuticals and local coverage determinations; some payers require prior authorization for repeat studies or ACE-inhibitor protocols. If any portion of a multi-dose vial is discarded, report applicable drug waste modifier(s) per payer policy (e.g., JW/JZ where accepted).",
+  "documentation_requirements": "Medical record must include the diagnostic indication and order for the renogram; documentation of informed consent when institutionally required; the radiopharmacy record showing lot number, manufacturer, activity (mCi) supplied, expiration, and date/time of preparation; documentation of the actual administered activity (mCi) and route/site of administration; injection and imaging start times; any adjunct medications (e.g., furosemide, captopril) with dose and administration time; supervising physician/nuclear medicine physician interpretation and final report correlating findings with clinical indication.",
+  "common_modifiers": [
+    "JW (Drug amount discarded/not administered) — when a portion of the radiopharmaceutical vial is wasted (use payer-accepted waste reporting rules).",
+    "JZ (No drug waste) — when applicable and accepted by payer to indicate no discarded portion.",
+    "Q0/Q1/Q2 — only when the radiopharmaceutical is used in a clinical trial or furnished without cost per payer-specific guidance (use exact modifier per payer rules)."
+  ],
+  "frequency_limitations": "Medicare and commercial payers may limit frequency based on medical necessity (e.g., repeats only for change in clinical status, not routine surveillance). Prior authorization may be required for repeat renography within a short interval. Documentation must support repeating the study (e.g., change in symptoms, new obstructive event, post-intervention reassessment). Payers may also restrict payment if the radiopharmaceutical is considered bundled into a hospital outpatient APC or global service — check local coverage and facility billing policies.",
+  "typical_settings": [
+    "Hospital outpatient radiology / nuclear medicine department",
+    "Freestanding imaging center / nuclear medicine clinic",
+    "Radiopharmacy (as supplier) billing to outpatient providers or clinics",
+    "Large physician offices or academic medical centers with nuclear medicine capability (occasionally)"
+  ]
+}

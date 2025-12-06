@@ -1,0 +1,42 @@
+{
+  "code": "75565",
+  "short_description": "Card MRI veloc flow mapping",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 75565 is the code for cardiac magnetic resonance imaging (MRI) velocity flow mapping, a technique that measures blood flow velocities and volumetric flow across cardiac valves, vessels or shunts using phase‑contrast MRI sequences. It provides quantitative data such as peak velocity, flow volume, regurgitant fraction and Qp/Qs and is reported when dedicated velocity encoded (phase contrast) sequences are acquired and interpreted.",
+  "clinical_context": "Velocity flow mapping is performed to quantify valvular regurgitation or stenosis, measure shunt fractions in congenital heart disease, assess transvalvular gradients and evaluate aortic or pulmonary blood flow. It complements anatomic and functional cardiac MRI sequences by providing objective flow metrics that affect clinical decisions (e.g., need for valve intervention, shunt closure, or medical therapy adjustment).",
+  "common_use_cases": [
+    "Quantification of mitral or aortic regurgitation severity (regurgitant fraction and volume).",
+    "Measurement of Qp/Qs (pulmonary-to-systemic flow ratio) in congenital heart disease (e.g., VSD, ASD) to decide on shunt closure.",
+    "Assessment of flow across prosthetic valves or suspected prosthetic valve dysfunction.",
+    "Evaluation of flow in the ascending aorta for aortic root disease, dissection follow-up or to quantify forward flow after endovascular repair.",
+    "Determination of pulmonary blood flow in suspected pulmonary hypertension or anomalous pulmonary venous return."
+  ],
+  "example_scenarios": [
+    "A 62-year-old with progressive dyspnea and a holosystolic murmur undergoes cardiac MRI including velocity flow mapping to quantify mitral regurgitant volume and regurgitant fraction to determine need for surgical repair.",
+    "A 10-year-old with history of ventricular septal defect and new exercise intolerance is referred for cardiac MRI; velocity flow mapping is performed to calculate Qp/Qs and assess whether the residual shunt is hemodynamically significant.",
+    "A 70-year-old post‑aortic valve replacement patient with signs of heart failure has cardiac MRI with phase contrast sequences to evaluate prosthetic valve forward flow and to quantify any regurgitation."
+  ],
+  "related_diagnoses": [
+    "I34.0 - Nonrheumatic mitral (valve) regurgitation",
+    "I35.1 - Nonrheumatic aortic (valve) regurgitation",
+    "Q21.0 / Q21.1 - Ventricular septal defect / Atrial septal defect (congenital shunts)",
+    "I50.9 - Heart failure, unspecified",
+    "I42.0 - Dilated cardiomyopathy"
+  ],
+  "billing_considerations": "75565 should be billed when dedicated phase‑contrast velocity encoded MRI sequences are performed and interpreted. Determine whether payer policy views flow mapping as a separate, reportable component vs part of a bundled cardiac MRI exam — some payers bundle flow mapping into a comprehensive cardiac MRI code depending on the combination of sequences and whether a complete cardiac MRI (morphology/function ± contrast) is also billed. Common denials arise from lack of documented medical necessity (e.g., routine follow-up without indication), failure to document that velocity‑encoded sequences were acquired and measured, or billing duplicate services on the same date without appropriate modifiers or justification. Compare against other cardiac MRI CPTs (e.g., codes for cardiac morphology/function and contrast studies) and follow local Medicare and commercial payer LCDs/NCDs and prior authorization rules.",
+  "documentation_requirements": "Medical record must include: clinical indication and medical necessity for flow evaluation; description of MRI technique including phase‑contrast (velocity‑encoded) sequences and VENC settings; vessels/valves interrogated; quantitative measurements reported (flow volumes, peak velocities, regurgitant volume and fraction, Qp/Qs if applicable); comparison to prior studies when available; interpretation and how results affect management; name/signature of interpreting physician and date of service. Keep image retention and raw data to support reported measurements in case of audit.",
+  "common_modifiers": [
+    "26 - Professional component: when only the interpreting physician’s work is billed separate from the facility/technical component.",
+    "TC - Technical component: when the facility or imaging center bills for equipment, staff and image acquisition but not interpretation.",
+    "59 (or XU/XP/XR/XE per payer) - Distinct procedural service: when velocity mapping is a separate identifiable service from other imaging procedures on the same day (use with caution and follow payer guidance).",
+    "76/77 - Repeat procedure by same/different physician: when the velocity mapping is repeated during the same encounter for a valid reason (document reason).",
+    "52 - Reduced service: when a limited velocity mapping study is performed (document limitations)."
+  ],
+  "frequency_limitations": "There is no single universal frequency limit; coverage depends on medical necessity and payer policy. Medicare and many commercial payers require specific clinical indications for repeat studies (e.g., clinical change, pre/post‑intervention comparison). Prior authorization may be required for repeat or surveillance examinations within short intervals (e.g., months). Document changing clinical status or why prior data are insufficient to justify repeated imaging.",
+  "typical_settings": [
+    "Hospital outpatient radiology/cardiology imaging departments",
+    "Dedicated cardiac MRI centers within tertiary care hospitals",
+    "Ambulatory imaging centers with MRI capability",
+    "Inpatient hospital (for acute care or preoperative assessment)"
+  ]
+}

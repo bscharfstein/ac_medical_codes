@@ -1,0 +1,40 @@
+{
+  "code": "0347U",
+  "short_description": "Rx metab/pcx dna 16 gen alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0347U is a proprietary (PLA/U-code) clinical laboratory test code that describes a targeted pharmacogenomic/metabolism DNA panel analyzing 16 genes relevant to medication metabolism and pharmacologic response. The service typically includes laboratory extraction, genotyping/sequencing of the specified genes, and a clinical interpretation report linking genotype to drug metabolism, dosing guidance, and potential drug–gene interactions.",
+  "clinical_context": "This pharmacogenomic panel is performed to inform medication selection and dosing by identifying genetic variants that alter drug metabolism, efficacy, or risk of adverse drug reactions. It is commonly used in psychiatry, pain management, cardiology and primary care when genetic variability could explain treatment failure, intolerable side effects, or to proactively guide therapy for patients starting medications with known pharmacogenomic interactions.",
+  "common_use_cases": [
+    "Patient with treatment-resistant depression prior to changing or escalating psychotropic therapy to guide selection and dosing of antidepressants and antipsychotics",
+    "Chronic pain patient with poor response or adverse reactions to opioids or other analgesics where CYP and other gene variants may impact metabolism",
+    "Pre-treatment assessment for patients starting medications with known pharmacogenomic risk (e.g., certain anticoagulants, antidepressants, antiplatelets) to individualize dosing and reduce adverse events",
+    "Polypharmacy patients or older adults where drug–gene and drug–drug interactions increase risk of toxicity or therapeutic failure"
+  ],
+  "example_scenarios": [
+    "A 45-year-old woman with major depressive disorder has failed trials of two SSRIs and reports severe side effects. Her psychiatrist orders the 16-gene pharmacogenomic panel (0347U) to identify actionable variants that would guide next-line antidepressant selection and dosing.",
+    "A 60-year-old man with chronic low back pain has persistent inadequate analgesia and episodes of sedation on opioid therapy. The clinician orders the 16-gene metabolism panel to evaluate CYP2D6/CYP3A4 status and other relevant genes to adjust opioid choice and dosing.",
+    "A 68-year-old patient is scheduled to start clopidogrel after PCI; the cardiologist orders the 16-gene pharmacogenomic test to identify loss-of-function alleles that could impact antiplatelet effectiveness and guide alternative therapy."
+  ],
+  "related_diagnoses": [
+    "F33.1 - Major depressive disorder, recurrent (moderate)",
+    "F32.9 - Major depressive disorder, single episode, unspecified",
+    "G89.4 - Chronic pain syndrome",
+    "Z79.899 - Other long term (current) drug therapy (used to indicate ongoing pharmacotherapy)",
+    "T88.7XXA - Unspecified adverse effect of drug or medicament, initial encounter (when testing is done after adverse drug reaction)"
+  ],
+  "billing_considerations": "0347U is a PLA/U-code (proprietary lab test); payer coverage and reimbursement are highly variable. Many commercial payers require prior authorization and clinical documentation of medical necessity (e.g., treatment failure, adverse reaction, or need to guide therapy). Medicare contractors may have local coverage determinations (LCDs) that restrict coverage or consider such tests investigational; always check payer-specific policies. Do not report 0347U in addition to other codes that describe the same gene analyses — the panel code is intended to represent the complete service. Common denials occur for lack of medical necessity, testing performed without proper ordering provider documentation, duplicate testing within a payer-defined timeframe, or when the performing lab is not CLIA-certified/approved for high-complexity testing.",
+  "documentation_requirements": "Medical record must include: a clear, signed order for the test; relevant clinical history (diagnosis/symptoms), medication list including prior therapies/trials and adverse reactions, reason medical necessity for testing (e.g., treatment failure or pre-prescription guidance), consent if required by state/organization, specimen type and collection details, and the laboratory report documenting genes analyzed, methodology, genotype results, and an interpretation/actionable recommendations. Maintain documentation showing results were used to guide therapy (e.g., medication change or dosing adjustment) when required by payer.",
+  "common_modifiers": [
+    "26 — Professional component (use only if the reporting lab separates professional interpretive component and payer accepts split billing)",
+    "TC — Technical component (use when billing only the technical portion and professional component is billed by another entity)",
+    "90 — Reference (outside) laboratory (used when another lab performed the test and billing is via the ordering lab; follow payer rules)",
+    "91 — Repeat clinical diagnostic laboratory test (use when a repeat test is medically necessary within a short interval; document reason)"
+  ],
+  "frequency_limitations": "Frequency limits vary by payer. Many commercial insurers require testing only when there is a change in clinical status (e.g., new medication trial, documented treatment failure, or new adverse reaction) and may limit repeat testing to once per lifetime or once every several years. Prior authorization is commonly required and Medicare coverage varies by MAC/LCD; claim may be denied if documentation does not show medical necessity or if testing is performed too frequently without new clinical indications.",
+  "typical_settings": [
+    "Independent clinical reference/diagnostic laboratories (performing and reporting the test)",
+    "Outpatient physician offices or specialty clinics (ordering and sending specimen; psychiatry, pain management, cardiology)",
+    "Hospital outpatient departments or hospital laboratories (when testing is performed in-house or sent out)",
+    "Ambulatory laboratory collection sites (specimen collection for send-out testing)"
+  ]
+}

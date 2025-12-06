@@ -1,0 +1,40 @@
+{
+  "code": "Q9953",
+  "short_description": "\"Inj Fe-based MR contrast,1ml\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "Q9953 is a HCPCS (temporary/Q-code) supply/drug code that describes a ferrous (iron)-based magnetic resonance (MR) contrast agent measured per 1 mL (injectable Fe-based MR contrast, 1 mL). It is used to report the administered volume of an iron oxide/iron-carbohydrate MRI contrast product (often used as an alternative to gadolinium-based agents) on the claim separate from the MRI procedure code.",
+  "clinical_context": "Fe-based MR contrast agents are used to enhance MR image quality, particularly in patients who have contraindications to gadolinium-based contrast agents (for example, advanced renal impairment or prior severe gadolinium reaction). In clinical practice these agents can improve vascular, hepatic, and certain tumor or inflammation imaging and are used when conventional gadolinium agents are inappropriate or inadequate.",
+  "common_use_cases": [
+    "MR angiography (MRA) in a patient with advanced chronic kidney disease where gadolinium is contraindicated",
+    "Tumor characterization or liver lesion detection in a patient with renal insufficiency or prior gadolinium adverse reaction",
+    "When a gadolinium-based agent produced nondiagnostic images and an alternative iron-based contrast is clinically justified",
+    "Clinical or research imaging protocols at tertiary centers using iron oxide nanoparticles for macrophage-targeted imaging or specialized sequences"
+  ],
+  "example_scenarios": [
+    "A 72-year-old man with peripheral artery disease and stage 4 chronic kidney disease (eGFR 22 mL/min/1.73 m2) needs lower-extremity MR angiography to evaluate for revascularization; the radiologist orders an Fe-based MR contrast agent because gadolinium is contraindicated.",
+    "A 58-year-old woman with known liver lesions and severe renal impairment requires MRI for lesion characterization; the radiology team elects to use an iron-based contrast agent to improve lesion conspicuity while avoiding gadolinium exposure.",
+    "A patient with a documented anaphylactic reaction to a prior gadolinium-based MR contrast needs repeat brain MRI; the team uses an Fe-based MR contrast agent to obtain diagnostic images."
+  ],
+  "related_diagnoses": [
+    "N18.4 (Chronic kidney disease, stage 4)",
+    "N18.5 (Chronic kidney disease, stage 5)",
+    "N18.6 (End stage renal disease)",
+    "I70.2x (Atherosclerosis of native arteries of the extremities - peripheral artery disease)",
+    "C71.x (Malignant neoplasm of brain) "
+  ],
+  "billing_considerations": "Q9953 is a drug/supply HCPCS code reported for the actual amount (typically per mL) of Fe-based MR contrast administered and is billed in addition to the MRI procedure code. Payers vary: some accept Q-codes for payment, others require a specific J-code, NDC reporting, or deny off-label use. Common denials stem from lack of documented medical necessity (e.g., no contraindication to gadolinium documented), billing incorrect units (confusing mL vs mg), failure to append JW modifier when part of the vial was discarded (if payer requires it), or attempting to bill the contrast when it is considered bundled into the imaging facility's global payment. Prior authorization may be required by some payers; check local coverage determinations (LCDs) and payer policy before billing.",
+  "documentation_requirements": "Document the clinical indication for using an Fe-based contrast (e.g., documented CKD stage and eGFR, prior severe gadolinium reaction), the specific product name/lot number and NDC if required, the exact volume (mL) administered and amount discarded, administration route and time, signed medication administration record (MAR), physician order/consent if used off-label, and the radiology report describing contrast use and imaging findings. Retain notes about pre-procedure assessment (renal function, allergies) and any immediate adverse reactions and their management.",
+  "common_modifiers": [
+    "JW — Drug amount discarded/not administered (append when part of a single-use vial is wasted per payer policy)",
+    "JZ — (if accepted by payer) indicates no wastage of supplied drug (use only if payer recognizes JZ for drug reporting)",
+    "26 — Professional component (applies to the physician interpretation of the MRI study, not to the drug itself)",
+    "TC — Technical component (applies to the facility charge for the MRI study; contrast supply reported separately with Q9953)"
+  ],
+  "frequency_limitations": "No universal Medicare national frequency limit specific to Q9953; frequency and allowable units are payer-dependent. Many payers require documentation of medical necessity for each use and may limit coverage to cases with documented contraindication to gadolinium or to specific clinical indications. Because Q9953 is reported per mL, ensure total mL billed matches administered dose; excessive or repeated dosing without documentation of necessity is a common trigger for audit or denial.",
+  "typical_settings": [
+    "Hospital outpatient radiology/imaging departments",
+    "Freestanding outpatient imaging centers",
+    "Academic medical centers (tertiary care) performing specialized MR protocols",
+    "Inpatient hospital settings when MRI is performed during admission"
+  ]
+}

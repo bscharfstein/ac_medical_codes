@@ -1,0 +1,38 @@
+{
+  "code": "0609U",
+  "short_description": "Onc prostate ia tot&free psa",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0609U is a proprietary laboratory test (PLA) code for an immunoassay that measures both total and free prostate-specific antigen (PSA) as provided under the vendor's proprietary \"Onc prostate\" panel. The code describes the analytic service (quantitative total and free PSA by the manufacturer's immunoassay) performed by a clinical laboratory and reported as a single bundled test package.",
+  "clinical_context": "Total and free PSA measurements are used to evaluate men for possible prostate cancer, to help distinguish benign prostatic hyperplasia (BPH) from cancer risk, and to guide decisions about prostate biopsy or additional diagnostic testing. As a vendor-specific immunoassay, this test may be used when a clinician needs the particular analytic method or interpretation provided by the named proprietary panel to support risk stratification or monitoring.",
+  "common_use_cases": [
+    "Elevated screening PSA in an asymptomatic man where clinician orders total and free PSA to refine biopsy decision-making",
+    "Unclear PSA elevation in a patient with known BPH to help differentiate benign from suspicious causes",
+    "Surveillance/monitoring of men with prior negative biopsy but rising PSA to inform timing of repeat biopsy or imaging",
+    "Sent-out diagnostic testing when the ordering site does not perform the proprietary assay on-site"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with a screening PSA of 6.2 ng/mL and otherwise normal digital rectal exam. Provider orders the proprietary Onc prostate immunoassay (total + free PSA) to calculate percent free PSA and help decide whether to proceed with prostate biopsy.",
+    "A 70-year-old man with known BPH has a gradual PSA rise from 3.0 to 4.5 ng/mL over 12 months. The urologist orders the vendor-specific total and free PSA assay to aid in risk stratification before recommending imaging or biopsy.",
+    "A 68-year-old man previously treated for localized prostate cancer has a borderline rise in PSA. The clinician requests the proprietary total and free PSA immunoassay from a reference laboratory to help interpret recurrence risk and determine further workup."
+  ],
+  "related_diagnoses": [
+    "R97.20 - Elevated prostate-specific antigen (PSA) (unspecified)",
+    "C61 - Malignant neoplasm of prostate (prostate cancer)",
+    "N40.0 - Benign prostatic hyperplasia with lower urinary tract symptoms",
+    "Z12.5 - Encounter for screening for malignant neoplasm of prostate"
+  ],
+  "billing_considerations": "0609U is a proprietary/PLA laboratory code and should not be reported in addition to generic PSA CPT codes (e.g., 84153 for total PSA or 84154 for free PSA) for the same specimen — doing so is a common cause of denials. Many payers treat PLA codes as sent-out laboratory services and expect the performing laboratory to bill; if an ordering/practitioner facility bills for a reference lab test, use payer rules and possibly modifier 90 per payer guidance. Coverage and medical necessity vary by carrier; some payers require documented indications (e.g., elevated PSA, symptomatic patient) or prior authorization. Also check Local Coverage Determinations (LCDs) and National Coverage Determinations (NCDs) — Medicare contractors may limit coverage or require specific criteria. Common denials occur for lack of medical necessity, duplicate billing with CPT PSA codes, incorrect provider billing (ordering provider billing instead of performing lab), or missing prior auth.",
+  "documentation_requirements": "The medical record should include a clear written order from an authorized provider stating the reason for testing and clinical indication, prior PSA values or relevant history (screening result, symptoms, prior biopsy, prior treatments), specimen source and collection date/time, the laboratory report with numeric results (total PSA, free PSA, percent free PSA if reported), assay method and performing laboratory identification, and clinical interpretation or plan documenting how results will affect care (e.g., decision to biopsy). Retain any prior authorization or coverage documentation if required by payer.",
+  "common_modifiers": [
+    "90 - Reference laboratory (may be required by some payers when the ordering/performing lab relationship requires it; follow payer-specific guidance)",
+    "91 - Repeat clinical diagnostic laboratory test (if a repeat assay is medically necessary and reported separately within a short time frame)",
+    "None - TC/26 are not typically applicable because laboratory services are usually billed as a single global service by the performing laboratory"
+  ],
+  "frequency_limitations": "Payers vary: Medicare contractors and private insurers often impose medical-necessity criteria and may limit frequency (for example, routine screening intervals or one test per clinical episode). Some payers require documentation of prior elevated PSA or symptoms before authorizing specialty PSA testing. Check payer-specific LCDs, local policies, and the performing laboratory's coverage/medical necessity guidance; obtain prior authorization when required to avoid denials.",
+  "typical_settings": [
+    "Independent/reference clinical laboratories (performing lab bills)",
+    "Hospital outpatient laboratory (sent-out or in-house specialized testing)",
+    "Physician offices/clinics as a send-out test to the vendor laboratory",
+    "Specialty pathology or molecular diagnostic laboratories"
+  ]
+}

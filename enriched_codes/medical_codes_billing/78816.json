@@ -1,0 +1,40 @@
+{
+  "code": "78816",
+  "short_description": "PET image w/ct full body",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78816 describes whole‑body positron emission tomography (PET) imaging performed with a concurrently acquired CT used for attenuation correction and anatomic localization. The code represents the PET/CT study (whole body) including image acquisition, processing, interpretation, and report; when billed, the PET radiopharmaceutical and any separately reportable diagnostic CT (if performed) may have separate charges.  ",
+  "clinical_context": "Whole‑body PET/CT is most commonly used in oncology for initial staging, detection of metastatic disease, restaging, and assessment of treatment response because the PET component detects metabolic activity while the CT provides anatomic localization. It can also be used in selected infectious/inflammatory evaluations or when other imaging is inconclusive and a metabolic survey is needed. PET/CT results often directly influence management decisions such as biopsy site selection, staging-based treatment planning, and monitoring for therapeutic response or recurrence.",
+  "common_use_cases": [
+    "Staging and restaging of known malignancies (e.g., lung cancer, lymphoma, melanoma) to detect primary tumor extent and distant metastases",
+    "Assessing treatment response after chemotherapy, immunotherapy, or radiation (early response or end‑of‑treatment assessment)",
+    "Characterizing indeterminate lesions found on CT or MRI to help distinguish benign from malignant activity",
+    "Evaluating suspected recurrent cancer when tumor markers or symptoms suggest relapse but conventional imaging is inconclusive"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old patient with a newly diagnosed 3.5 cm right upper lobe lung mass on chest CT; PET/CT whole body (78816) is ordered for initial staging to evaluate for nodal and distant metastatic disease prior to surgical planning.",
+    "A 45‑year‑old patient with Hodgkin lymphoma after 2 cycles of chemotherapy to evaluate metabolic response and guide ongoing therapy; a whole‑body PET/CT (78816) is performed to compare with baseline images.",
+    "A 58‑year‑old woman with rising carcinoembryonic antigen (CEA) after colorectal cancer resection and equivocal CT findings; a whole‑body PET/CT (78816) is obtained to localize occult metastatic disease."
+  ],
+  "related_diagnoses": [
+    "C34.- Malignant neoplasm of bronchus and lung (lung cancer)",
+    "C81.- Hodgkin lymphoma",
+    "C50.- Malignant neoplasm of breast (breast cancer)",
+    "C77.- Secondary and unspecified malignant neoplasm of lymph nodes (nodal metastasis)",
+    "R50.9 Fever, unspecified (selected infection/inflammation workup when PET indicated)"
+  ],
+  "billing_considerations": "78816 describes PET imaging with a concurrently acquired CT used for attenuation correction/anatomic localization. The CT component used only for attenuation correction/localization is included and should not be billed separately. If a diagnostic CT (with or without contrast) that provides separate diagnostic information is performed in addition to the PET/CT acquisition, many payers permit separate billing of the diagnostic CT code but require clear documentation and often a modifier (e.g., 59 or payer‑specific X{EPSU} modifiers) to identify distinct procedural service — follow payer policy. The PET radiopharmaceutical is billed separately under the appropriate HCPCS code (verify the exact code for the radiotracer used). Use of professional (26) and technical (TC) component modifiers or separate professional/technical billing may apply depending on who interprets vs who performs the study. Common denials occur for lack of documented medical necessity, use for routine surveillance when not supported by policy, missing prior authorization where required, and attempts to bill the CT attenuation component as a separate diagnostic CT without appropriate justification/modifiers.",
+  "documentation_requirements": "Medical record must document the clinical indication and how the exam is expected to impact patient management, relevant history and prior imaging for comparison, the radiopharmaceutical used (agent, dose, lot, injection time), blood glucose level when FDG is used, patient preparation (fasting, meds withheld), imaging technique (whole body coverage, CT parameters and whether CT was attenuation‑correction only or diagnostic), findings with anatomic localization, impression and interpretation, and the name/credentials of interpreting physician. If a diagnostic CT is billed separately, documentation must clearly support diagnostic intent and distinctness from the attenuation/localization CT.",
+  "common_modifiers": [
+    "26 — Professional component (use when billing interpretation only)",
+    "TC — Technical component (use when billing equipment/technical portion only)",
+    "59 (or appropriate X‑{EPSU} modifier) — Distinct procedural service (may be used when a separately reportable diagnostic CT is performed in addition to PET/CT, per payer rules)",
+    "76/77 — Repeat procedure by same/another physician (use if an additional PET/CT is medically indicated and performed same day or later)"
+  ],
+  "frequency_limitations": "Frequency and coverage are payer‑specific. Medicare LCDs and many commercial policies limit PET (including whole‑body PET/CT) to specific oncologic indications (staging, restaging, recurrence, treatment response) and generally do not cover routine surveillance without evidence of disease or clinical suspicion. Prior authorization is commonly required. Some payers limit repeat PET imaging to defined intervals (e.g., not routinely within X months after prior PET unless new clinical indications) — verify local Medicare LCDs and individual payer policies for allowed indications and intervals.",
+  "typical_settings": [
+    "Hospital outpatient imaging department",
+    "Freestanding diagnostic imaging/PET centers",
+    "Cancer centers and oncology clinics with PET/CT capability",
+    "Academic medical centers and specialty radiology centers"
+  ]
+}

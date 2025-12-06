@@ -1,0 +1,41 @@
+{
+  "code": "79101",
+  "short_description": "Nuclear rx iv admin",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 79101 represents the intravenous administration of a therapeutic radiopharmaceutical (nuclear medicine therapy) by a provider. It covers the professional/technical work of preparing/administrating a radiotherapeutic agent by IV route and related monitoring during the administration episode (distinct from the radiopharmaceutical drug product code).",
+  "clinical_context": "This service is performed when a patient requires systemic radiopharmaceutical therapy to treat or palliate malignancy or symptomatic metastatic disease (for example, bone pain palliation or peptide receptor radionuclide therapy). The IV radiotherapeutic delivers targeted radiation systemically (or to receptor-expressing tumor cells) and is part of multimodality cancer care, often following imaging and staging and coordinated with oncology and radiation safety teams.",
+  "common_use_cases": [
+    "Intravenous administration of Lutetium-177 dotatate (PRRT) for somatostatin-receptor positive neuroendocrine tumors",
+    "IV administration of Radium-223 dichloride (bone-targeting radiotherapeutic) for metastatic castrate-resistant prostate cancer with symptomatic bone metastases",
+    "IV administration of beta-emitting radiopharmaceuticals for bone pain palliation (e.g., Samarium-153, Strontium-89)",
+    "Administration of other therapeutic radiopharmaceuticals delivered IV as part of clinical protocols or FDA-approved indications"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with metastatic castrate-resistant prostate cancer and painful osteoblastic bone metastases receives an outpatient IV injection of radium-223 (Xofigo) as one cycle of his planned six-cycle treatment; the nuclear medicine team documents dose, lot number, time, and monitoring.",
+    "A 48-year-old woman with progressive, somatostatin-receptor positive gastroenteropancreatic neuroendocrine tumor receives her first cycle of IV lutetium-177 dotatate (Lutathera) in the hospital outpatient infusion center; staff record premedication, vitals, infusion start/stop times, and post-infusion observation.",
+    "A 70-year-old patient with widespread painful bone metastases from breast cancer receives an IV dose of samarium-153 for bone pain palliation; the nuclear medicine physician documents indication, prior therapies, administered activity, and follow-up pain assessment plan."
+  ],
+  "related_diagnoses": [
+    "C73 – Malignant neoplasm of thyroid gland (note: therapeutic radiopharmaceuticals for thyroid cancer are often oral I-131; 79101 applies to IV radiotherapeutics)",
+    "C61 – Malignant neoplasm of prostate (commonly associated with radium-223 for bone metastases)",
+    "C79.51 – Secondary malignant neoplasm of bone",
+    "D37.5 / C7A.xx – Neuroendocrine tumor / malignant neuroendocrine neoplasms (indication for lutetium-177 PRRT)",
+    "M79.6 / symptomatic metastatic bone pain (used as clinical justification for bone pain palliation agents)"
+  ],
+  "billing_considerations": "Separate payment pathways: the radiopharmaceutical drug is often billed as a J-/A-code (or under a drug pass-through) while 79101 bills for the administration service—ensure both are billed appropriately and not double-billed. Verify payer-specific coverage policies and preauthorization requirements (many carriers require prior auth). Watch bundling rules: some payers bundle administration into facility global charges or into infusion/observation pack codes; others pay separately. Common denials arise from missing preauthorization, insufficient documentation of medical necessity, billing the oral radiopharmaceutical administration code when the agent is IV, or submitting administration when the drug was billed under a pharmacy benefit only. For Medicare, some agents (e.g., radium-223) have defined frequency/number of cycles and must meet indication-specific coverage rules.",
+  "documentation_requirements": "Documentation should include: patient diagnosis and indication for therapy; prior therapies and justification for radiopharmaceutical; informed consent specific to radionuclide therapy; radiopharmaceutical name, manufacturer, lot number, NDC/J-code if applicable, activity (mCi or MBq), dose administered, route (IV), start/stop times; IV access details; pre/post vitals and monitoring notes; radiation safety instructions given to patient and family; any adverse reactions and management; physician order and signature; and evidence of preauthorization when required.",
+  "common_modifiers": [
+    "26 – Professional component (if only the physician professional component is billed separately)",
+    "TC – Technical component (if the facility bills only the technical component)",
+    "59 – Distinct procedural service (when administration is separate from another procedure and payer requires unbundling justification)",
+    "76 / 77 – Repeat procedure by same/different physician (for unplanned repeat administrations)",
+    "JW – Drug amount discarded/not administered (used when part of the radiopharmaceutical dose is discarded; typically applied to the drug J-code, but documentation must support waste)"
+  ],
+  "frequency_limitations": "Frequency limits are agent- and payer-specific. Examples: radium-223 is typically administered every 4 weeks for up to 6 cycles (Medicare coverage aligns with 6 injections when indicated); PRRT (lutetium-177) is usually given in a defined series of cycles (e.g., 4 cycles) per FDA labeling and payer policies. Prior authorization often requires documentation of prior treatments, receptor positivity (for PRRT), and measurable disease. Rebilling for additional cycles beyond guideline-supported frequency usually requires strong medical justification.",
+  "typical_settings": [
+    "Hospital outpatient infusion / nuclear medicine department",
+    "Freestanding oncology/nuclear medicine infusion center",
+    "Ambulatory surgical center with appropriate radiation safety provisions (less common)",
+    "Specialty cancer centers providing radiopharmaceutical therapy"
+  ]
+}

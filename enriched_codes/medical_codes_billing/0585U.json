@@ -1,0 +1,41 @@
+{
+  "code": "0585U",
+  "short_description": "Tgsap so neo cfdna 521 genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0585U is a Proprietary Laboratory Analysis (PLA) code that describes a high-complexity next‑generation sequencing (NGS) assay performed on circulating cell‑free DNA (cfDNA) that interrogates 521 cancer‑related genes (a broad somatic tumor profiling ‘liquid biopsy’). The service includes laboratory processing, sequencing, bioinformatic analysis and generation of a clinical report that identifies somatic variants (e.g., SNVs, indels, copy number changes and selected fusions) relevant to targeted therapy, resistance mechanisms, and clinical trial matching.",
+  "clinical_context": "This broad cfDNA panel is used in oncologic care when tissue genotyping is unavailable, insufficient, or when a minimally invasive test is preferred to capture tumor heterogeneity and emerging resistance mutations. It supports therapy selection for advanced/metastatic solid tumors, detection of actionable alterations for targeted drugs or trials, and assessment of molecular mechanisms of progression while the patient is on systemic therapy.",
+  "common_use_cases": [
+    "Initial molecular profiling of metastatic solid tumor when tissue biopsy is inadequate or impractical",
+    "Evaluation for acquired resistance mutations in a patient progressing on targeted therapy",
+    "Broad genomic profiling to identify actionable alterations for enrollment in precision‑medicine clinical trials",
+    "When serial monitoring is desired to detect emerging alterations without repeated invasive biopsies",
+    "Supplemental testing when tissue NGS is negative or discordant and clinician suspects an actionable alteration"
+  ],
+  "example_scenarios": [
+    "A 64‑year‑old with metastatic non‑small cell lung cancer (adenocarcinoma) has insufficient tissue for comprehensive NGS; the oncologist orders a cfDNA 521‑gene panel to identify EGFR, ALK, ROS1, BRAF, MET and other actionable alterations to guide first‑line therapy.",
+    "A 58‑year‑old with metastatic colorectal cancer progressing on anti‑EGFR therapy; cfDNA panel is ordered to look for emergent RAS mutations and other resistance mechanisms to guide next‑line treatment.",
+    "A 72‑year‑old with metastatic breast cancer with progression after multiple lines of therapy; broad cfDNA testing is requested to identify PIK3CA, ESR1, HER2 alterations or rare actionable mutations for targeted agents or clinical trials."
+  ],
+  "related_diagnoses": [
+    "C34.90 – Malignant neoplasm of unspecified part of unspecified bronchus or lung (metastatic lung cancer presentations)",
+    "C50.919 – Malignant neoplasm of unspecified site of breast, female (advanced/metastatic breast cancer)",
+    "C18.9 – Malignant neoplasm of colon, unspecified (metastatic colorectal cancer)",
+    "C61 – Malignant neoplasm of prostate (advanced/metastatic prostate cancer when cfDNA is used for somatic profiling)",
+    "C78.7 – Secondary malignant neoplasm of liver and intrahepatic bile duct (common site of metastasis prompting systemic genomic profiling)"
+  ],
+  "billing_considerations": "0585U is a PLA (U‑code) molecular test and payer coverage, coding and payment vary widely; many payers require preauthorization and documentation of medical necessity (e.g., metastatic disease, tissue inadequacy, or need to assess resistance). Common denials occur for “experimental/investigational” determinations, duplicate testing when comparable tissue NGS has been done recently, or lack of clear indication in the chart. Verify payer policies for liquid biopsy panels—some payers restrict broad panels and only cover tumor‑type specific or single‑gene tests. Be careful to avoid duplicate billing with other molecular tests that cover overlapping analyses; check whether the lab bills a single comprehensive code or separates technical and professional components.",
+  "documentation_requirements": "Medical record should include a signed test order with specific clinical indication (diagnosis, anatomic site, disease stage), documentation of prior tissue testing and why tissue was inadequate (if applicable), specimen type and collection details (plasma, date/time), relevant treatment history (current/previous targeted therapies), informed consent if required by institution/payer, and the laboratory final report with methodology, genes tested, detected variants, interpretation/actionability and recommended clinical significance. Documentation of medical necessity and the intended clinical use (treatment selection, resistance evaluation, trial eligibility) is essential for payer review.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — when the performing/reference laboratory bills and another entity orders or reports the service",
+    "26 (Professional component) — if interpretation/professional component is billed separately by a physician or pathology service (rare; most labs bill a single report)",
+    "TC (Technical component) — if the facility bills only the technical component and a separate professional interpretation is billed",
+    "91 (Repeat clinical diagnostic test) — may be used in specific situations when an identical test is repeated for immediate clinical reasons (use per payer rules)"
+  ],
+  "frequency_limitations": "Frequency and medical necessity limitations are payer specific. Many payers limit broad cfDNA panels to once at initial metastatic diagnosis (if tissue not available) or once at documented disease progression to evaluate resistance; routine serial testing without clear clinical rationale may be denied. Medicare and commercial carriers commonly require documentation that testing will impact management; check local coverage determinations (LCDs) or policy manuals for explicit frequency/indication rules.",
+  "typical_settings": [
+    "Independent/reference molecular diagnostic laboratory (commercial lab)",
+    "Academic medical center/cancer center outpatient clinics",
+    "Hospital outpatient laboratory / hospital oncology service",
+    "Specialty oncology clinics and precision medicine programs"
+  ]
+}

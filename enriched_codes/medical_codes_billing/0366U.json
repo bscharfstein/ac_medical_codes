@@ -1,0 +1,39 @@
+{
+  "code": "0366U",
+  "short_description": "Onc bldr 10 prb recr bldr ca",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0366U is a Proprietary Laboratory Analyses (PLA) code for a multi‑gene expression assay designed to assess risk of recurrence in patients with bladder cancer (typically non‑muscle invasive bladder cancer). The test analyzes a predefined 10‑probe (gene) panel on a tumor specimen (usually formalin‑fixed paraffin‑embedded tissue) to generate a recurrence risk score used to inform surveillance and treatment decisions.",
+  "clinical_context": "This molecular diagnostic assay is used in the management of patients with prior bladder tumor(s) to stratify recurrence risk and guide frequency of surveillance (e.g., cystoscopy) and consideration of adjunct intravesical therapy. It addresses the clinical need for personalized risk assessment in non‑muscle invasive bladder cancer (NMIBC) where traditional clinicopathologic features (grade, stage, prior recurrence) may be supplemented by genomic data to refine prognosis and follow‑up planning.",
+  "common_use_cases": [
+    "Risk stratification after transurethral resection of bladder tumor (TURBT) in patients with non‑muscle invasive bladder cancer to guide surveillance interval.",
+    "Decision support when considering escalation (intravesical therapy) versus observation in a patient with intermediate‑risk NMIBC.",
+    "Post‑treatment surveillance to distinguish patients at low risk who may require less frequent cystoscopic follow‑up from those who need closer monitoring.",
+    "Adjunct prognostic information when clinicopathologic factors are equivocal (e.g., borderline grade or conflicting prior recurrence history)."
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old male with a solitary Ta high‑grade papillary tumor resected by TURBT; pathology shows no muscle invasion. The urologist orders the 10‑probe recurrence assay on the TURBT specimen to help determine whether to intensify intravesical therapy or follow a standard surveillance schedule.",
+    "A 72‑year‑old female with recurrent low‑grade Ta tumors (two prior recurrences in 18 months) where the clinician wants genomic risk stratification to decide on intravesical BCG versus continued surveillance; the tumor block is sent for the 0366U test.",
+    "A 60‑year‑old patient with prior history of bladder cancer now in early surveillance, pathology shows carcinoma in situ (CIS) on biopsy; the molecular assay is ordered to refine risk of subsequent recurrence and influence follow‑up interval."
+  ],
+  "related_diagnoses": [
+    "C67.9 - Malignant neoplasm of bladder, unspecified",
+    "C67.0 - Malignant neoplasm of trigone of bladder (use as appropriate by site)",
+    "D09.0 - Carcinoma in situ of bladder",
+    "Z85.51 - Personal history of malignant neoplasm of bladder",
+    "R31.9 - Hematuria, unspecified (as a presenting symptom prompting evaluation)"
+  ],
+  "billing_considerations": "0366U is a PLA (U‑code) laboratory test and must be billed by the performing laboratory. Coverage and payment vary by payer — many commercial plans and Medicare contractors treat novel genomic assays as conditional or investigational; prior authorization is commonly required. Do not unbundle this assay with other molecular pathology codes that report identical analytes or predictive/prognostic claims. Ensure the performing lab is CLIA‑certified; payer denials commonly occur for lack of documented medical necessity, missing prior auth, or when the test is considered investigational. When submitting to Medicare Advantage/commercial carriers confirm whether the payer requires a specific CPT crosswalk or has an assigned payment amount for the PLA code.",
+  "documentation_requirements": "Medical record should include: (1) signed order from an authorized provider documenting clinical indication and how results will affect management; (2) pathology report identifying specimen and tumor type that is being assayed; (3) date and type of specimen (e.g., FFPE block from TURBT) and chain‑of‑custody/processing documentation; (4) prior bladder cancer history (dates, prior therapies, recurrence history) supporting medical necessity; (5) final lab report with numeric/qualitative result, interpretation, and recommended clinical action; and (6) documentation of any prior authorization or payer communication when required.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory; use when another laboratory performs the test and billing is routed accordingly",
+    "91 - Repeat clinical diagnostic laboratory test (to report a repeat test on the same day when medically necessary)",
+    "59 - Distinct procedural service (rarely used; only if billing this test in a situation where another procedure on the same day would otherwise bundle and documentation supports distinct service)"
+  ],
+  "frequency_limitations": "Payers may limit testing frequency (e.g., once at diagnosis or at specific surveillance intervals) and often require documentation of changing clinical circumstances to repeat testing. Many Medicare contractors and commercial payers require prior authorization and will deny repeat testing without evidence of new clinical indication or change in disease status. Treat this assay as not routinely repeatable without clear medical necessity.",
+  "typical_settings": [
+    "Reference/central clinical molecular laboratory (performing lab)",
+    "Hospital outpatient pathology/molecular lab",
+    "Ambulatory surgical center or urology clinic (specimen collection and sending)",
+    "Physician office for ordering and specimen submission (sample collection when applicable)"
+  ]
+}

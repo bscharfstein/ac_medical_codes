@@ -1,0 +1,39 @@
+{
+  "code": "G0562",
+  "short_description": "Complex simulation w/pet-ct",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "G0562 describes a complex radiation therapy simulation service that includes image acquisition and fusion using PET/CT for three‑dimensional target delineation and treatment planning. The service covers simulation with PET/CT‑based localization (including image registration/fusion with planning CT), immobilization, and documentation necessary to define gross tumor volume (GTV) and planning target volumes for conformal or advanced RT techniques.",
+  "clinical_context": "This service is performed as part of radiation oncology treatment planning when metabolic information from PET improves tumor localization, delineation of active disease, or discrimination between tumor and non‑tumor tissue (for example, in lung, head & neck cancers, or lymphoma). PET/CT‑based simulation guides target delineation, margin decisions, elective nodal coverage, and helps optimize dose distribution for 3D conformal RT, IMRT, or stereotactic treatments.",
+  "common_use_cases": [
+    "Definitive radiation therapy planning for FDG‑avid non‑small cell lung cancer where PET/CT identifies metabolically active tumor and involved nodes",
+    "Re‑simulation/planning for recurrent head and neck cancer where PET highlights occult disease and assists in sparing normal tissue",
+    "Radiation planning for Hodgkin or non‑Hodgkin lymphoma when PET is used to define nodal sites for involved‑site radiation therapy",
+    "Pre‑treatment planning for esophageal cancer where PET/CT refines cranio‑caudal tumor extent and nodal targets"
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old with newly diagnosed FDG‑avid stage II non‑small cell lung cancer is planned for definitive chemoradiation; the radiation oncologist orders a PET/CT simulation to fuse metabolic and planning CT images and delineate GTV/CTV for IMRT — G0562 is billed.",
+    "A 55‑year‑old with recurrent oropharyngeal squamous cell carcinoma after surgery where anatomic CT is inconclusive; PET/CT simulation is used to differentiate postoperative changes from residual tumor and to plan conformal RT — G0562 is appropriate.",
+    "A 40‑year‑old with bulky mediastinal Hodgkin lymphoma after chemotherapy with residual FDG‑positive nodes; PET/CT simulation is performed to define involved‑site radiation volumes prior to consolidative RT — G0562 is used."
+  ],
+  "related_diagnoses": [
+    "C34.90 (Malignant neoplasm of unspecified part of bronchus or lung)",
+    "C11.9 (Malignant neoplasm of nasopharynx, unspecified)",
+    "C81.90 (Hodgkin lymphoma, unspecified site, unspecified)",
+    "C15.9 (Malignant neoplasm of esophagus, unspecified)",
+    "C32.9 (Malignant neoplasm of larynx, unspecified)"
+  ],
+  "billing_considerations": "Confirm payer policy before billing: some payers bundle PET imaging (CPT 78811‑78816) or diagnostic CT with simulation services and will not pay separately for PET diagnostic scan performed on same day; others allow separate reporting when PET acquisition is integral to simulation. G0562 may overlap with CPT simulation codes (77261‑77263) or treatment planning codes (77301, 77336); follow payer-specific edits to avoid duplicate payment. Common denials occur for missing documentation of medical necessity for PET, for billing both a diagnostic PET and G0562 without appropriate modifier/justification, or when the PET/CT was performed for staging rather than directly for radiation planning. Verify whether professional (26) and technical (TC) components are reportable separately per payer rules.",
+  "documentation_requirements": "Record must include: indication/medical necessity for PET/CT‑based simulation, ordering provider's rationale, date/time of simulation, description of immobilization devices and patient positioning, imaging performed (PET/CT acquisition parameters), image fusion/registration methodology, target volumes delineated (GTV/CTV/PTV) and how PET informed those contours, any dose constraints or plan directives resulting from the simulation, signatures/credentials of the interpreting/planning physician and technologist notes. Retain PET images and fused datasets in the medical record.",
+  "common_modifiers": [
+    "26 — Professional component: used when billing only the physician interpretation/planning portion if payer requires separation",
+    "TC — Technical component: used when billing only the facility/technical portion (scanner, technologist, image acquisition)",
+    "RT / LT — Right or left side modifiers when laterality is applicable to the simulation site (follow payer guidance)",
+    "59 or XE/XS/XU — Distinct procedural service modifiers only when services are clinically distinct and payer allows separate reporting; use cautiously and document rationale"
+  ],
+  "frequency_limitations": "Many Medicare and commercial payers require that PET/CT‑based simulation be medically necessary and may limit payment to once per course of radiation therapy or only when PET directly influences RT target delineation. Repeat simulations should be justified (e.g., tumor shrinkage altering treatment volumes, change in immobilization) with documentation. Prior authorization may be required by some payers.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Free‑standing radiation oncology center / freestanding PET/CT imaging center (if integrated with RT planning)",
+    "Academic medical center or cancer center with integrated PET/CT and radiation planning systems"
+  ]
+}

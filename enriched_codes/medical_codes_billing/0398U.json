@@ -1,0 +1,39 @@
+{
+  "code": "0398U",
+  "short_description": "Gi baret esph dna mthyln aly",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0398U is a proprietary laboratory (PLA) code describing a molecular diagnostic assay that analyzes DNA methylation markers from esophageal tissue or cytology specimens to detect or risk-stratify Barrett's esophagus and related neoplastic progression. The test evaluates specific methylation signatures associated with intestinal metaplasia and dysplasia to aid diagnosis or surveillance decisions beyond standard histology.",
+  "clinical_context": "This methylation assay is used in the evaluation and surveillance of patients with suspected or known Barrett's esophagus (BE) and in situations where biopsy histology is indeterminate for dysplasia. It can help confirm the presence of Barrett's (intestinal metaplasia), identify patients at higher risk for progression toward high-grade dysplasia or adenocarcinoma, and guide surveillance intervals and therapeutic decisions (endoscopic therapy vs continued surveillance).",
+  "common_use_cases": [
+    "Evaluation of an endoscopic biopsy or esophageal brush specimen when histology is equivocal for intestinal metaplasia or dysplasia",
+    "Risk stratification of patients with known nondysplastic Barrett's esophagus to inform surveillance interval or referral for endoscopic therapy",
+    "Adjunct testing when endoscopic findings suggest Barrett's esophagus but routine biopsies are nondiagnostic",
+    "Workup of a patient with chronic GERD and a visible suspicious lesion where additional molecular information is desired"
+  ],
+  "example_scenarios": [
+    "A 56-year-old with chronic GERD undergoes endoscopy that reveals salmon-colored mucosa in the distal esophagus; biopsies are obtained and histology is indeterminate for intestinal metaplasia. The clinician orders the methylation assay (0398U) on the FFPE biopsy to confirm Barrett's esophagus.",
+    "A 63-year-old with known nondysplastic Barrett's esophagus is being counseled on surveillance vs endoscopic ablation. The gastroenterologist orders the DNA methylation test to assess molecular risk for progression to dysplasia to help decide management.",
+    "A 70-year-old patient has repeated endoscopic biopsies showing reactive changes but concern remains for early neoplasia. The provider sends the biopsy for the methylation panel (0398U) to help detect molecular signs of dysplasia not definitive on morphology."
+  ],
+  "related_diagnoses": [
+    "K22.70 - Barrett's esophagus without dysplasia",
+    "K22.71 - Barrett's esophagus with dysplasia",
+    "K21.9 - Gastro-esophageal reflux disease without esophagitis",
+    "R12 - Heartburn",
+    "C15.9 - Malignant neoplasm of esophagus, unspecified (when evaluating for neoplastic progression)"
+  ],
+  "billing_considerations": "0398U is a PLA/unique molecular test code and should be billed exactly as assigned by the performing laboratory. Payers vary widely in coverage — many commercial payers and Medicare contractors require documented medical necessity and/or preauthorization; some may deny as investigational. Ensure the performing lab is CLIA-certified and include the performing lab NPI on the claim. Common denials arise from lack of medical necessity, missing appropriate ICD-10 linkage (e.g., K22.70/71), specimen type mismatch (claim indicates wrong source), or billing the code under the wrong provider (physician instead of reference lab). Check local MAC, MolDX, or payer policy for specific coverage rules and payment edits; some payers may bundle payment into anatomic pathology if ordered as part of the same surgical pathology episode unless billed by an external reference lab.",
+  "documentation_requirements": "Medical record must include: clinical indication (symptoms, history of GERD or BE), endoscopy findings, biopsy/specimen source and date, prior histology reports and results that show why ancillary molecular testing is needed (e.g., indeterminate biopsy, surveillance need), the laboratory order and consent if required, and final molecular test report. Link the molecular report to the treating clinician's plan of care showing how results affected management to support medical necessity.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory; use when the performing CLIA lab is different from billing entity",
+    "91 - Repeat clinical diagnostic laboratory test (use when repeat testing on a separate specimen is clinically indicated)",
+    "GA/GR - Use per payer rules when obtaining advance beneficiary notice or indicating payer liability decision (Medicare private contractor rules vary)"
+  ],
+  "frequency_limitations": "No universal national frequency edit — frequency and medical necessity are payer-specific. Many payers will allow testing once at diagnosis and again only if there is new clinical change (e.g., new suspicious lesion or change in histology); repeated routine testing at short intervals may be denied. Prior authorization and documentation of changed clinical circumstances are commonly required for repeat testing.",
+  "typical_settings": [
+    "Reference or specialty molecular diagnostic laboratory (off-site)",
+    "Hospital outpatient pathology/molecular lab (when performed in-house)",
+    "Academic medical center molecular diagnostics lab",
+    "Specimen collection in physician office or ambulatory endoscopy suite with testing performed at a central lab"
+  ]
+}

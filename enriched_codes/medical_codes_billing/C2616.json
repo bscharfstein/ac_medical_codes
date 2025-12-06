@@ -1,0 +1,37 @@
+{
+  "code": "C2616",
+  "short_description": "\"Brachytx, non-str,Yttrium-90\"",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "HCPCS code C2616 reports non‑stranded yttrium‑90 (Y‑90) brachytherapy material — the radiotherapeutic microsphere product used to deliver localized internal radiation. It specifically represents the device/drug component (Y‑90 non‑stranded microspheres) supplied for brachytherapy/radioembolization procedures and is billed to capture the cost of the Y‑90 material separate from the procedural/technical services.",
+  "clinical_context": "Yttrium‑90 microsphere therapy is used to deliver high‑dose, localized radiation to tumors most commonly in the liver (primary hepatocellular carcinoma and metastatic disease) when surgical resection or ablation is not feasible. The service is part of a multidisciplinary treatment pathway that typically includes pretreatment angiographic mapping and lung shunt assessment, followed by selective catheter‑directed delivery of Y‑90 microspheres to tumor-bearing hepatic arteries to achieve local tumor control or palliation.",
+  "common_use_cases": [
+    "Transarterial radioembolization (TARE) for unresectable hepatocellular carcinoma (HCC) using Y‑90 microspheres",
+    "Radioembolization of chemotherapy‑refractory colorectal liver metastases to achieve local control or bridge to other therapy",
+    "Selective internal radiation therapy (SIRT) for intrahepatic cholangiocarcinoma or mixed primary hepatic tumors",
+    "Palliative treatment of symptomatic liver metastases when systemic therapy and other local therapies are unsuitable"
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old patient with multifocal, unresectable HCC after multidisciplinary review is scheduled for Y‑90 radioembolization; the hospital bills C2616 for the non‑stranded Y‑90 microspheres administered during the IR procedure.",
+    "A 59‑year‑old patient with colorectal cancer and dominant liver metastases refractory to chemotherapy undergoes selective internal radiation; C2616 is used to report the Y‑90 non‑stranded microsphere material supplied for the radioembolization session.",
+    "A 72‑year‑old patient with intrahepatic cholangiocarcinoma unsuitable for surgery receives catheter‑directed Y‑90 therapy to the right hepatic lobe; the facility bills C2616 for the Y‑90 product in addition to the procedural IR and imaging services."
+  ],
+  "related_diagnoses": [
+    "C22.0 - Hepatocellular carcinoma",
+    "C22.1 - Intrahepatic bile duct (cholangiocarcinoma)",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct",
+    "C80.1 - Malignant (primary) neoplasm, unspecified"
+  ],
+  "billing_considerations": "C2616 reports the Y‑90 microsphere material and is billed in addition to professional and technical IR services (angiography, catheter placement, selective infusion) which are reported with separate CPT codes. Payer policies vary: some payers treat Y‑90 microspheres as separately payable outpatient drugs/devices (often requiring HCPCS C‑codes or J‑codes), others bundle them into APC payments; prior authorization is commonly required. Common denials arise from missing documentation of indication, absence of required pre‑treatment mapping (Tc‑99m MAA lung shunt study), lack of manufacturer/lot or activity documentation, unit/dose mismatches, or billing the drug without corresponding procedure codes. When a portion of a vial is discarded, follow payer rules for modifiers (e.g., JW/JZ where accepted) and report discarded amounts per payer requirements. Verify payer-specific requirements for revenue center reporting, use of the HCPCS C‑code versus an NDC/J‑code, and any pass‑through payment status.",
+  "documentation_requirements": "Medical record must contain: indication and relevant staging/imaging supporting medical necessity; documented multidisciplinary review or tumor board when required; signed informed consent for Y‑90 therapy; pre‑treatment workup including angiographic mapping and Tc‑99m MAA lung shunt fraction; prescription specifying planned activity (mCi or GBq) and target(s); manufacturer name, lot number and NDC (if applicable); procedure note with catheter location(s), activity administered, time/date, and residual activity measured (if any); post‑procedure imaging/verification and documentation of any complications; and correspondence supporting prior authorization when required.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/not administered (use when a portion of the Y‑90 dose is discarded and payer accepts JW)",
+    "JZ - No drug amount discarded (when entire prepared dose is administered and payer accepts JZ)",
+    "59 - Distinct procedural service (rarely used; only when another distinct service unrelated to the Y‑90 administration is performed and documentation supports distinct procedural service)"
+  ],
+  "frequency_limitations": "There is no single universal frequency rule for C2616 — Medicare and commercial payers set different criteria. Y‑90 is typically billed per treatment session (per delivered activity). Prior authorization and demonstration of medical necessity (progression/failure of other therapies or specific clinical indications) are commonly required; some payers limit repeat treatments or require a specified interval or evidence of benefit. Always check the payer's local coverage determination (LCD) / policy for documented frequency and coverage criteria.",
+  "typical_settings": [
+    "Hospital outpatient interventional radiology (IR) suite",
+    "Tertiary care centers with nuclear medicine and interventional oncology programs",
+    "Ambulatory care centers or outpatient specialty centers that offer radioembolization (where payer allows outpatient setting)"
+  ]
+}

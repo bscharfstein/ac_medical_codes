@@ -1,0 +1,39 @@
+{
+  "code": "0224U",
+  "short_description": "Antibody sars-cov-2 titer(s)",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0224U is a proprietary laboratory (HCPCS/CPT Category I/III-style) code that describes an in vitro laboratory test measuring antibodies directed against SARS-CoV-2 (antibody titer[s]). It is used to report the laboratory assay result(s) that quantify or semi-quantify humoral immune response to SARS-CoV-2 (for example IgG or total anti‑SARS‑CoV‑2 antibody titers) performed by a clinical laboratory.",
+  "clinical_context": "SARS‑CoV‑2 antibody titer testing is performed to assess prior exposure to the virus or immune response to vaccination, and is particularly used when clinicians need to evaluate humoral immunity (for example in immunocompromised patients or to investigate post‑infectious syndromes). The test can inform clinical decisions such as assessing vaccine response, guiding additional vaccine doses or prophylactic therapies, or supporting the diagnosis of sequelae of COVID‑19 when viral testing is no longer positive.",
+  "common_use_cases": [
+    "Assessment of humoral response after COVID‑19 vaccination in immunocompromised patients (e.g., transplant recipients, patients on B‑cell depleting therapy).",
+    "Evaluation of presumed prior infection where PCR/antigen testing was not performed or is now negative (serologic evidence of prior SARS‑CoV‑2 infection).",
+    "Monitoring antibody levels in clinical research or for clinical management when determining need for additional vaccine doses or monoclonal antibody prophylaxis.",
+    "Workup of suspected post‑infectious inflammatory conditions (e.g., MIS‑C/MIS‑A) where serology supports prior SARS‑CoV‑2 exposure."
+  ],
+  "example_scenarios": [
+    "A 58‑year‑old kidney transplant recipient who received a complete COVID‑19 vaccine series has low clinical antibody response; clinician orders 0224U to quantify anti‑SARS‑CoV‑2 IgG titer to determine need for an additional vaccine dose or prophylactic monoclonal antibody.",
+    "A 30‑year‑old patient presents several weeks after an illness consistent with COVID‑19 but no prior PCR testing; the clinician orders an anti‑SARS‑CoV‑2 antibody titer (0224U) to provide evidence of past infection to support diagnosis of post‑infectious symptoms.",
+    "A patient participating in a clinical protocol requires periodic monitoring of SARS‑CoV‑2 antibody titers after booster vaccination; the lab bills 0224U for the quantitative antibody assay used in serial monitoring."
+  ],
+  "related_diagnoses": [
+    "U07.1 — COVID-19 (acute infection) (when testing is related to recent infection)",
+    "Z86.16 — Personal history of COVID-19 (post‑infection serology or follow‑up)",
+    "Z23 — Encounter for immunization (when testing is performed to assess vaccine response)",
+    "D84.9 — Disorder of the immune mechanism, unspecified (used when assessing immunity in immunodeficiency)",
+    "Z94.0 (or other Z94.x) — Transplant status (e.g., kidney transplant recipient undergoing post‑vaccination monitoring)"
+  ],
+  "billing_considerations": "Coverage and payment vary by payer. Many payers require medical necessity documentation (not covered for routine screening, travel, or proof of immunity for employment). Duplicate testing for the same analyte on the same specimen or within short intervals may be denied as duplicate/experimental; do not bill multiple SARS‑CoV‑2 antibody test codes for the same analyte on a single specimen unless different methods/analytes are ordered and medically necessary. Some payers require ordering provider documentation of diagnosis, clinical indication, prior vaccination/infection dates, and rationale for repeat testing. For lab tests, the performing laboratory typically bills under its CLIA number; ensure correct billing provider and place of service. Common denials arise from lack of medical necessity, incorrect diagnosis code (use a clinical justification), or billing more than one antibody test for the same purpose without justification.",
+  "documentation_requirements": "Order must include ordering clinician, clinical indication/medical necessity, relevant clinical history (e.g., vaccination dates, immunosuppressive therapy, prior COVID‑19 illness), specimen collection date and type, test result report with numeric/semi‑quantitative value and reference range, method/manufacturer of assay (if applicable for payers that require method-specific billing), and any communication of results to the patient or care plan changes resulting from the result.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory (use when the billing provider is billing for a service performed by another laboratory)",
+    "91 — Repeat clinical diagnostic laboratory test (used when an identical test is repeated on the same day and payer allows reporting with modifier 91)",
+    "RT/LT — Not typically applicable for serologic assays (more for laterality coding) but included here for specialty situations where laterality modifiers are relevant"
+  ],
+  "frequency_limitations": "There is no universal Medicare frequency rule specific to 0224U; however, many payers restrict serology to specific clinical indications and may limit serial testing frequency (for example, limiting repeated titers to medically necessary situations such as monitoring immunocompromised patients). Routine or repetitive testing for 'proof of immunity' or for employment/travel is often considered not medically necessary and denied. Always check individual payer policy for allowed indications and frequency limits prior to billing.",
+  "typical_settings": [
+    "Independent/reference clinical laboratories (most common)",
+    "Hospital outpatient laboratories",
+    "Physician office or clinic laboratories (if CLIA‑certified to perform the assay)",
+    "Public health laboratories or clinical research settings"
+  ]
+}

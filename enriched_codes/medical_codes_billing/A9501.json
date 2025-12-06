@@ -1,0 +1,37 @@
+{
+  "code": "A9501",
+  "short_description": "Technetium TC-99m teboroxime",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9501 is an HCPCS Level II code for the diagnostic radiopharmaceutical technetium Tc-99m teboroxime billed per millicurie. It represents the radiopharmaceutical agent used to perform myocardial perfusion imaging (SPECT or planar) — the charge for the drug component (the radiopharmaceutical dose) separate from the imaging procedure itself.",
+  "clinical_context": "Technetium Tc-99m teboroxime is used as a perfusion tracer for nuclear cardiology studies to evaluate myocardial blood flow during rest and stress testing. The test helps detect myocardial ischemia and infarction, stratify risk in patients with known or suspected coronary artery disease (CAD), and guide management decisions such as further invasive testing or revascularization.",
+  "common_use_cases": [
+    "Pharmacologic or exercise stress myocardial perfusion imaging for suspected or known coronary artery disease",
+    "Evaluation of chest pain or acute coronary syndrome when noninvasive ischemia testing is indicated",
+    "Pre-operative cardiac risk assessment for patients undergoing intermediate/high-risk non-cardiac surgery when functional ischemia testing is required",
+    "Assessment of perfusion before or after coronary revascularization when evaluation of residual ischemia or recurrent symptoms is needed"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with exertional chest pain and multiple CAD risk factors undergoes an exercise stress SPECT MPI. The nuclear medicine department administers technetium Tc-99m teboroxime and images are acquired to assess for reversible perfusion defects.",
+    "An 80-year-old woman in the emergency department with atypical chest pain and non-diagnostic ECG is referred for pharmacologic stress MPI. The technologist documents the administered dose (mCi) of Tc-99m teboroxime and acquires stress and rest images to evaluate for ischemia."
+  ],
+  "related_diagnoses": [
+    "I20.9 - Angina pectoris, unspecified",
+    "R07.9 - Chest pain, unspecified",
+    "I21.9 - Acute myocardial infarction, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris"
+  ],
+  "billing_considerations": "A9501 is the radiopharmaceutical (drug) line item and is billed in addition to the imaging procedure code(s) for myocardial perfusion studies. Ensure units billed reflect the actual millicurie(s) administered (or wasted, see JW). Payers may have separate payment policies for radiopharmaceuticals and may bundle certain supplies into the global procedure payment for facility claims. Common denials occur for lack of documented medical necessity, incorrect units (mCi) or mismatch between the drug dose documented and units billed, missing physician order, or billing the drug when it was not administered. Some payers require prior authorization for nuclear cardiology studies or limit frequency — check local coverage determinations (LCDs) and payer policies.",
+  "documentation_requirements": "Medical record must include: physician order with indication, date/time of administration, identity and amount of radiopharmaceutical (mCi) given, lot number and expiration, route of administration, name/credentials of person administering, documentation of imaging protocol (stress type: exercise or pharmacologic and agent used), images and formal interpretive report correlating findings with clinical indication, and any prior authorization or medical necessity documentation if required by payer.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/unreimbursed: append when only part of a vial/dose is discarded and payer requires reporting of discarded portion (report discarded units separately per payer rules)",
+    "GP/KA etc. - Not specific to A9501 but facility/clinic-level modifiers may apply to the associated procedure; note: 26 (professional component) and TC (technical component) apply to the imaging CPT codes, not typically to the radiopharmaceutical HCPCS code itself",
+    "59 or XE/XS - Uncommonly used with the drug code; these modifiers are more relevant to procedure-level billing when distinct procedural services are provided the same day"
+  ],
+  "frequency_limitations": "Frequency limits vary by payer and LCD; many Medicare contractors and commercial payers require clinical change or new/worsening symptoms to justify repeat myocardial perfusion imaging within a short interval (commonly limited to once every 1–2 years for routine surveillance absent new symptoms). Prior authorization may be required for repeat testing or for certain indications; document changed clinical status to support repeat studies.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine or cardiology imaging lab",
+    "Freestanding nuclear cardiology or outpatient imaging center",
+    "Emergency department when rapid ischemia evaluation is needed",
+    "Inpatient hospital setting for evaluation of suspected ischemia during admission"
+  ]
+}

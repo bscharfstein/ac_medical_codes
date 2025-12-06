@@ -1,0 +1,42 @@
+{
+  "code": "73060",
+  "short_description": "X-ray exam of humerus",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 73060 describes a radiologic (x-ray) examination of the humerus, typically performed with a minimum of two views to evaluate the bone and surrounding structures. The code represents the imaging service that produces diagnostic radiographs and includes the interpretation/report when billed globally unless separated by professional (26) and technical (TC) modifiers.",
+  "clinical_context": "This service is performed to evaluate acute trauma (suspected fracture, dislocation), persistent arm pain, deformity, swelling, suspected infection or tumor of the humerus, and to follow postoperative alignment or healing. Radiographs of the humerus are usually the first-line imaging modality to confirm bony injury, guide urgent management (casting, reduction, or surgical referral), and monitor healing over time.",
+  "common_use_cases": [
+    "Acute arm trauma with focal tenderness and deformity after a fall or direct blow to assess for humeral fracture.",
+    "Post-reduction or postoperative follow-up to document alignment and hardware position of the humerus.",
+    "Evaluation of persistent upper-arm pain and limited range of motion to look for nontraumatic fractures, lytic lesions, or degenerative changes.",
+    "Assessment of suspected contusion/hematoma or osteomyelitis in the humeral shaft when plain radiographs are the indicated initial study."
+  ],
+  "example_scenarios": [
+    "A 45-year-old male slips on ice and lands on his outstretched hand; he presents with severe mid-arm pain and visible deformity. The ED orders an x-ray of the humerus (CPT 73060) to evaluate for shaft fracture.",
+    "A 72-year-old female with a history of osteoporosis presents with shoulder/upper-arm pain after a low-energy fall. Provider orders humerus x-rays (73060) to look for a proximal humerus fracture.",
+    "A patient two weeks after ORIF of a humeral shaft fracture returns for radiographic follow-up; a humerus x-ray (73060) is performed to evaluate callus formation and hardware position."
+  ],
+  "related_diagnoses": [
+    "Humeral fracture (S42.* family — e.g., S42.2x)",
+    "Contusion or soft tissue injury of upper arm (S40.*)",
+    "Pain in limb/arm (M79.6 or M25.* where appropriate)",
+    "Suspected osteomyelitis of upper limb (M86.*)",
+    "Evaluation of neoplasm/metastasis to bone (C79.5 for bone metastasis or localized bone tumor codes)"
+  ],
+  "billing_considerations": "CPT 73060 is typically a global radiology code (includes both technical and professional components) unless billed with modifier 26 (professional component) or TC (technical component). Ensure laterality modifiers (RT/LT) are used when required by the payer. Radiographs of adjacent anatomical regions (e.g., shoulder 73030 series, elbow 73080 series) may be separately reportable if medically necessary and documented; however, some payers bundle adjacent-region x-rays or deny as duplicate if medical necessity for each exam is not clear. Common denials occur for lack of an order/clinical indication, missing interpretation, billing multiple overlapping x-ray codes without justification, or excessive frequency without documentation of changed clinical status. Check payer-specific LCDs and NCCI edits for bundling rules and allowed combinations.",
+  "documentation_requirements": "Medical record should include: a dated clinician order or indication for the exam, pertinent clinical history/exam findings that justify the study, number and type of views performed, date/time of exam, comparison studies if available, name of the performing facility/technologist (technical component), a signed radiologist interpretation with findings and impression (professional component), and any modifiers used to indicate separate components (26/TC) or laterality (RT/LT). For repeat imaging or closely spaced studies, documentation must explain the medical necessity for the repeat.",
+  "common_modifiers": [
+    "26 — Professional component: use when billing only the interpreting physician's service.",
+    "TC — Technical component: use when billing only the equipment/technologist/facility portion.",
+    "RT / LT — Right or Left side designators when required by payer/local policy.",
+    "59 or X{EPSU} — Distinct procedural service when another radiographic service is performed the same day on a different anatomic area and medical necessity supports separate billing.",
+    "76 / 77 — Repeat procedure by same or different physician/other, when an identical study is repeated and the reason is documented."
+  ],
+  "frequency_limitations": "No universal national limitation for frequency, but Medicare LCDs and commercial payers may require medical necessity for repeat radiographs and may limit coverage for routine repeats within short intervals. Repeated studies without documentation of change in clinical status or specific reason (e.g., inadequate initial images, change in symptoms) are commonly denied. For postoperative or follow-up imaging, follow payer guidelines for appropriate timing and number of follow-up x-rays.",
+  "typical_settings": [
+    "Hospital emergency department / hospital outpatient radiology",
+    "Freestanding imaging center / outpatient radiology center",
+    "Physician office or clinic with on-site radiography",
+    "Urgent care centers",
+    "Ambulatory surgery centers (postoperative imaging when applicable)"
+  ]
+}

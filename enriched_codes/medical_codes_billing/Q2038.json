@@ -1,0 +1,41 @@
+{
+  "code": "Q2038",
+  "short_description": "\"Fluzone vacc, 3 yrs & >, im\"",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "HCPCS code Q2038 identifies the Fluzone influenza vaccine (Sanofi Pasteur) formulated for intramuscular administration in patients aged 3 years and older. It represents the vaccine product (drug/vaccine) itself and is reported to identify the specific manufacturer/product when billing for seasonal influenza immunization.",
+  "clinical_context": "This vaccine is an inactivated influenza vaccine given annually to prevent seasonal influenza infection and its complications, especially in older adults and people with chronic medical conditions. It is part of routine preventive care and public health influenza control, reducing hospitalizations, severe respiratory illness, and influenza-associated mortality.",
+  "common_use_cases": [
+    "Annual routine influenza immunization during flu season for adults and children age ≥3 years.",
+    "Immunization of patients with chronic conditions (e.g., COPD, diabetes, heart disease) to reduce risk of influenza-related complications.",
+    "Vaccination of healthcare workers, caregivers, or other persons in close contact with high-risk patients.",
+    "Administration during same-day preventive/wellness visits or community flu clinics.",
+    "Catch-up seasonal vaccination for eligible patients who missed earlier clinic campaigns."
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with COPD presents to his primary care clinic in October for his annual flu shot; the clinic documents administration of Fluzone and bills Q2038 for the vaccine product plus the vaccine administration code.",
+    "A 4-year-old child at a pediatric office visit for well-child care receives the seasonal Fluzone IM vaccine appropriate for age ≥3 years; the practice records manufacturer, lot number, and VIS date and bills Q2038 for the product and CPT 90461/90471 as applicable for administration.",
+    "A 45-year-old diabetic patient receives an influenza vaccine during a chronic disease management visit; the provider documents vaccine counseling and administration and bills Q2038 (product) plus the appropriate administration and, if applicable, an E/M with modifier -25."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization",
+    "J44.9 - Chronic obstructive pulmonary disease, unspecified",
+    "E11.9 - Type 2 diabetes mellitus without complications",
+    "I10 - Essential (primary) hypertension",
+    "Z00.129 - Encounter for routine child health examination without abnormal findings"
+  ],
+  "billing_considerations": "Q2038 represents the vaccine product only; administration must be billed separately using appropriate CPT administration codes (e.g., 90471 for single IM administration, 90472 for each additional vaccine, or age‑based counseling codes 90460/90461 when applicable). Medicare Part B covers influenza vaccine for eligible beneficiaries—use the Q-code and include NDC/lot information on the claim per carrier requirements. Do not bill the vaccine product if it was provided free under VFC/ public health programs and the payer prohibits billing. Watch for age-appropriate product coding (using a pediatric vs adult product code as required) and avoid duplicate billing for the same influenza season. Common denials arise from missing lot/NDC/VIS documentation, billing product but not administration (or vice versa), billing a non-covered product to Medicare without appropriate modifier/ABN, or submitting multiple vaccine product charges for the same patient/season.",
+  "documentation_requirements": "Document signed informed consent (as required by facility/state), vaccine name/brand (Fluzone), manufacturer, lot number, expiration date, NDC, dose, route (IM), anatomical site (e.g., left deltoid), date/time of administration, name/title of person who administered the vaccine, date VIS was provided to the patient/guardian, and any counseling provided. For pediatric vaccines, document parent/guardian acknowledgement and any state immunization registry entries if applicable.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable E/M service on the same day as the vaccine administration (used when billing an E/M in addition to vaccine administration/product).",
+    "59 - Distinct procedural service (rare; use only when services are unrelated and payer allows).",
+    "GA - Signed Advance Beneficiary Notice (ABN) on file (Medicare) when provider expects noncoverage and patient accepts financial liability (rare for seasonal flu which is usually covered)."
+  ],
+  "frequency_limitations": "Most payers, including Medicare Part B, cover one influenza vaccine per influenza season (typically defined by payer policy). Annual administration is standard and medically appropriate per CDC guidance. Additional doses in the same season are generally denied unless supported by clinical rationale (documented medical necessity) and payer policy.",
+  "typical_settings": [
+    "Physician office / primary care clinic",
+    "Pediatric clinic",
+    "Pharmacy / community immunization clinic",
+    "Hospital outpatient clinic / ambulatory care",
+    "Public health clinic / workplace vaccination programs"
+  ]
+}

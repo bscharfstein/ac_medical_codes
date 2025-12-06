@@ -1,0 +1,40 @@
+{
+  "code": "0246U",
+  "short_description": "Rbc dna gnotyp 16 bld groups",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0246U is a PLA (proprietary laboratory analyses) molecular pathology code describing DNA-based red blood cell (RBC) genotyping that determines a panel of approximately 16 blood group antigens. The service analyzes a patient’s genomic DNA (usually from blood) to predict RBC antigen phenotype for transfusion compatibility, antigen matching, or resolution of serologic discrepancies.",
+  "clinical_context": "RBC DNA genotyping is performed when serologic blood typing is unreliable or incomplete (for example after recent transfusion, in patients with autoantibodies, or when rare/inconclusive serologic results occur). It guides selection of antigen-negative blood for transfusion, helps manage chronically transfused patients (e.g., sickle cell disease), and supports prenatal/alloimmunization workups by identifying antigen profiles that cannot be determined serologically.",
+  "common_use_cases": [
+    "Patients who have received recent transfusions (recent donor RBCs mask native phenotype) where serologic typing is unreliable",
+    "Chronically transfused patients (sickle cell disease, thalassemia) requiring extended antigen-matched blood to prevent alloimmunization",
+    "Patients with panreactive autoantibodies or positive direct antiglobulin test (DAT) where antigen typing by serology is not possible",
+    "Investigation of discrepant or weak serologic typing results or when rare antigen typing is needed",
+    "Pre-transfusion planning for patients with known alloantibodies or complex transfusion histories"
+  ],
+  "example_scenarios": [
+    "A 22-year-old woman with sickle cell disease on chronic transfusion therapy requires ongoing transfusion support. Because serologic phenotype may be altered by recent transfusions, RBC DNA genotyping for a 16-antigen panel (0246U) is ordered to identify her true antigen profile and select antigen-matched units.",
+    "A trauma patient arrives with unknown transfusion history and tests positive on DAT; serologic typing is inconclusive. The transfusion service orders RBC DNA genotyping (0246U) to determine the patient’s antigen profile and locate compatible blood.",
+    "A pregnant patient has an alloantibody with unclear clinical significance and ambiguous serologic results. Her provider orders RBC DNA genotyping (0246U) to clarify fetal risk and maternal antigen status to guide perinatal management."
+  ],
+  "related_diagnoses": [
+    "D57.1 — Sickle cell disease without crisis (chronic transfusion management and alloimmunization prevention)",
+    "D56.9 — Thalassemia, unspecified (chronic transfusion needs / phenotype determination)",
+    "O36.1- — Maternal care for known or suspected isoimmunization (maternal/fetal alloimmunization workup)",
+    "Alloimmunization due to prior transfusion or pregnancy (historical/clinical condition often documented without a single specific code)"
+  ],
+  "billing_considerations": "0246U is a PLA (U-code) for a DNA-based RBC genotyping panel; payers vary in coverage—many require documentation of medical necessity (e.g., recent transfusion, positive DAT, alloantibody, or serologic inability to type). Do not bill this test as routine screening; denials commonly occur for missing clinical indication. Avoid double-billing: do not separately bill serologic antigen tests for the same antigens when the genotyping panel already reports them, unless payer policy permits. Check payer/LCD/NCD policies and individual contract terms for coverage, prior authorization, and allowable place of service rules. When the test is performed by an outside reference lab, use the appropriate reference-lab modifier per payer policy. Common denial reasons include lack of medical necessity, absence of supporting transfusion/serology record, coding the wrong PLA vs CPT code, or billing duplicate antigen testing.",
+  "documentation_requirements": "Order requisition with clinical indication (e.g., recent transfusion date, positive DAT, presence of alloantibodies, chronic transfusion history); prior serologic typing and transfusion history; signed/dated laboratory report including methods, genes/alleles tested, interpretation, and limitations; physician’s note supporting medical necessity and how results will change management; CLIA certification/license for performing laboratory and, if applicable, documentation of testing at reference lab.",
+  "common_modifiers": [
+    "90 — Reference laboratory (when an outside/reference lab performs the test and payer requires designation)",
+    "TC — Technical component (when biller is only billing the technical component and payer accepts separate TC/26 billing)",
+    "26 — Professional component (rare for most molecular PLA tests unless separate interpretation by pathologist is billed)",
+    "91 — Repeat clinical diagnostic laboratory test (use only if explicitly repeating a test for a medical reason and payer allows)"
+  ],
+  "frequency_limitations": "Most payers expect RBC genotyping to be performed as clinically indicated rather than on a set routine schedule; a baseline genotype is typically sufficient unless the patient is subsequently transfused with donor cells, develops new alloantibodies, or clinical circumstances change. Medicare and many private payers require clear documentation of medical necessity (e.g., recent transfusion within prior 3 months or serologic inability to type) — check local coverage determinations (LCDs) and payer policies for specific frequency/coverage rules.",
+  "typical_settings": [
+    "Hospital transfusion service / blood bank",
+    "Reference clinical molecular laboratories",
+    "Academic medical centers with specialized hematology/transfusion services",
+    "Outpatient hematology clinics coordinating extended antigen matching"
+  ]
+}

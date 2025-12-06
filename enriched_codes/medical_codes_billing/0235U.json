@@ -1,0 +1,40 @@
+{
+  "code": "0235U",
+  "short_description": "Pten full gene analysis",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0235U is a Category III molecular pathology code that describes full-gene analysis of the PTEN gene (germline) to detect sequence variants across the coding region and commonly interrogated intronic/ regulatory regions. The service represents comprehensive testing (typically by next-generation sequencing and/or Sanger confirmation, with or without reflex deletion/duplication analysis depending on the lab) performed by a CLIA-certified laboratory to identify pathogenic or likely pathogenic variants in PTEN.",
+  "clinical_context": "PTEN is a tumor suppressor gene; germline PTEN pathogenic variants cause PTEN hamartoma tumor syndrome (including Cowden syndrome) and are associated with increased risks of breast, thyroid, endometrial cancers and benign hamartomatous growths. Testing is performed for diagnostic confirmation in patients with characteristic clinical features, for risk assessment and management, and for cascade testing of at-risk family members. Results inform surveillance, risk-reducing strategies, targeted therapy decisions in some contexts, and genetic counseling.",
+  "common_use_cases": [
+    "Diagnostic evaluation of individuals meeting clinical criteria for PTEN hamartoma tumor syndrome / Cowden syndrome (multiple hamartomas, mucocutaneous lesions, macrocephaly).",
+    "Genetic evaluation of individuals with early-onset or multiple primary breast or thyroid cancers when PTEN-associated syndrome is suspected.",
+    "Molecular workup of children with autism spectrum disorder and macrocephaly to evaluate for PTEN-related etiology.",
+    "Cascade testing of at-risk relatives after a pathogenic PTEN variant is identified in a proband."
+  ],
+  "example_scenarios": [
+    "A 28-year-old woman with multiple trichilemmomas, oral mucosal papillomas, macrocephaly and a family history of early-onset breast cancer: PTEN full gene analysis ordered to confirm a diagnosis of Cowden syndrome and guide enhanced cancer surveillance.",
+    "A 4-year-old boy with autism spectrum disorder and head circumference >98th percentile (macrocephaly): PTEN full gene analysis ordered as part of the genetic evaluation for neurodevelopmental disorder with macrocephaly.",
+    "A 35-year-old man with thyroid follicular carcinoma and multiple benign hamartomatous skin lesions and no BRCA1/2 alterations: PTEN full gene analysis ordered to assess for a hereditary PTEN-associated tumor predisposition syndrome."
+  ],
+  "related_diagnoses": [
+    "Z15.01 (Genetic susceptibility to malignant neoplasm of breast)",
+    "Z80.3 (Family history of malignant neoplasm of breast)",
+    "Q87.89 (Other specified congenital malformation syndromes, not elsewhere classified) — used for syndromic diagnoses such as PTEN hamartoma tumor syndrome",
+    "F84.0 (Autistic disorder) — when testing in ASD with macrocephaly",
+    "Z85.3 (Personal history of malignant neoplasm of breast)"
+  ],
+  "billing_considerations": "0235U is a Category III (temporary) CPT code; payer recognition, reimbursement and pricing vary widely. Many commercial payers and Medicare contractors require demonstration of medical necessity and prior authorization; some payers may not recognize the Category III code and require billing under an appropriate molecular pathology CPT (or unlisted molecular pathology code 81479) or may deny as experimental if policy not met. Labs often bundle sequencing and deletion/duplication analyses into a single report—verify whether the lab bills a single composite code or multiple procedure codes. Common denial reasons include lack of documented medical necessity (no syndrome criteria or inadequate family history), absence of genetic counseling/informed consent, use of an unrecognized code, duplicate testing, and billing without CLIA certification documentation. Always check payer-specific molecular pathology and hereditary cancer testing policies and local coverage determinations (LCDs) such as MolDx policies.",
+  "documentation_requirements": "Medical record must document the clinical indication and signs/symptoms meeting medical-necessity criteria (e.g., clinical features of Cowden syndrome, autism with macrocephaly, early-onset cancer), relevant personal and family cancer/pedigree history, ordering provider rationale, informed consent for genetic testing, pre- or post-test genetic counseling notes (if required by payer), specimen source and collection details, CLIA-certified lab name and accession, test methodology (e.g., NGS with Sanger confirmation, MLPA if deletion/duplication performed) and full lab report with interpretation and recommended management implications. Retain prior authorization approvals and any payer-specific forms.",
+  "common_modifiers": [
+    "26 (Professional component) — when reporting the interpretation/professional component separate from the performing laboratory",
+    "TC (Technical component) — when billing only the laboratory/technical component",
+    "90 (Reference lab) — when a non-participating/reference laboratory performed the test and the payer accepts modifier 90",
+    "59 (Distinct procedural service) — rarely used; only when a separate, unrelated service is performed the same day and documentation supports distinct service"
+  ],
+  "frequency_limitations": "Most payers allow germline PTEN full-gene testing once per patient unless new clinical information or new testing methodologies justify repeat testing; many payers require prior authorization and will not cover routine repeated testing or duplicate panels. Coverage policies differ by payer and Medicare contractor—check applicable LCDs/MolDx policy for hereditary cancer gene testing and specific frequency/medical necessity criteria. Cascade testing of family members may have different coverage rules.",
+  "typical_settings": [
+    "Clinical molecular diagnostic laboratory (CLIA-certified) — send-out or in-house",
+    "Academic medical center / molecular genetics laboratory",
+    "Hospital outpatient laboratory",
+    "Genetics clinic or specialized hereditary cancer clinic (tests often ordered from clinic and sent to reference lab)"
+  ]
+}

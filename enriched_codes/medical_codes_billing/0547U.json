@@ -1,0 +1,40 @@
+{
+  "code": "0547U",
+  "short_description": "Neurflmnt lt chn cleia plsm",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0547U is a proprietary laboratory analysis (PLA) code for measurement of neurofilament light chain (NfL) concentration in plasma using a chemiluminescent enzyme immunoassay (CLEIA) method. The code represents a quantitative biomarker assay intended to detect and quantify axonal/neuronal injury from a plasma specimen sent to a CLIA-certified laboratory.",
+  "clinical_context": "Plasma NfL is a circulating biomarker of neuro-axonal damage used to aid in diagnosis, prognosis, and monitoring of neurologic diseases and acute neuronal injury. It is used in contexts such as neurodegenerative disorders (e.g., ALS, Alzheimer's disease), multiple sclerosis disease activity assessment, and evaluation of traumatic brain injury or other causes of acute neuronal injury. Results are interpreted alongside clinical findings and other diagnostic tests to inform management decisions.",
+  "common_use_cases": [
+    "Assessing neuronal injury or disease activity in patients with suspected or established neurodegenerative disorders (e.g., ALS, atypical parkinsonism, Alzheimer disease)",
+    "Monitoring disease activity or treatment response in multiple sclerosis when clinical or MRI findings are equivocal",
+    "Supporting evaluation of patients after traumatic brain injury or concussion to estimate axonal injury severity",
+    "Distinguishing neurodegenerative or inflammatory CNS processes from functional/psychiatric presentations when clinical picture is unclear",
+    "Serial monitoring of neuroaxonal damage in clinical trials or biomarker-driven therapeutic decisions"
+  ],
+  "example_scenarios": [
+    "A 52-year-old patient with progressive limb weakness and fasciculations: the neurologist orders plasma NfL (CLEIA) to support suspected ALS and establish a biomarker baseline prior to further electrophysiologic and genetic testing.",
+    "A 34-year-old with relapsing–remitting MS and ambiguous MRI activity: plasma NfL is ordered to help determine whether subclinical axonal injury is ongoing and to support the decision to escalate disease‑modifying therapy.",
+    "A 20-year-old athlete evaluated after a moderate concussion with persistent cognitive symptoms: plasma NfL is sent to assess the extent of axonal injury and to assist in return‑to‑play and rehabilitation planning."
+  ],
+  "related_diagnoses": [
+    "G35 – Multiple sclerosis",
+    "G12.21 – Amyotrophic lateral sclerosis (ALS)",
+    "G30.9 – Alzheimer disease, unspecified",
+    "S06.0X* – Concussion (use appropriate 7th character for encounter)",
+    "R41.3 – Other amnesia and cognitive disturbances / R41.89 – Other symptoms and signs involving cognitive functions"
+  ],
+  "billing_considerations": "0547U is a PLA (U) code and should be billed as the specific test performed; confirm payer recognition of the PLA code and reimbursement policy. Ensure the performing lab's CLIA number is on the claim where required. Common denials occur for lack of documented medical necessity, incorrect specimen type (test requires plasma), or duplicate testing (same analyte already billed). Some payers require pre-authorization or limit coverage to specified indications (e.g., not for screening or purely research use). When the test is a send-out, include place of service and performing laboratory details; do not bill this test in addition to another code that represents the same analyte by a different method (duplicate billing).",
+  "documentation_requirements": "Order with clinical indication and supporting history (symptoms, suspected diagnosis, or reason for monitoring); documentation of specimen source and collection time (plasma, collection tube type, date/time); performing laboratory name and CLIA number; result report with numeric value and reference range or interpretive guidance; clinician notes linking the test result to patient management decisions (diagnosis, treatment changes, monitoring plan); signed physician order or electronic equivalent.",
+  "common_modifiers": [
+    "90 — Reference laboratory (use when the test is performed by an outside/reference laboratory)",
+    "91 — Repeat clinical diagnostic lab test (use when the identical test is repeated on the same patient on the same date of service and payer allows)",
+    "59 (or XU) — Distinct procedural service (rare for lab tests; only if payer requires to indicate a separate and distinct service and clinical justification exists)"
+  ],
+  "frequency_limitations": "No universal Medicare-specific frequency rule for this PLA code, but many commercial payers require clear medical necessity for repeat testing and may limit frequency (e.g., only when clinically indicated such as new symptoms, treatment change, or defined monitoring intervals). Repeated testing without documented indication commonly triggers prior authorization requests or denials.",
+  "typical_settings": [
+    "Hospital outpatient laboratory (send‑out or in‑house reference lab)",
+    "Independent commercial/reference laboratory (most common for proprietary PLA CLEIA assays)",
+    "Neurology clinic with specimen collection and send‑out to a reference lab",
+    "Academic medical center or clinical research setting (if used for trial biomarker endpoints)"
+  ]
+}

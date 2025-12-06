@@ -1,0 +1,39 @@
+{
+  "code": "97605",
+  "short_description": "Neg press wound tx < 50 cm",
+  "category": "Physical/Occupational Therapy & Speech-Language Pathology",
+  "detailed_description": "CPT 97605 describes a single session of negative pressure wound therapy (NPWT) using a disposable, single-use device for wounds with a total surface area less than 50 square centimeters. The code includes topical application(s), wound assessment, dressing application and instruction(s) for ongoing care performed by a clinician during that encounter.",
+  "clinical_context": "NPWT is used to promote wound healing by applying controlled sub-atmospheric pressure to the wound bed to remove exudate, reduce edema, increase perfusion and stimulate granulation tissue. It is commonly employed for chronic non-healing ulcers (pressure, diabetic, venous), acute traumatic or post-surgical dehisced wounds, and other wounds that have failed conventional moist wound therapy. NPWT is part of a broader wound care plan and may be used when medical necessity is documented and less complex therapies have been attempted or are inappropriate.",
+  "common_use_cases": [
+    "Application of a disposable NPWT device to a small diabetic foot ulcer (<50 cm2) after debridement and dressing change in an outpatient wound clinic.",
+    "Treatment session for a sacral pressure ulcer under 50 cm2 where clinician performs wound assessment, applies the disposable NPWT dressing and provides patient/caregiver instruction.",
+    "Management of a small post-operative dehisced incision with a single-use NPWT system to manage drainage and promote granulation."
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient with type 2 diabetes and a 3 cm x 2 cm plantar foot ulcer that has not improved with standard dressings; the wound care clinician measures the wound, performs cleansing and applies a disposable NPWT device (97605) with instructions for ongoing care.",
+    "A 79-year-old nursing home resident with a stage 3 sacral pressure ulcer measuring 4 cm x 4 cm (16 cm2); the outpatient wound nurse changes the NPWT dressing using a disposable system and documents wound status and plan (bill 97605).",
+    "A 54-year-old with a 3 cm post-surgical wound dehiscence after abdominal surgery; after evaluation and wound care, a clinician applies a single‑use negative pressure dressing and records the assessment and patient education."
+  ],
+  "related_diagnoses": [
+    "L89.153 — Pressure ulcer of sacral region, stage 3 (example condition: pressure ulcer)",
+    "L97.421 — Non-pressure chronic ulcer of right calf (example condition: chronic lower-extremity ulcer)",
+    "E11.621 — Type 2 diabetes mellitus with foot ulcer (diabetic foot ulcer)",
+    "I83.019 — Varicose veins of unspecified lower extremity with ulcer (venous stasis ulcer)",
+    "T81.31XA — Disruption of external operation (surgical) wound, initial encounter (post-surgical wound dehiscence)"
+  ],
+  "billing_considerations": "97605 is per session and should be selected only when a disposable NPWT device is used and the wound area is <50 cm2; 97606 is used for wounds ≥50 cm2. Do not report 97605 and 97606 together on the same date for the same patient. Many payers consider supplies and dressing changes included in the CPT; billing separate HCPCS/DME codes for the same disposable NPWT device (pump/dressing kits) may be denied or considered duplicate. Debridement (11042–11047) and wound cultures are separately reportable if fully documented, but bundling rules vary—check payer/local coverage determination (LCD). Common denials arise from lack of wound measurements, unclear device type (disposable vs durable/DME), missing medical necessity (no trial of standard therapy), or inappropriate frequency. Prior authorization may be required by some insurers.",
+  "documentation_requirements": "Record the wound location, length/width (and calculate surface area in cm2), depth, stage/description, amount/type of exudate, presence/absence of infection, rationale for NPWT (medical necessity), prior treatments and response, specific device used (disposable single‑use), details of procedure performed (cleansing, debridement if done), dressing applied, frequency/timing of planned changes, patient/caregiver instruction, and clinician signature with date/time. If debridement is billed separately, document extent, technique, and time spent.",
+  "common_modifiers": [
+    "25 — Significant, separately identifiable E/M service on the same day as 97605 (use when E/M meets requirements and is unrelated to the wound procedure)",
+    "59 (or XU/XS/XE) — Distinct procedural service when another procedure on same day is unrelated (use cautiously and per payer guidance)",
+    "52 — Reduced services (if a reduced NPWT session is performed)",
+    "LT/RT — Left/Right modifiers may be used if payer requires laterality for extremity wounds"
+  ],
+  "frequency_limitations": "Frequency and coverage rules vary by payer and local coverage determination. Many payers will reimburse NPWT sessions based on clinical need and typically expect documentation supporting periodic reassessment (commonly every 48–72 hours for dressing changes in outpatient settings); some payers limit the number of reimbursable sessions or require prior authorization for prolonged therapy. Medicare LCDs require demonstration of medical necessity, wound measurements, prior conservative therapy (when appropriate), and ongoing documentation of progress; check the applicable LCD and payer policy for exact limits.",
+  "typical_settings": [
+    "Outpatient wound care clinic / physician office (wound center)",
+    "Hospital outpatient department (OPD)",
+    "Home health visits / hospice when a clinician provides NPWT dressing application",
+    "Long-term care / skilled nursing facility when provided by an overseeing clinician"
+  ]
+}

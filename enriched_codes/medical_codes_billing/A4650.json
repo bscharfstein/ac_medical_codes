@@ -1,0 +1,39 @@
+{
+  "code": "A4650",
+  "short_description": "Implant radiation dosimeter",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "HCPCS code A4650 describes an implant radiation dosimeter — a small device (for example, a TLD, MOSFET or other in vivo dosimeter) that is placed in or adjacent to tissue/organs to measure radiation dose delivered from an implanted or external source. The code represents the supply item (each dosimeter) used to perform in vivo dosimetry during radiation therapy procedures such as brachytherapy or intraoperative radiation and is billed per unit/device.",
+  "clinical_context": "In vivo or implanted radiation dosimeters are used to verify the dose actually delivered to a specific anatomic site during radiation therapy, to detect dose deviations, and to improve patient safety and treatment accuracy. They are most commonly used during brachytherapy, intraoperative radiation therapy (IORT), or specialized external-beam procedures when internal dose verification is needed to protect critical structures or to document delivered dose for quality assurance and troubleshooting.",
+  "common_use_cases": [
+    "Prostate brachytherapy: placement of a dosimeter near the prostate or urethra to verify seed implant dose.",
+    "Head and neck or gynecologic brachytherapy: implanted or adjacent dosimeter to confirm dose to mucosa or nearby organs at risk.",
+    "Intraoperative radiation therapy (IORT): temporary implanted dosimeter to measure dose to tissues during a single intraoperative treatment.",
+    "Complex external-beam treatments where an implanted detector is required to validate dose to a critical structure (e.g., spinal cord, optic apparatus)."
+  ],
+  "example_scenarios": [
+    "A 68-year-old male undergoes low-dose-rate (LDR) prostate brachytherapy. A MOSFET dosimeter is implanted adjacent to the urethra to measure dose during and immediately after seed placement — A4650 billed for the implanted dosimeter device.",
+    "A 55-year-old female receiving gynecologic high-dose-rate (HDR) brachytherapy has a small TLD placed in the vaginal cuff to verify mucosal dose during the procedure; the facility bills A4650 for the TLD supply (one unit).",
+    "During an abdominal tumor resection with planned intraoperative radiation therapy, a temporary implant dosimeter is placed near the bowel to record the delivered dose; A4650 is used to report each dosimeter implanted."
+  ],
+  "related_diagnoses": [
+    "C61 – Malignant neoplasm of prostate",
+    "C50.9 – Malignant neoplasm of breast, unspecified",
+    "C53.9 – Malignant neoplasm of cervix uteri, unspecified",
+    "C71.9 – Malignant neoplasm of brain, unspecified",
+    "C67.9 – Malignant neoplasm of bladder, unspecified"
+  ],
+  "billing_considerations": "A4650 is a supply HCPCS code and may be subject to payer-specific rules: many payers bundle in vivo dosimetry supplies into overarching radiation therapy or brachytherapy reimbursement and will not separately reimburse the device; others allow separate payment when documentation supports medical necessity. Common denial reasons include lack of documentation tying the dosimeter to a billed radiation procedure, billing multiple units without justification, or payer policy that considers the device part of the global/radiation therapy package. Verify local MAC and commercial payer policies — some payers require use of general supply code 99070 or have specific guidance for in vivo dosimetry. Ensure correct place of service and that units billed equal devices used/removed. When the device is implanted temporarily and removed during the same operative episode, some payers may expect billing under the procedure rather than a separate supply code.",
+  "documentation_requirements": "Medical record must show the physician order for in vivo dosimetry, indication/medical necessity, description of the device (type: MOSFET/TLD/other), date/time of placement and removal (if applicable), an operative or treatment note describing placement site, link to the radiation treatment (e.g., brachytherapy or IORT session), the dosimetry report with measured dose values and interpretation, device identifiers/serial numbers if available, and quantity used. Include consent for implantation if required and billing-level documentation tying the unit count to devices used.",
+  "common_modifiers": [
+    "59 (Distinct procedural service) – Rarely used; may be applied if the dosimeter supply is being reported as a distinct service separate from other supplies/procedures on the same day, but use cautiously and only when documentation supports a separate service.",
+    "GA (Waiver of liability statement issued as required by payer) – If Medicare coverage is expected to be denied and an ABN has been signed.",
+    "RT/LT – Occasionally used if payer requires laterality reporting for the anatomic location of the dosimeter (check payer policy); typically not required for supply codes."
+  ],
+  "frequency_limitations": "Coverage/frequency varies by payer. Medicare and many commercial plans will only permit A4650 when medically necessary per treatment episode (e.g., one per implanted measurement or per implant procedure); repeated billing requires documentation justifying additional devices. Some payers explicitly consider in vivo dosimetry supplies part of the radiation therapy package and do not allow separate payment at any frequency. Always confirm specific payer frequency limits and medical necessity requirements before billing.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Ambulatory surgery center (for brachytherapy/IORT procedures)",
+    "Physician-owned radiation oncology clinic",
+    "Inpatient operating room when IORT or surgical implantation is performed"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "R0070",
+  "short_description": "Transport portable x-ray",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "R0070 is an HCPCS Level II code that describes the transport of portable x-ray equipment and personnel to the patient’s location (per trip) so that radiographic imaging can be performed at the bedside or other non-radiology department site. It reimburses the travel/transport component for bringing a portable radiography unit to the patient, and is billed in addition to the radiographic CPT/HCPCS procedure codes when separately payable by the payer.",
+  "clinical_context": "Portable x-ray transport is used when a patient cannot be safely or reasonably moved to the radiology department because of clinical instability, infection control isolation, immobility, or logistical barriers. The service supports diagnosis and management of acute conditions (for example, suspected pneumonia, congestive heart failure, fractures) as well as monitoring of lines/tubes and postoperative or critically ill patients where bedside imaging is required.",
+  "common_use_cases": [
+    "Inpatient or ED patient too unstable to transport to the radiology suite (e.g., mechanically ventilated or hemodynamically unstable).",
+    "Nursing home or long-term care resident requiring a chest x‑ray for suspected pneumonia where transport to hospital imaging is not feasible.",
+    "Postoperative or trauma patient in ICU where repeated bedside radiographs (chest, abdomen) are needed to check lines/tubes or fractures.",
+    "Isolation or infection-control precautions (e.g., highly contagious patient) where portable imaging is preferred to limit transport."
+  ],
+  "example_scenarios": [
+    "An 82-year-old nursing home resident with acute shortness of breath and fever; the physician orders a portable chest x‑ray because the resident cannot be safely transferred to the outpatient radiology suite — R0070 billed for the transport plus the chest x‑ray CPT code.",
+    "A postoperative ICU patient on multiple infusions and mechanical ventilation requires daily portable chest x‑rays to confirm line and tube placement; each trip of the portable unit to the ICU may be documented and billed using R0070 in conjunction with the appropriate chest x‑ray CPT code.",
+    "A fall at a skilled nursing facility with suspected hip fracture where the facility requests a portable hip x‑ray because the resident cannot be moved — transport of the portable unit per trip is billed with R0070 plus the applicable musculoskeletal x‑ray CPT code."
+  ],
+  "related_diagnoses": [
+    "J18.9 - Pneumonia, unspecified organism",
+    "I50.9 - Heart failure, unspecified (for acute CHF evaluation and CXR)",
+    "S72.* - Fracture of femur/hip region (hip fracture or suspected fracture)",
+    "R07.9 - Chest pain, unspecified",
+    "Z74.01 / Z74.09 - Need for assistance with personal care (used to support inability to ambulate/transport in some facility settings)"
+  ],
+  "billing_considerations": "Payer policies vary widely. Key considerations: R0070 is intended to be billed in addition to the radiographic procedure codes (CPT) when the carrier recognizes a separate transport charge; many hospital inpatient settings and some payers consider transport/baseline facility charges bundled into the facility’s global rate and will deny R0070. Common denials occur for lack of documentation that the patient could not be transported, duplicate billing when the facility already billed a technical component, or when the payer requires alternative HCPCS/CPT handling. Verify each payer’s policy (Medicare Administrative Contractor (MAC) and commercial payers) before billing and check whether the transport is payable per trip or per visit.",
+  "documentation_requirements": "Documentation must include: a physician or qualified practitioner’s order for the portable x‑ray, clinical reason why transport to radiology was inappropriate or unsafe (e.g., hemodynamic instability, isolation), date/time of the portable unit trip, location of service (room/bed), the type of imaging performed and number of images/views, name of the technologist, and the radiologist’s interpretation report. If billed multiple times, documentation must support each separate trip (distinct dates/times/reasons).",
+  "common_modifiers": [
+    "26 – Professional component (applies to the interpreting physician’s fee for the imaging CPT, not to R0070 itself).",
+    "TC – Technical component (applies to the imaging CPT when billing the facility or technologist’s portion; R0070 is a separate HCPCS transport code and typically not appended with TC/26).",
+    "59 (Distinct procedural service) – Rarely used to indicate distinct service when payer requires separation from other services; use cautiously and only when documentation supports a distinct transport event."
+  ],
+  "frequency_limitations": "There is no universal frequency rule for R0070; many payers require clear medical necessity each time a portable unit is brought to the bedside. Medicare and MACs may deny repetitive billing if the service is considered routine or bundled into facility payment. Some payers will only permit one transport charge per day or per visit unless separate medically necessary trips are documented. Always check specific payer policy for limits and if preauthorization is required.",
+  "typical_settings": [
+    "Hospital inpatient wards and intensive care units (ICU)",
+    "Emergency department (when patient cannot be moved)",
+    "Skilled nursing facility / long-term care facility",
+    "Home health or hospice settings (depending on payer policy)",
+    "Rehabilitation facilities and outpatient clinics for immobile patients"
+  ]
+}

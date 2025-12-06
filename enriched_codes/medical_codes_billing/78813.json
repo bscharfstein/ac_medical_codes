@@ -1,0 +1,42 @@
+{
+  "code": "78813",
+  "short_description": "PET image full body",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78813 describes a whole‑body positron emission tomography (PET) imaging study — a nuclear medicine procedure that acquires physiologic images of metabolic activity across the body (typically using an F-18 FDG or other PET radiotracer). The code represents the technical acquisition and associated imaging for a full‑body PET exam and is reported separately from professional interpretation (26) or technical component (TC) when appropriate.",
+  "clinical_context": "Whole‑body PET is most commonly used in oncology for staging, restaging, detection of metastatic disease, and assessment of treatment response by identifying areas of abnormal radiotracer uptake. It also has roles in evaluating fever/unknown infection, selected neurologic or cardiac indications with appropriate tracers, and in situations where conventional imaging is non‑diagnostic. The study informs prognosis, guides biopsy or radiation planning, and can change management by identifying occult disease.",
+  "common_use_cases": [
+    "Initial staging of known malignancy (e.g., non‑small cell lung cancer) to detect regional and distant metastases",
+    "Restaging or evaluation for recurrent disease when tumor markers rise or symptoms suggest relapse",
+    "Assessment of treatment response following chemotherapy, immunotherapy or radiation",
+    "Workup of an unknown primary with suspected metastatic disease on conventional imaging",
+    "Guidance for targeted biopsy or radiation therapy planning when PET identifies metabolically active lesions"
+  ],
+  "example_scenarios": [
+    "A 63‑year‑old smoker with newly diagnosed non‑small cell lung cancer undergoes a whole‑body FDG PET/CT (78813) for initial staging to evaluate for nodal and distant metastases prior to surgical planning.",
+    "A 45‑year‑old with diffuse B‑cell lymphoma and rising lactate dehydrogenase after chemotherapy has a whole‑body PET to assess for residual metabolically active disease and help determine next therapy.",
+    "A 70‑year‑old with prior colon cancer and new focal bone pain has a whole‑body PET to evaluate for metastatic spread when CT was inconclusive."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung (lung cancer staging)",
+    "C77.9 — Secondary malignant neoplasm of lymph node, unspecified (suspected nodal metastasis)",
+    "C81.90 — Hodgkin lymphoma, unspecified (staging/restaging of lymphoma)",
+    "C50.9 — Malignant neoplasm of breast, unspecified (staging or suspected recurrence)",
+    "R97.8 — Other abnormal tumor markers (evaluation for recurrent or metastatic disease)"
+  ],
+  "billing_considerations": "Report 78813 with the appropriate modifier for professional (26) or technical component (TC) when splitting services. Radiopharmaceuticals are billed separately under HCPCS level II codes and must match the tracer documented in the chart. When PET is performed with a low‑dose CT for attenuation correction the CT is often considered integral; a separate CT CPT may not be payable unless a diagnostic‑quality CT is performed with distinct clinical indications and documented protocols. Common denials arise from lack of prior authorization, insufficient documentation of medical necessity (diagnosis does not support PET), incorrectly billed bundled CT, or missing radiopharmaceutical charges. Verify payer‑specific policies and LCD/NCDs for covered indications and documentation rules prior to billing.",
+  "documentation_requirements": "Order with clear clinical indication and relevant ICD‑10 diagnosis; prior authorization documentation when required; written report including technique (radiotracer, dose, route, time of injection), imaging regions covered, acquisition parameters, comparison studies, findings and impression, and the interpreting physician's signature. For PET/CT, document whether CT was low‑dose attenuation correction only or diagnostic (with contrast, acquisition parameters). Keep radiopharmaceutical lot, dose, manufacturer, and administration record in the chart.",
+  "common_modifiers": [
+    "26 — Professional component (interpretation) when professional and technical components are billed separately",
+    "TC — Technical component when only the equipment/staff/film are billed",
+    "59 — Distinct procedural service when a separate, unrelated imaging service is performed on the same day (use cautiously per payer rules)",
+    "52 — Reduced services when a study is partially completed (document reason and extent of reduced service)",
+    "GY — Item or service statutorily excluded or does not meet definition of any Medicare benefit (use only if payer directs)"
+  ],
+  "frequency_limitations": "Coverage and frequency vary by payer and indication. Many payers require prior authorization and will limit repeat whole‑body PET scans without new or changed clinical information (commonly must show change in symptoms, rising tumor markers, or interval therapy). Some policies specify specific intervals by diagnosis (e.g., staging vs. surveillance) — always check the payer’s LCD/NCD and prior authorization rules before scheduling.",
+  "typical_settings": [
+    "Hospital outpatient imaging departments (PET/CT suites)",
+    "Freestanding nuclear medicine/PET imaging centers",
+    "Academic medical centers and cancer centers",
+    "Large multispecialty radiology centers affiliated with oncology services"
+  ]
+}

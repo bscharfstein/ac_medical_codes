@@ -1,0 +1,40 @@
+{
+  "code": "0113U",
+  "short_description": "Onc prst8 pca3&tmprss2-erg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0113U describes a molecular diagnostic urine-based assay that detects prostate cancer–associated biomarkers PCA3 (prostate cancer antigen 3) and the TMPRSS2-ERG gene fusion to help assess the likelihood of clinically significant prostate cancer. The code represents a clinical laboratory service for analytic measurement and reporting of these biomarkers (typically combined into a risk score) performed by a CLIA-certified laboratory.",
+  "clinical_context": "This assay is used for diagnostic risk stratification in men being evaluated for prostate cancer, commonly when PSA is elevated or clinical findings are equivocal. Results are intended to inform decisions about whether to proceed with initial or repeat prostate biopsy, and can also support active surveillance decisions; its role is adjunctive to PSA, DRE, imaging (e.g., MRI) and clinical judgment.",
+  "common_use_cases": [
+    "Man with persistently elevated but borderline PSA (e.g., 4–10 ng/mL) and equivocal clinical exam to determine need for initial biopsy.",
+    "Patient with prior negative prostate biopsy and ongoing elevated PSA to decide whether repeat biopsy is indicated.",
+    "Risk stratification to support decision-making for active surveillance versus definitive treatment in low-risk prostate cancer.",
+    "Adjunct to multiparametric MRI and clinical parameters when biopsy decision is uncertain."
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with PSA 6.3 ng/mL and normal DRE; prostate MRI is indeterminate. The urologist orders the PCA3/TMPRSS2-ERG urine assay to help determine whether to proceed with prostate biopsy.",
+    "A 68-year-old man had a negative prostate biopsy 9 months ago but continues to have rising PSA (from 5.0 to 7.2 ng/mL). The clinician orders the PCA3/TMPRSS2-ERG test to assess risk and guide whether to perform repeat biopsy.",
+    "A 70-year-old man diagnosed with low-risk prostate cancer (Gleason 6) is considering active surveillance. The clinician uses the PCA3/TMPRSS2-ERG result as additional information when counseling about surveillance versus treatment."
+  ],
+  "related_diagnoses": [
+    "R97.20 - Elevated prostate specific antigen [PSA] (unspecified)",
+    "Z12.5 - Encounter for screening for malignant neoplasm of prostate",
+    "N40.0 - Enlarged prostate with lower urinary tract symptoms (benign prostatic hyperplasia)",
+    "C61 - Malignant neoplasm of prostate (used when monitoring known prostate cancer)",
+    "Z85.46 - Personal history of malignant neoplasm of prostate (used in surveillance contexts)"
+  ],
+  "billing_considerations": "0113U is a PLA/unique laboratory code and coverage varies by payer; many commercial payers and Medicare contractors may require medical necessity documentation or consider molecular prostate assays investigational. The test is billed by the performing CLIA-certified/reference lab; ensure correct billing entity and that specimen collection, transport, and test performance are compliant with CLIA. Common denial reasons include lack of documented clinical indication (no elevated PSA/abnormal DRE or prior biopsy), billing by ordering provider instead of performing lab, or bundling/duplicate testing (billing similar genomic/protein assays for the same indication). Confirm payer-specific policies — some payers limit coverage to scenarios such as prior negative biopsy or require prior authorization. If another molecular prostate test with overlapping analytes has been billed the same episode, payers may deny as duplicate or not medically necessary.",
+  "documentation_requirements": "Medical record must document the clinical indication (e.g., elevated PSA values with dates, abnormal DRE findings, prior biopsy history and pathology if applicable), rationale for ordering the assay, informed consent or counseling about test purpose/limitations, specimen collection details (date/time, urine after DRE if required), ordering provider identity, and the laboratory report containing methods, results, interpretation, and how the result will impact management (e.g., decision on biopsy). Retain prior PSA/DRE/biopsy/MRI reports to establish medical necessity.",
+  "common_modifiers": [
+    "TC - Technical component (if the laboratory separates technical and professional components and payer allows split billing)",
+    "26 - Professional component (if a separate physician interpretation is billed and allowed by payer)",
+    "90 - Reference laboratory (used when the performing laboratory is an outside/reference lab; check payer policy)",
+    "91 - Repeat clinical diagnostic laboratory test (used when a repeat run is performed on the same specimen for quality/control reasons; use per payer guidance)"
+  ],
+  "frequency_limitations": "Many payers impose clinical-necessity limits (for example, one test per biopsy decision or per 12 months) and may require that testing be limited to specific clinical scenarios (e.g., prior negative biopsy or elevated PSA). Medicare/local coverage determinations may vary and often treat advanced molecular prostate assays as not routinely covered or limited to specific indications — always verify payer medical policy and prior authorization requirements before ordering.",
+  "typical_settings": [
+    "Independent/reference molecular diagnostic laboratory (testing performed and billed by the lab)",
+    "Hospital outpatient laboratory (specimen collected in outpatient setting, testing may be performed in-house or sent out)",
+    "Urology clinic or physician office (specimen collection after DRE with shipment to performing lab)",
+    "Ambulatory surgical center — specimen collection possible but testing performed by external lab"
+  ]
+}

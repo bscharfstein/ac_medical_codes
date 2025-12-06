@@ -1,0 +1,41 @@
+{
+  "code": "Q9961",
+  "short_description": "\"HOCM 250-299mg/ml iodine,1ml\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "Q9961 is an HCPCS Level II Q-code that identifies a high-osmolar iodinated radiographic contrast agent with an iodine concentration of 250–299 mg iodine per mL, reported per 1 mL unit. It is used to bill the supply of that specific contrast material (the agent itself) when the supplier or provider separately invoices the contrast used during radiology/imaging procedures.",
+  "clinical_context": "This code applies when iodinated intravascular or intraluminal contrast media of the specified concentration is administered to enhance radiographic studies (CT, angiography, fluoroscopy, etc.). Contrast agents improve visualization of vascular structures, organs, and pathological processes and are essential for diagnosing conditions such as pulmonary embolism, vascular occlusion, tumor staging, and abdominal pathology. Accurate coding supports reimbursement for the cost of the contrast material separate from the imaging service when the payer permits.",
+  "common_use_cases": [
+    "CT angiography of the chest for suspected pulmonary embolism using an iodinated contrast of 250–299 mg/mL",
+    "Contrast-enhanced abdominal/pelvic CT for evaluation of suspected appendicitis, abscess, or tumor staging",
+    "Fluoroscopic angiography or interventional radiology procedures requiring intravascular iodinated contrast",
+    "Intravenous urography or CT urogram where the specified concentration of iodinated contrast is used",
+    "Contrast-enhanced CT of the head/neck (CTA) for acute stroke evaluation when that concentration is selected"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man presents with acute shortness of breath and pleuritic chest pain; ED orders CT pulmonary angiography. The facility administers 100 mL of a 300 mg/mL iodinated contrast agent (falls within 250–299 mg/mL range billed per mL using Q9961).",
+    "A 35-year-old woman with severe right lower quadrant pain undergoes contrast-enhanced abdominal CT. The imaging center documents administration of 80 mL of 270 mg/mL iodinated contrast; the center bills Q9961 for the contrast volume separately (if allowed by payer).",
+    "During an interventional radiology diagnostic angiogram for peripheral arterial disease, the radiology department uses 50 mL of a 250 mg/mL iodinated contrast agent and documents lot/manufacturer and volume to support billing with Q9961."
+  ],
+  "related_diagnoses": [
+    "I26.99 - Other pulmonary embolism without acute cor pulmonale (suspected PE undergoing CT pulmonary angiography)",
+    "K35.80 - Acute appendicitis without perforation or abscess (contrast-enhanced CT abdomen for suspected appendicitis)",
+    "N20.0 - Calculus of kidney (contrast CT or CT urogram for obstructing stone evaluation and complications)",
+    "C34.90 - Malignant neoplasm of bronchus or lung, unspecified (contrast chest CT for cancer staging)",
+    "I63.9 - Cerebral infarction, unspecified (CTA/CT perfusion in acute stroke workup)"
+  ],
+  "billing_considerations": "Payer policies vary: some payers reimburse contrast agents separately using HCPCS Q-codes, while others consider the cost of contrast included (bundled) in the global imaging payment—verify each payer's policy (Medicare Administrative Contractor, commercial insurers). Ensure the correct Q-code is chosen for the exact iodine concentration; using an incorrect concentration code is a common cause of denials. Some payers require submission of the National Drug Code (NDC) and/or supplier invoice to substantiate separate reimbursement. If contrast is provided by the hospital but the physician performs the interpretation, only the entity that purchased the contrast may bill for it. Common denials stem from lack of documentation of volume administered, billing a packaged service separately, or failing to obtain prior authorization when required.",
+  "documentation_requirements": "Medical record must document: contrast agent name/manufacturer, lot number (if required by facility policy), exact concentration (mg iodine/mL), total volume administered (mL), route of administration (IV, intra-arterial, intrathecal, etc.), date/time of administration, indication/medical necessity for contrast, informed consent (if required), any adverse reaction and management, and linkage to the imaging procedure (procedure note or order). If billing contrast separately, keep supplier invoices/stock records to demonstrate ownership and cost when requested by payer.",
+  "common_modifiers": [
+    "TC - Technical component: used on the imaging CPT when the facility bills the technical portion; not typically appended to the Q-code itself but relevant when separating professional/technical components of the study.",
+    "26 - Professional component: used on the imaging CPT when the interpreting physician bills the professional component; again, applied to CPT imaging codes rather than the Q-code for the contrast material.",
+    "JW - Drug amount discarded/not administered: appended when part of a single-use contrast vial is discarded (follow payer policy for drug wastage reporting).",
+    "JZ - No drug wastage: used to indicate that no amount of the drug was discarded, where payer requires explicit reporting."
+  ],
+  "frequency_limitations": "There is no universal frequency limit codified for Q9961 itself, but repeat contrast-enhanced studies over short intervals will be reviewed for medical necessity by payers; prior authorization may be required for repeat or high-cost contrast use. Some payers and Medicare Administrative Contractors may have local coverage determinations that restrict separate payment for contrast or require documentation of medical necessity for repeated doses. Check payer-specific policies and local coverage articles before billing multiple administrations within a short timeframe.",
+  "typical_settings": [
+    "Hospital outpatient imaging department (radiology/CT suites)",
+    "Freestanding diagnostic imaging centers and outpatient radiology clinics",
+    "Emergency department (hospital-owned) when CT with contrast is performed",
+    "Interventional radiology suites within hospitals or ambulatory surgical centers (when applicable)"
+  ]
+}

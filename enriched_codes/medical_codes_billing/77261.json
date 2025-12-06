@@ -1,0 +1,39 @@
+{
+  "code": "77261",
+  "short_description": "Radiation therapy planning",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77261 describes therapeutic radiology treatment planning for radiation therapy that is classified as \"simple.\" It covers the professional work of devising a basic radiation treatment plan (target delineation, field arrangement and basic dose calculation) that does not require complex 3-D planning, inverse planning, or advanced dosimetric modeling.",
+  "clinical_context": "This service is performed as part of preparing a patient for external beam radiation therapy. It translates the radiation oncologist's clinical decision-making into a deliverable plan that defines treatment targets, beam geometry, and basic dose prescriptions. Simple planning is used when treatment can be delivered with straightforward field arrangements and conventional calculations (for example, uncomplicated palliative treatments or small superficial targets) rather than advanced techniques like IMRT/VMAT or brachytherapy.",
+  "common_use_cases": [
+    "Palliative radiation to a single symptomatic bone metastasis planned with one or two simple opposed fields",
+    "Treatment of a small, superficial skin malignancy using electron beams with basic field setup",
+    "Localized single-field palliative treatment for painful soft-tissue metastasis where no complex immobilization or multi-field 3‑D planning is required",
+    "Re-irradiation or brief courses that require straightforward field designs without advanced dosimetric planning"
+  ],
+  "example_scenarios": [
+    "An 80-year-old with metastatic prostate cancer has acute, focal thoracic spine pain from a single vertebral metastasis; the radiation oncologist prescribes a single-fraction palliative treatment using a simple AP/PA field arrangement and bills 77261 for the planning.",
+    "A patient presents with a small squamous cell carcinoma of the cheek; the plan uses a single electron field with simple shielding and dose calculation, documented as simple treatment planning (77261).",
+    "A patient with a painful pelvic bone metastasis is scheduled for a short course of conventional external beam radiation using two opposed fields; the straightforward target delineation and field setup are billed as 77261."
+  ],
+  "related_diagnoses": [
+    "C79.51 — Secondary malignant neoplasm of bone and bone marrow (bone metastasis, common palliative indication)",
+    "C50.9 — Malignant neoplasm of breast, unspecified (localized breast lesions sometimes planned simply)",
+    "C61 — Malignant neoplasm of prostate (palliative or simple treatment courses)",
+    "C44.90 — Malignant neoplasm of skin, unspecified (superficial skin cancers treated with simple plans)",
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung (often requiring more complex planning, but small palliative lesions may use simple plans)"
+  ],
+  "billing_considerations": "Report 77261 only once per course of radiation therapy for a given planning complexity; do not report 77261 in addition to 77262/77263 for the same course—choose the code that matches documented complexity. Treatment planning is billed separately from simulation and treatment delivery; ensure correct reporting of the professional (26) vs technical (TC) component if applicable. Common denials occur for lack of documentation supporting the \"simple\" complexity (payer expects intermediate/complex), duplicate billing of multiple planning codes for the same course, or failure to justify repeat/re-planning. Some payers have specific edits that bundle planning with certain simulation or dosimetry services—verify payer policies. Re-planning due to anatomical change or significant weight loss requires documentation to support an additional planning code and may require a modifier or separate claim according to payer rules.",
+  "documentation_requirements": "Medical record must include the clinical indication, target volume delineation (or description), field arrangements and beam geometry, dose prescription and fractionation, description of immobilization/devices (if any), copies or references to simulation images or localization films/CT, calculation/dosimetry notes showing dose to target and critical structures, date of planning, and the radiation oncologist's signature and attestation. If re‑planning, document the clinical or anatomical reason for the new plan (e.g., tumor shrinkage, weight loss, or change in target). For payer audits, include correspondence or notes showing why the case met criteria for \"simple\" planning vs intermediate/complex.",
+  "common_modifiers": [
+    "26 — Professional component: when the physician bills only the professional portion of the planning service",
+    "TC — Technical component: when the facility bills only the technical portion (less common for physician professional planning)",
+    "76/77 — Repeat procedure by same/different physician: when a second planning service is performed at a later date for a new course or changed anatomy (document medical necessity)",
+    "59 (or X{EPSU}) — Distinct procedural service: rarely used to indicate a planning service is distinct from other services on the same day; use cautiously and per payer guidance"
+  ],
+  "frequency_limitations": "Most payers, including Medicare, expect one planning code per course of radiation therapy. Additional planning codes for the same body region/course usually require clear documentation of medical necessity (e.g., significant anatomical change or change in prescription necessitating replanning). Payers may deny multiple planning charges with no intervening clinical justification; review individual payer policies for replan criteria and timeframes.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Free-standing radiation oncology center/clinic",
+    "Physician office-based radiation therapy service (if services are furnished in that setting)"
+  ]
+}

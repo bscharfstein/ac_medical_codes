@@ -1,0 +1,42 @@
+{
+  "code": "Q9963",
+  "short_description": "\"HOCM 350-399mg/ml iodine,1ml\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS Q9963 is a temporary Q-code for a high‑iodine-concentration ionic/nonionic iodinated radiographic contrast agent in the 350–399 mg iodine per mL range, reported per 1 mL supplied. It is used to bill the actual contrast media product (by volume) that is administered to a patient for radiology procedures requiring iodinated intravascular or enteric contrast.",
+  "clinical_context": "This contrast agent is used to enhance radiographic and cross‑sectional imaging (CT, angiography, fluoroscopy) by increasing vascular and tissue attenuation, improving visualization of vessels, organs, and pathologic processes. It is selected when a high iodine concentration is clinically indicated (for example, vascular opacification during angiography or high-resolution CT angiography) and plays a central role in diagnosing conditions such as pulmonary embolism, vascular stenosis, trauma, and intra‑abdominal pathology.",
+  "common_use_cases": [
+    "CT pulmonary angiography for suspected pulmonary embolism (high iodine concentration improves arterial opacification)",
+    "Diagnostic or interventional arterial angiography (peripheral, cerebral, or coronary) where dense vascular opacification is required",
+    "Contrast‑enhanced CT of the abdomen/pelvis for trauma, potential organ injury, or tumor staging",
+    "Fluoroscopic vascular studies or venography requiring iodinated intravascular contrast",
+    "CT angiography for evaluation of aortic aneurysm/dissection or peripheral arterial disease"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old presents to the ED with acute dyspnea and pleuritic chest pain; the ED orders a CT pulmonary angiogram to rule out pulmonary embolism. The radiology department administers 80 mL of a 350 mgI/mL agent; Q9963 is billed per mL (e.g., 80 units).",
+    "A 48‑year‑old with suspected renal trauma after a motor vehicle collision undergoes contrast‑enhanced CT abdomen/pelvis to assess for solid organ injury. The technologist documents administration of 120 mL of 350–399 mgI/mL contrast; the facility bills Q9963 for 120 mL.",
+    "A 75‑year‑old with claudication undergoes diagnostic peripheral angiography in the cath lab requiring multiple small injections of high‑concentration iodinated contrast. The total administered volume is tallied and billed using Q9963 (units = total mL used)."
+  ],
+  "related_diagnoses": [
+    "I26.99 — Other pulmonary embolism without acute cor pulmonale",
+    "I70.219 — Atherosclerosis of native arteries of extremities with intermittent claudication (left or unspecified as appropriate)",
+    "K35.80 — Acute appendicitis (used when CT abdomen/pelvis with contrast is performed for acute abdominal pain)",
+    "S36.1 — Injury of liver (appropriate when CT trauma protocol with contrast is performed)",
+    "N20.0 — Calculus of kidney (used when contrast CT is performed for suspected obstructing stone or complications)"
+  ],
+  "billing_considerations": "Q9963 is reported per 1 mL of contrast supplied/used; billers must convert total mL administered into units. Whether the contrast is separately payable varies by payer and setting — some payers/facilities bundle contrast into the global radiology payment while others allow separate reimbursement when the physician or supplier provides the agent. Common denial reasons include: (1) absence of an order or documented medical necessity for contrast, (2) mismatch between documented product concentration/volume and units billed, (3) billing for contrast when it was provided by a facility that bundles supplies, and (4) missing supplier NPI or HCPCS provider requirements. Always verify payer-specific and facility policies before billing.",
+  "documentation_requirements": "Medical record must include: (1) the clinical indication/medical necessity for contrast‑enhanced imaging; (2) the ordered and administered product name or manufacturer, lot number (if available), and concentration (350–399 mgI/mL); (3) exact volume administered (mL) and calculation of units billed; (4) route of administration (IV, intra‑arterial, enteric), time/date of administration; (5) screening for iodine/contrast allergy and renal function assessment (e.g., recent eGFR) when required by facility/payer; and (6) documentation of any adverse reaction and management.",
+  "common_modifiers": [
+    "JW — Drug/biological amount discarded/not administered (use if payer accepts JW for contrast Q‑code waste reporting and a portion of the vial was wasted)",
+    "GY — Item or service statutorily excluded or does not meet definition of any Medicare benefit (used when billing Medicare for a non‑covered supply when appropriate)",
+    "GZ — Item or service expected to be denied as not reasonable and necessary (used when provider believes service is noncovered and no advance beneficiary notice is on file)",
+    "GA — Waiver of liability statement issued as required by payer/beneficiary (use when ABN signed and service not expected to be covered)"
+  ],
+  "frequency_limitations": "There is no universal fee‑schedule frequency limitation specific to Q9963 — frequency and volume are governed by medical necessity, clinical indication, and payer policy. Many payers limit separate payment for contrast to one claim per imaging encounter or require justification for repeat contrast studies within a short timeframe; some require recent renal function (e.g., within 7 days) for repeat intravascular iodinated contrast in at‑risk patients. Always check payer-specific medical necessity and preauthorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient radiology department (CT/angiography suites)",
+    "Emergency department (contrast‑enhanced CT in acute presentations)",
+    "Ambulatory imaging centers / independent diagnostic testing facilities (IDTFs)",
+    "Inpatient hospital (contrast may be supplied by hospital pharmacy and often bundled)",
+    "Cardiac catheterization / interventional radiology suites (diagnostic and therapeutic angiography)"
+  ]
+}

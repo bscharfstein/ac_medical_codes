@@ -1,0 +1,42 @@
+{
+  "code": "73700",
+  "short_description": "Ct lower extremity w/o dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 73700 describes a computed tomography (CT) scan of the lower extremity performed without intravenous contrast material. It covers cross-sectional imaging of the bones, joints and surrounding soft tissues of the leg/foot/ankle region when no contrast is administered (single-phase, non-contrast study).",
+  "clinical_context": "Non-contrast CT of the lower extremity is used to evaluate acute trauma (complex or occult fractures), assess bone detail and hardware, characterize osseous lesions, and evaluate certain soft-tissue calcifications or foreign bodies. It plays a role when plain radiographs are inconclusive or when high-resolution bony detail is required for surgical planning or follow-up.",
+  "common_use_cases": [
+    "Evaluation of suspected or complex fractures when X‑rays are inconclusive (e.g., comminuted tibial shaft fracture, complex ankle fracture pattern).",
+    "Preoperative surgical planning to define fracture fragments, joint involvement, and alignment.",
+    "Assessment of postoperative hardware positioning or suspected hardware failure without the use of IV contrast.",
+    "Characterization of bone lesions or cortical destruction when MRI is contraindicated.",
+    "Localization of radiopaque foreign bodies or evaluation of heterotopic ossification."
+  ],
+  "example_scenarios": [
+    "A 34-year-old male presents after a motor vehicle collision with severe leg pain and swelling. Plain films are inconclusive for a suspected tibial plateau fracture; a non-contrast CT of the lower extremity (73700) is ordered to define fracture geometry prior to ORIF.",
+    "A 68-year-old female with prior ankle ORIF develops increased pain and suspected screw loosening. A non-contrast CT is performed to evaluate hardware position and bone integrity.",
+    "A 45-year-old patient with chronic foot pain and an indeterminate radiopaque lesion on X-ray; non-contrast CT is used to characterize the lesion's osseous involvement when MRI is contraindicated due to a pacemaker."
+  ],
+  "related_diagnoses": [
+    "S82.* — Fracture of lower leg (tibia/fibula) and related fracture codes",
+    "S93.* — Sprain/strain and ligament injuries of ankle and foot (used when CT needed for complex injury)",
+    "M86.* — Osteomyelitis (evaluation of suspected bone infection or sequestra)",
+    "M25.57 / M25.* — Pain in ankle and joints of foot / other joint pain (for diagnostic workup)",
+    "I73.9 — Peripheral vascular disease, unspecified (occasionally relevant when evaluating non-vascular causes of limb symptoms; note: vascular assessment typically requires contrast/CTA)"
+  ],
+  "billing_considerations": "Code selection must reflect contrast use: use 73700 for non-contrast studies only. Do not bill 73700 and a contrast code (e.g., 73701) separately for the same encounter — if both without and with contrast are performed, the appropriate combined code (per CPT guidance, e.g., 73702) should be used. Always check payer rules for prior authorization; some payers require demonstration of medical necessity or prior X‑ray before CT. Distinguish inpatient versus outpatient billing: imaging performed during an inpatient stay is generally included in the inpatient hospitalization payment (DRG) and not separately payable, while outpatient/ED/ASC imaging is billed separately. Common denials arise from missing or unclear clinical indication, incorrect contrast coding, lack of an order, or claims for repeat imaging without justification. Verify local coverage determinations (LCDs) for frequency limits and specific documentation requirements.",
+  "documentation_requirements": "Include a signed imaging order with clinical indication, relevant history and physical findings, and the body part/laterality to be scanned; technique description documenting that no IV contrast was administered; comparison studies if available; a complete radiology report with findings and impression signed and dated by the interpreting radiologist; any pre-procedure consent or contrast allergy documentation if contrast was considered but withheld. If repeat or follow-up imaging is performed, document the medical necessity for repeat scanning.",
+  "common_modifiers": [
+    "26 — Professional component: use when billing only the interpreting physician's portion.",
+    "TC — Technical component: use when billing only the facility/technical portion.",
+    "RT / LT — Right or left side designator when laterality is required by payer/local policy.",
+    "59 or XS — Distinct procedural service: used infrequently for separate, distinct imaging events on the same day when clinically justified (use with caution and per payer guidance).",
+    "76 / 77 — Repeat procedure by same/other physician: use when an identical study is repeated for a valid clinical reason (document medical necessity)."
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require demonstration of medical necessity; routine surveillance CT without clear indication may be denied. Repeating the same CT within a short interval typically requires explicit justification (e.g., change in clinical status, interval worsening). Prior authorization may be required for some indications or outpatient facilities; check payer-specific LCDs and prior auth policies. No universal numeric frequency rule applies — review individual payer policies.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Emergency department imaging (hospital-based)",
+    "Freestanding outpatient imaging center / independent diagnostic testing facility (IDTF)",
+    "Ambulatory surgical center (if CT available) or physician office-based CT (rare)"
+  ]
+}

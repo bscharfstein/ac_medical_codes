@@ -1,0 +1,39 @@
+{
+  "code": "0009U",
+  "short_description": "Onc brst ca erbb2 amp/nonamp",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0009U describes a clinical laboratory molecular test that determines ERBB2 (HER2) gene amplification versus non-amplification status in breast cancer tissue. The code represents a lab-developed or proprietary molecular assay (often performed by reference or specialized molecular pathology labs) that reports whether ERBB2 is amplified, a finding that can influence eligibility for HER2-targeted therapies.",
+  "clinical_context": "HER2 (ERBB2) amplification is a key predictive biomarker in invasive breast cancer; amplification usually correlates with HER2 protein overexpression and identifies patients who may benefit from HER2-directed agents (e.g., trastuzumab, pertuzumab, ado-trastuzumab). This molecular test is used when IHC/ISH results are equivocal, when a confirmatory genomic result is needed, or when comprehensive molecular profiling is performed to guide therapy in newly diagnosed, recurrent, or metastatic breast cancer.",
+  "common_use_cases": [
+    "Equivocal HER2 IHC (2+) results requiring reflex molecular confirmation of ERBB2 amplification",
+    "Initial diagnostic molecular profiling of invasive breast carcinoma to determine targeted therapy eligibility",
+    "Re-biopsy of recurrent or metastatic breast cancer to reassess HER2 status after disease progression or prior therapy",
+    "Inclusion of ERBB2 amplification status as part of a broader tumor genomic profile to inform clinical trial eligibility or targeted therapy selection"
+  ],
+  "example_scenarios": [
+    "A 55-year-old woman with newly diagnosed invasive ductal carcinoma has HER2 IHC reported as 2+ (equivocal); the oncologist orders CPT 0009U to confirm ERBB2 amplification status to decide on adjuvant trastuzumab.",
+    "A patient with metastatic breast cancer previously reported as HER2-negative now has progressive disease; the tumor is re-biopsied and 0009U is ordered as part of molecular profiling to determine if ERBB2 amplification has emerged and whether HER2-directed therapy is indicated.",
+    "A multidisciplinary tumor board requests ERBB2 amplification testing using a validated molecular assay (0009U) for a patient being considered for a HER2-targeted therapeutic trial despite borderline prior testing."
+  ],
+  "related_diagnoses": [
+    "C50.912 — Malignant neoplasm of left female breast, unspecified site",
+    "C50.911 — Malignant neoplasm of right female breast, unspecified site",
+    "C50.919 — Malignant neoplasm of breast, unspecified",
+    "D05.90 — Carcinoma in situ of breast, unspecified",
+    "Z85.3 — Personal history of malignant neoplasm of breast"
+  ],
+  "billing_considerations": "Coverage and payment are payer-specific; many payers require medical necessity documentation (e.g., equivocal IHC/ISH or change in clinical management) and prior authorization for proprietary or high-cost molecular assays. Common denials occur when the claim lacks supporting documentation, when repeat testing is performed without justification, or if the payer considers the test duplicative of prior valid HER2 testing (IHC/ISH). Since this is a lab assay code, services are billed by the performing laboratory; if an ordering clinic bills, add modifier 90 (reference lab) as required by some payers. Verify local Medicare LCDs and commercial policy for coverage specifics, coding hierarchies, and any restrictions on lab-developed tests.",
+  "documentation_requirements": "Medical record must include: pathology report and specimen source (biopsy/resection), reason for testing (e.g., equivocal IHC, change in clinical status), prior HER2 test results if applicable (IHC/ISH), ordering provider’s signed test order, date of specimen collection, relevant clinical history (primary vs recurrent/metastatic disease), and how results will affect treatment decisions. For repeat testing, justification for re-testing (therapy change, new lesion, discrepant results) should be documented.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory: used when the ordering provider bills and the test is performed by an outside lab (payer-specific)",
+    "91 — Repeat clinical diagnostic laboratory test: used when a repeat test is medically indicated and payer allows (apply per payer rules)",
+    "59 — Distinct procedural service: rarely used; only when separating services that would otherwise be bundled and documentation supports distinctness"
+  ],
+  "frequency_limitations": "Payers often restrict routine repeat ERBB2 testing; repeat molecular HER2 testing may be covered when there is a change in tumor behavior, prior equivocal/discordant results, or when results will alter management. Medicare and many commercial policies expect documentation of medical necessity for repeat tests and may limit testing frequency (examples: require new biopsy or progression event). Always check the applicable LCD/NCD and commercial medical policy for exact frequency rules and prior authorization requirements.",
+  "typical_settings": [
+    "Reference molecular pathology laboratories (commercial specialty labs)",
+    "Hospital-based molecular pathology labs (hospital outpatient or inpatient setting)",
+    "Academic cancer centers and comprehensive cancer centers",
+    "Independent pathology laboratories that perform next-generation sequencing or FISH-based oncology assays"
+  ]
+}

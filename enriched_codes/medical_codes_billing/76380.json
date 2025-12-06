@@ -1,0 +1,40 @@
+{
+  "code": "76380",
+  "short_description": "CAT scan follow-up study",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 76380 reports a limited computed tomography (CT) follow-up study performed specifically to evaluate interval change of a previously identified abnormality by comparing current CT images with prior imaging. This code is used when the exam is focused on follow-up of a known finding rather than a new, comprehensive diagnostic CT of the entire anatomic region.",
+  "clinical_context": "A CT follow-up study is performed to assess progression, resolution, or stability of a previously identified lesion, postoperative change, or therapy response (for example tumor response or hematoma resolution). It supports ongoing management decisions (surveillance, change of therapy, need for intervention) by providing targeted comparison to prior imaging rather than a broad initial diagnostic workup.",
+  "common_use_cases": [
+    "Interval surveillance of a previously detected pulmonary nodule to determine growth or stability",
+    "Follow-up CT to evaluate change in size of a known hepatic metastasis after chemotherapy",
+    "Postoperative CT limited exam to confirm resolution or change of a known intracranial hemorrhage or fluid collection",
+    "Short-interval CT to reassess a previously imaged aortic aneurysm segment for expansion"
+  ],
+  "example_scenarios": [
+    "A 62-year-old with a 6 mm solitary pulmonary nodule found on CT 6 months prior presents for surveillance CT to determine if the nodule has increased in size; the radiologist performs and reports a focused CT follow-up of the nodule and compares measurements to the prior study.",
+    "A 58-year-old undergoing chemotherapy for colon cancer has a targeted CT of the liver to assess response of a previously documented metastatic lesion after three cycles; the study documents interval decrease in lesion size compared with baseline.",
+    "A 75-year-old hospitalized after subdural hematoma evacuation has a limited head CT the next day to evaluate interval change of the known postoperative collection compared to the immediate post-op CT."
+  ],
+  "related_diagnoses": [
+    "R91.1 - Solitary pulmonary nodule",
+    "C78.7 - Secondary malignant neoplasm of liver (hepatic metastasis)",
+    "I62.9 / S06.5 - Intracranial hemorrhage / traumatic intracranial hemorrhage (postoperative or follow-up)",
+    "I71.4 - Abdominal aortic aneurysm, without rupture",
+    "Z08 - Encounter for follow-up examination after completed treatment for malignant neoplasm"
+  ],
+  "billing_considerations": "Verify payer policies — many carriers and NCCI edits may bundle 76380 with a comprehensive CT code for the same anatomic area if both are done at the same session; 76380 should represent a distinct, limited follow-up study with documented medical necessity. Distinguish this limited follow-up from a full diagnostic CT (use the full CT CPT codes when an initial or comprehensive exam is performed). Common denials arise from lack of documentation showing comparison to prior study, a concurrent comprehensive CT billed for the same area without modifier/justification, or using the code when the full diagnostic CT is appropriate. Technical (TC) and professional (26) components may be billed separately if the provider and facility are distinct; check payer rules for global vs component billing.",
+  "documentation_requirements": "Document indication/medical necessity for follow-up, specific prior study used for comparison (date and facility), targeted anatomic location and reason for limited study, comparison statement describing interval change (measurements or qualitative change), whether contrast was used, images archived, interpreting physician's report and signature, and justification if performed on same day as another CT (explain why a limited follow-up was medically necessary rather than a single comprehensive study).",
+  "common_modifiers": [
+    "26 - Professional component (interpreting physician billed separate from facility)",
+    "TC - Technical component (facility or imaging center billing for equipment/technologist)",
+    "59 or X{E,P,S}E - Distinct procedural service (when payer requires to indicate separate, distinct service from another CT billed same day; use payer guidance and be cautious due to audit risk)",
+    "76 / 77 - Repeat procedure by same/different physician (if same procedure repeated during the same day/session for technical reasons or repeat imaging)"
+  ],
+  "frequency_limitations": "No universal CPT-based frequency limit, but Medicare and commercial payers require medical necessity for repeat/follow-up imaging; routine or daily repeated follow-ups without clear justification are commonly denied. Some payers have specific surveillance intervals for certain conditions (e.g., lung nodule surveillance protocols); verify local payer policy and prior authorization requirements for surveillance imaging.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding outpatient imaging center / radiology clinic",
+    "Physician office-based CT (where available)",
+    "Ambulatory surgery center (occasionally, post-op or limited follow-up imaging)"
+  ]
+}

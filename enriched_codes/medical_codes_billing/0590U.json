@@ -1,0 +1,40 @@
+{
+  "code": "0590U",
+  "short_description": "Nfct ds bct&fngl dna 44 orgs",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0590U is a PLA (proprietary laboratory) code for a multiplex nucleic acid amplification/sequencing infectious disease assay that detects and identifies DNA from bacterial and fungal pathogens (panel of 44 organisms). The code represents a laboratory molecular diagnostic test (one reportable service) that returns organism-level detection results to aid diagnosis and management of suspected infectious processes.",
+  "clinical_context": "This service is used when rapid, broad-range molecular identification of bacterial and fungal pathogens is needed beyond conventional culture (for example in culture-negative infections, critically ill or immunocompromised patients, or when prior antimicrobial therapy may reduce culture yield). It assists clinicians in directing targeted antimicrobial/antifungal therapy and in infection control decisions.",
+  "common_use_cases": [
+    "Sepsis or suspected bloodstream infection with negative or delayed blood cultures",
+    "Immunocompromised patient (neutropenia, transplant) with suspected invasive fungal or bacterial infection",
+    "Sterile-site infection evaluation (CSF, synovial fluid, BAL) when rapid organism identification is required",
+    "Critically ill patient already on antimicrobials where culture sensitivity is reduced"
+  ],
+  "example_scenarios": [
+    "A 62-year-old hospitalized patient develops fever, hypotension and rising lactic acid after broad-spectrum antibiotics; blood cultures are pending/negative—provider orders the 44-organism bacterial/fungal DNA panel on blood to look for pathogens not recovered by culture.",
+    "A 45-year-old bone marrow transplant recipient with persistent fevers and progressive lung nodules—bronchoalveolar lavage is submitted for the multiplex bacterial and fungal DNA panel to rapidly identify possible invasive fungal pathogens (e.g., Aspergillus) to guide antifungal therapy.",
+    "A 30-year-old patient with suspected bacterial meningitis but prior outpatient antibiotics—CSF is tested using the panel to detect bacterial/fungal DNA when cultures may be falsely negative."
+  ],
+  "related_diagnoses": [
+    "A41.9 - Sepsis, unspecified organism",
+    "R65.21 - Severe sepsis with septic shock",
+    "R50.9 - Fever, unspecified",
+    "J18.9 - Pneumonia, unspecified organism",
+    "M86.9 - Osteomyelitis, unspecified"
+  ],
+  "billing_considerations": "0590U is reported as a single PLA CPT-like code for the specific proprietary test; payers vary in recognition and reimbursement of PLA codes. Common payer issues: lack of established NCD/LCD coverage leading to prior authorization or individual medical necessity review, denials for redundant testing if cultures or other panels already performed, and denials if the specimen type is not covered. Do not duplicate-bill for component organism results; many payers expect one claim per panel. Medicare may handle payment differently across jurisdictions and reference-lab modifiers (e.g., -90) are inconsistently accepted. Also ensure not to bill the service multiple times for the same specimen without clinical justification (use modifier -91 where repeat testing on same day is clinically indicated).",
+  "documentation_requirements": "Record of a signed/dated physician order for the specific molecular panel; documented clinical indication (signs/symptoms, suspected infection site, immunocompromised status or prior antibiotics) and rationale for choosing a broad molecular panel; specimen source, collection date/time and technique; laboratory report with detected organisms and any quantitative/interpretive data; clinician interpretation and treatment plan informed by the result; and any prior culture results to support medical necessity if requested by payer.",
+  "common_modifiers": [
+    "26 - Professional component (only when a separate professional interpretation is billed by a physician/pathologist; uncommon for most lab panels)",
+    "TC - Technical component (used if the facility bills only the technical component and a separate professional interpretation is billed)",
+    "90 - Reference laboratory (used by some payers to indicate testing performed by an outside lab; acceptance varies)",
+    "91 - Repeat clinical diagnostic laboratory test (use when a repeat test on the same patient and same day is clinically required)"
+  ],
+  "frequency_limitations": "Coverage and frequency limits are payer-specific. Many payers require demonstration of medical necessity (e.g., critically ill patient, prior antibiotics, negative cultures) and may restrict repeat testing to distinct clinical episodes; some payers limit molecular infectious panels to one test per illness episode or require prior authorization for repeats. Medicare contractors may apply local coverage determinations or individual claim reviews for PLA tests lacking national coverage guidance.",
+  "typical_settings": [
+    "Hospital clinical laboratory (inpatient/hospital outpatient)",
+    "Reference/central commercial laboratory",
+    "Academic medical center molecular diagnostics lab",
+    "Outpatient clinic or physician office specimen collection with testing performed at a reference lab"
+  ]
+}

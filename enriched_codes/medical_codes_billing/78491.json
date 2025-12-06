@@ -1,0 +1,40 @@
+{
+  "code": "78491",
+  "short_description": "Myocrd img pet 1std rst/strs",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78491 describes myocardial perfusion imaging using positron emission tomography (PET) for the first study, either at rest or with stress. It covers acquisition and interpretation of a PET myocardial perfusion single study (first/rest or first/stress) used to evaluate regional myocardial blood flow and perfusion defects.",
+  "clinical_context": "Myocardial PET perfusion imaging is performed to detect and localize myocardial ischemia or infarction, assess myocardial blood flow and perfusion reserve, and assist in risk stratification and management of patients with known or suspected coronary artery disease (CAD). It is particularly useful when high-quality perfusion imaging is required (e.g., obese patients, equivocal SPECT studies, or when quantitative myocardial blood flow measurement is needed) and may guide decisions about further invasive testing or revascularization.",
+  "common_use_cases": [
+    "Evaluation of suspected coronary artery disease in patients with chest pain and intermediate-to-high pretest probability when noninvasive testing is indicated",
+    "Assessment of ischemia and perfusion in patients with prior equivocal or nondiagnostic SPECT imaging (e.g., due to obesity or attenuation artifacts)",
+    "Risk stratification and decision-making pre- or post-coronary revascularization to determine need for further intervention",
+    "Quantitative myocardial blood flow/flow reserve assessment when PET tracers (e.g., rubidium-82 or N-13 ammonia) are used and perfusion reserve measurement is clinically necessary"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with exertional chest pain and an inconclusive treadmill ECG undergoes PET myocardial perfusion imaging (first study—stress) to evaluate for reversible ischemia prior to consideration of coronary angiography.",
+    "A 68-year-old obese woman with prior abnormal SPECT scan (attenuation artifact suspected) is referred for PET myocardial perfusion (rest and then stress; 78491 billed for the first study) to clarify presence and extent of ischemia.",
+    "A 59-year-old man with prior myocardial infarction and persistent angina undergoes PET perfusion imaging to quantify myocardial blood flow and viability to guide revascularization planning."
+  ],
+  "related_diagnoses": [
+    "I20.9 - Angina pectoris, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I21.9 - Acute myocardial infarction, unspecified",
+    "R07.9 - Chest pain, unspecified",
+    "I50.9 - Heart failure, unspecified (when ischemia evaluation is being performed)"
+  ],
+  "billing_considerations": "78491 is for the first myocardial PET perfusion study (rest or stress); additional studies (e.g., second portion, stress vs rest) have separate CPT codes—ensure correct sequencing and use of the appropriate CPT for additional studies. Radiopharmaceuticals (e.g., rubidium-82, N-13 ammonia) and supply charges are typically billed separately and may require specific HCPCS codes and separate documentation. PET myocardial perfusion is often performed as PET/CT; CT used only for attenuation correction is commonly considered integral to the PET study and may not be separately payable — check payer-specific rules. Prior authorization is commonly required by Medicare Advantage and commercial payers; common denials occur for insufficient medical necessity, missing prior authorization, or when documentation does not support the chosen stress/rest protocol. Also verify whether the claim should be reported with professional (26) and/or technical (TC) components when services are split between entities.",
+  "documentation_requirements": "Medical record must include indication and clinical history (symptoms, prior testing results and why PET is indicated), documentation of pre-test probability or reason for PET vs other modalities, signed order, type of stress used (exercise or pharmacologic) with agent and dose, radiopharmaceutical used and administered dose, image acquisition details, interpretation report with findings (perfusion defects, quantitative flow values if obtained), comparison to prior studies when available, and any complications or adverse events. If components are billed separately, documentation must identify professional vs technical services rendered and who performed them.",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when physician interprets images and technical component billed separately",
+    "TC - Technical component when facility/tech provides imaging acquisition and supplies but interpretation is billed by another entity",
+    "59 or XE/XU - Distinct procedural service modifiers when a separate, distinct procedure is performed the same day and payer allows modifier use (use with caution and according to payer policy)",
+    "76/77 - Repeat procedure by same/different physician if a repeat study is medically necessary on the same day or another day"
+  ],
+  "frequency_limitations": "Many payers require prior authorization and will review medical necessity; routine or screening use without symptoms or objective findings is commonly denied. Repeat PET perfusion scans typically require documentation of a change in clinical status or new indications — frequent, routine repeat imaging without justification may be denied. Specific frequency limits vary by payer; confirm local Medicare Administrative Contractor (MAC) and commercial payer policies for intervals and coverage criteria.",
+  "typical_settings": [
+    "Hospital outpatient imaging center (PET/CT department)",
+    "Freestanding outpatient PET or nuclear cardiology center",
+    "Academic medical center or specialty cardiac imaging center",
+    "Occasionally in hybrid cardiac PET/CT suites associated with catheterization labs (for pre- or post-procedural planning)"
+  ]
+}

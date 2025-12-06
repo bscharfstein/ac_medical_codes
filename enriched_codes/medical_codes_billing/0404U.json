@@ -1,0 +1,40 @@
+{
+  "code": "0404U",
+  "short_description": "Onc brst semiq meas thym kn",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA Code 0404U describes a proprietary laboratory semiquantitative assay that measures thymidine kinase (TK) activity or TK-related analyte in the context of breast oncology. The test is intended to provide a semiquantitative value used for disease monitoring, prognosis, or response assessment rather than a fully quantitative diagnostic measurement.",
+  "clinical_context": "This assay is used in the management of patients with known or suspected breast cancer to help monitor tumor proliferation, assess response to therapy, or detect biochemical evidence of progression or recurrence. Thymidine kinase (TK) activity is a proliferation-associated marker; changes in TK levels can supplement imaging and clinical assessment in oncology follow-up or therapeutic decision-making.",
+  "common_use_cases": [
+    "Monitoring response to systemic therapy (chemotherapy, endocrine therapy, targeted agents) in patients with invasive breast cancer.",
+    "Surveillance for biochemical recurrence in patients with a history of breast cancer when clinical or imaging findings are equivocal.",
+    "Baseline tumor proliferation assessment prior to initiating systemic therapy to aid prognosis or therapy selection.",
+    "Serial measurement to evaluate early treatment effect when imaging is delayed or cannot be performed."
+  ],
+  "example_scenarios": [
+    "A 58-year-old woman with stage II hormone-receptor-positive invasive ductal carcinoma begins adjuvant chemotherapy. A baseline serum TK semiquantitative test is performed prior to therapy and repeated after two cycles to assess early biological response.",
+    "A 65-year-old woman with prior lumpectomy and radiation for breast cancer develops new bone pain and indeterminate PET findings. A semiquantitative TK assay is ordered to help assess likelihood of active/progressive disease alongside imaging and CA 15-3.",
+    "A 48-year-old woman receiving neoadjuvant therapy has an interim rise in tumor marker CA 15-3; a TK semiquantitative measurement is obtained to provide additional proliferation data to inform a potential regimen change."
+  ],
+  "related_diagnoses": [
+    "C50.911 - Malignant neoplasm of unspecified site of right female breast",
+    "C50.912 - Malignant neoplasm of unspecified site of left female breast",
+    "D05.90 - Carcinoma in situ of breast, unspecified",
+    "Z85.3 - Personal history of malignant neoplasm of breast",
+    "C79.81 - Secondary malignant neoplasm of breast (for metastatic disease)"
+  ],
+  "billing_considerations": "0404U is a Proprietary Laboratory Analyses (PLA/U) code; coverage, reimbursement and claim acceptance vary by payer. The performing laboratory (reference lab) typically bills for the test; many payers require specific diagnosis linkage and documentation of medical necessity (e.g., change in management, equivocal imaging). Common denials arise when the test is billed as screening, when there is insufficient clinical documentation, when the same analyte was recently performed without justification, or when the payer does not recognize the PLA code. Verify if the payer requires prior authorization and whether bundling edits apply with other tumor marker panels. Ensure CPT/HCPCS mapping rules for your clearinghouse—some payers reject U-codes or require additional reporting modifiers or CLIA certification identifiers.",
+  "documentation_requirements": "Medical record must include: (1) an order for the TK semiquantitative assay with date/time; (2) clear clinical indication (e.g., monitoring therapy, suspected recurrence, baseline proliferation assessment); (3) relevant history (diagnosis, stage, recent treatments/imaging); (4) specimen source, collection date/time, and handling details; (5) test result with interpretation and how the result influenced clinical management (to support medical necessity for payers). Retain prior test results for comparison when serial measurements are billed.",
+  "common_modifiers": [
+    "90 - Reference laboratory: use when the performing/reference lab bills separately from the ordering provider.",
+    "91 - Repeat clinical diagnostic laboratory test: use when an unordered repeat test is performed within a short interval for clinical reasons (check payer rules for allowable interval).",
+    "QW - CLIA waived test: only if the test is performed in a CLIA-waived manner (rare for specialized molecular assays) — verify applicability with the performing lab and payer.",
+    "59 - Distinct procedural service: rarely used; only when two separate and distinct services are performed the same day and clinical documentation supports distinctness (use with caution — payers often scrutinize)."
+  ],
+  "frequency_limitations": "There is no universal Medicare frequency rule for PLA/U codes; frequency limitations are payer-specific. Many payers require medical necessity for repeat testing and may limit routine surveillance testing to intervals (for example, not more than once per 30 days) unless clear clinical justification is documented. Prior authorization may be required for baseline or serial testing. Document clinical rationale for repeats (therapy change, equivocal imaging, unexpected clinical course).",
+  "typical_settings": [
+    "Reference laboratory / commercial molecular diagnostics lab (central lab)",
+    "Hospital outpatient laboratory (when the hospital's lab offers the proprietary assay)",
+    "Oncology clinic that sends specimens to a reference lab",
+    "Specialty diagnostic laboratory performing CLIA-certified molecular testing"
+  ]
+}

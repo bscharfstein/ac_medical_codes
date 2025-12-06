@@ -1,0 +1,40 @@
+{
+  "code": "0031U",
+  "short_description": "Cypia2 gene",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0031U is a Proprietary Laboratory Analyses (PLA) code that describes a molecular laboratory test targeting the CYP1A2 gene (cytochrome P450 1A2), typically reporting genotype or functional variant information that predicts enzyme activity. The assay is used to determine genetic variants or expression status that affect CYP1A2-mediated drug metabolism, informing pharmacotherapy decisions for medications metabolized by CYP1A2.",
+  "clinical_context": "CYP1A2 is a hepatic cytochrome P450 enzyme that metabolizes a number of drugs (for example, certain antidepressants/antipsychotics, theophylline, clozapine, and caffeine). Testing is performed to assess inherited or functional variation in CYP1A2 activity to guide drug selection and dosing, evaluate unexpected adverse drug reactions or treatment failure, and support precision medicine and pharmacogenomic decision-making. Results help clinicians identify poor, intermediate, normal, rapid, or ultrarapid metabolizer phenotypes that can change prescribing choices or monitoring strategies.",
+  "common_use_cases": [
+    "Pharmacogenetic testing prior to initiating or adjusting dosing of medications primarily metabolized by CYP1A2 (e.g., clozapine, olanzapine, theophylline) to reduce risk of toxicity or therapeutic failure.",
+    "Workup of unexplained adverse drug reaction or toxicity where altered CYP1A2 metabolism is suspected (e.g., theophylline toxicity, higher-than-expected antipsychotic levels).",
+    "Preemptive pharmacogenomic paneling in psychiatric or pain management clinics where CYP1A2 results will inform multiple medication choices.",
+    "Assessment of drug–drug interaction risk when prescribing strong CYP1A2 inhibitors/inducers (e.g., fluvoxamine, smoking-induced induction) to determine need for dose modification or monitoring.",
+    "Clinical research or specialized testing at academic/reference labs to characterize CYP1A2 variants or expression for investigational purposes."
+  ],
+  "example_scenarios": [
+    "A 45-year-old patient with schizophrenia experiences excessive sedation and high drug levels after starting clozapine; the clinician orders CYP1A2 genotyping to evaluate for poor metabolizer status that may explain toxicity and guide dose reduction.",
+    "A 60-year-old COPD patient on theophylline presents with signs of toxicity despite standard dosing; CYP1A2 testing is ordered to determine if reduced metabolic capacity is contributing to elevated theophylline concentrations.",
+    "A 30-year-old smoker is being considered for an antidepressant metabolized by CYP1A2; clinicians obtain CYP1A2 testing to weigh interaction risk (smoking induction) and personalized dosing strategies."
+  ],
+  "related_diagnoses": [
+    "Adverse effect of therapeutic drug (e.g., adverse drug reaction due to drug metabolism variability)",
+    "Medication management/therapeutic drug monitoring (no specific primary disease) — e.g., encounters for pharmacogenetic testing",
+    "Schizophrenia or other psychiatric disorder when prescribing CYP1A2-metabolized psychotropics",
+    "Chronic obstructive pulmonary disease or asthma when using theophylline",
+    "Personal or family history indicating need for pharmacogenetic evaluation"
+  ],
+  "billing_considerations": "0031U is a PLA molecular pathology/LDT code and may be reimbursed variably across payers; confirm payer policies for pharmacogenetic tests and whether they require prior authorization or limit coverage to specific indications. Medicare local coverage determinations (LCDs) and private payer policies may consider CYP1A2 testing medically necessary only when results will change management — submit supporting clinical documentation. Watch for bundling with multi-gene panels; some payers prefer panel codes over single-gene PLA codes or may deny if a broader panel has already been billed. Common denials arise from lack of demonstrated medical necessity, missing prior authorization, or incorrect use of CPT vs PLA codes. Ensure correct specimen source and CLIA certification of performing lab to meet payer requirements.",
+  "documentation_requirements": "Include a signed test order specifying the reason for testing and the drugs/clinical question relevant to CYP1A2, relevant clinical history (current medications, prior adverse reactions or therapeutic failures), expected impact on management, informed consent for genetic testing where required, specimen type and collection date, and the laboratory report with method, results, interpretation (phenotype), and recommended clinical actions. For payers requiring medical necessity, document how test results will alter drug choice, dosing, or monitoring.",
+  "common_modifiers": [
+    "90 — Reference laboratory: used when the test is performed by a reference (outside) laboratory",
+    "91 — Repeat clinical diagnostic laboratory test: used when a repeat test on the same day is medically necessary",
+    "None/Not typically applicable — Professional (26) and technical (TC) component modifiers are generally not used by clinical labs reporting PLA codes, but may be relevant if a separate professional interpretation is billed by a clinician"
+  ],
+  "frequency_limitations": "Many payers require demonstration of medical necessity and may limit testing frequency (e.g., once per lifetime per gene unless clinical circumstances change). Medicare and private payers often do not cover repeat genotyping unless there is a clear clinical rationale (e.g., initial test was invalid). Prior authorization is commonly required for pharmacogenetic testing; confirm specific payer LCD/NCD or policy for CYP1A2 or pharmacogenomic testing.",
+  "typical_settings": [
+    "Reference/central molecular diagnostic laboratories (commercial or academic)",
+    "Hospital outpatient laboratories with molecular testing capability",
+    "Specialty clinics (psychiatry, pulmonology, pain management) ordering testing with phlebotomy sent to reference labs",
+    "Clinical pharmacogenomics services or precision medicine programs"
+  ]
+}

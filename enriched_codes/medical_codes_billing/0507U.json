@@ -1,0 +1,39 @@
+{
+  "code": "0507U",
+  "short_description": "Onc ovr dna whole gen w/5hmc",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0507U is a proprietary laboratory analytical code that describes an oncology-focused, whole-genome DNA analysis incorporating assessment of 5-hydroxymethylcytosine (5hmC) signatures (epigenetic marks). The test is performed on a clinical specimen (commonly circulating cell-free DNA from blood) to detect cancer-associated genomic and epigenomic alterations and provide an overview of possible malignant disease presence and tissue-of-origin signals.",
+  "clinical_context": "This assay is used in the context of cancer detection, characterization, or surveillance where combining whole-genome DNA analysis with 5hmC profiling can improve sensitivity for detecting malignancy and help infer tissue of origin. It is applied for symptomatic evaluation when malignancy is suspected, for multi-cancer early-detection (MCED) considerations, or for monitoring disease recurrence/minimal residual disease in selected clinical scenarios. Clinical adoption is evolving; payers and guidelines may limit use to specific diagnostic indications or high-risk populations because clinical utility and cost-effectiveness data are still maturing.",
+  "common_use_cases": [
+    "Evaluation of an unexplained clinical presentation (e.g., weight loss, anemia, persistent abnormal imaging) where a broad, non-site-specific cancer test is ordered to help identify a possible occult malignancy.",
+    "Multi-cancer early-detection testing in patients at elevated risk for cancer or in investigational/clinical‑trial settings.",
+    "Surveillance for recurrent disease or minimal residual disease (MRD) monitoring in a patient with prior malignancy when a sensitive, broad genomic/epigenomic assay is appropriate.",
+    "Triage testing when traditional site-specific diagnostic tests are inconclusive and a comprehensive genomic/epigenomic overview may guide further focused workup."
+  ],
+  "example_scenarios": [
+    "A 68-year-old with progressive, unexplained weight loss and normal age-appropriate cancer screening who has negative CT imaging for a primary site; clinician orders a cfDNA whole-genome + 5hmC assay to look for oncologic signals and potential tissue-of-origin to guide targeted imaging or biopsy.",
+    "A 55-year-old with history of stage II colon cancer in remission who presents with rising CEA but non-diagnostic imaging; oncologist orders the whole-genome + 5hmC cfDNA assay to evaluate for molecular evidence of recurrence or metastasis.",
+    "A 60-year-old patient enrolled in a clinical trial of multi-cancer early detection tests undergoes baseline blood testing with the whole-genome + 5hmC assay as part of screening and risk stratification."
+  ],
+  "related_diagnoses": [
+    "R63.4 — Abnormal weight gain or loss (used when unexplained weight loss prompts cancer workup)",
+    "Z12.9 — Encounter for screening for malignant neoplasm, unspecified (used when testing ordered for screening/MCED context)",
+    "Z85.3 — Personal history of malignant neoplasm of breast (example use in surveillance/MRD monitoring)",
+    "C18.9 — Malignant neoplasm of colon, unspecified (example of a cancer type that may be monitored)",
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung (another example diagnosis associated with oncology testing)"
+  ],
+  "billing_considerations": "0507U is a proprietary/PLA-type lab code and payers often treat it as a high-cost genomic test with variable coverage. Frequently encountered issues include: lack of medical necessity documentation (denials for screening without high-risk or diagnostic indication), payer policies that label multi-cancer early detection tests as investigational/experimental, and requirements for prior authorization. Avoid double-billing for overlapping genomic analyses (e.g., do not bill other whole-genome or methylation panels that duplicate the same analytic scope unless clinically distinct). Some payers require submission of the manufacturer/test name and CLIA lab information on the claim. Medicare local coverage policies vary and many Medicare contractors historically have denied MCED tests as not reasonable and necessary; check current LCDs and national coverage determinations before billing.",
+  "documentation_requirements": "Medical record must include: clear clinical indication for the test (signs/symptoms, risk factors, or surveillance rationale), informed consent when required for genomic testing, ordering provider signature and specialty, specimen type and collection details (date/time, tube type), the performing CLIA-certified laboratory and test name, a copy of the laboratory report including analytic method, limitations, and interpretation, and documentation of how results will impact clinical management. Retain pre-authorization documentation and any payer communications authorizing the test.",
+  "common_modifiers": [
+    "91 — Repeat clinical diagnostic laboratory test (use when the exact same test is repeated on a separate specimen within a timeframe and payer allows repeat testing)",
+    "90 — Reference (outside) laboratory (some payers request this when test performed by an outside lab; usage varies by payer)",
+    "None (most payers do not use 26/TC modifier for laboratory tests; professional/technical split modifiers are generally not applicable to standalone clinical laboratory claims)"
+  ],
+  "frequency_limitations": "Many payers (including Medicare contractors) limit frequency or consider these tests investigational for routine screening; prior authorization is frequently required. When covered, frequency is often restricted (e.g., single baseline test unless new clinical indications emerge). Coverage policies vary widely — verify payer medical policies and LCDs for specific frequency rules and medical necessity criteria before ordering/billing.",
+  "typical_settings": [
+    "Reference/commercial molecular diagnostic laboratories (external lab performing cfDNA whole-genome + 5hmC analysis)",
+    "Academic medical centers or tertiary care hospitals with access to advanced genomic testing",
+    "Oncology clinics and specialty practices that coordinate specimen collection and send to central labs",
+    "Hospital outpatient/phlebotomy sites where blood is collected and shipped to the performing laboratory"
+  ]
+}

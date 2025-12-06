@@ -1,0 +1,36 @@
+{
+  "code": "0512U",
+  "short_description": "Onc prst8 alys dgtz img msi",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0512U is a Category III (temporary) laboratory CPT code describing a combined molecular and digital pathology assay performed on prostate tumor tissue that reports an 8‑gene prognostic expression panel (prostate) together with assessment of microsatellite instability (MSI) derived from digitized image/data analysis. The service represents a proprietary or novel genomic/digital pathology test used to provide prognostic and predictive information to guide treatment decisions for patients with prostate neoplasia.",
+  "clinical_context": "This assay is ordered in the workup of prostate cancer to refine risk stratification (helping distinguish indolent from aggressive disease) and to detect MSI-high status, which can have implications for immunotherapy eligibility. It is typically used in newly diagnosed localized prostate cancer when additional molecular information will influence the choice between active surveillance and definitive therapy, or in advanced/recurrent disease when MSI status might affect systemic therapy selection.",
+  "common_use_cases": [
+    "Risk stratification for newly diagnosed localized prostate adenocarcinoma (to help decide active surveillance vs definitive treatment).",
+    "Evaluation of recurrent or metastatic prostate cancer to identify MSI‑high tumors as potential candidates for immune checkpoint inhibitors.",
+    "Adjunct to conventional pathology (Gleason score, stage) when additional molecular prognostic data are needed to counsel the patient about treatment options."
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old man with newly diagnosed prostate adenocarcinoma, Gleason score 3+4=7, clinical T1c and borderline criteria for active surveillance; oncologist orders the 8‑gene prognostic panel + MSI analysis (0512U) to refine risk and recommend surveillance vs definitive therapy.",
+    "A 70‑year‑old man with metastatic castration‑resistant prostate cancer progressing on AR‑targeted therapy; tumor tissue is tested with the combined 8‑gene panel and MSI assessment (0512U) to evaluate for MSI‑high status and possible immunotherapy.",
+    "A 65‑year‑old post‑prostatectomy patient with early biochemical recurrence (rising PSA) where the clinician wants molecular prognostic information to decide on early salvage radiotherapy vs observation; the specimen is submitted for the test represented by 0512U."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "R97.20 - Elevated prostate specific antigen [PSA], unspecified",
+    "Z85.46 - Personal history of malignant neoplasm of prostate",
+    "N40.0 - Benign prostatic hyperplasia with lower urinary tract symptoms (when molecular testing pursued in complex diagnostic scenarios)"
+  ],
+  "billing_considerations": "0512U is a Category III (temporary) code: many commercial payers and Medicare contractors treat Category III codes differently and may deny as investigational or require preauthorization. Tests that are proprietary or run by a single reference lab are often billed by the performing laboratory (not the ordering physician). Common denial reasons: lack of documented medical necessity, use for screening (rather than decision‑making), billing without a covered diagnosis, missing prior authorization, or performing the test on inadequate specimen. Check payer policy for bundling rules with surgical pathology (e.g., if the lab also bills CPT surgical pathology codes), and be aware that some payers may require use of an LOINC/HCPCS code or may instruct denial/coverage under different policy. Because Category III codes are temporary, crosswalks to established CPT/PLA codes or local coverage determinations (LCDs) may change reimbursement and coverage rapidly.",
+  "documentation_requirements": "Medical record must include: clinical indication and rationale why the test is needed (how result will impact management), pathology report with specimen type and adequacy, date of specimen collection, prior treatments relevant to testing, signed test request/order, test results with interpretation, and clinician's plan for management based on results. If payer requires prior authorization, retain the approval documentation and any medical necessity justification used during the request.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory service: used when the performing laboratory (reference lab) bills separately from the ordering provider.",
+    "91 - Repeat clinical diagnostic laboratory test: used if the identical test is repeated on the same day for a different specimen and the payer allows repeated testing (use per payer rules).",
+    "52 - Reduced services: only if a payer-authorized partial test is performed and payer instructions allow modifier 52 (rare for molecular panels)."
+  ],
+  "frequency_limitations": "Coverage and frequency are payer‑specific. Typically clinically appropriate once at initial diagnostic workup or at change in disease state when management would change; repeat testing requires documented change in clinical circumstance or new management question. Medicare and many commercial plans may consider Category III codes investigational—preauthorization and explicit medical necessity documentation are commonly required. Check payer medical policy/LCD for limits (e.g., one test per diagnosis episode, or denial without prior authorization).",
+  "typical_settings": [
+    "Reference or specialty molecular pathology laboratory (commercial genomic testing lab)",
+    "Hospital outpatient laboratory/pathology department that sends out to a reference lab",
+    "Academic medical center molecular diagnostics lab"
+  ]
+}

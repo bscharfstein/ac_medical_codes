@@ -1,0 +1,47 @@
+{
+  "code": "0059U",
+  "short_description": "Onc merkel cll carc srm+/-",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0059U is a CPT PLA (Proprietary Laboratory Analysis) code that describes a molecular laboratory assay performed to detect and characterize tumor-derived markers associated with Merkel cell carcinoma (MCC) using a blood-derived specimen (serum or plasma). The test is typically a circulating tumor DNA (ctDNA) or other molecular profiling assay (NGS, digital PCR, or targeted sequencing) that reports presence/absence of tumor-specific alterations and may include qualitative or quantitative results and interpretive comment.",
+  "clinical_context": "This assay is used in the oncology setting to detect residual disease, monitor for recurrence, or identify tumor-associated genomic alterations in patients with known or suspected Merkel cell carcinoma when tissue is unavailable or when noninvasive surveillance is preferred. Results can inform clinical decision-making around staging, surveillance strategy, systemic therapy selection, or enrollment in clinical trials; it is not used as a general-screening test in asymptomatic individuals without an established diagnosis.",
+  "common_use_cases": [
+    "Post-operative surveillance for minimal residual disease (MRD) after resection of Merkel cell carcinoma using plasma ctDNA.",
+    "Assessment of suspected recurrence or progression in a patient with prior MCC when biopsy is difficult or unsafe.",
+    "Molecular profiling to identify actionable alterations or to support eligibility for targeted therapy or clinical trials in metastatic MCC.",
+    "Baseline molecular assessment in newly diagnosed metastatic MCC to establish a molecular signature for future comparative monitoring."
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient with resected primary Merkel cell carcinoma (negative nodes on imaging) has serial plasma ctDNA testing to monitor for molecular evidence of recurrence; 0059U billed when the lab performs the ctDNA assay on a serum/plasma specimen.",
+    "A 72-year-old patient presents with a new pulmonary lesion and a prior history of MCC. Tissue biopsy is non-diagnostic; clinician orders a plasma-based molecular assay to detect Merkel cell–associated tumor DNA to support a diagnosis of metastatic disease — 0059U billed by the performing lab.",
+    "A 59-year-old patient with metastatic Merkel cell carcinoma being considered for a clinical trial has a baseline molecular blood test to document tumor alterations and allele frequencies; the reference lab performs the proprietary assay and bills 0059U."
+  ],
+  "related_diagnoses": [
+    "Merkel cell carcinoma (malignant neoplasm of skin) — typically reported under malignant neoplasm of skin codes (C44._) with site-specific 4th/5th characters as appropriate",
+    "Metastatic disease from Merkel cell carcinoma — C79._ (secondary malignant neoplasm codes for involved organ system)",
+    "Personal history of malignant neoplasm of skin, Merkel cell carcinoma — Z85._ (history codes when applicable)",
+    "Unspecified malignant neoplasm of skin when workup is ongoing — C44.9"
+  ],
+  "billing_considerations": "0059U is a PLA (proprietary laboratory) code and is billed by the performing laboratory. Key considerations: many commercial payers and Medicare contractors treat novel ctDNA/PLA tests as limited coverage—prior authorization or pre-review of medical necessity may be required. Payers commonly deny for screening asymptomatic patients or when documentation lacks a history of MCC or rationale (e.g., surveillance vs diagnostic). PLA codes generally are not split into professional (26) and technical (TC) components; labs should verify payer policy regarding component billing. Common denials occur for: lack of CLIA certification documentation, incorrect or nonspecific ICD-10 diagnosis (absence of MCC diagnosis or metastatic disease), missing supporting pathology/imaging indicating MCC, or when test is considered investigational by the payer.",
+  "documentation_requirements": "To support medical necessity and payment, the medical record should include: (1) an order for the specific test with indication and specimen source (serum/plasma); (2) relevant clinical history (prior pathology confirming MCC, staging information, symptoms or radiographic findings prompting test); (3) dates of prior surgery/therapy and rationale for testing (surveillance, suspected recurrence, baseline molecular profiling); (4) pathology or imaging reports corroborating diagnosis when available; (5) the lab report with test method, specimen type and collection date/time, analytes/variants detected, limit of detection, clinical interpretation, and performer’s CLIA identification; and (6) any prior authorization/coverage documentation if required by the payer.",
+  "common_modifiers": [
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic laboratory test — use when the same test is repeated on the same day on the same patient and payer requires modifier to indicate repeat."
+    },
+    {
+      "modifier": "59 (or X{EPSU})",
+      "when_to_use": "Rarely used — may be applied when services are distinct and separate (e.g., another unrelated lab test billed same day) but use with caution and only when documentation supports distinct procedural service."
+    },
+    {
+      "modifier": "26/TC",
+      "when_to_use": "Typically not applicable — most PLA laboratory tests are billed by the performing lab and include both components; verify payer rules before applying professional (26) or technical (TC) modifiers as most payers will reject them for reference lab tests."
+    }
+  ],
+  "frequency_limitations": "There is no universal Medicare frequency rule for 0059U; however, many payers impose limits and require evidence of medical necessity for repeated testing (for example, documentation that results will affect management). Payers often restrict use to patients with confirmed MCC, recurrent or metastatic disease, or for MRD surveillance after definitive therapy. Tests ordered for routine screening of asymptomatic individuals are frequently denied. Providers should obtain prior authorization when required and document the clinical rationale for repeat testing (interval changes in treatment, disease progression, or new symptoms).",
+  "typical_settings": [
+    "Independent/central reference clinical laboratories (CLIA-certified) performing molecular oncology testing",
+    "Hospital outpatient laboratories or hospital-based molecular pathology departments",
+    "Oncology clinics or physician offices that collect and send serum/plasma specimens to a reference lab",
+    "Academic medical centers and cancer centers that use advanced molecular assays for patient management or clinical trial enrollment"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "0376U",
+  "short_description": "Onc prst8 ca img alys 128",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0376U is a proprietary laboratory/clinical service code used to report a specific imaging-analysis assay for prostate cancer. It describes an algorithmic or software-based analysis of prostate imaging (typically multiparametric MRI or other prostate imaging datasets) that generates a quantitative or qualitative output intended to assist diagnosis, risk stratification, or treatment planning for prostate cancer.",
+  "clinical_context": "This test is performed when additional, image‑derived information is needed to evaluate the presence, aggressiveness, or location of prostate cancer beyond standard PSA, clinical exam, and radiology read. It is used to help guide decisions such as whether to biopsy, active surveillance versus definitive therapy, focal therapy planning, or targeting of biopsies. The result is intended to supplement clinical and radiologic interpretation rather than replace biopsy or histopathology when those are indicated.",
+  "common_use_cases": [
+    "Risk stratification for a patient with elevated PSA and suspicious or indeterminate prostate MRI to decide on biopsy necessity or timing",
+    "Targeting and planning of MRI‑fusion or targeted prostate biopsy to identify clinically significant cancer",
+    "Assessment for active surveillance eligibility in a patient with known low‑risk prostate cancer to confirm low‑risk imaging features",
+    "Pre‑treatment planning (e.g., focal therapy or radiation planning) to define lesion extent or location"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old man with PSA 7.4 ng/mL and PIRADS 3 lesion on mpMRI: clinician orders the imaging‑analysis assay to better estimate likelihood of clinically significant cancer before recommending biopsy.",
+    "A 68‑year‑old man with previously diagnosed Gleason 3+3 prostate cancer being considered for active surveillance: the physician orders the imaging analysis to corroborate MRI stability and low likelihood of progression.",
+    "A 70‑year‑old man with rising PSA after negative systematic biopsies: an imaging‑analysis test is used to help localize suspicious areas for a targeted repeat biopsy."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "R97.20 - Elevated prostate specific antigen [PSA] without diagnosis of prostate cancer",
+    "N40.0 - Enlarged prostate (benign prostatic hyperplasia)",
+    "Z12.5 - Encounter for screening for malignant neoplasm of prostate",
+    "Z85.46 - Personal history of malignant neoplasm of prostate"
+  ],
+  "billing_considerations": "0376U is a proprietary/'U' lab/test code and payer coverage varies widely. Many commercial and government payers treat such tests as investigational unless there is clear evidence and CPT/PLA linkage; prior authorization is commonly required. Potential denials occur for lack of medical necessity, absence of documentation linking results to clinical decision making, or if the payer expects use of a different code (e.g., an unlisted lab or molecular code). Some payers require submission under a reference‑lab billing arrangement; Medicare local coverage determinations (LCDs) or MAC policies may not cover novel imaging‑analysis tests. Do not bill the radiology primary CPT for the imaging analysis unless specifically indicated; avoid double‑billing the imaging interpretation and the separate software analytics if payer policy bundles those services. When submitting to payers that require a PLA or unique test identifier, include manufacturer/test identifiers per payer rules.",
+  "documentation_requirements": "Medical record must include: a signed test order with clinical indication; relevant clinical data (PSA values, DRE findings, prior biopsy history); copy of the imaging study or radiology report the analysis used (e.g., mpMRI with PIRADS score); the imaging‑analysis report with algorithm result and interpretation; documentation of how the result influenced clinical decision making (e.g., plan for biopsy, surveillance, or treatment). Retain billing-oriented supporting documentation such as signed informed consent if the test is investigational or performed under clinical study.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: when testing is performed by an outside reference lab",
+    "26 - Professional component: if a distinct physician interpretive component is billed separately from the technical component (rare for proprietary labs)",
+    "TC - Technical component: when billing only the technical component and a separate professional interpretation is billed by a radiologist or pathologist",
+    "91 - Repeat clinical diagnostic test: for repeat runs when clinically justified (use per payer rules)",
+    "59 - Distinct procedural service: use cautiously and only when the analytics represent a distinct, separately billable service per payer guidance"
+  ],
+  "frequency_limitations": "Frequency limits are payer‑specific. Many payers will limit repeat testing to when there is a change in clinical status, a new imaging study, or a defined interval (e.g., not routine repeat within a short time). Medicare/MAC policies frequently do not have an established coverage pathway for novel proprietary imaging‑analysis tests and may deny as not reasonable and necessary; check the applicable LCD, local payer policy, and any prior‑authorization requirements before ordering.",
+  "typical_settings": [
+    "Independent diagnostic testing facility (IDTF) / freestanding imaging center",
+    "Hospital outpatient department (radiology or clinical lab)",
+    "Reference molecular or specialty laboratory",
+    "Urology clinic or academic medical center where advanced imaging and analytics are integrated"
+  ]
+}

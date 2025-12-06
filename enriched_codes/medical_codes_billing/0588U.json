@@ -1,0 +1,40 @@
+{
+  "code": "0588U",
+  "short_description": "Nfct ds bct/vir 32genes mrna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/HCPCS code 0588U describes a laboratory-developed or proprietary clinical laboratory test that measures a 32-gene host mRNA expression signature to help distinguish bacterial from viral (and sometimes noninfectious) causes of acute infection. The assay is an mRNA-based host-response panel performed on patient blood (or specified specimen) using molecular methods and reported as a categorical or probabilistic result used to inform diagnosis and treatment decisions.",
+  "clinical_context": "This host-response molecular test is performed when clinicians need rapid information about whether a patient's clinical syndrome is more likely bacterial or viral to guide antibiotic decisions, triage (admit vs discharge), and early sepsis management. It addresses diagnostic uncertainty in febrile illnesses, respiratory syndromes, and suspected sepsis where pathogen tests may be negative or pending, and supports antimicrobial stewardship by reducing inappropriate antibiotic use.",
+  "common_use_cases": [
+    "Emergency department evaluation of a febrile patient with unclear source to decide on need for empiric antibiotics",
+    "Hospitalized patient with suspected sepsis where differentiation of bacterial vs viral etiology affects early management or escalation",
+    "Evaluation of patients with acute respiratory infection to support decision-making about antibiotics versus supportive/antiviral therapy",
+    "Triage of patients during respiratory virus season when rapid differentiation could influence isolation and disposition"
+  ],
+  "example_scenarios": [
+    "An adult presents to the ED with fever, cough, and elevated inflammatory markers but negative rapid influenza and negative respiratory PCR panel; clinician orders the 32-gene host mRNA panel to help determine if bacterial antibiotics are indicated.",
+    "An elderly inpatient with hypotension and altered mental status where blood cultures are pending; the treating team orders the host-response 32-gene test to assist early sepsis decision-making and antibiotic stewardship.",
+    "A pediatric patient with high fever and nonfocal exam during viral season where clinical exam is equivocal; results from the mRNA panel are used to avoid unnecessary antibiotic exposure and decide outpatient vs inpatient care."
+  ],
+  "related_diagnoses": [
+    "A41.9 - Sepsis, unspecified organism",
+    "R50.9 - Fever, unspecified",
+    "J18.9 - Pneumonia, unspecified organism",
+    "J06.9 - Acute upper respiratory infection, unspecified",
+    "R65.20 - Severe sepsis without septic shock"
+  ],
+  "billing_considerations": "0588U is a proprietary/temporary (U-) laboratory code and payer coverage varies widely; many payers require prior authorization or consider such host-response panels investigational and may deny as not medically necessary. Confirm whether the performing laboratory bills globally (most do) and whether the test is billed as a CLIA-certified laboratory service. This test is conceptually distinct from pathogen identification panels (multiplex PCR, blood culture, or cell-free DNA) so check payer policies for bundling or duplicate testing denials when billed contemporaneously with other host-response or gene-expression panels. Common denial reasons include lack of documented medical necessity, absence of supporting clinical indications, use when an FDA-cleared alternative is required by payer policy, or classification of the test as experimental/LDT. For Medicare, local coverage determinations (LCDs) may explicitly allow or deny payment; always check the contractor policy.",
+  "documentation_requirements": "Medical record must include a written order for the test with specific clinical indication, signs/symptoms (e.g., fever, hypotension, respiratory distress), relevant vitals and labs (WBC, lactate, cultures) that justify testing, specimen type and collection time, and the laboratory report with methodology, numeric/categorical result and interpretation. Documentation should also note how results influenced clinical management (e.g., initiation/withholding/discontinuation of antibiotics) to support medical necessity if audited. Maintain CLIA certification or accreditation details for the performing lab and any FDA clearance/EUA or LDT validation summary if requested by payer.",
+  "common_modifiers": [
+    "90 - Reference laboratory: when a performing/reference lab bills separately from ordering entity (use per payer rules)",
+    "91 - Repeat clinical diagnostic laboratory test: when the same test is repeated for monitoring or verification within a short interval and payer allows repeat billing",
+    "59 (or XU) - Distinct procedural service: only when documentation supports a distinct and separate service on the same day (use cautiously; many payers restrict modifier 59 use)",
+    "26/TC - Professional/technical component: rarely used because most labs bill the global service, but may apply if professional interpretation is billed separately (verify payer policy)"
+  ],
+  "frequency_limitations": "No universally established Medicare frequency limit exists; however, payers commonly limit repeat testing to clinically justifiable intervals (for example, one panel per infectious episode or every 48–14 days depending on clinical course). Many payers require documentation of change in clinical status to justify repeat testing. Coverage may be conditional on prior authorization or limited to specific clinical scenarios; if considered investigational by a payer it may be routinely denied.",
+  "typical_settings": [
+    "Hospital emergency department (specimen collected in ED, testing performed by reference lab or hospital lab)",
+    "Hospital inpatient laboratory (for rapid sepsis/diagnostic workup)",
+    "Reference/central commercial molecular laboratory",
+    "Outpatient clinic or urgent care (specimen sent to a reference lab)"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "0006M",
+  "short_description": "Onc hep gene risk classifier",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0006M is a proprietary molecular diagnostic (gene expression) assay — the Onc Hep Gene Risk Classifier — that analyzes a panel of tumor-derived genes from liver tissue to produce a risk score or risk category for hepatocellular carcinoma (HCC) outcomes (for example recurrence or aggressive behavior). It is reported for performance of this specific commercial laboratory test (clinical laboratory service) and typically includes the laboratory processing and analytic interpretation bundled by the performing laboratory.",
+  "clinical_context": "This test is used in the management of patients with primary liver neoplasia (most commonly hepatocellular carcinoma) to provide prognostic information and to stratify recurrence risk after biopsy or surgical resection. Results can influence clinical decisions such as intensity/frequency of surveillance, selection of adjuvant therapies, or candidacy/prioritization for liver transplant in borderline cases. Because it is a proprietary genomic classifier, clinical utility and payer coverage are often evaluated case-by-case.",
+  "common_use_cases": [
+    "Post‑operative prognostic stratification after curative-intent resection of hepatocellular carcinoma to guide surveillance intervals",
+    "Risk assessment after needle biopsy of a hepatic mass to help inform multidisciplinary treatment planning (surgery vs locoregional therapy vs systemic therapy)",
+    "Pre‑transplant evaluation or transplant candidacy discussions when additional molecular prognostic data are needed",
+    "When oncologist or tumor board requests molecular risk classification to assist decisions about adjuvant therapy or enrollment in clinical trials"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with cirrhosis undergoes partial hepatectomy for a 3.5 cm hepatocellular carcinoma. The surgeon orders 0006M on the resected tumor to determine the genomic recurrence risk and tailor post‑op surveillance intervals and adjuvant therapy discussions.",
+    "A 55-year-old woman with chronic hepatitis B has a core biopsy-confirmed hepatocellular carcinoma. The multidisciplinary tumor board requests the Onc Hep gene risk classifier (0006M) on the biopsy specimen to help decide whether to proceed to resection vs ablation versus systemic therapy.",
+    "A 58-year-old male listed for liver transplant has a small but biologically aggressive-appearing HCC on imaging; transplant hepatology orders the gene risk classifier to support risk assessment and transplant timing/prioritization decisions."
+  ],
+  "related_diagnoses": [
+    "C22.0 — Hepatocellular carcinoma",
+    "Z85.05 — Personal history of malignant neoplasm of liver",
+    "K74.60 — Unspecified cirrhosis of liver",
+    "B18.1 — Chronic viral hepatitis B without delta-agent",
+    "K76.9 — Liver disease, unspecified"
+  ],
+  "billing_considerations": "0006M is a proprietary/PLA-style molecular pathology/lab code and should be billed with the performing laboratory's NPI and CLIA number. Many commercial payers and Medicare contractors treat novel genomic classifiers as investigative/experimental unless there is a published medical policy stating coverage; expect prior authorization requirements and possible denials for lack of medical necessity. Avoid duplicate billing with other molecular pathology CPT codes — do not unbundle the proprietary panel into component gene codes. Common denial reasons: absence of documented clinical indication, use on inappropriate specimen type (non-tumor tissue), missing preauthorization, and insufficient linkage to actionable management. Verify payer-specific LCDs/NCDs and company fee schedule/coverage guidance before billing.",
+  "documentation_requirements": "Order signed by an authorized provider with a clear clinical indication and relevant ICD-10 diagnosis; pathology/operative or biopsy report documenting tumor and specimen provenance (site, fixation, block ID); specimen collection and accession dates; documentation of how results are expected to influence management (e.g., surveillance plan, adjuvant therapy decision, transplant consideration) when required by payer; final laboratory report with method, gene panel, score/result, interpretation, and performing lab CLIA number; copies of prior authorization/coverage determination when applicable.",
+  "common_modifiers": [
+    "91 — Repeat clinical diagnostic laboratory test (when a repeat run is clinically indicated and payer allows)",
+    "59 — Distinct procedural service (rare; used only when payer requires separation of this service from another same-day service and documentation supports distinctness)",
+    "90 — Reference laboratory (used by some billing entities to indicate services performed by a reference lab)",
+    "GA — Waiver of liability statement issued, individual case (Medicare) (used when physician obtains ABN/waiver because service is expected to be non-covered)",
+    "TC / 26 — Technical or professional component (uncommon for PLA codes but may be used in atypical billing arrangements where only the technical component or professional interpretation is billed separately)"
+  ],
+  "frequency_limitations": "There is no universal national coverage frequency; payers commonly limit proprietary prognostic tests to one use per diagnostic episode (for example, once after primary tumor resection or once per transplant evaluation). Many payers require demonstration of medical necessity and will deny repeat testing without a new clinical rationale. Always check specific payer policies, prior-authorization requirements, and the test manufacturer’s coverage/clinical utility documentation before ordering.",
+  "typical_settings": [
+    "Reference/independent commercial molecular pathology laboratory (off-site)",
+    "Hospital outpatient laboratory or hospital-based molecular pathology service",
+    "Academic medical center / cancer center pathology labs",
+    "Oncology or hepatology clinics (ordering providers), transplant centers (for pre-transplant evaluation)"
+  ]
+}

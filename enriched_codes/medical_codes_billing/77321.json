@@ -1,0 +1,40 @@
+{
+  "code": "77321",
+  "short_description": "Special teletx port plan",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77321 is reported for a special radiation treatment procedure or special teletherapy port plan used when a treatment requires non-routine beam shaping/technique beyond the standard daily setup. It covers planning and procedural effort associated with special compensators, custom blocking/shielding, bolus fabrication/placement strategies, respiratory gating setup, or other unusual field/port arrangements that are performed and documented for a particular treatment day.",
+  "clinical_context": "This service is used when a patient’s radiation treatment requires technical or procedural measures that are not part of routine simulation, verification, or delivery — for example when bespoke hardware or gating/positioning procedures are required to achieve adequate tumor coverage while sparing normal tissue. It addresses clinical situations where anatomy, previous surgery/scar, complex field junctions, motion management, or specialized shielding necessitate individualized port/beam planning on a per‑day basis to ensure safe and effective therapy.",
+  "common_use_cases": [
+    "Daily radiation treatment session that requires placement or verification of custom compensator, bolus, or blocking that is not part of routine fields",
+    "Treatment with respiratory gating or motion‑management equipment requiring per‑day special setup/port planning",
+    "Complex field junctions (e.g., craniospinal junctions) or adaptive changes in field arrangement that require on‑treatment port planning",
+    "Use of custom shielding or patient‑specific devices (e.g., internal shielding or lead masks) that alter daily portal arrangement"
+  ],
+  "example_scenarios": [
+    "A 58‑year‑old woman receiving left chest wall irradiation after mastectomy requires daily custom bolus and a compensator to ensure superficial dose coverage; the radiation therapist and physicist perform and document a special port plan for the daily treatment.",
+    "A 70‑year‑old man with a peripheral lung tumor undergoes stereotactic radiotherapy with respiratory gating; each fraction requires gating setup and verification with a special teletherapy port plan to account for tumor motion.",
+    "A pediatric patient receiving craniospinal irradiation requires daily adjustment and documentation of complex field junctions and custom blocking; a special port plan is developed and documented for the treatment days on which adjustments occur."
+  ],
+  "related_diagnoses": [
+    "C50.912 – Malignant neoplasm of unspecified site of left female breast",
+    "C34.90 – Malignant neoplasm of unspecified part of bronchus or lung",
+    "C61 – Malignant neoplasm of prostate",
+    "C44.91 – Basal cell carcinoma of face (or other skin cancer requiring bolus)",
+    "C71.9 – Malignant neoplasm of brain, unspecified (e.g., for cranial field planning)"
+  ],
+  "billing_considerations": "Coverage and payment for 77321 are payer‑dependent. Many commercial and government payers consider special port planning to be included in the daily radiation therapy delivery codes (CPT 77401–77499) unless there is clear, separate, and documented medical necessity for the additional work. Medicare Local Coverage Determinations (LCDs) and some commercial carriers may allow separate reporting only when the special procedure is distinct from routine setup and is documented per day. Common denials occur for lack of specificity in documentation (no description of what made the procedure “special”), billing on days where no special procedure occurred, or when the service appears duplicative of simulation (77261–77263) or routine portal imaging. Check payer policies for global vs. TC/26 component payment and for requirement to append modifiers that indicate separate technical/professional components.",
+  "documentation_requirements": "Records must clearly show: the clinician’s order and indication for the special procedure; a description of the special technique/device (e.g., custom compensator, bolus specifications, gating system used, custom shielding); date(s) the special port plan was performed; personnel involved (therapist/physicist/physician); time or complexity if required by payer; comparison to routine plan and rationale for why routine procedures were insufficient; and images or setup documentation when applicable. Documentation should link the special procedure to the specific treatment fraction(s) billed.",
+  "common_modifiers": [
+    "TC – technical component (when payer distinguishes TC/26 and the claim is only for technical work)  (use only if payer allows separate TC reporting)",
+    "26 – professional component (when the physician documents and bills the professional component separately)",
+    "59 – distinct procedural service (only if documentation supports that this service is separate and not included in another billed radiation therapy service; use cautiously and with supporting documentation)",
+    "GY – item or service statutorily excluded (payer specific; use per payer guidance if service not covered)"
+  ],
+  "frequency_limitations": "There is generally no fixed national numeric frequency limit other than it being billed only on days when a bona fide special procedure/port plan was performed; many payers will only allow billing on the actual treatment day(s) when special measures were required. Medicare and commercial carriers may disallow separate payment if the work is considered part of the routine daily treatment or previously planned during simulation. Prior authorization or medical necessity documentation may be required by some payers for repetitive specialized procedures (e.g., gating systems or multiple custom devices).",
+  "typical_settings": [
+    "Radiation oncology department in hospital outpatient setting",
+    "Freestanding radiation therapy center/oncology clinic",
+    "Academic medical center radiation oncology",
+    "Ambulatory surgery centers only when delivering radiation therapy services under facility arrangements (less common)"
+  ]
+}

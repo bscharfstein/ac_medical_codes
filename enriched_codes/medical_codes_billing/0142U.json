@@ -1,0 +1,39 @@
+{
+  "code": "0142U",
+  "short_description": "Nfct ds bact&fng gram neg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0142U is a temporary HCPCS/CPT code for a diagnostic clinical laboratory service that detects and/or identifies Gram-negative bacterial pathogens and fungal organisms from clinical specimens using molecular methods (for example, multiplex PCR or next-generation sequencing). The code represents a laboratory-based infectious disease assay intended to support pathogen identification to guide targeted antimicrobial or antifungal therapy.",
+  "clinical_context": "This test is ordered when there is clinical suspicion of serious bacterial or fungal infection—particularly Gram-negative sepsis, complicated intra-abdominal, respiratory, or bloodstream infections—or when conventional culture methods are negative, slow, or when rapid identification is needed to guide timely antimicrobial therapy. It plays a role in antimicrobial stewardship by enabling earlier organism-specific therapy and in the care of immunocompromised or critically ill patients in whom delayed diagnosis carries high morbidity.",
+  "common_use_cases": [
+    "Suspected Gram-negative sepsis or bacteremia where rapid organism identification will change management",
+    "Immunocompromised patients (e.g., neutropenic fever) with suspected fungal and Gram-negative infections and negative/indeterminate cultures",
+    "Hospital-acquired/ventilator-associated pneumonia where broad-spectrum therapy is being considered and faster pathogen ID can narrow therapy",
+    "Post-operative or intra-abdominal infections where prior antibiotics have rendered cultures less sensitive and molecular detection aids diagnosis"
+  ],
+  "example_scenarios": [
+    "A 68-year-old ICU patient develops hypotension and fever; Gram stain from blood draws shows gram-negative rods but blood cultures remain negative after 24–48 hours; the clinician orders the 0142U molecular panel to rapidly identify the pathogen and assess for coinfecting fungi to tailor therapy.",
+    "A 45-year-old receiving chemotherapy presents with neutropenic fever and pulmonary infiltrates; sputum and blood cultures are unrevealing—0142U is used to screen for gram-negative bacteria and fungal species to support empiric antifungal or antibacterial choices.",
+    "A 72-year-old with perforated diverticulitis and persistent peritonitis on broad-spectrum antibiotics; peritoneal fluid testing via the 0142U molecular assay is requested because conventional cultures are negative and targeted therapy is needed."
+  ],
+  "related_diagnoses": [
+    "A41.9 — Sepsis, unspecified organism",
+    "A41.51 — Sepsis due to Escherichia coli",
+    "J15.6 — Pneumonia due to other gram-negative bacteria",
+    "K65.0 — Acute peritonitis",
+    "D70.9 — Neutropenia, unspecified (predisposing condition)"
+  ],
+  "billing_considerations": "0142U is a temporary HCPCS/CPT 'U' code and payer acceptance varies; many commercial payers and Medicare contractors will require evidence of medical necessity and may have local coverage determinations (LCDs) or prior authorization requirements. Common denials arise when documentation lacks clinical indication (e.g., no signs of infection), when alternative, less expensive testing could have been used first (step therapy), or when the payer considers the assay investigational/experimental. Check for bundling rules with other infectious disease panels or culture-based services—some payers may not allow separate payment if the molecular test is considered part of a broader panel. If the performing lab is a reference lab, follow payer rules for reporting the performing provider or place of service; some payers require modifier 90 or specific ordering/referring provider identifiers.",
+  "documentation_requirements": "Order must include clinical indication and relevant signs/symptoms (e.g., fever, hypotension, leukocytosis), specimen type and collection date/time, prior relevant test results (e.g., Gram stain, cultures), treating clinician's rationale for using the molecular assay (e.g., prior antibiotics, immunocompromised status), the report of results and interpretation, and a documented plan of care showing how results influenced antimicrobial management. Ensure the performing laboratory's CLIA certification and methodology are recorded in the laboratory report if required by payer policy.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory (used where payer requires identification of performing lab); apply per payer rules",
+    "91 — Repeat clinical diagnostic laboratory test (used when the exact same test is repeated on the same day for verification)",
+    "59 — Distinct procedural service (rare; use only if another unrelated lab procedure/provision on same date meets criteria for separate reporting)"
+  ],
+  "frequency_limitations": "Coverage and frequency limitations vary by payer and local coverage policy; some payers limit molecular infectious disease testing to once per infection episode or require evidence of prior negative/indeterminate cultures before approving advanced molecular testing. Medicare contractors and commercial payers may require documentation of medical necessity and may consider the assay investigational absent supporting indications. Always check payer-specific LCD/NCD, prior authorization rules, and any lab benefit manager requirements.",
+  "typical_settings": [
+    "Hospital inpatient (ICU, medical wards) and emergency department",
+    "Hospital outpatient departments and acute care clinics",
+    "Reference/diagnostic commercial laboratories and molecular testing labs",
+    "Transplant centers and oncology clinics managing immunocompromised patients"
+  ]
+}

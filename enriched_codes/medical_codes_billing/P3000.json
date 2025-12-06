@@ -1,0 +1,37 @@
+{
+  "code": "P3000",
+  "short_description": "Screen pap by tech w md supv",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "P3000 is a HCPCS-style/local payor code label used to indicate a screening Papanicolaou (Pap) test performed by a trained laboratory/clinical technician with physician (MD/pathologist) supervision. It typically represents the technical performance and/or initial screening of cervical cytology (slide preparation and/or cytotechnologist screen) while final interpretation and medical responsibility remain with the supervising physician/pathologist.",
+  "clinical_context": "Cervical cytology screening is performed to detect precancerous cellular changes and early cervical cancer. The service addresses cervical dysplasia caused by persistent high-risk human papillomavirus (HPV) infection and is a key component of cancer prevention programs. Technician-performed screening under physician supervision is a laboratory workflow model where cytotechnologists or trained techs perform specimen preparation and primary slide review before pathologist review and final sign-out.",
+  "common_use_cases": [
+    "Routine cervical cancer screening (asymptomatic women) where specimen collection and slide screening are performed by a cytotechnologist/tech under pathologist supervision",
+    "High-volume public health/clinic screening programs using cytotechnologist slide screening to triage specimens for pathologist review",
+    "Specimen processing and screening in a laboratory where the technical component is separated from the professional interpretation",
+    "Screening workflows in which a technician performs automated Pap processing (e.g., ThinPrep) and initial review, with MD oversight"
+  ],
+  "example_scenarios": [
+    "A 25-year-old woman presents for her routine cervical cancer screening. A medical technician collects the cervical specimen, prepares slides and the cytotechnologist performs an initial screen under the supervising pathologist; the laboratory bills P3000 to reflect the technician screening component.",
+    "A community clinic runs an outreach screening event where trained cytotechnologists screen large numbers of Pap smears on-site under remote pathologist supervision; the clinic uses P3000 to document the technician screening activity while the pathologist later finalizes results."
+  ],
+  "related_diagnoses": [
+    "Z12.4 - Encounter for screening for malignant neoplasm of cervix",
+    "N72 - Inflammatory disease of cervix (when screening performed due to symptoms)",
+    "R87.610 - Atypical squamous cells of undetermined significance on cytologic smear of cervix (result that may be returned after screening)",
+    "Z01.419 - Encounter for gynecological examination (general) (when screening performed during preventive visit)"
+  ],
+  "billing_considerations": "P3000 is not a standard CPT cytology code and payer recognition varies — many payers require mapping to CPT/HCPCS laboratory codes (for example CPT codes in the 88141–88175 series for cervical cytology or specific HCPCS/G codes used by Medicare). Common pitfalls include: billing P3000 where payer expects CPT 88141–88175 or Medicare G/Q codes (leading to denials), billing the technician screening component without documentation of supervising physician/pathologist involvement, and double-billing the specimen collection or pelvic exam (these elements are often bundled). Verify whether the payer separates technical (TC) and professional (26) components and whether a laboratory CLIA certification is required. If HPV co-testing is performed, that test must be billed separately per payer rules.",
+  "documentation_requirements": "Record of informed consent (if required by facility/payer), clinical indication for the Pap, specimen source (cervix/vagina), date/time of collection, collection method (conventional or liquid-based), name and credentials of the technician/cytotechnologist who performed the screening, name of supervising physician/pathologist and documentation of supervision (review/signature or electronic sign-out), final pathologist interpretation, CLIA certificate number for the performing laboratory, and any concurrent HPV test orders/results if applicable.",
+  "common_modifiers": [
+    "26 - Professional component: use when billing only the physician/pathologist interpretation (if payers allow separate billing)",
+    "TC - Technical component: use when billing only the technical work (specimen processing/slide prep and screening) separate from interpretation",
+    "59 - Distinct procedural service: rare, used only if payer requires to indicate a distinct procedure when services might be bundled (use cautiously and document medical necessity)"
+  ],
+  "frequency_limitations": "Frequency is governed primarily by clinical guidelines and payer policy. USPSTF/ACS recommendations (commonly referenced by payers) generally: Pap alone every 3 years for ages 21–29 and Pap+HPV co-testing every 5 years (or Pap alone every 3 years) for ages 30–65. Payers may deny or limit payment if screening is performed more frequently than policy allows without medical necessity documentation. Some payers (including Medicare) have specific benefit rules and billing codes for cervical cancer screening — always check the payer’s local coverage determinations.",
+  "typical_settings": [
+    "Physician office / outpatient clinic",
+    "Independent clinical laboratory / hospital laboratory",
+    "Hospital outpatient department",
+    "Public health screening events / community clinics"
+  ]
+}

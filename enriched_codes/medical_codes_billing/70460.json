@@ -1,0 +1,41 @@
+{
+  "code": "70460",
+  "short_description": "Ct head/brain w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 70460 describes a computed tomography (CT) scan of the head/brain performed with intravenous contrast material to enhance visualization of vascular structures and lesion enhancement characteristics. The code covers the imaging acquisition and radiologic interpretation for contrast-enhanced head CT (note: professional and technical components are billed separately when applicable).",
+  "clinical_context": "Contrast-enhanced head CT is used to better characterize lesions, evaluate suspected tumors, identify infectious or inflammatory enhancement (e.g., abscess, meningitis), and assess vascular abnormalities (when CT angiography is not separately performed). It is often used when noncontrast CT is insufficient to answer the clinical question (for example, to distinguish tumor from hemorrhage or to assess blood-brain barrier disruption).",
+  "common_use_cases": [
+    "Evaluation of suspected brain neoplasm to assess lesion enhancement and extent",
+    "Assessment of intracranial infection/abscess or enhancing meningitis",
+    "Characterization of unclear lesion seen on noncontrast CT or MRI when enhancement pattern will change management",
+    "Follow-up imaging to evaluate lesion enhancement after treatment (e.g., post-op or post-therapy) when clinically justified"
+  ],
+  "example_scenarios": [
+    "A 58-year-old with progressive focal neurologic deficits and a new ring-enhancing lesion on prior noncontrast CT — a contrast-enhanced CT head (70460) is ordered to evaluate enhancement characteristics and guide further management.",
+    "A 45-year-old with fever, severe headache, and altered mental status where contrast CT is requested to look for meningeal or parenchymal enhancement consistent with abscess or meningitis when MRI is not available.",
+    "A 67-year-old with a known primary lung cancer and new headaches where contrast-enhanced CT is used to survey for enhancing metastatic lesions when MRI is contraindicated."
+  ],
+  "related_diagnoses": [
+    "I63.9 - Cerebral infarction, unspecified",
+    "I61.9 - Intracerebral hemorrhage, unspecified",
+    "R51 - Headache",
+    "C71.9 - Malignant neoplasm of brain, unspecified",
+    "G00.9 - Bacterial meningitis, unspecified"
+  ],
+  "billing_considerations": "70460 denotes CT head/brain WITH contrast; do not bill 70450 (without contrast) and 70460 for the same anatomic area on the same day unless both studies were medically necessary and distinct (70470 exists for both without and with contrast). Use separate professional (26) and technical (TC) components when applicable. Payers often bundle contrast material or charge it as a separate supply—facility billing for contrast media may be subject to payer-specific rules; check payer policy for separate HCPCS supply codes. Common denial reasons include lack of documented medical necessity, incorrect use of with/without contrast codes, failure to obtain prior authorization when required, and attempts to unbundle studies improperly (e.g., billing 70450 + 70460 instead of 70470).",
+  "documentation_requirements": "Medical record should include the clinical indication/history, relevant signs/symptoms or working diagnosis, authorization/precertification if required, documentation of informed consent when indicated (contrast allergy risk discussion), IV access and contrast agent used (type, dose, volume, lot number if facility policy), imaging technique and protocol, comparison studies if available, full radiologist interpretation and report with findings and impression, and any adverse reaction and management if occurred.",
+  "common_modifiers": [
+    "26 - Professional component: when billing only the radiologist's interpretation",
+    "TC - Technical component: when billing only the facility/equipment portion",
+    "76 - Repeat procedure by same physician: when the same service is repeated the same day for a separate clinical reason",
+    "77 - Repeat procedure by another physician: when repeated by a different physician",
+    "GA/GY - When patient waives liability or service is statutorily non-covered (use per payer rules for denials/waivers)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require medical necessity for each scan; routine or surveillance CTs may be subject to review and prior authorization. Frequency limits vary by indication and payer (e.g., routine surveillance for oncology often has specific intervals). Repeated studies without documented change in clinical status or clear rationale commonly trigger denials.",
+  "typical_settings": [
+    "Hospital inpatient radiology",
+    "Hospital outpatient imaging/radiology department",
+    "Emergency department/trauma center",
+    "Independent or hospital-affiliated outpatient imaging centers/ambulatory imaging facilities"
+  ]
+}

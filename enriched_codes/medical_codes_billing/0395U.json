@@ -1,0 +1,42 @@
+{
+  "code": "0395U",
+  "short_description": "Onc lng multiomics plsm alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT PLA code 0395U describes a proprietary plasma-based multi-omics algorithmic test intended to evaluate oncology-related signals for lung disease. The service typically analyzes circulating biomarkers in a blood-derived plasma specimen (e.g., cell-free DNA, RNA, proteins, methylation or other 'omics' features) and applies a computational algorithm to generate a diagnostic, prognostic, or risk-stratification result for lung cancer or lung-related neoplastic processes.",
+  "clinical_context": "This test is performed when clinicians need additional molecular or biomarker information from a minimally invasive plasma sample to help detect, stratify risk, or monitor lung cancer (or suspicious pulmonary lesions) when imaging and/or tissue biopsy are inconclusive or as part of surveillance. It is used to supplement clinical, radiographic, and histopathologic data, potentially aiding decisions about the need for biopsy, intensity of surveillance, or therapeutic selection in oncology care.",
+  "common_use_cases": [
+    "Evaluation of an indeterminate pulmonary nodule on CT to help stratify cancer risk when tissue biopsy is risky or not yet performed",
+    "Noninvasive assessment of suspected lung cancer in a high surgical-risk patient to support diagnostic/management decisions",
+    "Molecular/biomarker adjunct for monitoring for minimal residual disease (MRD) or early recurrence in a patient previously treated for lung cancer",
+    "Triage tool to prioritize patients for invasive diagnostic procedures (e.g., biopsy, bronchoscopy) based on algorithm risk score",
+    "Supplemental test when tissue is insufficient for comprehensive molecular profiling or when repeat biopsy is not feasible"
+  ],
+  "example_scenarios": [
+    "A 68-year-old current smoker has a 1.5 cm indeterminate pulmonary nodule on low-dose CT. The patient is a poor surgical candidate. The clinician orders the plasma multi-omics algorithm (0395U) to help determine malignancy risk and guide whether to pursue biopsy versus surveillance.",
+    "A 59-year-old woman with prior resected stage I lung adenocarcinoma is in surveillance. Imaging is equivocal for recurrence. The oncologist orders the plasma multi-omics algorithm to assess for molecular evidence of minimal residual disease and help decide on earlier systemic workup.",
+    "A 72-year-old patient with multiple comorbidities has a centrally located lesion that is technically difficult to biopsy. The clinician orders the plasma-based multi-omics test to provide additional diagnostic data to support or defer invasive diagnostics."
+  ],
+  "related_diagnoses": [
+    "C34.9 Malignant neoplasm of bronchus and lung, unspecified",
+    "R91.8 Other nonspecific abnormal finding of lung field (e.g., indeterminate pulmonary nodule)",
+    "Z85.118 Personal history of other malignant neoplasm of bronchus and lung",
+    "Z12.2 Encounter for screening for malignant neoplasm of respiratory organs",
+    "C34.10 Malignant neoplasm of upper lobe, bronchus or lung, unspecified side"
+  ],
+  "billing_considerations": "0395U is a PLA (proprietary laboratory analysis) code; coverage and reimbursement vary widely by payer. Many commercial and government payers consider novel multi-omics tests investigational and may deny the claim without documented medical necessity or prior authorization. Do not report a PLA code with an unlisted CPT in the same claim for the same service; use the exact PLA code if available. Specimen collection (e.g., CPT 36415) may be billed separately only if payer allows separate reimbursement; often venipuncture is bundled. Include the performing laboratory's CLIA ID and NPI on claims. Common denials stem from (1) lack of medical necessity documentation, (2) use for screening without indication, (3) testing ordered for inappropriate diagnosis codes, or (4) failure to obtain prior authorization when required. If the payer requires advanced coverage determinations, obtain prior authorization or medical review documentation before testing.",
+  "documentation_requirements": "Order signed by the ordering clinician with the clinical indication and relevant history (e.g., imaging findings, prior pathology), date/time of specimen collection, specimen type (plasma) and handling chain-of-custody, laboratory report including analytic methods, algorithm description, result interpretation and recommended clinical action, and documentation in the patient's chart that the result was reviewed and informed the management plan. If patient financial liability is possible (e.g., investigational test not covered), documentation of informed consent or an Advance Beneficiary Notice (ABN/GA) may be required.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — when the test is performed by an outside/reference lab and the ordering provider bills the service under their claim (use per payer rules)",
+    "91 (Repeat clinical diagnostic laboratory test) — when the same test is repeated on the same date for verification per medical necessity",
+    "GA (Waiver of liability statement on file) — when Medicare may deny as not reasonable/necessary but patient agreed to self-pay",
+    "GY (Item or service statutorily excluded) — may be used by providers when payer requires marking services that are excluded from coverage"
+  ],
+  "frequency_limitations": "There is no universally accepted frequency rule for this PLA test; frequency and repeat testing policies are payer-specific. Many payers will allow testing once for initial diagnostic clarification and will require new clinical evidence (e.g., interval change on imaging, new symptoms) to justify repeat testing. Medicare and many commercial carriers frequently evaluate such tests as investigational — obtain prior authorization when available and document clinical necessity for each test instance.",
+  "typical_settings": [
+    "Independent/reference clinical molecular laboratories",
+    "Hospital outpatient laboratory or pathology service",
+    "Academic medical center molecular diagnostics lab",
+    "Specialty oncology clinics that send specimens to a reference laboratory",
+    "Outpatient physician offices (specimen collected in office and sent out to performing lab)"
+  ]
+}

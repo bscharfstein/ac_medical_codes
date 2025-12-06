@@ -1,0 +1,40 @@
+{
+  "code": "A9550",
+  "short_description": "Tc99m gluceptate",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9550 is an HCPCS Level II code that identifies the radiopharmaceutical technetium-99m (Tc-99m) gluceptate supplied for diagnostic nuclear medicine imaging and is reported per dose. It represents only the radiopharmaceutical supply (the tracer) and not the imaging procedure itself, which is billed separately with the appropriate nuclear medicine CPT code.",
+  "clinical_context": "Tc-99m gluceptate is a radiolabeled tracer used in nuclear medicine procedures to visualize physiologic processes (commonly renal or central nervous system imaging depending on local protocols and institutional practice). The tracer facilitates functional imaging to evaluate organ perfusion, tubular function or focal pathology and supports diagnosis, localization, and management decisions when structural imaging is insufficient or when functional assessment is required.",
+  "common_use_cases": [
+    "Functional renal scintigraphy where a Tc-99m gluceptate preparation is the radiotracer of choice at some institutions (e.g., evaluation of suspected obstruction, differential renal function or tubular function).",
+    "Nuclear medicine studies evaluating suspected focal infection/abscess or lesion localization when this tracer is used per facility protocol.",
+    "Any diagnostic nuclear medicine examination that specifies Tc-99m gluceptate as the indicated radiopharmaceutical by the interpreting physician or institutional protocol.",
+    "When a facility stocks and administers Tc-99m gluceptate as the tracer for a specific diagnostic CPT study and bills the radiopharmaceutical supply separately."
+  ],
+  "example_scenarios": [
+    "Pediatric patient with recurrent febrile urinary tract infections: clinician orders a renal cortical/function scan using Tc-99m gluceptate to assess for renal scarring and differential renal function; the imaging facility administers the dose and reports A9550 for the radiopharmaceutical supply in addition to the renal scintigraphy CPT.",
+    "Adult with flank pain and equivocal ultrasound for obstruction: a diuretic renal scan is ordered to evaluate suspected obstruction; the facility uses Tc-99m gluceptate per local protocol and bills A9550 for the radiopharmaceutical along with the renal nuclear medicine procedure code.",
+    "Patient with focal neurologic deficit and non-diagnostic MRI—nuclear medicine study ordered to help localize a lesion using Tc-99m gluceptate where institutional practice uses this tracer; A9550 is billed for the tracer supply in addition to the brain imaging CPT."
+  ],
+  "related_diagnoses": [
+    "N10 - Acute pyelonephritis (suspected upper urinary tract infection prompting renal imaging)",
+    "N18.9 - Chronic kidney disease, unspecified (assessment of differential renal function)",
+    "N39.0 - Urinary tract infection, site not specified (evaluation for renal involvement/scarring)",
+    "R33.9 - Retention of urine, unspecified or R33.x (evaluation for obstruction may prompt renal scan)",
+    "G06.0 - Intracranial abscess and granuloma (example CNS indication where nuclear imaging may be used)"
+  ],
+  "billing_considerations": "A9550 is a supply/drug HCPCS code and is billed in addition to the nuclear medicine procedure CPT code that represents imaging and interpretation. Key considerations: verify payer policy because some payers (including Medicare under OPPS) may package certain radiopharmaceutical costs into the APC payment for the imaging procedure; others reimburse the separate A-code. Ensure the charge is for the specific radiopharmaceutical and the correct number of doses/units is reported. Common denials occur for lack of medical necessity, missing documentation of dose/lot/NDC/invoice, or when the radiopharmaceutical is considered bundled with the procedure by the payer. Prior authorization requirements may apply for some payers or indications.",
+  "documentation_requirements": "Medical record must support medical necessity for the nuclear medicine study and include: the clinical indication/order authorizing use of Tc-99m gluceptate; date/time of administration; exact dose administered and units; lot number and manufacturer (or NDC if required by payer); route of administration; name/credentials of administering clinician/technologist and supervising physician; associated imaging procedure CPT and diagnostic report with interpretation; any pre-authorization or prior auth documentation if required by the payer.",
+  "common_modifiers": [
+    "59 or XS/XE/XU - When reporting a distinct procedural service or separate encounter that would otherwise be bundled; use only if documentation supports a distinct service and per payer rules.",
+    "JW/JZ - Some payers require reporting of discarded or wasted portions of single-dose vials (JW for discarded, JZ for no waste). Verify payer acceptance for A-codes (not universally accepted).",
+    "RT/LT - Typically not applicable to the A-code itself (used on procedure codes when laterality applies); check payer rules if laterality is relevant to the imaging CPT, not A9550.",
+    "No 26/TC on A9550 - The A9550 code represents only the drug/supply; professional (26) and technical (TC) modifiers apply to the imaging CPT codes, not to the radiopharmaceutical supply code."
+  ],
+  "frequency_limitations": "There are no universal frequency edits tied specifically to A9550; frequency is governed by the clinical indication and associated imaging procedure. Medicare and other payers will audit for medical necessity if studies are repeated frequently without documentation. Some payers or local coverage determinations may limit certain nuclear imaging studies to specific intervals or require prior authorization for repeat studies—verify individual payer LCD/NCD and facility policy.",
+  "typical_settings": [
+    "Hospital outpatient imaging department (nuclear medicine)",
+    "Independent diagnostic imaging centers / freestanding nuclear medicine facilities",
+    "Physician offices or clinics that maintain nuclear medicine capabilities",
+    "Ambulatory surgery centers if the procedure is performed there and radiopharm use is supported"
+  ]
+}

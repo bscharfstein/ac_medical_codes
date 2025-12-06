@@ -1,0 +1,39 @@
+{
+  "code": "77085",
+  "short_description": "Dxa bone density study",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 77085 represents a dual-energy X-ray absorptiometry (DXA) bone mineral density (BMD) study — a radiologic test that quantifies bone density using low-dose X-rays and includes the interpretation and report. It is used to obtain objective BMD measurements (T-scores and/or Z-scores) to help diagnose osteoporosis, assess fracture risk, and monitor response to therapy.",
+  "clinical_context": "DXA is performed when clinicians need to evaluate bone strength and fracture risk, most commonly for screening older adults (particularly postmenopausal women), for patients with clinical risk factors for low bone mass (long-term glucocorticoid use, endocrine disorders, prior low-trauma fracture) or to monitor the effectiveness of osteoporosis treatment. The result informs diagnosis (osteopenia/osteoporosis), guides treatment decisions (start/adjust pharmacotherapy), and may trigger further evaluation for secondary causes of bone loss.",
+  "common_use_cases": [
+    "Screening for osteoporosis in eligible patients (for example women ≥65 years or younger patients with risk factors)",
+    "Assessment of bone density in patients on long-term oral glucocorticoid therapy",
+    "Baseline and interval monitoring of patients receiving antiresorptive or anabolic osteoporosis therapies",
+    "Evaluation after a low-trauma/fragility fracture to determine underlying bone quality"
+  ],
+  "example_scenarios": [
+    "A 68-year-old woman presents for preventive care. The clinician orders a DXA to screen for osteoporosis per age-based screening guidelines — 77085 is billed when the scan and interpretation are performed.",
+    "A 57-year-old woman has been on chronic prednisone 10 mg daily for 8 months for connective tissue disease; the provider orders DXA to assess for glucocorticoid-induced bone loss and documents medical necessity — 77085 billed.",
+    "A 72-year-old man with a prior hip fracture undergoing osteoporosis treatment has a follow-up DXA to monitor BMD change and inform therapy decisions — 77085 billed for the imaging and interpretation."
+  ],
+  "related_diagnoses": [
+    "M81.0 - Age-related osteoporosis without current pathological fracture",
+    "M80.0x* - Osteoporosis with current pathological fracture (use specific 7th-character/severity as appropriate)",
+    "Z13.820 - Encounter for screening for osteoporosis",
+    "Z79.51 - Long term (current) use of bisphosphonates"
+  ],
+  "billing_considerations": "Verify payer policy prior to billing: DXA services can be billed as global (both technical and professional components) or split between the facility (TC) and physician (26) using appropriate modifiers. Some payers and Medicare have specific HCPCS/G-code mappings or separate rules for screening vs diagnostic DXA — include the correct ICD-10 code to reflect screening or medical necessity. Common denials occur for lack of medical necessity (no supporting diagnosis or risk factors), exceeding payer frequency limits, missing or unsigned order, or billing a screening code when the payer requires a diagnostic indication. When performed at an independent imaging center, ensure correct place-of-service and that the rendering/ordering provider identifiers are included per payer requirements.",
+  "documentation_requirements": "The medical record must contain: the supervising/ordering provider’s signed order, indication/medical necessity (screening status, risk factors, or reason for diagnostic testing), the anatomic site(s) scanned, technique used (DXA), the numeric BMD values with T-score and/or Z-score, comparison to prior studies when available, the interpreting clinician’s report and signature, and any notes documenting how results affected management (e.g., initiation/change of osteoporosis therapy) if billing for monitoring.",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when the physician bills only the interpretation/report",
+    "TC - Technical component (equipment, technologist) when the facility bills only the technical portion",
+    "RT/LT - Right/Left modifiers when applicable for peripheral site studies (use per payer rules)",
+    "59 or XE/XU - Rarely used; only when a separate, distinct procedure is performed the same day and documentation supports a distinct service (use with caution and payer guidance)"
+  ],
+  "frequency_limitations": "Medicare traditionally covers screening DXA every 24 months for eligible beneficiaries (e.g., women ≥65); more frequent testing requires documented medical necessity (for example monitoring when clinically indicated, new fragility fracture, or initiation/change of therapy). Private payers vary widely — many follow 24-month screening intervals but allow sooner testing if specific risk factors/conditions are documented. Always check individual payer LCD/NCD and policy language for frequency and coverage criteria.",
+  "typical_settings": [
+    "Outpatient imaging centers / freestanding radiology clinics",
+    "Hospital outpatient radiology departments",
+    "Physician offices with certified DXA equipment (e.g., endocrinology, rheumatology, primary care)",
+    "Specialty bone density centers / osteoporosis clinics"
+  ]
+}

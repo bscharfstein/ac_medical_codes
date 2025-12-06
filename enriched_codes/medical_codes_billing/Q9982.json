@@ -1,0 +1,39 @@
+{
+  "code": "Q9982",
+  "short_description": "Flutemetamol f18 diagnostic",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "Q9982 is the HCPCS Level II temporary code that identifies flutemetamol F-18, a PET radiopharmaceutical agent used for diagnostic positron emission tomography (PET) imaging of the brain to estimate neuritic (beta-amyloid) plaque density. This code represents only the radiopharmaceutical supply (the drug portion); the PET imaging procedure and interpretation are reported separately with the appropriate PET/CT or PET procedure CPT codes and professional component codes.",
+  "clinical_context": "Flutemetamol F-18 PET imaging is used in the evaluation of adults with cognitive impairment to detect cerebral beta-amyloid plaque deposition, which supports or refutes a diagnosis of Alzheimer disease (AD) as part of a comprehensive workup. The scan is an adjunctive diagnostic tool — it does not establish clinical diagnosis alone but provides biomarker information that can change diagnostic confidence and influence management decisions (including eligibility assessment for amyloid-targeted therapies or enrollment in clinical trials).",
+  "common_use_cases": [
+    "Evaluation of a patient with progressive cognitive decline to assess for amyloid plaque consistent with Alzheimer disease",
+    "Differentiation of Alzheimer disease from non-amyloid causes of dementia (e.g., frontotemporal dementia, vascular cognitive impairment) when clinical features are ambiguous",
+    "Assessment of amyloid status in a patient being considered for amyloid-targeted therapy or a clinical trial that requires documented amyloid positivity",
+    "Workup of mild cognitive impairment (MCI) where determining amyloid burden would change prognosis or management"
+  ],
+  "example_scenarios": [
+    "A 72-year-old woman with 2 years of progressive memory loss and impaired instrumental activities of daily living where standard labs and MRI are inconclusive; ordering physician requests flutemetamol F-18 PET to support suspected Alzheimer disease.",
+    "A 63-year-old man with atypical dementia symptoms (prominent behavioral changes and language difficulty) where clinician needs to distinguish frontotemporal dementia from Alzheimer pathology — flutemetamol PET is ordered to evaluate amyloid burden.",
+    "A 68-year-old patient with mild cognitive impairment being evaluated for enrollment in a clinical trial of an anti-amyloid agent that requires documented amyloid PET positivity prior to treatment."
+  ],
+  "related_diagnoses": [
+    "G30.0 - Alzheimer disease with early onset",
+    "G30.1 - Alzheimer disease with late onset",
+    "G31.84 - Mild cognitive impairment, so stated",
+    "F02.80 - Dementia in other diseases classified elsewhere without behavioral disturbance",
+    "R41.3 - Other amnesia and memory loss / R41.81 - Age-related cognitive decline (as appropriate)"
+  ],
+  "billing_considerations": "Q9982 bills only for the flutemetamol F-18 radiopharmaceutical; it must be reported in conjunction with the appropriate PET imaging CPT code for the technical and professional services. Many payers have restrictive coverage policies for amyloid PET imaging — prior authorization is often required and some payers consider it investigational; supply-only Q-code payment policies vary by payer. Common denial reasons include lack of documented medical necessity (no cognitive workup documented), billing the radiopharmaceutical without the corresponding imaging CPT, missing prior authorization, and using the scan for screening of asymptomatic patients (often excluded). Ensure correct units and HCPCS requirements for radiopharmaceuticals and check payer-specific reimbursement rules (some payers reimburse the radiopharmaceutical separately, others bundle).",
+  "documentation_requirements": "Medical record must document the clinical indication (symptoms, duration, objective cognitive testing), prior evaluation (relevant labs, MRI/CT results), how the PET result will inform patient management, ordering physician's rationale, informed consent when applicable, radiopharmaceutical administration details (dose in MBq or mCi, lot number, manufacturer, expiration, route and time of administration, residual dose), imaging acquisition parameters, interpretation report with conclusion about amyloid burden, and any prior authorization or payer-specific documentation forms.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/not administered (use per payer policy for radiopharmaceutical wastage reporting when allowed)",
+    "No modifier for TC/26 is typically appended to the Q-code itself; the corresponding PET CPT codes will use -TC (technical component) and -26 (professional component) as applicable to separate facility vs physician billing",
+    "GA/GX/GY - Use as applicable for advance beneficiary notice (ABN) or payer-specific policy exceptions (payer-specific)"
+  ],
+  "frequency_limitations": "Payers often limit amyloid PET to a single scan during a diagnostic evaluation of cognitive impairment unless there is a new clinical development; many payers require documented medical necessity and prior authorization. Medicare and commercial payers have had variable policies — some restrict coverage to specific clinical indications or only when results will affect management, and many insurers consider repeat scans not medically necessary absent a significant change in clinical status.",
+  "typical_settings": [
+    "Hospital outpatient imaging center / Nuclear medicine department",
+    "Freestanding PET/CT imaging centers",
+    "Academic medical centers with PET radiochemistry capability",
+    "Specialty memory/dementia clinics that coordinate PET imaging"
+  ]
+}

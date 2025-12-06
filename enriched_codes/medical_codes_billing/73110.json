@@ -1,0 +1,41 @@
+{
+  "code": "73110",
+  "short_description": "X-ray exam of wrist",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 73110 describes a diagnostic radiologic (x-ray) examination of the wrist consisting of two views. It represents the imaging service (either technical component, professional component, or global service) required to visualize bony alignment, fractures, dislocations, and gross joint pathology of the wrist.",
+  "clinical_context": "Wrist x-rays are performed to evaluate acute trauma (suspected fractures or dislocations), chronic wrist pain, degenerative or inflammatory arthropathy, and to follow healing after injury or surgery. Radiographs are usually the first-line imaging modality in the diagnostic pathway to triage patients, guide immobilization decisions, and determine need for further imaging (CT, MRI, or dedicated scaphoid series).",
+  "common_use_cases": [
+    "Acute wrist injury after a fall onto an outstretched hand (FOOSH) to assess for distal radius or scaphoid fracture",
+    "Persistent wrist pain or swelling where fracture, dislocation, or arthritic change is suspected",
+    "Post-reduction or post-operative check to document alignment or hardware placement (when limited views are appropriate)",
+    "Baseline imaging in evaluation of suspected degenerative or inflammatory wrist disease"
+  ],
+  "example_scenarios": [
+    "Adult patient fell onto outstretched right hand; presents with wrist swelling and focal tenderness over the distal radius. Provider orders wrist x-rays — 2 views (CPT 73110) to evaluate for distal radius fracture.",
+    "Teenager with persistent anatomic snuffbox tenderness after sports injury; initial limited 2-view wrist radiographs are obtained (CPT 73110) in the ED to screen for scaphoid injury before further imaging or immobilization.",
+    "Patient presenting to ortho clinic for localized wrist pain after hardware removal; a targeted 2-view wrist radiograph (CPT 73110) is obtained to document current bony alignment and hardware absence."
+  ],
+  "related_diagnoses": [
+    "S62.001A (Fracture of scaphoid, right wrist)",
+    "S52.501A (Unspecified fracture of lower end of right radius)",
+    "S63.501A (Sprain of unspecified wrist, initial encounter)",
+    "M25.531 (Pain in right wrist)",
+    "M19.041 (Primary osteoarthritis, right wrist/hand region)"
+  ],
+  "billing_considerations": "Code selection is driven by the number of views obtained; do NOT bill 73110 if 3 views were taken (use 73120) or 4+ views (use 73130). Radiology services may be billed globally or split into professional (modifier 26) and technical (modifier TC) components depending on ownership and contracts. Common denials result from inconsistent documentation of number of views, lack of medical necessity, duplicate billing, or billing the wrong component. Some payers require prior authorization for repeated imaging or advanced imaging instead of repeat x-ray; check local LCDs/NCDs and payer policies. When multiple separate anatomic areas are imaged, code each area appropriately rather than bundling under a single wrist code.",
+  "documentation_requirements": "Medical record must include clinical indication/history supporting medical necessity (mechanism of injury, signs/symptoms), ordering provider name and date/time, laterality (right/left), number of views obtained, radiology report with findings and impression, identity of interpreting physician and date of interpretation, and any comparison films if used. If fewer views were attempted due to patient inability, document reason and number of images actually obtained.",
+  "common_modifiers": [
+    "26 — Professional component: use when billing only the physician interpretation/report.",
+    "TC — Technical component: use when billing only for equipment, technologist, and film/digital acquisition.",
+    "RT / LT — Right or Left: indicate laterality when required by payer (Medicare often requires RT/LT).",
+    "52 — Reduced services: use if fewer views were obtained than typical and this is documented (e.g., patient non-cooperation).",
+    "76 / 77 — Repeat procedure by same/another physician: use when an identical radiographic exam is legitimately repeated on the same day."
+  ],
+  "frequency_limitations": "There is no single national frequency limit for diagnostic wrist x-rays; coverage depends on medical necessity and payer/local coverage determinations. Medicare and many commercial payers expect clinical justification for repeated imaging within short intervals (e.g., multiple films within days) — repeat imaging without documentation of change in clinical status or specific reason may be denied. Check local coverage determinations (LCDs) for any specific timeframe or prior authorization rules.",
+  "typical_settings": [
+    "Hospital emergency department / hospital outpatient radiology",
+    "Ambulatory imaging center / freestanding radiology facility",
+    "Orthopedic clinic with on-site x-ray",
+    "Primary care, urgent care, or urgent orthopedic/hand clinic with x-ray capability"
+  ]
+}

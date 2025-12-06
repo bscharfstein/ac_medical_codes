@@ -1,0 +1,39 @@
+{
+  "code": "G0103",
+  "short_description": "PSA screening",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "G0103 is an HCPCS Level II code that describes prostate cancer screening by measurement of prostate-specific antigen (PSA). It is used to report a screening PSA test (asymptomatic screening) provided to an eligible patient, typically billed to Medicare and other payers as the screening service rather than the laboratory CPT code for the test itself.",
+  "clinical_context": "PSA screening is performed to detect potential early prostate pathology, including prostate cancer, in asymptomatic men. The test measures blood levels of prostate-specific antigen produced by the prostate; elevated values can trigger further diagnostic workup (repeat testing, free/total PSA fractionation, imaging, referral to urology, or biopsy). Screening plays a role in shared decision-making about prostate cancer detection and subsequent management.",
+  "common_use_cases": [
+    "Asymptomatic male patient presenting for an annual wellness visit who elects PSA screening",
+    "Asymptomatic man with higher baseline risk (family history of prostate cancer or African American race) receiving routine screening",
+    "Population health/screening campaigns in outpatient primary care or community clinics offering PSA testing to age-eligible men"
+  ],
+  "example_scenarios": [
+    "A 67-year-old male presents for his Medicare Annual Wellness Visit, requests prostate cancer screening after counseling; the provider orders a PSA screening test and documents the screening discussion — bill G0103 with a screening diagnosis (e.g., Z12.5).",
+    "A 52-year-old African American man with a first‑degree relative who had prostate cancer requests screening during a preventive visit; provider documents risk factors and shared decision-making and orders PSA screening — bill G0103.",
+    "A 55-year-old man without urinary symptoms attends a preventive exam and accepts PSA testing after informed discussion of risks/benefits; provider documents the screening intent and orders the test — bill G0103."
+  ],
+  "related_diagnoses": [
+    "Z12.5 - Encounter for screening for malignant neoplasm of prostate (primary screening diagnosis)",
+    "Z00.00 / Z00.01 - Encounter for general adult medical examination (with or without abnormal findings) often used with screening services",
+    "Z80.42 - Family history of prostate cancer (supports higher-risk screening rationale)",
+    "R97.2 - Elevated prostate specific antigen [PSA] (used when result is abnormal; typically converts the encounter to diagnostic)",
+    "C61 - Malignant neoplasm of prostate (not appropriate with G0103; indicates diagnostic/management rather than screening)"
+  ],
+  "billing_considerations": "G0103 denotes a screening service; if the PSA is performed for a symptomatic reason or to evaluate an abnormal finding (e.g., urinary symptoms, abnormal DRE, known prostate cancer, or elevated prior PSA), the service must be billed as a diagnostic test (use CPT 84153 with an appropriate diagnostic ICD‑10 code) rather than G0103. Medicare and many payers limit screening PSA frequency (commonly once every 12 months); billing more frequently risks denial. When a significant, separately identifiable E/M service is provided on the same date (beyond routine screening counseling), append modifier -25 to the E/M. Labs and physicians must coordinate billing: some labs bill the CPT lab code (84153) while physicians bill G0103 to the carrier — verify payer rules. Common denials arise from incorrect diagnosis codes (using screening code when clinical indication is diagnostic), exceeding frequency limits, missing required screening diagnosis, or duplicate/subsequent billing for the same service.",
+  "documentation_requirements": "Medical record should document: patient age and eligibility; that the PSA was performed for screening (asymptomatic) and the screening diagnosis code (Z12.5); informed consent or shared decision‑making discussion and who elected testing (especially for patients in age ranges where counseling is advised); ordering provider name/time and signed order; specimen collection details and lab result; follow‑up plan for abnormal results; and provider signature/date. If an E/M is billed same day, documentation must clearly show a separate, significant service beyond the screening test.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable E/M service on the same day as the screening (use on the E/M line when appropriate)",
+    "91 - Repeat clinical diagnostic lab test (if a repeat PSA is legitimately performed and payer requires modifier for repeats)",
+    "QW - CLIA waived test modifier (may apply to the lab/CPT instance of PSA if performed as a waived test under some payers)",
+    "59 (or XS) - Distinct procedural service modifier only in rare cases where another procedure/service performed same day is unrelated and payer requires separation (use cautiously; follow payer guidance)"
+  ],
+  "frequency_limitations": "Medicare typically covers PSA screening (G0103) once every 12 months for eligible beneficiaries; many private payers follow an annual screening model but policies vary. Coverage age criteria differ by payer — check specific payer medical policy for eligible age ranges and high‑risk exceptions. If PSA testing is repeated for diagnostic monitoring or follow-up of an abnormal result, bill diagnostic CPT (e.g., 84153) with appropriate diagnostic ICD‑10 codes rather than G0103.",
+  "typical_settings": [
+    "Physician office / primary care clinic",
+    "Outpatient clinic or community health center",
+    "Hospital outpatient department (ambulatory clinic)",
+    "Independent clinical laboratories (specimen collection and testing, with separate lab CPT claims per payer rules)"
+  ]
+}

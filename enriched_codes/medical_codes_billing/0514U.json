@@ -1,0 +1,40 @@
+{
+  "code": "0514U",
+  "short_description": "Gi ibd ia quan deter adl lvl",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0514U is a temporary HCPCS (U-code) for a quantitative laboratory test that measures the circulating level of adalimumab (ADL) in a patient’s blood to assess drug exposure in the management of gastrointestinal inflammatory bowel disease (IBD). The assay provides a numeric drug concentration (therapeutic drug monitoring) used to guide dosing adjustments, to investigate loss of response, or to help decide whether to change biologic therapy.",
+  "clinical_context": "Therapeutic drug monitoring of anti‑TNF agents such as adalimumab is performed in patients with Crohn disease or ulcerative colitis who are receiving biologic therapy. Measuring trough ADL levels (and often anti‑drug antibodies) helps clinicians determine whether symptoms are due to subtherapeutic drug levels, immunogenicity, or noninflammatory causes, and informs decisions about dose escalation, interval shortening, or switching therapy.",
+  "common_use_cases": [
+    "Patient with IBD who develops clinical loss of response while on adalimumab to determine if loss is due to low drug levels versus immunogenicity.",
+    "Routine or proactive therapeutic drug monitoring to optimize dosing (e.g., evaluate trough level prior to dose escalation or maintenance decisions).",
+    "Assessment of adalimumab level when considering a switch to a different biologic after secondary loss of response.",
+    "Evaluation when patients present with suspected adverse effects potentially related to high drug exposure (less common)."
+  ],
+  "example_scenarios": [
+    "A 28‑year‑old patient with Crohn disease on maintenance adalimumab reports worsening abdominal pain and increased stools; a trough ADL level is ordered to determine whether symptoms are due to subtherapeutic drug concentration requiring dose adjustment.",
+    "A 45‑year‑old with ulcerative colitis on adalimumab has persistent symptoms despite therapy; the clinician orders quantitative ADL level and anti‑adalimumab antibody testing to decide whether to increase dose or change agents.",
+    "A 62‑year‑old with known loss of response after dose reduction—physician measures ADL concentration to determine whether previously therapeutic levels have fallen and whether interval shortening is likely to restore response."
+  ],
+  "related_diagnoses": [
+    "K50.x — Crohn disease (e.g., K50.90 Crohn disease, unspecified)",
+    "K51.x — Ulcerative colitis (e.g., K51.90 Ulcerative colitis, unspecified)",
+    "K52.9 — Noninfective gastroenteritis and colitis, unspecified",
+    "Z79.899 — Long term (current) drug therapy (e.g., ongoing biologic therapy)",
+    "R19.7 — Diarrhea, unspecified (symptom commonly prompting evaluation)"
+  ],
+  "billing_considerations": "0514U is a temporary/new lab (U‑code) and payer coverage can vary; many commercial and Medicare contractors may require medical necessity documentation or map the test to an existing payable code. Common denials occur when the test is billed without a clear indication (no documentation of IBD or active management), when it is billed too frequently, or when the lab billing structure (reference lab vs in‑house) is not reflected with appropriate modifiers. If anti‑drug antibodies are also performed, confirm whether the payer requires separate billing codes or bundles the antibody test with the drug level. Check payer policies for prior authorization or specific coverage criteria for therapeutic drug monitoring of biologics.",
+  "documentation_requirements": "Order must state the clinical indication (e.g., Crohn disease or ulcerative colitis), current biologic therapy (adalimumab), timing relative to dosing (trough vs post‑dose) if applicable, and the clinical question being asked (loss of response, routine monitoring, suspected immunogenicity). Include relevant progress notes showing symptoms, prior response to therapy, recent dose changes, and plan of care tied to test results. Retain lab report with numeric result and units in the medical record.",
+  "common_modifiers": [
+    "26 — Professional component (apply if physician interpretation/reporting is billed separately)",
+    "TC — Technical component (use when billing only the lab technical component)",
+    "90 — Reference (outside) laboratory (used when service performed by outside lab and payer accepts modifier 90)",
+    "91 — Repeat clinical diagnostic laboratory test (used when repeat testing is performed on same day for validity/verification, if payer allows)"
+  ],
+  "frequency_limitations": "Many payers expect therapeutic drug monitoring to be performed at clinically appropriate intervals (for example, at trough prior to dose changes or when clinical status changes) rather than routinely at short intervals; repeat testing without documented clinical change or justification risks denial. Some payers have explicit limits (e.g., once per treatment decision or minimum weeks between tests); always check the individual payer’s policy for frequency and medical necessity requirements.",
+  "typical_settings": [
+    "Hospital outpatient laboratory / pathology",
+    "Independent clinical reference laboratory",
+    "Physician office or clinic (if point‑of‑care testing or specimen collection with reference lab processing)",
+    "Specialty infusion center where biologic therapy is managed"
+  ]
+}

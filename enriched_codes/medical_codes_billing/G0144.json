@@ -1,0 +1,39 @@
+{
+  "code": "G0144",
+  "short_description": "\"Scr c/v cyto,thinlayer,rescr\"",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "G0144 is a Medicare HCPCS G‑code that describes a rescreening service for cervical or vaginal cytology specimens prepared using a thin‑layer (liquid‑based) method. It specifically covers a second technical review (rescreen) of a ThinPrep or equivalent liquid‑based Pap preparation when a rescreen is performed by the laboratory (typically as part of quality control or additional review).",
+  "clinical_context": "This service is performed in the context of cervical cancer screening and cytologic evaluation of cervical/vaginal specimens. Rescreening of thin‑layer cytology preparations is used for quality assurance, to detect false negatives, or to provide a second review when the initial screen is negative but laboratory protocol or a clinician/pathologist request warrants an additional review; it supports early detection of pre‑malignant or malignant epithelial abnormalities.",
+  "common_use_cases": [
+    "Laboratory quality control rescreen where a percentage of negative ThinPrep slides are randomly rescreened per CAP/CLIA policy.",
+    "Second review when a cytotechnologist flags a previously read negative ThinPrep slide for further evaluation or when a pathologist requests a rescreen.",
+    "Rescreen after initial automated screening (computer‑assisted) flags or for verification of results prior to final report release.",
+    "Rescreen requested because of discordance between clinical findings and initial cytology (e.g., abnormal exam but negative initial cytology)."
+  ],
+  "example_scenarios": [
+    "A 45‑year‑old asymptomatic woman presents for routine cervical cancer screening. Her ThinPrep specimen is initially read as negative; the laboratory's QA protocol requires that 10% of negative ThinPrep slides be randomly rescreened, so the lab performs a rescreen and bills G0144.",
+    "A 33‑year‑old woman has pelvic exam findings suspicious for cervical lesion but the initial ThinPrep result was negative; the cytotechnologist requests a rescreen for additional review and the laboratory performs a ThinPrep rescreen and bills G0144."
+  ],
+  "related_diagnoses": [
+    "Z12.4 - Encounter for screening for malignant neoplasm of cervix",
+    "Z01.411 - Encounter for gynecological examination (pelvic) (with Pap smear)",
+    "R87.610 - Atypical squamous cells of undetermined significance on cytologic smear of cervix",
+    "N87.9 - Dysplasia of cervix uteri, unspecified",
+    "N72 - Inflammatory disease of cervix uteri (when cytology is performed to evaluate symptoms)"
+  ],
+  "billing_considerations": "G0144 is a laboratory rescreen code and is billed when a distinct rescreen of a ThinPrep (liquid‑based) cervical/vaginal cytology specimen is performed. Check payer policies—Medicare frequently requires use of G‑codes for screening cytology services and may have specific documentation or frequency rules. Do not bill G0144 in lieu of the initial screening code; it is in addition to the code for the primary cytology screen when a rescreen is actually performed. Common denials occur when documentation does not support that a rescreen was performed, when an inappropriate specimen type (e.g., conventional smear) is billed with this code, or when the payer requires a different CPT/HCPCS code for thin‑layer services. Verify local coverage determinations (LCDs) and commercial payer policies for allowable billing, bundling, and whether modifiers are required for professional/technical components.",
+  "documentation_requirements": "Medical record and laboratory documentation should include: specimen source and collection date, method of preparation (ThinPrep or equivalent), initial screening result and date, reason for rescreen (e.g., quality control, cytotechnologist/physician request), description of rescreen findings, identity and credentials of the person performing/responsible for the rescreen (cytotechnologist/pathologist), accession number, and final report. Maintain CLIA and CAP certification documentation and laboratory QA/QC logs showing the rescreen process if performed for QA reasons. Documentation must support medical necessity if payer requests it.",
+  "common_modifiers": [
+    "26 - Professional component (if billing separately for the pathologist's interpretive service when allowed by payer)",
+    "TC - Technical component (if the laboratory bills only the technical component and payer requires separation)",
+    "90 - Reference (outside) laboratory (used when testing is performed by an outside lab and payer requires this modifier)",
+    "59 - Distinct procedural service (rare; only when rescreen is clearly a separate, distinct service and payer guidance allows)"
+  ],
+  "frequency_limitations": "Frequency is driven by laboratory QA protocols and by clinical screening guidelines (USPSTF/ACS: cytology alone typically every 3 years for ages 21–65, or co‑testing every 5 years for ages 30–65). G0144 itself is billed only when a rescreen is performed on the specimen; payers may limit payment to one rescreen per specimen or require documentation that the rescreen met QA or medical necessity criteria. Always check Medicare LCDs and individual payer policies for specific frequency limits and coverage rules.",
+  "typical_settings": [
+    "Hospital outpatient laboratory",
+    "Independent clinical laboratory (reference lab)",
+    "Physician office with on‑site cytology laboratory",
+    "Community health clinic or public health screening program"
+  ]
+}

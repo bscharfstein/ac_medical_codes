@@ -1,0 +1,40 @@
+{
+  "code": "0034U",
+  "short_description": "Tpmt nudt15 genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0034U is a proprietary laboratory analysis (PLA) code that describes molecular testing to detect clinically significant variants in the TPMT (thiopurine S‑methyltransferase) and NUDT15 genes. The test is used to genotype/sequence those genes to predict thiopurine metabolism and risk for drug‑related myelosuppression, and includes analysis and interpretation of detected variants.",
+  "clinical_context": "TPMT and NUDT15 gene testing is performed to assess inherited variation that affects metabolism of thiopurine drugs (e.g., azathioprine, 6‑mercaptopurine, thioguanine). Results guide initial dosing or selection of alternative therapy to reduce risk of severe myelosuppression and other toxicities. It is commonly used in gastroenterology, oncology, rheumatology and other specialties when a thiopurine is being considered or when unexpected toxicity occurs.",
+  "common_use_cases": [
+    "Pre‑treatment genotyping before initiating azathioprine or 6‑mercaptopurine for IBD to guide dosing or select alternative therapy",
+    "Genetic evaluation after unexpected severe leukopenia/neutropenia in a patient receiving thiopurines",
+    "Baseline testing in pediatric oncology (e.g., during planned 6‑mercaptopurine therapy for ALL) to reduce risk of life‑threatening myelosuppression",
+    "Testing prior to long‑term immunosuppression for autoimmune or rheumatologic conditions when thiopurines are an option"
+  ],
+  "example_scenarios": [
+    "A 28‑year‑old patient with newly diagnosed Crohn disease will start azathioprine. The gastroenterologist orders TPMT/NUDT15 genotyping to determine appropriate starting dose and identify high‑risk variants that would warrant alternative therapy or dose reduction.",
+    "A 9‑year‑old child with acute lymphoblastic leukemia develops profound neutropenia after initiation of maintenance 6‑mercaptopurine. The oncology team orders TPMT and NUDT15 testing to determine whether genetic variants explain the severe toxicity and to plan future dosing.",
+    "A 45‑year‑old patient with autoimmune hepatitis has persistent cytopenias after low‑dose azathioprine; the hepatologist orders combined TPMT/NUDT15 testing to assess whether genetic intolerance accounts for the adverse effects and to evaluate drug choice."
+  ],
+  "related_diagnoses": [
+    "K50.90 — Crohn disease, unspecified (use when testing prior to thiopurine therapy for IBD)",
+    "K51.90 — Ulcerative colitis, unspecified",
+    "C91.0 — Acute lymphoblastic leukemia (ALL)",
+    "M06.9 — Rheumatoid arthritis, unspecified (use when considering thiopurine immunosuppression)",
+    "D70.9 — Neutropenia, unspecified (use when testing after cytopenic adverse event)"
+  ],
+  "billing_considerations": "0034U is a PLA molecular test code; coverage/payment can vary by payer and many carriers do not list PLA codes in fee schedules—labs may need to bill using their assigned PLA code mapping and supporting documentation. Do not bill this code together with separate TPMT enzyme activity (phenotype) or single‑gene CPT codes that describe the same analytes; duplicate or overlapping testing may be denied. Payers often require medical necessity documentation (planned thiopurine therapy, adverse event) and some require prior authorization. Common denials arise from lack of linkage to an appropriate diagnosis, insufficient documentation of intent to use results to guide therapy, duplicate testing within a restricted timeframe, or billing the wrong code when the lab performed a different methodological approach (phenotype vs genotype).",
+  "documentation_requirements": "The medical record should include a signed test order indicating the indication (e.g., planned thiopurine therapy or evaluation of thiopurine toxicity), relevant clinical history (disease being treated, prior drug reactions, prior cytopenias), informed consent for genetic testing per facility/payer policy, and documentation of how results will influence management (dosing plan or alternative therapy). The laboratory report with methodology, detected variants, clinical interpretation, and recommendations should be filed in the chart.",
+  "common_modifiers": [
+    "TC — technical component (if laboratory separates technical and professional components and payer requires separate billing)",
+    "26 — professional component (when laboratory or pathologist bills interpretation separately)",
+    "90 — reference laboratory (when the performing lab is different from the ordering provider's lab and payer requires this modifier)",
+    "91 — repeat clinical diagnostic laboratory test (used when a repeat test is legitimately performed and payer allows repetition; verify payer rules before use)"
+  ],
+  "frequency_limitations": "Most payers consider TPMT/NUDT15 genotyping medically necessary once prior to initiation of thiopurine therapy and generally do not authorize routine repeat testing unless there is a new clinical indication (e.g., prior inconclusive result, new unexpected toxicity, testing of a different family member). Medicare and many commercial payers may require medical necessity documentation or have local coverage determinations for pharmacogenetic testing—check current LCD/NCD and payer policy; frequency edits may deny repeat claims within a set timeframe if no new indication is documented.",
+  "typical_settings": [
+    "Reference molecular diagnostic laboratories / commercial genetic testing labs (performing test and billing PLA code)",
+    "Hospital outpatient laboratory / molecular pathology department",
+    "Specialty clinics (gastroenterology, oncology, rheumatology) — sample collection and ordering",
+    "Academic medical centers with molecular genetics labs"
+  ]
+}

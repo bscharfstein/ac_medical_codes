@@ -1,0 +1,42 @@
+{
+  "code": "74262",
+  "short_description": "Ct colonography dx w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 74262 describes a computed tomography (CT) colonography performed for diagnostic purposes that includes the use of contrast material (dye) and the required CT image acquisition and post-processing to evaluate the colon. The service typically includes bowel imaging after insufflation and contrast tagging/administration and generation of 2D/3D reconstructions to detect polyps, masses, or other colonic pathology.",
+  "clinical_context": "CT colonography (virtual colonoscopy) is used to evaluate the colon when conventional optical colonoscopy is incomplete, contraindicated, refused by the patient, or when there is a need to noninvasively assess for polyps, colorectal cancer, or other colonic disease. With IV and/or oral/rectal contrast, the exam helps differentiate intraluminal lesions from stool and assess extracolonic structures as part of diagnostic workup for abdominal pain, GI bleeding, positive fecal test, or follow-up of known colonic lesions.",
+  "common_use_cases": [
+    "Patient with positive fecal occult blood test or FIT when colonoscopy is not possible or is incomplete",
+    "Evaluation of unexplained rectal bleeding, melena, or persistent change in bowel habits when less invasive imaging is appropriate",
+    "Surveillance or diagnostic assessment for colorectal neoplasia in patients who cannot or will not undergo conventional colonoscopy",
+    "Assessment of suspected colonic mass or obstruction when colonoscopy is high risk or technically limited",
+    "Follow-up of known colonic polyps or cancer in selected cases where CT colonography is clinically appropriate"
+  ],
+  "example_scenarios": [
+    "An 72-year-old patient with positive FIT who has multiple comorbidities making sedation for colonoscopy high risk; the physician orders CT colonography with IV contrast to evaluate for colorectal neoplasm.",
+    "A 58-year-old with intermittent hematochezia had an incomplete optical colonoscopy due to poor tolerance; CT colonography with oral and IV contrast is performed to visualize the remaining colon and evaluate for polyps.",
+    "A 65-year-old with new-onset unexplained abdominal pain and anemia; the clinician orders diagnostic CT colonography with contrast to evaluate for colonic lesions when conventional colonoscopy was deferred due to anticoagulation therapy."
+  ],
+  "related_diagnoses": [
+    "Z12.11 - Encounter for screening for malignant neoplasm of colon (screening context; payer coverage varies)",
+    "R19.5 - Other fecal abnormalities (e.g., positive fecal occult blood test)",
+    "R10.9 - Abdominal pain, unspecified (evaluation of abdominal symptoms)",
+    "K92.1 - Melena (GI bleeding presentation)",
+    "K57.30 - Diverticulosis of large intestine without perforation or abscess (diagnostic assessment / evaluation of colonic disease)"
+  ],
+  "billing_considerations": "Differentiate screening versus diagnostic intent: many payers (including traditional Medicare policy interpretations) may not cover CT colonography for routine screening — documentation of diagnostic indication increases likelihood of coverage. Charges should be split into professional (26) and technical (TC) components when applicable. Do not separately bill for services included in the CT colonography (e.g., insufflation, rectal catheter placement, routine image post-processing); CCI edits may bundle related CT abdomen/pelvis codes — avoid duplicate billing for overlapping CT procedures. Some payers do not allow separate billing for the contrast agent or administration; others may require HCPCS codes for contrast—check individual payer policy. Common denials stem from lack of documented medical necessity (screening without coverage), missing qualifying symptoms/indication, incomplete documentation of prep/consent, and incorrect component/modifier use.",
+  "documentation_requirements": "Order specifying the indication (symptoms, positive screening test, incomplete colonoscopy, surveillance rationale); signed informed consent if institution requires; documentation of bowel preparation and tagging agents used; statement of contrast administration (type, route, amount) and any contrast allergies/precautions; report describing findings with measurements of lesions/polyps and comparison to prior studies if available; saved images and 2D/3D reconstructions; physician interpretation and final impression with recommended follow-up (e.g., optical colonoscopy for lesions >6 mm).",
+  "common_modifiers": [
+    "26 - Professional component (use when billing only the physician interpretation)",
+    "TC - Technical component (use when billing only facility/equipment portion)",
+    "59 (or XU/XS) - Distinct procedural service (rare; use only if a separate, distinct procedure was performed and supported by documentation)",
+    "76/77 - Repeat procedure by same/different physician (when the exam is repeated for a medical reason)",
+    "52 - Reduced services (if a limited or incomplete study is performed and appropriately documented)"
+  ],
+  "frequency_limitations": "Coverage and frequency vary by payer: some professional guidelines consider CT colonography as a screening option every 5 years, but many payers do not cover screening CT colonography — documentation of medical necessity is required for diagnostic exams. Reimbursement may be denied if performed for routine screening without explicit payer coverage. Repeats should be medically justified (e.g., inadequate prep, technical failure, change in clinical status).",
+  "typical_settings": [
+    "Outpatient hospital radiology/imagining department",
+    "Independent outpatient imaging center (freestanding CT facility)",
+    "Ambulatory surgery center (if facility offers CT services)",
+    "Hospital inpatient (occasionally, when diagnostic necessity arises during admission)"
+  ]
+}

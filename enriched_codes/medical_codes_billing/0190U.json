@@ -1,0 +1,39 @@
+{
+  "code": "0190U",
+  "short_description": "Gypb gnotyp ntrns 1 5 seux 3",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0190U is a Proprietary Laboratory Analytic (PLA) molecular test code for genotyping the GYPB (glycophorin B) gene to detect sequence variants that determine MNS blood‑group antigens (for example S/s and U). The test uses nucleic acid methods (targeted sequencing or allele‑specific assays) to predict red cell antigen status to guide transfusion compatibility and perinatal alloimmunization management.",
+  "clinical_context": "GYPB genotyping is performed when serologic typing is inconclusive, when patients have been recently transfused, or when determining fetal/newborn risk from maternal alloanti‑GYPB antibodies; it supports antigen‑matching for transfusion-dependent patients (e.g., sickle cell disease) and prenatal care when maternal red cell antibodies are present. Molecular genotyping complements or replaces phenotyping when antigen expression is altered by variant alleles or partial/rare antigens.",
+  "common_use_cases": [
+    "Prenatal evaluation when a pregnant patient has detected anti‑S/anti‑U (or other MNS) alloantibodies and fetal antigen status would alter management",
+    "Transfusion compatibility testing for patients with a history of multiple alloantibodies, recent transfusions, or autoimmune/hemolytic anemia where serology is unreliable",
+    "Workup for hemolytic disease of the fetus/newborn when maternal alloimmunization to MNS antigens is suspected",
+    "Pretransfusion antigen matching in chronically transfused patients (e.g., sickle cell disease) to prevent alloimmunization"
+  ],
+  "example_scenarios": [
+    "A pregnant patient with a previously identified anti‑U antibody: provider orders GYPB genotyping on maternal and/or paternal samples to assess fetal risk and guide prenatal surveillance and potential intrauterine transfusion planning.",
+    "A patient with sickle cell disease has multiple transfusions and serologic testing is inconclusive for S/s antigens due to recent transfusion; the transfusion service orders GYPB genotyping to identify antigen matches and find compatible donor units.",
+    "A neonate with signs of hemolytic disease and a mother known to have an MNS system alloantibody: newborn and/or parental GYPB genotyping is used to confirm antigen incompatibility as part of the diagnostic workup."
+  ],
+  "related_diagnoses": [
+    "O36.0x – Maternal care for Rh isoimmunization (used as an example of antenatal isoimmunization workup; similar codes for other alloimmunizations may be used)",
+    "P55.x – Hemolytic disease of the newborn due to isoimmunization (used when newborn hemolysis from red cell antibodies is suspected)",
+    "D57.0 – Sickle cell disease (patients frequently require antigen‑matched transfusions and genotyping may be used)",
+    "Z34.xx / O09.xx – Pregnancy supervision/High‑risk pregnancy due to maternal alloimmunization (prenatal testing contexts)",
+    "Z51.89 / D59.x – Prior transfusion reaction or hemolytic anemia requiring extended antigen testing"
+  ],
+  "billing_considerations": "0190U is a PLA/molecular laboratory test; payers often require documentation of medical necessity (e.g., positive maternal antibody screen, recent transfusion, or incompatible serology). Many commercial payers and Medicare may treat proprietary PLA codes variably—some require preauthorization, deny as investigational if evidence is insufficient, or limit payment to CLIA‑certified performing labs. Common denials occur when standard serologic testing was not documented or when genotyping is ordered without a clear clinical indication. If testing is performed by a reference lab, submit appropriate place‑of‑service and reference‑lab modifiers/flags as required by the payer (e.g., modifier 90 or payer‑specific reference lab reporting); do not duplicate services already billed as part of a bundled panel.",
+  "documentation_requirements": "The medical record should include: the clinical indication (e.g., positive maternal antibody screen, history of alloimmunization, need for antigen matching), relevant serology results and dates, specimen source and collection date/time, order authorizing the specific genotyping test, informed consent if required by institutional policy, the performing laboratory name/CLIA certification, and the test report with interpretation and how results affected clinical management (e.g., transfusion selection, prenatal plan).",
+  "common_modifiers": [
+    "90 – Reference (outside) laboratory (when the performing laboratory is a separate entity and payer requires identification of reference lab services)",
+    "91 – Repeat clinical diagnostic laboratory test (when same test is repeated for confirmation within a short interval per payer rules)",
+    "59 or XE – Distinct procedural service (rare; only if another laboratory procedure on same date is legitimately distinct and payer requires modifier for separate payment)"
+  ],
+  "frequency_limitations": "Payers often expect genotyping to be ordered only when clinically indicated (e.g., once per pregnancy for fetal risk assessment, or once per transfusion management episode unless there are changes such as new alloantibodies or recent transfusion). Some payers limit repeats without new clinical information; preauthorization may be required for repeat testing. Medicare/local coverage determinations may not specifically list PLA codes and may adjudicate based on medical necessity and CLIA certification.",
+  "typical_settings": [
+    "Hospital transfusion service / blood bank (in‑house molecular lab or send‑out to reference lab)",
+    "Reference molecular diagnostic laboratories (commercial labs performing PLA assays)",
+    "Academic medical centers with perinatal and neonatal specialty services",
+    "Specialty clinics managing chronically transfused patients (e.g., sickle cell clinics) as a send‑out test"
+  ]
+}

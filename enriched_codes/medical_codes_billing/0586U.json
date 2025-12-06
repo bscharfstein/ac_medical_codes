@@ -1,0 +1,39 @@
+{
+  "code": "0586U",
+  "short_description": "Onc mrna gen xprsn 216 genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0586U is a proprietary laboratory analysis (PLA) code that describes an mRNA gene expression profiling assay measuring the expression of 216 genes. The test generates a molecular expression profile used to provide prognostic, predictive, or tumor characterization information to inform oncology care decisions.",
+  "clinical_context": "This service is performed in the management of patients with cancer to help characterize tumor biology, estimate prognosis or recurrence risk, and assist in treatment selection (for example, systemic therapy choices or eligibility for targeted agents/clinical trials). It is used as an adjunct to conventional pathology and staging when additional molecular information may change management.",
+  "common_use_cases": [
+    "Molecular profiling of a solid tumor to refine prognosis and inform systemic therapy selection",
+    "Obtaining additional tumor biology information when standard markers are indeterminate or insufficient",
+    "Selecting patients for targeted therapies or clinical trial eligibility based on gene-expression signatures",
+    "Risk stratification for early-stage cancer where gene-expression results influence adjuvant therapy decisions"
+  ],
+  "example_scenarios": [
+    "A 58-year-old woman with newly diagnosed, node-negative invasive carcinoma where the treating oncologist orders an mRNA expression panel to estimate recurrence risk and guide the decision whether to add adjuvant chemotherapy.",
+    "A 66-year-old man with metastatic solid tumor lacking actionable DNA mutations where the clinician orders comprehensive mRNA expression profiling to identify potential predictive signatures and match to available targeted therapies or trials.",
+    "A 45-year-old patient with an indeterminate histologic subtype on limited biopsy material where gene expression profiling is used to aid tumor classification and therapeutic planning."
+  ],
+  "related_diagnoses": [
+    "C50.x - Malignant neoplasm of breast (example common use)",
+    "C18.x - Malignant neoplasm of colon (example common use)",
+    "C34.x - Malignant neoplasm of bronchus and lung (example common use)",
+    "C61 - Malignant neoplasm of prostate",
+    "C80.1 - Malignant (primary) neoplasm, unspecified (when site uncertain or for broad profiling)"
+  ],
+  "billing_considerations": "0586U is a PLA/unique molecular test code billed by the performing laboratory. Coverage and medical necessity vary widely by payer — many payers require specific clinical indications, prior authorization, or alignment with local coverage determinations (LCDs). Common denials arise for lack of documented medical necessity, testing outside approved/covered indications, absence of prior authorization, or duplicate/simultaneous testing with overlapping panels. Avoid billing duplicate molecular panels for the same clinical question; check payer policy for bundling with other molecular/pathology services. If the test is sent out to a reference lab, some payers require modifier usage (see modifiers) or require that the ordering provider document why local testing is not appropriate.",
+  "documentation_requirements": "Order with clinical indication and specific question to be answered by the assay, relevant pathology report (histology and grade), specimen type and accession information, staging and prior treatment history, signed informed consent if required by lab or payer, test result report with interpretive summary and how results impact management, and any prior authorization or payer-specific documentation authorizing the test.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (used by some payers when the performing lab is different from the billing provider)",
+    "91 - Repeat clinical diagnostic laboratory test (when the same assay is legitimately repeated on the same patient/ specimen under payer rules)",
+    "59 - Distinct procedural service (rarely used; only when required to indicate separately identifiable service and supported by documentation)"
+  ],
+  "frequency_limitations": "There are no universal frequency limits; limitations are payer-specific. Many payers authorize a single baseline tumor profiling at diagnosis or at progression and will deny routine repeat testing unless there is documented change in clinical status, new treatment decision point, or specific coverage criteria are met. Medicare contractors and private payers may require prior authorization and will apply LCD/NCD criteria where present.",
+  "typical_settings": [
+    "Independent clinical molecular/reference laboratories (send-out testing)",
+    "Hospital outpatient laboratory / molecular pathology lab",
+    "Academic medical center or specialty cancer center laboratories",
+    "Oncology clinics (specimen collection with testing performed off-site)"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "C2698",
+  "short_description": "\"Brachytx, stranded, NOS\"",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "C2698 is a HCPCS/C-code used to report stranded brachytherapy sources (\"Brachytx, stranded, NOS\"). It represents the supply item of stranded/strand-mounted radioactive seeds or sources used for low-dose-rate or other brachytherapy implants (not otherwise specified by a more specific HCPCS code) and is typically reported on hospital outpatient (UB-04) claims when the source itself is billed separately from the implant procedure.",
+  "clinical_context": "Stranded brachytherapy sources are used to deliver localized internal radiation by placing radioactive seeds/strands directly into or next to a tumor (interstitial) or within a body cavity (intracavitary). This technique provides high dose to a target while sparing surrounding normal tissue and is commonly used for prostate, gynecologic, breast and selected head & neck tumors. The coded supply is part of the overall brachytherapy treatment course and supports the radiation oncologist's implant and dosimetry plan.",
+  "common_use_cases": [
+    "Permanent low‑dose‑rate (LDR) prostate brachytherapy using stranded seeds (e.g., I‑125 or Pd‑103) where the supply invoice is billed separately",
+    "Gynecologic interstitial implants that use stranded sources for vaginal cuff or cervix brachytherapy when sources/strands are itemized",
+    "Interstitial brachytherapy for head & neck or select soft tissue tumors where multiple stranded sources are implanted and the facility bills the sources separately",
+    "Breast accelerated partial breast irradiation (APBI) using stranded or fixed‑strand seed implants when the strands are supplied and billed to the facility"
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old man with localized prostate adenocarcinoma undergoes permanent LDR prostate brachytherapy with stranded I‑125 seeds. The hospital bills the implant procedure (facility/professional charges) and reports C2698 for the stranded seeds supplied and implanted, with the vendor invoice attached to support quantity and isotope.",
+    "A 52‑year‑old woman with recurrent vaginal cuff disease receives an interstitial brachytherapy implant using stranded Cs‑131 seeds placed via interstitial catheters. The outpatient radiation oncology department bills for the brachytherapy procedure and separately reports C2698 to capture the stranded sources used.",
+    "A patient with a small buccal mucosa tumor undergoes interstitial brachytherapy using stranded radioactive seeds. The facility bills the implant procedure codes for the service and reports C2698 to reflect the stranded sources consumed during the implant."
+  ],
+  "related_diagnoses": [
+    "C61 – Malignant neoplasm of prostate",
+    "C53.9 – Malignant neoplasm of cervix uteri, unspecified",
+    "C50.919 – Malignant neoplasm of unspecified site of breast",
+    "C44.9 – Malignant neoplasm of skin, unspecified",
+    "C76.0 – Malignant neoplasm of head and neck (site‑specific codes may apply)"
+  ],
+  "billing_considerations": "Payer policies vary: some payers (including Medicare OPPS) may pay separately for brachytherapy sources when billed with an appropriate C‑code and supporting documentation, while others treat sources as packaged into the procedure/APC payment. Common denials arise when the supply is considered bundled into the brachytherapy procedure, when the isotope/quantity on the claim does not match the vendor invoice or implant record, or when a more specific HCPCS code is available but not used. Use the hospital outpatient billing instructions (revenue codes, C‑code fields) and follow payer-specific guidance; always attach vendor invoices and physicist/source inventory when required. If professional (physician) services are billed as CPT/HCPCS with a technical component separation, ensure supplies are billed to the facility and not duplicated on professional claims.",
+  "documentation_requirements": "To support C2698, the medical record should include: signed physician order for brachytherapy; operative/implant note describing number/location of strands/sources implanted; physicist/dosimetry report with isotope, source strengths, total activity, planned dose and treatment geometry; source inventory and vendor invoice with lot numbers and quantities; patient consent for brachytherapy; and correlating billing detail (charge master entry linking quantity billed to inventory/invoice). For audits, ensure source decay/strength documentation and a statement of medical necessity for the chosen brachytherapy approach are present.",
+  "common_modifiers": [
+    "RT/LT — when laterality is relevant and payer requires laterality reporting for accompanying procedure codes",
+    "59 — to indicate a distinct procedural service when an unrelated procedure is performed on the same date (use cautiously and per payer rules)",
+    "76/77 — for repeat procedure by same or different physician when applicable (e.g., repeat implantation session), per payer guidance",
+    "XE/XP/XS — Medicare/other payer‑specific X modifiers may be used to indicate separate encounters or distinct services when unbundling is justified (follow local payer policy)",
+    "26/TC — typically used on CPT procedure codes to indicate professional (26) vs technical (TC) component when professional and facility charges are split; C2698 itself is a supply code and generally billed by facility"
+  ],
+  "frequency_limitations": "There is no universal numeric frequency limit tied to C2698; coverage and frequency depend on the clinical course and payer policies. Medicare and many commercial plans require documentation of medical necessity for each implant course and may require prior authorization for brachytherapy supplies or courses. Repeat billing for the same course without clear clinical rationale, or billing supplies that are later removed/unused without documentation, are common denial triggers.",
+  "typical_settings": [
+    "Hospital outpatient department (radiation oncology) — commonly billed on UB‑04 with C‑codes",
+    "Ambulatory surgery center (ASC) — when ASCs perform brachytherapy implants and source billing is permitted",
+    "Inpatient hospital (for inpatient implants) — billed on UB‑04 when sources are used during an inpatient stay",
+    "Freestanding radiation oncology clinics affiliated with a hospital — if the facility bills for supplies separately under hospital or outpatient rules"
+  ]
+}

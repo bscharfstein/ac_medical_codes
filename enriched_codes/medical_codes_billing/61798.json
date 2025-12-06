@@ -1,0 +1,40 @@
+{
+  "code": "61798",
+  "short_description": "SRS cranial lesion complex",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 61798 describes stereotactic radiosurgery (SRS) for a cranial lesion that meets criteria for a complex treatment — the code represents the complete SRS procedure including planning, simulation, immobilization, target localization/image guidance, dose calculation, and treatment delivery (single-session high‑dose precise radiation). It is used when the lesion, target geometry, proximity to critical structures, or required immobilization/image guidance is complex and requires greater resources/technical effort than lower‑level SRS codes.",
+  "clinical_context": "SRS is a highly conformal, single‑fraction radiation technique used to ablate or control intracranial targets while minimizing dose to surrounding normal brain. It is indicated for small to moderate sized primary brain tumors, metastatic lesions, vascular malformations (e.g., AVMs), selected benign tumors (e.g., meningioma, vestibular schwannoma), and certain functional indications (e.g., trigeminal neuralgia). SRS offers a non‑invasive alternative to open surgery for patients who are poor surgical candidates or for lesions in deep or eloquent brain regions.",
+  "common_use_cases": [
+    "Solitary or limited brain metastasis in a patient who is a poor surgical candidate or who desires a non‑surgical option",
+    "Small to medium sized arteriovenous malformation (AVM) where complex target delineation and dose falloff are required to spare adjacent structures",
+    "Skull‑base meningioma or vestibular schwannoma located adjacent to cranial nerves or brainstem requiring complex planning/avoidance",
+    "Recurrent intracranial tumor previously irradiated where retreatment planning is complex and requires precise conformal dose delivery"
+  ],
+  "example_scenarios": [
+    "A 64‑year‑old with a 2.5 cm solitary metastatic lung lesion abutting the motor cortex; multidisciplinary team decides on single‑fraction complex SRS because of proximity to eloquent cortex — physician documents 3D/4D planning, custom immobilization, image guidance, and delivery (bill 61798).",
+    "A 45‑year‑old with a 1.8 cm cerebral AVM in the temporal lobe with feeding vessels near hippocampus; stereotactic radiosurgery with complex dosimetry and multiple isocenters is performed and documented — appropriate use of 61798.",
+    "A 58‑year‑old with a recurrent petroclival meningioma close to the brainstem after prior surgery; due to irregular target shape and close critical structures, team performs single‑fraction complex SRS with image‑guided verification and documents planning/delivery details (bill 61798)."
+  ],
+  "related_diagnoses": [
+    "C79.31 - Secondary malignant neoplasm of brain and cerebral meninges (brain metastasis)",
+    "C71.9 - Malignant neoplasm of brain, unspecified",
+    "D33.3 - Benign neoplasm of brain (e.g., meningioma, depending on specific site)",
+    "Q28.2 / I67.1 (condition) - Cerebral arteriovenous malformation (AVM) — verify payer-specific preferred ICD‑10 code",
+    "G50.0 - Trigeminal neuralgia (when treated by SRS for functional indication)"
+  ],
+  "billing_considerations": "61798 is intended to represent the complete SRS service (planning, simulation, immobilization, localization, dose calculation, image guidance, and treatment delivery). Do not separately bill routine external beam planning or delivery CPT codes (e.g., many 77xxx technical planning/delivery codes) for the same single‑session SRS — check payers for bundling rules. Common denials arise from lack of preauthorization, insufficient documentation of medical necessity (tumor size, prior treatments, multidisciplinary decision), incorrect simultaneous billing with fractionated radiation therapy codes, or billing a lower/higher complexity SRS code inconsistenly with documented complexity. Facility vs professional components: some payers separate technical (TC) and professional (26) components — verify whether to append modifier 26 or TC or whether the service is globally billed. When multiple lesions are treated, follow payer guidance whether a single 61798 is appropriate or multiple units/lines are required; overbilling for each lesion without documentation is a frequent pitfall.",
+  "documentation_requirements": "Medical record should include: indication and clinical rationale (medical necessity), pre‑treatment history and neurologic exam, diagnostic imaging (MRI/CT) with lesion measurements, multidisciplinary discussion or tumor board notes when applicable, informed consent, immobilization device description, target volume/critical structure delineation (GTV, CTV, PTV as applicable), detailed treatment plan (dose, fractionation, number of isocenters, conformity/isodose data), image guidance/verification records, treatment delivery record, and post‑treatment follow‑up plan. If billing professional vs technical components separately, document time and separate professional activities accordingly.",
+  "common_modifiers": [
+    "26 - Professional component (when payer separates professional from technical component)",
+    "TC - Technical component (when facility bills only the technical portion and payer allows TC/26 split)",
+    "59 or XS - Distinct procedural service (use cautiously; only when another distinct service is provided and supported by documentation)",
+    "RT/LT - Right/Left modifiers generally not applicable to cranial target but used only if payer requires laterality reporting"
+  ],
+  "frequency_limitations": "SRS with 61798 is typically a single‑session treatment; payers often require documentation of medical necessity for repeat SRS to the same target or same region and may limit number of SRS sessions per patient/diagnosis without clear clinical justification. Many insurers require prior authorization, tumor size limits, and documentation that alternative therapies were considered. Check local Medicare contractor and commercial payer policies for specific frequency and site‑of‑service rules.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Free‑standing radiation oncology/radiosurgery center",
+    "Academic medical center (multidisciplinary neurosurgery/radiation oncology clinics)",
+    "Ambulatory surgical center or specialized stereotactic radiosurgery suites (payer dependent)"
+  ]
+}

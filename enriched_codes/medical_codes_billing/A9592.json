@@ -1,0 +1,38 @@
+{
+  "code": "A9592",
+  "short_description": "Copper cu 64 dotatate diag",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS A9592 represents the radiopharmaceutical Copper Cu 64 DOTATATE used for diagnostic PET imaging; it is reported per study dose (up to 5 millicuries) and covers the radiopharmaceutical supply administered to the patient for a somatostatin receptor–targeted PET scan. This code is billed in addition to the imaging/procedure CPT codes and documents the drug/radiopharmaceutical component of the PET study.",
+  "clinical_context": "64Cu-DOTATATE PET is used to image somatostatin receptor–expressing neuroendocrine tumors (NETs) to detect, localize, stage or restage disease and to determine somatostatin receptor status prior to peptide receptor radionuclide therapy (PRRT). It improves lesion detection compared with conventional imaging in many NET patients and influences treatment planning (surgery, systemic therapy, PRRT) and surveillance.",
+  "common_use_cases": [
+    "Initial localization and staging of a newly diagnosed neuroendocrine tumor (NET) when somatostatin receptor imaging is indicated",
+    "Restaging or detection of recurrent/metastatic NET after prior treatment or rising tumor markers (eg, chromogranin A)",
+    "Pre-therapeutic assessment of somatostatin receptor expression to determine eligibility for PRRT (e.g., 177Lu-DOTATATE)",
+    "Evaluation of an occult NET in a patient with symptoms (flushing, diarrhea, hypoglycemia) and negative or inconclusive cross-sectional imaging"
+  ],
+  "example_scenarios": [
+    "A 58-year-old patient with biopsy-proven pancreatic NET and suspicious hepatic lesions on CT: 64Cu-DOTATATE PET is ordered to stage disease extent and confirm somatostatin receptor expression prior to starting PRRT.",
+    "A 45-year-old patient with recurrent flushing and rising chromogranin A after prior resection of small-bowel NET: 64Cu-DOTATATE PET is used to identify occult metastases not seen on CT/MRI.",
+    "A 67-year-old patient with previously treated bronchial carcinoid and new liver lesions on ultrasound: 64Cu-DOTATATE PET is performed for restaging and to guide further management decisions (surgery vs systemic therapy)."
+  ],
+  "related_diagnoses": [
+    "Neuroendocrine tumors (NETs) of various primary sites (eg, pancreatic NET, small intestine NET, bronchial carcinoid)",
+    "Suspected occult neuroendocrine tumor presenting with hormonal symptoms (flushing, diarrhea, hypoglycemia)",
+    "Evaluation of metastatic disease from NET (eg, liver metastases)",
+    "Assessment prior to peptide receptor radionuclide therapy (PRRT) eligibility"
+  ],
+  "billing_considerations": "A9592 is a radiopharmaceutical (supply/drug) code and must be billed separately from the imaging procedure (PET/CT or PET/MRI) which is reported with the applicable CPT imaging codes and may require professional (26) and technical (TC) splits. Confirm whether the payer recognizes A9592 as separately reimbursable or bundles the radiopharmaceutical into the imaging fee — some commercial payers vary; Medicare generally recognizes HCPCS A-codes but check local coverage. There is a related HCPCS code for doses >5 mCi (verify A9593 or payer-specific descriptor) — bill the correct A-code for the dose administered. Common denials arise from missing prior authorization, lack of documented medical necessity, incorrect dose increment/billing, and failing to bill the radiopharmaceutical separately (or billing it when the payer considers it included). Ensure correct units/dose reporting and reconcile billed dose with documentation.",
+  "documentation_requirements": "Medical record must contain: indication/clinical reason for the study (symptoms, prior imaging results, rising tumor markers), signed order for the radiopharmaceutical and PET study, radiopharmaceutical details (agent name, lot number, manufacturer, total activity administered in mCi, concentration, date/time of administration, route), consent when required, time of imaging relative to injection, complete PET interpretation report with impression noting receptor status/lesion localization, and documentation of prior authorization if required by payer.",
+  "common_modifiers": [
+    "26 — Professional component (when professional/interpretive portion is reported separately from the facility/technical component)",
+    "TC — Technical component (when facility performs only the technical imaging component and bills separately)",
+    "JW — Discarded portion of single‑use drug/vial (use only if payer allows this modifier with A‑codes and documentation supports wasted amount)"
+  ],
+  "frequency_limitations": "There is no universally fixed numeric frequency limit; payers typically require documentation of medical necessity for repeat studies (eg, new or worsening symptoms, biochemical progression, or change in management). Medicare and many commercial plans may require prior authorization and will deny routine surveillance scans without clear justification; check individual payer policies for specific interval/frequency rules and requirements for prior approval.",
+  "typical_settings": [
+    "Hospital outpatient imaging departments (PET/CT centers)",
+    "Freestanding PET/CT imaging centers",
+    "Academic medical centers and cancer centers",
+    "Large ambulatory imaging centers with nuclear medicine/PET capability"
+  ]
+}

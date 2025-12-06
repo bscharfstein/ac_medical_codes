@@ -1,0 +1,40 @@
+{
+  "code": "0182U",
+  "short_description": "Crom gnotyp cd55 exons 1-10",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0182U is a PLA molecular laboratory code that reports targeted genotyping/sequencing of the CD55 gene covering exons 1–10 to determine Cromer blood group system alleles. The test identifies sequence variants (including known antigen-defining alleles and null variants) used to predict Cromer antigens for transfusion compatibility and immunohematology workups.",
+  "clinical_context": "Cromer (CD55) genotyping is performed in transfusion medicine and immunohematology when serologic typing is inconclusive, when patients have antibodies against Cromer-system antigens, or when rare/null Cromer phenotypes are suspected. Results guide selection of compatible blood products, assessment of risk for hemolytic transfusion reactions or hemolytic disease of the fetus/newborn (HDFN), and long-term transfusion planning for alloimmunized patients.",
+  "common_use_cases": [
+    "Investigation of a patient with an identified or suspected anti-Cromer antibody or unexplained positive antibody screen where serologic reagents are limited",
+    "Pre-transfusion workup for alloimmunized patients with multiple antibodies to help identify compatible donor units",
+    "Evaluation after a suspected delayed hemolytic transfusion reaction to define patient antigen genotype and guide future transfusions",
+    "Neonatal workup for hemolytic disease of the fetus/newborn when a maternal antibody to the Cromer system is implicated",
+    "Phenotype/genotype confirmation when serologic testing is not possible (e.g., patients recently transfused or with limited reagent availability)"
+  ],
+  "example_scenarios": [
+    "A 32-year-old woman with a history of multiple transfusions develops a pan-reactive antibody screen; serologic identification is inconclusive and CD55 (Cromer) genotyping (0182U) is ordered to determine if she lacks a Cromer antigen and to find compatible units.",
+    "A newborn with signs of hemolytic disease has a mother with a rare antibody suspected to target the Cromer system; genotyping of CD55 exons 1–10 is performed to confirm fetal antigen status and guide management.",
+    "A patient experiences a delayed hemolytic transfusion reaction after a recent transfusion; the transfusion service orders CD55 genotyping to identify an underlying Cromer null or variant allele that explains the antibody formation and to plan antigen-negative transfusions going forward."
+  ],
+  "related_diagnoses": [
+    "D59.9 - Hemolytic anemia, unspecified",
+    "T80.2xxA / T80.3x (transfusion reaction codes — use the specific T80.x for transfusion reactions as appropriate)",
+    "P55.0 - Hemolytic disease of fetus and newborn due to isoimmunization (or related P55.x codes when HDFN is suspected)",
+    "D57.- / D64.- (patients with chronic transfusion needs such as thalassemia or other anemias requiring extended typing)"
+  ],
+  "billing_considerations": "0182U is a PLA (proprietary laboratory analysis) molecular/genotyping code; coverage and payment vary by payer. Many commercial payers and Medicare contractors require demonstration of medical necessity (relevant diagnosis, transfusion history, or antibody identification) and may require prior authorization. Common denials occur for lack of medical necessity, missing/unsupported ICD-10 linkage, or when a payer considers the test experimental/not covered. Check whether the payer requires use of a specific lab or billing modifier for reference lab testing; some payers bundle molecular blood bank/genotyping services into broader packages or consider sequencing panels inclusive of this analysis. Avoid duplicate billing when reflex or panel testing includes CD55 sequencing — ensure the report documents whether testing was single-gene or part of a multi-gene panel and bill accordingly.",
+  "documentation_requirements": "Order should include clinical indication and relevant history (transfusion history, antibody screen results, history of hemolytic reaction, pregnancy/neonatal status). Medical record must contain: ordering provider name, specimen type and collection date/time, informed consent if required by institution or payer for genetic testing, lab report with method (e.g., targeted sequencing), results with allele calls/interpretation, and how results will be used for transfusion or clinical management. If testing is ordered because serologic testing was inconclusive, include the serology report or narrative describing the serologic limitations.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory; use when the performing laboratory is not the billing provider",
+    "91 - Repeat clinical diagnostic laboratory test; use when a repeat test on the same specimen is performed for verification per payer rules",
+    "RT/LT - Generally not applicable for molecular genotyping, but used only if laboratory-specific guidance requires limb modifiers for separate procedural services (rare)",
+    "26/TC - Uncommon for standalone lab tests; only used if billing is separated into technical and professional components and the payer accepts split-billing for this service"
+  ],
+  "frequency_limitations": "There is no universal CMS frequency limit for CD55 genotyping — frequency restrictions are payer-dependent. Many payers permit one baseline genotype per patient and will deny routine repeat testing unless there is new clinical information (e.g., new antibody identified, new transfusion event, or documentation that prior genotype was inconclusive). Check payer medical policy for molecular pathology/PLA codes and for requirements about panel vs single-gene testing and prior authorization.",
+  "typical_settings": [
+    "Hospital transfusion service / blood bank (for in-house genotyping or coordination with reference labs)",
+    "Reference molecular or specialty immunohematology laboratories",
+    "Hospital outpatient laboratories that perform molecular blood group genotyping",
+    "Specialty centers managing complex transfusion-dependent patients (e.g., hematology/oncology clinics, thalassemia/sickle cell centers)"
+  ]
+}

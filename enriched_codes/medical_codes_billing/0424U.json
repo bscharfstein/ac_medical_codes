@@ -1,0 +1,39 @@
+{
+  "code": "0424U",
+  "short_description": "Onc prst8 xom alys 53 sncrna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0424U is a Proprietary Laboratory Analyses (PLA) code that represents a multi-marker molecular diagnostic assay analyzing a panel of 53 small non-coding RNAs (sncRNAs) derived from prostate-related biological material (e.g., urine or blood exosomes) to aid detection, risk stratification, or management decisions in prostate cancer. The code denotes the performance of the analytic test including extraction, assay, bioinformatic analysis, and a clinical report with an interpreted result returned to the ordering clinician.",
+  "clinical_context": "This molecular assay is performed when clinicians need additional, non-invasive molecular information beyond PSA and clinical exam to evaluate the likelihood of clinically significant prostate cancer or to inform risk stratification and treatment decisions (for example, whether to proceed to biopsy or to pursue active surveillance vs definitive therapy). It is used in the diagnostic pathway for men with elevated PSA, abnormal DRE, prior negative biopsies with persistent suspicion, or in newly diagnosed patients to help guide prognosis and management.",
+  "common_use_cases": [
+    "Patient with elevated PSA and equivocal risk where clinician is deciding whether to perform a prostate biopsy.",
+    "Patient with prior negative prostate biopsy but persistent clinical suspicion of prostate cancer (to determine need for repeat biopsy or advanced imaging).",
+    "Risk stratification in a newly diagnosed low- or intermediate-risk prostate cancer patient to inform active surveillance versus immediate treatment.",
+    "Triage tool to reduce unnecessary biopsies or to select patients for targeted MRI/biopsy pathways."
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with a PSA of 6.2 ng/mL and a normal digital rectal exam; clinician orders the 53-sncRNA exosomal assay to better estimate risk of clinically significant prostate cancer before recommending biopsy.",
+    "A 68-year-old man with persistent urinary symptoms, a prior negative transrectal ultrasound-guided biopsy, and rising PSA; the urologist orders the assay to decide if repeat targeted biopsy or MRI is indicated.",
+    "A 70-year-old man recently diagnosed with Grade Group 1 prostate cancer by biopsy; the oncologist orders the assay to assist in counseling regarding suitability for active surveillance versus definitive treatment."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "R97.2 - Elevated prostate specific antigen [PSA]",
+    "Z12.5 - Encounter for screening for malignant neoplasm of prostate",
+    "N40 - Benign prostatic hyperplasia (BPH)"
+  ],
+  "billing_considerations": "0424U is a PLA (U) code and some payers may not recognize it or may require mapping to an internal payment policy; verify payer coverage and medical necessity criteria before testing. Common billing pitfalls include: billing without prior authorization when required, using an inappropriate ICD-10 code (must support medical necessity), duplicate billing with other genomic tests for the same indication, and failure to bill the performing/reference lab correctly (some payers expect modifier 90 or special billing instructions). If a payer does not accept the PLA code, labs may need to use unlisted molecular pathology codes (e.g., 81479) per payer guidance. Denials commonly occur for lack of documentation of elevated PSA or clinical indication, test considered experimental/investigational by the payer, or incorrect specimen/source coding.",
+  "documentation_requirements": "The medical record should include: clinical indication and relevant history (PSA values, DRE findings, prior biopsy results), the specific test ordered and justification (why this assay will change management), written order with specimen type and collection date/time, informed consent if required by institution/payer, CLIA-certified performing laboratory name, and the full laboratory report with methodology, numeric/qualitative result, interpretation, and recommended clinical action. Retain documentation of prior authorizations and communications with payers if applicable.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (when specimen is sent to an independent performing lab and payer requires this modifier)",
+    "91 - Repeat clinical diagnostic lab test (when same test is repeated on separate specimens and payer allows repeat testing)",
+    "59 - Distinct procedural service (rare; only when reporting alongside another unrelated service on the same day and documentation supports distinct testing)",
+    "52 - Reduced services (rare; if a partial or limited version of the assay is performed and payer accepts reduced service reporting)"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer. Many payers will authorize this type of molecular assay only once per diagnostic episode or once per change in clinical status; repeat testing typically requires new clinical justification. Medicare/Medicaid and commercial payers often require prior authorization and adherence to Local Coverage Determinations (LCDs) or payer-specific molecular testing policies; if the assay is considered investigational by the payer it may be denied. Check individual payer policies for documented intervals and allowable repeat testing.",
+  "typical_settings": [
+    "Independent/reference molecular diagnostic laboratory",
+    "Hospital outpatient laboratory (molecular pathology lab)",
+    "Urology clinic or specialty practice with specimen collection sent to reference lab",
+    "Academic medical centers with molecular diagnostics services"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "0407U",
+  "short_description": "Neph dbtc ckd mult eclia alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0407U is a Proprietary Laboratory Analyses (PLA) code that reports a multi-analyte, algorithmic immunoassay performed using electrochemiluminescence (eCLIA) technology to assess diabetic kidney disease (nephropathy) / chronic kidney disease (CKD) risk or status in patients with diabetes. The code covers the bundled laboratory measurement of multiple biomarkers plus the proprietary algorithmic interpretation provided as a single diagnostic test report by a CLIA-certified laboratory.",
+  "clinical_context": "This test is used to detect or risk-stratify diabetic kidney disease earlier or with greater precision than conventional tests alone (serum creatinine/eGFR and urine albumin-to-creatinine ratio). It is ordered for patients with diabetes (type 1 or 2) or suspected CKD when clinicians need additional prognostic information to guide initiation/intensification of renoprotective therapy (ACEi/ARB, SGLT2 inhibitors), referral to nephrology, or closer monitoring. It is meant to complement — not replace — standard renal function testing and urine albumin measurements.",
+  "common_use_cases": [
+    "Type 2 diabetes patient with borderline or normal eGFR and borderline/trace albuminuria where early nephropathy is a concern",
+    "Patient with established CKD of uncertain etiology to help characterize diabetic contribution and risk of progression",
+    "Monitoring patients with diabetes in whom treatment decisions (e.g., initiating SGLT2 inhibitor or nephrology referral) depend on more refined risk stratification",
+    "Secondary confirmation when standard tests (eGFR/ACR) are discordant or do not explain clinical presentation"
+  ],
+  "example_scenarios": [
+    "58-year-old with T2DM, HbA1c 8.0%, serum creatinine normal (eGFR 88 mL/min/1.73 m2) but urine ACR 25 mg/g (borderline). Clinician orders 0407U to detect early biomarker changes consistent with diabetic kidney disease to decide on early renoprotective therapy.",
+    "67-year-old with T2DM and slowly declining eGFR from 60 to 45 over 12 months; urine albumin is intermittently negative. Nephrologist orders the multi-marker eCLIA algorithm (0407U) to better estimate progression risk and determine timing of referral and intensified therapy.",
+    "55-year-old with long-standing type 1 diabetes and proteinuria where the clinical team seeks an algorithmic biomarker assessment to help decide between conservative management vs. expedited nephrology work-up and possible biopsy."
+  ],
+  "related_diagnoses": [
+    "E11.22 - Type 2 diabetes mellitus with diabetic chronic kidney disease",
+    "E11.21 - Type 2 diabetes mellitus with diabetic nephropathy",
+    "N18.3 - Chronic kidney disease, stage 3 (moderate)",
+    "N18.4 - Chronic kidney disease, stage 4 (severe)",
+    "R80.9 - Proteinuria, unspecified (or R94.5 - Abnormal results of kidney function studies)"
+  ],
+  "billing_considerations": "0407U is a PLA (proprietary) laboratory code and should be billed by the performing CLIA-certified laboratory. Coverage and payment can vary significantly by payer — many commercial plans and some Medicare contractors require documented medical necessity and may have local coverage determinations (LCDs) or prior authorization requirements. The test may be denied as screening if ordered without appropriate indications (e.g., no diabetes, no abnormal renal studies). Do not separately bill component assays or duplicate charge for individual biomarkers when the PLA code represents the bundled algorithmic report; submitting both the PLA code and individual analyte CPT codes can trigger denials for unbundling. If the physician’s office is billing for a specimen collected in-office and sent to a reference lab, check payer rules regarding modifier 90 (reference laboratory) or payer-specific reporting requirements.",
+  "documentation_requirements": "The medical record should include: (1) clinical indication and rationale for ordering (e.g., diabetes with borderline albuminuria, unexplained eGFR decline); (2) relevant prior renal function data (serum creatinine/eGFR, urine ACR/proteinuria); (3) the laboratory order with specimen type and collection date/time; (4) final laboratory report with numeric biomarker values and algorithm result; and (5) documentation of how results affected clinical decision-making (treatment initiation/change, referral, monitoring plan). Maintain CLIA certificate and test method information at the performing laboratory.",
+  "common_modifiers": [
+    "90 (Reference laboratory) - when a physician or organization bills for testing performed by an outside laboratory (payer-dependent; many payers discourage routine use)",
+    "91 (Repeat clinical diagnostic laboratory test) - when the identical test is repeated on the same date of service for monitoring/verification (use per payer rules)",
+    "None - many payers expect the PLA to be billed as a single global lab service without professional/technical split; check payer-specific guidance for TC/26 applicability"
+  ],
+  "frequency_limitations": "There is no universally established national frequency limit for PLA code 0407U; frequency and coverage are payer-specific. Many payers will limit repeat testing to clinically justified intervals (for example, only when a change in clinical status or treatment decision is expected, or every 3–12 months for monitoring), and will deny routine screening without documented medical necessity. Providers should reference payer LCDs/NCDs and preauthorization requirements.",
+  "typical_settings": [
+    "Reference/independent clinical laboratory (commercial lab performing the proprietary assay)",
+    "Hospital outpatient laboratory (send-out testing)",
+    "Nephrology or endocrinology clinics (orders placed and specimens collected, with testing performed off-site)",
+    "Large health-system central lab performing proprietary algorithmic testing"
+  ]
+}

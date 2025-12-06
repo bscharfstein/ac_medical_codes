@@ -1,0 +1,38 @@
+{
+  "code": "G0340",
+  "short_description": "Robt lin-radsurg fractx 2-5",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "HCPCS G0340 describes delivery of robotic linear accelerator radiosurgery for fractions 2 through 5 of a multi‑fraction treatment course (i.e., per fraction, fractions two, three, four, and five). It is a G‑code developed to report the delivery component of stereotactic radiosurgery/stereotactic body radiation therapy (SRS/SBRT) when performed using a robotic linear accelerator platform (for example, CyberKnife®), and is reported for each applicable fraction after the initial fraction.",
+  "clinical_context": "Robotic linear accelerator radiosurgery is used to deliver highly conformal, image‑guided, high‑precision radiation to intracranial and extracranial targets (primary tumors, metastases, benign lesions, or other focal pathology). Fractionated regimens (multiple fractions) are selected when dose fractionation improves normal tissue tolerance or when lesion size/location favors multiple smaller doses rather than a single large SRS dose. This code documents the actual treatment delivery for fractions 2–5 of that course.",
+  "common_use_cases": [
+    "Fractionated stereotactic radiosurgery (SRS/SBRT) delivered with a robotic linac (e.g., 3‑fraction regimen to a brain metastasis where fraction 1 billed with G0339 and subsequent fractions billed with G0340).",
+    "Spinal stereotactic body radiation therapy for spinal metastasis delivered in a 3–5 fraction regimen using a robotic platform.",
+    "Extracranial SBRT for small lung or liver lesions delivered over multiple (2–5) fractions using a robotic linac/system."
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old patient with a 2.2 cm single brain metastasis is treated with fractionated robotic SRS: the clinic bills G0339 for fraction 1, then bills G0340 for fractions 2 and 3.",
+    "A 70‑year‑old patient with a painful metastatic lesion in the T6 vertebral body receives a 5‑fraction spinal SBRT course on a robotic linac. The facility bills G0339 on day 1 and G0340 for fractions 2, 3, 4 and 5.",
+    "A 65‑year‑old patient with a 2‑fraction regimen (palliative) for a peripheral lung oligometastasis: fraction 1 reported with G0339 and fraction 2 reported with G0340."
+  ],
+  "related_diagnoses": [
+    "C79.31 — Secondary malignant neoplasm of brain and cerebral meninges (brain metastasis)",
+    "C71.9 — Malignant neoplasm of brain, unspecified",
+    "C34.9 — Malignant neoplasm of bronchus and lung, unspecified (primary lung tumors treated with SBRT)",
+    "C79.51 — Secondary malignant neoplasm of bone (including vertebral metastases treated with SBRT)",
+    "D33.4 — Benign neoplasm of spinal cord (selected benign CNS lesions sometimes treated with radiosurgery)"
+  ],
+  "billing_considerations": "G0340 is reported per fraction for fractions 2–5 and is generally billed only when fraction 1 (commonly reported with G0339) has been/was billed for that course; do not bill G0340 without the initial fraction code when required by payer rules. Medicare and many payers created these G‑codes specifically for robotic linac SRS — verify payer policy because some commercial payers may require CPT SBRT/SRS CPT codes (and may not recognize the G‑codes) or require prior authorization. Avoid duplicate billing with other radiation delivery or SRS planning codes (e.g., stereotactic radiosurgery planning/delivery CPT codes) — check for bundling or NCCI edits. Common denials occur for: missing documentation of fraction number or device used, billing G0340 without an initial G0339 when required, exceeding the allowed number of billed fractions per course, and failing to obtain preauthorization when required.",
+  "documentation_requirements": "Medical record must clearly document: indication and medical necessity (diagnosis, lesion location/size), treatment intent (curative vs. palliative), dose per fraction and total prescribed dose, fractionation schedule and explicit fraction number being delivered, device/platform used (e.g., CyberKnife or other robotic linac), simulation and immobilization details, image guidance/verification used (kV/MV imaging, cone beam CT, fiducial tracking), treatment plan approval by the radiation oncologist, signed consent, and physician supervision/verification of delivery for each fraction. Retain machine delivery records and verification imaging supporting each billed fraction.",
+  "common_modifiers": [
+    "None specifically required for laterality; however, modifiers may be used per payer rules:",
+    "26 — Professional component (use only if payer requires separate reporting of the professional component when applicable and accepted for the G‑code by that payer)",
+    "TC — Technical component (use only if payer requires separate reporting of the technical component and accepts it for the G‑code)",
+    "GA/GF/GN — Use payer‑specific modifiers if attesting to advanced beneficiary notices, facility vs. professional claims or therapy services supervision status as required by the payer"
+  ],
+  "frequency_limitations": "G0340 is intended for fractions 2 through 5 of a robotic linac radiosurgery course (i.e., up to four uses per course after the initial fraction). Billers should not report G0340 beyond fraction 5 for the same course; additional fractions beyond 5 may require alternative CPT/HCPCS codes or payer approval. Many payers (including Medicare) require that robotic SRS use be reasonable and necessary and may require prior authorization or documentation of failure of/unsuitability for other treatments. Check individual payer policies for specific frequency and coverage limits.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology (hospital outpatient department)",
+    "Free‑standing radiation oncology centers/standalone radiation clinics",
+    "Academic medical centers with specialized radiosurgery programs"
+  ]
+}

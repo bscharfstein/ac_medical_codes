@@ -1,0 +1,40 @@
+{
+  "code": "76510",
+  "short_description": "Ophth us b & quant a",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 76510 describes an ophthalmic ultrasound procedure that combines a two-dimensional B-scan (diagnostic imaging of intraocular and orbital structures) with a quantitative A-scan (axial length and internal reflectivity measurements). The code reports performance of both the imaging (B-scan) and the biometric measurement (quantitative A-scan) during the same encounter, with documentation of technique and interpreted findings.",
+  "clinical_context": "This combined ultrasound is used when visualization of the posterior segment is limited (for example by dense cataract or vitreous hemorrhage) and when quantitative biometry (axial length) or internal reflectivity data are needed for diagnosis or surgical planning. It helps detect and characterize retinal detachments, intraocular masses, vitreous pathology, and provides axial length measurements for intraocular lens (IOL) power calculation when optical biometry is not possible.",
+  "common_use_cases": [
+    "Preoperative biometry (axial length) for cataract surgery when optical biometry is not feasible due to dense cataract or corneal opacity",
+    "Evaluation of the posterior segment when fundus view is obscured (e.g., vitreous hemorrhage) to rule out retinal detachment",
+    "Assessment and characterization of an intraocular mass (e.g., suspected choroidal melanoma) including size and internal reflectivity",
+    "Imaging of posterior segment after blunt ocular trauma when media opacities limit direct visualization (provided open-globe is not suspected/after stabilization)"
+  ],
+  "example_scenarios": [
+    "An 78-year-old with dense white cataract unable to obtain optical biometry; the ophthalmologist performs a combined B-scan and quantitative A-scan to obtain axial length for IOL power calculation and to confirm absence of posterior segment pathology.",
+    "A 55-year-old with sudden painless vision loss and dense vitreous hemorrhage; B-scan imaging demonstrates a retinal detachment and A-scan measurements are obtained as part of the combined exam for completeness and surgical planning.",
+    "A 62-year-old with a pigmented choroidal lesion on clinical exam; combined B-scan and quantitative A-scan are performed to measure tumor thickness, internal reflectivity, and axial length as part of diagnostic workup and treatment planning."
+  ],
+  "related_diagnoses": [
+    "H43.1 - Vitreous hemorrhage",
+    "H33.0 - Retinal detachment with retinal break (or other H33.x retinal detachment codes as applicable)",
+    "H25.9 - Unspecified age-related cataract (preoperative biometry when optical methods not feasible)",
+    "C69.3 - Malignant neoplasm of choroid (suspected intraocular tumor)"
+  ],
+  "billing_considerations": "Report CPT 76510 only when both B-scan imaging and quantitative A-scan measurements are performed and documented. If only one modality is done, report the appropriate single-modality code instead. Use RT/LT modifiers to indicate laterality when required by the payer; many payers expect modifier reporting for separate eyes. Distinguish professional (26) and technical (TC) components if billing separately. Common denials occur when documentation does not support medical necessity (e.g., routine screening without indication), when only one modality was performed but the combined code was billed, or when laterality is not specified. Payers may bundle other ophthalmic imaging or services; check local payer policies for NCCI edits and bundling rules.",
+  "documentation_requirements": "The record should include clinical indication/medical necessity, patient symptoms/exam findings prompting study, laterality (right/left eye), description of the techniques used (B-scan and quantitative A-scan), numeric biometric measurements (axial length and other relevant A-scan values), images or saved waveforms as applicable, interpreted findings and impression, name and credentials of the performing and/or interpreting provider, and date/time of service. If this is repeated testing, document why repeat study is medically necessary.",
+  "common_modifiers": [
+    "26 - Professional component (when provider bills interpretation only)",
+    "TC - Technical component (when facility or imaging center bills equipment/tech fee)",
+    "RT - Right side (right eye) when reporting laterality",
+    "LT - Left side (left eye) when reporting laterality",
+    "59 (or XU/XR/XS) - Distinct procedural service modifier; use cautiously and only when documentation supports a separate and distinct service not normally reported together"
+  ],
+  "frequency_limitations": "There is no universal fixed frequency limit, but payers (including Medicare) require medical necessity for repeated studies; routine or repetitive testing without new or changed clinical indication is frequently denied. Preoperative biometry is typically covered once per operative episode per eye; repeat measurements require documentation of changed clinical status or inadequate prior measurement. Verify specific payer policies for any numeric frequency limits or prior authorization requirements.",
+  "typical_settings": [
+    "Ophthalmologist office/clinic (most common)",
+    "Hospital outpatient imaging department",
+    "Ambulatory surgery center (preoperative evaluation)",
+    "Diagnostic imaging centers or eye specialty centers"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "0046U",
+  "short_description": "Flt3 genie itd variants quan",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0046U is a PLA/U-code for a quantitative molecular assay that detects and measures internal tandem duplication (ITD) variants in the FLT3 gene. The test reports presence and allele burden (variant allele fraction) of FLT3-ITD alterations used for prognostic stratification and therapeutic decision-making in myeloid neoplasms (most commonly acute myeloid leukemia).",
+  "clinical_context": "FLT3-ITD is a recurrent somatic mutation in acute myeloid leukemia (AML) associated with higher relapse risk and influences use of FLT3-targeted tyrosine kinase inhibitors (e.g., midostaurin, gilteritinib) and transplant decisions. Quantitative measurement of FLT3-ITD allele ratio at diagnosis and during follow-up helps with risk stratification, monitoring response to therapy or minimal residual disease (MRD), and detecting early relapse.",
+  "common_use_cases": [
+    "Initial molecular workup of newly diagnosed acute myeloid leukemia to determine prognosis and eligibility for FLT3-targeted therapy",
+    "Post-induction or post-transplant monitoring to assess MRD or rising allele fraction indicating relapse",
+    "Assessing persistent disease or incomplete response when morphologic remission is uncertain",
+    "Re-evaluation of relapsed/refractory AML to identify targetable FLT3-ITD mutations prior to targeted therapy",
+    "When a targeted therapy requires documentation of FLT3-ITD presence and allele burden for payer coverage or treatment planning"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient presents with pancytopenia and blasts on peripheral smear; bone marrow confirms AML. The oncologist orders FLT3-ITD quantitative testing (0046U) to determine prognosis and whether to add a FLT3 inhibitor to induction therapy.",
+    "A 45-year-old patient with AML achieved morphologic remission after induction. Serial molecular testing is performed; a previously detected low-level FLT3-ITD that was negative post-treatment becomes detectable at rising allele fraction — quantitative FLT3-ITD testing is billed to guide early salvage therapy.",
+    "A 70-year-old patient with relapsed AML is being considered for gilteritinib. Quantitative FLT3-ITD testing is ordered to confirm the presence and allele burden of the FLT3-ITD mutation before initiating targeted therapy."
+  ],
+  "related_diagnoses": [
+    "C92.0 — Acute myeloblastic leukemia (AML)",
+    "C92.1 — Acute myeloblastic leukemia with maturation (AML subtype)",
+    "D46.9 — Myelodysplastic syndrome, unspecified (when evolving toward AML or molecular testing indicated)",
+    "Relapsed or refractory acute myeloid leukemia (clinical condition often documented when ordering FLT3 testing)"
+  ],
+  "billing_considerations": "0046U is a PLA/U-code (proprietary/temporary molecular pathology code) and payers vary on coverage and reimbursement. Common billing issues: lack of documented medical necessity (leading to denials), submission as part of a broad panel without correct coding or crosswalks (risk of bundling denials), and duplicate billing if the same analytic result is billed under a different lab-specific code. Verify payer-specific policies for molecular tests and any preauthorization requirements. For Medicare, ensure the test is supported by medical necessity and local coverage determinations (LCDs); some Medicare contractors require more detailed justification or may prefer CPT molecular pathology codes or the PLA crosswalk. Avoid billing both this code and a larger sequencing panel for the same specimen/result unless payer policy allows separate payment.",
+  "documentation_requirements": "Order signed by the treating clinician with a clear clinical indication (e.g., diagnosis of AML, concern for relapse, therapy selection), specimen type and collection date/time, relevant prior molecular/cytogenetic results, and documentation of how results will impact treatment (e.g., plan to use FLT3 inhibitor). Laboratory report must include method, sensitivity, limits of detection, variant allele fraction (quantitative result), interpretation, and pathologist/technologist signature. Retain copies of prior test results if used to justify repeat testing or longitudinal comparison.",
+  "common_modifiers": [
+    "91 — Repeat clinical diagnostic laboratory test (if the identical test is performed more than once on the same day for verification)",
+    "59 or XE/XR/XU — Rarely used; only when distinct procedural circumstances justify separate billing (use cautiously and document distinctness)",
+    "Modifiers 26/TC — generally not applicable for single-sit laboratory molecular tests (do not routinely append)"
+  ],
+  "frequency_limitations": "There is no universally mandated frequency limit, but payers commonly require medical necessity documentation for repeat testing (e.g., diagnostic baseline, after therapy, at relapse). Medicare and some commercial payers may require justification for serial testing (monitoring) and may deny repetitive testing without documentation showing clinical management impact. Prior authorization may be required by some payers.",
+  "typical_settings": [
+    "Reference molecular diagnostic laboratories / commercial specialty labs",
+    "Hospital (in-house) molecular pathology laboratory",
+    "Academic medical centers with hematopathology/molecular labs",
+    "Outpatient oncology/hematology clinics (specimen collection and send-out testing)"
+  ]
+}

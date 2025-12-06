@@ -1,0 +1,40 @@
+{
+  "code": "77300",
+  "short_description": "Radiation therapy dose plan",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77300 describes radiation therapy dose planning for a simple treatment plan. It covers the dosimetric calculations and beam arrangement determination (simple complexity) necessary to deliver external beam radiation therapy, including dose distribution charts and basic beam parameters required to treat the target.",
+  "clinical_context": "Dose planning is an essential step in external beam radiation therapy (EBRT) to ensure the prescribed tumor dose is delivered while minimizing exposure to adjacent normal tissues. This service is performed after simulation and imaging (often CT simulation) and before radiation delivery; appropriate planning is critical for curative and palliative treatment of malignancies and some benign conditions requiring targeted radiotherapy.",
+  "common_use_cases": [
+    "Simple EBRT plan for palliation of a painful single bone metastasis using a single field or parallel-opposed fields.",
+    "Whole brain radiotherapy planned with opposed lateral fields (simple beam arrangement).",
+    "Superficial tumor treated with electron beam where a straightforward beam setup and dose calculation suffice.",
+    "Re-planning when anatomy changes minimally but still meets criteria for a simple plan (payer dependent)."
+  ],
+  "example_scenarios": [
+    "Patient with a solitary rib metastasis from breast cancer experiencing focal pain. After CT simulation, the dosimetrist produces a simple parallel-opposed or single-field plan to deliver a palliative dose — CPT 77300 billed for the simple dose planning.",
+    "Elderly patient with multiple brain metastases scheduled for whole-brain radiotherapy. CT simulation demonstrates standard anatomy allowing a simple opposed-lateral field plan; the physicist/dosimetrist documents calculations and beam parameters and 77300 is used.",
+    "Patient with a superficial squamous cell carcinoma of the scalp planned for an electron beam using a straightforward single-beam setup and standard dosimetry calculations — simple dose planning reported with 77300."
+  ],
+  "related_diagnoses": [
+    "C79.51 — Secondary malignant neoplasm of bone",
+    "C50.912 — Malignant neoplasm of unspecified site of right breast (use appropriate breast cancer codes)",
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung",
+    "C71.9 — Malignant neoplasm of brain, unspecified",
+    "M54.5 — Low back pain (when palliative radiation is provided for painful benign/malignant spine lesions; verify payer rules)"
+  ],
+  "billing_considerations": "77300 is the CPT descriptor for simple dose planning; accurate selection of simple vs intermediate vs complex planning (other CPT planning codes) is a common audit target. Verify whether the payer treats planning as a separate billable service or bundles it into radiation delivery or simulation (simulation codes 77261–77263). Many payers require distinct documentation to justify complexity; inappropriate use of 77300 when case complexity is intermediate/complex can result in denials or audits. Facilities vs physicians: use modifier -TC for technical component (facility/dosimetry/physics) and -26 for the professional component when a physician provides the service; some plans are split between professional and technical components. Common denials arise from lack of supporting documentation, duplicate billing (billing planning when included in global radiation therapy package), incorrect complexity selection, or failure to append required modifiers.",
+  "documentation_requirements": "Medical record must include: treating physician order/request for radiation therapy, CT simulation images and reports, description of target volumes and organs at risk (with identifiers), the dosimetric plan document containing beam energies, beam arrangement, field sizes, weights, dose per fraction and total dose, isodose distributions/dose–volume histograms if produced, name and credentials of dosimetrist/physicist/physician who approved the plan, date of plan creation and approval, and rationale for plan complexity (why simple plan was appropriate). If re-planning, documentation must state clinical change and medical necessity for a new plan.",
+  "common_modifiers": [
+    "-26 (Professional component): when reporting the physician's professional interpretation/planning independent of the technical component.",
+    "-TC (Technical component): when the facility or technical staff perform the dosimetry/physics work.",
+    "-59 (Distinct procedural service): when billing a separate planning service that is distinct from other services on the same day (use cautiously; follow payer guidance).",
+    "-77 (Repeat procedure by another physician): when another physician repeats planning and payer policy allows separate payment (rare)."
+  ],
+  "frequency_limitations": "Payers generally expect one distinct treatment plan per course of radiation therapy; additional plans require documented medical necessity (e.g., change in tumor size/position, major weight loss, surgical changes). Excessive repeat billing without clear justification is a common denial trigger. Verify individual payer policies — some Medicare Administrative Contractors (MACs) and commercial carriers may have specific guidance on billing intervals and what constitutes a new course requiring a separate 77300.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology center / outpatient radiation therapy center",
+    "Academic medical center / cancer center",
+    "Ambulatory/clinic-based radiation therapy suites (when EBRT is provided in physician office settings with appropriate equipment)"
+  ]
+}

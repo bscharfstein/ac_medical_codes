@@ -1,0 +1,38 @@
+{
+  "code": "86931",
+  "short_description": "Frozen blood thaw",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 86931 describes the laboratory service of thawing frozen blood or frozen blood components (per unit) so the unit can be prepared for compatibility testing or for transfusion. It represents the technical handling procedure of controlled thawing of a previously frozen blood product prior to use.",
+  "clinical_context": "This service is performed in a transfusion service/blood bank when previously frozen blood components (for example, frozen red blood cells or frozen plasma units) must be thawed for urgent or scheduled transfusion or to perform crossmatch/compatibility testing. Thawing is essential to convert frozen components to a clinically usable state while maintaining traceability and temperature control; it is commonly used for patients with massive hemorrhage, complex antibody profiles, or when rare/cryopreserved units are stored frozen.",
+  "common_use_cases": [
+    "Thawing a frozen unit of plasma (e.g., fresh frozen plasma) for transfusion in a bleeding patient or for administration during massive transfusion.",
+    "Thawing a cryopreserved red blood cell unit (rare donor unit) to perform a pretransfusion compatibility crossmatch for a patient with multiple alloantibodies.",
+    "Preparing frozen blood components held in a hospital blood bank inventory for scheduled surgery where specific, antigen-negative units are required."
+  ],
+  "example_scenarios": [
+    "A 58-year-old trauma patient arrives with massive hemorrhage. The blood bank thaws multiple frozen plasma units to meet immediate transfusion needs — each thawed unit is prepared and documented using CPT 86931.",
+    "A 32-year-old woman with a history of multiple transfusions has a complex antibody panel. A rare frozen red blood cell unit is selected and thawed in the blood bank prior to performing a crossmatch and transfusion.",
+    "An inpatient with liver failure and coagulopathy requires plasma for correction of INR prior to an invasive procedure. The hospital thaws a frozen plasma unit from inventory specifically for that patient."
+  ],
+  "related_diagnoses": [
+    "D62 - Acute posthemorrhagic anemia (massive hemorrhage requiring transfusion support)",
+    "D68.4 - Acquired coagulation factor deficiency (coagulopathy requiring plasma transfusion)",
+    "T81.11XA - Hemorrhage and hematoma complicating a procedure, initial encounter",
+    "D50.9 - Iron deficiency anemia (when transfusion indicated)",
+    "Z51.3 - Transfusion (when documented as transfusion-related service)"
+  ],
+  "billing_considerations": "Payers vary on separate reimbursement for thawing services. Many facilities bill thawing per unit; others consider thawing part of the bundled blood product or facility transfusion charge. Verify payer policy: commercial payers or blood centers may reimburse CPT 86931 separately, while some Medicare/Medicaid contractors may consider thawing integral to the blood product or to transfusion administration and deny separate payment. Common denials occur when thawing is billed without an associated order, without documentation that the unit was actually thawed for a specific patient, or when the thawed unit was not used. Also confirm whether the blood product itself is billed by a supplier (blood center) as HCPCS or revenue code and whether thawing should be billed by the facility or the supplier. Do not duplicate-bill thawing if the blood product charge already includes handling/thawing. If thawing is done for compatibility testing only (not transfusion), document that purpose clearly to support separate billing.",
+  "documentation_requirements": "Medical record should include: physician order for thawing or transfusion; patient identifiers; unit identification number(s) (donor unit ID); date/time of thawing; reason/medical necessity for thaw (e.g., active bleeding, crossmatch for alloantibodies); description of product thawed (component type, volume, lot number, expiration after thaw); name/initials of technician performing thaw; method and temperature controls used; disposition of the unit (transfused, held, returned, discarded) and results of any subsequent compatibility testing. Retain blood bank logs and chain-of-custody documentation.",
+  "common_modifiers": [
+    "TC - Technical component (use only if payer requires separation of technical and professional components and the laboratory reports professional component separately)",
+    "26 - Professional component (when a pathologist or physician provides professional interpretation that is billed separately; uncommon for thawing but possible if testing/interpretation accompanies the service)",
+    "59 - Distinct procedural service (use cautiously if thawing is a separately identifiable service on the same date as other unrelated procedures)"
+  ],
+  "frequency_limitations": "Typically billed per unit thawed; medical necessity must be documented for each unit. Some payers limit reimbursement to units actually transfused or will not pay for units thawed but discarded without documented clinical justification. Check Medicare/local coverage determinations and commercial payer policies for limits (some consider thawing bundled with blood product administration or the product charge).",
+  "typical_settings": [
+    "Hospital blood bank / transfusion service (inpatient and emergency department)",
+    "Hospital outpatient infusion center or outpatient transfusion clinic",
+    "Regional blood center (for release/preparation of frozen donor units)",
+    "Surgical suite support services (when units are prepared for planned operative transfusion)"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "G0482",
+  "short_description": "Drug test def 15-21 classes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "G0482 is an HCPCS code for a definitive drug test performed by a definitive method such as mass spectrometry (e.g., GC-MS or LC-MS/MS) that reports results for 15-21 drug classes. It represents a confirmatory laboratory assay (not a presumptive immunoassay screen) billed per drug-class unit and is typically performed in a CLIA-certified clinical or reference laboratory.",
+  "clinical_context": "Definitive mass-spectrometry testing is used to confirm and identify specific drugs and metabolites after a positive or equivocal screening test, in suspected overdose/poisoning, or when precise identification/quantification is required for clinical decision-making. It is commonly used in substance use disorder management, pain management monitoring, emergency toxicology, workplace/forensic confirmation, and medication compliance checks.",
+  "common_use_cases": [
+    "Confirmatory testing after a positive or unexpected presumptive immunoassay drug screen in a pain management clinic.",
+    "Identification of specific drugs/metabolites in an emergency department patient with suspected multi-drug overdose or altered mental status.",
+    "Forensic or occupational testing when a definitive, legally defensible result is required (chain-of-custody specimen).",
+    "Monitoring adherence to prescribed controlled substances in substance use disorder treatment or chronic opioid therapy."
+  ],
+  "example_scenarios": [
+    "A 48-year-old patient on chronic opioid therapy has a routine urine immunoassay screen that is negative for the prescribed opioid but positive for an illicit opioid class; the provider orders a definitive mass-spectrometry panel (G0482) covering 15–21 classes to identify exact analytes before changing therapy.",
+    "A 26-year-old brought to the ED after being found unresponsive with unknown pills nearby; clinicians order a definitive mass-spectrometry drug panel (G0482) to identify multiple potential intoxicants and guide acute management.",
+    "An employer requires confirmatory testing after a non-negative workplace urine screen. The specimen is sent under chain-of-custody to a reference lab for definitive testing across 15–21 drug classes billed with G0482."
+  ],
+  "related_diagnoses": [
+    "F11.20 - Opioid use disorder, uncomplicated",
+    "F19.20 - Other psychoactive substance use, uncomplicated",
+    "T40.2X1A - Poisoning by other opioids, accidental (initial encounter)",
+    "Z79.891 - Long term (current) use of opiate analgesic",
+    "Z02.89 - Encounter for other administrative examinations (e.g., pre-employment drug testing)"
+  ],
+  "billing_considerations": "G0482 is a laboratory definitive test code typically paid per drug-class unit; ensure units billed equal the number of drug classes reported (15–21 classes = one unit of G0482). Payer-specific rules vary: many payers require a positive presumptive screen or documented medical necessity before paying a definitive test; some payers accept CPT equivalents (80305–80307) while others require the G-code—verify payer policy. Common denials occur for lack of medical necessity, missing documentation of a positive screen or clinical rationale, incorrect units (billing one unit for more classes than reported), or wrong code selection (using presumptive screen codes instead of definitive). Tests must be performed in a CLIA-certified lab; forensic chain-of-custody requirements must be met for legal testing or employer/safety-sensitive contexts.",
+  "documentation_requirements": "Order with clinical indication/medical necessity, documentation of presumptive screening results (if applicable) or clinical rationale for definitive testing, specimen identifiers (patient, date/time, specimen type), chain-of-custody documentation for forensic/occupational testing, lab method (e.g., LC-MS/MS) and results with interpretation, performing laboratory CLIA certification number, and clinician signature/acknowledgement in the medical record.",
+  "common_modifiers": [
+    "90 - Reference laboratory (use when the test was performed by an outside/reference lab)",
+    "91 - Repeat clinical diagnostic laboratory test (use when a repeat test on the same specimen or patient is performed for verification; check payer rules)",
+    "59 - Distinct procedural service (rare; use only when a distinct separate service is justified and supported by documentation)",
+    "Note: Professional/technical split modifiers 26/TC are typically not appropriate for standalone clinical laboratory codes performed and reported by a lab."
+  ],
+  "frequency_limitations": "There is no universal national frequency limit for G0482, but Medicare and other payers commonly require documentation of medical necessity for each test and may limit payment for routine repeated definitive panels without clinical justification. Some payers limit the number of definitive confirmations per month or require prior authorization for frequent testing. For forensic/occupational testing, follow employer/payer protocols for accepted frequency.",
+  "typical_settings": [
+    "Hospital outpatient clinical laboratory (hospital lab, outpatient ED labs)",
+    "Independent/reference commercial laboratories that perform mass spectrometry",
+    "Substance use disorder treatment programs or certified opioid treatment programs (specimens sent to reference lab)",
+    "Pain management clinics and specialty clinics (ordering and sending specimens to lab)"
+  ]
+}

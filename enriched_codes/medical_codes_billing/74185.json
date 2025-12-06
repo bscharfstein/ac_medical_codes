@@ -1,0 +1,41 @@
+{
+  "code": "74185",
+  "short_description": "Mri angio abdom w orw/o dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 74185 is the code used for magnetic resonance angiography (MRA) of the abdomen performed with or without intravenous contrast (gadolinium-based) and includes the acquisition of angiographic sequences and any non-contrast sequences performed in the same exam. The procedure visualizes abdominal arterial and venous vasculature and related soft tissue to assess for stenosis, aneurysm, thrombosis, dissection, or preoperative vascular mapping.",
+  "clinical_context": "This service is performed when evaluation of the abdominal vasculature is required — for example, to assess for abdominal aortic aneurysm (AAA), renal artery stenosis (renovascular hypertension), mesenteric ischemia, portal or hepatic venous thrombosis, or preoperative vascular mapping for transplant or vascular surgery. MRA provides high-resolution, noninvasive vascular imaging without ionizing radiation and can be used when CT angiography is contraindicated (e.g., iodinated contrast allergy or when radiation avoidance is desired).",
+  "common_use_cases": [
+    "Evaluation and surveillance of abdominal aortic aneurysm (size, extent, involvement of branch vessels).",
+    "Workup of suspected renal artery stenosis in patients with refractory hypertension or declining renal function.",
+    "Investigation of suspected mesenteric ischemia or mesenteric vessel occlusion in patients with postprandial pain/weight loss.",
+    "Assessment of portal/hepatic venous thrombosis or vascular patency prior to liver transplantation or hepatic surgery.",
+    "Preoperative vascular mapping for complex abdominal or renal surgery when noninvasive vascular roadmap is needed."
+  ],
+  "example_scenarios": [
+    "A 72-year-old man with a known 4.2 cm infrarenal abdominal aortic aneurysm on ultrasound is scheduled for surveillance imaging to evaluate interval growth and involvement of iliac arteries — an MRA abdomen with/without contrast is ordered (74185).",
+    "A 55-year-old woman with sudden onset, severe postprandial abdominal pain and elevated lactate after cardiac surgery — clinician orders MRA abdomen to evaluate for mesenteric artery occlusion/ischemia when iodinated contrast is contraindicated.",
+    "A 48-year-old patient with resistant hypertension and declining renal function is suspected of having renovascular hypertension; provider orders abdominal MRA with contrast to visualize the renal arteries and confirm stenosis prior to planning angioplasty."
+  ],
+  "related_diagnoses": [
+    "I71.3 - Abdominal aortic aneurysm, without rupture",
+    "I71.4 - Abdominal aortic aneurysm, ruptured",
+    "I15.0 - Renovascular hypertension (commonly used when evaluating renal artery stenosis)",
+    "I81 - Portal vein thrombosis",
+    "K55.0 - Acute vascular disorders of intestine (mesenteric ischemia)"
+  ],
+  "billing_considerations": "Report 74185 when an MRA of the abdomen (with or without IV contrast) is performed. Confirm payer-specific definitions: some payers consider contrast administration included in the MRI global code and will not separately reimburse contrast supply or administration; others may allow separate reporting of contrast supply (HCPCS supply codes) or injection-related services. Do not unbundledly report other abdominal MRI codes for the same anatomic region/sequences that are part of the angiographic study unless distinctly separate and supported by documentation. Common denials occur for lack of documented medical necessity, missing preauthorization where required, duplicate imaging on the same date without clear clinical reason, or missing renal function/consent documentation when contrast is used. When professional and technical components are billed separately, use 26 (professional) and TC (technical) appropriately. If the same-day service is distinct and separately reportable (different anatomic region or unrelated), use modifier 59 or appropriate X{E/M,L,S}‑subset modifiers per payer guidance.",
+  "documentation_requirements": "Order with clear clinical indication/diagnosis and signed by the ordering provider; relevant history and physical or symptom description supporting medical necessity; prior imaging for comparison when available; technique statement describing MRA sequences performed, whether contrast was used and the agent/amount, and whether non-contrast sequences were obtained; contrast consent and documentation of renal function (eGFR/serum creatinine) if gadolinium administered; complete radiologist interpretation with measurements, comparison to prior studies, and impression with recommendations; date/time and facility where exam performed; any adverse reactions or complications documented.",
+  "common_modifiers": [
+    "26 — Professional component (interpretation) when the radiologist bills separately",
+    "TC — Technical component when the facility or imaging center bills only the imaging service",
+    "59 — Distinct procedural service, when an additional unrelated imaging procedure is performed and is not bundled (use carefully and per payer policy)",
+    "Q0/Q2 (if applicable) — When a diagnostic service is part of a clinical research study (payer specific)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require medical necessity for each repeated MRA; routine surveillance intervals may be accepted (e.g., AAA surveillance per clinical guidelines), but arbitrary repeat scans without documentation are frequently denied. Preauthorization may be required by many payers for MRA studies — check payer-specific policies. When contrast is used, document eGFR (usually within 30 days) if required by facility/payer protocols for gadolinium safety.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding outpatient imaging center/diagnostic imaging facility",
+    "Large multispecialty or academic medical center",
+    "Occasionally in well‑equipped physician-owned imaging suites (where MRI is available)"
+  ]
+}

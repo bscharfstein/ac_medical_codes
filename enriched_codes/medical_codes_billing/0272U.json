@@ -1,0 +1,41 @@
+{
+  "code": "0272U",
+  "short_description": "Hem genetic bld do 60 genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0272U is a Category III (emerging technology) code describing a targeted genetic sequencing assay of a 60-gene panel performed on blood (or marrow) to detect sequence variants associated with hematologic disorders and hematologic malignancies. The code represents a next-generation sequencing (NGS)–based molecular pathology test intended to identify somatic (and potentially germline) mutations used for diagnosis, prognostication, and therapeutic decision-making.",
+  "clinical_context": "This test is performed when clinicians need comprehensive mutation profiling of hematologic neoplasms (for example, acute myeloid leukemia, myelodysplastic syndromes, and other myeloid/lymphoid disorders) to establish diagnosis, refine prognosis, select targeted therapies or clinical trials, and guide management. It supplements morphologic, cytogenetic and flow cytometry data by identifying actionable or prognostically significant gene alterations that affect risk stratification and treatment selection.",
+  "common_use_cases": [
+    "Initial molecular workup at diagnosis of suspected or confirmed myeloid neoplasm (e.g., AML, MDS) to identify actionable and prognostic mutations",
+    "Molecular profiling to guide targeted therapy selection or enrollment in mutation-specific clinical trials",
+    "Re‑evaluation at relapse or disease progression to identify new or emergent mutations that change therapy",
+    "Clarification of ambiguous morphologic/cytogenetic findings when comprehensive mutation data are needed for diagnosis or risk classification",
+    "Baseline comprehensive panel prior to bone marrow transplant or major therapeutic decisions where mutation status impacts conditioning or maintenance choices"
+  ],
+  "example_scenarios": [
+    "A 62-year-old with pancytopenia and dysplastic marrow: clinician orders a 60-gene hematologic NGS panel (0272U) to evaluate for myelodysplastic syndrome and to identify mutations (e.g., TP53, ASXL1, SF3B1) that affect prognosis and treatment planning.",
+    "A 48-year-old newly diagnosed acute myeloid leukemia patient: ordering the 60-gene panel to detect FLT3, NPM1, IDH1/2, and other mutations to determine targeted therapy eligibility and to inform induction/consolidation strategy.",
+    "A patient with previously treated MDS who now shows rising blasts: repeat 60-gene panel to identify clonal evolution or new mutations that would justify a change in therapy or enrollment in a clinical trial."
+  ],
+  "related_diagnoses": [
+    "D46.9 - Myelodysplastic syndrome, unspecified",
+    "C92.0 - Acute myeloblastic leukemia (AML)",
+    "D47.1 - Chronic myeloproliferative disease / other myeloproliferative neoplasms",
+    "D61.9 - Aplastic anemia, unspecified",
+    "R55 / R69 as appropriate for abnormal blood counts or unspecified disorder when used with supporting hematology findings (use specific hematologic diagnosis whenever possible)"
+  ],
+  "billing_considerations": "0272U is a Category III code (emerging technology); payer policies vary widely. Many commercial payers accept Category III codes but may require prior authorization and strong documentation of medical necessity; some payers (including many Medicare contractors) do not cover Category III codes or will require billing via an unlisted molecular pathology code (CPT 81479) or deny as investigational. Avoid duplicate billing for substantially similar gene panels performed on the same specimen or within an unacceptably short interval; many payers will bundle overlapping molecular tests or deny as duplicative. Common denial reasons include lack of documentation of medical necessity, missing prior authorization, no supporting diagnosis code, use of a Category III code not recognized by the payer, and billing for both panel and single-gene CPTs that cover the same genes. Check payer-specific molecular pathology policies and local coverage determinations before billing.",
+  "documentation_requirements": "Medical record must include a clear clinical indication and relevant history (signs/symptoms, prior morphology/cytogenetics/flow results), the ordering provider's rationale for comprehensive panel testing, the specific specimen type and collection date, informed consent when germline testing is possible or likely, the laboratory report with methodology (e.g., NGS platform, gene list, limits of detection), variant interpretations and clinical significance, and pathologist/clinical laboratory director sign-off. Retain prior test results if test is ordered for comparison. Documentation should justify repeat testing when applicable (e.g., relapse, progression, new therapy selection).",
+  "common_modifiers": [
+    "90 (Reference laboratory) - used per payer rules when the testing laboratory is a reference lab and payer requires modifier",
+    "91 (Repeat clinical diagnostic laboratory test) - when an exact repeat of the same test is clinically indicated and payer accepts modifier 91 for billing",
+    "59 or X{EPSU} (Distinct procedural service) - rarely used; only if a separate, distinct service not normally bundled is performed and payer guidance allows",
+    "Note: Modifiers 26/TC typically do not apply to clinical laboratory tests billed by performing laboratories; follow payer-specific modifier guidance."
+  ],
+  "frequency_limitations": "No universal Medicare frequency limit for this Category III test; coverage and frequency are payer-specific. Many payers will authorize one baseline comprehensive NGS panel at diagnosis and allow repeats only for documented clinical change (relapse, progression, new therapeutic decision) or emergence of resistance. Prior authorization is commonly required and some payers consider such panels investigational/experimental — pre-authorization and documentation of medical necessity mitigate denials.",
+  "typical_settings": [
+    "Reference/commercial molecular pathology laboratories (centralized testing centers)",
+    "Academic medical center molecular diagnostic labs / hospital-based laboratories",
+    "Hospital outpatient oncology/hematology clinics (specimen collection and ordering)",
+    "Specialty cancer centers and clinical trial sites"
+  ]
+}

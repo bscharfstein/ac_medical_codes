@@ -1,0 +1,42 @@
+{
+  "code": "76818",
+  "short_description": "Fetal biophys profile w/nst",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 76818 describes a fetal biophysical profile (BPP) performed in conjunction with a non-stress test (NST). The service combines real-time ultrasound assessment of fetal breathing, gross body movements, fetal tone and amniotic fluid volume with concurrent electronic fetal monitoring (NST) to evaluate acute and chronic fetal well-being.",
+  "clinical_context": "This combined test is used for antepartum fetal surveillance when there is concern for fetal compromise (e.g., decreased fetal movement, IUGR, preeclampsia, diabetes) or to assess fetal status in post-term pregnancies. The BPP + NST provides both sonographic structural/physiologic data and cardiotocographic information to guide management (continued surveillance, induction of labor, or delivery).",
+  "common_use_cases": [
+    "Decreased or absent fetal movement reported by the mother",
+    "Fetal growth restriction (IUGR) or small-for-gestational-age fetus requiring surveillance",
+    "Maternal conditions that increase risk of fetal compromise (preeclampsia/gestational diabetes)",
+    "Post-term pregnancy (≥41–42 weeks) to assess ongoing fetal well-being",
+    "Nonreassuring findings on prior NST or other antepartum testing requiring a combined assessment"
+  ],
+  "example_scenarios": [
+    "32-year-old G2P1 at 38 4/7 weeks presents with decreased fetal movement for 24 hours; clinician orders a BPP with NST to evaluate fetal status before deciding on induction versus continued expectant management.",
+    "29-year-old with diet-controlled gestational diabetes and fetal abdominal circumference lagging on growth scan; serial BPP + NSTs are scheduled twice weekly to monitor fetal well-being and time delivery appropriately.",
+    "35-year-old with chronic hypertension at 39 weeks; an initial NST is nonreactive, so a BPP with NST is performed to determine whether immediate delivery is indicated."
+  ],
+  "related_diagnoses": [
+    "Decreased fetal movements (maternal report) — indicated condition for antepartum testing",
+    "Intrauterine growth restriction (IUGR) / fetal growth restriction",
+    "Preeclampsia or hypertensive disorders of pregnancy",
+    "Gestational diabetes mellitus requiring fetal surveillance",
+    "Post-term pregnancy (late-term/post-dates surveillance)"
+  ],
+  "billing_considerations": "76818 is a composite service that includes the ultrasound components of the BPP and the NST; do not separately bill a standalone NST (e.g., 59025) or the individual ultrasound components when 76818 has been billed for the same encounter. Bill as diagnostic (not screening) when clinically indicated and document medical necessity. Use professional (26) and technical (TC) modifiers when only one component is billed by a provider or facility. Common denials arise from lack of medical necessity documentation, attempting to bill an NST or separate obstetric ultrasound in addition to 76818, or missing gestational age/clinical indication. Payers may require prior authorization or have local coverage determinations for frequency of surveillance in high-risk pregnancies.",
+  "documentation_requirements": "Medical record should include clinical indication/medical necessity (reason for testing), gestational age, maternal symptoms or diagnoses prompting the test, detailed NST tracing with interpretation (reactive/nonreactive and accelerations), ultrasound findings documenting fetal breathing episodes, gross body movements, fetal tone, deepest vertical pocket or amniotic fluid index, composite BPP score and overall interpretation, name/credentials of performing provider and interpreter, date/time of test, and any images or saved clips per facility/payer policy.",
+  "common_modifiers": [
+    "26 — Professional component: when only the physician interpretation is billed (facility bills TC)",
+    "TC — Technical component: facility bills the technical component when equipment/technologist provide service",
+    "59 or XU/XR/XS — Distinct procedural service modifier: use only if an unrelated, separate procedure is performed the same day (use with caution and appropriate documentation)",
+    "76/77 — Repeat procedure by same/different physician: if the BPP + NST is legitimately repeated on the same day",
+    "RT/LT — Typically not applicable, except when required by payer in mixed-procedure billing workflows"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers will cover BPP + NST when medically necessary; routine use in low-risk pregnancies is generally not supported. Frequency is determined by medical necessity—high-risk patients may receive serial testing (e.g., twice weekly), but arbitrary routine daily or very frequent testing without documentation of changing clinical status can be denied. Check payer-specific LCDs (Local Coverage Determinations) and prior-authorization policies for limits.",
+  "typical_settings": [
+    "Hospital labor and delivery unit / antepartum inpatient unit",
+    "Hospital outpatient imaging center or maternal-fetal medicine clinic",
+    "Obstetrician’s office with ultrasound and fetal monitoring capability",
+    "Ambulatory pregnancy surveillance clinics (high-risk pregnancy clinics)"
+  ]
+}

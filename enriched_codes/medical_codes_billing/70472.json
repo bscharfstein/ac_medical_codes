@@ -1,0 +1,40 @@
+{
+  "code": "70472",
+  "short_description": "Ct cere prfu alys c+w/ct/cta",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 70472 describes a CT cerebral perfusion study — a dynamic CT examination that evaluates cerebral blood flow, cerebral blood volume, mean transit time (MTT) and related perfusion parameters. It is frequently performed with or without a concurrent CT angiogram (CTA) and requires iodinated contrast, timed imaging acquisition and post-processing to generate perfusion maps for interpretation by a radiologist.",
+  "clinical_context": "CT perfusion is used to evaluate cerebral hemodynamics in acute and subacute neurologic conditions. Its primary role is in acute ischemic stroke assessment to differentiate infarct core from potentially salvageable penumbra and to help select candidates for thrombolysis or endovascular thrombectomy; it is also used for evaluation of tumor perfusion, vasospasm, and complex cerebrovascular disease when physiologic blood flow information alters management.",
+  "common_use_cases": [
+    "Acute focal neurologic deficit suspicious for ischemic stroke to determine core vs. penumbra prior to reperfusion therapy",
+    "Evaluation for thrombectomy candidacy (extended time-window stroke patients) using perfusion criteria",
+    "Assessment of cerebral perfusion in suspected vasospasm after subarachnoid hemorrhage or other cerebrovascular compromise",
+    "Tumor characterization or treatment planning when perfusion patterns influence surgical or radiotherapy decisions"
+  ],
+  "example_scenarios": [
+    "68-year-old male with sudden onset right-sided weakness 4.5 hours after symptom onset: ED orders non-contrast CT head, CTA head/neck and CT perfusion to determine ischemic core and salvageable penumbra to guide mechanical thrombectomy decision.",
+    "72-year-old female with fluctuating aphasia who presents beyond standard tPA window: neurologist requests CT perfusion and CTA to evaluate for extended-window thrombectomy candidacy based on perfusion mismatch.",
+    "55-year-old patient with a known brain mass and new progressive headaches: CT perfusion performed to assess tumor blood volume and flow characteristics to aid preoperative planning and differentiate recurrent tumor from radiation necrosis."
+  ],
+  "related_diagnoses": [
+    "I63.9 - Cerebral infarction, unspecified",
+    "I63.3 - Cerebral infarction due to thrombosis of cerebral arteries",
+    "G45.9 - Transient cerebral ischemic attack, unspecified",
+    "C71.9 - Malignant neoplasm of brain, unspecified",
+    "I60.x / I61.x - Subarachnoid hemorrhage / Intracerebral hemorrhage (when evaluating vasospasm or secondary perfusion abnormalities)"
+  ],
+  "billing_considerations": "Confirm payer policies and local Medicare LCDs for coverage and bundling rules because CT perfusion is often performed in combination with non-contrast CT and CTA; some payers may bundle components or require specific diagnosis codes supporting acute stroke or therapeutic decision-making. Document medical necessity for perfusion (e.g., time of onset, focal deficits) to avoid denials. Separate professional (26) and technical (TC) components may be billed if services are split; ensure correct modifiers and facility vs. reading physician billing. Common denials arise from missing acute stroke documentation, inappropriate diagnosis codes, lack of contrast/renal function documentation, or payer policies that restrict perfusion studies in non-acute settings. If advanced post-processing software is used, check whether payers require additional codes (e.g., 76376/76377) or consider these services bundled per policy.",
+  "documentation_requirements": "Order with clinical indication and symptom onset/time window, detailed neurologic exam findings, reason perfusion is necessary (e.g., evaluate for thrombectomy), signed informed consent for iodinated contrast, recent renal function (serum creatinine/GFR) per facility policy, description of technique (contrast volume, timing, acquisition parameters), perfusion maps generated (CBF, CBV, MTT, Tmax) and quantitative/qualitative results in the radiologist report, and final interpretation with recommendations. Retain time stamps (arrival, imaging acquisition) in record for acute stroke workflows.",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when the radiologist bills separately from the facility",
+    "TC - Technical component when the facility/equipment/technologist bills separately",
+    "RT / LT - Right or Left when laterality reporting is required by payer (rare for brain studies but used in some systems)",
+    "59 / XS - Distinct procedural service if perfusion is billed on same day as other unrelated imaging procedures and payer requires demonstration of separate service"
+  ],
+  "frequency_limitations": "Most payers review CT perfusion for medical necessity and commonly allow one study per acute stroke episode; repeat perfusion studies usually require clear change in clinical status or documented new indication. Medicare and many commercial payers defer to local coverage determinations (LCDs) for frequency and clinical criteria (e.g., time window for thrombectomy, documented neurologic deficit). Always check payer-specific policies for limits and preauthorization requirements.",
+  "typical_settings": [
+    "Hospital emergency department / hospital-based radiology (acute stroke protocols)",
+    "Hospital inpatient (neurology/neurosurgery service)",
+    "Outpatient hospital imaging center affiliated with a stroke center",
+    "Comprehensive stroke centers and tertiary care centers performing advanced neuroimaging"
+  ]
+}

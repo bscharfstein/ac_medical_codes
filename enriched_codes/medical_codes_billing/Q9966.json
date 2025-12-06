@@ -1,0 +1,40 @@
+{
+  "code": "Q9966",
+  "short_description": "\"LOCM 200-299mg/ml iodine,1ml\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS code Q9966 describes a unit of low-osmolar iodinated radiographic contrast media with an iodine concentration of 200–299 mg iodine per milliliter, billed per 1 mL. It represents the supply/drug component of iodinated contrast used for diagnostic and interventional imaging procedures (CT, fluoroscopy, angiography) and is used when the payer recognizes separate reimbursement for contrast agents.",
+  "clinical_context": "Iodinated low-osmolar contrast media (LOCM) are used to enhance vascular and tissue visualization during radiographic procedures such as CT scans, fluoroscopic studies and angiography. The agent improves detection and characterization of pathology (eg, vascular occlusion, tumor vascularity, organ perfusion) and is particularly important for diagnosing conditions like pulmonary embolism, arterial stenosis, tumors, and intra-abdominal infections. Use requires assessment of renal function and allergy history because of risks of contrast-induced nephropathy and hypersensitivity.",
+  "common_use_cases": [
+    "CT pulmonary angiography for suspected pulmonary embolism (contrast administered IV)",
+    "Contrast-enhanced CT abdomen/pelvis for suspected appendicitis, diverticulitis, or tumor staging",
+    "Diagnostic or interventional angiography (eg, peripheral, cerebral, or renal angiography)",
+    "Fluoroscopic gastrointestinal studies or cystography when iodinated contrast is required"
+  ],
+  "example_scenarios": [
+    "A 58-year-old with sudden-onset dyspnea and pleuritic chest pain undergoes a CT pulmonary angiogram; 100 mL of LOCM 270 mgI/mL is administered IV — Q9966 billed per mL by the imaging facility or supplier for the contrast used.",
+    "A 45-year-old presents with right lower quadrant pain and equivocal ultrasound; contrast-enhanced CT abdomen/pelvis is performed using 120 mL of LOCM 300 mgI/mL (if 300 is outside 200–299 then facility selects appropriate concentration) — Q9966 would be used when billing for a 200–299 mgI/mL product at the per-mL rate.",
+    "A patient undergoes diagnostic renal angiography for suspected renal artery stenosis and receives intra-arterial LOCM 200–299 mgI/mL; the interventional suite or hospital bills Q9966 for the volume of contrast drawn/used (and documents any waste)."
+  ],
+  "related_diagnoses": [
+    "R10.9 (Unspecified abdominal pain) — commonly associated with contrast-enhanced abdominal CT",
+    "I26.9 (Pulmonary embolism without acute cor pulmonale) — indication for CT pulmonary angiography",
+    "I63.9 (Cerebral infarction, unspecified) — may prompt CT angiography/perfusion studies",
+    "C34.90 (Malignant neoplasm of unspecified part of bronchus or lung) — staging with contrast CT",
+    "N20.0 (Calculus of kidney) — CT with contrast sometimes used for complication assessment"
+  ],
+  "billing_considerations": "Q9966 is a HCPCS Q-code representing LOCM 200–299 mgI/mL billed per mL. Payers vary: some allow separate payment for contrast (using Q-codes or J-codes), others bundle contrast into the imaging procedure global fee; always check payer policy. Common denials occur when the contrast is bundled with the imaging CPT (facility/global payment), when the billed concentration/volume does not match documentation, or when the provider bills both the facility and physician for the same supply. If partial vials are used, many payers require reporting of drug waste (JW modifier) or will not reimburse wasted amounts. Some payers require NDC submission or a J-code instead of Q-code. Prior authorization may be required for high-cost agents or outpatient imaging.",
+  "documentation_requirements": "Medical record must document the clinical indication for the contrast-enhanced study, the specific product name (or manufacturer) and concentration, total volume administered (in mL), lot number and expiration (facility supply records), route of administration, date/time, informed consent (if applicable), pre-procedure renal function or eGFR, allergy history and any prophylaxis given for contrast allergy, and any adverse reactions. If waste is billed (JW), documentation of total vial size and amount discarded must be present.",
+  "common_modifiers": [
+    "JW — used when reporting discarded/wasted drug amount (when payer allows reimbursement for wasted portion)",
+    "QS — used rarely to indicate specific services for reporting intravenous contrast if required by payer (check local policy)",
+    "GP/GO/GX — generally not applicable to supply codes, but facility-specific modifiers (eg, TC/26) are not typically used with HCPCS drug/supply codes; confirm payer rules",
+    "RT/LT — not applicable to contrast itself but used on procedure codes when laterality applies to the imaging study"
+  ],
+  "frequency_limitations": "There is no universal per-mL limit but coverage is driven by medical necessity for each imaging study; Medicare and commercial payers may require prior authorization for repeat contrast-enhanced studies within short intervals or for expensive agents. Repeated dosing may be denied without documentation of new clinical indication. Providers should follow payer-specific quantity limits and pre-authorization rules.",
+  "typical_settings": [
+    "Hospital outpatient radiology/imaging departments",
+    "Freestanding outpatient imaging centers/CT centers",
+    "Physician offices that perform CT or fluoroscopic studies",
+    "Ambulatory surgical centers (for interventional radiology procedures)"
+  ]
+}

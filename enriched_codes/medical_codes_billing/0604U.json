@@ -1,0 +1,40 @@
+{
+  "code": "0604U",
+  "short_description": "All&immunology crae 4bk pep",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0604U is a Proprietary Laboratory Analyses (PLA) U-code that identifies a specific laboratory-developed or proprietary allergy/immunology assay described in the short descriptor as \"All&immunology crae 4bk pep.\" The descriptor suggests a multi-analyte (likely 4-biomarker/peptide) immunologic panel used by a single performing laboratory; exact analytes, method, specimen type, and clinical performance characteristics must be verified with the performing laboratory's test instructions and PLA listing.",
+  "clinical_context": "Tests of this type are performed to evaluate immune responses or sensitization patterns in allergy and immunology workups (for example identifying specific IgE/peptide reactivity or immune biomarkers used to stratify allergic disease or monitor therapy). Such assays can guide diagnosis (which allergens or epitopes a patient reacts to), risk assessment for allergic reactions, or management decisions such as selection/monitoring of allergen immunotherapy.",
+  "common_use_cases": [
+    "Evaluation of suspected allergic sensitization in a patient with seasonal or perennial rhinitis to identify peptide- or component-level reactivity",
+    "Workup after an allergic reaction/anaphylaxis to identify specific peptide or component sensitivities not resolved by standard single-allergen testing",
+    "Baseline testing prior to initiation of allergen immunotherapy to identify target components and establish pretreatment status",
+    "Monitoring response to immunotherapy or biologic treatment by repeating the panel to document change in specific biomarker/peptide reactivity"
+  ],
+  "example_scenarios": [
+    "A 28-year-old with recurrent seasonal sneezing and conjunctivitis unresponsive to empiric therapy — clinician orders a component/peptide-based allergy panel to identify precise sensitizations for targeted immunotherapy; the lab bills 0604U for the proprietary 4‑biomarker peptide panel.",
+    "A 40-year-old experienced an immediate hypersensitivity reaction after eating a packaged product of unknown contents. Standard panel testing was inconclusive; the provider orders the specialized multi-peptide immunology assay (0604U) to detect specific peptide reactivities that may explain the reaction.",
+    "A 12-year-old with moderate persistent asthma being considered for allergen immunotherapy — clinician orders the 4‑biomarker immunology panel to quantify specific component sensitization and to help choose the most relevant immunotherapy extracts."
+  ],
+  "related_diagnoses": [
+    "J30.9 - Allergic rhinitis, unspecified",
+    "J45.909 - Asthma, uncomplicated, unspecified",
+    "T78.2XXA - Anaphylactic shock, unspecified, initial encounter",
+    "Z91.01 - Allergy to peanuts (or Z91.018 for other food allergies as appropriate)",
+    "D89.9 - Disorder of the immune mechanism, unspecified"
+  ],
+  "billing_considerations": "0604U is a PLA (U-code) and must be billed as that specific U-code (do not substitute a generic chemistry or immunology CPT code). Confirm payer coverage and local coverage determinations (LCDs) before billing; many commercial payers and Medicare contractors require documentation of medical necessity and may require prior authorization for proprietary or new tests. The performing laboratory is the usual billing entity; if an ordering provider attempts to bill, denials for improper billing entity are common. Common denial reasons include lack of documented medical necessity, missing signed test order, incorrect specimen or specimen handling, use of an incorrect code instead of the lab's PLA code, and lack of prior authorization when required. Verify whether the payer requires ICD-10 codes that specifically justify the test rather than nonspecific symptom codes.",
+  "documentation_requirements": "Order with clear clinical indication/diagnosis supporting medical necessity, signed and dated test requisition; patient identifiers and specimen source and collection date/time; documentation of prior/concurrent relevant testing (e.g., standard IgE testing) if relevant; clinical notes describing symptoms or events prompting testing (e.g., documented anaphylaxis, chronic rhinitis not explained by standard tests); laboratory report with method, interpretation, reference ranges, and performing laboratory CLIA certificate and NPI. Retain communications or prior authorization approvals when required by the payer.",
+  "common_modifiers": [
+    "90 - Reference laboratory: when the test was performed by an outside/reference laboratory and the billing entity is the ordering/provider's bill (use per payer rules)",
+    "91 - Repeat clinical diagnostic laboratory test: when a repeat test is performed on the same day and payer accepts modifier 91 for repeated measurements",
+    "59 - Distinct procedural service: rarely used, only when this laboratory service is distinct and separately billable from another separately reported service on the same day (use with caution and documentation)",
+    "TC / 26 - Technical component (TC) or professional component (26): applicable only if billing separates components (most clinical labs bill the global service; verify payer rules before using)"
+  ],
+  "frequency_limitations": "Frequency and medical necessity limits depend on the payer and the test's local coverage determination. Medicare contractors may treat PLA codes variably; some require demonstration of clinical necessity and limit repeats to clinically justified intervals (for example baseline and then only if clinical course changes). Many commercial payers require prior authorization for proprietary multi-analyte tests and may deny routine or repeat testing without documentation of clinical change or treatment monitoring rationale.",
+  "typical_settings": [
+    "Independent/referenced clinical laboratory (performing lab bills)",
+    "Hospital outpatient laboratory (specimen collection or send-out to performing lab)",
+    "Physician office or allergy/immunology clinic (specimen collection; test usually sent to performing lab)",
+    "Specialty reference laboratories that develop and offer proprietary immunology panels"
+  ]
+}

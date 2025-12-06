@@ -1,0 +1,40 @@
+{
+  "code": "92228",
+  "short_description": "Img rta detc/mntr ds phy/qhp",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 92228 describes remote imaging of the retina for detection or monitoring of retinal disease with interpretation and report by a physician or qualified health professional. It is used when digital fundus/retinal images (store-and-forward teleophthalmology) are acquired and reviewed remotely to screen for or follow retinal pathology and a formal interpretation and report are generated.",
+  "clinical_context": "This service is performed to screen for and monitor diseases that affect the retina and posterior segment (for example diabetic retinopathy, age-related macular degeneration, retinal vascular occlusions and other retinal disorders). It supports early detection, surveillance of disease progression or response to treatment, and enables telemedicine workflows where imaging is captured at one site and interpreted by an ophthalmic clinician at another.",
+  "common_use_cases": [
+    "Diabetic retinopathy screening programs where nonmydriatic fundus photos are captured at primary care or screening sites and sent for remote interpretation",
+    "Follow-up monitoring of known diabetic macular edema or retinopathy to document progression or stability between office visits",
+    "Surveillance of age-related macular degeneration (AMD) progression using remote retinal imaging",
+    "Rural or community teleophthalmology services where images are acquired by trained staff and interpreted remotely by an ophthalmologist or optometrist"
+  ],
+  "example_scenarios": [
+    "A 55-year-old patient with type 2 diabetes attends a primary care clinic that performs nonmydriatic fundus photography. The images are transmitted to an ophthalmologist who reviews the images, documents mild nonproliferative diabetic retinopathy and issues a report — 92228 billed for the interpretation/report.",
+    "A patient with known exudative AMD has serial fundus images taken at an optometry clinic to monitor for new hemorrhage/neo-vascular change. The ophthalmologist reviews current images and compares them to prior images, documents progression and recommends treatment — 92228 billed for the monitoring interpretation and report.",
+    "Community screening event captures retinal images for older adults; an ophthalmic provider later interprets multiple participant image sets and reports findings such as suspicion for retinal vein occlusion — 92228 billed per interpretation/report."
+  ],
+  "related_diagnoses": [
+    "E11.319 — Type 2 diabetes mellitus with unspecified diabetic retinopathy without macular edema",
+    "E10.311 / E11.311 — Diabetes mellitus with diabetic macular edema (type 1 / type 2)",
+    "H35.31 — Nonexudative age-related macular degeneration",
+    "H34.813 — Central retinal vein occlusion (CRVO)",
+    "H35.89 — Other specified retinal disorders"
+  ],
+  "billing_considerations": "Verify payer policy for 92228 versus 92227 (screening vs monitoring/interpretation differences). Some payers limit payment to one screening or monitoring interpretation per period (often annual for screening) or require medical necessity for repeat studies. Be aware of bundling edits with other retinal imaging codes (e.g., 92250 fundus photography, OCT codes 92133/92134); payers may deny if the same component is billed twice or if technical and professional components are billed incorrectly. Confirm whether the payer expects a separate TC (technical) and 26 (professional) billing or treats 92228 as global. Telehealth rules vary — 92228 is asynchronous store-and-forward imaging, not a synchronous telehealth audiovisual visit; some payers have special rules or require specific place-of-service or modifier reporting. Common denials: inadequate documentation that images were captured and transmitted, missing interpreter’s report, lack of demonstrated medical necessity, or billing both 92228 and 92250 for the same service without appropriate separation justification.",
+  "documentation_requirements": "Document patient identifiers and laterality (right/left/bilateral), clinical indication/medical necessity, who captured the images (tech title), date/time of image acquisition, imaging modality and number of images, transmission method (store-and-forward), identity of interpreting physician/QHP, the interpretation findings, comparison to prior images if used for monitoring, an impression and clinical recommendation, and evidence that results were communicated to the ordering/referring provider or patient. Retain the actual images in the medical record or in an accessible image repository.",
+  "common_modifiers": [
+    "26 — Professional component (when only the interpretation/report is billed by the physician and the technical component is billed by facility/clinic)",
+    "TC — Technical component (when only image acquisition is billed by the facility/clinic separate from the physician interpretation)",
+    "RT / LT — Right eye / Left eye (use if payer requires eye-specific reporting; some payers accept bilateral reporting)",
+    "59 — Distinct procedural service (rare; only if another separately identifiable service is provided the same day and documentation supports distinctness)"
+  ],
+  "frequency_limitations": "Payer policies vary: many payers (including Medicare contractors) expect screening (often 92227) to be done at recommended intervals (e.g., annually for diabetic patients) and require documentation of medical necessity for more frequent imaging. Repeat or surveillance imaging (92228) should be supported by changes in clinical status or documented need; frequent repeat billing without demonstrated need risks denial. Check specific payer LCDs/NCDs or commercial medical policies for limits and coverage criteria.",
+  "typical_settings": [
+    "Ophthalmology/retina clinic outpatient setting (interpretation by ophthalmologist)",
+    "Primary care or community screening site where images are acquired and sent remotely",
+    "Optometrist office participating in teleophthalmology programs",
+    "Hospital outpatient/ambulatory imaging center supporting store-and-forward retinal imaging"
+  ]
+}

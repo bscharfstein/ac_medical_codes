@@ -1,0 +1,41 @@
+{
+  "code": "72157",
+  "short_description": "Mri chest spine w/o & w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 72157 describes a magnetic resonance imaging (MRI) study of the thoracic spine (spinal canal and contents) performed first without intravenous contrast and then repeated after administration of contrast material (i.e., “without and with contrast”). The code covers the complete MRI exam including all sequences required to evaluate the spinal cord, nerve roots, intervertebral discs, vertebral bodies and paraspinal soft tissues for the thoracic region.",
+  "clinical_context": "MRI thoracic spine without and with contrast is performed when both non-contrast and contrast-enhanced sequences are needed to clarify anatomy or pathology — for example to detect or characterize neoplasm, infection/epidural abscess, inflammation/demyelination, spinal cord compression, or intramedullary lesions. Contrast helps differentiate enhancing lesions (tumor, abscess, active inflammation) from non-enhancing abnormalities (chronic degenerative changes, old hematoma, or cystic lesions) and defines extent of disease for treatment planning.",
+  "common_use_cases": [
+    "Evaluation of suspected thoracic spinal metastasis or tumor when characterization and extent of lesion are required",
+    "Workup of new or progressive myelopathy or focal spinal cord signs where contrast is needed to identify enhancing lesions (e.g., tumor, demyelination)",
+    "Assessment for suspected epidural abscess or discitis when contrast aids in identifying enhancement of infected tissues",
+    "Further characterization of indeterminate thoracic intradural or intramedullary lesions seen on non-contrast sequences",
+    "Pre-operative planning to delineate extent of lesion and relation to spinal cord/roots"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with a history of lung cancer presents with new mid-thoracic back pain and progressive lower-extremity weakness; MRI thoracic spine without and with contrast (72157) is ordered to evaluate for metastatic lesion and cord compression.",
+    "A 45-year-old presents with subacute onset of sensory level and gait difficulty; prior non-contrast MRI was inconclusive, so MRI thoracic spine without and with contrast is performed to look for intramedullary tumor or active demyelinating lesion.",
+    "A 38-year-old with fever, severe back pain, and elevated inflammatory markers where epidural abscess or discitis is suspected; MRI thoracic spine without and with contrast is ordered to identify enhancement suggesting infection."
+  ],
+  "related_diagnoses": [
+    "M51.26 — Other intervertebral disc displacement, thoracic region",
+    "M54.6 — Pain in thoracic spine (thoracic radiculopathy/ thoracic spine pain)",
+    "M48.04 — Spinal stenosis, thoracic region",
+    "G35 — Multiple sclerosis (demyelinating disease with possible thoracic cord involvement)",
+    "Suspicion of metastatic disease to the thoracic spine / secondary malignant neoplasm of bone (clinical condition)"
+  ],
+  "billing_considerations": "72157 is a single code describing an MRI performed both without and with contrast; do not separately bill the single-phase 'without' or 'with' thoracic spine MRI codes for the same encounter. Contrast agent drug reimbursement and billing vary by payer — some payers require a HCPCS J- or C-code for the specific gadolinium agent and will have specific documentation rules; others consider contrast administration included in the imaging payment. Modifier use: 26/TC split if professional/technical components are billed separately. Common denials arise from lack of documented medical necessity for MRI or for contrast use, billing both single-phase and combined-phase codes, missing preauthorization, or incorrect site-of-service coding. Verify payer-specific precertification requirements, bundling edits, and local coverage determinations (LCDs).",
+  "documentation_requirements": "Record of clinical indication and symptoms justifying an MRI thoracic spine (e.g., neurological deficits, suspicion for tumor, infection, trauma), prior imaging studies and comparison (if available), a clear statement of why contrast is needed, informed consent for IV contrast if required by facility, type and dose of contrast administered (agent name, volume, lot if required), IV access documentation, and a finalized radiology report describing sequences performed, findings on pre- and post-contrast images, impression, and recommendations. Keep preauthorization/authorization documentation if the payer requires it.",
+  "common_modifiers": [
+    "26 — Professional component (interpretation) when billed separately from technical component",
+    "TC — Technical component when the facility/performing location bills only equipment/technologist services",
+    "Q0/Q2 or GA/GY — payer-specific modifiers for investigational services or when pre-authorization is waived (use per payer policy)",
+    "59/XS — Rarely used to indicate a distinct procedural service if a second unrelated imaging procedure at a different spinal region is performed on same day (use with caution and documentation)"
+  ],
+  "frequency_limitations": "Most payers, including Medicare, require demonstration of medical necessity for repeat MRI studies; routine repeated imaging without clinical change may be denied. Many commercial plans require prior authorization for MRI with contrast, especially for outpatient settings. Check individual payer LCDs/local policies for specified frequency limits (e.g., repeat MRI for same indication may require documentation of interval change or new/worsening symptoms).",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding outpatient imaging center / MRI center",
+    "Inpatient hospital (radiology service)",
+    "Ambulatory surgery center only if MRI available (less common)"
+  ]
+}

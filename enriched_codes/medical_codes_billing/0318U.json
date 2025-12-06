@@ -1,0 +1,39 @@
+{
+  "code": "0318U",
+  "short_description": "Ped whl gen mthyltn alys 50+",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0318U is a Proprietary Laboratory Analysis (PLA) code that describes a pediatric whole‑genome DNA methylation profile (analysis of 50 or more methylation loci/regions). The service reports a laboratory assay (commonly array‑ or NGS‑based methylation profiling) that evaluates genome‑wide methylation signatures to aid diagnosis of imprinting disorders, constitutional epigenetic disorders, or for tumor classification in pediatric patients.",
+  "clinical_context": "Genome‑wide methylation profiling is performed when clinical suspicion exists for disorders driven by abnormal DNA methylation (for example imprinting disorders, certain overgrowth/undergrowth syndromes, defined Mendelian conditions with characteristic methylation signatures) or when epigenetic classification of a pediatric tumor (notably CNS tumors) will direct management. It is most useful after initial testing (karyotype, chromosomal microarray, or exome/genome sequencing) is non‑diagnostic or when a methylation signature is specifically indicated by phenotype or histopathology.",
+  "common_use_cases": [
+    "Evaluation of unexplained global developmental delay or intellectual disability after non‑diagnostic CMA and exome/genome testing",
+    "Workup of suspected imprinting disorders or overgrowth syndromes (e.g., Beckwith‑Wiedemann spectrum) to detect methylation abnormalities",
+    "Molecular classification of pediatric brain tumors where methylation profile changes diagnosis and treatment planning",
+    "When a specific clinical phenotype suggests a known methylation signature disorder that standard genetic tests cannot detect"
+  ],
+  "example_scenarios": [
+    "A 2½‑year‑old with global developmental delay, hypotonia and dysmorphic features after normal chromosomal microarray and nondiagnostic exome sequencing — ordering provider requests genome‑wide methylation profiling to detect an imprinting or methylation signature disorder.",
+    "A 6‑month‑old infant with macroglossia, hemihyperplasia and organomegaly suspicious for Beckwith‑Wiedemann spectrum; provider orders methylation analysis to confirm imprinting center methylation defects.",
+    "An 8‑year‑old with a posterior fossa tumor whose histology is ambiguous; the oncology team requests methylation profiling to refine tumor classification and guide treatment."
+  ],
+  "related_diagnoses": [
+    "R62.0 — Delayed milestone (developmental delay)",
+    "F79 — Intellectual disability, unspecified",
+    "Q87.1 / Beckwith‑Wiedemann spectrum (imprinting disorder) — imprinting disorder / congenital overgrowth syndromes",
+    "C71.9 — Malignant neoplasm of brain, unspecified (used when methylation profiling is performed for tumor classification)",
+    "Q90.9 — Chromosomal abnormality (used when broader genetic/epigenetic testing is part of the evaluation)"
+  ],
+  "billing_considerations": "0318U is a PLA/molecular laboratory code and should be billed by the performing (CLIA) laboratory with the lab's NPI. Payers vary widely in coverage; many require prior authorization and demonstration that less specialized tests were non‑diagnostic. Common denials occur for lack of documented medical necessity, inappropriate patient age/indication, or billing with non‑specific genetic test codes. Verify payer policy for PLA codes — some payers require use of a listed CPT molecular pathology code set or have local coverage determinations (LCDs). Do not bill duplicate molecular/gene panel codes for the same analysis; ensure the PLA code is not being bundled incorrectly with other genetic tests performed on the same specimen unless explicitly allowed by payer.",
+  "documentation_requirements": "Order must include clinical indication and relevant signs/symptoms. Medical record should show: prior relevant testing and results (e.g., CMA, exome/genome), physical exam findings or pathology report motivating methylation testing, informed consent/genetic counseling note if required, specimen type and collection date, CLIA‑certified performing laboratory report with interpretation and methodology, and any prior authorization documentation if obtained.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory (used when another entity submits the claim for services performed by the reporting lab)",
+    "91 — Repeat clinical diagnostic laboratory test (used in limited circumstances when a repeat of the exact same test is medically necessary and payer allows)",
+    "None/limited use of 26/TC — most clinical laboratory services are reported globally by the performing lab; modifier 26 (professional) and TC (technical) are typically not appropriate unless specific payer instructions require splitting components"
+  ],
+  "frequency_limitations": "Coverage and frequency limits are payer‑specific. Medicare and many commercial payers generally require medical necessity documentation and may limit repeat testing (e.g., one test per lifetime or only when new clinical findings arise). Prior authorization is commonly required; repeating the test without new indications is frequently denied.",
+  "typical_settings": [
+    "Reference/third‑party CLIA‑certified laboratories (specialty molecular labs)",
+    "Academic medical center molecular/genetics laboratories",
+    "Hospital outpatient laboratories with specialized molecular diagnostic capabilities",
+    "Pediatric genetics or neurodevelopmental specialty clinics ordering testing to be performed at a reference lab"
+  ]
+}

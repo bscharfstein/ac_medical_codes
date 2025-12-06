@@ -1,0 +1,39 @@
+{
+  "code": "0350U",
+  "short_description": "Rx metab/pcx dna 27 gen alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0350U is a proprietary laboratory analysis code that describes a multi-gene DNA test: a 27‑gene pharmacogenomic and drug‑metabolism panel. The assay detects genetic variants in genes that affect drug metabolism, transport and drug response to guide medication selection and dosing.",
+  "clinical_context": "This service is ordered to inform personalized medication decisions by identifying genetic variants (for example in CYP, SLCO1B1, VKORC1 and other pharmacogenes) that alter drug efficacy or risk of adverse reactions. It is used when genetic information may change therapeutic strategy (choice of agent, dose adjustments, or increased monitoring) across specialties such as psychiatry, cardiology, pain management and primary care.",
+  "common_use_cases": [
+    "Patient with prior adverse drug reactions or intolerance to multiple psychotropic medications where genotype could explain poor response or side effects (e.g., CYP2D6/CYP2C19 variants).",
+    "Guiding antiplatelet or anticoagulant therapy decisions (e.g., CYP2C19 for clopidogrel, CYP2C9/VKORC1 for warfarin dosing) when genotype information will influence management.",
+    "Managing chronic pain where opioid metabolism (eg, CYP2D6) affects analgesic effectiveness or toxicity risk.",
+    "Evaluating polypharmacy in elderly patients to reduce drug–drug and drug–gene interaction risk and optimize regimen.",
+    "Preemptive pharmacogenomic testing prior to initiating multiple high-risk medications or in a pharmacogenomics clinic."
+  ],
+  "example_scenarios": [
+    "A 42‑year‑old patient with major depressive disorder has failed two adequate SSRI trials and experienced severe side effects; the clinician orders the 27‑gene pharmacogenomic panel to identify CYP2D6 or CYP2C19 variants that could explain poor metabolism and guide next antidepressant choice.",
+    "A 68‑year‑old patient with nonvalvular atrial fibrillation requires anticoagulation. The clinician orders the panel to check CYP2C9 and VKORC1 variants to assist initial warfarin dosing and reduce risk of bleeding.",
+    "A 55‑year‑old with chronic low back pain on multiple medications is having inadequate pain control and possible opioid toxicity; testing for CYP2D6 and other metabolism genes is ordered to clarify opioid metabolism phenotype and guide dose change or alternative therapy."
+  ],
+  "related_diagnoses": [
+    "F32.9 - Major depressive disorder, single episode, unspecified",
+    "F33.1 - Major depressive disorder, recurrent, moderate",
+    "I48.91 - Atrial fibrillation, unspecified",
+    "G89.29 - Other chronic pain",
+    "Z79.899 - Other long term (current) drug therapy"
+  ],
+  "billing_considerations": "0350U is a PLA/proprietary laboratory analysis style code; many commercial payers and Medicare treat broad multigene pharmacogenomic panels differently than single‑gene tests. Common denial reasons: lack of documented medical necessity, testing considered investigational/experimental by the payer, failure to obtain prior authorization, or billing duplicate single‑gene CPT codes in addition to the panel. Do not bill separately for individual gene tests that are included in the 27‑gene panel (bundling). Confirm payer policies for pharmacogenomic panels, documentation requirements, and whether the lab must be CLIA‑certified and listed. Some Medicare contractors limit coverage to targeted single‑gene tests and may deny a broad panel unless strong documentation justifies clinical utility.",
+  "documentation_requirements": "Medical record must include: a signed clinician order specifying the test and clinical indication; relevant history (prior medication failures, adverse drug reactions, current meds); how results will affect management (treatment plan or decision point); specimen type and collection date/time; lab report with method, genes tested, variants detected and interpretation; and clinician’s documentation of receipt of results and changes to therapy. Keep CLIA certification/capability documentation for the performing laboratory on file if audited.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (use if test performed by outside/reference lab)",
+    "91 - Repeat clinical diagnostic laboratory test (use when an exact repeat of same test is medically necessary within a short time frame; payer rules vary)",
+    "59 or X{EPSU} - Distinct procedural service (rarely used; use only if billing rules and payers specifically require separation of services — avoid misuse)"
+  ],
+  "frequency_limitations": "Frequency and medical necessity policies are payer‑specific. Many payers limit broad pharmacogenomic panel testing to once per lifetime or only once per clinical indication unless there is a new, documentable reason to retest (e.g., new clinical syndrome or previous testing was invalid). Medicare contractors may only cover targeted single‑gene tests and consider broad panels investigational; always check the patient’s payer LCD/NCD and obtain prior authorization when required.",
+  "typical_settings": [
+    "Independent reference / commercial molecular diagnostics laboratories (specimen collected in clinic, processed by reference lab)",
+    "Outpatient specialty clinics (psychiatry, pain management, cardiology) ordering the test",
+    "Hospital outpatient laboratory or health system molecular lab when test is performed in‑house"
+  ]
+}

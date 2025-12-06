@@ -1,0 +1,37 @@
+{
+  "code": "86930",
+  "short_description": "Frozen blood prep",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 86930 describes the preparation of a blood specimen by freezing (cryopreservation or frozen specimen preparation) for subsequent testing or long-term storage. This code is used to report the laboratory procedure of processing and freezing whole blood, red cells or serum/plasma specifically to preserve antigenic or antibody properties or to store donor units for future transfusion/testing.",
+  "clinical_context": "Frozen blood preparation is performed when subsequent immunohematology testing, antibody characterization, specialized serologic studies, or long-term storage of rare donor units are required. It supports patient care by enabling accurate crossmatching and antibody identification, preserving specimens for confirmatory testing, and maintaining donor units that may be needed for future transfusions or specialized therapies.",
+  "common_use_cases": [
+    "Preparing patient serum/plasma for later antibody identification or elution studies when immediate testing is not possible",
+    "Cryopreserving rare donor red cell units for future matched transfusion needs",
+    "Preparing specimens for specialized reference lab tests (e.g., extended immunohematology or HLA-related studies) that require frozen samples",
+    "Preserving samples for confirmatory testing or medico-legal/QA purposes following a transfusion reaction"
+  ],
+  "example_scenarios": [
+    "A patient with a history of multiple transfusions presents with a suspected alloantibody. The blood bank freezes aliquots of the patient's serum to send to a reference immunohematology lab for extended antibody identification and adsorption/elution studies.",
+    "A regional hospital identifies a rare donor phenotype (e.g., D-- or K-null). The transfusion service prepares and freezes the donor's packed red blood cell unit for long-term storage until a matched recipient is identified.",
+    "Following a suspected acute hemolytic transfusion reaction, the laboratory freezes portions of the implicated donor unit and patient serum for confirmatory testing and investigation by a reference laboratory."
+  ],
+  "related_diagnoses": [
+    "Z51.3 - Encounter for blood transfusion",
+    "D64.9 - Anemia, unspecified",
+    "D50.9 - Iron deficiency anemia"
+  ],
+  "billing_considerations": "86930 is a clinical laboratory procedure code and payers may treat it as part of the overall immunohematology/transfusion service rather than a stand‑alone reimbursable item. Common payer edits: bundling with higher-level immunohematology panels or reference lab fees, or denial if the frozen preparation is considered routine specimen handling. Medicare and many commercial payers require that a patient-specific medical necessity be documented; some payers will not pay separately if the freezing was done solely for internal lab workflow. Verify whether the performing entity is the reporting laboratory (use modifier 90 for reference lab situations per payer rules). Common denial reasons: missing physician order, lack of CLIA certification for the performing lab, documentation that the freezing was part of non-billable specimen handling, or billing when the frozen prep is included in a bundled panel/service.",
+  "documentation_requirements": "Order requisition specifying reason for freezing and the test(s) to be performed; patient identifiers and consent when applicable; documentation of specimen collection date/time and chain-of-custody if used for donation/transfusion; detailed lab processing notes (method of freezing, temperature, storage location/accession numbers, technician initials); indication of destination lab if sent out; CLIA/certification information for the performing lab; clinical rationale linking the service to diagnosis or transfusion need.",
+  "common_modifiers": [
+    "90 - Reference laboratory (used when another laboratory performs the test on a referred specimen; follow payer guidance)",
+    "91 - Repeat clinical diagnostic laboratory test (when the frozen preparation is billed for a repeat specimen/test within the allowed timeframe; follow payer rules)",
+    "RT/LT - Right or left side modifiers are generally NOT applicable; use only if a payer specifically requires laterality documentation (rare)"
+  ],
+  "frequency_limitations": "There is no universal CPT-defined frequency limit for 86930; payers generally require medical necessity for each instance. Medicare and commercial carriers may consider frozen specimen preparation a one-time per specimen/per transfusion episode service and may deny repetitive billing without documented necessity. Some payers require prior authorization or will bundle this service into overarching transfusion/immunohematology charges—verify individual payer policy.",
+  "typical_settings": [
+    "Hospital transfusion service / blood bank (inpatient and hospital outpatient departments)",
+    "Regional blood centers and donor centers",
+    "Reference immunohematology laboratories",
+    "Hospital clinical laboratories with transfusion medicine services"
+  ]
+}

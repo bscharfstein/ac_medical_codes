@@ -1,0 +1,40 @@
+{
+  "code": "0556U",
+  "short_description": "Nfct ds p-s dna&rna 12 trgts",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "This code represents a multiplex nucleic acid test that detects and reports the presence or absence of 12 specific infectious disease targets using DNA and RNA-based assays. It is used to identify multiple pathogens from a single patient specimen (e.g., blood, respiratory specimen, CSF) by targeted nucleic acid amplification or sequencing methods and returns qualitative (and sometimes semi-quantitative) results for each of the 12 targets.",
+  "clinical_context": "Clinicians order this panel when a rapid, broad-pathogen evaluation is needed to guide antimicrobial or antiviral therapy, infection control, or public health response — for example in suspected sepsis, central nervous system infection, or severe respiratory infection where multiple bacterial and viral agents are in the differential. The information helps direct targeted therapy, de-escalate broad-spectrum antimicrobials, and inform isolation and reporting decisions.",
+  "common_use_cases": [
+    "Evaluation of a patient with suspected sepsis of unclear source where a broad pathogen screen is indicated",
+    "Workup of meningitis/encephalitis using CSF to detect a range of bacterial, viral, and fungal pathogens",
+    "Severe or atypical respiratory infections in hospitalized or immunocompromised patients to identify viral and bacterial etiologies",
+    "Immunocompromised patients with fever or systemic inflammatory response where rapid multisite pathogen detection expedites management"
+  ],
+  "example_scenarios": [
+    "An elderly patient presents to the ED with fever, hypotension and altered mentation; blood cultures are pending and the team orders a 12-target DNA/RNA infectious disease panel on blood to rapidly identify likely pathogens and guide empiric therapy.",
+    "A young adult presents with acute headache, fever and neck stiffness; CSF Gram stain is non-diagnostic, so the clinician orders the 12-target nucleic acid panel on CSF to evaluate for common bacterial and viral causes of meningitis/encephalitis.",
+    "A bone marrow transplant recipient develops hypoxia and diffuse infiltrates on chest imaging; the pulmonologist orders a 12-target respiratory panel (DNA/RNA) on nasopharyngeal swab or BAL to test for multiple viral and atypical bacterial pathogens simultaneously."
+  ],
+  "related_diagnoses": [
+    "A41.9 - Sepsis, unspecified organism",
+    "G00.9 - Bacterial meningitis, unspecified",
+    "J18.9 - Pneumonia, unspecified organism",
+    "R50.9 - Fever, unspecified",
+    "B99 - Other and unspecified infectious diseases"
+  ],
+  "billing_considerations": "Confirm payer recognition of the specific U-code and whether the test is payable as billed; some commercial payers or Medicare contractors may not cover temporary/new technology codes until reviewed. Ensure correct linkage of a supporting ICD-10 that documents medical necessity; lack of appropriate diagnosis is a common denial reason. Verify CLIA certification and whether the test is performed in-house vs sent to a reference lab — modifier 90 (reference lab) may apply when appropriate. Avoid unbundling: if the lab performs multiple assays as part of a single validated panel, billing separate single-target molecular codes in addition to the panel can trigger denials. Check local coverage determinations (LCDs) and payer policies for frequency limitations, prior authorization requirements, and documentation requirements for molecular infectious disease panels.",
+  "documentation_requirements": "Provider order with clinical indication and relevant signs/symptoms, specimen type and collection time, and the ICD-10 diagnosis code supporting medical necessity must be in the medical record. Laboratory report must include method (e.g., multiplex NAAT, RT-PCR, targeted sequencing), list of targets tested, results for each target, interpretation, date/time of testing, performing laboratory CLIA ID (or reference lab if sent out), and the performing technologist/pathologist signature or electronic authentication. For repeat testing, documentation of change in clinical status or rationale for repeat test is required.",
+  "common_modifiers": [
+    "90 - Reference laboratory (use when testing is performed by another laboratory and payer requires reference lab modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (use when repeat testing is performed for verification/monitoring within a short interval with clinical justification)",
+    "59 - Distinct procedural service (rare; only if two distinct, separately reportable services are performed on the same day and documentation supports distinctness)"
+  ],
+  "frequency_limitations": "Payers often limit repeat testing and require documentation of a new clinical event or change in status to justify additional panels. Medicare contractors and commercial payers may require prior authorization or limit payment to one panel per illness episode unless new clinical information supports repeat testing. Check payer-specific LCDs/medical policies for allowable intervals and criteria.",
+  "typical_settings": [
+    "Hospital clinical laboratory (inpatient/outpatient)",
+    "Reference or commercial molecular diagnostic laboratories",
+    "Emergency department (ordered from hospital or reference lab)",
+    "Specialty clinics managing immunocompromised patients (e.g., transplant clinics)",
+    "Public health laboratories during outbreak or surveillance investigations"
+  ]
+}

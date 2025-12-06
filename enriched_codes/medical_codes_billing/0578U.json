@@ -1,0 +1,40 @@
+{
+  "code": "0578U",
+  "short_description": "Onc cutan mln rna qpcr 10gen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0578U is a proprietary laboratory (PLA) code describing an RNA-based quantitative PCR gene-expression assay that measures a 10-gene signature from cutaneous (skin) tumor tissue to inform oncologic evaluation. The test quantifies expression levels by qPCR and generates a result used for diagnostic or prognostic assessment of cutaneous melanoma or melanocytic lesions.",
+  "clinical_context": "This assay is used in the evaluation of suspicious melanocytic lesions or confirmed cutaneous melanoma to provide additional molecular information about tumor biology (diagnostic clarification and/or risk stratification for recurrence/metastasis). Results can help clinicians decide on further staging (for example, sentinel lymph node biopsy), intensity of follow-up, and consideration of adjuvant therapy in early-stage disease. Use and coverage are payer-dependent because many insurers consider gene-expression profiling for melanoma investigational unless documentation demonstrates impact on management.",
+  "common_use_cases": [
+    "Diagnostic clarification of an ambiguous melanocytic lesion when histopathology is indeterminate (distinguishing benign nevus from melanoma).",
+    "Prognostic risk stratification for a patient with newly diagnosed thin (early-stage) cutaneous melanoma to inform the need for sentinel lymph node biopsy or closer surveillance.",
+    "Post-excision assessment to inform intensity/frequency of follow-up and imaging surveillance in patients with localized melanoma.",
+    "Supporting decision-making about adjuvant therapy or enrollment in clinical trials for patients with intermediate risk features."
+  ],
+  "example_scenarios": [
+    "A 52-year-old patient with a 0.7 mm Breslow depth melanoma (clinically early-stage) — clinician orders the 10-gene qPCR assay to better estimate metastatic risk and to decide whether to proceed with sentinel lymph node biopsy.",
+    "A 35-year-old patient with an excised atypical melanocytic lesion where routine histopathology is equivocal for melanoma — the dermatologist orders the 10-gene expression test to help distinguish a benign nevus from malignant melanoma.",
+    "A 68-year-old patient with resected Stage IIA melanoma — oncologist orders the assay to refine recurrence risk and to guide frequency of imaging and clinic follow-up."
+  ],
+  "related_diagnoses": [
+    "C43.9 - Malignant melanoma of skin, unspecified",
+    "C43.7 - Malignant melanoma of lower limb, including hip",
+    "C43.4 - Malignant melanoma of trunk",
+    "D03.9 - Melanoma in situ, unspecified",
+    "Z85.820 - Personal history of malignant melanoma of skin"
+  ],
+  "billing_considerations": "0578U is a Proprietary Laboratory Analyses (PLA) code billed as a standalone clinical laboratory service; payment and coverage are highly variable by payer. Ensure the performing laboratory is CLIA-certified and that local Medicare/Medicaid LCDs and commercial policies allow payment for melanoma gene-expression profiling — many payers deem such tests experimental/ investigational without strict documentation. The test is usually billed separately from surgical pathology (CPT 883xx) but payers may require clear clinical necessity linking the molecular test to a management decision; common denials arise from: lack of documented medical necessity, absence of pathology report or specimen source, use for screening rather than diagnostic/prognostic intent, or when the payer’s policy explicitly excludes gene-expression profiling. Check payer-specific rules for submission (some require an unlisted molecular code or different PLA identifier), prior authorization, and whether specimen referral labeling (reference lab) or special modifiers are required.",
+  "documentation_requirements": "Order/authorization for the specific gene expression test, treating clinician's indication explaining how results will affect patient management, pathology report describing lesion and specimen source, precise specimen accession and collection date, CLIA certification and test method from performing laboratory, final molecular report with interpretation, and evidence in the medical record that the result influenced a clinical decision (e.g., decision for/against sentinel node biopsy, surveillance plan, or adjuvant therapy). Include supporting imaging, prior treatments, and informed consent if required by institutional/payer policy.",
+  "common_modifiers": [
+    "-90 (Reference laboratory) — used by some payers to indicate testing performed by an outside/reference laboratory (payer-specific acceptance varies).",
+    "-91 (Repeat clinical diagnostic laboratory test) — when the exact same test is repeated on the same date of service for a valid clinical reason (use payer rules).",
+    "-59 (Distinct procedural service) — rarely used; only when payer requires separation from another billed service and documentation supports distinct and separate testing.",
+    "-26 / -TC — generally not applicable for PLA molecular lab assays because the lab bills the global service; include only if payer specifically permits a professional/technical split."
+  ],
+  "frequency_limitations": "There is no universal national Medicare frequency limit for PLA codes, but many payers restrict repeat testing (often allowing one baseline test per lesion or per diagnosis and requiring justification for repeats) and may require intervals (e.g., 6–12 months) or documentation of changed clinical status to repeat. Prior authorization is commonly required for coverage; commercial and Medicare contractors may have LCDs that explicitly restrict coverage for melanoma gene-expression profiling unless specific clinical criteria are met.",
+  "typical_settings": [
+    "Reference/central clinical molecular diagnostic laboratories",
+    "Hospital-based molecular pathology or clinical laboratory departments",
+    "Specialty dermatology or melanoma centers (specimen collection and send-out)",
+    "Academic medical centers with dermatopathology and molecular testing services"
+  ]
+}

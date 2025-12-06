@@ -1,0 +1,38 @@
+{
+  "code": "0222U",
+  "short_description": "Rhd&rhce gntyp next gnrj seq",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0222U describes a laboratory service that performs RHD and RHCE genotyping using next‑generation sequencing (NGS) technology to determine Rh blood group alleles. The test identifies RHD and RHCE variant alleles (including weak D, partial D, and RHCE variants) to clarify serologic Rh typing discrepancies and guide transfusion or obstetric management.",
+  "clinical_context": "RHD/RHCE genotyping is used when serologic Rh typing is inconclusive, when weak or discrepant D antigen results are present, for pregnant patients at risk for hemolytic disease of the fetus/newborn, and for chronically transfused patients (e.g., sickle cell disease) to enable extended antigen‑matching and reduce alloimmunization. Genotype results inform decisions about Rh immune prophylaxis, selection of antigen‑matched blood, and interpretation of alloantibody risk.",
+  "common_use_cases": [
+    "Pregnant patient with serologic weak D or discrepant RhD result to determine need for anti‑D prophylaxis.",
+    "Chronically transfused patient (for example, sickle cell disease) requiring extended Rh antigen matching to prevent alloimmunization.",
+    "Pre‑transfusion workup with unexplained serologic typing discrepancies or multiple alloantibodies where genotyping will resolve antigen status.",
+    "Donor or recipient typing when automated serology fails or molecular confirmation is required for rare variant detection."
+  ],
+  "example_scenarios": [
+    "A 28‑year‑old pregnant woman has conflicting RhD serology results (one lab reports D+, another reports weak D). RHD/RHCE genotyping by NGS is ordered to determine if she can safely forgo routine Rh immune globulin administration.",
+    "A 22‑year‑old with sickle cell disease on chronic transfusions develops anti‑D and has a complex serologic profile. RHD/RHCE genotyping is performed to define D and C/c/E/e antigen genotypes to guide selection of appropriately matched donor units.",
+    "A blood donor has an unusual RhCE serologic pattern and multiple weak reactions; RHD/RHCE NGS genotyping is used to characterize RHCE variant alleles for accurate donor records and matching."
+  ],
+  "related_diagnoses": [
+    "O36.0‑ (Maternal care for rhesus isoimmunization) — used when maternal/fetal Rh incompatibility is suspected",
+    "D57.0 (Sickle‑cell anemia with crisis) — example of chronically transfused patient population requiring extended genotyping",
+    "D63.1 (Anemia in chronic kidney disease) — patients who may require recurrent transfusions where genotyping can assist matching",
+    "Z51.0/Z51.11 (Encounter for transfusion/chemotherapy) — situations where pre‑transfusion genotyping may be required"
+  ],
+  "billing_considerations": "0222U is a molecular/genotyping (U‑code) laboratory test; payer coverage and payment amounts vary and many payers require documentation of medical necessity (e.g., discrepant serology, weak D, alloimmunization). Labs should verify whether the payer recognizes the U‑code or crosswalks to another molecular pathology code or local coverage guidance. Common denials occur when serologic testing could have resolved the issue, when an inadequate or wrong specimen is submitted, or when the test is repeated without a documented clinical change. Check payer policies for whether the test is billed as a single global service or split TC/26 components; some payers do not allow separate professional/technical billing for certain lab U‑codes.",
+  "documentation_requirements": "Order must include clinical indication (e.g., discrepant serology, weak D, history of alloimmunization, pregnancy), relevant transfusion/pregnancy history, prior serologic results and dates, specimen type and collection date/time, and performing laboratory CLIA certification. For prenatal testing, documentation should note gestational age and how results will alter management (e.g., decision re: RhIG). Retain completed genotype report in the medical record and any communication documenting how results influenced transfusion or obstetric care.",
+  "common_modifiers": [
+    "26 (Professional component) — if payer allows separate billing of interpretation component for laboratories/physicians providing the professional service",
+    "TC (Technical component) — if the laboratory bills only the technical sequencing component and payer allows split billing",
+    "91 (Repeat clinical diagnostic laboratory test) — when the same test is repeated on the same specimen type for quality control or verification and the payer requires modifier for repeats"
+  ],
+  "frequency_limitations": "Many payers consider RHD/RHCE genotyping medically necessary as a one‑time baseline per patient or when there is a change in clinical status (new alloantibody, new serologic discrepancy, pregnancy). Repeat testing without new clinical indication is commonly denied. Review Medicare Administrative Contractor (MAC) and individual payer local coverage determinations (LCDs) for any specific frequency or medical necessity criteria.",
+  "typical_settings": [
+    "Reference molecular or immunohematology laboratories",
+    "Hospital-based transfusion services / blood banks",
+    "Specialized prenatal diagnostic centers and maternal–fetal medicine clinics",
+    "Academic medical centers managing chronically transfused populations (e.g., sickle cell programs)"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "78725",
+  "short_description": "Kidney function study",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 78725 represents a nuclear medicine kidney function study (renal scintigraphy) that includes administration of a radiopharmaceutical, dynamic and/or static imaging, and quantitative assessment of renal perfusion, cortical function and/or urinary excretory function. The service typically yields time-activity curves and split renal function measurements (percent function per kidney) used to evaluate perfusion, drainage/obstruction and relative renal contribution.",
+  "clinical_context": "This study is performed when clinicians need physiologic information about renal perfusion, differential renal function or drainage that cannot be obtained from anatomic imaging alone. Indications include suspected ureteral obstruction/hydronephrosis, preoperative assessment of relative renal function prior to nephrectomy or partial nephrectomy, evaluation of suspected renal transplant perfusion or urinary leaks, and functional follow-up of acute or chronic renal disease. Results guide management decisions such as decompression, surgical planning, or conservative monitoring.",
+  "common_use_cases": [
+    "Assessment of suspected obstructive uropathy/hydronephrosis (e.g., to distinguish obstruction from dilatation)",
+    "Preoperative evaluation of split renal function when planning nephrectomy or partial nephrectomy",
+    "Evaluation of renal transplant perfusion and function in the immediate postoperative period or with suspected rejection/vascular compromise",
+    "Quantitative follow-up of differential renal function in pediatric hydronephrosis or vesicoureteral reflux management"
+  ],
+  "example_scenarios": [
+    "A 45-year-old male with acute flank pain and ultrasound showing moderate hydronephrosis; a MAG3 renal scintigraphy (CPT 78725) is ordered to determine whether there is obstructive drainage and to quantify split renal function.",
+    "A 62-year-old female with a small renal mass planned for partial nephrectomy; the surgeon requests a renal function study to document percent contribution of the affected kidney to overall renal function to assist operative planning.",
+    "A 28-year-old renal transplant recipient with sudden decreased urine output and rising creatinine; a renal scintigraphy is performed to assess graft perfusion and exclude vascular compromise or acute obstruction."
+  ],
+  "related_diagnoses": [
+    "N13.30 — Hydronephrosis with unspecified obstruction of kidney and ureter",
+    "N20.0 — Calculus of kidney (kidney stone) with suspected obstruction",
+    "N17.9 — Acute kidney failure, unspecified",
+    "N18.9 — Chronic kidney disease, unspecified",
+    "T86.10 — Kidney transplant failure and rejection (for transplant evaluation)"
+  ],
+  "billing_considerations": "Reporters must verify payer policy for professional (26) and technical (TC) components — CPT 78725 is commonly split-billed with modifiers 26 and TC when applicable. Radiopharmaceuticals may be separately billable (payer-specific HCPCS/J-codes) or included; check the payer’s policy. Check NCCI edits and local Medicare LCDs for bundling with other renal or nuclear medicine procedures; some renal imaging codes are bundled when performed during the same session. Common denials arise from lack of documented medical necessity, missing order or pregnancy screen when required, incorrect use or omission of 26/TC modifiers, and failure to document the radiopharmaceutical and dose. Preauthorization may be required by some commercial plans for advanced nuclear studies.",
+  "documentation_requirements": "Medical record must include a signed order with clinical indication and relevant history, documentation of informed consent when required, the name/dose/time/route of the radiopharmaceutical administered, imaging protocol and timing, images stored in PACS, a written interpretive report with quantitative results (e.g., split renal function percentages, time to peak, drainage curves) and the interpreting physician’s name/signature. Comparison with prior imaging and documentation supporting medical necessity for the specific study frequency should be included.",
+  "common_modifiers": [
+    "26 — Professional component (physician interpretation) when physician charges separately from facility",
+    "TC — Technical component (facility/technical services) when billed separately",
+    "RT / LT — Right/Left laterality modifiers if payer requires laterality reporting for unilateral studies or separate kidney reporting",
+    "76 / 77 — Repeat procedure by same/another clinician on same day if medically necessary (use with caution and supported by documentation)",
+    "59 (or X{EPSU}) — Distinct procedural service modifier if separate, unrelated service is performed the same day and not bundled (verify NCCI edits)"
+  ],
+  "frequency_limitations": "There is no universally fixed CPT frequency limitation; Medicare and commercial payers commonly require documentation of changed clinical status or specific medical necessity to repeat the study within short intervals. Many payers require prior authorization for repeat or post-operative studies and may limit routine surveillance frequency—verify LCD/LCA and individual payer policies before billing repeat procedures.",
+  "typical_settings": [
+    "Hospital outpatient radiology / nuclear medicine department",
+    "Freestanding imaging center or nuclear medicine facility",
+    "Inpatient hospital (nuclear medicine service) for acute evaluations",
+    "Academic medical center / specialty transplant clinics with nuclear medicine capability"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "code": "72198",
+  "short_description": "Mr angio pelvis w/o & w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 72198 describes a magnetic resonance imaging (MRI) study of the pelvis performed with and without intravenous contrast (gadolinium-based agent). The code represents the complete MRI exam including both non-contrast sequences and post-contrast sequences interpreted by the radiologist (global or professional component depending on billing).",
+  "clinical_context": "Pelvic MRI with and without contrast is used to evaluate soft-tissue and organ pathology within the pelvic cavity (gynecologic organs, prostate, rectum, pelvic lymph nodes, pelvic soft tissues and bones). It plays a role in diagnosis, local staging of malignancy, assessment of complex adnexal masses, infection/abscess evaluation, and characterization of indeterminate findings seen on ultrasound or CT.",
+  "common_use_cases": [
+    "Characterization and staging of a pelvic mass (e.g., ovarian mass or uterine tumor) detected on ultrasound or CT",
+    "Local staging/multiparametric evaluation of prostate cancer or assessment of recurrent disease with rising PSA",
+    "Evaluation of unexplained pelvic pain, complex adnexal/ovarian lesions, or suspected pelvic abscess/infection",
+    "Assessment of rectal cancer for local staging and surgical planning",
+    "Further characterization of indeterminate findings on prior CT or ultrasound of the pelvis"
+  ],
+  "example_scenarios": [
+    "A 45-year-old woman with a pelvic ultrasound showing a complex right adnexal mass; the gynecologist orders an MRI pelvis with and without contrast to better characterize solid vs cystic components and to help surgical planning.",
+    "A 68-year-old man with elevated PSA and suspicious digital rectal exam; an MRI pelvis with and without contrast is ordered for local staging and to guide possible targeted biopsy of the prostate.",
+    "A 55-year-old patient with previously treated rectal cancer and new rectal wall thickening on CT; an MRI pelvis with and without contrast is ordered to assess for local recurrence and pelvic nodal disease."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "C56 - Malignant neoplasm of ovary",
+    "C20 - Malignant neoplasm of rectum",
+    "N80.0 - Endometriosis of uterus",
+    "R10.2 - Pelvic and perineal pain"
+  ],
+  "billing_considerations": "Do not report 72198 in addition to the non-contrast-only pelvic MRI code (72197) for the same encounter—72198 includes both non-contrast and post-contrast sequences. The contrast agent itself is billed separately (appropriate J-codes for gadolinium when applicable). Separate reporting of the technical (facility) and professional (interpretation) components may be required using TC and 26 modifiers when billed separately. Common denials result from lack of documented medical necessity, missing physician order, prior authorization requirements not met, or improper use of modifiers (e.g., billing 72197 and 72198 together). When additional, distinct anatomic regions are imaged (e.g., pelvis plus hip where clinically distinct), ensure correct use of modifier 59 or a more specific X{EPSU} modifier per payer rules and supporting documentation to indicate distinct procedure.",
+  "documentation_requirements": "Medical record must include: a written order/request with clinical indication and relevant history; documentation of prior imaging findings if used to justify MRI; documentation of informed consent for IV contrast and any allergy precautions or pre-medication; details of the MRI technique (sequences, planes), type and dose of contrast agent administered, and any adverse reactions; radiologist’s signed report with findings and impression comparing to prior studies when available; and documentation supporting medical necessity (symptoms, physical exam, lab results such as rising tumor markers if applicable).",
+  "common_modifiers": [
+    "26 - Professional component (use when only the interpretive/reporting portion is billed by the radiologist)",
+    "TC - Technical component (use when only facility/equipment/staff technical portion is billed)",
+    "59 - Distinct procedural service (use sparingly and only when a separate, distinct service is documented and supported)",
+    "76 / 77 - Repeat procedure by same / different physician (when study is repeated within the same session or by another provider)",
+    "GY - Item or service statutorily excluded or does not meet the definition of any Medicare benefit (payer-specific; used when service is not covered)"
+  ],
+  "frequency_limitations": "Coverage/frequency is payer-dependent. Medicare and many commercial payers require medical necessity documentation and may require prior authorization for outpatient pelvic MRI; some payers limit repeats (for the same condition) unless new documentation supports repeat imaging. There is no universal numeric frequency limit in CPT, but routine repeat imaging without documented change in clinical status or new indications is commonly denied. For cancer surveillance or staging, document specific clinical reasons for repeat exams.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding outpatient imaging center / MRI center",
+    "Ambulatory surgical center with MRI capability (less common)",
+    "Academic medical centers and tertiary care hospitals",
+    "Large multispecialty clinics or physician offices that own MRI equipment"
+  ]
+}

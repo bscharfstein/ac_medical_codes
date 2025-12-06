@@ -1,0 +1,40 @@
+{
+  "code": "0866T",
+  "short_description": "Quan mri alys brn w/dx mri",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "0866T is a Category III (temporary) CPT code that describes quantitative magnetic resonance imaging (MRI) analysis of the brain performed on diagnostic MRI data. The service typically involves computer-assisted segmentation and volumetric measurement of brain structures (for example hippocampal and ventricular volumes) with generation of a quantitative report comparing patient values to an age- and sex-matched normative database.",
+  "clinical_context": "Quantitative brain MRI analysis is used to objectify structural brain changes that are subtle or difficult to appreciate on visual inspection alone — most commonly for evaluation and monitoring of neurodegenerative disease, assessment after traumatic brain injury, epilepsy surgical planning, and selected cases of demyelinating disease or hydrocephalus. It supplements the radiologist’s qualitative interpretation by providing reproducible numeric metrics that can support diagnosis, track progression, or help determine treatment candidacy.",
+  "common_use_cases": [
+    "Workup of progressive cognitive decline or suspected Alzheimer disease where hippocampal or regional atrophy quantification is helpful",
+    "Baseline and interval monitoring of brain volume loss in multiple sclerosis or other neurodegenerative disorders",
+    "Objective assessment following moderate-to-severe traumatic brain injury to document global or regional atrophy",
+    "Pre-surgical planning for epilepsy (e.g., quantifying mesial temporal sclerosis) or monitoring post-surgical brain changes",
+    "Evaluation of ventricular size/brain parenchymal volume in suspected normal pressure hydrocephalus (NPH) when volumetrics will inform management"
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old patient with 18 months of progressive memory loss undergoes diagnostic brain MRI. The ordering provider requests quantitative hippocampal volumetry to support a diagnosis of Alzheimer disease — the software reports bilateral hippocampal volumes below the normative range supporting the clinical impression.",
+    "A 35‑year‑old with history of moderate TBI now with cognitive slowing has a brain MRI; quantitative whole‑brain volumetry is requested to document accelerated volume loss compared with age norms to guide rehabilitation and counseling.",
+    "A 72‑year‑old with gait difficulty, urinary incontinence and cognitive changes receives brain MRI to evaluate for NPH; quantitative ventricular and cortical volume measurements are performed to assist neurosurgery in determining shunt candidacy."
+  ],
+  "related_diagnoses": [
+    "G30.9 — Alzheimer's disease, unspecified",
+    "G31.84 — Mild cognitive impairment, atraumatic",
+    "G91.2 — Normal pressure hydrocephalus",
+    "G35 — Multiple sclerosis",
+    "S06.2X9A / S06.2X0A (TBI codes) — Traumatic brain injury sequelae or initial encounter"
+  ],
+  "billing_considerations": "0866T is a Category III code and payer handling is variable: some payers recognize and reimburse it separately, others consider quantitative post‑processing part of the MRI global package and deny separate payment. Important considerations: confirm whether the analysis is billable to the same payer as the MRI study; obtain prior authorization if payer policy requires it; check for software licensing/contract obligations (vendor may bill separately). Common denials arise when documentation lacks medical necessity, when post‑processing is considered bundled into the MRI technical or global fee, or when the same imaging data were previously analyzed without an interval change justifying a repeat. When billing separately, ensure the service is reported only once per imaging study and avoid double‑billing the same work as both an image interpretation and a separate post‑processing service unless payer policy permits both.",
+  "documentation_requirements": "The medical record should include: the clinical indication and specific question for quantitative analysis; dated order and authorization (if required); documentation of the MRI acquisition protocol and sequences used; name/version of post‑processing software and description of the algorithm (segmentation/volumetry) or vendor report; the numeric outputs (volumes, z‑scores, percentiles) and how they compare to the normative database; the radiologist’s or qualified physician’s interpretation of the quantitative results and how findings affected diagnosis or management; and final signed report. For audits, retain DICOM images and computer-generated reports supporting measurements.",
+  "common_modifiers": [
+    "26 — Professional component: use if reporting only the interpreting physician’s professional component and payer requires separate reporting",
+    "TC — Technical component: use if billing only the technical/software processing component (rare; payer dependent)",
+    "59 or XS — Distinct procedural service: may be used only if post‑processing is truly a distinct service from the associated MRI and payer policy allows separate billing"
+  ],
+  "frequency_limitations": "There is no universally accepted CMS frequency rule specific to 0866T; however many payers restrict repeat quantitative analyses to when there is a new clinical indication or sufficient interval change to justify repeat testing (commonly no more than once every 6–12 months unless clinically justified). Prior authorization or documented medical necessity is frequently required for repeat studies. Because this is a Category III code, local coverage and medical necessity criteria determine acceptable frequency.",
+  "typical_settings": [
+    "Hospital outpatient radiology departments",
+    "Independent outpatient imaging centers (diagnostic imaging centers)",
+    "Academic medical centers and specialty neurology clinics with access to advanced imaging post‑processing",
+    "Large multispecialty practices that perform in‑house MRI with post‑processing software"
+  ]
+}

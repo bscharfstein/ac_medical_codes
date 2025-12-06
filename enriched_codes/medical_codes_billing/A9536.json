@@ -1,0 +1,37 @@
+{
+  "code": "A9536",
+  "short_description": "TC99m depreotide",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9536 is an HCPCS Level II code for the radiopharmaceutical technetium Tc-99m depreotide supplied for diagnostic imaging (radiopharmaceutical used for SPECT imaging). It represents the per study dose of Tc-99m depreotide administered to a patient and is billed as the drug/supply component distinct from the imaging procedure (the SPECT acquisition and interpretation).",
+  "clinical_context": "Tc-99m depreotide is a somatostatin-receptor–binding radiopharmaceutical used with nuclear medicine imaging (typically SPECT) to assist in the evaluation of pulmonary lesions and suspected lung malignancy by highlighting receptor-expressing lesions. It is used as an adjunct to anatomic imaging (CT/X-ray) when additional functional information about a solitary pulmonary nodule or suspected metastatic disease is needed and when such information may affect diagnostic or management decisions.",
+  "common_use_cases": [
+    "Evaluation of a solitary pulmonary nodule identified on chest x‑ray or CT to help differentiate benign from malignant etiology",
+    "Staging or assessment of suspected primary lung cancer to detect additional receptor-positive lesions",
+    "Problem-solving imaging when PET/CT is equivocal or unavailable and additional functional imaging is indicated",
+    "Follow-up imaging when prior depreotide SPECT results were used to guide management and repeat study is clinically justified"
+  ],
+  "example_scenarios": [
+    "A 65-year-old smoker with a 1.8 cm solitary pulmonary nodule on CT with indeterminate features — clinician orders Tc-99m depreotide SPECT to provide functional characterization prior to biopsy.",
+    "A 58-year-old with newly diagnosed non–small cell lung carcinoma where CT shows an additional small pulmonary opacity — depreotide SPECT is obtained to evaluate whether the lesion is likely metastatic and to inform staging and treatment planning."
+  ],
+  "related_diagnoses": [
+    "R91.1 - Solitary pulmonary nodule",
+    "C34.90 - Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "D14.3 - Benign neoplasm of bronchus and lung",
+    "R91.8 - Other nonspecific abnormal finding of lung field"
+  ],
+  "billing_considerations": "A9536 bills the radiopharmaceutical supply and is typically submitted separately from the imaging procedure CPT codes that represent SPECT acquisition and interpretation. Verify payer policies: some payers or Medicare contractors may bundle reimbursement of certain radiopharmaceuticals into the APC or into the global payment for the imaging study, or may require the radiopharmaceutical be billed by the licensed radiopharmacy/supplier rather than the imaging facility. Common reasons for denial include lack of a documented, medically necessary indication, missing radiopharmaceutical details (dose, lot, NDC), incorrect provider/supplier taxonomy or billing entity, or billing the radiopharmaceutical as part of a global/packaged service when the payer does not separately reimburse it. Always check local coverage determinations (LCDs) or payer manuals for coverage, preauthorization requirements, and whether the agent is covered for the intended indication.",
+  "documentation_requirements": "Medical record must include: (1) a written order stating the indication and reason for the study (e.g., solitary pulmonary nodule, suspected metastatic disease), (2) documentation of prior imaging prompting the study (CT/x-ray/PET as applicable), (3) radiopharmaceutical administration record with agent name, lot number, manufacturer, NDC (if applicable), administered activity (mCi), date/time, route (IV), and administering clinician/technologist, (4) complete nuclear medicine imaging report with technique (SPECT), findings, comparison to prior studies, and interpretation with clinically relevant impression, and (5) documentation that the results were reviewed by the ordering/treating provider and how results impacted management when required for medical necessity.",
+  "common_modifiers": [
+    "No modifier typically appended to A9536 itself because it is a supply/radiopharmaceutical code; it is usually billed as a separate HCPCS line item.",
+    "When separating interpretation and technical components for the associated imaging CPTs, use modifier 26 (professional component) on the interpreting physician's claim and modifier TC (technical component) on the facility/technical claim for the imaging CPT(s).",
+    "Modifier 59 (distinct procedural service) may be appropriate on imaging procedure CPTs in rare circumstances when two procedures are performed the same day and payer policy requires distinction — apply only when documentation supports distinct services."
+  ],
+  "frequency_limitations": "There is no universal national frequency edit for A9536; frequency and medical necessity are determined by payer policy and local coverage determinations. Many payers expect clinical justification for repeat studies (e.g., interval change in symptoms or lesion) and may deny routine repeat imaging without new clinical information. Prior authorization may be required by some commercial plans.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department",
+    "Freestanding imaging center / nuclear medicine center",
+    "Physician office with licensed nuclear medicine capability (if allowed by state regulations)",
+    "Ambulatory surgical center only if facility has nuclear medicine capability and payer permits"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "19298",
+  "short_description": "Place breast rad tube/caths",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 19298 describes the percutaneous placement of one or more temporary interstitial breast radiation therapy catheters/tubes (brachytherapy catheters) used to deliver localized radiation (brachytherapy) to the breast tissue. The code represents the technical act of placing the catheters into the breast parenchyma (typically after lumpectomy) and generally includes image guidance and initial catheter securement as documented in the procedure note.",
+  "clinical_context": "This procedure is performed as part of breast-conserving therapy for early-stage invasive breast cancer or ductal carcinoma in situ (DCIS) to deliver targeted radiation directly to the tumor bed (e.g., accelerated partial breast irradiation or boost brachytherapy). Placement enables high-dose, localized radiation while sparing surrounding normal tissue and is typically performed when a brachytherapy approach (temporary interstitial catheter technique) is chosen instead of external beam radiation alone.",
+  "common_use_cases": [
+    "Placement of temporary interstitial catheters for accelerated partial breast irradiation (APBI) following lumpectomy for early-stage breast cancer",
+    "Placement of catheters to deliver a brachytherapy boost to the surgical tumor bed after breast-conserving surgery",
+    "Placement of catheters for re‑irradiation or localized treatment of an ipsilateral breast recurrence when brachytherapy is chosen",
+    "Placement of catheters in patients with contraindications to or who decline whole-breast external beam radiation and meet criteria for partial-breast brachytherapy"
+  ],
+  "example_scenarios": [
+    "A 62-year-old woman with a 1.2 cm, ER/PR-positive invasive ductal carcinoma undergoes lumpectomy with negative margins. The multidisciplinary team elects accelerated partial breast irradiation; the radiation oncologist places multiple temporary interstitial brachytherapy catheters under ultrasound guidance (CPT 19298) for subsequent fractionated afterloading.",
+    "A 55-year-old woman with ductal carcinoma in situ (DCIS) confined to the upper outer quadrant undergoes lumpectomy. Due to the tumor location and patient preference for a shorter radiation course, interstitial catheter placement is performed to deliver a brachytherapy boost for the tumor bed.",
+    "A 68-year-old patient with a localized ipsilateral recurrence after prior external beam radiation is evaluated for local therapy; the team performs limited surgical excision and places temporary interstitial radiation catheters for focused brachytherapy treatment to minimize exposure to previously irradiated tissue."
+  ],
+  "related_diagnoses": [
+    "C50.911 - Malignant neoplasm of unspecified site of right female breast",
+    "C50.912 - Malignant neoplasm of unspecified site of left female breast",
+    "D05.91 - Carcinoma in situ of right breast (ductal carcinoma in situ)",
+    "D05.92 - Carcinoma in situ of left breast (ductal carcinoma in situ)",
+    "Z85.3 - Personal history of malignant neoplasm of breast"
+  ],
+  "billing_considerations": "Verify payer policy for bundling with radiation-delivery/afterloading codes: catheter placement (19298) is typically billed separately from the subsequent brachytherapy dose delivery/afterloading services (these are billed with separate brachytherapy delivery CPTs). Image-guidance may be billed separately only if documented and the payer allows—confirm allowed guidance CPTs and local medical review policies. Common denials occur when documentation lacks medical necessity, laterality, or the procedure is billed with codes that payers consider inclusive (e.g., some payers bundle placement with treatment planning or source placement codes). Use laterality modifiers (RT/LT) per payer rules; some payers require a modifier to indicate laterality or separate services. Check facility vs physician billing rules (global vs technical component) and whether the clinic is an approved brachytherapy provider.",
+  "documentation_requirements": "Operative/procedure note documenting: indication and medical necessity, informed consent, laterality, number and location of catheters placed, method and type of image guidance used (ultrasound/fluoroscopy/CT), anesthesia type, immediate complications (if any), identity of performing practitioner(s), catheter securement technique, and plan for subsequent radiation delivery (afterloading schedule). Include copies of intra-procedural images as applicable and the radiation oncology treatment plan/order that references the placed catheters.",
+  "common_modifiers": [
+    "RT / LT - to indicate right or left breast laterality when required by payer",
+    "59 - Distinct procedural service (when another unrelated procedure is performed the same day and documentation supports separate services)",
+    "78 - Return to the operating/procedure room for a related staged or incremental procedure during the postoperative period",
+    "79 - Unrelated procedure by the same physician during the postoperative period (when applicable)",
+    "76 / 77 - Repeat procedure by same/different physician if placement is repeated on a different date and medically necessary"
+  ],
+  "frequency_limitations": "Most payers expect CPT 19298 to be billed once per brachytherapy course; repeat placements require clear clinical justification (e.g., catheter displacement, infection, need for re-placement) documented in the chart. Medicare/local coverage determinations and individual commercial payers may have additional medical necessity criteria for partial-breast brachytherapy; prior authorization is commonly required for non-emergent courses.",
+  "typical_settings": [
+    "Hospital outpatient department (radiation oncology/brachytherapy suite)",
+    "Ambulatory surgery center (if equipped for brachytherapy procedures)",
+    "Free-standing radiation oncology center with brachytherapy capability",
+    "Hospital operating room when combined with surgical lumpectomy or re-excision"
+  ]
+}

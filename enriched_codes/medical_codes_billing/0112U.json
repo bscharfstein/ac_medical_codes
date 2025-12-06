@@ -1,0 +1,41 @@
+{
+  "code": "0112U",
+  "short_description": "Iadi 16s&18s rrna genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0112U is a proprietary laboratory analyte (PLA) code for a molecular diagnostic assay that targets and sequences the 16S and 18S ribosomal RNA genes to detect and identify bacterial (16S) and eukaryotic/fungal (18S) organisms in clinical specimens. The service covers amplification and sequencing of these ribosomal gene regions with bioinformatic analysis to provide organism identification (and often reporting of relative abundance), used when conventional culture or targeted assays are insufficient or unavailable.",
+  "clinical_context": "This test is performed when clinicians need broad-range, culture-independent identification of bacterial and fungal pathogens — for example in culture-negative infections, complex polymicrobial infections, deep-seated or fastidious organism infections, or when prior antibiotic exposure reduces culture yield. It supports diagnosis, antimicrobial stewardship (by guiding therapy), and management of complicated infections such as prosthetic joint infections, endocarditis with negative cultures, central nervous system infections, and deep abscesses.",
+  "common_use_cases": [
+    "Evaluation of infectious etiology in culture-negative prosthetic joint infection or hardware-associated infection after empiric antibiotics",
+    "Workup of central nervous system (CNS) or deep tissue infections (abscess, osteomyelitis) when routine cultures and targeted PCR panels are negative or inconclusive",
+    "Identification of unusual, fastidious, or slow-growing bacteria/fungi that are not detected by routine culture methods",
+    "Polymicrobial infection assessment to detect organisms missed by selective culture or to supplement culture results",
+    "When prior antimicrobial therapy has likely sterilized cultures but molecular identification is still needed to tailor therapy"
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with a knee arthroplasty presents with persistent joint pain and elevated inflammatory markers. Synovial fluid cultures after 48–72 hours are negative but clinical suspicion for prosthetic joint infection remains high; the surgeon orders 16S/18S rRNA sequencing to identify potential causative organisms to guide targeted therapy.",
+    "A 45-year-old woman with altered mental status and ring-enhancing lesion on brain MRI; CSF and blood cultures remain negative after antibiotics. Broad-range 16S/18S sequencing on CSF is ordered to detect bacterial or fungal pathogens not recovered by culture.",
+    "A patient with an intra-abdominal abscess who received multiple prior antibiotics has negative routine cultures; the clinical team requests 16S/18S sequencing of abscess fluid to identify fastidious or anaerobic organisms and refine antimicrobial therapy."
+  ],
+  "related_diagnoses": [
+    "A41.9 - Sepsis, unspecified organism",
+    "T84.5- (use specific) - Infection and inflammatory reaction due to internal joint prosthesis",
+    "M00.9 - Pyogenic arthritis, unspecified",
+    "G06.0 - Intracranial abscess and granuloma",
+    "K65.0 - Acute peritonitis (or K65.- for intra-abdominal infections)"
+  ],
+  "billing_considerations": "0112U is a PLA (proprietary lab) code — payer coverage, payment rates, and medical necessity rules vary widely. Many payers require documentation that conventional diagnostic modalities (cultures, targeted PCRs) were attempted or are likely to be insufficient; prior authorization may be required. Common denials arise from lack of documented medical necessity, billing duplicate testing (e.g., ordering both broad-range sequencing and a separate overlapping molecular assay without justification), improper specimen type, or failure to submit CLIA/performing lab identifiers. Check payer-specific policies for PLA code acceptance, local coverage determinations (LCDs), and whether the test is payable only when performed by the listed manufacturer/lab. Avoid billing both this assay and a bundled sequencing panel if the payer considers them overlapping; check check edits for molecular pathology ordering and laboratory NCCI edits.",
+  "documentation_requirements": "Include a signed order that states the clinical indication and why culture or targeted testing is inadequate (e.g., prior antibiotics, negative cultures, suspicion of fastidious organism), specimen type, collection date/time, chain-of-custody/handling notes if relevant, detailed test report with method (16S/18S amplification and sequencing), results with organism identification and interpretation, and clinician’s rationale for how results affected patient management. Retain CLIA certificate/performing lab information and any preauthorization documentation. If repeat testing is billed, document clinical change or justification for repetition.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: used when the reporting provider bills for a test performed by another lab (payer-specific acceptance varies)",
+    "91 - Repeat clinical diagnostic laboratory test: for medically justified repeat testing within a short time period (use only when repeat test is clinically necessary)",
+    "26 / TC - Professional/Technical components: only used if payer allows splitting this PLA into professional (interpretation) and technical (lab processing) components; many PLA tests are billed as a single global service, so verify payer rules",
+    "59 - Distinct procedural service: rarely applicable, use cautiously and only if the test is distinct and separate from other billed lab services"
+  ],
+  "frequency_limitations": "No universal Medicare national frequency limit; coverage and frequency limits are payer-specific. Many payers permit a single test per infection episode unless a new clinical change justifies repetition. Prior authorization and demonstration of medical necessity (e.g., failure of culture, prior antibiotics, or high-risk deep infection) are common requirements. Repeat testing without documented clinical change is a frequent cause of denial.",
+  "typical_settings": [
+    "Reference molecular diagnostic laboratories and commercial specialty labs",
+    "Hospital outpatient laboratories / molecular pathology departments",
+    "Academic medical center microbiology or infectious disease specialty labs",
+    "Large tertiary care centers when managing complex or deep-seated infections"
+  ]
+}

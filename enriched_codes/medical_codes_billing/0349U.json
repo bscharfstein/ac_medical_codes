@@ -1,0 +1,40 @@
+{
+  "code": "0349U",
+  "short_description": "Rx metab/pcx dna 27gen rx ia",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0349U is a temporary CPT/PLA-style laboratory code that describes a pharmacogenomic DNA panel analyzing 27 genes that influence drug metabolism and pharmacotherapy (drug selection and dosing). The test detects germline DNA variants in multiple pharmacokinetic and pharmacodynamic genes and provides an interpretive report with medication recommendations to optimize or tailor prescription therapy.",
+  "clinical_context": "This panel is used to inform personalized medication selection and dosing by identifying genetic variants that affect drug metabolism (e.g., CYP enzymes) and drug response. It is ordered when clinicians need genomic information to reduce adverse drug reactions, improve efficacy of psychotropic, cardiovascular, pain, or other commonly prescribed medications, or when patients have prior therapy failures or complex polypharmacy. The test supports clinical decision-making (pre-prescription or at medication change) rather than diagnosing disease.",
+  "common_use_cases": [
+    "Pre-treatment pharmacogenomic evaluation for a patient starting antidepressant or antipsychotic therapy to guide drug selection and dosing.",
+    "Assessment of medication-related adverse events or repeated treatment failures (e.g., multiple ineffective trials of SSRIs or opioids) to identify pharmacogenetic causes.",
+    "Polypharmacy management in older adults to identify interactions and genotype-based dosing adjustments.",
+    "Before prescribing antiplatelet or anticoagulant therapy when pharmacogenes (e.g., CYP2C19, CYP2C9) may affect drug activation or metabolism."
+  ],
+  "example_scenarios": [
+    "A 42-year-old with major depressive disorder who has failed two SSRI trials. The clinician orders the 27-gene pharmacogenomic panel to identify genetic variants that may explain poor response and to guide selection of the next antidepressant.",
+    "A 68-year-old with chronic ischemic heart disease is being considered for clopidogrel after stent placement. The cardiologist orders the panel to assess CYP2C19 metabolizer status to determine whether clopidogrel activation is likely to be adequate or whether an alternative antiplatelet should be used.",
+    "A 55-year-old with chronic pain on multiple opioids and benzodiazepines with poor pain control and side effects. The pain specialist orders the 27-gene panel to evaluate metabolism-related gene variants that could explain reduced efficacy or increased toxicity and to guide medication adjustments."
+  ],
+  "related_diagnoses": [
+    "F32.9 – Major depressive disorder, single episode, unspecified",
+    "F33.1 – Major depressive disorder, recurrent, moderate",
+    "G89.29 – Other chronic pain",
+    "I20.9 / I25.10 – Acute/chronic ischemic heart disease (patients requiring antiplatelet therapy)",
+    "T88.7 – Unspecified adverse effect of drug or medicament (drug intolerance or reaction prompting testing)"
+  ],
+  "billing_considerations": "0349U is a proprietary/temporary molecular diagnostic code; payer coverage varies. Many commercial and Medicare payers treat multigene pharmacogenomic panels as specialty laboratory services and may require prior authorization, documented medical necessity, or restrict coverage to specific indications. Common denial reasons include lack of clinical indication in the chart, ordering for population screening rather than therapeutic decision-making, duplicate testing (panel vs previously performed single-gene tests), incorrect linkage of ICD-10 diagnosis to the test, or billing both the panel and component single-gene tests. Labs and billers should verify whether the performing laboratory bills Medicare/Medicaid or contracts with commercial plans, and whether the payer requires submission of supporting documentation (order, prior therapy history). Avoid unbundled billing of single-gene CPT codes in addition to the panel when the panel includes those genes unless explicitly allowed by the payer.",
+  "documentation_requirements": "Medical record must include: (1) signed test order by an authorized provider, (2) specific clinical indication and rationale for the pharmacogenomic panel (e.g., failed medication trials, planned medication with known PGx relevance), (3) relevant medication history and prior adverse reactions or treatment failures, (4) informed consent for genetic testing if required by state law or payer policy, (5) the laboratory report with variants and interpretive recommendations, and (6) documentation of how results were used in clinical decision-making (medication changes, dose adjustments) for claims and audits.",
+  "common_modifiers": [
+    "90 – Reference (outside) laboratory (use when the specimen is sent to an outside CLIA-certified lab and payer requires modifier to indicate reference lab billing)",
+    "91 – Repeat clinical diagnostic laboratory test (use when a valid repeat of the same test is performed within a timeframe and payer allows repeat billing; document clinical reason)",
+    "26 – Professional component (rare; use only if the billing arrangement separates professional interpretation from the technical component and payer requires 26/TC split)",
+    "TC – Technical component (see note above; used when laboratory bills only the technical component and another entity bills the professional interpretation)"
+  ],
+  "frequency_limitations": "Frequency limits are payer-specific. Common commercial and Medicare policies may limit routine repeat testing (often no repeat within 1–3 years unless there is a clinically justified change such as new medications, changed clinical status, or a prior invalid/inadequate specimen). Some payers decline testing for broad screening without targeted therapeutic intent. Always check payer LCD/NCD and commercial policy for defined medical necessity criteria and any lifetime or interval limits.",
+  "typical_settings": [
+    "Reference/central commercial molecular diagnostic laboratories (test performed at a CLIA-certified lab)",
+    "Hospital outpatient laboratories and academic medical centers with molecular diagnostics",
+    "Ambulatory specialty clinics (psychiatry, cardiology, pain management, primary care) where the provider orders the test and specimen is collected",
+    "Independent physician offices that collect and send specimens to a reference lab"
+  ]
+}

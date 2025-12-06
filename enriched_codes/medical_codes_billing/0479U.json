@@ -1,0 +1,48 @@
+{
+  "code": "0479U",
+  "short_description": "Tau phosphorylated ptau217",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0479U is a Proprietary Laboratory Analysis (PLA/HCPCS) code that reports a quantitative laboratory assay for phosphorylated tau at threonine 217 (pTau217). The test measures concentrations of pTau217 in a patient specimen (most commonly plasma or serum; sometimes CSF depending on the assay) and is used as a biomarker assay to help detect or evaluate Alzheimer disease–related tau pathology.",
+  "clinical_context": "pTau217 is a neurodegenerative biomarker linked to Alzheimer disease (AD) pathology and often correlates with amyloid and tau brain changes. The assay is ordered when clinicians are evaluating patients with cognitive decline, mild cognitive impairment (MCI) or suspected Alzheimer disease to increase diagnostic confidence, assist differential diagnosis (e.g., distinguishing AD from other causes of dementia), or to screen/triage patients for further diagnostic testing or clinical trial eligibility.",
+  "common_use_cases": [
+    "Evaluation of a patient with new or progressive memory complaints to assess likelihood of Alzheimer pathology",
+    "Workup of mild cognitive impairment (MCI) to help determine whether underlying AD pathology is present",
+    "Selection or screening of patients for enrollment in Alzheimer disease clinical trials or targeted therapies",
+    "Adjunct to amyloid imaging or CSF biomarkers when noninvasive blood-based biomarker information is desired"
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient presents with 18 months of progressive short-term memory loss and a MoCA of 22. The clinician orders a pTau217 blood test (0479U) along with basic labs and neuroimaging to evaluate for Alzheimer disease as the cause of cognitive decline.",
+    "A 62-year-old with subjective cognitive complaints and MCI on neuropsychological testing is being screened for a clinical trial targeting early AD; the trial protocol requires a plasma pTau217 result to determine biomarker positivity prior to advanced imaging enrollment.",
+    "A 75-year-old with atypical parkinsonism and cognitive impairment where the clinician wants to distinguish Alzheimer co-pathology (would raise pTau217) from other neurodegenerative etiologies before changing management."
+  ],
+  "related_diagnoses": [
+    "G30.9 - Alzheimer disease, unspecified",
+    "G31.84 - Mild cognitive impairment, so stated",
+    "F03.90 - Unspecified dementia without behavioral disturbance",
+    "F02.80 - Dementia in other disease classified elsewhere without behavioral disturbance",
+    "R41.3 - Other amnesia and memory impairment (used for cognitive complaint documentation)"
+  ],
+  "billing_considerations": "0479U is a PLA code tied to a proprietary laboratory assay; payers vary widely in coverage — many consider blood-based AD biomarkers investigational or require prior authorization. Verify payer medical policy and whether the laboratory performing the test is credentialed/contracted. Common denials arise from lack of documented cognitive symptoms (ordered for screening), missing medical necessity documentation, incorrect specimen type, or use of an unapproved/uncertified lab. Do not report CPT physician service codes for interpretation with the PLA; professional interpretation typically is included in the lab's service unless a separate interpretive report by the ordering clinician is provided and billed appropriately per payer rules.",
+  "documentation_requirements": "Medical record must document the clinical indication and symptoms (e.g., cognitive complaints, onset/duration), relevant cognitive testing (MMSE/MoCA or neuropsych results) or neurologic findings, how the test result will affect patient management, ordering provider signature/date, specimen type (plasma/serum/CSF), name of performing CLIA-certified laboratory, assay methodology (if available), and the lab report with numeric result and reference range/interpretation.",
+  "common_modifiers": [
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic laboratory test on the same date to obtain a second result for verification or quality control; use per payer rules."
+    },
+    {
+      "modifier": "90",
+      "when_to_use": "Reference laboratory testing when required by payer to indicate work performed by an outside/reference lab (payer-specific; many payers do not require/use 90)."
+    },
+    {
+      "modifier": "GA/GR (if applicable)",
+      "when_to_use": "When ordering provider wants to indicate an ABN (GA) or when specific payer requires attestation for services considered investigational (coverage determination or trial requirement); use only per payer guidance."
+    }
+  ],
+  "frequency_limitations": "There is no universally accepted frequency rule published for 0479U; many payers restrict repeat testing (for example, limited to once per clinical episode or once yearly) unless a clear clinical change is documented. Medicare and many commercial payers may deem the test investigational and decline coverage except in the context of a clinical trial or when an applicable Local Coverage Determination (LCD) allows coverage — always check current payer policy and obtain prior authorization when required.",
+  "typical_settings": [
+    "Reference/central laboratory (most common; sample drawn in clinic and sent out)",
+    "Hospital outpatient laboratory",
+    "Specialty memory clinics or neurology practices (sample collected in clinic and sent to performing lab)",
+    "Clinical trial or research sites (when used for study screening or stratification)"
+  ]
+}

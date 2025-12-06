@@ -1,0 +1,40 @@
+{
+  "code": "77295",
+  "short_description": "Set radiation therapy field",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77295 describes the set-up and computation for radiation therapy fields when the set-up is complex. It covers the work of determining beam geometry, field shapes, beam modifiers (blocks, multi-leaf collimator settings, compensators, bolus), and dose calculations required to deliver external beam radiation when multiple fields, custom shaping or other complex arrangements are required.",
+  "clinical_context": "This service is performed as part of external beam radiation therapy for malignant and certain benign conditions where precise dose delivery is required to maximize tumor control and minimize dose to adjacent normal tissues. It is used when the treatment fields are technically complex (for example multiple ports, irregular field shapes, electron fields combined with photons, or use of multi‑leaf collimation) and plays a critical role in ensuring accurate and reproducible treatment delivery and patient safety.",
+  "common_use_cases": [
+    "Initial complex field set-up for IMRT/3D‑CRT treatments involving multiple beams and custom MLC patterns",
+    "Re‑set and recalculation of fields when treatment plan is modified during a course (e.g., boost field added, tumor shrinkage requiring new field shapes)",
+    "Complex electron/photon mixed technique where multiple energy and field arrangements require special calculations",
+    "Set-up involving multiple custom blocking or compensators (e.g., bolus and shadowing blocks for head/neck or breast boosts)"
+  ],
+  "example_scenarios": [
+    "A patient with oropharyngeal squamous cell carcinoma requires an IMRT plan with seven non‑coplanar fields and customized MLC shaping for gross tumor and nodal volumes; the physicist and radiation oncologist perform complex field set‑up and dose computation prior to the first fraction.",
+    "A patient undergoing pelvic radiotherapy for rectal cancer has a mid‑course boost added to the primary tumor after shrinkage; a new complex field set‑up with electron boost and multiple photon fields is computed and documented.",
+    "A breast cancer patient requires tangent fields plus a custom boost with shielding blocks and bolus; the treatment planning team calculates complex field parameters and creates the field setup prior to delivery."
+  ],
+  "related_diagnoses": [
+    "C50.9 — Malignant neoplasm of breast, unspecified",
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung",
+    "C61 — Malignant neoplasm of prostate",
+    "C71.9 — Malignant neoplasm of brain, unspecified",
+    "C20 — Malignant neoplasm of rectum"
+  ],
+  "billing_considerations": "Verify payer policy: many payers (including Medicare) expect 77295 to be reported when field set‑up is complex and typically once per course or when there is a documented change to the fields; it is not intended to be billed for routine daily fraction set‑up. This code may be bundled with other radiation therapy planning or delivery services if those services are considered part of the same global package—check payer-specific bundling rules (for example some simulation and planning codes are mutually exclusive with certain setup codes). Common denials occur when documentation does not demonstrate the complexity or necessity of a new field setup, when the service is billed for each fraction rather than per change/course, or when duplicate/subsequent billing lacks justification. Always check facility vs physician billing rules—some payers expect the facility to bill technical components and the physician to bill professional components.",
+  "documentation_requirements": "Medical record must include: treating physician’s order and indication; description of the complexity and reason for complex set‑up (e.g., multiple fields, special blocks/MLC, electron/photon combination); diagrams or digital images showing field arrangements and beam parameters; calculations of dose distribution and beam weighting; date of the set‑up and identity of staff (physician/medical physicist/therapist) performing the work; and documentation of any change to previously billed fields when 77295 is billed for a subsequent setup.",
+  "common_modifiers": [
+    "26 — Professional component (use when physician bills only the professional portion and the facility bills the technical component)",
+    "TC — Technical component (use when facility bills the technical portion and the physician bills the professional component separately)",
+    "59 or XU — Distinct procedural service (when separate and distinct from another radiation planning/service billed the same day; use with caution and support with documentation)",
+    "77 — Repeat procedure by another physician (when applicable and supported by documentation)"
+  ],
+  "frequency_limitations": "Typically billed once per treatment course or when a significant change to the treatment fields is required (not for each fraction). Many payers require documentation of medical necessity for repeat billing (e.g., tumor change, new boost, broken immobilization, or major field revision). Specific frequency restrictions vary by payer—review payer manuals and LCD/NCD guidance for radiation therapy planning and setup.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Free‑standing radiation therapy center / freestanding oncology clinic",
+    "Comprehensive cancer centers",
+    "Physician office when radiation therapy services are furnished in that setting under applicable state law and payer policy"
+  ]
+}

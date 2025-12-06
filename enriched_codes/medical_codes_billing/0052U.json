@@ -1,0 +1,40 @@
+{
+  "code": "0052U",
+  "short_description": "Lpoprtn bld w/5 maj classes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0052U is a Proprietary Laboratory Analyses (PLA) code that represents a laboratory assay reporting the distribution or quantitation of blood lipoproteins across five major classes (for example: chylomicrons, VLDL, IDL, LDL, HDL) rather than only a conventional lipid panel. The test provides subclass/particle or class-specific concentrations useful for more detailed cardiovascular risk stratification or metabolic evaluation and is reported by a single laboratory as a specific, proprietary analytic method.",
+  "clinical_context": "Advanced lipoprotein testing is ordered when clinicians need more detailed information about a patient’s atherogenic lipoprotein burden or when conventional lipid panels do not explain clinical risk (e.g., residual risk on statin therapy, familial dyslipidemia, high triglycerides). It supplements standard lipid testing by clarifying the relative contributions of different lipoprotein classes to guide therapeutic decisions (statin intensity, fibrates, omega-3s, PCSK9 inhibitors, lifestyle interventions).",
+  "common_use_cases": [
+    "Unexplained premature atherosclerotic cardiovascular disease despite near-target LDL-C on routine lipid panel",
+    "Evaluation and management of familial hypercholesterolemia or mixed dyslipidemia where subclass information could change therapy",
+    "Assessment of elevated triglycerides to quantify VLDL/IDL particle burden when determining pancreatitis risk or therapy",
+    "Monitoring therapy when clinician needs to document changes in specific lipoprotein classes/particles in addition to routine lipid values"
+  ],
+  "example_scenarios": [
+    "A 48-year-old man with a prior myocardial infarction on high‑intensity statin therapy has LDL-C of 70 mg/dL but persistent cardiovascular risk; the clinician orders 0052U to evaluate LDL particle subclasses and residual atherogenic particles to consider additional therapy.",
+    "A 35-year-old woman with a strong family history of premature coronary artery disease and markedly elevated total cholesterol has inconclusive standard lipid results; the provider orders 0052U to characterize lipoprotein class distribution to support a diagnosis of familial dyslipidemia and justify early aggressive treatment.",
+    "A 56-year-old patient with persistently high triglycerides and recurrent pancreatitis has 0052U ordered to quantify VLDL/IDL burden and tailor triglyceride‑lowering therapy."
+  ],
+  "related_diagnoses": [
+    "E78.0 - Pure hypercholesterolemia",
+    "E78.2 - Mixed hyperlipidemia",
+    "E78.1 - Pure hyperglyceridemia (hypertriglyceridemia)",
+    "E78.5 - Hyperlipidemia, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris"
+  ],
+  "billing_considerations": "0052U is a PLA (U) code for a proprietary/brand laboratory test; coverage and payment are payer-specific. Many payers require documentation of medical necessity (e.g., impact on management) and some consider advanced lipoprotein testing investigational or non‑covered for routine screening. Common denials arise when the test is billed in addition to a routine lipid panel without explanation of added value, when CLIA certification for the performing lab is not documented, or when the claim uses an incorrect CPT instead of the PLA code. Avoid duplicate billing for substantially similar lipoprotein tests performed the same day (check payer bundling rules). Medicare contractors may require additional evidence of clinical utility or local coverage determinations (LCDs) — verify local policy and prior authorization requirements before ordering.",
+  "documentation_requirements": "The record should include: the specific clinical indication and how results will affect patient management; ordering clinician’s signed order; specimen type and collection date/time; the laboratory report with method used and numeric results for each lipoprotein class; interpretation or comment if applicable; evidence of prior standard lipid testing and prior therapies (e.g., statin therapy) when relevant. Maintain CLIA certification information for the performing lab and any prior authorization/coverage determination supporting medical necessity.",
+  "common_modifiers": [
+    "TC — technical component (used only if billing facility/lab is billing the technical portion separately)",
+    "26 — professional component (used when a physician bills the interpretation/professional component separately)",
+    "90 — reference laboratory (used when patient’s lab work is performed by a reference lab and billed by the ordering provider in some payer systems)",
+    "91 — repeat clinical diagnostic lab test (used when the exact same test is repeated on the same day and payer permits repeat testing modifier)"
+  ],
+  "frequency_limitations": "Frequency restrictions are payer-dependent. Many payers require demonstration of change in clinical management to support repeats and may limit routine repeats to every 3–12 months (for monitoring therapy) or deny frequent repeats as not medically necessary. Medicare and commercial carriers may require evidence that test results will alter treatment (medical necessity) and may deny tests ordered for general screening.",
+  "typical_settings": [
+    "Reference/central clinical laboratory (commercial specialty lab)",
+    "Hospital outpatient laboratory",
+    "Ambulatory clinic or physician office when specimen is sent to a reference lab",
+    "Cardiology or lipid specialty clinic where advanced lipid testing is part of risk stratification"
+  ]
+}

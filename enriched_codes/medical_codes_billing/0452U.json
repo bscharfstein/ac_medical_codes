@@ -1,0 +1,40 @@
+{
+  "code": "0452U",
+  "short_description": "Onc bldr mthyl penk lte-qmsp",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0452U is a Proprietary Laboratory Analysis (PLA) code that describes a quantitative methylation-specific PCR (qMSP) assay detecting methylation of the PENK gene in urine for evaluation of bladder cancer (oncologic bladder methylation). The code represents the laboratory analytic service (molecular biomarker test) that yields a methylation result used to help detect or monitor urothelial carcinoma.",
+  "clinical_context": "This assay is used as a non‑invasive molecular test in the evaluation of patients with hematuria or in surveillance of patients with a history of bladder cancer to help identify tumor-associated DNA methylation. It functions as an adjunct to cystoscopy, urine cytology, and imaging to improve detection or support clinical decision-making about further invasive testing or surveillance intervals.",
+  "common_use_cases": [
+    "Triage of patients with microscopic or gross hematuria to help determine need for cystoscopy/imaging",
+    "Surveillance testing for recurrence in patients with prior non‑muscle invasive bladder cancer after TURBT",
+    "Adjunct to urine cytology when cytology is indeterminate or negative but clinical suspicion remains",
+    "Risk stratification of patients with suspicious urinary findings to prioritize diagnostic cystoscopy"
+  ],
+  "example_scenarios": [
+    "A 68-year-old male with new-onset microscopic hematuria and negative initial ultrasound: clinician orders the PENK methylation qMSP urine test to assess molecular evidence of urothelial carcinoma prior to scheduling cystoscopy.",
+    "A 72-year-old female with history of high‑grade non‑muscle invasive bladder cancer undergoing surveillance after TURBT: urine PENK methylation testing is ordered at a 3‑month follow-up visit to aid earlier detection of recurrence alongside cystoscopy and cytology.",
+    "A 59-year-old patient with persistent irritative urinary symptoms and atypical/indeterminate urine cytology: the clinician uses the methylation assay as an adjunctive test to guide whether immediate cystoscopic evaluation is warranted."
+  ],
+  "related_diagnoses": [
+    "C67.9 - Malignant neoplasm of bladder, unspecified",
+    "R31.0 - Gross hematuria",
+    "R31.9 - Hematuria, unspecified",
+    "Z85.51 - Personal history of malignant neoplasm of bladder",
+    "D41.4 - Neoplasm of uncertain behavior of bladder"
+  ],
+  "billing_considerations": "0452U is a PLA (proprietary) molecular laboratory code; payer coverage and payment policies vary widely. Many commercial payers and Medicare contractors treat novel molecular/PLA tests as investigational or require specific medical necessity documentation and prior authorization; denials are common if clinical indication is not supported. Do not assume bundling rules with conventional urinalysis or cytology; some payers may bundle molecular assays into broader molecular panels or consider them duplicative of other tumor marker tests. Labs should report the PLA code exactly as specified; avoid mapping to generic molecular pathology codes without payer guidance. Common denial reasons: lack of documented medical necessity (e.g., no hematuria or prior bladder cancer), missing or incorrect specimen documentation, frequency beyond payer limits, and using an incorrect CPT/PLA crosswalk for payer that does not accept PLA codes.",
+  "documentation_requirements": "Order should include provisional diagnosis/indication (e.g., hematuria, bladder cancer surveillance), relevant clinical history (prior bladder cancer, date/type of prior treatments such as TURBT), specimen type and collection details (urine: date/time, voided vs catheterized), test ordered and method (PENK methylation qMSP), signed clinician order, laboratory report showing analytic result and interpretation, and contemporaneous clinical notes documenting how the result affected patient management. For payers requiring stronger justification, include prior imaging/cytology/cystoscopy reports and rationale for molecular testing.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: when the performing laboratory bills the test but another entity ordered it (use per payer rules)",
+    "91 - Repeat clinical diagnostic laboratory test: when the exact same test is repeated on the same day and payer allows repeated testing (check payer policy before use)",
+    "26/TC - Generally NOT applicable for PLA molecular lab tests billed by the performing CLIA lab; if a separate professional interpretation by a physician is billed distinct from the laboratory’s global test, modifier 26 may be used per payer rules",
+    "59 - Unlikely to be appropriate; only use if reporting a distinct and separate service per NCCI guidelines and payer policy"
+  ],
+  "frequency_limitations": "Frequency limits are payer-specific. Many payers require clear interval justification for surveillance testing (for example, typically no more often than every 3 months in high‑risk surveillance unless clinically indicated). Medicare and some commercial carriers may consider repeat testing within short time frames not medically necessary and deny; prior authorization may be required for initial or repeated testing. Always check the individual payer molecular diagnostics policy for coverage criteria and allowed frequency.",
+  "typical_settings": [
+    "Independent/contract reference clinical molecular laboratories (commercial lab companies)",
+    "Hospital outpatient laboratory or molecular diagnostics lab",
+    "Academic medical center molecular pathology laboratories",
+    "Urology clinics that collect and send urine specimens to a reference lab"
+  ]
+}

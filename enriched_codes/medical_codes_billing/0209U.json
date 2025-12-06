@@ -1,0 +1,39 @@
+{
+  "code": "0209U",
+  "short_description": "Cytog const alys interrog",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0209U is a proprietary laboratory (PLA) code describing a cytogenomic/constitutional analysis interrogation test — a laboratory-based genomic assay that interrogates the constitutional (germline) genome for cytogenetic and/or sequence-level abnormalities (for example copy-number changes and selected sequence variants) relevant to inherited or congenital disorders. It represents a single laboratory service code that covers the analytic testing and interpretation/reporting performed by a CLIA-certified molecular/cytogenetics laboratory.",
+  "clinical_context": "This service is performed to evaluate patients with suspected congenital chromosomal abnormalities, unexplained developmental delay, multiple congenital anomalies, or a family history of an inherited cytogenetic disorder. The assay assists clinicians by detecting deletions/duplications (and in some assays sequence variants) that explain a patient’s phenotype, guide prognosis, direct further diagnostic workup, inform recurrence risk counseling, and influence clinical management (surveillance, referrals, reproductive planning).",
+  "common_use_cases": [
+    "Child with global developmental delay and/or intellectual disability where chromosomal microarray or broad cytogenomic interrogation is indicated",
+    "Infant or child with multiple congenital anomalies or dysmorphic features to identify an underlying chromosomal syndrome",
+    "Adult with a personal or family history suggestive of an inherited chromosomal imbalance seeking diagnostic confirmation or reproductive counseling",
+    "Prenatal or fetal diagnostic follow-up when constitutional cytogenomic abnormalities are suspected (when payer and clinical protocols permit)"
+  ],
+  "example_scenarios": [
+    "A 2-year-old presents with developmental delay, hypotonia, and facial dysmorphism. Prior karyotype was normal; the clinician orders comprehensive constitutional cytogenomic interrogation (0209U) to look for submicroscopic deletions/duplications.",
+    "A newborn has multiple congenital anomalies on exam and an abnormal prenatal ultrasound. The neonatologist orders a constitutional cytogenomic analysis to identify possible microdeletion or microduplication syndromes to guide prognosis and early intervention.",
+    "A 28-year-old with a family history of a known chromosomal microdeletion in a sibling seeks confirmation of carrier status and recurrence risk prior to pregnancy; the lab performs the constitutional genomic interrogation to detect the familial abnormality."
+  ],
+  "related_diagnoses": [
+    "R62.0 — Delayed milestone (developmental delay)",
+    "Q90.9 — Down syndrome, unspecified (example of chromosomal disorder often evaluated with cytogenetic testing)",
+    "Q99.9 — Chromosomal abnormality, unspecified",
+    "Q87.89 — Other specified congenital malformation syndromes affecting multiple systems"
+  ],
+  "billing_considerations": "0209U is a PLA/unique laboratory code; coverage and payment are payer-specific. Common issues: (1) Some payers require prior authorization and/or demonstration of medical necessity (clinical indications, prior testing, family history) before payment. (2) Payers may consider this test duplicative if a chromosomal microarray (CPT 81229/81230 series) or karyotype was recently performed — avoid duplicate billing for overlapping analyses. (3) Medicare and many commercial plans have Local Coverage Determinations (LCDs) or medical policy rules that specify indications and frequency; failure to meet those criteria commonly leads to denials. (4) If the performing lab and ordering provider are different entities, reference-lab (90) or ordering/performing lab reporting conventions must be followed. (5) Verify whether the PLA code bundles interpretation and reporting — additional molecular pathology CPT codes should not be billed separately for the same analytic work.",
+  "documentation_requirements": "Medical record must include: (1) signed, dated clinical indication and reason for testing (symptoms, physical findings, developmental concerns), (2) relevant prior genetic testing/results and why additional testing is needed, (3) informed consent for genetic testing (where required by state/payer), (4) specimen type and date/time of collection, (5) ordering provider credentials and relationship to patient, (6) documentation of pre- and/or post-test genetic counseling when indicated, and (7) final laboratory report with methodology, results, interpretation, and recommended follow-up.",
+  "common_modifiers": [
+    "90 — Reference laboratory (use when test performed by a separate outside/ reference lab)",
+    "91 — Repeat clinical diagnostic laboratory test (use when identical test is repeated on the same date/sample for reliability purposes, if payer allows)",
+    "59 — Distinct procedural service (rare; use only if the service is truly distinct and not routinely bundled with other laboratory tests)",
+    "26 / TC — Professional component / Technical component (occasionally used if payer requires separation of components, but most PLA/lab codes are billed as a single global code and do not require 26/TC)"
+  ],
+  "frequency_limitations": "Frequency and medical necessity limits vary by payer. Many Medicare LCDs and commercial policies limit broad cytogenomic testing to once per diagnostic episode or once in a patient’s lifetime for developmental delay/congenital anomaly workup unless new clinical indications arise. Prior authorization is commonly required; documentation must support repeat testing (e.g., new phenotype or failure of prior testing to detect familial variant). Check the applicable payer LCD/manual for explicit limits.",
+  "typical_settings": [
+    "Reference clinical laboratory (CLIA-certified molecular / cytogenetics lab)",
+    "Hospital outpatient laboratory or academic medical center cytogenetics/molecular lab",
+    "Specialty genetics clinic or pediatric genetics practice (ordering site)",
+    "Neonatal intensive care unit (samples collected onsite, testing performed at reference lab)"
+  ]
+}

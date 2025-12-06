@@ -1,0 +1,39 @@
+{
+  "code": "G0476",
+  "short_description": "Hpv combo assay ca screen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "G0476 is a Medicare HCPCS G‑code that represents an HPV combination assay used for cervical cancer screening (HPV co‑testing). It is intended to report an HPV test performed as part of routine cervical cancer screening (often in conjunction with a Pap/cytology) rather than a diagnostic molecular panel billed under CPT molecular pathology codes.",
+  "clinical_context": "This service is performed to detect high‑risk human papillomavirus (HPV) types associated with cervical cancer and its precursors. It is used as part of preventive care (screening) to identify women at increased risk who need closer surveillance or diagnostic procedures (colposcopy/biopsy), and to guide management according to clinical guidelines (e.g., age‑based co‑testing or reflex testing after abnormal cytology).",
+  "common_use_cases": [
+    "Routine cervical cancer screening (HPV co‑test) in age groups recommended by screening guidelines (commonly women ≥30 years) performed at a well‑woman visit",
+    "Reflex high‑risk HPV testing after an abnormal Pap result (for example ASC‑US) when payer guidance allows billing as a screening code",
+    "Annual or interval screening when payer/local coverage directs use of the HCPCS G‑code rather than CPT molecular pathology codes",
+    "Screening performed in an outpatient clinic with the sample sent to an outside laboratory that bills Medicare under the screening benefit"
+  ],
+  "example_scenarios": [
+    "A 33‑year‑old woman presents for a routine well‑woman exam; clinician obtains a Pap and orders an HPV combo assay for co‑testing. The lab performs an FDA‑approved HPV test and the clinic bills G0476 (with appropriate screening diagnosis).",
+    "A 36‑year‑old woman has an ASC‑US Pap result. Per practice protocol and payer policy, reflex high‑risk HPV testing is ordered as part of the screening/management pathway and billed using G0476 (ensure diagnosis supports screening/reflex testing).",
+    "A community health clinic screens a 40‑year‑old woman for cervical cancer using primary HPV testing as allowed by local coverage. The screening HPV assay is billed under G0476 to Medicare per the clinic’s LCD instructions."
+  ],
+  "related_diagnoses": [
+    "Z12.4 (Encounter for screening for malignant neoplasm of cervix)",
+    "Z11.51 (Encounter for screening for human papillomavirus [HPV])",
+    "N87.1 (Moderate cervical dysplasia) — when used as part of follow‑up care (check payer rules)",
+    "R87.610 (Atypical squamous cells of undetermined significance on cytologic smear of cervix) — often drives reflex HPV testing"
+  ],
+  "billing_considerations": "G0476 is a Medicare HCPCS screening code — commercial payers may require CPT molecular pathology codes (e.g., 87624/87625) instead. Verify each payer's LCD/NCD: some payers pay G0476 only for screening indications (screening diagnosis codes) and will deny if billed with diagnostic codes. Avoid duplicate billing (do not bill G0476 and an equivalent CPT molecular code for the same service). Common denials occur for: absence of a screening diagnosis, testing more frequently than payer policy allows, missing signed order/physician request, or billing the screening G‑code when payer requires CPT. When tests are sent to a reference lab, use modifier 90 as required by payer rules.",
+  "documentation_requirements": "Medical record must include: a written order/request for the test (signed by ordering provider), indication (screening vs diagnostic) documented in visit note, patient age and rationale for co‑testing if applicable, date/time of specimen collection, specimen source and collection method, laboratory accession number and final report, result interpretation and recommended follow‑up, and provider signature. For Medicare, retain documentation that the service was screening (e.g., preventive/well‑woman visit note) or meets local coverage criteria for reflex/diagnostic use.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — when an outside/reference lab performs the test and payer requires this modifier",
+    "91 (Repeat clinical diagnostic laboratory test) — when an immediate repeat is medically necessary and payer allows",
+    "GQ/G0 (telemedicine) — not typical for lab tests but may be used if encounter is via telehealth and payer requires",
+    "TC/26 — generally NOT used for standalone lab tests like G0476; only applicable if splitting professional/technical components and the payer specifically allows"
+  ],
+  "frequency_limitations": "Frequency and medical necessity follow payer guidelines and screening recommendations (USPSTF/ACS) and local coverage determinations (LCDs). Many payers cover HPV co‑testing at guideline intervals (e.g., co‑testing every 5 years or other intervals per guideline), and may restrict coverage of screening HPV tests outside recommended intervals or for diagnostic indications unless medical necessity is documented. Always check the specific Medicare LCD and commercial payer policy for exact frequency limits and coverage criteria.",
+  "typical_settings": [
+    "Physician office (OB/GYN, family medicine, internal medicine) during well‑woman visits",
+    "Community health clinics and federally qualified health centers",
+    "Hospital outpatient clinics",
+    "Independent clinical laboratories and hospital laboratories processing the specimen"
+  ]
+}

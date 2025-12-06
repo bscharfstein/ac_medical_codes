@@ -1,0 +1,42 @@
+{
+  "code": "73721",
+  "short_description": "Mri jnt of lwr extre w/o dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 73721 describes a magnetic resonance imaging (MRI) study of any single lower extremity joint (for example: hip, knee, ankle, foot) performed without the administration of intravenous contrast material. The service includes acquisition of multiplanar sequences and generation of images interpreted by a radiologist, and is reported per joint imaged.",
+  "clinical_context": "MRI of a lower-extremity joint without contrast is used to evaluate soft-tissue and osseous pathology that cannot be adequately assessed by plain radiographs or CT, including ligament and tendon tears, meniscal injuries, cartilage defects, occult fractures, bone marrow edema, and joint effusions. It plays a central role in diagnosing acute sports injuries, chronic mechanical symptoms, preoperative planning, and assessing complications of arthroplasty or infection when contrast is not required.",
+  "common_use_cases": [
+    "Evaluation of suspected meniscal or ligamentous knee injury after trauma (e.g., ACL, PCL, meniscus)",
+    "Persistent ankle pain after inversion injury to assess ligament tears, tendon injuries, or occult fracture",
+    "Assessment of hip pain when radiographs are inconclusive for labral tear or femoroacetabular impingement",
+    "Preoperative mapping of soft-tissue pathology prior to repair/reconstruction (knee, ankle, foot)",
+    "Chronic joint pain with normal or indeterminate X-rays where soft-tissue or marrow pathology is suspected"
+  ],
+  "example_scenarios": [
+    "A 28-year-old soccer player twisted the knee during play and now has joint-line pain, swelling, and intermittent locking — the orthopedic surgeon orders an MRI knee without contrast to assess for meniscal tear and cruciate ligament injury.",
+    "A 45-year-old runner with several weeks of lateral ankle pain after an inversion sprain and persistent instability; after X-rays show no fracture, the clinician orders an MRI ankle without contrast to evaluate for ligament tears or peroneal tendon injury.",
+    "A 62-year-old with progressive unilateral knee pain and mechanical symptoms; MRI without contrast is ordered to evaluate for degenerative meniscal tear and cartilage loss to guide arthroplasty planning."
+  ],
+  "related_diagnoses": [
+    "S83.2- series / S83.xx - Knee ligament and meniscal injuries (acute tears, sprains)",
+    "M23.2 - Derangement of meniscus (chronic/degenerative meniscal pathology)",
+    "M17.- - Osteoarthritis of the knee (used when MRI needed for preoperative or complex evaluation)",
+    "M25.5- - Pain in joint (e.g., M25.561 Pain in right knee) when imaging to determine etiology",
+    "S93.- series - Ankle sprains and ligamentous injuries (acute ankle instability)"
+  ],
+  "billing_considerations": "73721 is reported once per joint imaged; if a contrast-enhanced MRI is performed report CPT 73722 (with contrast) or 73723 (without and with) per payer rules — do not report both 73721 and 73722 for the same service. Distinguish professional (26) and technical (TC) components when applicable; many facilities will bill TC and interpreting physicians bill 26. Use RT/LT modifiers for laterality rather than modifier 50 unless payer policy requires 50; some payers require separate line items for bilateral studies. Common denials occur for lack of documented medical necessity, missing imaging order, failure to obtain prior authorization when required, or improper use of modifiers. Verify payer-specific LCDs and prior authorization rules — some payers require prior conservative management (e.g., X-rays, PT) or limit frequency of MRIs for certain conditions.",
+  "documentation_requirements": "Documented order with clinical indication and relevant history, date/time of order and study, physical exam findings supporting need for MRI, prior imaging results (e.g., X-ray) if available, description of symptoms/onset and conservative treatments tried when applicable, radiology technical details (laterality, joint imaged, MRI sequences performed), comparison studies, and a signed radiologist report with interpretation and recommendations. If contrast is given, document contrast agent, dose, and reason for use. Prior authorization documentation should be retained when required.",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when physician separately bills for reading the study",
+    "TC - Technical component (equipment/technologist) when facility bills for performing the scan",
+    "RT / LT - Right/Left laterality modifiers to indicate which joint was imaged (preferred over 50 by many payers)",
+    "59 or X{EPSU} - Distinct procedural service (rare; use only if two separate, distinct MRIs of different joints/anatomic sites on same day require clarification per payer policy)",
+    "76 / 77 - Repeat procedure by same/different physician if the MRI is legitimately repeated the same day"
+  ],
+  "frequency_limitations": "No universal national frequency limit, but many Medicare Administrative Contractors (MACs) and commercial payers have Local Coverage Determinations (LCDs) that require documentation of medical necessity and may limit repeat MRIs within a set timeframe unless there is a new clinical event or change. Prior authorization is commonly required for outpatient MRIs; denials frequently occur when conservative therapy or imaging (e.g., X-ray) prerequisites are not documented. Check payer-specific policies for interval limits and required conservative management.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding outpatient imaging center / MRI center",
+    "Large physician-owned imaging facility",
+    "Ambulatory surgery center (limited; mostly for pre-/post-operative imaging when on-site MRI exists)"
+  ]
+}

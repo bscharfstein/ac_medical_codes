@@ -1,0 +1,41 @@
+{
+  "code": "71552",
+  "short_description": "Mri chest w/o & w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 71552 describes a magnetic resonance imaging (MRI) study of the chest performed both without and then with intravenous contrast material (gadolinium-based), including all necessary sequences and post-contrast imaging. The code represents the combined service (non-contrast and contrast-enhanced chest MRI) as a single comprehensive radiology procedure.",
+  "clinical_context": "MRI of the chest with and without contrast is used to characterize soft-tissue lesions of the chest (mediastinum, chest wall, brachial plexus), evaluate tumor extent and local invasion, assess vascular or congenital abnormalities when CT is inconclusive or contraindicated, and further evaluate indeterminate findings seen on chest radiograph or CT. It plays a role when superior soft-tissue contrast, multiplanar capability, or avoidance of ionizing radiation/iodinated contrast is desired.",
+  "common_use_cases": [
+    "Further characterization/staging of a known or suspected mediastinal mass or chest wall tumor",
+    "Evaluation of brachial plexus or neurogenic tumor involvement when CT is inconclusive",
+    "Assessment of chest wall or pleural invasion in patients with known breast or lung malignancy",
+    "Clarification of indeterminate pulmonary/mediastinal lesion found on CT in patients with contrast allergy to iodinated agents (when MRI appropriate)",
+    "Assessment of vascular abnormalities (e.g., thoracic aortic pathology or anomalous vessels) when MRI is indicated"
+  ],
+  "example_scenarios": [
+    "A 62-year-old smoker with a 2.5 cm right hilar mass on CT: MRI chest without and with contrast (71552) is ordered to evaluate mediastinal invasion and relationship to adjacent vascular structures for surgical planning.",
+    "A 35-year-old with progressive shoulder pain and MRI neurography concern for brachial plexus tumor after chest radiograph shows a suspicious apical chest wall lesion: MRI chest w/o and w/ contrast is performed to delineate extent into the chest wall and neurovascular bundle.",
+    "A 48-year-old breast cancer patient with suspected chest wall recurrence on PET/CT: MRI chest w/o and w/ contrast is used to assess depth of invasion into ribs and muscles prior to resection."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "R91.8 - Other nonspecific abnormal finding of lung field",
+    "D15.1 - Benign neoplasm of mediastinum",
+    "C78.01 - Secondary malignant neoplasm of right lung",
+    "R22.1 - Localized swelling, mass and lump, thorax"
+  ],
+  "billing_considerations": "71552 is a single comprehensive code for MRI chest performed both without and with contrast — do NOT separately report 71550 (without) and 71551 (with) when both are done; report only 71552. Radiology services are often split into professional (interpretation) and technical (equipment) components — use modifier 26 for professional and TC for technical when billing these components separately and permitted by payer policy. Contrast agent supply and administration may be billed separately only when payers specifically allow the appropriate HCPCS/J-code(s) for the contrast agent and/or an IV injection code — verify payer rules. Common denials arise from lack of documented medical necessity (especially if a recent CT would suffice), duplicate billing (reporting 71550/71551 in addition to 71552), missing or incomplete contrast documentation (allergy assessment, consent, reaction), and failure to append appropriate TC/26 modifiers for split billing.",
+  "documentation_requirements": "Documented clinical indication and relevant history/specimens (symptoms, prior imaging and why MRI is needed), date and time of study, detailed MRI technique (sequences performed, plane(s), use and type/dose of IV contrast agent), confirmation of IV access and contrast allergy screening/consent, any acute reactions and management, comparison to prior imaging when available, a formal radiologist interpretation with findings and an impression that supports the medical necessity and links to the billed procedure.",
+  "common_modifiers": [
+    "26 - Professional component (use when radiologist bills interpretation only)",
+    "TC - Technical component (use when facility bills equipment/technique only)",
+    "RT / LT - Right or left side (rarely applicable for a chest MRI but used when payer requires laterality for associated services)",
+    "59 or XU - Distinct procedural service (used sparingly and only when documentation supports a distinct and separate service in accordance with payer policy)"
+  ],
+  "frequency_limitations": "There is no universal CPT-limited frequency; payers and Medicare may require documentation of medical necessity for repeat MRI chest studies within short intervals. Some payers require prior authorization for MRI chest or for contrast-enhanced studies and may deny repeats without clear clinical rationale. Always check individual payer medical necessity and prior authorization policies.",
+  "typical_settings": [
+    "Hospital outpatient radiology department (outpatient imaging)",
+    "Freestanding outpatient imaging center / ambulatory imaging center",
+    "Radiology practice billing professional component (interpretation from physician office)",
+    "Larger physician groups or specialty centers with MRI capability (less commonly in small physician offices or ASCs)"
+  ]
+}

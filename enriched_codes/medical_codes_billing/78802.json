@@ -1,0 +1,42 @@
+{
+  "code": "78802",
+  "short_description": "Rp loclzj tum whbdy 1 d img",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78802 describes radionuclide tumor localization with whole‑body imaging (planar or whole‑body sweep) following administration of a radiopharmaceutical to evaluate distribution of the agent throughout the body. The service includes acquisition of whole‑body images to detect primary or metastatic tumor uptake and the professional interpretation of those images (unless billed as technical component only).",
+  "clinical_context": "Whole‑body radionuclide tumor scans are performed to detect, stage, or restage malignancies that concentrate specific radiopharmaceuticals (for example I‑131 or I‑123 for thyroid cancer, I‑131/123 or MIBG for neuroendocrine tumors, or radiolabeled somatostatin analogues). These studies help localize occult metastatic disease, assess extent of spread, guide further imaging or therapy, and monitor treatment response in patients with tumors known to be radiopharmaceutical‑avid.",
+  "common_use_cases": [
+    "Post‑thyroidectomy whole‑body I‑131 scan to detect residual or metastatic differentiated thyroid cancer.",
+    "Whole‑body somatostatin receptor scintigraphy (e.g., In‑111 octreotide) to localize neuroendocrine tumor primary and metastases.",
+    "Whole‑body MIBG scan for staging/restaging of neuroblastoma or pheochromocytoma.",
+    "Evaluation of suspected metastatic disease when targeted radiopharmaceutical imaging is indicated and PET/CT is not appropriate or available.",
+    "Assessment of whole‑body distribution prior to systemic radiopharmaceutical therapy (dosimetry or candidacy evaluation)."
+  ],
+  "example_scenarios": [
+    "A 52‑year‑old woman with papillary thyroid carcinoma status post thyroidectomy and elevated thyroglobulin undergoes an I‑131 whole‑body scan to identify residual thyroid tissue or distant metastases.",
+    "A 45‑year‑old man with known metastatic carcinoid tumor is scheduled for In‑111 octreotide whole‑body imaging to localize additional metastatic lesions prior to peptide receptor radionuclide therapy.",
+    "A 6‑year‑old child with newly diagnosed neuroblastoma has an MIBG whole‑body scan for initial staging and to identify bone marrow or skeletal metastases."
+  ],
+  "related_diagnoses": [
+    "C73 - Malignant neoplasm of thyroid gland (e.g., differentiated thyroid cancer)",
+    "C7A.0 - Malignant neuroendocrine tumors of the digestive tract (neuroendocrine tumor / carcinoid)",
+    "C79.9 - Secondary malignant neoplasm of unspecified site (metastasis)",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct",
+    "Z85.01 - Personal history of malignant neoplasm of thyroid (for surveillance scans)"
+  ],
+  "billing_considerations": "Verify whether the service is reported globally or split into technical component (TC) and professional interpretation (26). Radiopharmaceuticals themselves may be billed separately (HCPCS A‑codes or specific drug J‑codes) depending on payer rules. Common denials arise from lack of documented medical necessity (no indication or prior imaging), incorrect use of planar vs SPECT/SPECT‑CT codes (use the specific SPECT/SPECT‑CT CPT when imaging includes tomography), failure to append TC/26 correctly, and missing radiopharmaceutical charge. Some payers require prior authorization for certain agents (e.g., somatostatin receptor agents) or limit frequency—check local coverage determinations (LCDs). Avoid bundling errors: do not bill 78802 together with codes that describe the same imaging performed as a SPECT/CT unless modifier and documentation justify separate services.",
+  "documentation_requirements": "Indication for the study (diagnosis and clinical question), name of radiopharmaceutical, dose, route, lot number and administration time, time(s) of imaging and technique (whole‑body planar vs SPECT/SPECT‑CT), comparison studies if available, detailed image findings, impression/interpretation signed and dated by the interpreting physician, and any communications of critical results. For split billing: document whether professional interpretation (26) and/or technical services (TC) were provided.",
+  "common_modifiers": [
+    "26 - Professional component (use when only the physician interpretation is billed)",
+    "TC - Technical component (use when only the facility/technical portion is billed)",
+    "59 - Distinct procedural service (rare; use only if another separately identifiable imaging service was performed and supported by documentation)",
+    "76/77 - Repeat procedure by same/different physician (if an identical study is repeated the same day and appropriate justification exists)",
+    "52 - Reduced services (if a limited or partial study is performed and properly documented)"
+  ],
+  "frequency_limitations": "Payer policies vary; Medicare LCDs and commercial payers frequently require documented medical necessity for repeated whole‑body radionuclide scans and may restrict routine surveillance frequency (e.g., not indicated more often than clinically necessary or without change in status). Certain radiopharmaceuticals (somatostatin receptor imaging, MIBG) often require prior authorization. Always check the individual payer LCD/NCD for specified time intervals and indications.",
+  "typical_settings": [
+    "Hospital outpatient imaging / nuclear medicine department",
+    "Freestanding outpatient imaging center / nuclear medicine center",
+    "Academic medical center (nuclear medicine service)",
+    "Selected physician offices with certified nuclear medicine capability"
+  ]
+}

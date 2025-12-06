@@ -1,0 +1,39 @@
+{
+  "code": "0029U",
+  "short_description": "Rx metab advrs trgt seq alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0029U is a clinical laboratory molecular test code for a targeted sequencing assay that analyzes genes associated with drug metabolism and adverse drug reactions (a pharmacogenomic or pharmacogenetic panel). The code represents a multigene targeted sequence analysis designed to detect variants (single nucleotide variants, small indels) in pharmacokinetic and pharmacodynamic genes that can influence drug response, dosing, or risk of adverse effects.",
+  "clinical_context": "This test is ordered when clinicians need genetic information to guide medication selection, dosing, or to investigate an unexplained adverse drug reaction. It is used in precision medicine to reduce therapeutic failures and adverse events by identifying inherited variants in enzymes and transporters (for example CYP2C19, CYP2D6, CYP2C9, VKORC1) that alter drug metabolism, thereby informing safer, more effective prescribing.",
+  "common_use_cases": [
+    "Guiding selection and dosing of psychotropic medications after inadequate response or adverse effects to standard therapy (psychiatry pharmacogenomics).",
+    "Evaluating a patient who experienced a serious or unexpected adverse drug reaction to determine if inherited metabolism variants contributed.",
+    "Assessing antiplatelet (e.g., clopidogrel) or anticoagulant (e.g., warfarin) therapy where CYP genetic variants influence efficacy or bleeding risk.",
+    "Pre-emptive pharmacogenomic testing for patients with polypharmacy or multiple comorbidities to reduce drug–drug and drug–gene interaction risk."
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with atrial fibrillation is to be started on warfarin; the physician orders targeted sequencing of CYP2C9 and VKORC1 to help determine initial dosing and bleeding risk.",
+    "A 28-year-old patient with major depressive disorder has failed two SSRI trials and had intolerable side effects; a targeted pharmacogenomic panel is ordered to identify CYP2D6/CYP2C19 variants to guide future antidepressant selection.",
+    "A 55-year-old patient experienced stent thrombosis while on clopidogrel; targeted sequencing for CYP2C19 loss-of-function alleles is ordered to explain reduced clopidogrel activation and guide antiplatelet strategy."
+  ],
+  "related_diagnoses": [
+    "T88.7XXA - Unspecified adverse effect of drug, initial encounter",
+    "Z13.79 - Encounter for other genetic and chromosomal anomaly screening",
+    "Z15.89 - Genetic susceptibility to other disease (e.g., drug metabolism-related risk)",
+    "F33.1 - Major depressive disorder, recurrent, moderate (example psychiatric indication)",
+    "I48.91 - Unspecified atrial fibrillation (example cardiac indication for anticoagulant pharmacogenomics)"
+  ],
+  "billing_considerations": "0029U is a lab test-specific code and payer policies vary widely; many commercial payers and Medicare contractors review pharmacogenomic tests for medical necessity and may deny as experimental/ investigational if not meeting criteria. Confirm whether the test is a CPT PLA or proprietary test entry recognized by the payer; some payers require submission under molecular pathology codes (e.g., CPT molecular codes or 81479 for unlisted molecular pathology) or require use of the lab's specific test identifier. Common denials occur for insufficient clinical indication, lack of documentation that results will change management, duplicate testing, and absence of prior authorization where required. For Medicare patients, obtain an Advance Beneficiary Notice (ABN) if coverage is uncertain. Labs must report the performing laboratory's CLIA certification and appropriate specimen source; Medicare Local Coverage Determinations (LCDs) or MolDx policies may restrict coverage to specific genes or clinical scenarios.",
+  "documentation_requirements": "Physician order with clear clinical indication and how results will affect management (e.g., medication change/dose adjustment), relevant clinical history (drug trials, adverse reactions), informed consent for genetic testing where required by state law, documentation of previous therapeutic failures or adverse events if applicable, lab report with genes analyzed, methodology and limitations, interpretation, and documented clinical plan based on results. Include specimen source, collection date/time, and CLIA-certified lab performing the test.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: use when the specimen is sent to an outside/reference lab",
+    "91 - Repeat clinical diagnostic laboratory test: use when a repeat test is performed on the same day for verification or monitoring (use per payer rules)",
+    "59 - Distinct procedural service: use rarely when another procedure on the same day is distinct and properly documented (verify with payer)"
+  ],
+  "frequency_limitations": "Many payers limit pharmacogenomic panel testing to once per lifetime or only when there is a new clinical indication (e.g., new adverse reaction or change in therapy). Coverage often requires demonstration that results will change management; repeat testing is frequently denied unless there is new clinical justification or a different test/panel is required. Always check payer-specific LCDs, policy bulletins, and prior authorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient laboratory or molecular pathology laboratory (reference lab)",
+    "Specialty clinics (psychiatry, cardiology, oncology) ordering send-out testing",
+    "Large health system laboratories with molecular diagnostics capability",
+    "Independent commercial reference molecular laboratories"
+  ]
+}

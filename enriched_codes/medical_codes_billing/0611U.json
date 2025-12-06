@@ -1,0 +1,41 @@
+{
+  "code": "0611U",
+  "short_description": "Onc lvr alys >1000 mr cfdna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0611U is an AMA PLA (proprietary laboratory) code that describes a next‑generation sequencing (NGS) based circulating cell‑free DNA (cfDNA) test that interrogates more than 1,000 genomic targets for oncology-related alterations relevant to liver malignancy and liver metastases. The service covers laboratory analysis (molecular profiling) of a blood specimen to identify somatic single nucleotide variants, indels, copy number changes, and select structural variants in cell‑free tumor DNA to inform diagnosis, prognosis, targeted therapy selection, or disease monitoring.",
+  "clinical_context": "This cfDNA NGS assay is used in oncology to noninvasively detect tumor genomic alterations when tissue biopsy is unavailable, unsafe, insufficient, or when rapid molecular profiling of metastatic disease (especially liver metastases or suspected primary liver tumors) is needed. It supports targeted therapy selection, identification of resistance mechanisms, and longitudinal monitoring of treatment response or emerging mutations. Results are interpreted in the context of clinical history, prior therapies, and other diagnostic data.",
+  "common_use_cases": [
+    "Molecular profiling for actionable mutations when liver metastasis is suspected and tissue biopsy is not feasible or is inadequate",
+    "Comprehensive genomic profiling to identify targeted therapy options or clinical trial eligibility for patients with known metastatic cancer involving the liver",
+    "Assessment for acquired resistance mutations in a patient on targeted therapy with clinical progression of liver lesions",
+    "Monitoring molecular response or minimal residual disease (MRD) after systemic therapy for metastatic disease involving the liver"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old with metastatic colorectal cancer and multiple liver metastases who cannot undergo repeat liver biopsy. The oncologist orders cfDNA NGS (0611U) to look for RAS/BRAF and other actionable mutations to guide second‑line targeted therapy.",
+    "A 55‑year‑old with a history of non‑small cell lung cancer treated previously who develops new liver lesions on CT. Tissue biopsy is non‑diagnostic; cfDNA testing (0611U) is ordered to detect EGFR T790M or other resistance mutations to guide targeted therapy selection.",
+    "A 68‑year‑old undergoing systemic therapy for metastatic breast cancer with progression confined to the liver; cfDNA NGS (0611U) is ordered to identify potential new actionable alterations or mechanisms of resistance to change systemic therapy."
+  ],
+  "related_diagnoses": [
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct (liver metastasis)",
+    "C22.0 - Liver cell carcinoma (hepatocellular carcinoma)",
+    "C18.9 - Malignant neoplasm of colon, unspecified (common primary leading to liver mets)",
+    "C50.9 - Malignant neoplasm of breast, unspecified (breast cancer with liver metastasis)",
+    "Z85.038 - Personal history of other malignant neoplasm of large intestine (relevant when monitoring for recurrence/metastasis)"
+  ],
+  "billing_considerations": "0611U is a PLA/Proprietary Laboratory test code; coverage and payment are payer‑specific. Many commercial payers and Medicare contractors evaluate cfDNA NGS via local coverage determinations (LCDs) or MolDx policies and may require documentation of metastatic disease, inability to obtain or inadequate tissue, or that results will affect management. Prior authorization is commonly required. Do not report 0611U in conjunction with other NGS panel PLA codes for the same sample unless the lab issues separate, non‑overlapping services; duplicate or overlapping molecular tests are frequent denial reasons. Ensure only one lab bills for the test (performing lab responsibility). Medicare contractors may not have an established national coverage, and some payers limit serial testing frequency (see frequency_limitations). Common denials arise from lack of documented medical necessity, testing prior to meeting payer policy criteria, or incomplete specimen/ordering info.",
+  "documentation_requirements": "Medical record must include: clinical indication and diagnosis (reason test is likely to affect management), prior tissue testing results or explanation why tissue was unavailable/inadequate, relevant prior therapies and dates, signed order from the treating physician, specimen type and collection date, and the laboratory report with interpretations and recommendations. For repeat or serial testing, documentation must justify clinical need (e.g., progression, new resistance). CLIA certification of the performing laboratory and the test's validation statement should be available for payer review where required.",
+  "common_modifiers": [
+    "26 - Professional component: use if the reporting physician bills separately for interpretation when the lab splits TC/PC",
+    "TC - Technical component: use if billing only the laboratory technical component and another entity bills the professional interpretation",
+    "90 - Reference (outside) laboratory: use when the ordering provider bills for a test performed by a different laboratory (rare for PLA codes but sometimes used)",
+    "59 - Distinct procedural service: use rarely if another unrelated diagnostic service is performed the same day and policy requires separation (use with caution and appropriate documentation)",
+    "91 - Repeat clinical diagnostic laboratory test: use when a repeat test is medically necessary and payer policy permits repeat testing"
+  ],
+  "frequency_limitations": "Frequency is payer‑dependent. Many Medicare contractors and commercial payers limit cfDNA NGS to one baseline comprehensive test per new diagnosis of metastatic disease or per line of therapy and allow repeats only for documented clinical progression or new management decisions. Some policies require an interval (e.g., not more than once every 3–6 months) unless clinically justified. Prior authorization and physician justification are common requirements for repeats.",
+  "typical_settings": [
+    "Reference/central molecular diagnostic laboratories performing high‑complexity CLIA testing",
+    "Hospital outpatient pathology/molecular laboratories",
+    "Oncology clinics and infusion centers (blood draw/collection with send‑out to reference lab)",
+    "Comprehensive cancer centers and academic medical centers"
+  ]
+}

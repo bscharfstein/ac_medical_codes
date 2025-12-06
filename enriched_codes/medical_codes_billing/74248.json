@@ -1,0 +1,41 @@
+{
+  "code": "74248",
+  "short_description": "X-ray sm int f-thru std",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 74248 describes a radiologic examination of the small intestine consisting of a small-bowel follow-through (SBFT) series using fluoroscopy and multiple radiographs after oral contrast administration to evaluate passage through the small bowel. The service includes imaging over time (immediate and delayed images as needed) and interpretation of the fluoroscopic and radiographic findings.",
+  "clinical_context": "A small-bowel follow-through is performed to evaluate structural and functional abnormalities of the small intestine such as obstruction, strictures, fistulae, masses, inflammatory change, or abnormal transit. It plays a role when cross-sectional imaging (CT/MR) is not available, contraindicated, or when dynamic assessment of contrast transit or mucosal pattern is specifically needed (eg, evaluation of Crohn disease extent or motility disorders).",
+  "common_use_cases": [
+    "Evaluation for suspected small-bowel obstruction or partial obstruction when plain radiographs are inconclusive",
+    "Assessment of possible Crohn disease activity, strictures, or fistulae when endoscopy is nondiagnostic or to evaluate extent of small-bowel involvement",
+    "Investigation of chronic unexplained abdominal pain, weight loss, malabsorption or suspected small-bowel tumor",
+    "Follow-up of known postoperative small-bowel anastomosis to evaluate for leak, stricture or delayed transit"
+  ],
+  "example_scenarios": [
+    "An adult presents with abdominal distension, vomiting and obstipation; abdominal x-rays are inconclusive. The clinician orders an SBFT (74248) to assess for a high or mid small-bowel obstruction and to localize the transition point.",
+    "A 22‑year‑old with long‑standing Crohn disease has persistent abdominal pain and worsening anemia despite negative colonoscopy. An SBFT is ordered to look for small-bowel strictures and quantify length of involvement prior to surgical planning.",
+    "An elderly patient with intermittent melena and negative upper endoscopy/colonoscopy undergoes small-bowel follow-through to search for a bleeding source or small-bowel tumor when capsule endoscopy or CT enterography are not available or are contraindicated."
+  ],
+  "related_diagnoses": [
+    "K56.60 - Unspecified intestinal obstruction",
+    "K50.90 - Crohn disease, unspecified, without complications",
+    "R10.9 - Unspecified abdominal pain",
+    "K92.1 - Melena",
+    "K52.9 - Noninfective gastroenteritis and colitis, unspecified"
+  ],
+  "billing_considerations": "74248 is an imaging code that may be billed globally or split into professional (26) and technical (TC) components depending on the provider arrangement. Do not unbundledly bill for separate fluoroscopy time or individual radiographs: the procedure includes fluoroscopic and radiographic components. Check for overlap with other GI contrast studies (eg, an upper GI with small-bowel follow-through) — some combined exams have separate CPTs or payers may bundle them; avoid duplicate billing. Common denials occur for insufficient clinical indication, missing contrast administration documentation, or if payer prefers CT/MR enterography over SBFT. If the same or similar imaging was performed recently, obtain justification for repeat study; use repeat procedure modifiers (76/77) when appropriate and supported by documentation.",
+  "documentation_requirements": "Written/ electronic order with clinical indication and supporting history, pre-procedure consent (if required by facility), documentation of oral contrast agent(s) given (type, amount, route), description of the procedure including fluoroscopy and radiograph sequence and any delayed images, comparison to prior imaging when available, detailed radiologist interpretation with findings and impression, and images archived in PACS. For split billing, document which component (professional vs technical) the billing provider is claiming.",
+  "common_modifiers": [
+    "26 - Professional component (when billing only the interpreting physician portion)",
+    "TC - Technical component (when billing only the equipment/technical portion)",
+    "59 - Distinct procedural service (when another unrelated procedure is performed the same day and documentation supports distinctness)",
+    "76 / 77 - Repeat procedure by same / different physician (when medically necessary repeat imaging is performed)",
+    "Q6 / GY - (payer-specific) may be used when service is statutorily non-covered or provider-specific; check payer rules before use"
+  ],
+  "frequency_limitations": "No universal Medicare global frequency cap, but most payers require documentation of medical necessity for repeated SBFTs; many Medicare LCDs and commercial payers prefer CT or MR enterography for repeat or complex small-bowel evaluation and may deny redundant studies. Pediatric use should be limited and justified due to radiation exposure; document why alternative modalities are inappropriate. Always check local coverage determinations (LCDs) and payer-specific imaging policies for frequency and coverage criteria.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding imaging center / diagnostic imaging facility",
+    "Inpatient hospital radiology (when ordered during admission)",
+    "Large multispecialty clinics or physician offices with on‑site radiology services (less common)"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "76641",
+  "short_description": "Ultrasound breast complete",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 76641 describes a complete diagnostic ultrasound examination of one breast performed in real time with image documentation. The service includes systematic scanning of all breast quadrants (including the axillary tail) and acquisition/storage of representative images with a written interpretation.",
+  "clinical_context": "Breast ultrasound is performed to evaluate palpable masses, further characterize abnormalities seen on mammography or MRI, assess focal pain or nipple discharge, and to evaluate findings in patients with dense breast tissue where mammography sensitivity is reduced. It plays a key role in diagnostic workup (differentiating cystic vs solid lesions), guiding management decisions, and determining need for biopsy or short-interval follow-up.",
+  "common_use_cases": [
+    "Evaluation of a newly palpated breast lump to determine cyst versus solid mass",
+    "Workup of an abnormal screening or diagnostic mammogram (e.g., focal asymmetry, suspicious mass)",
+    "Assessment of focal breast pain or localized skin/nipple changes",
+    "Characterization of a previously known lesion to guide biopsy planning or follow-up"
+  ],
+  "example_scenarios": [
+    "A 45-year-old woman with a self-detected 2 cm palpable mass in the upper outer quadrant of the right breast — a complete diagnostic ultrasound of the right breast is performed to characterize the lesion and assess axilla (CPT 76641).",
+    "A 62-year-old patient has a mammogram showing a suspicious focal asymmetry in the left breast (BI-RADS 4) — a complete ultrasound of the left breast with image documentation is obtained to further evaluate the finding prior to biopsy.",
+    "A 38-year-old with very dense breasts and persistent localized pain in the left breast — a complete diagnostic ultrasound of the left breast is performed to look for masses or cysts not visible on mammogram."
+  ],
+  "related_diagnoses": [
+    "N63 - Unspecified lump in breast",
+    "R92.1 - Abnormal and inconclusive findings on diagnostic imaging of breast (e.g., abnormal mammogram)",
+    "R92.8 - Other abnormal and inconclusive findings on diagnostic imaging of breast",
+    "N64.4 - Mastitis and related conditions (when imaging for inflammatory changes)",
+    "C50.x - Malignant neoplasm of breast (for staging/assessment or suspicious lesions)"
+  ],
+  "billing_considerations": "Report 76641 for a complete unilateral diagnostic breast ultrasound; 76642 should be used for a limited/targeted exam. Services may be split into professional (26) and technical (TC) components when appropriate. For bilateral exams, follow payer rules: some payers expect two units of 76641, others require modifier -50 or separate RT/LT. Do not report 76641 and 76642 for the same breast on the same date — choose the appropriate level. Ultrasound guidance (CPT 76942) for needle placement may be reported separately only when documentation supports a distinct guidance service; some payers consider guidance bundled with biopsy codes — verify payer policy. Common denials arise from lack of documented medical necessity (screening without an indication), missing images or interpretation, billing a complete exam when only a limited exam was performed, incorrect laterality modifiers, or failure to append correct TC/26 when components are split.",
+  "documentation_requirements": "Indication for the exam (symptoms or abnormal imaging result), laterality (right/left), detailed description of technique (real-time scanning, views obtained, use of Doppler if applicable), measurements and characterization of lesions (size, location by quadrant/depth, cystic vs solid, vascularity), comparison to prior imaging when available, images saved to PACS or equivalent, a signed and dated interpretive report with impression and recommendations (e.g., BI-RADS assessment and recommended next steps). If both diagnostic ultrasound and ultrasound guidance are billed, document separate time, necessity and distinct activities for each.",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when billing only the professional portion",
+    "TC - Technical component when billing only equipment/technologist portion",
+    "RT / LT - Right or Left when reporting unilateral service (if payer prefers instead of -50)",
+    "50 - Bilateral procedure modifier (payer-specific; some payers prefer two units instead)",
+    "59 - Distinct procedural service (rare; only if another separate unrelated procedure on the same day meets criteria)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require documentation of medical necessity; routine screening breast ultrasound without an indication is often non-covered. Repeat diagnostic ultrasounds for the same indication may be denied if performed within a short interval without documentation of clinical change; many payers expect clear change in symptoms or new findings to justify repeat imaging. Follow payer-specific medical necessity policies and local coverage determinations (LCDs) for frequency rules.",
+  "typical_settings": [
+    "Hospital outpatient radiology or breast imaging center",
+    "Freestanding diagnostic imaging center",
+    "Physician office/breast clinic with ultrasound capability",
+    "Ambulatory surgery center (usually if performed in conjunction with image-guided procedures)"
+  ]
+}

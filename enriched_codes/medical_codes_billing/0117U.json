@@ -1,0 +1,37 @@
+{
+  "code": "0117U",
+  "short_description": "Pain mgmt 11 endogenous anal",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0117U is a Proprietary Laboratory Analyses (PLA) code that reports a laboratory-developed panel measuring 11 endogenous analytes (biomarkers) relevant to pain physiology and pain management. The code typically describes a quantitative multiplex assay (commonly performed by mass spectrometry or other validated methods) used as an adjunctive laboratory test to inform evaluation or management of patients with pain disorders.",
+  "clinical_context": "This test is ordered to provide biochemical information about endogenous pain-related pathways (for example, endogenous opioid peptides, neuropeptides, or other pain-modulating biomarkers) that may help clinicians understand pain phenotypes, guide therapeutic decisions (including selection or escalation of analgesic strategies), or evaluate atypical pain responses. It is not a standalone diagnostic test and should be interpreted together with clinical assessment, imaging, and other diagnostic workup.",
+  "common_use_cases": [
+    "Evaluation of patients with chronic, refractory pain to help subtype pain mechanisms and guide personalized therapy.",
+    "Assessment of patients with disproportionate pain after surgery or injury when clinical findings do not correlate with expected pain response.",
+    "Adjunct testing in specialty pain clinics to support decisions about initiating, continuing, or changing opioid or non-opioid pain treatments.",
+    "Clinical research or advanced phenotyping in studies of pain mechanisms (when billed clinically by a participating laboratory)."
+  ],
+  "example_scenarios": [
+    "A 48-year-old patient with chronic low back pain refractory to multiple medication trials and interventional procedures; the pain specialist orders the 11-analyte endogenous pain biomarker panel to help determine whether altered endogenous opioid signaling may be contributing and to inform a trial of alternative therapies.",
+    "A 35-year-old patient after uncomplicated knee arthroscopy reports extreme, persistent pain out of proportion to exam and imaging; the surgeon requests the endogenous analyte panel as an adjunct to evaluate biochemical contributors to abnormal pain perception before considering escalation to stronger opioids or referral to pain clinic."
+  ],
+  "related_diagnoses": [
+    "M54.5 - Low back pain",
+    "G89.2 - Chronic pain, not elsewhere classified (or use G89.4 chronic pain syndrome where appropriate)",
+    "M79.7 - Fibromyalgia",
+    "G89.4 - Chronic pain syndrome"
+  ],
+  "billing_considerations": "0117U is a PLA code and payer coverage is highly variable; many commercial and Medicare contractors consider novel or LDT panels experimental/ investigational and may deny payment. Prior authorization is frequently required; when Medicare coverage is uncertain, obtain an Advance Beneficiary Notice (ABN). Labs should bill under their CLIA-certified entity; physician practices typically do not bill this code unless their lab performs the test. Avoid inappropriate bundling — laboratory tests are generally billed separately from E/M services, but check payer-specific bundling edits. Common denial reasons include lack of documented medical necessity, use for screening rather than diagnostic workup, missing signed order, or billing an unapproved/experimental test. If the performing lab sends results as a reference lab, some payers may require modifier -90 or other payer-specific reporting; verify payer guidance before submission.",
+  "documentation_requirements": "The record should contain: (1) a signed, dated order specifying clinical indication/reason for the test, (2) relevant history and physical exam findings supporting medical necessity (e.g., refractory pain, prior therapy trials and responses), (3) prior therapies attempted and rationale for ordering the panel, (4) specimen type, collection date/time, and chain-of-custody if applicable, (5) the laboratory report with results and numeric values, and (6) clinician interpretation and how results affected clinical decision-making (treatment changes, referrals, or further testing).",
+  "common_modifiers": [
+    "-90 (Reference laboratory) — used by some payers when a performing laboratory is different from billing provider (payer-specific; many payers discourage or ignore -90)",
+    "-91 (Repeat clinical diagnostic laboratory test) — when the same test is repeated on the same day for validity/verification (use sparingly and document clinical reason)",
+    "-QW (CLIA-waived test) — only if the specific test is CLIA-waived (unlikely for a multi-analyte panel; check lab CLIA status)"
+  ],
+  "frequency_limitations": "There are no universally published Medicare frequency rules for PLA codes; coverage and frequency limits are payer-specific. Many payers will restrict use to cases where prior standard diagnostic evaluations have failed or when results will directly affect management. Expect medical necessity reviews and prior authorization requirements; repeat testing typically requires justification (e.g., change in clinical status) and may be limited to intervals specified by the payer.",
+  "typical_settings": [
+    "Independent reference / specialty clinical laboratories (most common)",
+    "Hospital outpatient clinical laboratories",
+    "Specialty pain clinics with CLIA-certified high-complexity labs",
+    "Academic medical centers participating in advanced pain diagnostics"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "0238U",
+  "short_description": "Onc lnch syn gen dna seq aly",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0238U is a Proprietary Laboratory Analysis (PLA) code describing a germline DNA sequence analysis panel for genes associated with Lynch syndrome (hereditary nonpolyposis colorectal cancer). The test sequences one or more mismatch repair (MMR) genes (commonly MLH1, MSH2, MSH6, PMS2, and EPCAM) to detect pathogenic or likely pathogenic variants that confer inherited cancer risk.",
+  "clinical_context": "This test is ordered to evaluate patients with personal or family histories suggestive of Lynch syndrome, or to clarify hereditary risk after tumor-based screening (e.g., microsatellite instability (MSI) or immunohistochemistry (IHC) showing loss of MMR protein expression). Results guide patient management (surveillance, prophylactic options), cascade testing of relatives, and may affect treatment choices (for example, immunotherapy eligibility in certain settings).",
+  "common_use_cases": [
+    "Young-onset colorectal cancer (typically <50 years) to evaluate for Lynch syndrome",
+    "Endometrial carcinoma in a patient with abnormal tumor MSI or absent MMR protein expression",
+    "Unexplained strong family history of colorectal, endometrial, or other Lynch-associated cancers (cascade/familial testing)",
+    "Confirmation of a suspected germline pathogenic variant after abnormal tumor screening (MSI-high or IHC loss)"
+  ],
+  "example_scenarios": [
+    "A 42-year-old patient diagnosed with colorectal adenocarcinoma has tumor IHC showing loss of MSH2/MSH6; the clinician orders germline DNA sequencing of Lynch-associated genes to determine hereditary risk and need for family testing.",
+    "A 38-year-old woman with endometrial cancer and a family history of colon cancer in two first-degree relatives undergoes germline Lynch syndrome panel testing to guide future surveillance and risk-reduction decisions.",
+    "A patient with a personal history of colon cancer at age 50 and multiple relatives with colon and endometrial cancer is referred to genetic counseling and has germline sequencing of MMR genes for definitive diagnosis."
+  ],
+  "related_diagnoses": [
+    "Z15.09 - Genetic susceptibility to other malignant neoplasm (used for hereditary cancer testing)",
+    "Z80.0 - Family history of malignant neoplasm of digestive organs (family history of colorectal cancer)",
+    "C18.9 - Malignant neoplasm of colon, unspecified (personal history of colon cancer prompting testing)",
+    "C54.1 - Malignant neoplasm of endometrium (endometrial cancer associated with Lynch syndrome)",
+    "Z80.9 - Family history of malignant neoplasm, unspecified (used when family history documented but type unspecified)"
+  ],
+  "billing_considerations": "0238U is a PLA/U-code reported by the performing laboratory. Payers have variable coverage policies for hereditary cancer panels; require medical necessity documentation (personal/family history or abnormal tumor screening). Common denials arise from lack of supporting ICD-10 codes, absence of prior tumor testing when required by policy, or prior similar germline testing within the payer's frequency limit. Do not simultaneously bill other sequencing codes that duplicate the same analysis; check payer policies for bundling/duplicate testing rules. Some Medicare contractors have Local Coverage Determinations (LCDs) or may require prior authorization. Ensure the lab's CLIA certification and testing scope are acceptable to the payer.",
+  "documentation_requirements": "Medical record must include: clear indication/clinical rationale for testing (personal and/or family cancer history), relevant pathology reports (tumor IHC/MSI results if applicable), informed consent for genetic testing per institutional/payer requirements, clinical notes showing how results will impact management, test requisition/order, and the ordering provider's signature. If testing is done for cascade testing, documentation of proband result or family history is required.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory; used when the service is performed by a reference lab but billed by another entity (payer-specific acceptance varies).",
+    "59 - Distinct procedural service; rarely used for labs but may appear if payer requires distinction from another billed service (use conservatively).",
+    "26 / TC - Professional and technical component modifiers are generally not applicable for most PLA U-codes because the code represents the complete test, but may be used only if the payer specifically requires separating components and the lab documents separate billing responsibilities."
+  ],
+  "frequency_limitations": "Many payers limit hereditary germline testing to once per lifetime for the same clinical indication unless new clinical information arises or new technology/test expansion is justified. Medicare and some commercial payers may require prior tumor testing (MSI/IHC) or defined clinical criteria (age, family history) to establish medical necessity. Prior authorization is frequently required by commercial carriers.",
+  "typical_settings": [
+    "Independent molecular/genetics reference laboratories (commercial labs)",
+    "Hospital outpatient laboratories and pathology departments",
+    "Genetics clinics and cancer centers ordering send-out testing",
+    "Oncology outpatient practices ordering hereditary cancer testing"
+  ]
+}

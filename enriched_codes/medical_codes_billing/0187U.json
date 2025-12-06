@@ -1,0 +1,39 @@
+{
+  "code": "0187U",
+  "short_description": "Fy gnotyp ackr1 exons 1-2",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0187U is a proprietary laboratory analysis (PLA) molecular/genetic test code describing genotyping of the ACKR1 (Duffy, FY) gene specifically evaluating exons 1–2 to determine FY blood group alleles (e.g., FY*A, FY*B, FY*null) and relevant single-nucleotide variants. The service covers laboratory-based DNA analysis (PCR/sequencing or targeted genotyping) of patient or donor specimens to report Duffy blood group genotype and interpret clinical consequences for transfusion or obstetric management.",
+  "clinical_context": "ACKR1 (FY/Duffy) genotyping is performed when serologic blood group typing is ambiguous, when extended antigen matching is required (e.g., chronically transfused patients such as those with sickle cell disease or thalassemia), or for prenatal/obstetric evaluation of maternal alloimmunization risk (hemolytic disease of the fetus/newborn). Genotyping provides definitive antigen status when serology is unreliable (recent transfusion, positive direct antiglobulin test) and guides selection of antigen-negative blood products or fetal risk assessment.",
+  "common_use_cases": [
+    "Extended antigen matching for chronically transfused patients (e.g., sickle cell disease, thalassemia) to prevent alloimmunization",
+    "Evaluation of maternal or fetal Duffy (FY) genotype when there is a maternal anti-Fya or anti-Fyb antibody or discrepant serology",
+    "Resolution of discrepant or inconclusive serologic Duffy typing (recent transfusion, positive DAT, weak/missing antigen expression)",
+    "Donor or donor-recipient matching when serologic typing is unavailable or unreliable (e.g., molecular typing of blood bank donors)"
+  ],
+  "example_scenarios": [
+    "A 28-year-old pregnant woman has a history of an anti-Fya antibody detected in prenatal panel. Maternal ACKR1 genotyping (exons 1–2) is ordered to determine maternal FY genotype and estimate fetal risk; results guide need for fetal monitoring and possible in utero therapy.",
+    "A 22-year-old patient with sickle cell disease who receives chronic transfusions has a history of multiple alloantibodies and recent discrepant serologic results. Molecular genotyping of ACKR1 (exons 1–2) is ordered to determine true Duffy antigen status and select antigen-matched blood units.",
+    "A blood donor’s serologic typing yields an unexpected Duffy-negative result inconsistent with prior records. ACKR1 exons 1–2 genotyping is performed to confirm the donor’s molecular FY genotype before updating donor records and issuing units as FY-negative."
+  ],
+  "related_diagnoses": [
+    "D57.- (Sickle-cell disease) — chronic transfusion management/need for extended antigen matching",
+    "D56.- (Thalassemia and other hemoglobinopathies) — chronic transfusion patients",
+    "O36.5- / O36.0- series (Maternal care for known or suspected fetal problems / isoimmunization) — prenatal alloimmunization risk assessment",
+    "Z34.- (Supervision of normal pregnancy) when prenatal antibody or genotype testing is indicated",
+    "Z51.11 / Z51.89 (Encounter for antineoplastic chemotherapy / other aftercare) — as examples where transfusion planning or complex transfusion history may prompt genotyping"
+  ],
+  "billing_considerations": "0187U is a PLA (proprietary lab) code; payer acceptance and reimbursement vary — many payers require prior authorization and specific medical necessity documentation. If a payer does not recognize the PLA code they may request billing under an alternate molecular pathology CPT (e.g., 81479 unlisted molecular pathology) or deny payment; submit method documentation and test description with claims. The test is typically billed as a laboratory service by the performing (CLIA-certified) lab (technical component only) — do not append 26/TC in most circumstances. Common denials occur for lack of clinical indication (medical necessity), missing ordering provider/consent for genetic testing, or when testing is not performed in a certified lab. Check payer policies for bundling rules — some payers bundle multiple blood group genotyping assays or only pay once per transfusion episode or pregnancy.",
+  "documentation_requirements": "Order must include ordering provider, clinical indication (e.g., transfusion history, alloantibody identification, prenatal alloimmunization), specimen type and collection date/time, informed consent for genetic testing if required by state/payer, and relevant patient history (recent transfusions, previous antibody screen results). The laboratory report should state the method used (PCR, sequencing, targeted genotyping), exons analyzed (exons 1–2), variants detected, allele calls (FY*A/FY*B/FY*null), interpretation for antigen expression, and performing CLIA-certified laboratory name and CLIA number. Retain documentation of prior serology and transfusion records to support medical necessity.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory: use if the performing lab is an outside/reference lab and payer requires this modifier (payer-dependent)",
+    "91 — Repeat clinical diagnostic laboratory test: when the exact same test is repeated on the same day on the same patient (use per payer rules)",
+    "59 or X{EPSU} — Distinct procedural service: rarely applicable; may be used if multiple distinct molecular tests are performed the same day and payer requires a modifier to indicate distinct services (use cautiously and follow payer guidance)"
+  ],
+  "frequency_limitations": "Frequency limits are payer-specific. Common practice: single genotyping per patient per lifetime unless clinical status changes (e.g., new transfusion exposure, bone marrow transplant) or test panel expands — payers often deny repeat testing without documentation of changed clinical circumstances. For prenatal use, some payers limit testing to once per pregnancy or require documentation of maternal antibody or positive screening test. Medicare/local coverage determinations may not list specific PLA codes — require demonstration of medical necessity; verify prior authorization requirements.",
+  "typical_settings": [
+    "Reference commercial molecular laboratories and specialized blood bank/transfusion medicine labs",
+    "Hospital-based transfusion service / immunohematology reference laboratory",
+    "Academic medical centers with molecular diagnostics for blood group genotyping",
+    "Outpatient phlebotomy sites/physician offices for specimen collection (testing performed at central lab)"
+  ]
+}

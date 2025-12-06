@@ -1,0 +1,42 @@
+{
+  "code": "0723T",
+  "short_description": "Qmrcp w/o dx mri sm anat ses",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "0723T is a Category III (temporary) radiology code that describes a quantitative MR cholangiopancreatography (qMRCP) study performed without a diagnostic MRI small-anatomy series. It represents an MR-based, noninvasive imaging technique focused on quantitative evaluation of the biliary and pancreatic ductal system and periductal fluid signal characteristics, reported per session.",
+  "clinical_context": "qMRCP is performed to noninvasively evaluate anatomy and function of the biliary tree and pancreatic ducts, to detect or characterize bile duct stones, strictures, obstruction, ductal anomalies (e.g., pancreatic divisum), and to assess causes of cholestatic liver enzyme abnormalities or recurrent pancreatitis. It plays a role as a problem-focused imaging test that can guide need for endoscopic retrograde cholangiopancreatography (ERCP), surgical planning, or further diagnostic/therapeutic interventions.",
+  "common_use_cases": [
+    "Evaluation for suspected choledocholithiasis in patients with biliary-type pain and abnormal liver function tests (cholestatic pattern).",
+    "Assessment of biliary strictures or recurrent biliary obstruction in patients with prior biliary surgery or biliary stents.",
+    "Characterization of ductal anatomy in recurrent or idiopathic pancreatitis (e.g., to assess for pancreatic divisum).",
+    "Noninvasive follow-up imaging to evaluate resolution or progression of previously documented biliary obstruction when invasive procedures are being avoided or deferred.",
+    "Pre-procedural mapping of biliary/pancreatic ductal anatomy before ERCP, biliary drainage, or hepatobiliary surgery."
+  ],
+  "example_scenarios": [
+    "A 56-year-old female with right upper quadrant pain and elevated alkaline phosphatase and bilirubin. Ultrasound is inconclusive for common bile duct stones — qMRCP without diagnostic MRI small-anatomy series is ordered to evaluate for choledocholithiasis.",
+    "A 68-year-old male with prior cholecystectomy who presents with intermittent cholangitis and rising bilirubin. qMRCP is performed to evaluate for stricture at the hepatic duct confluence and to plan for possible ERCP or surgical intervention.",
+    "A 29-year-old patient with recurrent idiopathic pancreatitis undergoes qMRCP to noninvasively assess for pancreatic ductal anomalies (e.g., pancreatic divisum) that could explain recurrent episodes."
+  ],
+  "related_diagnoses": [
+    "K80.1 — Calculus of bile duct (choledocholithiasis)",
+    "K83.1 — Obstruction of bile duct",
+    "K86.1 — Other chronic pancreatitis",
+    "K85.9 — Acute pancreatitis, unspecified",
+    "R17 — Unspecified jaundice (or R17.9)"
+  ],
+  "billing_considerations": "0723T is a temporary/Category III code and may not be recognized or payable by all commercial or government payers — check payer-specific policies. Some payers require prior authorization or will deny if a diagnostic MR abdomen or other MRCP code is billed for the same encounter; do not bill duplicate MRCP services for the same anatomical coverage. Confirm whether the payer expects separate professional (26) and technical (TC) components or treats the T-code as global; many facilities must append 26/TC per payer rules. Common denials arise from lack of documented medical necessity (e.g., no abnormal labs or symptoms), billing both qMRCP and a full diagnostic abdominal MRI for the same anatomical region on the same date, and use of a temporary code not recognized in the payer's fee schedule.",
+  "documentation_requirements": "The medical record should include: the clinical indication and presenting symptoms (e.g., RUQ pain, abnormal LFTs, recurrent pancreatitis), relevant prior imaging or laboratory results, the ordering clinician's request/authorization, detailed imaging technique (sequences used, breath-hold or secretin use if applicable), clear statement that the study performed was qMRCP without diagnostic small-anatomy MRI series, the radiologist's interpreted findings and impression, comparison studies if available, and any prior-authorization or medical necessity documentation when required by the payer.",
+  "common_modifiers": [
+    "26 — Professional component (use only if payer separates professional/interpretive fees for this T-code)",
+    "TC — Technical component (use only if payer separates the technical/instrumentation fee)",
+    "59 — Distinct procedural service (when qMRCP is separately identifiable from another procedure performed the same day on a different anatomic region; use cautiously per payer guidance)",
+    "77 — Repeat procedure by same physician (if an identical qMRCP is repeated for a clinical reason on the same day and documentation supports repeat)",
+    "Q0/Q2 or specific payer-specific temporary modifiers — if required by payer policy for Category III codes (check payer guidance)"
+  ],
+  "frequency_limitations": "There is no universally published global frequency limit for 0723T, but Medicare and many commercial payers expect imaging to be medically necessary and reasonable in frequency — repeat qMRCPs may require documentation of new/worsening symptoms or change in clinical status. Prior authorization may be required for initial or repeat studies; repeated imaging without clinical change is a common reason for denial.",
+  "typical_settings": [
+    "Hospital outpatient radiology department / imaging center",
+    "Freestanding outpatient MRI center",
+    "Academic medical center radiology suite",
+    "Occasionally in advanced hospital-based or specialty imaging clinics (if dedicated MR equipment and expertise are available)"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "code": "G0432",
+  "short_description": "EIA HIV-1/HIV-2 screen",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "G0432 is a HCPCS screening code for an enzyme immunoassay (EIA) performed to detect HIV-1 and HIV-2 infection (antibody and/or antigen depending on the specific assay). It represents a screening-level laboratory test used to identify individuals who may be infected and require confirmatory testing. This code is intended for screening purposes (as opposed to diagnostic confirmatory tests) and is commonly used in outpatient and preventive-care settings.",
+  "clinical_context": "HIV screening with an EIA is performed to detect early or chronic HIV infection in asymptomatic individuals, to identify infection in persons with risk factors, and as part of prenatal, occupational exposure, or routine preventive care. Early detection allows linkage to care, initiation of antiretroviral therapy, reduction of transmission risk, and appropriate counseling and partner notification. Positive or reactive screening results require documented confirmatory testing (HIV-1/HIV-2 differentiation immunoassay or HIV RNA testing) and clinical follow-up.",
+  "common_use_cases": [
+    "Routine preventive screening during an annual exam for an adolescent or adult without symptoms",
+    "Initial prenatal visit screening for HIV (first trimester and additional screens later in pregnancy as required by payer/state)",
+    "Annual screening for persons at high risk (e.g., multiple sexual partners, MSM, injection drug users)",
+    "Baseline or post-exposure screening after documented occupational or non-occupational exposure to potentially infectious body fluids",
+    "Screening when ordering a broader STI panel (when payer permits separate payment)"
+  ],
+  "example_scenarios": [
+    "A 24-year-old presents for a routine physical and requests STI screening; the clinician performs an HIV-1/HIV-2 EIA screen and documents the screening intent and informed consent — G0432 billed with diagnosis Z11.4.",
+    "A 32-year-old at her first prenatal visit is screened for HIV using an EIA; documentation includes pregnancy status, informed consent as required by the state, and plan for confirmatory testing if reactive — G0432 billed with pregnancy-related screening diagnosis.",
+    "A 40-year-old patient with recent high-risk sexual exposure presents for STI testing; an HIV screening EIA is performed and the clinician orders immediate confirmatory testing for any reactive result — G0432 billed with Z20.6 or other exposure code."
+  ],
+  "related_diagnoses": [
+    "Z11.4 (Encounter for screening for HIV)",
+    "Z20.6 (Contact with and (suspected) exposure to HIV)",
+    "Z11.3 / Z11.59 (Encounter for screening for other sexually transmitted infections) — often used alongside HIV screening",
+    "R75 (Inconclusive laboratory evidence of HIV)",
+    "O98.7 (HIV disease complicating pregnancy, childbirth and the puerperium) — relevant in prenatal screening contexts"
+  ],
+  "billing_considerations": "Confirm payer-specific coding rules: some payers (including Medicare) have specific HCPCS/CPT preferences for HIV screening and may require G0432 for screening services while independent laboratories may bill CPT lab codes (e.g., 87389/86689 or equivalent) — do not double-bill the same service. Many payers limit screening frequency (see frequency_limitations) and may deny payment for duplicate tests without documented medical necessity (e.g., repeat testing within restricted timeframe). State laws may require special informed consent or counseling for HIV testing; missing consent can lead to denials or compliance issues. Reactive screens must be followed by confirmatory testing (different CPT codes) and appropriate documentation; failure to document confirmatory plans and counseling is a common denial/medical necessity pitfall. Ensure correct POS and that the performing entity (clinic vs independent lab) bills appropriately under CLIA and payer rules.",
+  "documentation_requirements": "Document the indication for screening (preventive, risk exposure, prenatal), informed consent if required by state or payer, date/time of test and specimen source, test method (EIA), screening result, patient notification and counseling (or attempts), and orders/arrangements for confirmatory testing if the screen is reactive. For repeat or multiple tests within a year, document the medical necessity/risk factors justifying additional testing. Include CLIA certificate number for the performing lab when required by payer.",
+  "common_modifiers": [
+    "26 (Professional component) — if billing only the physician interpretation/professional component and payer allows",
+    "TC (Technical component) — if billing only the facility/technical component and payer allows",
+    "59 (Distinct procedural service) — when the screening is separate and distinct from other services on the same day (use cautiously and meet modifier guidance)",
+    "91 (Repeat clinical diagnostic laboratory test) — when a repeat test is medically necessary on the same or subsequent date"
+  ],
+  "frequency_limitations": "Follow CDC screening guidance (at least once for ages 13–64; annually for persons at high risk). Medicare and many commercial payers commonly cover HIV screening annually for individuals at increased risk; some payers cover one baseline screening as a preventive service for low-risk individuals. Payers may limit payment for multiple routine screenings within a short interval unless clinical documentation supports medical necessity (e.g., recent exposure, symptoms, pregnancy, or occupational exposure). Check individual payer and state prenatal screening requirements for additional allowable tests during pregnancy.",
+  "typical_settings": [
+    "Physician office / primary care clinic",
+    "Obstetrics/gynecology and prenatal clinics",
+    "Public health clinics and community testing sites",
+    "Urgent care centers",
+    "Hospital outpatient laboratory or ambulatory care clinic"
+  ]
+}

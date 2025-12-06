@@ -1,0 +1,41 @@
+{
+  "code": "93325",
+  "short_description": "\"Doppler color flow add-on [if used in conjunction with 76825, 76826, 76827,76828, 93303, 93304, 93308]\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 93325 is an add-on code that reports the use of color flow Doppler imaging performed in conjunction with an ultrasound or echocardiography procedure. It is not a stand-alone service and is reported only when color Doppler is actively used to evaluate blood flow during another primary imaging procedure (for example, transthoracic echocardiography or certain obstetric/fetal ultrasound exams).",
+  "clinical_context": "Color flow Doppler provides a visual map of blood flow direction and relative velocity superimposed on gray-scale (2D) images, aiding detection and characterization of valvular regurgitation, stenosis jets, intracardiac shunts, and abnormal fetal or placental blood flow. It is used to supplement structural imaging to determine hemodynamic significance of lesions, guide clinical decision-making, and monitor progression or response to therapy.",
+  "common_use_cases": [
+    "Transthoracic echocardiogram (TTE) where color Doppler is used to evaluate suspected valvular regurgitation or intracardiac shunt",
+    "Limited or complete fetal echocardiography to assess suspected congenital heart defect or abnormal fetal cardiac flow patterns",
+    "Follow-up echocardiogram for known valvular heart disease to grade severity of regurgitation or stenosis using color flow",
+    "Post-procedural assessment (e.g., post valve repair/replacement or device closure) to evaluate residual flow or leaks"
+  ],
+  "example_scenarios": [
+    "A 65-year-old presents with a new holosystolic murmur. The cardiologist performs a transthoracic echo (93303/93304) and uses color flow Doppler to identify and grade mitral regurgitation — 93325 is billed as an add-on.",
+    "A 28-week gestation ultrasound shows an intracardiac echogenic focus and abnormal fetal heart rate; a fetal echocardiogram with color flow is performed (reported with the appropriate fetal echo primary code plus 93325) to evaluate for a septal defect or abnormal shunting.",
+    "A patient with prior mitral valve repair returns with dyspnea. A limited echocardiogram with color Doppler is done to assess for recurrent regurgitant jet; 93325 is appended to the primary echo code."
+  ],
+  "related_diagnoses": [
+    "R01.1 (Cardiac murmur)",
+    "I50.9 (Heart failure, unspecified)",
+    "I34.0 (Nonrheumatic mitral (valve) disorder) - commonly used for mitral regurgitation/prolapse",
+    "I42.0 (Dilated cardiomyopathy)",
+    "Q21.1 (Atrial septal defect) - congenital cardiac shunt evaluation (fetal/pediatric)"
+  ],
+  "billing_considerations": "93325 is an add-on code and may never be billed alone; it must be reported with the appropriate primary ultrasound/echocardiography CPT code (e.g., the provider-specified list). Some comprehensive echo codes already include Doppler/color flow in the base code per payer policy—verify local payer and LCD/NCD edits before billing. Common denials arise from: (1) billing 93325 without an appropriate primary code, (2) billing when the primary service description or payer policy already includes color Doppler, (3) insufficient documentation of performance or medical necessity, and (4) inappropriate unbundling attempts using modifiers such as 59 to bypass bundling edits.",
+  "documentation_requirements": "The medical record should document the indication/clinical reason for the study, that color flow Doppler was performed (explicit statement), images saved, key findings (e.g., direction of flow, jet location, color flow areas), quantitative measurements when applicable (velocity, pressure gradient, regurgitant jet area or vena contracta if performed), comparison to prior studies if available, identity of the interpreting physician, time/date, and a signed report with interpretation and clinical impression supporting medical necessity.",
+  "common_modifiers": [
+    "26 — Professional component (use when billing only the interpreting physician’s professional component)",
+    "TC — Technical component (use when billing only the facility/technical component)",
+    "52 — Reduced services (if the Doppler portion was performed but limited/reduced; document reason)",
+    "76 / 77 — Repeat procedure by same/different physician (when the Doppler study is repeated on the same day and documentation supports repetition)",
+    "59 — Distinct procedural service (use cautiously; should not be used to circumvent add-on billing rules or payer bundling edits)"
+  ],
+  "frequency_limitations": "There is no universally fixed numeric frequency limit in CPT for 93325, but Medicare and other payers require documentation of medical necessity for repeated examinations. Local Coverage Determinations (LCDs) often specify indications and acceptable intervals for repeat echocardiography or fetal echo; repeats without documented change in clinical status are common denial reasons. Verify each payer’s LCD/NCD for frequency guidance.",
+  "typical_settings": [
+    "Hospital outpatient cardiology/imaging department",
+    "Physician office / cardiology clinic (echocardiography lab)",
+    "Inpatient hospital (cardiology consults/bedside TTE)",
+    "Fetal echocardiography clinic / maternal-fetal medicine unit"
+  ]
+}

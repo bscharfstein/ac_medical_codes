@@ -1,0 +1,40 @@
+{
+  "code": "78494",
+  "short_description": "Heart image spect",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78494 describes a myocardial perfusion imaging study performed with single-photon emission computed tomography (SPECT) tomography. It represents a single tomographic nuclear medicine study of the heart (either a rest or a stress acquisition) and typically includes attenuation correction when performed; the code may be reported with separate technical (TC) and professional (26) components when appropriate.",
+  "clinical_context": "This nuclear cardiology test evaluates myocardial perfusion to detect ischemia and infarction, to assess extent and severity of coronary artery disease, and to help guide management decisions (medical therapy, revascularization). It is commonly used when patients present with chest pain, exertional symptoms, abnormal exercise ECGs, or as part of pre-operative cardiac risk assessment and viability testing following myocardial infarction.",
+  "common_use_cases": [
+    "Evaluation of chest pain or suspected coronary artery disease to detect reversible ischemia",
+    "Assessment of myocardial viability or infarct size after acute myocardial infarction",
+    "Pre-operative cardiac risk stratification for non-cardiac surgery in patients with limited functional capacity or multiple cardiac risk factors",
+    "Follow-up imaging after revascularization (PCI/CABG) when recurrent ischemia is suspected"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with new exertional chest pressure and an equivocal exercise ECG undergoes pharmacologic stress with SPECT myocardial perfusion imaging to evaluate for reversible ischemia; 78494 is billed for the tomographic acquisition (stress study).",
+    "A 70-year-old woman three months after an NSTEMI has persistent dyspnea and the cardiologist orders a rest SPECT perfusion scan to quantify infarct size and assess myocardial viability prior to considering revascularization; 78494 is billed for the tomographic rest acquisition.",
+    "A 58-year-old diabetic patient with poor exercise tolerance is scheduled for major noncardiac surgery; a pharmacologic stress SPECT myocardial perfusion study is performed for perioperative cardiac risk assessment and 78494 is billed for the single tomographic study."
+  ],
+  "related_diagnoses": [
+    "I20.9 - Angina pectoris, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I21.9 - Acute myocardial infarction, unspecified",
+    "R07.9 - Chest pain, unspecified",
+    "I50.9 - Heart failure, unspecified"
+  ],
+  "billing_considerations": "Report the TC modifier if billing only the technical component (scanner, technologist, radiopharmaceutical if included) and modifier 26 for the professional component (interpretation). Many payers reimburse the radiopharmaceutical separately under HCPCS A‑codes; verify payer rules. Avoid unbundling: the CPT descriptor may already include image processing or attenuation correction when performed. Common denials occur for lack of documented medical necessity (e.g., screening without symptoms or risk factors), missing or incomplete stress protocol documentation, improper use of modifiers (billing both TC and full global without appropriate split), and failure to bill radiopharmaceuticals per payer rules. If multiple myocardial perfusion studies are performed (rest and stress same day), confirm correct coding sequence and any add-on or additional-study codes as required by current CPT guidance and payers.",
+  "documentation_requirements": "The medical record should include the clinical indication and relevant history, type of study performed (rest or stress), stress protocol details (exercise or pharmacologic agent, dose, vitals and ECG response), radiopharmaceutical administered (agent name, dose, route, and lot if required), acquisition parameters and whether attenuation correction was used, images and written interpretation with findings (perfusion defects, location, severity, reversibility), comparison to prior exams when available, and the name and credentials of the interpreting physician. For pharmacologic stress tests, document contraindications or reasons for pharmacologic rather than exercise stress and any adverse reactions.",
+  "common_modifiers": [
+    "26 - Professional component (when only the physician interpretation is billed)",
+    "TC - Technical component (when only the technical component is billed)",
+    "59 or X{E,U,S,P} - Distinct procedural service modifiers when an unrelated service is performed same day (use cautiously and follow payer rules)",
+    "76/77 - Repeat procedure by same/another physician (when an identical procedure must be repeated for a clinical reason)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require documentation of medical necessity for each study; repeat MPI without interval change in clinical status is often denied. There is no universal time-based limit, but payers commonly require new symptoms or clinical change to justify repeat studies within 90 days to 2 years depending on circumstances. Preauthorization may be required by some payers for stress imaging, pharmacologic stress agents, or radionuclide use.",
+  "typical_settings": [
+    "Hospital outpatient imaging/nuclear medicine department",
+    "Freestanding nuclear cardiology or imaging center",
+    "Cardiology office-based imaging lab with SPECT capability",
+    "Ambulatory care centers that provide diagnostic nuclear imaging"
+  ]
+}

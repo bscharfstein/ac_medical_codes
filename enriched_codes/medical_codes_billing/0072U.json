@@ -1,0 +1,41 @@
+{
+  "code": "0072U",
+  "short_description": "Cyp2d6 gen cyp2d6-2d7 hybrid",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0072U is a Proprietary Laboratory Analysis (PLA) code for a molecular pharmacogenetic assay that detects CYP2D6 gene variants, specifically identifying CYP2D6–2D7 hybrid structural alleles and related copy-number changes to determine genotype and predicted metabolizer phenotype. The test typically reports allele(s), copy number (e.g., gene duplications, deletions, hybrid alleles), and an interpretation (poor, intermediate, normal/extensive, or ultrarapid metabolizer) to guide drug therapy decisions.",
+  "clinical_context": "CYP2D6 testing is performed as a pharmacogenomic tool to predict patient-specific metabolism of numerous medications (opioids, certain antidepressants, antipsychotics, tamoxifen, beta-blockers) that are metabolized by CYP2D6. Identification of hybrid alleles such as CYP2D6–2D7 is important because structural variants can alter enzyme function and are not detected by assays that only test single-nucleotide variants; accurate genotyping informs medication selection, dosing, and risk mitigation for adverse drug reactions or therapeutic failure.",
+  "common_use_cases": [
+    "Pre-therapy pharmacogenetic testing when initiating medications primarily metabolized by CYP2D6 (e.g., codeine, tramadol, certain SSRIs, tamoxifen).",
+    "Evaluation after an unexpected adverse drug reaction or lack of efficacy suspected to be related to altered CYP2D6 metabolism.",
+    "Oncology supportive care and treatment planning (e.g., tamoxifen metabolism in ER+ breast cancer).",
+    "Psychiatry medication management when selecting or dosing antidepressants/antipsychotics where CYP2D6 status affects serum levels and side-effect risk.",
+    "Pediatrics/ED assessment after unexpected respiratory depression with codeine or other opioids to determine ultrarapid metabolizer status."
+  ],
+  "example_scenarios": [
+    "A 45-year-old woman with ER+ breast cancer is planned for tamoxifen therapy; oncologist orders CYP2D6 testing including detection of hybrid alleles to determine whether tamoxifen metabolism may be impaired.",
+    "A 16-year-old patient presented to the ED with severe respiratory depression after prescribed codeine for tonsillectomy pain; clinician orders CYP2D6 testing to check for ultrarapid metabolizer genotype including gene duplications and hybrid alleles.",
+    "A 60-year-old patient treated for major depressive disorder has poor response and intolerable side effects on nortriptyline; psychiatrist orders comprehensive CYP2D6 genotyping (including CYP2D6–2D7 hybrid detection) to guide alternative medication selection or dose adjustment."
+  ],
+  "related_diagnoses": [
+    "F32.9 — Major depressive disorder, single episode, unspecified",
+    "C50.919 — Malignant neoplasm of unspecified site of unspecified female breast (breast cancer/tamoxifen consideration)",
+    "T88.7 — Unspecified adverse effect of drug or medicament",
+    "R52.9 — Pain, unspecified (opioid prescribing and pain management)",
+    "Z13.79 — Encounter for other genetic screening (pharmacogenetic testing)"
+  ],
+  "billing_considerations": "0072U is a PLA (proprietary) code; payer coverage and payment vary widely. Confirm payer-specific medical necessity criteria and prior authorization requirements before testing. Avoid duplicate billing with other CYP2D6 molecular codes or broader pharmacogenomic panel codes that include CYP2D6 — payers may deny as duplicate or bundled. Medicare/Medicaid local coverage determinations (LCDs) and commercial policies may require documentation of intended drug therapy, prior adverse reaction, or clinical indication. Ensure correct place-of-service, CLIA-certified performing lab and submission of the laboratory report when requested; common denials arise from insufficient clinical indication, lack of prior auth, missing documentation linking test to medication management, or testing too frequently without new clinical rationale.",
+  "documentation_requirements": "Order form with clinical indication (drug to be prescribed or adverse reaction history), signed request by ordering provider, relevant medication list and prior response/adverse events, patient identifiers and consent if required by institution, the laboratory report including method used (e.g., long-range PCR/NGS/CNV analysis), detected alleles and copy number (including identification of CYP2D6–2D7 hybrid), interpreted genotype-to-phenotype conversion, date performed, performing laboratory CLIA certification number, and the ordering/interpreting clinician's signature and clinical interpretation/actionable recommendations.",
+  "common_modifiers": [
+    "26 — Professional component (used if separate professional interpretation/report is billed apart from the performing laboratory; payer-dependent and often not accepted for routine lab PLA codes)",
+    "TC — Technical component (used if facility bills only the technical portion and a separate practitioner bills interpretation; payer-dependent)",
+    "90 — Reference laboratory (used by some payers when test is performed by an outside/reference lab; not universally accepted by Medicare)",
+    "59 — Distinct procedural service (rare; only when this specific molecular test is a distinct service from another concurrently billed test and documentation supports separate testing)"
+  ],
+  "frequency_limitations": "There is generally no universal time-based frequency limit specified for CYP2D6 genotyping, but many payers consider this a once-per-lifetime test unless there is a clear clinical reason for repeat testing (e.g., initial test was insufficient/inconclusive or new clinically relevant technology/assay is needed). Medicare and some commercial payers require documented medical necessity tied to current or planned medication management; prior authorization may be required. Repetitive testing without new clinical justification is a common denial reason.",
+  "typical_settings": [
+    "Independent/reference molecular diagnostic laboratories (send-out testing)",
+    "Hospital outpatient laboratories and molecular pathology labs",
+    "Oncology clinics (in-house or send-out testing for tamoxifen planning)",
+    "Psychiatry or pain-management clinics ordering send-out pharmacogenomic testing"
+  ]
+}

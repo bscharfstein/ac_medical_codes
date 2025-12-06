@@ -1,0 +1,39 @@
+{
+  "code": "0372U",
+  "short_description": "Nfct ds gu pthgn arg detcj",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0372U is a Proprietary Laboratory Analysis (PLA) molecular test code describing a nucleic acid–based assay to detect genitourinary infectious pathogens and/or associated antimicrobial resistance (ARG) markers in a clinical specimen. The code is used to report a laboratory-performed molecular diagnostic that identifies pathogen-specific genetic targets and resistance genes to guide targeted antimicrobial therapy for genitourinary infections.",
+  "clinical_context": "This assay is performed when clinicians need rapid, specific identification of genitourinary pathogens and their resistance determinants to inform appropriate antimicrobial selection — for example in complicated or recurrent urinary tract infections (UTIs), sexually transmitted infections (STIs) with treatment failure, or institutional outbreaks. The test supports antimicrobial stewardship by identifying resistance markers (e.g., macrolide, fluoroquinolone, beta-lactam resistance genes) that change empiric therapy.",
+  "common_use_cases": [
+    "Recurrent or complicated urinary tract infection where prior empiric therapy has failed and resistance testing is needed to guide next-line antibiotics",
+    "Suspected or confirmed Neisseria gonorrhoeae or Mycoplasma genitalium infection with clinical treatment failure to detect resistance-associated mutations",
+    "Catheter-associated UTI or long-term care outbreak investigation to identify resistant genitourinary organisms and track transmission",
+    "Pre-treatment testing in high-risk patients (e.g., pregnant patients, immunocompromised) when rapid identification of pathogen and resistance profile will alter management"
+  ],
+  "example_scenarios": [
+    "A 68-year-old nursing home resident with a catheter develops fever and pyuria after failing two courses of ciprofloxacin; clinician orders the molecular genitourinary pathogen/resistance test to identify the organism and presence of fluoroquinolone-resistance genes to select an effective antibiotic.",
+    "A 28-year-old female with recurrent symptomatic cystitis who previously had an ESBL-producing E. coli cultured; the provider orders the molecular panel to detect common ESBL (e.g., CTX-M) and other resistance genes to avoid ineffective empiric therapy.",
+    "A 24-year-old male with persistent urethral discharge after standard therapy for gonorrhea; molecular ARG testing is ordered to detect known N. gonorrhoeae resistance mutations to guide second-line treatment."
+  ],
+  "related_diagnoses": [
+    "N39.0 - Urinary tract infection, site not specified",
+    "N30.00 / N30.9 - Acute cystitis (acute cystitis, unspecified)",
+    "N34.1 - Urethritis, unspecified",
+    "A54.01 - Gonococcal infection of lower genitourinary tract (or other specific STI codes when applicable)",
+    "Z16.11 / Z16.2 (when documented) - Personal history or evidence of antimicrobial resistance (use if applicable and allowable by payer policy)"
+  ],
+  "billing_considerations": "0372U is a PLA/molecular laboratory code and must be billed as the specific test performed; do not substitute generic organism codes. Confirm payer coverage for the PLA code — some payers require preauthorization, local coverage determinations (LCDs) or will deny PLA codes if considered investigational. Avoid duplicate billing for the same molecular analysis or billing organism identification codes (e.g., culture or sequencing) that may be considered bundled; many payers consider molecular resistance testing and pathogen panel separate only if distinct validated assays were run. Common denials arise from lack of documented medical necessity, inappropriate specimen type, missing CLIA certification/performing lab identification, or billing the test under an incorrect code. For Medicare/Medicaid, check whether the PLA is listed in the payer’s payment database and if payment is restricted by an LCD or NCD.",
+  "documentation_requirements": "Medical record must contain: (1) a specific clinical indication and medical necessity for the test (symptoms, treatment failure, outbreak investigation, pregnancy risk, immunocompromise); (2) order date/time and ordering clinician; (3) specimen type, collection date/time, and chain-of-custody if required; (4) test performed name and methodology (molecular amplification/sequencing) and the performing laboratory (with CLIA certificate number if required by payer); (5) test result with interpretation and how it affected management (recommended or changed antibiotic therapy). Retain documentation for prior antibiotic treatments and culture results if used to justify the new molecular test.",
+  "common_modifiers": [
+    "90 - Reference laboratory: use if the performing laboratory is an outside/reference lab billing through the ordering provider (pay attention to payer rules about modifier 90)",
+    "91 - Repeat clinical diagnostic laboratory test: use when an identical test is repeated on the same patient on the same day for monitoring (payers vary on acceptance)",
+    "None/limited use of -TC/-26: laboratory PLA codes typically represent the entire service; most labs should not append -TC or -26. Check payer-specific guidance."
+  ],
+  "frequency_limitations": "No universal Medicare frequency limit for PLA codes — coverage and frequency are payer-specific. Many payers require documentation of medical necessity for repeat testing (e.g., change in clinical status or treatment failure). Some insurers limit repeat molecular resistance testing within a specified interval unless there is documented treatment failure or new exposure; check local coverage determinations (LCDs) and the payer’s laboratory policy.",
+  "typical_settings": [
+    "Hospital outpatient laboratory / clinical microbiology laboratory",
+    "Independent reference laboratory performing high-complexity molecular testing",
+    "Large health system molecular diagnostics lab",
+    "Public health laboratory (for outbreak/investigation testing)"
+  ]
+}

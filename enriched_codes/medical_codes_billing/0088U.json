@@ -1,0 +1,39 @@
+{
+  "code": "0088U",
+  "short_description": "Trnsplj kdn algrft rej 1494",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0088U is a proprietary laboratory analytic (PLA) code that represents a molecular diagnostic assay designed to evaluate kidney (renal) transplant allograft rejection risk or presence using gene expression or other molecular markers. The test is performed on patient blood (or occasionally urine/tissue depending on the assay) and provides diagnostic or surveillance information about immune-mediated rejection of a transplanted kidney.",
+  "clinical_context": "This assay is used in the post‑transplant management of kidney transplant recipients to detect or monitor acute or chronic allograft rejection, to help distinguish rejection from other causes of graft dysfunction (for example infection or drug toxicity), and to guide decisions about need for biopsy or changes in immunosuppression. It is typically ordered when there is clinical concern for rejection (rising creatinine, proteinuria, development of donor‑specific antibodies) or as part of protocol surveillance programs in transplant centers.",
+  "common_use_cases": [
+    "Evaluation of unexplained rise in serum creatinine or decline in graft function to assess likelihood of immune‑mediated rejection prior to biopsy",
+    "Protocol surveillance in stable kidney transplant recipients to identify subclinical rejection risk",
+    "Monitoring response to anti‑rejection therapy after treatment for acute rejection",
+    "Adjunct to donor‑specific antibody (DSA) testing when differentiating antibody‑mediated rejection vs cellular rejection vs non‑immune causes"
+  ],
+  "example_scenarios": [
+    "A 42‑year‑old kidney transplant recipient presents with a gradual increase in serum creatinine over 2 weeks. The transplant team orders the 0088U molecular rejection assay to determine the probability of immune‑mediated rejection before proceeding to an invasive biopsy.",
+    "A stable kidney transplant patient at 6 months post‑transplant undergoes protocol surveillance testing that includes the molecular allograft rejection assay (0088U) to screen for subclinical rejection in the absence of symptoms or creatinine change.",
+    "A patient recently treated for acute cellular rejection is re‑tested with the molecular assay to assess molecular response to therapy and help guide tapering of augmented immunosuppression."
+  ],
+  "related_diagnoses": [
+    "T86.11 - Rejection of kidney transplant (kidney transplant rejection)",
+    "Z94.0 - Kidney transplant status",
+    "N18.9 - Chronic kidney disease, unspecified (used when CKD underlies graft dysfunction)",
+    "N17.9 - Acute kidney failure, unspecified (when acute dysfunction prompts evaluation)",
+    "T86.10 - Failure and rejection of transplanted kidney, unspecified"
+  ],
+  "billing_considerations": "0088U is a PLA (proprietary laboratory) code and should be billed with the appropriate laboratory place of service and specimen source. Many commercial payers and Medicare contractors apply specific coverage policies for molecular transplant rejection assays — preauthorization or Local Coverage Determinations (LCDs) may apply. Common denials arise from lack of documented medical necessity, use for screening without protocol/justification, or when payer considers the specific assay experimental/investigational. Do not duplicate-bill similar transplant assays (payer may bundle or consider alternative molecular panels as overlapping). If the specimen is sent to an outside reference laboratory, include appropriate reference lab billing indicator or modifier per payer rules.",
+  "documentation_requirements": "Medical record must include: transplant history (date and type of transplant), current clinical indication for the test (rising creatinine, protocol surveillance, DSA positivity, symptoms), relevant lab values (creatinine trend, urine findings), prior biopsy results if available, donor‑specific antibody testing when applicable, specimen source and collection details, and clinician’s plan for how the assay result will affect management. Retain test requisition and laboratory report in the chart. For payers requiring prior authorization, documentation of approval or trial of alternative diagnostics should be retained.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: when an outside independent laboratory performed the test and billing flows through the ordering provider (use per payer rules)",
+    "91 - Repeat clinical diagnostic laboratory test: when the exact same test is repeated on the same day or short interval and payer allows repeat testing (document reason)",
+    "None/Not typically used -26/TC: professional (26) and technical (TC) modifiers generally are not applicable to clinical laboratory PLA codes because labs bill global laboratory services; consult payer guidance"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer. Medicare and many commercial plans require demonstration of medical necessity (new/worsening graft dysfunction, DSA positivity, or protocol surveillance per transplant center policy) and may limit routine repeat testing without change in clinical status. Prior authorization may be required for surveillance use; repeated tests may be denied if performed too frequently without documented clinical rationale.",
+  "typical_settings": [
+    "Independent clinical/reference laboratory (specialty molecular lab)",
+    "Hospital outpatient laboratory (transplant center labs)",
+    "Transplant clinic or transplant center (ordering location; testing typically performed offsite)",
+    "Academic medical center molecular diagnostics laboratory"
+  ]
+}

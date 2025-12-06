@@ -1,0 +1,39 @@
+{
+  "code": "0413U",
+  "short_description": "Onc hl neo opt gen mapg dna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0413U is a proprietary laboratory analyte (PLA) code used to report an optical genome mapping-based DNA test performed for oncology/hematology neoplasms. The assay detects structural variants (large insertions/deletions, translocations, copy‑number changes and complex rearrangements) across the genome to complement or replace conventional cytogenetic analysis in neoplastic disorders.",
+  "clinical_context": "This service is performed to identify clinically relevant chromosomal structural abnormalities in patients with suspected or confirmed hematologic malignancies (e.g., acute leukemias, myelodysplastic syndromes, chronic myeloproliferative neoplasms) where detection of translocations, gene fusions, CNVs or complex karyotypes influences diagnosis, risk stratification, prognosis and targeted therapy selection. It is commonly used when conventional karyotype or FISH are nondiagnostic or when more comprehensive genome-wide structural variant detection is required.",
+  "common_use_cases": [
+    "Newly diagnosed acute leukemia requiring comprehensive cytogenetic/fusion detection for risk stratification and treatment planning",
+    "Myelodysplastic syndrome or suspected MDS with normal or equivocal conventional cytogenetics but ongoing clinical concern for cryptic rearrangements",
+    "Relapsed or refractory hematologic malignancy when prior testing was noninformative or to reassess clonal evolution",
+    "Pre‑transplant cytogenetic workup when complete structural variant characterization is needed to inform donor selection and prognostication"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old patient presents with pancytopenia and 30% myeloblasts on bone marrow aspirate. Conventional karyotype is reported as normal; the oncologist orders optical genome mapping (0413U) to detect cryptic fusions/deletions that would change treatment and prognosis.",
+    "A 45‑year‑old with relapsed acute lymphoblastic leukemia after first‑line therapy undergoes optical genome mapping because prior FISH and targeted NGS did not identify driver rearrangements; mapping reveals a novel fusion informing eligibility for a targeted agent or clinical trial.",
+    "A 70‑year‑old with progressive cytopenias and suspected MDS has nondiagnostic metaphase cytogenetics due to poor mitotic yield. Optical genome mapping is ordered to identify structural variants and copy‑number alterations to support a diagnosis and risk stratification."
+  ],
+  "related_diagnoses": [
+    "C92.0 - Acute myeloblastic leukemia",
+    "C91.0 - Acute lymphoblastic leukemia",
+    "D46.9 - Myelodysplastic syndrome, unspecified",
+    "C92.1 - Chronic myelogenous leukemia",
+    "C90.0 - Multiple myeloma"
+  ],
+  "billing_considerations": "0413U is a PLA/proprietary genomic test code that is often subject to variable payer coverage and prior authorization requirements; many payers consider optical genome mapping investigational or require documentation that standard cytogenetics/FISH/NGS were inadequate. Avoid double‑billing for essentially the same analytic purpose (e.g., billing this test and a full cytogenetic panel for the same clinical question) unless documentation supports both. Common denial reasons include lack of documented medical necessity, wrong or non‑permitted specimen type, lack of CLIA certification for the performing lab on the claim, failure to obtain prior authorization when required, and duplicate testing without justification. Check payer policy for bundling with other molecular or cytogenetic tests and whether technical (TC)/professional (26) split billing is permitted for the performing laboratory.",
+  "documentation_requirements": "Medical record must include: clinical indication and signs/symptoms or diagnosis motivating the test; prior cytogenetic/FISH/NGS results when applicable (to justify need for mapping); specimen type, collection and accession information; signed test requisition and ordering provider information; CLIA‑certified performing laboratory and method description; and a final laboratory report with methodology, results, interpretation, and clinical significance (including how results impact diagnosis/treatment). If germline risk exists, documentation of patient consent or genetic counseling should be present.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: may be used by some payers to indicate testing performed by an outside/reference lab (payer acceptance varies)",
+    "91 - Repeat clinical diagnostic laboratory test: when an identical test is repeated on the same date of service for quality control or verification (use only when payer allows)",
+    "59 - Distinct procedural service: rarely applicable; may be used only if the service is clinically distinct from other billed services on the same day and supported by documentation (many payers do not accept 59 for lab PLA codes)"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer. Many payers will authorize one comprehensive structural‑variant mapping per diagnostic episode (new diagnosis or documented disease progression/relapse). Repeat testing typically requires clear clinical rationale (e.g., relapse, clonal evolution). Medicare/local coverage determinations (LCDs) or private payer policies may restrict routine use and require prior authorization and documentation that conventional methods were inadequate.",
+  "typical_settings": [
+    "Independent/central reference molecular and cytogenetic laboratories",
+    "Academic medical center molecular diagnostics laboratories",
+    "Hospital outpatient laboratory or hospital-based molecular pathology service",
+    "Specialized commercial genomic testing laboratories"
+  ]
+}

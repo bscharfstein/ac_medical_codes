@@ -1,0 +1,40 @@
+{
+  "code": "82947",
+  "short_description": "Assay glucose blood quant [only when billed with ICD-10-CM code Z13.1]",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 82947 describes a quantitative measurement of blood glucose using a reagent strip (point-of-care/fingerstick) or equivalent method. This code is used to report a single, discrete blood glucose assay performed at the point of care or in the lab when not reported as part of a larger chemistry panel.",
+  "clinical_context": "Blood glucose testing is performed to screen for, diagnose, or monitor disorders of glucose metabolism (for example diabetes, hypoglycemia, or impaired fasting glucose). Point-of-care glucose assays provide rapid results used for immediate clinical decision-making (insulin dosing, evaluation of symptomatic hypoglycemia/hyperglycemia, screening during preventive visits) and must be correlated with clinical assessment and follow-up laboratory testing when indicated.",
+  "common_use_cases": [
+    "Fingerstick glucose for symptomatic hypoglycemia or hyperglycemia in the ED or clinic",
+    "Point-of-care glucose measurement for glycemic monitoring of a known diabetic patient during an office visit",
+    "Screening blood glucose during a preventive visit for an at‑risk adult (use ICD-10 Z13.1 or payer-required screening code)",
+    "Pre‑operative glucose check as part of immediate pre-op assessment when not bundled into other pre-op lab panels"
+  ],
+  "example_scenarios": [
+    "A 55-year-old obese patient presents for an annual preventive exam; clinician orders a fingerstick glucose for diabetes screening. Claim would include 82947 and ICD-10 Z13.1 (if the payer accepts the screening diagnosis).",
+    "A 68-year-old known type 2 diabetic presents with dizziness and shakiness; a point-of-care fingerstick glucose is performed to assess for hypoglycemia and reported with 82947 and an appropriate diabetes or symptom code (e.g., E11.9 or R73.9).",
+    "A patient in urgent care with suspected infection has a fingerstick glucose to assess metabolic status; 82947 is billed with the presenting symptom code (e.g., R65.20 for severe sepsis if applicable) or an appropriate glucose-related diagnosis."
+  ],
+  "related_diagnoses": [
+    "Z13.1 - Encounter for screening for diabetes mellitus (screening scenario)",
+    "E11.9 - Type 2 diabetes mellitus without complications (diabetes monitoring)",
+    "R73.9 - Hyperglycemia, unspecified or abnormal glucose (detecting abnormal results)",
+    "R71.0 / R73.01 - (Use R73.01 Impaired glucose tolerance / or R73.9 depending on documentation) "
+  ],
+  "billing_considerations": "Do not bill 82947 separately when the glucose measurement is performed as part of a chemistry panel (eg, BMP/CMP: CPT 80048/80053/80051) — those panels generally bundle glucose. Payers vary on payment for point-of-care glucose testing: some treat single glucose tests as part of the visit and deny separate payment, others pay the lab service. Many payers require an ICD-10 code that supports medical necessity (screening vs diagnostic/monitoring); using Z13.1 without meeting payer screening criteria can cause denial. Hospital outpatient and facility claims may have lab services bundled into APC/facility payment. Include the performing laboratory's CLIA certificate number on claims where required (Medicare and many payers require it). Common denials: missing/incorrect ICD-10 for medical necessity, duplicate billing when glucose included in a panel, missing CLIA number, or billing as a separate service when payer considers it integral to an E/M visit.",
+  "documentation_requirements": "Order or documented clinical indication for the test (screening, surveillance, or symptomatic evaluation), date/time of specimen collection, specimen source (capillary/fingerstick vs venous), method/reagent used (test strip, device name), numeric result and units, interpretation or follow-up plan when abnormal, name/identity of person performing test, and the CLIA certificate number (lab/facility) when required by payer. For screening claims, document risk factors or screening justification per payer policy.",
+  "common_modifiers": [
+    "QW - CLIA-waived test (used when payer accepts this modifier to indicate waived testing; follow payer guidance)",
+    "91 - Repeat clinical diagnostic laboratory test (used when same test is repeated on the same day for clinical reasons)",
+    "90 - Reference laboratory (used if the specimen was sent to an outside laboratory for testing)",
+    "59 or XE/XU/XS - Distinct procedural service (rarely used; only when two procedures are reported and documentation supports distinct services)"
+  ],
+  "frequency_limitations": "No national CPT-imposed frequency limit, but payers commonly set limits for screening tests (for example annual or every 1–3 years depending on risk). Some payers require documented risk factors or a physician order to cover screening glucose; others will deny screening glucose billed with Z13.1 if policy does not cover routine screening. Check individual payer policies and Medicare local coverage determinations for allowed frequency and required documentation.",
+  "typical_settings": [
+    "Physician office / primary care clinic (point-of-care fingerstick)",
+    "Urgent care and emergency department (rapid assessment)",
+    "Hospital inpatient units and observation (POC monitoring)",
+    "Long-term care / nursing facility (bedside monitoring)",
+    "Pre-operative assessment clinics or ambulatory surgery centers (if not bundled into other pre-op labs)"
+  ]
+}

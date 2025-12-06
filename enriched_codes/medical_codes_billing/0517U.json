@@ -1,0 +1,40 @@
+{
+  "code": "0517U",
+  "short_description": "Ther rx mntr 80+ psyactiv rx",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0517U is a Proprietary Laboratory Analyses (PLA) code for a broad therapeutic drug monitoring (TDM) assay that measures concentrations of more than 80 psychoactive medications (e.g., antidepressants, antipsychotics, mood stabilizers, anxiolytics) in a patient specimen (typically blood/serum/plasma or urine). The result provides quantitative (or semi-quantitative, depending on the assay) drug levels to support dose optimization, adherence assessment, and detection of potentially toxic concentrations or drug interactions in patients receiving psychotropic therapy.",
+  "clinical_context": "This assay is used in psychiatric and general medical care when monitoring psychotropic medication therapy is needed to ensure efficacy, safety, and adherence. It is particularly useful for patients on complex polypharmacy regimens, those with suboptimal clinical response, suspected toxicity or overdose, or when drug interactions or variable pharmacokinetics (age, renal/hepatic impairment) may alter expected drug levels. Results guide clinicians in dosing adjustments, switching agents, and investigating nonadherence or unexpected adverse effects.",
+  "common_use_cases": [
+    "Assessing adherence and explaining lack of clinical response in a patient on multiple antidepressants or antipsychotics",
+    "Evaluating suspected toxicity or adverse effects (excess sedation, delirium, cardiac symptoms) in a patient on psychotropic polypharmacy",
+    "Guiding dose adjustment during initiation or titration of psychotropic medications in patients with renal/hepatic impairment or unusual pharmacokinetics",
+    "Monitoring potential drug–drug interactions when a new medication (e.g., strong CYP inhibitor/inducer) is added to a psychotropic regimen",
+    "Confirmatory testing in suspected intentional or unintentional overdose involving psychoactive medications"
+  ],
+  "example_scenarios": [
+    "A 45-year-old woman with major depressive disorder prescribed sertraline and bupropion reports worsening depressive symptoms and erratic sleep; the clinician orders the panel to check blood levels to assess adherence and possible subtherapeutic concentrations before switching therapy.",
+    "A 62-year-old man with schizoaffective disorder on clozapine and a concomitant CYP1A2 inhibitor presents with excessive sedation and orthostatic hypotension; the broad psychoactive drug panel is ordered to detect elevated antipsychotic levels and other contributing medications.",
+    "A 28-year-old patient in opioid use disorder treatment on methadone maintenance becomes increasingly sedated after a primary care provider starts a benzodiazepine; the panel is used to detect co-prescription or non-prescribed psychoactive agents contributing to CNS depression."
+  ],
+  "related_diagnoses": [
+    "F32.9 - Major depressive disorder, single episode, unspecified",
+    "F33.1 - Major depressive disorder, recurrent, moderate",
+    "F20.9 - Schizophrenia, unspecified",
+    "F41.1 - Generalized anxiety disorder",
+    "F11.20 - Opioid dependence, uncomplicated (relevant when monitoring opioids/maintenance therapy)"
+  ],
+  "billing_considerations": "0517U is a PLA/laboratory test code and payers treat coverage variably. Common payer considerations include: requirement for documented medical necessity (reason for testing, medication list, clinical signs/symptoms), prior authorization for proprietary panels, and possible denial if considered screening or not clearly tied to management decisions. Do not duplicate-bill with other quantitative drug assays for the same drug(s) on the same date; some payers may bundle TDM with other lab services or deny as experimental if the panel is considered investigational. Medicare may require documentation that the test is reasonable and necessary; local contractors may have specific policies. Check payer policies for coverage, allowable frequency, specimen requirements, and billing guidance for reference labs (modifier 90) or physician interpretation (modifier 26) where applicable.",
+  "documentation_requirements": "Order must include: clinical indication/medical necessity, current medication list (including doses and start dates), specimen type and collection date/time, signs/symptoms prompting testing (e.g., toxicity, nonresponse), prior drug levels if available, and treating provider signature. The laboratory report should document assay methodology, analytes tested, quantitative results (with reference/therapeutic ranges where available), any limitations (cross-reactivity, metabolites not distinguished), and interpretive comments if provided. Retain documentation of prior authorizations and communications with payers if required.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: when the test is performed by a different laboratory and the performing lab bills separately",
+    "91 - Repeat clinical diagnostic test: when a repeat test is clinically indicated and performed on the same day to obtain a more accurate result (use per payer policy)",
+    "26 - Professional component: only if a separately billable physician interpretation is provided and payer allows split billing (uncommon for most clinical labs)"
+  ],
+  "frequency_limitations": "Frequency and medical necessity expectations vary by payer. Most payers expect TDM only when it will affect management (dose change, suspected toxicity, initiation/titration, adherence concerns) rather than routine periodic screening; routine repeated testing without clinical reason may be denied. Some payers limit coverage to a specified interval (e.g., once per medication change or once per specified number of days) or require prior authorization for repeat or panel testing. Check specific Medicare Administrative Contractor and commercial payer policies for limits and documentation requirements.",
+  "typical_settings": [
+    "Reference laboratory / commercial clinical laboratory (sent-out tests)",
+    "Hospital outpatient laboratory (when performed in-house)",
+    "Psychiatry clinic or behavioral health center (specimen collection, sent-out testing)",
+    "Inpatient hospital (when clinically indicated for acute management)"
+  ]
+}

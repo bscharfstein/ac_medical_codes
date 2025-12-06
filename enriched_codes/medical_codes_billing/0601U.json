@@ -1,0 +1,38 @@
+{
+  "code": "0601U",
+  "short_description": "Nfct ds pji alys 11 bmrks ia",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0601U is a proprietary laboratory analyte panel code describing a multiplex immunoassay-based laboratory test that analyzes a panel of 11 biomarkers intended to aid in the diagnosis of periprosthetic joint infection (PJI). The code represents the laboratory analytic service (reporting of the 11-marker panel result) rather than imaging or surgical procedure and is billed by the performing CLIA-certified laboratory.",
+  "clinical_context": "This test is ordered when a clinician suspects periprosthetic joint infection in a patient with a joint prosthesis (hip, knee, shoulder, etc.) to improve diagnostic accuracy beyond routine tests such as ESR/CRP, synovial fluid cell count and culture. The multi‑biomarker panel can help differentiate infectious from non-infectious causes of prosthetic joint pain, guide decision-making about aspiration, antibiotic therapy, and timing/type of revision surgery, and may be used preoperatively or intraoperatively as part of an infection workup.",
+  "common_use_cases": [
+    "Evaluation of suspected periprosthetic joint infection in a patient with painful prosthetic joint and elevated inflammatory markers.",
+    "Preoperative diagnostic workup prior to planned revision arthroplasty to confirm or exclude infection.",
+    "Adjunct to synovial fluid analysis and culture when prior cultures are negative or when fastidious organisms are suspected.",
+    "Assessment when clinical presentation is equivocal (e.g., low-grade infection or indolent organisms) and imaging/lab tests are inconclusive."
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient with a painful total knee arthroplasty 2 years after implantation presents with swelling and elevated CRP; clinician orders synovial aspiration plus the 11‑marker PJI panel (0601U) to augment culture and cell count results.",
+    "A 75-year-old patient undergoing workup for loosening of a hip prosthesis with intermittent fevers and normal plain radiographs; the surgeon orders the PJI biomarker panel preoperatively to determine whether a single-stage or two-stage revision is indicated.",
+    "A patient with prior negative synovial fluid cultures but persistent symptoms: the clinician orders the multi-marker immunoassay (0601U) to evaluate for an occult/low-grade PJI before initiating long-term antibiotics."
+  ],
+  "related_diagnoses": [
+    "T84.50XA — Infection and inflammatory reaction due to internal joint prosthesis, initial encounter (periprosthetic joint infection)",
+    "M00.9 — Pyogenic arthritis, unspecified (septic arthritis)",
+    "T81.4XXA — Infection following a procedure, initial encounter (post-procedural infection related to arthroplasty)",
+    "T84.8XXA — Other complications of internal orthopaedic prosthetic devices, implants and grafts (used for prosthesis complication workups)"
+  ],
+  "billing_considerations": "Verify payer coverage before billing; many payers treat novel multi‑biomarker panels as high‑cost new tests and may require prior authorization or deny as investigational if local coverage/clinical utility is not established. Use the PLA/U code (0601U) as assigned by the test manufacturer/lab; do not attempt to crosswalk to an unrelated CPT chemistry code. Ensure proper linkage to an appropriate ICD-10 diagnosis that documents clinical suspicion of PJI. Common denials arise from lack of medical necessity documentation, duplicate testing within a short interval, or performance outside a permitted laboratory scope (e.g., non‑CLIA certified site). If the specimen is sent to a reference lab, some payers expect modifier 90 (reference lab) or vendor-specific billing — check payer policy.",
+  "documentation_requirements": "Medical record must document clinical indication for the test (symptoms, physical findings, elevated inflammatory markers, imaging findings), date/time and type of specimen collected (e.g., synovial fluid), ordering provider signature, test result report and interpretation, and how results influenced clinical management. Include prior/concurrent diagnostic studies (ESR/CRP, synovial cell count, cultures, imaging) to support medical necessity. Maintain CLIA certificate and lab test method/validation documentation at the performing laboratory.",
+  "common_modifiers": [
+    "90 — Reference laboratory; use when the service is performed by a separate reference laboratory (confirm payer acceptance of modifier 90).",
+    "91 — Repeat clinical diagnostic laboratory test; use when an identical test is repeated on the same patient under accepted clinical circumstances within a short period (check payer rules).",
+    "59 — Distinct procedural service; rarely used for laboratory tests but may be applied if payer instructs to unbundle services when multiple related procedures are reported on the same date (use with caution and appropriate documentation)."
+  ],
+  "frequency_limitations": "There is no universally published Medicare frequency for this specific U-code — payers often allow one panel per diagnostic episode of suspected PJI and may deny repetitive or screening use without documented change in clinical status. Many payers treat new/high-cost molecular or multi‑marker tests as limited to situations where standard testing (culture, synovial fluid analysis) is inconclusive or inadequate — prior authorization may be required. Check local coverage determinations and individual commercial payer policies for defined frequency and medical necessity criteria.",
+  "typical_settings": [
+    "Reference/central clinical laboratory (most common)",
+    "Hospital outpatient laboratory (when intraoperative or preoperative testing coordinated with hospital services)",
+    "Hospital inpatient (ordered by inpatient teams when evaluating suspected PJI)",
+    "Orthopedic clinics or physician offices that send specimens to a CLIA‑certified reference lab"
+  ]
+}

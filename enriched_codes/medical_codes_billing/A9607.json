@@ -1,0 +1,38 @@
+{
+  "code": "A9607",
+  "short_description": "Lutetium lu 177 vipivotide",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "HCPCS code A9607 identifies the radiopharmaceutical lutetium Lu 177 vipivotide (commonly Pluvicto), a PSMA-targeted lutetium-177 radioligand used for therapeutic radiation delivery to prostate-specific membrane antigen (PSMA)–expressing prostate cancer cells. This code represents the drug product used in targeted radionuclide therapy and is reported in addition to the procedure/administration services and any required imaging or handling charges.",
+  "clinical_context": "Lutetium Lu 177 vipivotide is used to treat patients with PSMA-positive metastatic castration-resistant prostate cancer (mCRPC), delivering beta-emitting radiation to PSMA-expressing tumor cells while sparing most normal tissues. It is employed after standard systemic therapies (for example androgen receptor pathway inhibitors and/or chemotherapy) in patients whose tumors demonstrate PSMA uptake on PET imaging, and it plays a role in prolonging disease control and palliation of metastatic symptoms.",
+  "common_use_cases": [
+    "Therapeutic administration for PSMA-PET positive metastatic castration-resistant prostate cancer after prior systemic therapy failure.",
+    "Targeted radionuclide therapy for symptomatic bone or nodal metastases with confirmed PSMA expression.",
+    "Repeat dosing in a patient receiving a series of lutetium Lu 177 vipivotide administrations per the product dosing schedule (up to the approved number of cycles).",
+    "Compassionate or off-label use authorized by a payer/physician in selected clinical scenarios when supported by documentation and approvals."
+  ],
+  "example_scenarios": [
+    "A 72-year-old man with mCRPC who progressed after abiraterone and docetaxel has a PSMA PET/CT showing high PSMA expression in bone and lymph node metastases; the oncologist orders lutetium Lu 177 vipivotide therapy and the facility bills A9607 for the drug product used during the outpatient infusion.",
+    "A 65-year-old man with symptomatic bone metastases from prostate cancer, refractory to standard hormonal therapy, has documented PSMA-avid lesions on PSMA PET imaging and receives a scheduled 7.4 GBq (per FDA dosing guidance) lutetium Lu 177 vipivotide infusion — the drug is reported with A9607 and separate administration/room charges are billed."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate (primary diagnosis for PSMA-targeted therapy)",
+    "C79.51 - Secondary malignant neoplasm of bone (common metastatic site in mCRPC)",
+    "C79.82 - Secondary malignant neoplasm of liver",
+    "C79.81 - Secondary malignant neoplasm of lung"
+  ],
+  "billing_considerations": "Verify payer-specific coding rules: some payers require A9607 to be reported per dose, per millicurie, or linked to a J-code/NDC mapping—confirm the payer's unit-of-measure requirement. Bill the drug separately from radiopharmaceutical administration/infusion services (e.g., appropriate CPT administration codes); do not double-bill supplies routinely bundled into inpatient stays or bundled radiation therapy packages. Common denials arise from lack of documented PSMA-PET positivity, absence of prior therapy documentation when required by payer policy, missing NDC/lot information, or failure to report discarded drug (JW modifier) when applicable. Check local coverage determinations (LCDs) and prior authorization requirements—many payers require prior authorization and specific eligibility criteria be met.",
+  "documentation_requirements": "Include the PSMA PET/CT report documenting PSMA-avid disease, prior systemic therapy history and rationale for lutetium therapy, signed informed consent discussing risks/benefits, treatment plan specifying dose and cycle schedule, administration record with date/time/route/volume, drug vial lot number/NDC and units dispensed, amount administered and amount discarded (if any), supervising physician name and credentials, and any pre/post treatment labs (CBC, renal/hepatic function) and toxicity monitoring notes.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/not administered (use when part of drug vial is discarded and record discarded amount in chart).",
+    "JZ - No drug was discarded (used where applicable by payer guidance).",
+    "XE/XU/XR/XE-like modifiers - Distinct procedural service modifiers may be used per payer rules when administration is separate from other services (check local rules).",
+    "CQ - Service provided under protocol/research (if applicable and allowed by payer; many payers require prior authorization for investigational uses)."
+  ],
+  "frequency_limitations": "FDA-approved dosing is typically a fixed activity (for example, 7.4 GBq / ~200 mCi) every ~6 weeks for up to six doses — many payers will mirror this schedule for coverage and require documentation of response/toxicity between cycles. Prior authorization often requires demonstration of prior systemic therapy and PSMA-PET positivity; payers may limit frequency or number of cycles to the approved regimen. Always check the specific payer LCD/NCD for coverage caps, required intervals, and reauthorization criteria.",
+  "typical_settings": [
+    "Hospital outpatient oncology infusion or nuclear medicine clinic",
+    "Free-standing outpatient infusion centers affiliated with cancer centers",
+    "Academic medical centers with nuclear medicine/radiopharmacy capability",
+    "Specialty nuclear medicine departments that can handle radiopharmaceutical preparation and radioactive waste management"
+  ]
+}

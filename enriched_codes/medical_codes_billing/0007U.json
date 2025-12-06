@@ -1,0 +1,40 @@
+{
+  "code": "0007U",
+  "short_description": "Rx test prsmv ur w/def conf",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0007U is a Proprietary Laboratory Analyses (PLA) code that describes a combined urine drug testing service where a presumptive (screening) urine assay is performed and a definitive confirmatory test (usually chromatographic/mass spectrometric confirmation) is reflexively performed when indicated. The code is used to report the single laboratory service that encompasses the initial screen and the confirmatory testing rather than billing the two procedures separately.",
+  "clinical_context": "This service is performed to detect and confirm the presence of drugs or drug metabolites in a patient’s urine, commonly used in substance use disorder evaluation, pain-management monitoring, emergency overdose evaluation, and forensic/occupational testing. The reflex confirmatory component provides specificity and legally defensible results when an initial immunoassay or other screening test is positive or otherwise equivocal, guiding clinical management (e.g., toxicity treatment, medication adjustment, behavioral health interventions).",
+  "common_use_cases": [
+    "Monitoring adherence to prescribed controlled substances in chronic pain management (opioid contract monitoring) when an initial urine screen is positive or unexpected",
+    "Emergency department evaluation of suspected overdose or intoxication when a rapid screen is positive and confirmation is required for treatment decisions or documentation",
+    "Assessment of patients in substance use disorder treatment programs when screening tests require definitive confirmation for treatment planning or reporting",
+    "Forensic or occupational testing when a screening test is positive and chain-of-custody confirmatory testing is required"
+  ],
+  "example_scenarios": [
+    "A 48-year-old patient on long-term opioid therapy has a urine immunoassay that is positive for oxycodone; the lab reflexes to definitive LC-MS/MS confirmation to verify the presence and quantify oxycodone metabolites for compliance documentation.",
+    "A 26-year-old brought to the ED with altered mental status screens positive for multiple substances on a point-of-care urine screen; the laboratory performs reflex confirmatory testing to identify specific drugs to guide management.",
+    "A patient enrolled in a methadone maintenance program has an unexpectedly positive screening result for fentanyl; the specimen is sent for confirmatory GC-MS to validate the finding before programmatic action is taken."
+  ],
+  "related_diagnoses": [
+    "Z51.81 (Encounter for therapeutic drug monitoring)",
+    "Z79.891 (Long term (current) use of opiate analgesic)",
+    "F11.20 (Opioid dependence, uncomplicated)",
+    "Z13.89 (Encounter for screening for other disorder — e.g., drug screening)",
+    "R78.89 (Other specified abnormal findings of blood chemistry — e.g., unexpected drug screen result)"
+  ],
+  "billing_considerations": "0007U is a PLA (proprietary) laboratory code; payers vary in recognition and payment—verify payer-specific coverage and pricing. Many payers will only allow confirmatory testing when there is a documented positive or indeterminate screening test or clear medical necessity; billing the presumptive screen and confirmation separately may lead to denials if the PLA code is intended to represent the entire reflex service. For Medicare/Medicaid and many commercial plans, ensure the lab has appropriate CLIA certification and any required FDA/EUA authorizations. Common denials occur for missing physician orders, lack of documented medical necessity, absence of chain-of-custody for forensic testing, or incorrect use of multiple codes for a single bundled service.",
+  "documentation_requirements": "Medical record must contain a dated, written or electronic order from an authorized provider specifying the reason for the test; documentation of the initial screen result and the indication for confirmatory testing (e.g., positive/indeterminate screen); specimen collection details (date/time, collector identity), specimen identification and custody (for forensic/employment testing), method of confirmatory testing (e.g., GC-MS, LC-MS/MS) and numeric results/cutoffs, and clinician interpretation/impact on patient management. For legal or occupational testing, maintain full chain-of-custody and consent documentation.",
+  "common_modifiers": [
+    "91 — Repeat clinical diagnostic laboratory test (use when the same test is repeated on the same day for a legitimately new sample or to repeat confirmation)",
+    "90 — Reference (outside) laboratory (use when a laboratory bills on behalf of another laboratory that performed the test)",
+    "QW — CLIA waived test (rarely applicable; only if the test component is CLIA-waived and payer requires modifier; confirmatory components are generally non-waived)",
+    "TC / 26 — Technical component / Professional component (typically not used for standalone clinical lab billing because labs usually bill the technical component only; include only if payer requires separation and lab/provider share billing)"
+  ],
+  "frequency_limitations": "Many payers require medical necessity for each repeat test and may limit frequency (for example, routine monitoring may be limited to a set interval unless clinical change is documented). Confirmatory testing is often reimbursed only when a presumptive screen is positive or when legally required; routine reflex confirmatory testing without documented indication may be denied. Always check individual payer policy for frequency edits, prior authorization requirements, and billing limits.",
+  "typical_settings": [
+    "Hospital or health system clinical laboratories (inpatient and outpatient)",
+    "Reference or commercial laboratories (where proprietary PLA tests are commonly performed)",
+    "Emergency departments and urgent care settings (specimen collection with lab confirmation at reference lab)",
+    "Outpatient pain management or addiction treatment clinics (ordered by treating clinician)"
+  ]
+}

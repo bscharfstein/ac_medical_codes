@@ -1,0 +1,40 @@
+{
+  "code": "0598U",
+  "short_description": "Gi ibs igg antb 18food items",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT code 0598U is a Proprietary Laboratory Analyses (PLA) code that describes a laboratory assay measuring IgG antibodies to a panel of 18 food antigens intended to evaluate food-related immune responses in patients with gastrointestinal complaints (commonly marketed as an IgG food sensitivity/intolerance panel for GI/IBS). The code represents the analytic service performed by a clinical laboratory (high-complexity testing at a reference lab) that produces a quantitative/qualitative report of IgG reactivity to the 18 specified foods.",
+  "clinical_context": "This test is ordered in patients with chronic gastrointestinal symptoms (bloating, abdominal pain, altered bowel habits) where clinicians are exploring non–IgE-mediated food reactions, possible food intolerances, or triggers contributing to irritable bowel syndrome (IBS) symptom burden. It is used as an adjunct to clinical history and elimination/rechallenge trials; however, IgG food testing is controversial — many allergy/immunology and gastroenterology societies and payers consider it of limited clinical validity for diagnosing true food allergy and may regard it as investigational for guiding therapy.",
+  "common_use_cases": [
+    "Patient with chronic IBS symptoms (e.g., bloating, abdominal pain, irregular stools) where clinician is investigating potential food triggers to guide elimination diet",
+    "Patient with persistent non–IgE-mediated GI symptoms after standard workup (negative celiac screening, normal inflammatory markers) where food intolerance is suspected",
+    "Patient seeking targeted dietary modification (elimination/reintroduction) after recurrent postprandial symptoms to identify foods potentially associated with symptom flares",
+    "Research or specialty clinic assessment of food-associated immune responses in IBS or functional GI disorder populations (protocol-driven use)"
+  ],
+  "example_scenarios": [
+    "A 34-year-old female with a 2-year history of IBS-D (frequent loose stools, bloating, crampy abdominal pain) has had negative celiac serology and normal colonoscopy; clinician orders 0598U to identify potential food intolerances to inform a targeted elimination diet.",
+    "A 45-year-old male with chronic postprandial bloating and intermittent abdominal pain despite empiric lactose reduction and trials of low-FODMAP diet — clinician orders IgG panel to investigate other possible food-related triggers before referral to dietitian for supervised elimination/rechallenge.",
+    "A 28-year-old patient with episodic abdominal pain and diarrhea after meals, without evidence of IgE-mediated allergy, requests further testing; clinician documents symptom–food temporal association and orders 0598U to assist in designing a monitored elimination plan."
+  ],
+  "related_diagnoses": [
+    "K58.9 - Irritable bowel syndrome without diarrhea (or use more specific K58.0/K58.1 variant as applicable)",
+    "K58.0 - Irritable bowel syndrome with diarrhea",
+    "K52.9 - Noninfective gastroenteritis and colitis, unspecified",
+    "R19.7 - Diarrhea, unspecified",
+    "R10.9 - Unspecified abdominal pain"
+  ],
+  "billing_considerations": "0598U is a PLA (U-code) for a proprietary laboratory panel and typically is billed by the performing laboratory (often a reference lab). Major payers (including many Medicare contractors) and professional societies often categorize IgG food panels as experimental or not medically necessary for diagnosing food allergy — expect denials if the chart lacks clear medical necessity. Do not conflate IgG testing with standard allergy (IgE) testing; if ordering both, ensure distinct medical rationale. Verify payer-specific coverage and coding guidance because some payers require a specific CPT/HCPCS lab code mapping, prior authorization, or will not reimburse PLA codes. Common denials occur for insufficient documentation of symptoms linking foods to clinical presentation, use for general screening, or when used as sole basis for prolonged elimination diets. If the specimen is sent to an outside/reference lab, the performing lab should bill — use modifier 90 (reference lab) only when payer requires it on the submitter's claim; do not append professional/technical split modifiers (26/TC) for routine lab tests unless payer specifically directs.",
+  "documentation_requirements": "Order must include: relevant history (duration and nature of GI symptoms), prior diagnostic workup and results (e.g., celiac serology, inflammatory markers, stool studies), clinical rationale for IgG testing and how results will influence management (e.g., planned elimination-rechallenge and dietitian follow-up), signed lab requisition, specimen source and date, and the laboratory report with interpretation and documented plan-of-care based on results. For payer coverage, document why alternative, guideline-recommended testing or management is inadequate or not appropriate in this patient.",
+  "common_modifiers": [
+    "90 - Reference laboratory service: when the specimen is forwarded and the outside/reference lab performs the 0598U testing (use only if payer requires).",
+    "91 - Repeat clinical diagnostic laboratory test: when the test is repeated on the same day or as serial testing per payer policy (use per payer rules).",
+    "QW - CLIA waived test modifier (rare): only applicable if a payer specifically requires it and the performing test is CLIA-waived (unlikely for this proprietary high-complexity panel).",
+    "Do not routinely use 26 or TC - laboratory tests are typically billed as complete services by the performing lab; professional/technical split modifiers are generally not appropriate."
+  ],
+  "frequency_limitations": "There is no universal CMS frequency rule for this PLA code, but many payers restrict repeat testing and consider the panel investigational; repeats are often denied unless there is a clear clinical change or documented need. Prior authorization may be required. As a best practice, limit repeat testing to clinically meaningful intervals (for example, only after a failed elimination/rechallenge or significant change in symptoms, commonly months rather than weeks) and follow individual payer policies.",
+  "typical_settings": [
+    "Outpatient physician office (specimen collection with shipment to reference lab)",
+    "Reference clinical laboratory (analytic testing performed here)",
+    "Hospital outpatient laboratory (specimen collected onsite, testing may be sent out)",
+    "Specialty gastroenterology or allergy/immunology clinics (as part of evaluation)"
+  ]
+}

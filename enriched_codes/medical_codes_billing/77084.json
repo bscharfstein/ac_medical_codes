@@ -1,0 +1,40 @@
+{
+  "code": "77084",
+  "short_description": "Magnetic image bone marrow",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 77084 is the code used to report magnetic resonance imaging (MRI) specifically targeted at evaluating bone marrow. It represents a noninvasive MRI study performed to visualize marrow composition, infiltration, edema, or replacement and includes the radiologist’s interpretation; components may be billed as professional (-26) or technical (-TC) as appropriate.",
+  "clinical_context": "Bone marrow MRI is performed when marrow pathology is suspected or must be characterized — for example to detect metastatic disease to bone, marrow infiltration from hematologic malignancy (multiple myeloma, leukemia), marrow edema/contusion after trauma, or avascular necrosis. It plays a role in staging, treatment planning, response assessment, and in clarifying abnormalities seen on plain radiographs, CT, or nuclear medicine bone scans.",
+  "common_use_cases": [
+    "Staging and detection of osseous metastases in patients with known malignancy (e.g., breast, prostate, lung cancer)",
+    "Evaluation for multiple myeloma or other hematologic marrow infiltrative disorders when lab/imaging suggest marrow disease",
+    "Assessment of suspected avascular necrosis (osteonecrosis) of the hip or other joints",
+    "Further characterization of focal marrow lesion or unexplained bone pain after inconclusive X-ray/CT/nuclear bone scan"
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with recently diagnosed prostate cancer presents with persistent left hip pain and an abnormal bone scan showing increased uptake; bone marrow MRI is ordered to evaluate for metastatic involvement.",
+    "A 59-year-old woman with anemia, elevated serum protein electrophoresis, and unexplained bone pain undergoes bone marrow MRI to assess for focal marrow lesions consistent with multiple myeloma.",
+    "A 35-year-old patient with chronic groin pain and normal radiographs but progressive symptoms undergoes MRI bone marrow of the proximal femur to evaluate for early avascular necrosis."
+  ],
+  "related_diagnoses": [
+    "C79.51 - Secondary malignant neoplasm of bone",
+    "C90.00 - Multiple myeloma not having achieved remission (or other multiple myeloma codes C90.*)",
+    "M87.0 - Idiopathic osteonecrosis (avascular necrosis) of bone",
+    "C91.9 - Leukemia, unspecified (or other leukemia codes when marrow involvement is suspected)",
+    "M54.5 - Low back pain (when marrow study is performed for back pain evaluation)"
+  ],
+  "billing_considerations": "Verify whether the MRI bone marrow study is reported as a distinct service or is considered part of a larger MRI of an anatomic region (many payers bundle studies covering the same anatomic area). Use professional (-26) and technical (-TC) components appropriately; obtain prior authorization when required for advanced imaging. Common denials occur for lack of documented medical necessity, absence of prior authorization, or when the study is billed inappropriately as separate from an overlapping MRI (NCCI edits). If contrast is administered, document indication and renal function; some payers may require separate coding/charge for contrast material (and J-codes for injectable agents).",
+  "documentation_requirements": "Indication and clinical history supporting the need for marrow MRI; prior relevant imaging and why MRI is needed; anatomic area(s) scanned; technique (MRI sequences, with/without gadolinium contrast, specification if fat-suppressed or diffusion-weighted imaging performed); radiologist’s findings and impression linking results to the clinical question; documentation of informed consent for contrast if used and recent renal function when required by facility/payer; technical component details if billing TC/26 separately (e.g., equipment, technologist, time).",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when only the radiologist’s service is billed",
+    "TC - Technical component when facility/equipment/technologist costs are billed separately",
+    "RT / LT - Right or left when applicable for laterality (if payer requires)",
+    "59 or XU/XS/XE - Distinct procedural service modifiers when MRI bone marrow is truly distinct from other services performed same day (ensure appropriate documentation to support distinctness)"
+  ],
+  "frequency_limitations": "Many payers (including Medicare Advantage plans) require demonstration of medical necessity for repeat MRI studies and may require prior authorization for initial or repeat bone marrow MRI. There is no universally fixed time interval in Medicare policy, but frequent repeats without interval change in clinical status or new findings commonly trigger denials; document new symptoms, progression, or treatment response to support repeat imaging.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding outpatient imaging center",
+    "Academic medical center/radiology department",
+    "Inpatient hospital when ordered for admitted patients"
+  ]
+}

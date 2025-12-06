@@ -1,0 +1,39 @@
+{
+  "code": "0002U",
+  "short_description": "Onc clrct 3 ur metab alg plp",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0002U is a Proprietary Laboratory Analyses (PLA) code describing a multi‑analyte, algorithmic laboratory test that analyzes urinary metabolites to aid in oncologic detection or monitoring. The code covers the performance and reporting of the specific proprietary urine metabolite panel and its computational algorithm (analytic and interpretive components) rather than individual analyte measurements.",
+  "clinical_context": "This assay is used in oncology settings where a noninvasive urine‑based metabolic signature may help detect cancer, stratify risk, or monitor for recurrence/progression. It is typically used as an adjunct to clinical assessment, imaging, and standard diagnostic tests (e.g., cystoscopy, PSA testing) when a urine‑based molecular/metabolomic result could influence diagnostic or surveillance decisions.",
+  "common_use_cases": [
+    "Evaluation of patients with unexplained hematuria or other urinary symptoms when a urine‑based cancer screen may help triage need for cystoscopy or imaging",
+    "Surveillance for recurrence in patients with prior urothelial carcinoma (bladder/upper tract) where a noninvasive test may reduce frequency of invasive procedures",
+    "Adjunctive testing in patients with indeterminate findings on imaging or cytology to help guide next diagnostic steps",
+    "Triage of patients with elevated tumor markers (e.g., rising PSA) when a urine metabolite signature could support further urologic workup"
+  ],
+  "example_scenarios": [
+    "A 63‑year‑old male with new gross hematuria and negative urine cytology — the clinician orders the urine metabolite algorithm panel to help determine likelihood of urothelial carcinoma before scheduling invasive cystoscopy.",
+    "A 71‑year‑old patient with a history of non‑muscle invasive bladder cancer undergoing surveillance — urine is sent for the proprietary metabolomic algorithm to assess for biochemical evidence of recurrence and potentially defer immediate cystoscopy.",
+    "A 58‑year‑old male with borderline elevated PSA and lower urinary tract symptoms — clinician orders the urine metabolite panel as an adjunctive, noninvasive test to better risk‑stratify need for prostate biopsy or advanced imaging."
+  ],
+  "related_diagnoses": [
+    "C67.9 - Malignant neoplasm of bladder, unspecified",
+    "C61 - Malignant neoplasm of prostate",
+    "R31.0 - Gross hematuria",
+    "Z85.5 - Personal history of other malignant neoplasm of urinary organs (history of bladder cancer)",
+    "R97.1 - Elevated prostate specific antigen [PSA]"
+  ],
+  "billing_considerations": "0002U is a PLA (proprietary) code — payers vary widely in coverage and reimbursement; many commercial and public payers may consider the test investigational or deny without documented medical necessity. This code is billed for the complete proprietary assay/report; do not separately bill for component analyte CPT codes unless specifically instructed by the performing lab. Ensure CLIA certification of the performing lab and check payer policies for required prior authorization. Common denials arise from lack of documented indication, billing as routine screening, or billing both the PLA code and its component analyte codes. When the test is performed as a send‑out, some payers require modifier 90 (reference laboratory) or other payer‑specific modifiers — verify with each payer.",
+  "documentation_requirements": "Include a written order with clinical indication and ICD‑10 diagnosis code, relevant history (symptoms such as hematuria, prior cancer history, surveillance interval), prior imaging/cytology/biopsy results, specimen source and collection date/time, consent (if required by lab or payer), the full laboratory report (including algorithm/interpretation), and any documentation of prior authorization or medical necessity determinations. Maintain linkage between test result and subsequent clinical decisions (e.g., deferred cystoscopy, biopsy performed) to support medical necessity.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (used by some payers when the test is a send‑out; payer dependent)",
+    "91 - Repeat clinical diagnostic laboratory test (use when same test is repeated on the same day and payer allows)",
+    "52 - Reduced services (rare; only if lab provides a reduced or limited service and payer permits)"
+  ],
+  "frequency_limitations": "Frequency limits are payer‑specific. Many payers will deny routine/screening use or limit testing to defined clinical indications (e.g., new hematuria, surveillance after treated malignancy). Medicare and many commercial carriers may require documentation of medical necessity and prior authorization; repetitive testing without interval clinical change is commonly denied. Confirm coverage policy and allowable frequency with each payer before billing.",
+  "typical_settings": [
+    "Independent clinical reference laboratory (send‑out)",
+    "Hospital outpatient laboratory (when the hospital partners with the proprietary lab)",
+    "Urology clinic or specialty practice as a send‑out test",
+    "Academic medical center/oncology practice participating in clinical programs or validated testing agreements"
+  ]
+}

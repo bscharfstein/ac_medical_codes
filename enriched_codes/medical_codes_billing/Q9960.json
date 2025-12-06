@@ -1,0 +1,40 @@
+{
+  "code": "Q9960",
+  "short_description": "\"HOCM 200-249mg/ml iodine,1ml\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "Q9960 is an HCPCS Level II supply code that identifies high-osmolar iodinated contrast media (HOCM) with an iodine concentration of 200–249 mg iodine per milliliter, reported per 1 mL unit. It is used to report the actual contrast material supplied/used during radiologic procedures (CT, fluoroscopy, angiography, etc.) when this specific concentration of HOCM is administered.",
+  "clinical_context": "Iodinated contrast media are administered to increase radiographic density difference between structures and to opacify blood vessels and body cavities for diagnostic imaging. HOCM at 200–249 mgI/mL may be chosen for certain fluoroscopic studies, angiographic procedures, or situations in which the listed concentration or an ionic, higher-osmolar preparation is specifically indicated or available; its role is to improve visualization of vascular structures, organs and lesions to guide diagnosis and/or intervention.",
+  "common_use_cases": [
+    "CT angiography or contrast-enhanced CT when the documented product used is an HOCM in the 200–249 mgI/mL range",
+    "Fluoroscopic studies (e.g., myelography, intravenous urography) where a specific HOCM concentration is selected",
+    "Conventional diagnostic angiography or certain interventional radiology procedures when that specific iodinated concentration is used",
+    "Situations in which a facility/supplier must bill the exact contrast product and volume (per mL) separate from the imaging CPT code, per payer requirements"
+  ],
+  "example_scenarios": [
+    "A 62-year-old with acute flank pain and suspected obstructing renal calculus undergoes a contrast-enhanced CT abdomen; the technologist documents administration of 75 mL of an HOCM agent at 240 mgI/mL — the facility bills Q9960 with 75 units (1 unit = 1 mL).",
+    "A patient presents with limb ischemia and undergoes diagnostic lower extremity conventional angiography using an HOCM product at 200 mgI/mL; the radiology department records 40 mL administered and bills Q9960 for 40 units with the imaging service.",
+    "During a fluoroscopic myelogram the physician requests a specific iodinated agent in the 200–249 mgI/mL range; 10 mL are used and the outpatient facility bills Q9960 × 10 units with supporting documentation."
+  ],
+  "related_diagnoses": [
+    "R10.9 - Abdominal pain, unspecified (indication for CT abdomen/pelvis with contrast)",
+    "N20.0 - Calculus of kidney (suspected stone with CT/urography)",
+    "I63.9 - Cerebral infarction, unspecified (possible indication for contrast-enhanced neuroimaging or angiography)",
+    "I20.9 - Angina pectoris, unspecified (indication for coronary or peripheral angiography/CTA)",
+    "K35.80 - Unspecified acute appendicitis (reason for contrast-enhanced CT to evaluate acute abdomen)"
+  ],
+  "billing_considerations": "Q9960 is a supply-level HCPCS code reported per milliliter (1 unit = 1 mL); bill the exact number of mL used. Payer policies vary widely: some payers reimburse contrast material separately, others bundle contrast into the imaging procedure payment — verify local/ payer-specific rules before expecting separate payment. Common denials occur when billed volume does not match documentation, the concentration code does not match the agent used, a supplier invoice/NDC/lot number is not available on request, or the payer considers the contrast included in the global payment for the imaging CPT. Avoid unbundling attempts (billing contrast separately when payer policy bundles it) and ensure correct HCPCS code (wrong concentration range or LOCM vs HOCM mismatch will result in denials).",
+  "documentation_requirements": "Medical record must document: name of contrast agent (brand/generic), concentration (mgI/mL) or match to Q9960 concentration range, exact volume administered in mL, route of administration, lot number/manufacturer (or copy of supplier invoice available on request), date/time of administration, ordering clinician and clinical indication for contrast-enhanced study, any premedication for contrast allergy and any adverse reaction and management. For payer audit, keep supplier invoice/packing slip correlating billed units to purchased product.",
+  "common_modifiers": [
+    "No universal modifier is required specifically for Q9960 in most claims; use of professional/technical modifiers (26/TC) applies to CPT imaging services, not the contrast supply code.",
+    "JW (Drug wastage) — rarely used and payer-dependent; only use if the payer specifically permits reporting of wasted contrast product and requires JW reporting for supplies (confirm payer policy).",
+    "If the contrast is billed by an outpatient facility on a UB-04, include the appropriate revenue code for contrast material per facility billing rules (payer-dependent) rather than attaching typical CPT modifiers."
+  ],
+  "frequency_limitations": "There is no nationally mandated frequency limit encoded in the HCPCS code itself; frequency and medical necessity are determined by clinical indication and payer policy. Many payers will review repeated administrations within a short timeframe for medical necessity and documentation of benefit. Some payers may not pay separately for contrast when provided as part of a bundled imaging service, effectively limiting separate payment.",
+  "typical_settings": [
+    "Hospital outpatient radiology or imaging departments",
+    "Freestanding outpatient imaging centers / independent radiology centers",
+    "Interventional radiology suites (hospital or outpatient)",
+    "Physician offices or clinics that perform contrast-enhanced imaging",
+    "Ambulatory surgical centers when contrast-enhanced imaging is performed"
+  ]
+}

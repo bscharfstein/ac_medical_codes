@@ -1,0 +1,40 @@
+{
+  "code": "0362U",
+  "short_description": "Onc pap thyr ca rna 82&10",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0362U is a Proprietary Laboratory Analysis (PLA) code for an RNA-based molecular assay designed to detect an oncologic/papillary thyroid carcinoma gene-expression signature. The test analyzes RNA from thyroid tissue or cytology specimens to assist in diagnosis or risk stratification for papillary thyroid carcinoma using a defined multi-gene panel.",
+  "clinical_context": "This molecular assay is used when cytology or initial pathology is indeterminate or when additional molecular information will change management (for example, deciding between surveillance and surgery). It addresses evaluation of thyroid nodules and suspected papillary thyroid carcinoma by providing gene-expression–based probability/risk of malignancy and can supplement cytology, ultrasound, and clinical findings in treatment planning.",
+  "common_use_cases": [
+    "Indeterminate FNA cytology (Bethesda III/IV/AUS/FLUS) where additional molecular risk stratification is needed to guide surgical vs conservative management",
+    "Evaluation of a suspicious thyroid nodule on ultrasound with nondiagnostic or equivocal cytology",
+    "Adjunct testing when deciding on extent of surgery in patients with cytology suspicious for papillary thyroid carcinoma",
+    "Assessment of recurrent or residual thyroid disease when standard pathology/cytology is inconclusive"
+  ],
+  "example_scenarios": [
+    "A 45-year-old woman has a 1.8 cm thyroid nodule. FNA cytology returns AUS (atypia of undetermined significance). The clinician orders an RNA-based molecular panel (0362U) to help determine the likelihood of papillary carcinoma and whether to proceed to diagnostic lobectomy.",
+    "A 62-year-old man with a 2.5 cm nodule and indeterminate cytology on two separate FNAs. Imaging is suspicious but not definitive; molecular RNA testing is performed to guide the decision between total thyroidectomy and active surveillance.",
+    "A patient with prior hemithyroidectomy presents with a new suspicious lesion in the remaining lobe; cytology is equivocal and an RNA expression assay is used to clarify malignant potential before recommending repeat surgery."
+  ],
+  "related_diagnoses": [
+    "R22.1 - Localized swelling, mass and lump, neck (thyroid nodule)",
+    "D34 - Benign neoplasm of thyroid gland",
+    "C73 - Malignant neoplasm of thyroid gland (when used to evaluate/confirm malignancy)",
+    "D44.0 - Neoplasm of uncertain behavior of thyroid gland",
+    "E04.1 - Nontoxic single thyroid nodule (or other appropriate benign thyroid disorder codes)"
+  ],
+  "billing_considerations": "0362U is a PLA (proprietary) molecular pathology code typically billed by the performing laboratory as a clinical laboratory test. Payors vary: some accept the PLA code and reimburse, others require prior authorization or will adjudicate under molecular pathology or genetic testing policies. Common denials occur for lack of documented medical necessity (e.g., no indeterminate cytology), wrong specimen type, inadequate specimen cellularity, or missing supporting pathology/ultrasound documentation. Check payer-specific policies (including MolDx/LCDs) for coverage criteria, as some payers limit use to specific Bethesda categories or require prior authorization. Do not report this code with other redundant molecular tests for the same indication unless policy allows.",
+  "documentation_requirements": "Order should be accompanied by: (1) pathology/cytology report including Bethesda category or equivalent; (2) ultrasound report describing nodule size and characteristics; (3) specimen type and adequacy statement (adequate cellularity for RNA analysis) and collection date; (4) clinical indication and relevant history (e.g., prior surgery, risk factors); (5) signed test order/consent when required by lab or payer. Retain all supporting records to demonstrate medical necessity and specimen suitability.",
+  "common_modifiers": [
+    "-26 (Professional component) — only if payer requires split billing and the lab/performing provider bills separate technical and professional components (uncommon for most reference labs)",
+    "-TC (Technical component) — when the technical component is billed separately (rare for single-site reference labs)",
+    "-90 (Reference laboratory) — sometimes used to indicate the service was performed by a reference lab; follow payer guidance",
+    "-59 (Distinct procedural service) — generally not applicable; use only when two distinct services legitimately performed on same date and supported by documentation"
+  ],
+  "frequency_limitations": "Many payers restrict molecular testing frequency to once per nodule or per episode of care and require a documented indeterminate cytology (e.g., Bethesda III/IV) or other specific criteria. Medicare and private payers may have LCD/MolDx requirements or require prior authorization; testing outside these criteria is commonly denied as not reasonable or necessary. Always check the specific payer LCD/NCD or molecular test policy for exact limits.",
+  "typical_settings": [
+    "Reference/central molecular pathology laboratory (most common)",
+    "Hospital outpatient laboratory (send-out to performing lab)",
+    "Specialty endocrine or thyroid clinics ordering send-out testing",
+    "Ambulatory surgical centers (specimen collection) with send-out to a molecular lab"
+  ]
+}

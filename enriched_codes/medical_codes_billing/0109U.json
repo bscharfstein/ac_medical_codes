@@ -1,0 +1,41 @@
+{
+  "code": "0109U",
+  "short_description": "Id aspergillus dna 4 species",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0109U is a Proprietary Laboratory Analyses (PLA) code for a molecular diagnostic test that identifies Aspergillus DNA and differentiates four Aspergillus species using a nucleic-acid based amplified-probe technique. The code represents the complete laboratory service (specimen processing, DNA extraction, amplification, detection and interpretation/reporting) for species-level identification of Aspergillus from a clinical specimen.",
+  "clinical_context": "This molecular assay is used when clinicians suspect invasive or chronic aspergillosis, or when culture/microscopy are inconclusive or too slow; species-level identification can affect antifungal selection (e.g., A. fumigatus vs. A. terreus) and prognosis. It plays a role in diagnosing pulmonary, sinus, or disseminated Aspergillus infections—particularly in immunocompromised patients, transplant recipients, or those with structural lung disease.",
+  "common_use_cases": [
+    "Evaluation of immunocompromised (e.g., neutropenic or transplant) patients with new pulmonary nodules or infiltrates when invasive aspergillosis is a concern.",
+    "Workup of persistent or recurrent respiratory symptoms in cystic fibrosis or bronchiectasis where Aspergillus species are suspected and species identification may impact therapy.",
+    "When culture is negative or inadequate and a rapid molecular result is needed to guide empiric antifungal therapy.",
+    "Outbreak or epidemiologic investigations to identify species distribution in a healthcare setting or cluster of cases.",
+    "Suspected invasive sinusitis with negative or equivocal fungal culture results but high clinical suspicion."
+  ],
+  "example_scenarios": [
+    "A 52-year-old allogeneic stem cell transplant recipient with fever and CT showing halo sign; bronchoalveolar lavage sent for fungal PCR to identify Aspergillus species to guide antifungal therapy.",
+    "A 38-year-old patient with cystic fibrosis and deteriorating lung function where sputum culture is negative but Aspergillus infection is suspected; clinician orders species-specific Aspergillus DNA testing to direct long-term management.",
+    "A 65-year-old patient on corticosteroids with chronic sinusitis refractory to antibiotics; sinus aspirate sent for molecular identification of Aspergillus to determine if surgical debridement plus antifungal therapy is indicated."
+  ],
+  "related_diagnoses": [
+    "B44.0 - Invasive pulmonary aspergillosis",
+    "B44.1 - Other pulmonary aspergillosis",
+    "B44.7 - Chronic pulmonary aspergillosis",
+    "B44.9 - Aspergillosis, unspecified",
+    "D70.9 - Neutropenia, unspecified (risk factor for invasive aspergillosis)"
+  ],
+  "billing_considerations": "0109U is a PLA (U-code) molecular test; payers vary widely in coverage—many require documented medical necessity, specific ICD-10 linkage, and sometimes prior authorization. Ensure the performing laboratory is properly CLIA-certified for high-complexity molecular testing; many payers will deny claims for tests performed by noncertified labs or for LDTs without supporting validation/coverage policy. Common denials occur for lack of documented medical necessity, using an unsupported diagnosis code, absence of an order, or when the test is considered investigational by the payer. Check for bundling with other fungal identification panels—some insurers consider a broader fungal panel or culture as inclusive and may deny duplicate testing. Also confirm payer policy on billing PLA codes (some payers require submission of test information or crosswalk to local lab codes).",
+  "documentation_requirements": "Medical record must contain a clear clinician order indicating the test and clinical indication, relevant signs/symptoms or imaging findings supporting suspicion for Aspergillus infection, specimen type and collection date/time, documentation that culture/other tests were inadequate or that molecular testing is indicated, the laboratory report with species identification and interpretation, and documentation of how results influenced clinical management (treatment decisions or infection control). Maintain CLIA certification/proof of lab capability in lab files as payers may request it.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: use when testing is performed by an outside/reference laboratory.",
+    "91 - Repeat clinical diagnostic laboratory test: use when a repeat test is billed for the same patient during a short interval to confirm prior result (check payer rules for allowed interval).",
+    "59/XE/XS (distinct procedural service) - rarely used and only when documenting that a separately identifiable molecular test is distinct from another laboratory service on the same day; use cautiously and with documentation.",
+    "26/TC - generally NOT applicable: professional (26) and technical (TC) component modifiers are typically not used for single comprehensive lab PLA codes, unless the payer specifically requires separation."
+  ],
+  "frequency_limitations": "No universal CMS frequency limit; coverage and allowed frequency are payer-specific—many payers require medical necessity for repeat testing and may restrict repeats to documented clinical change or treatment failure. Prior authorization may be required for initial or repeat testing. Document interval and indication for repeats to avoid denials.",
+  "typical_settings": [
+    "Hospital outpatient laboratory (molecular diagnostics lab)",
+    "Reference or commercial molecular diagnostic laboratory",
+    "Academic medical center infectious disease/mycology laboratory",
+    "Large physician or hospital-based clinical lab with high-complexity CLIA certification"
+  ]
+}

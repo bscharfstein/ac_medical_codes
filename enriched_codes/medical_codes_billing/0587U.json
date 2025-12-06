@@ -1,0 +1,40 @@
+{
+  "code": "0587U",
+  "short_description": "Ther rx mntr 60150rx&metabl",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0587U is a CPT Category III (temporary) laboratory service code that represents a laboratory assay used for therapeutic response monitoring of a specified drug and its metabolites. The short description indicates the test measures a therapeutic agent (Rx) and associated metabolites to assess pharmacologic exposure or biologic response, typically performed by a clinical laboratory using targeted molecular or mass-spectrometry methods.",
+  "clinical_context": "This service is performed to objectively assess whether a patient is responding to a specific pharmacologic therapy by measuring drug concentrations, active/inactive metabolites, or pharmacodynamic biomarkers. It is used to guide dosing, detect subtherapeutic or toxic levels, identify nonadherence, and help oncologists, transplant physicians, or other specialists make treatment decisions when response or toxicity is uncertain.",
+  "common_use_cases": [
+    "Monitoring plasma levels of a targeted anticancer oral agent and its metabolites to evaluate tumor response or drug exposure in patients on targeted therapy.",
+    "Therapeutic drug monitoring to guide dose adjustment when there is concern for underexposure or toxicity that could affect clinical outcomes.",
+    "Assessing adherence and biologic effect in patients on long-term immunosuppressive or specialty medication regimens where metabolite measurement aids interpretation.",
+    "Evaluating early pharmacodynamic change during a change in therapy to support clinical decision-making (continue, escalate, switch therapy)."
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with metastatic non–small cell lung cancer is started on an oral targeted kinase inhibitor. After 6 weeks, imaging is equivocal; the oncologist orders the therapeutic response assay to measure drug and metabolite levels to determine whether subtherapeutic exposure could explain lack of response.",
+    "A 45-year-old kidney transplant recipient has fluctuating serum creatinine and suspected subtherapeutic immunosuppression. The transplant team orders measurement of the immunosuppressant and metabolite panel to assess adherence and exposure and guide dose adjustment.",
+    "A 70-year-old patient on a specialized oral anticancer therapy develops new symptoms suggestive of toxicity. The clinician orders the drug/metabolite assay to determine whether elevated drug levels explain the adverse effects and to guide temporary discontinuation or dose reduction."
+  ],
+  "related_diagnoses": [
+    "C79.9 - Secondary malignant neoplasm of unspecified site (metastatic disease under therapy)",
+    "C50.919 - Malignant neoplasm of unspecified site of right female breast (example primary cancer undergoing targeted therapy)",
+    "C34.90 - Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "Z94.0 - Kidney transplant status (patients on chronic immunosuppression requiring monitoring)",
+    "M32.9 - Systemic lupus erythematosus, unspecified (example autoimmune condition requiring therapeutic monitoring)"
+  ],
+  "billing_considerations": "0587U is a Category III (temporary) CPT code (U-code). Coverage, payment, and reporting policies vary widely by payer; many payers (including Medicare) may not have established payment or coverage for Category III codes and may deny as not covered or require prior authorization. Labs should confirm payer policies, consider billing alternative established CPT molecular/lab codes if appropriate, or use unlisted molecular pathology code (eg, 81479) when payer requires. Common denials arise from lack of medical necessity documentation, missing preauthorization, wrong specimen type, or use when an established CPT code exists. Do not assume automatic Medicare CLFS pricing—check contractor and local coverage determinations.",
+  "documentation_requirements": "Medical record must include: the specific indication/clinical question for the test (eg, suspected subtherapeutic exposure, toxicity, or lack of response), relevant diagnosis and recent treatments, date/time and type of specimen collected, ordering clinician's intent (how result will affect management), laboratory report with methodology (eg, LC-MS/MS, NGS), quantitative results with reference ranges, interpretation correlating levels to expected therapeutic window, and clear evidence that results were used to guide a documented change in therapy when billing for monitoring.",
+  "common_modifiers": [
+    "90 - Reference laboratory (use when a performing/reference laboratory bills separately from the ordering provider)",
+    "91 - Repeat clinical diagnostic laboratory test (use when the identical test is repeated on the same day and payer allows repeat testing reporting)",
+    "59 - Distinct procedural service (use sparingly and only when another unrelated service is provided on same day and documentation supports distinct service)",
+    "52 - Reduced service (if only a portion of the test was performed and payer accepts reduced reporting)"
+  ],
+  "frequency_limitations": "There is no universal national frequency rule for this Category III code; frequency and medical necessity requirements are payer-specific. Many payers require demonstration of clinical necessity and limit testing intervals (eg, only when change in clinical status or at predefined intervals). Medicare contractors often require local coverage determinations or may not cover Category III assays—obtain prior authorization when possible and document rationale for repeat testing.",
+  "typical_settings": [
+    "Reference clinical laboratories with specialized molecular or mass-spectrometry capabilities",
+    "Hospital outpatient laboratory / hospital-based molecular diagnostics",
+    "Academic medical centers and cancer center laboratories",
+    "Clinician office with specimen sent out to a centralized laboratory"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "78432",
+  "short_description": "Myocrd img pet 2rtracer",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78432 represents positron emission tomography (PET) myocardial imaging using two radiotracers to evaluate myocardial perfusion and/or metabolism (commonly a perfusion agent and a metabolic agent such as FDG). It covers the imaging acquisition and interpretation required to assess myocardial viability and perfusion-metabolism mismatch when two distinct radiopharmaceuticals are administered as part of the PET study.",
+  "clinical_context": "This test is performed to determine myocardial viability and to distinguish hibernating but viable myocardium from scar tissue in patients with ischemic cardiomyopathy or prior myocardial infarction. Results help guide revascularization decisions (PCI or CABG), prognostic assessment in heart failure, and management of patients with reduced left ventricular function and known coronary artery disease.",
+  "common_use_cases": [
+    "Evaluation of myocardial viability in a patient with ischemic cardiomyopathy and reduced ejection fraction being considered for revascularization",
+    "Assessment of perfusion-metabolism mismatch after prior myocardial infarction to determine presence of hibernating myocardium",
+    "Clarification of inconclusive or discordant SPECT or stress testing results when additional metabolic information is needed",
+    "Preoperative viability assessment prior to CABG or LV reconstruction in patients with chronic ischemic left ventricular dysfunction"
+  ],
+  "example_scenarios": [
+    "A 62-year-old male with prior anterior MI and LVEF 25% on echocardiogram being considered for CABG — PET with perfusion tracer and FDG metabolic imaging is ordered to determine if dysfunctional segments are viable and likely to recover post-revascularization.",
+    "A 70-year-old female with chronic ischemic cardiomyopathy and refractory heart failure symptoms who had an inconclusive SPECT perfusion scan; dual-tracer PET (perfusion + FDG) is performed to detect hibernating myocardium.",
+    "A 58-year-old male with multiple prior MIs and persistent LV dysfunction where distinguishing scar from viable myocardium will change management (medical therapy vs revascularization vs advanced therapies)."
+  ],
+  "related_diagnoses": [
+    "Ischemic heart disease / coronary artery disease (e.g., I25.10)",
+    "Old myocardial infarction (I25.2)",
+    "Acute myocardial infarction when assessing extent/complications (e.g., I21.9)",
+    "Heart failure / reduced ejection fraction (e.g., I50.9 or systolic heart failure codes)"
+  ],
+  "billing_considerations": "Verify payer-specific coverage and local coverage determinations (LCDs) for cardiac PET viability studies; many payers require documentation of medical necessity and may limit coverage to patients who are candidates for revascularization. Radiopharmaceuticals and generator or kit charges are billed separately using HCPCS A- or Q- codes. Report technical (TC) and professional (26) components appropriately when billed separately. Common denials arise from lack of documentation of medical necessity (no evidence patient is a revascularization candidate or no prior noninvasive testing), incorrect or missing radiopharmaceutical billing, or using incorrect single-tracer codes when two tracers were used—confirm correct CPT/add-on coding per the current CPT manual. Prior authorization is commonly required.",
+  "documentation_requirements": "Medical record must include: clinical indication and symptoms, relevant cardiac history (prior MI, CAD, LVEF), prior noninvasive test results if applicable (SPECT, stress test, echocardiogram), explicit statement of why PET dual-tracer imaging is needed (e.g., to assess viability for planned revascularization), radiopharmaceutical names, doses and times administered, imaging protocol and acquisition details, complete interpreted report with correlation to clinical question, physician signature, and documentation of any preauthorization if required by payer.",
+  "common_modifiers": [
+    "26 — Professional component when interpretation is billed separately",
+    "TC — Technical component when facility/equipment/radiopharmaceuticals are billed separately",
+    "59 — Distinct procedural service (use cautiously and per payer guidance if another separately identifiable procedure was performed the same day)",
+    "Q0/Q2 or GY — payer-specific modifiers when services are related to investigational/experimental or noncovered items (use per payer rules)"
+  ],
+  "frequency_limitations": "No universal CPT frequency limit, but Medicare and commercial payers commonly require demonstration of new clinical need for repeat studies; preauthorization may be required and local coverage policies may restrict coverage to patients who are candidates for revascularization. Repeating the study shortly after an adequate prior PET for the same indication without new clinical justification is frequently denied.",
+  "typical_settings": [
+    "Hospital outpatient imaging center (PET/CT)",
+    "Freestanding PET or nuclear cardiology center",
+    "Academic medical center or tertiary care hospital",
+    "Inpatient hospital when clinically indicated (though many studies are outpatient)"
+  ]
+}

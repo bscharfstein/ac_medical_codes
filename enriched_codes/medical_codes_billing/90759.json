@@ -1,0 +1,42 @@
+{
+  "code": "90759",
+  "short_description": "Hep b vac 3ag 10mcg 3 dos im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 90759 is the procedure code for administration of the hepatitis B vaccine product in a 3-dose schedule using the 10 microgram (pediatric) formulation delivered intramuscularly. This code represents the vaccine product (not the administration procedure itself) for the routine hepatitis B immunization series given as a three-dose series to infants, children or others when the 10 mcg formulation is appropriate.",
+  "clinical_context": "Hepatitis B vaccination is performed to prevent infection by hepatitis B virus (HBV), which can cause acute and chronic liver disease, cirrhosis and hepatocellular carcinoma. The 10 mcg 3-dose pediatric formulation is used for infants and young children (and other patients where the pediatric dose is appropriate) to induce protective immunity as part of routine immunization schedules (birth/0, 1–2 months, 6–18 months) or catch-up schedules when indicated.",
+  "common_use_cases": [
+    "Newborn or infant receiving the first (or subsequent) dose of the routine 3-dose hepatitis B pediatric series during a well-baby visit or prior to hospital discharge",
+    "Pediatric well-child visit (eg, 2-month or 6-month visit) where the next scheduled hepatitis B pediatric 10 mcg dose is administered",
+    "Catch-up immunization of an unvaccinated child or adolescent where the 10 mcg pediatric formulation is appropriate",
+    "Vaccination of a child with household or sexual exposure to a person with chronic HBV infection when pediatric dose recommended",
+    "Public health or school-based immunization clinics providing routine childhood hepatitis B vaccination"
+  ],
+  "example_scenarios": [
+    "A newborn delivered at term receives the first dose of hepatitis B vaccine (10 mcg, IM) prior to hospital discharge as part of routine newborn immunizations; 90759 billed for the vaccine product plus the appropriate administration CPT (and Z00.121 or Z23 as diagnosis).",
+    "A 2-month-old presents to the pediatrician for a well-child exam and receives the second dose of the 3-dose pediatric hepatitis B series (10 mcg IM); 90759 is used for the vaccine product and an appropriate administration code is appended.",
+    "A previously unvaccinated 8-year-old receives the first dose of the pediatric hepatitis B 3-dose series (10 mcg IM) during a school-entry immunization visit; 90759 for the vaccine product with documentation of VIS, lot number, route, site and counseling."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization",
+    "Z00.121 - Encounter for routine child health examination with abnormal findings (use newborn-specific codes when applicable)",
+    "Z00.129 - Encounter for routine child health examination without abnormal findings (well child visit)",
+    "Z20.2 - Contact with and (suspected) exposure to infections (e.g., known HBV exposure/contact requiring immunization)",
+    "B18.1 - Chronic viral hepatitis B (if vaccinating susceptible household contacts — note: vaccine is for prevention, not treatment)"
+  ],
+  "billing_considerations": "90759 is a vaccine product code (not the administration). Submit an immunization administration code with the claim: typical administration CPTs include 90471 (first intramuscular/subcutaneous vaccine) and 90472 (each additional vaccine) or 90460/90461 when vaccine counseling is separately reported per payer rules. Capture and submit NDC, CVX, manufacturer and lot number per payer requirements; many payers (including some Medicaid/VFC) require NDC on the claim or in electronic attachment. Verify payer-specific coverage: Medicare Part B does not routinely cover routine hepatitis B vaccine for all adults (coverage may be limited to ESRD, certain high-risk patients or occupational risk) — other adults may be covered under Part D or commercial preventive vaccine benefits. Common denials arise from incorrect administration coding (omitting administration code), wrong age/dose mismatch, missing NDC or VIS documentation, duplicate dosing (dose given too soon/not meeting minimum interval), or billing the vaccine to the wrong benefit (Part B vs Part D). If an unrelated significant E/M is performed same day, append modifier -25 as appropriate per documentation and payer policy.",
+  "documentation_requirements": "Medical record must document: patient's name/DOB, date of administration, vaccine product name and CPT (90759), dose and volume (10 mcg and mL), route (IM) and anatomic site (eg, left thigh), lot number, manufacturer and NDC (if required by payer), VIS (Vaccine Information Statement) given with date and edition, indication for vaccination (eg, routine immunization, exposure, high-risk), informed consent or parental consent for minors, and the name/signature of administering clinician. If counseling was provided and billed (90460/90461), document the counseling content and time. For same-day E/M services, document why the E/M was separate and medically necessary.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable E/M service on the same day as the vaccine administration (use only if documentation supports separate E/M)",
+    "59 - Distinct procedural service (rare for vaccines; only when another procedure billed on same day is distinct and documentation supports it)",
+    "RT / LT - Right or left side when payer requires laterality for the administration site (used only if required by payer)",
+    "GA / GY (Medicare/commercial) - GA = waiver of liability statement on file (when Medicare doesn’t cover and patient refused to sign ABN); GY = item/service statutorily non-covered (payer-specific use)"
+  ],
+  "frequency_limitations": "Follow ACIP minimum intervals and recommended schedule for the 3-dose pediatric series (eg, minimum interval between dose 1 and dose 2 and between dose 2 and dose 3). Payers may deny payments for duplicate or medically unnecessary doses, doses given earlier than the minimum interval without medical justification, or out-of-age-range dosing (10 mcg is pediatric dosing). Medicare coverage is restricted to certain indications (eg, ESRD, health care worker exposure, other high-risk conditions); other adults may be covered under Part D or commercial preventive benefits — verify payer policy and medical necessity for non-routine indications.",
+  "typical_settings": [
+    "Pediatrician or family medicine physician office (well-child visits)",
+    "Hospital newborn nursery or maternity ward (initial birth dose prior to discharge)",
+    "Public health clinic / community immunization clinic",
+    "School-based clinics and county health departments",
+    "Pharmacy-based immunization services (where state law permits and pediatric formulation available)"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "76391",
+  "short_description": "Mr elastography",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 76391 describes magnetic resonance elastography (MRE), an MRI-based, noninvasive imaging technique that measures mechanical stiffness of tissue (commonly liver) by applying low-frequency vibrations and analyzing shear wave propagation. The code is used to report the performance and interpretation of the elastography acquisition and calculation of quantitative stiffness values (typically reported in kilopascals) as part of an MRI exam or as a distinct MR procedure when documented.",
+  "clinical_context": "MRE is performed to assess tissue stiffness as a surrogate for fibrosis and other pathologic processes. It is most commonly used in chronic liver disease evaluation (e.g., NAFLD/NASH, chronic viral hepatitis, alcoholic liver disease) to stage hepatic fibrosis and potentially reduce need for biopsy. It can also be applied in research or clinically for evaluation of focal lesions or stiffness in other organs (e.g., spleen, prostate), and for monitoring response to therapy.",
+  "common_use_cases": [
+    "Staging hepatic fibrosis in a patient with chronic hepatitis C or nonalcoholic fatty liver disease (NAFLD) to guide management and surveillance",
+    "Noninvasive follow-up of known hepatic fibrosis/cirrhosis to assess progression or response to antifibrotic therapy",
+    "Adjunct to conventional liver MRI when there is discordant or indeterminate imaging/serologic markers of liver disease",
+    "Assessment of focal liver lesion stiffness when added information may alter management (less common/payer-dependent)"
+  ],
+  "example_scenarios": [
+    "A 58-year-old patient with obesity, diabetes, and persistently elevated ALT/AST undergoes MRI abdomen with MR elastography (76391) to noninvasively stage for suspected NASH-related fibrosis before treatment decisions.",
+    "A 45-year-old patient with chronic hepatitis B and an ultrasound suggesting increased stiffness undergoes MRI with elastography to quantify liver stiffness and determine if advanced fibrosis or cirrhosis is present.",
+    "A 62-year-old patient post-liver-transplant with abnormal liver enzymes has MRI with MRE ordered to evaluate for recurrent disease or fibrosis progression as a noninvasive alternative to biopsy."
+  ],
+  "related_diagnoses": [
+    "K75.81 - Nonalcoholic steatohepatitis (NASH)",
+    "K76.0 - Fatty (change of) liver, not elsewhere classified (NAFLD/steatosis)",
+    "K74.60 - Unspecified cirrhosis of liver (or use K74.3/K74.4 for fibrosis/cirrhosis as appropriate)",
+    "B18.2 - Chronic viral hepatitis C",
+    "R74.0 - Nonspecific elevation of levels of transaminase and lactic acid dehydrogenase (as supporting clinical indication)"
+  ],
+  "billing_considerations": "Payer policies vary: some payers cover MRE (76391) as a distinct, billable service in addition to a liver MRI (e.g., CPT 74183) while others consider it bundled into the abdominal MRI base code. Always check commercial and Medicare contractor/local coverage determinations. Common denial reasons include lack of documented medical necessity, billing 76391 without a contemporaneous MRI order when the payer expects it to be included, or insufficient documentation of elastography measurements/technique. If the facility bills the technical component and the physician bills the professional interpretation, use TC and 26 modifiers where allowed; some payers require global billing only. Avoid billing ultrasound elastography codes in error—ensure modality is MR elastography. If billed on the same day as another distinct MRI procedure, support with documentation showing a separately identifiable, medically necessary service or use an appropriate modifier per payer guidelines.",
+  "documentation_requirements": "Order with medical indication and relevant clinical history, dated order; procedure note describing MR elastography technique (vibration frequency, pulse sequence, plane), body site(s) imaged, number and placement of regions of interest (ROIs), quantitative stiffness values (kPa) with reference ranges, images saved to PACS, comparison to prior studies if available, interpretation with impression explicitly stating fibrosis stage or relative stiffness if applicable, and signature of interpreting physician. For billing purposes document whether service was global or only professional/technical component.",
+  "common_modifiers": [
+    "26 - Professional component (use when billing only the physician interpretation separate from facility technical fee)",
+    "TC - Technical component (use when billing the facility/technical portion only)",
+    "59 or X{E,P,S,T} (e.g., XE, XS) - Distinct procedural service (use sparingly and only when documentation supports a separately identifiable service that is not bundled by payer rules)",
+    "GA/GY/GZ - When indicating advanced beneficiary notice or noncoverage per specific payer requirements"
+  ],
+  "frequency_limitations": "No universal CPT frequency limitation, but many payers (including some Medicare Administrative Contractors) have medical necessity criteria and may limit routine repeating of MRE (commonly to once per 6–12 months unless clinical change justifies earlier repeat). Document clinical justification for repeat studies (change in labs, treatment response, pre/post therapy assessment). Always verify individual payer policies and LCDs for specific coverage and frequency rules.",
+  "typical_settings": [
+    "Hospital outpatient radiology/imaging center",
+    "Independent or hospital-based MRI center",
+    "Large multispecialty clinic or academic medical center with MRI capability",
+    "Occasionally ambulatory surgery center (ASC) if equipped with MRI (less common)"
+  ]
+}

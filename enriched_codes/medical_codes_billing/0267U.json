@@ -1,0 +1,40 @@
+{
+  "code": "0267U",
+  "short_description": "Rare do id opt gen mapg&seq",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0267U is a Proprietary Laboratory Analysis (PLA) code that describes an advanced genetic diagnostic service combining optical genome mapping (OGM) and sequencing to identify genomic variants associated with rare disease. The code is used to report a laboratory test that maps large structural variants and sequences genomic regions to detect pathogenic changes that may explain suspected rare genetic disorders.",
+  "clinical_context": "This test is performed when standard genetic tests (karyotype, chromosomal microarray, targeted panels, or exome sequencing) are insufficient to explain a patient’s clinical phenotype and there is suspicion for rare structural variants, complex rearrangements, or sequence variants that require combined OGM and sequencing to detect. Its role is to increase diagnostic yield in patients with congenital anomalies, unexplained developmental delay/intellectual disability, multiple congenital anomalies, or atypical presentations of genetic syndromes.",
+  "common_use_cases": [
+    "Diagnostic evaluation of a child with multiple congenital anomalies and prior negative chromosomal microarray and exome sequencing",
+    "Workup of unexplained developmental delay/intellectual disability where structural variants are suspected but not detected by standard testing",
+    "Investigation of suspected complex chromosomal rearrangements (balanced/unbalanced translocations, inversions, large insertions/deletions) not resolved by CMA or karyotype",
+    "Prenatal evaluation after abnormal ultrasound findings when microarray and targeted testing are non-diagnostic"
+  ],
+  "example_scenarios": [
+    "Pediatric patient, age 2, with global developmental delay, hypotonia, and dysmorphic features. Prior chromosomal microarray and clinical exome sequencing were non-diagnostic. Ordering clinician requests optical genome mapping with sequencing to identify structural variants or cryptic rearrangements explaining the phenotype.",
+    "Newborn with multiple congenital anomalies (cardiac defect, limb differences) and negative newborn screening and CMA. Because a complex structural variant is suspected, the clinician orders OGM + sequencing to search for causative genomic rearrangements.",
+    "Fetus with severe intrauterine growth restriction and cardiac anomaly on ultrasound; rapid microarray is normal. Maternal-fetal medicine team orders combined optical genome mapping and sequencing on fetal DNA to detect balanced translocations or complex structural changes missed by standard tests."
+  ],
+  "related_diagnoses": [
+    "Q87.8 - Other specified congenital malformation syndromes affecting multiple systems",
+    "Q99.9 - Chromosomal abnormality, unspecified",
+    "R62.0 - Delayed milestone in childhood",
+    "Z13.79 - Encounter for screening for other genetic and chromosomal anomalies",
+    "F70-F79 (example: F79) - Unspecified intellectual disabilities (when applicable)"
+  ],
+  "billing_considerations": "0267U is a PLA (temporary/proprietary) lab code—coverage, reimbursement, and pricing are payer-specific. Many payers (including Medicare contractors) require documentation of prior standard testing (karyotype, CMA, exome) and demonstration of medical necessity before authorizing advanced combined OGM+sequencing. Some payers may deny as experimental/investigational if the technology is not recognized in their policy. Avoid billing both this PLA code and separate CPT codes that describe overlapping components (for example reporting separate OGM or sequencing CPTs) unless payer policy explicitly allows separate reporting; the PLA code typically represents the bundled method. Common denials arise from lack of prior authorization, insufficient medical necessity documentation, use of an incorrect diagnosis code, or billing duplicate/comparable tests. Confirm whether the performing laboratory should bill (usual) versus the referring provider billing; make sure the lab’s CLIA number and NPI are included as required by the payer.",
+  "documentation_requirements": "Medical record should include: clear clinical indication and signs/symptoms supporting rare genetic disease workup; results of prior genetic tests (karyotype, CMA, targeted panels, exome) with dates and reports; rationale for OGM+sequencing (why prior testing was insufficient); informed consent for genetic testing (including potential incidental findings as required locally); specimen type, collection date/time, and performing laboratory CLIA certification; full laboratory report with methodology, findings, interpretation, and recommended follow-up; ordering clinician signature and documentation of pre- and post-test counseling when appropriate.",
+  "common_modifiers": [
+    "TC (Technical component) - Rarely used for clinical lab PLA tests; use only if billing is split and payer accepts TC/26 for the components",
+    "26 (Professional component) - Use only if the professional interpretation is billed separately and payer permits splitting for laboratory services",
+    "90 (Reference laboratory) - To indicate the test was performed by a reference lab when the ordering provider bills, if payer requires",
+    "91 (Repeat clinical diagnostic laboratory test) - When a repeat of the exact same test is performed within a short timeframe per payer rules (use cautiously and per payer guidance)"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer. Many payers require demonstration that prior standard tests were non-diagnostic before authorizing advanced OGM+sequencing and may limit testing to one episode per diagnostic workup or once per lifetime unless new, unrelated clinical information arises. Medicare/Medicaid coverage decisions differ regionally; prior authorization is commonly required. Always check the specific payer medical policy for limits, documentation requirements, and whether the PLA code is considered investigational.",
+  "typical_settings": [
+    "Reference/centralized specialized genetic testing laboratory (most common)",
+    "Hospital outpatient laboratory (academic medical centers with advanced genomics capability)",
+    "Specialty genetics clinics or medical centers that perform send-out testing",
+    "Prenatal diagnostic centers (for fetal testing when indicated)"
+  ]
+}

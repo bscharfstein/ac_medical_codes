@@ -1,0 +1,40 @@
+{
+  "code": "0202U",
+  "short_description": "Nfct ds 22 trgt sars-cov-2",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0202U is a laboratory procedure code used to report a multiplex nucleic acid detection assay that targets 22 infectious agent sequences including SARS‑CoV‑2. It represents a high‑plex molecular diagnostic test (for example multiplex PCR or NGS‑based panel) designed to detect and differentiate multiple respiratory pathogens with SARS‑CoV‑2 among the targets.",
+  "clinical_context": "This service is performed to identify the etiologic agent(s) in patients with suspected respiratory infection, to guide clinical management (isolation, antiviral therapy, antibiotic stewardship) and infection control, and for public health surveillance of SARS‑CoV‑2 and co‑infecting respiratory pathogens. It is particularly useful when a broad differential diagnosis exists, in severe or complicated respiratory illness, or when co‑infections could change treatment decisions.",
+  "common_use_cases": [
+    "Symptomatic patient with acute respiratory illness where a broad molecular respiratory pathogen panel that includes SARS‑CoV‑2 is indicated",
+    "Hospital admission or emergency department patient with pneumonia/severe respiratory symptoms requiring pathogen identification to guide therapy and infection control",
+    "Outbreak investigation in a congregate setting (e.g., nursing home) when simultaneous detection of multiple respiratory agents including SARS‑CoV‑2 is needed",
+    "Immunocompromised patient with prolonged or atypical respiratory symptoms where comprehensive pathogen testing is indicated"
+  ],
+  "example_scenarios": [
+    "An adult presents to the emergency department with fever, cough, and hypoxia. Clinician orders a multiplex respiratory panel that includes SARS‑CoV‑2 to identify the causative pathogen and guide initial treatment and isolation — laboratory performs the 22‑target assay billed with 0202U.",
+    "An immunocompromised patient with a 2‑week history of progressive cough and dyspnea; clinician orders an expanded nucleic acid panel to detect uncommon or multiple pathogens including SARS‑CoV‑2 — test performed and billed as 0202U.",
+    "Several residents of a long‑term care facility develop respiratory symptoms; public health and facility clinicians order broad multiplex testing to identify whether SARS‑CoV‑2 or other respiratory pathogens are driving the outbreak — panel reported under 0202U."
+  ],
+  "related_diagnoses": [
+    "U07.1 — COVID-19",
+    "J12.89 — Other viral pneumonia",
+    "J06.9 — Acute upper respiratory infection, unspecified",
+    "J22 — Unspecified acute lower respiratory infection",
+    "R05 — Cough"
+  ],
+  "billing_considerations": "0202U is a miscellaneous/temporary high‑plex molecular lab code used for a specific multiplex panel; payers may have unique coverage and reimbursement rules for Category III or proprietary panel codes. Verify payer policy for acceptance of U‑codes and reimbursement amounts; some payers deny if a more specific CPT code exists or if the test is considered investigational/EUA status is not documented. Common denial reasons: lack of medical necessity (no documented signs/symptoms), missing order/physician signature, testing performed in a non‑CLIA lab, or billing when a less extensive panel or single‑target test would be appropriate. Check for bundling edits — some payers bundle multiplex panels with other molecular tests for the same encounter. When testing is sent to a reference lab, payer requirements for reference lab reporting or modifier usage must be followed.",
+  "documentation_requirements": "Medical record must include a clinician order, clinical indication (symptoms, diagnosis or exposure risk), patient signs/symptoms or reason for broad multiplex testing, specimen source and date/time of collection, test performed and method (if available), result with interpretation, and the performing laboratory (CLIA certificate number when required). If the test is covered under EUA or a specific lab‑developed test policy, documentation of medical necessity and justification for the high‑plex panel vs smaller panel/single test should be present.",
+  "common_modifiers": [
+    "91 — Repeat clinical diagnostic laboratory test (when same test is repeated on same day for clinical reasons)",
+    "90 — Reference laboratory (payer‑specific; confirm acceptance with individual payers)",
+    "RT/LT — Specimen site modifiers only if required by payer to distinguish bilateral specimen sources (rare for respiratory panels)"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer. Many payers require documentation of medical necessity for repeat multiplex testing and may limit routine screening or surveillance testing. Medicare and some commercial carriers may limit diagnostic molecular testing frequency (e.g., one diagnostic test per illness episode or per day) unless clear clinical justification for repeat testing is documented. Prior authorization may be required by some payers for high‑cost multiplex panels.",
+  "typical_settings": [
+    "Hospital outpatient laboratories (including ED and inpatient send‑outs)",
+    "Independent/reference clinical laboratories",
+    "Public health and state labs",
+    "Physician office laboratories/clinic labs with appropriate CLIA certification",
+    "Urgent care centers (if using an external/reference lab for testing)"
+  ]
+}

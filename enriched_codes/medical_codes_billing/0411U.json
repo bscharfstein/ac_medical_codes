@@ -1,0 +1,40 @@
+{
+  "code": "0411U",
+  "short_description": "Psyc genom alys pnl 15 gen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0411U is a proprietary laboratory (PLA/U) code that describes a psychiatric pharmacogenomic panel analyzing 15 genes. The assay evaluates genetic variants relevant to psychotropic drug metabolism, drug–gene interactions, and pharmacodynamic response to help guide selection and dosing of psychiatric medications.",
+  "clinical_context": "This test is used in psychiatric care to personalize medication choice and dosing by identifying genetic predictors of drug metabolism (e.g., CYP enzymes) and drug response. It is applied when initiating psychotropic therapy, addressing treatment resistance or adverse drug reactions, or rationalizing polypharmacy to improve efficacy and reduce side effects.",
+  "common_use_cases": [
+    "Patient with Major Depressive Disorder who failed multiple SSRI/SNRI trials to guide next medication selection",
+    "Patient with adverse or severe side effects on an antipsychotic where metabolism or pharmacogenomic risk is suspected",
+    "Before initiating complex polypharmacy in psychiatry to reduce risk of interactions and optimize dosing",
+    "Patients with bipolar disorder or anxiety disorders who have had poor response or intolerable side effects to prior medications"
+  ],
+  "example_scenarios": [
+    "A 35-year-old female with major depressive disorder who has failed two different SSRIs and a serotonin-norepinephrine reuptake inhibitor; clinician orders the 15-gene panel to identify metabolic phenotypes (e.g., CYP2D6, CYP2C19) and pharmacodynamic variants to guide selection of next-line therapy.",
+    "A 50-year-old male with schizophrenia develops unexpected extrapyramidal symptoms on a low dose of an antipsychotic; the provider orders the psychiatric genomics 15-gene panel to evaluate whether poor metabolism or relevant receptor variants could explain intolerance and to inform alternative agent/dose.",
+    "A 22-year-old with generalized anxiety disorder being considered for combination therapy (SSRI + adjunctive agent); the clinician orders the panel to identify potential gene-based drug–drug interaction risks and to select agents with favorable metabolic profiles."
+  ],
+  "related_diagnoses": [
+    "F32.9 Major depressive disorder, single episode, unspecified",
+    "F33.1 Major depressive disorder, recurrent, moderate",
+    "F41.1 Generalized anxiety disorder",
+    "F31.9 Bipolar disorder, unspecified",
+    "F20.9 Schizophrenia, unspecified"
+  ],
+  "billing_considerations": "0411U is a proprietary (U/PLA) laboratory code — payer recognition and coverage vary. Verify payer policies and medical necessity criteria before testing; many insurers require documentation of prior medication trials or rationale (e.g., treatment resistance or adverse effects). Common denials cite experimental/investigational status or lack of prior therapy documentation. Some payers do not accept PLA codes and may require billing under an alternative molecular pathology code (e.g., 81479) or specific CPT/HCPCS guidance — check each payer’s coding matrix and LCD/NCD. Preauthorization is commonly recommended. Avoid duplicate billing for the same service and ensure the test is not billed separately when included in a larger bundled panel per payer rules.",
+  "documentation_requirements": "Order requisition with signed clinician order and clinical indication, relevant ICD-10 diagnosis code(s), summary of prior medication trials and response/adverse events, informed consent if required by the lab/payer, specimen collection details, the laboratory report with genotype/phenotype interpretation, and clinical plan documenting how results will affect medication selection/dosing. Retain justification for testing (e.g., treatment resistance, severe adverse reaction) to support medical necessity.",
+  "common_modifiers": [
+    "TC (Technical component) — if the lab splits technical vs professional reporting and the payer requires separate billing",
+    "26 (Professional component) — for the interpretive/consultative portion billed separately where applicable",
+    "91 (Repeat clinical diagnostic laboratory test) — when the same test is repeated within a short interval and payer accepts modifier 91",
+    "59/XS — rarely used; only when distinct procedures/services are performed on the same date that are separately reportable and supported by documentation"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer. Some Medicare contractors and private payers may consider pharmacogenomic panels experimental without specific indications and deny coverage, while others limit testing to one baseline panel per patient (or require documentation of change in clinical status to repeat). Prior authorization and demonstration of prior treatment failure or adverse reaction history are commonly required. Always check the applicable LCD/MAC and individual payer policy for frequency and medical necessity rules.",
+  "typical_settings": [
+    "Reference/central commercial molecular diagnostic laboratories (testing performed off-site)",
+    "Hospital outpatient laboratory (specimen collected onsite, testing often sent out)",
+    "Behavioral health/psychiatry clinic or physician office (ordering clinician collects and sends specimen)",
+    "Integrated health-system lab networks where pharmacogenomic testing is part of precision psychiatry programs"
+  ]
+}

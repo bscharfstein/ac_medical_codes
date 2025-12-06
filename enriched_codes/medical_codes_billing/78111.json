@@ -1,0 +1,40 @@
+{
+  "code": "78111",
+  "short_description": "Plasma volume multiple",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 78111 describes a nuclear medicine blood volume study performed using a multiple-sample technique to measure plasma volume after administration of a radiolabeled tracer (commonly radiolabeled albumin). The service includes tracer administration, collection of timed blood samples, laboratory/counting of radioactivity concentrations, calculation of plasma volume, and physician interpretation of the measured value(s).",
+  "clinical_context": "Plasma volume measurement helps differentiate true increases in red cell mass (polycythemia) from hemoconcentration or dehydration and can identify dilutional (hypervolemic) or hypovolemic states; it is used when peripheral laboratory data (hemoglobin/hematocrit) and clinical findings are insufficient to determine intravascular volume status. It plays a role in workups for suspected polycythemia vera, unexplained anemia when dilutional mechanisms are suspected, evaluation of patients with edema or heart failure, and occasionally preoperative or transfusion planning when precise blood/plasma volume is required.",
+  "common_use_cases": [
+    "Evaluation of suspected polycythemia to differentiate absolute increased red cell mass from relative hemoconcentration",
+    "Assessment of dilutional anemia in patients with edema, ascites, or heart failure where plasma volume expansion is suspected",
+    "Workup of unexplained orthostatic hypotension or suspected hypovolemia when quantitative plasma volume is required",
+    "Monitoring plasma volume changes in patients undergoing therapies that affect intravascular volume (e.g., diuretics, phlebotomy protocols)"
+  ],
+  "example_scenarios": [
+    "A 58-year-old man with elevated hemoglobin/hematocrit on routine labs: clinician orders a plasma volume study to determine whether increased values represent true polycythemia (increased red cell mass) versus decreased plasma volume from dehydration or diuretic use.",
+    "A 72-year-old woman with longstanding congestive heart failure and progressive edema has low hemoglobin. A plasma volume measurement is ordered to evaluate whether the anemia is dilutional (expanded plasma volume) versus true decreased red cell mass.",
+    "A 45-year-old patient with unexplained recurrent syncope and orthostatic hypotension undergoes plasma volume measurement to assess for hypovolemia as a contributing factor."
+  ],
+  "related_diagnoses": [
+    "D45 — Polycythemia vera",
+    "D64.9 — Anemia, unspecified",
+    "D50.9 — Iron deficiency anemia, unspecified",
+    "I50.9 — Heart failure, unspecified",
+    "R60.0 — Localized edema"
+  ],
+  "billing_considerations": "This is a nuclear medicine laboratory procedure; check whether the payer requires separate billing for the radiopharmaceutical (HCPCS) and whether the facility or physician bills technical (TC) and professional (26) components separately. Common denials arise from lack of documented medical necessity (no supporting lab values or clinical indication), missing documentation of the radiopharmaceutical/dose, or filing duplicate services. Confirm payer-specific bundling rules—do not bill 78111 in combination with other blood volume/red cell mass codes in ways that duplicate the same measurement. Some payers require prior authorization for blood/plasma volume studies and reimburse only when performed in accredited facilities or by qualified personnel. Review local coverage determinations (LCDs) for Medicare contractors for specific coverage criteria and frequency limits.",
+  "documentation_requirements": "Medical record must document the clinical indication and medical necessity (e.g., abnormal Hct/Hgb or clinical signs), date/time of tracer administration, identity and dose of radiopharmaceutical, sample collection times and method (multiple-sample timings), measured counts or lab results used in calculation, the calculation method and numeric plasma volume result (with reference/expected range), physician interpretation and signature, and any informed consent or radiation safety documentation required by facility policy or state regulation.",
+  "common_modifiers": [
+    "26 — Professional component (use when physician interpretation is billed separately from the facility/technical component)",
+    "TC — Technical component (use when the facility/equipment/staff perform the procedure and the professional interpretation is billed separately)",
+    "59 — Distinct procedural service (use cautiously when another distinct procedure was performed on the same day and documentation supports separate services)",
+    "QW — (if applicable) for CLIA-waived testing in environments where that modifier is recognized (verify payer policy before use)"
+  ],
+  "frequency_limitations": "No universally fixed CPT frequency; coverage and allowable frequency are payer-dependent. Medicare and many commercial payers require clear medical necessity for repeat studies and may limit repeats unless clinical change is documented. Prior authorization may be required for repeat or surveillance studies. Check local coverage determinations (LCDs) and commercial policy for specific timing restrictions.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine or radiology department",
+    "Dedicated nuclear medicine laboratory or imaging center",
+    "Inpatient hospital (when ordered by the treating team)",
+    "Specialty clinics with on-site nuclear medicine capability associated with hospitals or reference labs"
+  ]
+}

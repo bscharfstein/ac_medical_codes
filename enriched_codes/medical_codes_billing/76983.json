@@ -1,0 +1,40 @@
+{
+  "code": "76983",
+  "short_description": "Use ea addl target lesion",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 76983 is an add-on code used to report ultrasound guidance for needle placement for each additional target lesion beyond the first when ultrasound is used in real time to guide percutaneous procedures (e.g., biopsy, aspiration, injection, localization). It is reported in addition to the primary ultrasound guidance code (typically 76942) to reflect separate, distinct ultrasound-guided needle placements for multiple lesions or targets during the same session.",
+  "clinical_context": "Ultrasound guidance for needle placement is performed to improve accuracy and safety of percutaneous procedures by providing real-time imaging of the needle and target. It is commonly used when lesions are small, difficult to palpate, or adjacent to critical structures (vessels, nerves), and when multiple separate lesions require individual targeting during a single procedure. Using an add-on code recognizes the additional work and imaging required to localize and sample each additional lesion.",
+  "common_use_cases": [
+    "Ultrasound-guided core needle biopsy of two or more suspicious breast masses discovered on imaging",
+    "Ultrasound-guided fine-needle aspiration of multiple thyroid nodules during the same procedure",
+    "Ultrasound-guided percutaneous biopsy/aspiration of multiple distinct hepatic or renal lesions in one session",
+    "Ultrasound-guided needle localization/placement for multiple non-palpable lesions prior to surgical excision"
+  ],
+  "example_scenarios": [
+    "A 58-year-old woman with mammography and diagnostic ultrasound showing two suspicious breast lesions in different quadrants. The radiologist performs ultrasound-guided core biopsy of the first lesion (report 76942) and then uses real-time ultrasound guidance to biopsy the second lesion (report 76983 as the add-on for the additional lesion).",
+    "A 64-year-old man with CT that demonstrates two separate focal liver lesions. Under conscious sedation, the interventional radiologist performs ultrasound-guided percutaneous biopsy of the first lesion (76942) and then repositions and images to obtain tissue from the second lesion, reporting 76983 for the additional targeted lesion.",
+    "A 45-year-old woman with multinodular thyroid disease undergoes ultrasound-guided fine-needle aspiration of a dominant suspicious nodule (76942) and then ultrasound-guided aspiration of a second suspicious nodule during the same visit (76983 for the additional lesion)."
+  ],
+  "related_diagnoses": [
+    "N63 - Unspecified lump in breast",
+    "R92.8 - Other abnormal and inconclusive findings on diagnostic imaging of breast",
+    "E04.1 - Nontoxic single thyroid nodule",
+    "D34 - Benign neoplasm of thyroid gland",
+    "C64.9 - Malignant neoplasm of kidney, unspecified (example for renal mass biopsy)"
+  ],
+  "billing_considerations": "76983 is an add-on code and must be billed in conjunction with the primary ultrasound guidance code (commonly 76942); it should never be billed alone. Payers require documentation that real‑time ultrasound visualization was used for each additional lesion. Some carriers may bundle ultrasound guidance into a global procedure code or consider guidance included with certain procedures—verify payer-specific policies. Common denial reasons include: (1) lack of documentation proving separate additional lesions or real-time guidance; (2) billing 76983 without the primary guidance code; (3) billing when guidance is considered inherent/bundled to the primary procedure by the payer. Be aware of professional (26) vs technical (TC) component billing: facility may bill TC and physician bill 26, depending on who provided interpretation/supervision.",
+  "documentation_requirements": "Medical record must document: clinical indication/diagnostic reason for each lesion; clear identification and separate anatomic description of each target lesion (location, laterality, size/imaging characteristics); statement that real-time ultrasound guidance was used for needle placement for each lesion; number of lesions/targets and number of needle passes per lesion as appropriate; images/snapshots saved in PACS showing needle in-plane/out-of-plane and lesion localization; procedure note with date/time, personnel present, devices/needle used, complications (if any), and interpreting physician signature. If billing professional and technical components separately, documentation must support the component billed.",
+  "common_modifiers": [
+    "26 - Professional component (use when physician bills professional interpretation/supervision)",
+    "TC - Technical component (use when facility bills technical component for equipment and tech staff)",
+    "RT/LT - Right or Left (when laterality is relevant and payers require it for multiple sites)",
+    "59 or XU (use cautiously) - Distinct procedural service (rarely appropriate; only when payer requires to indicate distinct service for separate anatomic sites and documentation supports distinct procedural service)"
+  ],
+  "frequency_limitations": "There is no single nationwide numeric frequency limit for 76983; coverage depends on medical necessity and payer policy. Medicare and many commercial payers will reimburse multiple 76983 add‑on units when each additional lesion is medically necessary and appropriately documented, but some payers may limit the number of additional lesions allowed per session or require preauthorization for multiple biopsies. Always check local/NPI-specific and carrier medical policies for limits and preauthorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient radiology/interventional radiology department",
+    "Freestanding outpatient imaging center",
+    "Physician office procedure room (e.g., breast or endocrine clinic) with ultrasound capabilities",
+    "Ambulatory surgery center (for procedures requiring sedation or localization)"
+  ]
+}

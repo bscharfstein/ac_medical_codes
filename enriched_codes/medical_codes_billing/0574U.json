@@ -1,0 +1,40 @@
+{
+  "code": "0574U",
+  "short_description": "Mtb cfp-10 serum/plsm lc-ms",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0574U is a Proprietary Laboratory Analysis (PLA) code that describes a laboratory assay measuring Mycobacterium tuberculosis culture filtrate protein-10 (CFP-10) in serum or plasma using liquid chromatography–mass spectrometry (LC‑MS). The code is used to bill for the analytic measurement of the CFP‑10 antigen (antigenemia) from a serum or plasma specimen by the specific LC‑MS methodology identified by the test developer.",
+  "clinical_context": "This assay is intended to aid in the detection and evaluation of active Mycobacterium tuberculosis complex infection when antigen detection in blood is clinically helpful (for example, disseminated or extrapulmonary TB, cases where respiratory specimens are unobtainable or non‑diagnostic, or where rapid antigen detection may complement culture/NAAT/IGRA results). It is typically used as an adjunctive diagnostic tool or to monitor antigenemia in high‑risk or immunocompromised patients rather than as a first‑line screening test.",
+  "common_use_cases": [
+    "Suspected disseminated or extrapulmonary tuberculosis in an immunocompromised patient where sputum or tissue samples are non‑diagnostic or unobtainable",
+    "Evaluation of a patient with systemic symptoms (fever, weight loss, night sweats) and radiographic findings suspicious for TB when rapid adjunctive testing is desired",
+    "Adjunct test when interferon‑gamma release assays (IGRAs) are equivocal or likely to be unreliable (eg, recent BCG vaccination, severe immunosuppression)",
+    "Monitoring antigen levels in selected research or specialized clinical settings to assess treatment response or persistent antigenemia"
+  ],
+  "example_scenarios": [
+    "A 42‑year‑old HIV‑positive patient with CD4 count <100 presents with fever, weight loss, hepatosplenomegaly and negative sputum AFB smears; clinician orders serum CFP‑10 LC‑MS (0574U) to evaluate for disseminated TB.",
+    "A 7‑year‑old child with suspected TB meningitis cannot produce sputum and imaging is suspicious; the clinician orders serum/plasma CFP‑10 LC‑MS as an adjunctive diagnostic test while awaiting CSF studies and culture.",
+    "An adult with persistent cough and systemic symptoms has prior indeterminate IGRA results; physician orders the CFP‑10 serum LC‑MS test to provide additional evidence for active TB while NAAT and cultures are pending."
+  ],
+  "related_diagnoses": [
+    "A15.0 – Tuberculosis of lung, bacteriologically and histologically confirmed",
+    "A15.9 – Respiratory tuberculosis, unspecified",
+    "A17.x – Tuberculosis of nervous system / extrapulmonary tuberculosis (use appropriate A17/A18 code for location)",
+    "Z11.1 – Encounter for screening for tuberculosis",
+    "B20 – Human immunodeficiency virus [HIV] disease (common co‑condition where antigenemia testing may be used)"
+  ],
+  "billing_considerations": "0574U is a PLA (proprietary) laboratory test code and should be billed by the performing laboratory. Coverage and payment are payer‑dependent — many payers require medical necessity documentation and some may consider novel antigen tests investigational or not covered. Do not append professional/technical split modifiers (26/TC) unless the payer specifically requires them; most clinical laboratory tests are billed as a global technical service by the performing lab. Common denials occur for lack of documented medical necessity, incorrect specimen type (test requires serum or plasma), or when the payer requires prior authorization. Check for Local Coverage Determinations (LCDs) or payer policies that may classify the test as investigational or limit frequency. Avoid billing duplicate tests (eg, alternate assays for the same indication) without clinical justification.",
+  "documentation_requirements": "Documentation should include: the clinical indication and signs/symptoms that justify the CFP‑10 test (eg, unexplained fevers, imaging suspicious for TB, immunocompromised status), ordering provider signature, specific specimen type and collection date/time (serum or plasma), test performed (CFP‑10 by LC‑MS) and the laboratory performing the analysis (including CLIA accreditation/certification if applicable), the result report with interpretation, and any prior/concurrent TB testing (NAAT, culture, IGRA) to justify necessity. Retain communications about prior authorization or payer approval when required.",
+  "common_modifiers": [
+    "90 – Reference laboratory (use when the test was performed by a referencing laboratory and payer requires the modifier)",
+    "91 – Repeat clinical diagnostic laboratory test (use when exact repeat testing is medically necessary within a short interval and allowed by payer)",
+    "52 – Reduced services (rare; only if a modified/partial test was performed and payer allows)",
+    "None – Do NOT routinely use 26/TC for most laboratory PLA codes unless payer specifically instructs a split billing approach"
+  ],
+  "frequency_limitations": "Frequency limits are payer-specific. Many Medicare Administrative Contractors (MACs) and commercial payers will require strong medical justification for repeated testing and may limit repetition to clinically appropriate intervals or one test per episode of illness. Some payers may deny as investigational if no supporting LCD or policy exists. Prior authorization may be required; verify payer policy prior to testing for repeat or surveillance use.",
+  "typical_settings": [
+    "Reference laboratory / commercial molecular laboratory",
+    "Hospital clinical laboratory (especially tertiary care centers or academic hospitals)",
+    "Public health or specialized mycobacteriology laboratories",
+    "Outpatient specialty clinics (infectious disease, HIV clinics) where specimens are collected and sent to a reference lab"
+  ]
+}

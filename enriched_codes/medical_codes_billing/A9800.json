@@ -1,0 +1,40 @@
+{
+  "code": "A9800",
+  "short_description": "Gallium locametz 1 millicuri",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS A9800 is a supply/drug code that describes Gallium radiopharmaceutical (locametz), reported per 1 millicurie (mCi). It represents the radiopharmaceutical dose used for diagnostic nuclear medicine imaging (e.g., Ga-67 scintigraphy) and is billed in units corresponding to the amount of activity administered to the patient.",
+  "clinical_context": "Gallium radiopharmaceuticals are used in nuclear medicine to localize infection, inflammation, and certain tumors (historically lymphoma and some pulmonary infections) by imaging the in-vivo distribution of the tracer. The service supports diagnostic decision-making when cross-sectional imaging is non-diagnostic or when physiologic localization of inflammatory or neoplastic processes is required.",
+  "common_use_cases": [
+    "Localization of occult infection or evaluation of fever of unknown origin (FUO) when other imaging modalities are inconclusive",
+    "Staging or restaging of certain lymphomas or evaluation of suspected lymphoma recurrence when appropriate",
+    "Evaluation of chronic osteomyelitis, prosthetic joint infection, or deep-seated soft-tissue infection",
+    "Assessment of pulmonary infections or inflammatory lung disease (e.g., suspected fungal or atypical infections) when indicated"
+  ],
+  "example_scenarios": [
+    "A 62-year-old with persistent unexplained fevers and negative CT and blood cultures — a Ga-67 scan is ordered to search for occult infection/inflammation.",
+    "A 45-year-old with prior Hodgkin lymphoma and new constitutional symptoms where PET/CT is unavailable or inconclusive — Ga-67 imaging is performed to assist in staging/restaging.",
+    "A diabetic patient with chronic nonhealing foot ulcer and suspected osteomyelitis where targeted nuclear imaging with Ga-67 helps localize infection focus."
+  ],
+  "related_diagnoses": [
+    "R50.9 - Fever, unspecified (fever of unknown origin)",
+    "M86.9 - Osteomyelitis, unspecified",
+    "C81.x - Hodgkin lymphoma (select appropriate subcode)",
+    "C85.x - Non-Hodgkin lymphoma (select appropriate subcode)",
+    "D86.9 - Sarcoidosis, unspecified"
+  ],
+  "billing_considerations": "A9800 is a HCPCS supply/drug code reported per mCi; bill units should reflect the actual activity administered (observe payer rules on rounding or unitization). Radiopharmaceuticals are typically billed separately from the imaging procedure CPT codes; verify whether the payer bundles radiopharmaceuticals into the technical component payment under OPPS or hospital outpatient rules. Common denials arise from missing documentation of dose administered, billing the total vial amount instead of administered activity, duplicate billing with a J‑code, lack of prior authorization when required, or incorrect units. Verify each payer's policy for acceptability of A‑codes vs J‑codes for radiopharmaceuticals and any site-of-service packaging rules.",
+  "documentation_requirements": "Medical record must include: order with clinical indication and diagnosis, written/ electronic physician order for the Ga radiopharmaceutical, amount administered in mCi (with decay- and time-stamped calculation), lot number and manufacturer, route and time of administration, consent and any adverse reaction documentation, radiology/nuclear medicine report describing findings and interpretation, and correlation to prior imaging. For billing, include calculation showing units billed correspond to administered activity and any unused/discarded amount if reporting discarded modifier.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/not administered (use if payer accepts JW with HCPCS A‑code and a portion of the dose was discarded)",
+    "RT/LT - Generally not applicable to radiopharmaceuticals themselves but used with associated procedural codes when laterality is relevant",
+    "26/TC - Applied to the associated imaging CPT when splitting professional and technical components; not typically appended to the A9800 supply code",
+    "59 or XS - Rarely used; only when a distinct procedural service (e.g., separate imaging procedure) needs to be denoted per payer rules"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require medical necessity and often limit frequency — repeat Ga scans are generally allowed only when clinically justified (e.g., new signs/symptoms, treatment change). Some payers have LCDs or coverage guidance favoring PET agents (Ga‑68 or FDG PET) over Ga‑67 for certain oncology indications; prior authorization may be required. Check local Medicare Administrative Contractor (MAC) and commercial payer policies for specific frequency and coverage rules.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department",
+    "Inpatient hospital (nuclear medicine service)",
+    "Hospital outpatient imaging center",
+    "Free‑standing nuclear medicine or radiology facility affiliated with a certified radiopharmacy"
+  ]
+}

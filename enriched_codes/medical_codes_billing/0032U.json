@@ -1,0 +1,40 @@
+{
+  "code": "0032U",
+  "short_description": "Comt gene",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0032U is a Proprietary Laboratory Analyses (PLA) code used to report a laboratory test that detects clinically relevant variants in the catechol-O-methyltransferase (COMT) gene. The test typically identifies single-nucleotide polymorphisms (for example, the common Val158Met/rs4680) or other COMT variants that can influence neurotransmitter metabolism and pharmacologic response.",
+  "clinical_context": "COMT gene testing is performed as a pharmacogenomic or pharmacogenetic adjunct to guide medication selection or dosing — most commonly in psychiatric care (antidepressants, antipsychotics), pain management (analgesic response, opioid sensitivity), and other situations where catecholamine metabolism affects clinical outcomes. Results can inform personalized therapy decisions, risk of side effects, and expectation of drug efficacy when combined with other clinical information and genetics.",
+  "common_use_cases": [
+    "Pharmacogenomic testing to help predict antidepressant response or side-effect risk in patients with depression or anxiety",
+    "Evaluation of patients with chronic pain to inform opioid or non-opioid analgesic selection/dosing based on predicted metabolism of catecholamines",
+    "As part of a broader behavioral-health or pain-management pharmacogenetic panel when COMT status may alter medication choice",
+    "Pre-treatment testing when a clinician believes COMT genotype will meaningfully change management (e.g., prior history of adverse drug effects or treatment resistance)"
+  ],
+  "example_scenarios": [
+    "A 38-year-old woman with recurrent major depressive disorder who has failed two SSRI trials. Her psychiatrist orders COMT genotyping to assess likelihood of response/adverse effects and to help select the next medication.",
+    "A 55-year-old man with chronic low-back pain and poor analgesic response is being considered for opioid rotation; the pain specialist orders COMT testing (as part of pharmacogenomic testing) to evaluate genetic contributors to pain sensitivity and analgesic metabolism.",
+    "A 22-year-old patient with ADHD and anxiety who experienced severe side effects to stimulant therapy; clinician orders COMT genotyping to help guide alternative medication selection and dosing."
+  ],
+  "related_diagnoses": [
+    "F32.9 - Major depressive disorder, single episode, unspecified",
+    "F33.1 - Major depressive disorder, recurrent, moderate",
+    "R52 - Pain, unspecified",
+    "F41.9 - Anxiety disorder, unspecified",
+    "G89.4 - Chronic pain syndrome"
+  ],
+  "billing_considerations": "0032U is a PLA (proprietary) molecular/genetic test code and should be billed by the performing laboratory under its CLIA-certified billing NPI. Many payers treat pharmacogenomic single-gene tests as investigational or non-covered unless medical necessity is documented; check payer-specific policies and local coverage determinations (LCDs). Common denials arise from lack of documented medical necessity, failure to use an appropriate ICD-10 code linking to medication management, or billing the test under the ordering provider rather than the performing reference lab. Avoid incorrect crosswalks to traditional molecular CPT codes; use the specific PLA code as assigned by the performing lab. Prior authorization is commonly required.",
+  "documentation_requirements": "Medical record must include: (1) specific clinical indication and rationale for COMT testing (how results will affect management), (2) relevant medication history and prior treatment failures or adverse reactions, (3) signed test order including test name and specimen source, (4) informed consent when required by institutional or state policy for genetic testing, and (5) final laboratory report with interpretation and clinician documentation of how results informed treatment decisions.",
+  "common_modifiers": [
+    "26 - Professional component (when a separate physician interpretation/report is billed by a clinician rather than the performing lab)",
+    "TC - Technical component (rare; used if the ordering entity is billing the technical portion separately)",
+    "90 - Reference laboratory (when the test is performed by a different laboratory than the billing provider)",
+    "91 - Repeat clinical diagnostic laboratory test (use only when an identical test is repeated on the same day for verification)"
+  ],
+  "frequency_limitations": "Frequency limits are payer-dependent. Many payers require clear evidence of changed clinical circumstances before approving repeat COMT testing (i.e., testing is typically a one-time germline test). Medicare and many commercial plans may deny repeat testing as not medically necessary unless new information or clinical change is documented; prior authorization is recommended for repeat or panel testing.",
+  "typical_settings": [
+    "Clinical reference/diagnostic genetic laboratories (send-out tests)",
+    "Hospital outpatient laboratory or molecular diagnostics department",
+    "Specialty clinics (psychiatry, pain management) as a send-out order",
+    "Integrated health-system genomic medicine programs or dedicated pharmacogenomics clinics"
+  ]
+}

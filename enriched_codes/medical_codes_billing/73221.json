@@ -1,0 +1,42 @@
+{
+  "code": "73221",
+  "short_description": "Mri joint upr extrem w/o dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 73221 represents magnetic resonance imaging (MRI) of any single joint of the upper extremity (shoulder, elbow, wrist, hand), performed without intravenous contrast material. The code covers the technical acquisition of non-contrast MR sequences of the specified joint and the interpretation/reporting by the radiologist when billed globally (or the TC/26 components when billed separately).",
+  "clinical_context": "This non-contrast MRI is ordered to evaluate soft-tissue and bony structures of an upper-extremity joint — including tendons, ligaments, cartilage, bone marrow, and joint effusion — when clinical exam or prior imaging (e.g., x-ray, ultrasound) suggests internal derangement, tendon/ligament tear, occult fracture, inflammatory arthropathy, or degenerative disease. It helps confirm diagnoses, guide conservative vs surgical management, and plan interventions such as arthroscopy or repair.",
+  "common_use_cases": [
+    "Evaluation of suspected rotator cuff tear, tendinopathy, or labral pathology in the shoulder when ultrasound or x-ray is inconclusive.",
+    "Assessment of persistent wrist pain after trauma to evaluate for ligamentous injury (e.g., scapholunate or TFCC tears) or occult bone injury.",
+    "Investigation of chronic joint pain, swelling, or limited range of motion to differentiate inflammatory arthritis, osteoarthritis, or adhesive capsulitis.",
+    "Preoperative imaging to define extent of soft-tissue injury prior to arthroscopic or open repair.",
+    "Follow-up imaging for unexplained persistent pain after conservative therapy when further soft-tissue detail is required."
+  ],
+  "example_scenarios": [
+    "A 46-year-old recreational baseball pitcher with progressive lateral shoulder pain and weakness after several throwing episodes; plain radiographs are normal and the clinician suspects a partial-thickness rotator cuff tear — MRI shoulder without contrast (73221) is ordered.",
+    "A 32-year-old patient sustained a fall onto an outstretched hand and reports persistent dorsal wrist pain and intermittent clicking; x-rays show no displaced fracture but clinical exam suggests possible scapholunate ligament injury — order MRI wrist without contrast (73221).",
+    "A 58-year-old with 6 months of progressive shoulder stiffness and pain limiting activities; exam suggests adhesive capsulitis vs glenohumeral osteoarthritis and conservative treatment has not helped — MRI shoulder without contrast (73221) to evaluate capsular thickening and joint degeneration."
+  ],
+  "related_diagnoses": [
+    "M75.1 - Rotator cuff syndrome (rotator cuff tear/tendinopathy)",
+    "M75.0 - Adhesive capsulitis of shoulder (frozen shoulder)",
+    "M25.51 / M25.52 - Pain in shoulder/elbow (use appropriate laterality)",
+    "M19.011 - Primary osteoarthritis, right shoulder (example osteoarthritis code; use appropriate joint and laterality)",
+    "S63.5-, S43.- (acute sprain/strain or traumatic injury codes for wrist/shoulder) — use the specific S-code and laterality for traumatic presentations"
+  ],
+  "billing_considerations": "Key considerations: 73221 is the non-contrast MRI code — if IV contrast is administered, report 73222 (with contrast) or 73223 (without and with contrast) per CPT. Report one unit per joint imaged; if multiple distinct joints are scanned in the same session (e.g., both shoulders), each joint is coded separately with appropriate modifiers (see modifiers below) and payer rules must be followed. Common denials arise from lack of documented medical necessity, missing prior authorization where required, incorrect use of non-contrast code when contrast was used, and duplicate claims (same study billed multiple times). Many payers require documentation of prior conservative care or a clear targeted clinical indication and may require preauthorization or use of appropriateness criteria (e.g., ACR). When billing professional (26) and technical (TC) components separately, ensure credentialing and local payer policies allow split billing.",
+  "documentation_requirements": "The medical record must include a signed imaging order with a clear clinical indication and laterality, relevant history and physical exam findings, prior imaging results (if applicable), and justification for MRI (e.g., persistent symptoms, failed conservative treatment, trauma). The radiology report must document the sequences performed, findings, comparison to prior studies, impression, and the interpreting physician's signature. If separate professional/technical components are billed, documentation should show the technologist/operator notes and the radiologist interpretation. For contrast studies (not 73221), document contrast administration and screening for contraindications (renal function, allergy) — even though 73221 is non-contrast, documentation must support choosing a non-contrast study when clinically appropriate.",
+  "common_modifiers": [
+    "26 - professional component (use when billing only the radiologist interpretation)",
+    "TC - technical component (use when billing only the facility/technical portion)",
+    "RT / LT - right or left (preferred over modifier 50 for laterality where payer requires)",
+    "50 - bilateral (some payers accept 50; many prefer RT/LT; check payer guidance)",
+    "59 or X{E,S,U}X - distinct procedural service (used when multiple separate MRIs are performed same day on the same patient to indicate distinct anatomic sites; follow payer guidance for correct modifier selection)"
+  ],
+  "frequency_limitations": "There are no universal CPT frequency rules for 73221, but many payers and Medicare LCDs require medical necessity and may impose prior authorization or documentation of failed conservative management before approving repeat imaging. Repeated MRIs of the same joint in short intervals are often denied unless there is new/worsening clinical change, recent trauma, or post-operative indication. Check local payer policies and LCD/LCA documents for specific timeframes and prior authorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding imaging center / outpatient MRI center",
+    "Orthopedic or sports medicine clinic with on-site MRI capability",
+    "Ambulatory surgical center (rare for diagnostic MRI; more commonly pre-op planning) "
+  ]
+}

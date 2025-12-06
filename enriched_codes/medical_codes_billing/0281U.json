@@ -1,0 +1,40 @@
+{
+  "code": "0281U",
+  "short_description": "Hem vwd propeptide ag lvl",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0281U is a proprietary clinical laboratory analyte code for measurement of von Willebrand factor propeptide (VWFpp) antigen level in blood. The assay quantifies the VWF propeptide to help characterize von Willebrand factor (VWF) kinetics — specifically to distinguish reduced synthesis from increased clearance — as part of VWD workups or evaluation of unexplained bleeding.",
+  "clinical_context": "This test is performed when there is clinical suspicion of von Willebrand disease (congenital or acquired) or when routine VWF testing (VWF antigen and activity) yields abnormal results that require further phenotyping. The VWF propeptide level, and the ratio of VWFpp to VWF antigen, help determine whether low VWF is due to decreased production, increased clearance, or recent acute release, and can guide diagnosis (eg, type 1C/clearance defects), choice of therapy (desmopressin vs VWF concentrate), and monitoring for acquired VWD in conditions such as aortic stenosis or monoclonal gammopathy.",
+  "common_use_cases": [
+    "Workup of low VWF antigen and/or low VWF activity to determine if increased clearance is present",
+    "Differentiation between decreased synthesis and increased clearance phenotypes in suspected congenital VWD",
+    "Evaluation for acquired von Willebrand syndrome in patients with cardiac valvular disease, lymphoproliferative disorders, or other underlying conditions",
+    "Assessment of persistent or recurrent bleeding after desmopressin to evaluate VWF kinetics and guide further management",
+    "Clarification of atypical VWF test results (eg, discordant VWF antigen vs activity) before definitive treatment"
+  ],
+  "example_scenarios": [
+    "A 22-year-old woman with heavy menstrual bleeding and mucocutaneous bleeding has low VWF antigen (VWF:Ag) and borderline activity. The hematologist orders VWF propeptide level to assess whether increased clearance explains the low antigen and to decide whether desmopressin is appropriate.",
+    "A 68-year-old man with severe aortic stenosis and recurrent GI bleeding has low plasma VWF activity. The cardiology team orders VWF propeptide to evaluate for acquired von Willebrand syndrome due to high shear stress and to document the mechanism prior to valve intervention.",
+    "A patient with multiple myeloma and new-onset bleeding shows reduced VWF levels. The hematologist requests a VWF propeptide antigen to help determine if the bleeding is due to an acquired clearance phenomenon related to the monoclonal protein."
+  ],
+  "related_diagnoses": [
+    "D68.0 — von Willebrand disease",
+    "D68.4 — Acquired coagulation factor deficiency (eg, acquired von Willebrand syndrome)",
+    "D69.5/D69.59 — Other purpura and hemorrhagic conditions (used when bleeding disorder not fully specified)",
+    "R58 — Hemorrhage, not elsewhere classified (for unexplained or acute bleeding presentations)"
+  ],
+  "billing_considerations": "0281U is a proprietary laboratory (PLA-style) molecular/complex test code; payers commonly treat it as a high-complexity/send-out test. Many carriers require medical necessity documentation and prior authorization or may consider the assay investigational in certain indications — check payer policies and local coverage determinations (LCDs). Common denial reasons include lack of supporting diagnosis/medical necessity, billing a duplicate/overlapping VWF test without justification, failure to bill the performing laboratory or use appropriate reference-lab modifiers, and missing CLIA-accreditation information for the performing lab. Confirm payer-specific reimbursement, whether the test must be billed by the performing laboratory (vs. the ordering provider), and if there are specific LOINC/PLAspec submission requirements.",
+  "documentation_requirements": "The medical record should include: the signed test order, clinical indication(s) (eg, bleeding symptoms, abnormal prior VWF tests, suspected acquired VWD), relevant prior coagulation and VWF test results (VWF:Ag, VWF activity, factor VIII), history/family history of bleeding, any prior treatments (desmopressin, VWF concentrate) and response, and interpretation/clinical plan based on results. For repeat tests, documentation must justify the clinical need (eg, change in bleeding status or therapy). Include specimen collection details (date/time, specimen type) and report of the performing (CLIA-certified) laboratory.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory (use when another lab performs the test and payer requires this modifier)",
+    "91 — Repeat clinical diagnostic test (use when the same test is repeated on the same day for verification or monitoring, per payer rules)",
+    "59 — Distinct procedural service (rare; use only if reporting this assay in conjunction with another procedure where payer requires separation for a distinct test/service)",
+    "TC/26 — Technical/professional component (generally not used for standalone proprietary lab analyte CPT PLA codes; confirm with payer)"
+  ],
+  "frequency_limitations": "There is no single national Medicare frequency edit for this proprietary VWF propeptide test; frequency and medical necessity are payer-dependent. Many payers limit repeat testing unless there is documented change in clinical status, therapy, or to confirm an unexpected result. Prior authorization may be required for initial or repeat testing; keep documentation showing why repeat measurement is clinically indicated.",
+  "typical_settings": [
+    "Reference/central commercial clinical laboratory (send-out testing)",
+    "Hospital outpatient laboratory / hospital inpatient when ordered by inpatient teams",
+    "Specialty hematology clinics (blood draws sent to reference lab)",
+    "Academic medical centers and coagulation disorder specialty centers"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "0296U",
+  "short_description": "Onc orl&/orop ca 20 mlc feat",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0296U is a Proprietary Laboratory Analyses (PLA) code that describes a laboratory-performed 20-feature molecular panel for oral and/or oropharyngeal oncology. The code is used to report a specific commercial molecular test that evaluates a set of 20 tumor-related molecular features (genes/markers) from a tumor specimen to aid diagnosis, prognostication, or therapeutic decision-making in patients with oral/oropharyngeal cancer.",
+  "clinical_context": "This test is performed when clinicians need molecular characterization of an oral or oropharyngeal tumor (commonly squamous cell carcinoma) to refine prognosis, identify predictive markers for targeted therapy or immunotherapy, or determine eligibility for clinical trials. It supplements histopathology and staging by providing tumor biology information that can influence treatment planning (surgery, radiation, systemic therapy) and surveillance.",
+  "common_use_cases": [
+    "Initial molecular characterization of a biopsy-proven oral/oropharyngeal squamous cell carcinoma to inform prognosis and therapeutic options.",
+    "Testing of recurrent or metastatic oral/oropharyngeal tumor to evaluate for emergent targetable alterations or changes in tumor biology.",
+    "Stratifying patients for eligibility in molecularly targeted clinical trials for head and neck cancers.",
+    "Adjunct testing when standard histopathology/HPV testing is inconclusive and additional molecular data are needed to guide management."
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with a biopsy-proven oropharyngeal squamous cell carcinoma is being evaluated for definitive chemoradiation; the oncologist orders the 20-feature molecular panel to assess risk features and potential actionable alterations that could change systemic therapy selection.",
+    "A 55-year-old patient with a recurrent floor-of-mouth cancer after prior surgery and radiation undergoes testing of the recurrent tumor with the 20-marker panel to look for newly targetable mutations and to guide enrollment in a clinical trial.",
+    "A 48-year-old with an indeterminate oral cavity lesion and non-diagnostic standard pathology requests molecular profiling to provide additional diagnostic/prognostic information to assist surgical planning."
+  ],
+  "related_diagnoses": [
+    "C02.9 Malignant neoplasm of tongue, unspecified",
+    "C04.9 Malignant neoplasm of floor of mouth, unspecified",
+    "C05.1 Malignant neoplasm of soft palate",
+    "C09.9 Malignant neoplasm of tonsil, unspecified",
+    "C10.9 Malignant neoplasm of oropharynx, unspecified"
+  ],
+  "billing_considerations": "0296U is a PLA (U) code—verify the exact proprietary test name and payer-specific coverage policies before billing. Common payer issues include denial as investigational/experimental, lack of medical necessity, or failure to obtain prior authorization. Confirm whether the performing laboratory bills globally or if separate professional (interpretation) and technical components are billed (26/TC). Avoid duplicate or overlapping molecular panels for the same specimen/date; many payers will bundle or deny if similar tests have already been performed. Ensure appropriate ICD-10 linkage that supports medical necessity and include CLIA-certified laboratory provider information on claims as required by payers.",
+  "documentation_requirements": "Medical record must include: the ordering clinician’s signed test order with clinical indication/diagnosis; pathology report confirming tumor and specimen source (biopsy/FFPE block) with collection and accession dates; documentation of how test results will impact patient management (treatment decision, trial eligibility, prognosis); final lab report integrated into the chart; and patient consent if germline testing or genetic counseling is implicated. Retain lab CLIA number and specimen custody chain-of-custody documentation.",
+  "common_modifiers": [
+    "TC — technical component (when the laboratory bills only the technical component and a separate professional component is billed by the pathologist/physician)",
+    "26 — professional component (interpretation) when billed separately by a physician/pathologist providing the professional interpretation",
+    "91 — repeat clinical diagnostic laboratory test (use only when a valid repeat test is performed on the same patient for clinical reasons; check payer rules)",
+    "59 — distinct procedural service (rare; only if payer requires to indicate a distinct service separate from another billed procedure)"
+  ],
+  "frequency_limitations": "Frequency limitations are payer-specific. Many commercial payers and Medicare contractors require documentation of medical necessity and may limit molecular panel billing to once per disease episode, once per primary tumor, or when results would change management (e.g., new biopsy or change in clinical status). Prior authorization is commonly required; tests billed without authorization may be denied. Check local coverage determinations (LCDs) and individual payer policies for explicit limits.",
+  "typical_settings": [
+    "Reference/central commercial molecular laboratories (send-out testing)",
+    "Hospital outpatient clinical laboratory/pathology departments",
+    "Academic medical center molecular pathology labs",
+    "Oncology clinics or physician offices (specimen collection with send-out)"
+  ]
+}

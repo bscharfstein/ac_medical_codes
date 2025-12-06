@@ -1,0 +1,41 @@
+{
+  "code": "70496",
+  "short_description": "Ct angiography head",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 70496 describes a computed tomographic angiography (CT angiography, CTA) of the head — a contrast-enhanced CT study focused on noninvasive evaluation of the intracranial arterial and venous vasculature. The code includes administration of intravascular contrast, helical/volumetric acquisition, and image post-processing (including 3D/angiographic reformats) and may include limited noncontrast images if performed as part of the same exam.",
+  "clinical_context": "CTA head is performed to evaluate intracranial blood vessels for acute ischemia/large vessel occlusion, suspected intracranial aneurysm or arteriovenous malformation, vascular stenosis or occlusion, and traumatic vascular injury. It plays a critical role in acute stroke triage, pre-procedural planning for neurointerventions (eg, thrombectomy, aneurysm repair), and rapid assessment of suspected hemorrhagic vascular lesions.",
+  "common_use_cases": [
+    "Acute neurologic deficits suspicious for ischemic stroke to identify large vessel occlusion and guide thrombectomy decisions",
+    "Severe sudden-onset headache or suspected subarachnoid hemorrhage to identify an aneurysm or vascular source of bleeding",
+    "Preoperative or pre-procedural mapping of intracranial aneurysms/AVMs before endovascular or surgical intervention",
+    "Evaluation of cerebral vasospasm after subarachnoid hemorrhage",
+    "Assessment of vascular injury after head trauma with suspected arterial injury"
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient arrives to the ED with sudden onset right-sided weakness and aphasia 45 minutes after symptom onset; CTA head is ordered emergently to evaluate for a large vessel occlusion to determine eligibility for mechanical thrombectomy.",
+    "A 52-year-old patient with ‘worst headache of life’ and non-contrast CT showing possible subarachnoid blood; CTA head is performed to look for an intracranial aneurysm as the bleeding source.",
+    "A 40-year-old patient scheduled for endovascular coiling of a known anterior communicating artery aneurysm; CTA head is performed for pre-procedural vascular mapping and 3D reconstruction."
+  ],
+  "related_diagnoses": [
+    "I63.9 - Cerebral infarction, unspecified (acute ischemic stroke)",
+    "I60.9 - Subarachnoid hemorrhage, unspecified (suspected aneurysmal bleeding)",
+    "I67.1 - Cerebral aneurysm, nonruptured",
+    "S06.4X9A - Epidural hemorrhage, initial encounter (traumatic vascular evaluation)",
+    "G45.9 - Transient cerebral ischemic attack, unspecified (TIA evaluation)"
+  ],
+  "billing_considerations": "CTA head (70496) is an angiographic CT study that includes contrast and post-processing; do not separately bill routine noncontrast CT of the head (70450/70460/70470) for the same anatomic study when noncontrast images are part of the CTA acquisition. Report separately only if a distinct, separately identifiable non-contrast CT of head was performed for an unrelated indication. Use TC/26 modifiers to report technical and professional components when separate billing is required. CTA head and CTA neck are separate CPT codes (use payer policy to determine whether both may be billed for the same session — some payers bundle or require modifiers to indicate separate anatomic territories). Common denials arise from lack of documented medical necessity, missing documentation of contrast administration/consent, missing renal function when required by payer policy, or incorrectly billing a non-angiographic head CT in addition to CTA. Prior authorization may be required by some commercial payers for non-acute indications.",
+  "documentation_requirements": "Indication for the study (signs/symptoms or diagnosis), date/time of study, informed consent for IV contrast when required, documentation of renal function/creatinine/eGFR per facility or payer policy (if required), details of contrast agent and dose, imaging technique (CTA protocol, arterial phase, bolus timing), image availability and post-processing/reformat descriptions, complete radiologist interpretation with findings and impression, and comparison to prior relevant imaging when available.",
+  "common_modifiers": [
+    "26 - Professional component (when physician interpretation billed separately from facility/technical component)",
+    "TC - Technical component (facility or imaging center bills for equipment/staff/etc.)",
+    "59 / XU / XS - Distinct procedural service or separate anatomic site modifiers if CTA head is billed in addition to another procedure (use payer rules to select correct modifier and justify distinct service)",
+    "24 /77 - Not typically used for CTA head but may apply in rare circumstances (24 for unrelated evaluation during post-op global period if applicable)"
+  ],
+  "frequency_limitations": "There is no single nationwide Medicare frequency limit for 70496, but payers commonly require clinical justification for repeated CTA studies (eg, repeat imaging within a short interval requires new/worsening symptoms or change in management). Commercial payers and Medicare Administrative Contractors (MACs) may require prior authorization for non-acute or surveillance indications; repeated imaging for the same diagnosis without interval change in clinical status is a common reason for denial.",
+  "typical_settings": [
+    "Hospital emergency department/imaging for acute stroke workup",
+    "Hospital outpatient radiology department",
+    "Inpatient hospital radiology for evaluation of acute neurologic/trauma patients",
+    "Freestanding outpatient imaging centers/ambulatory imaging centers"
+  ]
+}

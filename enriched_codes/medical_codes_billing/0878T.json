@@ -1,0 +1,38 @@
+{
+  "code": "0878T",
+  "short_description": "Augmnt alys ch ct ild w/ct",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "0878T is a Category III CPT code describing an augmented (computer-assisted/AI) quantitative analysis of chest CT images specifically for evaluation of interstitial lung disease (ILD). The service produces objective metrics (for example, extent and distribution of fibrosis, ground-glass opacity, emphysema, and lung volumes) from CT data and a separate analysis report that supplements the diagnostic CT interpretation.",
+  "clinical_context": "This service is performed to objectively quantify extent and patterns of interstitial lung disease on CT to aid diagnosis, baseline disease staging, monitoring progression or treatment response, and decision-making for therapies (including antifibrotic therapy or transplant evaluation). It complements radiologist interpretation by providing reproducible quantitative measurements that are useful in clinical management and research.",
+  "common_use_cases": [
+    "Baseline quantification of ILD extent at the time of initial diagnosis (e.g., suspected pulmonary fibrosis).",
+    "Interval quantitative comparison to monitor disease progression or response to therapy (serial CTs).",
+    "Pre-transplant pulmonary evaluation or surgical planning where objective lung parenchymal quantification is required.",
+    "Clinical trial or research settings where standardized quantitative endpoints are required."
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient with progressive dyspnea and inspiratory crackles undergoes a diagnostic chest CT for suspected idiopathic pulmonary fibrosis; the radiology group runs an augmented ILD analysis to quantify percent lung fibrosis and ground-glass opacity to establish a baseline (0878T billed in addition to the CT).",
+    "A 55-year-old patient with systemic sclerosis and known ILD has 6-month follow-up chest CT to evaluate treatment response; the automated quantitative analysis compares current and prior scans and provides objective change metrics to guide management decisions.",
+    "A 60-year-old patient being evaluated for lung transplant has high-resolution chest CT and an augmented analysis to document extent of fibrotic involvement and lung volume measures for the transplant team."
+  ],
+  "related_diagnoses": [
+    "J84.112 — Idiopathic pulmonary fibrosis (IPF)",
+    "J84.10 — Pulmonary fibrosis, unspecified",
+    "J84.9 — Interstitial pulmonary disease, unspecified",
+    "M34.81 — Systemic sclerosis with lung involvement (ILD associated with connective tissue disease)"
+  ],
+  "billing_considerations": "0878T is a Category III (temporary) CPT code. Coverage and reimbursement are payer-dependent; many payers may consider it investigational or bundle it into the technical component of the chest CT. Determine whether the analysis is billed by the interpreting physician, facility, or a third‑party vendor — contract terms may affect who can bill. Do not double-bill the same work already included in the primary CT global fee; if billed separately, appropriately report TC/26 components and/or a modifier to indicate a distinct service. Common denials occur for lack of medical necessity documentation, billing the analysis without a qualifying chest CT, or when payers consider the service experimental. Check local Medicare Administrative Contractor (MAC) and commercial payer policies for specific coverage or LCDs.",
+  "documentation_requirements": "Medical record must include: clinical indication for ILD quantitative analysis (symptoms, diagnosis or monitoring purpose), date of the chest CT (and CT accession number), specification that augmented quantitative analysis was performed, the software/vendor name and version (if required by payer), the generated quantitative metrics and interpreted results, the name and credential of the interpreting clinician (if applicable), comparison to prior studies when available, and justification of medical necessity (e.g., treatment decision, transplant evaluation, clinical trial protocol). If a separate vendor performed the analysis, documentation of delivery of the analysis report into the medical record is required.",
+  "common_modifiers": [
+    "26 — Professional component: when only the physician interpretation/report is billed separately from the facility/technical component.",
+    "TC — Technical component: when only the analysis/software/processing (no physician interpretation) is billed by the performing facility or vendor.",
+    "59 or XS — Distinct procedural service: when payer requires evidence the analysis is separate from the standard CT interpretation (use per payer guidance)."
+  ],
+  "frequency_limitations": "There is no universal national Medicare frequency edit for this Category III code; frequency and medical necessity are payer‑specific. Many payers will limit repeat quantitative analyses to intervals supported by clinical need (for example, baseline and interval follow-up as clinically indicated) and may deny routine or surveillance use without documented change or justification. Prior authorization may be required by some commercial plans.",
+  "typical_settings": [
+    "Hospital outpatient radiology/imaging department",
+    "Independent diagnostic testing facility (IDTF) or freestanding imaging center",
+    "Academic medical center or tertiary referral center with specialized ILD programs",
+    "Specialty pulmonary clinics that integrate advanced imaging analysis (if contractually supported)"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "0337U",
+  "short_description": "Onc plsm cell do&myeloma id",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0337U is a proprietary laboratory (\"U\") code that describes a next-generation sequencing (NGS)-based assay to detect and identify clonal plasma cell (immunoglobulin) gene rearrangements for diagnosis and monitoring of plasma cell dyscrasias, including multiple myeloma. The test analyzes immunoglobulin heavy- and/or light-chain gene rearrangements from bone marrow or peripheral blood to determine clonality and to track disease-associated clones over time.",
+  "clinical_context": "This assay is used in the evaluation of suspected plasma cell disorders (e.g., multiple myeloma, MGUS, plasmacytoma) to establish clonality, to help distinguish reactive plasmacytosis from malignant clonal expansion, and to monitor minimal residual disease (MRD) or relapse after treatment. It complements morphology, flow cytometry, serum/urine protein studies and imaging by providing molecular-level detection and enabling sensitive serial tracking of a patient-specific clone.",
+  "common_use_cases": [
+    "Initial diagnostic workup of suspected multiple myeloma or plasmacytoma to demonstrate clonal plasma cells when morphology/flow results are equivocal",
+    "Establishing a molecular baseline clone at diagnosis to enable later MRD monitoring after therapy",
+    "Post-treatment MRD surveillance to detect low-level persistent or recurrent disease",
+    "Evaluation of indeterminate monoclonal gammopathy (MGUS vs early myeloma) when additional evidence of clonality is needed"
+  ],
+  "example_scenarios": [
+    "A 62-year-old with anemia, lytic bone lesions and 10% atypical plasma cells on bone marrow aspirate: the oncologist orders the NGS clonality assay (0337U) to confirm a clonal immunoglobulin rearrangement to support a diagnosis of multiple myeloma.",
+    "A 58-year-old patient in apparent complete response after autologous stem cell transplant: the oncology team orders 0337U on peripheral blood to assess for MRD by tracking the patient’s previously identified clone.",
+    "A 70-year-old with an incidental monoclonal protein (MGUS) and borderline bone marrow plasma cell percentage: the hematologist orders 0337U to determine if a dominant clonal rearrangement is present to help risk-stratify and guide surveillance intensity."
+  ],
+  "related_diagnoses": [
+    "C90.0 - Multiple myeloma",
+    "D47.2 - Monoclonal gammopathy of undetermined significance (MGUS)",
+    "C90.1 - Plasma cell leukemia",
+    "C90.2 - Extramedullary plasmacytoma",
+    "R79.89 - Other specified abnormal findings of blood chemistry (used with abnormal protein studies)"
+  ],
+  "billing_considerations": "0337U is a laboratory/PLA-style code typically billed by the performing laboratory. Verify payer coverage and prior authorization requirements—many payers require documented medical necessity for molecular clonality testing and may have local coverage determinations (LCDs) or molecular testing policies that restrict frequency and indications. Common denial reasons include lack of documentation of clinical indication, billing by an ordering provider rather than the performing lab (use modifier 90 when applicable), incorrect specimen type or missing linkage to a covered diagnosis code. Laboratories should check whether the payer recognizes the U-code or requires alternate billing (e.g., molecular pathology CPT codes or proprietary billing guidance).",
+  "documentation_requirements": "Medical record must document the clinical indication (signs/symptoms, abnormal lab/imaging, or treatment surveillance rationale), source and type of submitted specimen (bone marrow aspirate vs peripheral blood), prior relevant pathology/flow cytometry results if available, date of specimen collection, treating clinician's order/signature, and when applicable the patient-specific baseline clone sequence or prior positive result to justify MRD testing.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (use when the ordering/claiming provider bills but testing performed by another lab)",
+    "91 - Repeat clinical diagnostic laboratory test (used when a repeat test is ordered within a specified period and payer allows repetition)",
+    "None (no 26/TC typically) - As a clinical lab test, professional/technical split modifiers (26/TC) usually do not apply unless non-lab entities bill for interpretation services separately"
+  ],
+  "frequency_limitations": "Payers may limit frequency of molecular clonality testing; MRD surveillance usually requires documentation that the result will impact management (e.g., change therapy or enrollment in a clinical pathway). Medicare and many commercial payers do not have a universal fixed frequency but will deny repetitive testing without documentation of necessity; follow specialty society guidelines for timing of MRD assessments (for example, at defined post-treatment timepoints) and obtain prior authorization when uncertain.",
+  "typical_settings": [
+    "Independent/reference molecular diagnostics laboratory",
+    "Hospital outpatient clinical laboratory (hospital-based molecular lab)",
+    "Specialty oncology/hematology clinics for specimen collection with send-out testing",
+    "Academic medical center molecular pathology laboratories"
+  ]
+}

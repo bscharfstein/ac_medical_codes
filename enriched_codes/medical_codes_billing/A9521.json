@@ -1,0 +1,41 @@
+{
+  "code": "A9521",
+  "short_description": "Tc99m exametazime",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9521 is a HCPCS Level II supply code describing technetium Tc-99m exametazime (HMPAO) supplied as a diagnostic kit to prepare a radiopharmaceutical for nuclear medicine imaging. It represents the radiopharmaceutical kit itself (not the imaging procedure or interpretation) which, once labeled with Tc-99m, is administered to the patient for cerebral perfusion SPECT or for leukocyte labeling in infection imaging.",
+  "clinical_context": "Tc-99m exametazime (HMPAO) is used primarily to assess regional cerebral blood flow (brain perfusion imaging) in stroke, seizure localization, and dementia evaluation; it can also be used to label autologous leukocytes for infection/osteomyelitis imaging. The radiopharmaceutical is central to acquiring diagnostic-quality scintigraphic/SPECT images that guide diagnosis, acute management (e.g., stroke workup), and longitudinal care decisions.",
+  "common_use_cases": [
+    "Brain perfusion SPECT for suspected ischemia after acute or subacute stroke/TIA to evaluate salvageable brain tissue",
+    "Cerebral perfusion imaging in the differential diagnosis of dementia (e.g., to support Alzheimer vs. vascular dementia patterns)",
+    "Localization of seizure focus in pre-surgical epilepsy evaluation",
+    "Labeling of autologous leukocytes with Tc-99m HMPAO for suspected osteomyelitis, diabetic foot infection, or occult abscess",
+    "Follow-up imaging after treatment of infection to assess residual inflammatory activity (when clinically justified)"
+  ],
+  "example_scenarios": [
+    "An elderly patient presents with progressive cognitive decline. The neurologist orders a Tc-99m exametazime brain SPECT to evaluate perfusion patterns consistent with Alzheimer disease versus vascular dementia; the imaging center bills A9521 for the radiopharmaceutical kit used.",
+    "A diabetic patient with a non-healing foot ulcer and suspected osteomyelitis undergoes a leukocyte-labeled WBC scan. The nuclear medicine department prepares autologous white blood cells using Tc-99m exametazime; A9521 is billed for the kit used to label the leukocytes.",
+    "A patient with focal seizures refractory to medication is evaluated for surgical candidacy. A Tc-99m HMPAO SPECT scan is performed to localize the seizure focus during interictal perfusion study; the facility bills A9521 for the radiopharmaceutical kit."
+  ],
+  "related_diagnoses": [
+    "I63.x - Cerebral infarction (ischemic stroke)",
+    "G40.x - Epilepsy and recurrent seizures (for seizure localization studies)",
+    "F01.x / F03.x - Vascular dementia / Unspecified dementia (dementia evaluation)",
+    "M86.x - Osteomyelitis (when used for labeled-WBC infection imaging)",
+    "R50.9 - Fever, unspecified / R68.89 - Other general symptoms when evaluating fever of unknown origin with labeled-WBC imaging"
+  ],
+  "billing_considerations": "A9521 bills for the radiopharmaceutical kit only and must be associated with the appropriate nuclear medicine CPT/HCPCS imaging procedure codes; it does not replace the CPT codes for image acquisition or physician interpretation. Payers differ on whether radiopharmaceuticals are billed separately or bundled into the facility/APC payment—check Medicare LCDs, local payer policies, and the facility outpatient APC bundle rules. Common denials arise from missing physician orders, missing administration/lot/dose documentation, billing the kit instead of the actual dose prepared (units mismatch), failure to report discarded drug (JW) when applicable, and billing the radiopharmaceutical when the imaging was not performed. Ensure correct billing entity (pharmacy vs. imaging facility) and use of NDC/HCPCS mapping where payer requires it.",
+  "documentation_requirements": "Medical record must contain a signed/dated physician order with clinical indication, the indication/diagnosis supporting medical necessity, patient consent (if required), details of radiopharmaceutical preparation and administration (lot number, manufacturer, kit ID, reconstitution lot, total activity in mCi, dose administered, route, time of administration), any discarded amount (with documentation) if reporting JW modifier, contemporaneous nursing/technologist notes, procedure images, and a formal interpretation/report by the reading physician linking the study to the clinical indication.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/not administered (use when part of the kit/dose was wasted and payer requires reporting of discarded portion)",
+    "XE / XP / XS / XU - Distinct procedural service modifiers (occasionally used if payer requires explicit separation of the radiopharmaceutical supply from another service when bundling edits are queried; use only when criteria are met)",
+    "59 - Distinct procedural service (rare; used only if payer requires distinct procedural identification when separating supply charge from procedure charge and documentation supports distinct service)"
+  ],
+  "frequency_limitations": "No universal CPT/HCPCS frequency rule applies to A9521 itself; frequency limits are determined by the underlying clinical procedure and payer medical necessity policies (e.g., brain perfusion SPECT is generally not repeated without new/worsening clinical indications). Medicare and many commercial payers have Local Coverage Determinations (LCDs) that specify when perfusion imaging or labeled-WBC studies are medically necessary — always check current LCD/NCD and payer policy before repeat studies.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine departments / radiology departments",
+    "Freestanding outpatient imaging centers (SPECT centers)",
+    "Academic medical center nuclear medicine labs",
+    "Inpatient hospital (radiopharmacy prepares/administers as part of inpatient nuclear medicine studies)",
+    "Specialized physician offices with nuclear medicine capability (less common; depends on state/facility licensing)"
+  ]
+}

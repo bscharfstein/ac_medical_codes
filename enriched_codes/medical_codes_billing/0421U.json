@@ -1,0 +1,40 @@
+{
+  "code": "0421U",
+  "short_description": "Onc clrct scr sgl amp 8 rna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0421U is an HCPCS/PLA (proprietary laboratory) code for a molecular oncology laboratory assay described succinctly as \"Onc clrct scr sgl amp 8 rna.\" It represents a commercially developed RNA‑based oncology screening test that analyzes a single amplicon (or single‑amplicon methodology) targeting an 8‑RNA/gene signature to aid in detection, risk stratification, or characterization of malignancy. The code is used to report the specific proprietary laboratory procedure to payers in claims when that vendor's test has been performed.",
+  "clinical_context": "This type of service is performed when a clinician requires molecular information from tumor tissue or circulating nucleic acid to support diagnosis, prognosis, or therapeutic decision‑making in oncology. RNA‑based single‑amplicon panels are commonly used to detect expression signatures, fusion transcripts, or specific transcript biomarkers that inform cancer presence, subtype, or recurrence risk. Its role in patient care is as an adjunct to histopathology and other molecular tests to refine diagnosis, guide targeted therapy choices, or support surveillance decisions.",
+  "common_use_cases": [
+    "Molecular characterization of a tumor specimen when histology is indeterminate and an RNA expression signature can clarify malignancy or subtype.",
+    "Assessing an 8‑RNA expression panel to help stratify recurrence or progression risk after initial cancer treatment.",
+    "Testing circulating tumor RNA (ctRNA) or small tissue samples where a single‑amplicon technique is used because of limited input material.",
+    "When a specific proprietary laboratory assay is requested by an oncologist because its clinical validity is cited in literature or institutional protocol."
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old patient presents with a pulmonary nodule; biopsy is inconclusive on histology. The oncologist orders the laboratory’s proprietary 8‑RNA single‑amplicon oncology screen (0421U) to help distinguish malignant from benign etiologies and to identify transcript markers that would support a diagnosis of lung adenocarcinoma.",
+    "A 55‑year‑old patient with stage II colorectal cancer who completed surgery; the treating physician orders the vendor’s 8‑RNA recurrence‑risk panel to aid decisions about adjuvant chemotherapy (test performed and billed with 0421U).",
+    "A 48‑year‑old patient with a small core breast biopsy insufficient for broad panels; the lab uses a single‑amplicon 8‑RNA assay to generate a molecular profile that helps classify tumor subtype and guide neoadjuvant therapy."
+  ],
+  "related_diagnoses": [
+    "C50.912 — Malignant neoplasm of unspecified site of right female breast (example: breast cancer workup)",
+    "C18.9 — Malignant neoplasm of colon, unspecified (example: colorectal tumor for recurrence risk profiling)",
+    "C34.90 — Malignant neoplasm of unspecified bronchus or lung (example: pulmonary nodule evaluation)",
+    "C61 — Malignant neoplasm of prostate (example: molecular characterization to guide therapy)",
+    "Z85.3 — Personal history of malignant neoplasm of breast (example: surveillance/recurrence assessment)"
+  ],
+  "billing_considerations": "0421U is a proprietary/PLA laboratory code and must be billed as submitted by the performing laboratory. Coverage, reimbursement, and allowable amounts are payer‑specific — some payers may crosswalk or map the PLA code to a CPT molecular pathology code or pay by a local coverage determination (LCD) or contract price. Common denial reasons include: lack of documented medical necessity, absence of prior authorization when required, testing performed by a non‑CLIA‑certified lab, or using a generic unlisted code (e.g., CPT 81479) instead of the PLA code. Avoid double billing when the test is included in a bundled service (confirm payer bundling guidance). When the laboratory reports separate professional (interpretive) and technical components, some payers may expect modifier usage or split billing — confirm payer policy.",
+  "documentation_requirements": "Medical record must include: written order from the treating clinician specifying the test and clinical question; clinical indication/diagnosis supporting medical necessity (notes documenting symptoms, imaging/pathology results prompting the test); specimen type and collection date (e.g., FFPE block, blood draw); pathology/cytology report when applicable; the laboratory report with method, results, interpretation, and clinician’s plan based on results. If the test has genetic implications for germline findings, documentation of informed consent and genetic counseling should be present when required by payer or institution.",
+  "common_modifiers": [
+    "90 — Reference laboratory: used when a performing lab bills through a referring laboratory (use per payer policy).",
+    "91 — Repeat clinical diagnostic laboratory test: applied when a repeat test is performed on the same day to confirm results (only when payer allows).",
+    "26 — Professional component: if payer and the laboratory separate interpretive services (rare for PLA codes) and the provider bills the interpretation separately.",
+    "TC — Technical component: if technical component is billed separately by the performing lab and payer allows split billing."
+  ],
+  "frequency_limitations": "Frequency and medical necessity rules are payer dependent. Many commercial and government payers limit advanced molecular assays to a single test per diagnostic episode or one time per year for surveillance unless there is a clear change in clinical status or new pathology. Medicare contractors may have LCDs that define eligible patient populations and frequency; prior authorization may be required by some commercial payers. Check the specific payer policy and the test manufacturer's coverage guidance before ordering.",
+  "typical_settings": [
+    "Independent diagnostic/reference laboratory (send‑out testing)",
+    "Hospital outpatient laboratory or pathology department",
+    "Academic medical center molecular diagnostics lab",
+    "Physician office or clinic as a send‑out specimen (ordering provider setting)"
+  ]
+}

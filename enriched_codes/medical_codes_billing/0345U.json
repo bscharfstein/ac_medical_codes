@@ -1,0 +1,40 @@
+{
+  "code": "0345U",
+  "short_description": "Psyc genom alys pnl 15 gen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0345U is a Proprietary Laboratory Analyses (PLA) code that represents a psychiatric pharmacogenomic panel analyzing 15 genes relevant to psychotropic drug response and metabolism. The test evaluates variant alleles in drug-metabolizing enzymes, transporters, and targets to provide genotype-based guidance for selection and dosing of antidepressants, antipsychotics, mood stabilizers and adjunctive agents. Reporting of this PLA code is intended to reflect the full panel as performed by the reporting laboratory.",
+  "clinical_context": "This service is performed to personalize psychotropic medication selection and dosing by identifying genetic variants that affect pharmacokinetics (e.g., CYP enzymes) and pharmacodynamics (e.g., receptor or transporter genes). It is typically used when patients have inadequate response, intolerable side effects, complex polypharmacy, or before initiating medications with well-known pharmacogenomic interactions. The test supports clinical decision-making to reduce trial-and-error prescribing, decrease adverse drug reactions, and improve efficacy.",
+  "common_use_cases": [
+    "Adult with major depressive disorder who failed two or more adequate antidepressant trials and clinician seeks guidance for next-line therapy.",
+    "Patient with history of severe adverse reactions or intolerance to multiple psychotropic medications where metabolic enzyme variants are suspected.",
+    "Complex polypharmacy in psychiatric patient (e.g., multiple psychotropics and somatic meds) where drug–gene and drug–drug–gene interactions could affect dosing.",
+    "Pre-treatment evaluation for elderly patient starting an antipsychotic or antidepressant to minimize risk of toxicity due to slow metabolizer status."
+  ],
+  "example_scenarios": [
+    "A 42-year-old female with recurrent major depressive disorder (F33.1) has failed sertraline and venlafaxine due to poor response and significant side effects; clinician orders 0345U to evaluate CYP2D6/CYP2C19 and other relevant genes to guide selection of an alternative antidepressant and dosing.",
+    "A 60-year-old male with bipolar disorder (F31.9) experiencing severe extrapyramidal symptoms on antipsychotic therapy; pharmacogenomic panel is ordered to assess metabolizer status and potential pharmacodynamic variants that may influence medication choice and dose reduction.",
+    "A 28-year-old patient with generalized anxiety disorder (F41.1) on multiple psychotropics and somatic drugs with suspected drug–drug–gene interactions; the provider orders the 15-gene panel to identify genetic contributors to adverse effects and optimize the regimen."
+  ],
+  "related_diagnoses": [
+    "F33.1 - Major depressive disorder, recurrent, moderate",
+    "F32.9 - Major depressive disorder, single episode, unspecified",
+    "F41.1 - Generalized anxiety disorder",
+    "F31.9 - Bipolar disorder, unspecified",
+    "F20.9 - Schizophrenia, unspecified"
+  ],
+  "billing_considerations": "0345U is a PLA code billed by the performing laboratory. Payers vary widely in coverage; many commercial payers and Medicare contractors require documentation of medical necessity (failure/intolerance to prior therapies) and may require prior authorization. PLA codes are generally billed as standalone molecular/lab services and can be subject to coding edits if other molecular tests with overlapping analytes are billed; do not report duplicate tests that analyze the same gene set. Common denials arise from lack of medical necessity, absence of supporting documentation (prior trials or adverse reactions), inappropriate patient age, or when the payer's policy excludes broad pharmacogenomic panels. Labs must bill using their CLIA number and follow payer-specific submission requirements (some payers require use of CPT equivalents or may map to different codes).",
+  "documentation_requirements": "Medical record must contain: (1) clear clinical indication for testing (diagnosis and reason—e.g., treatment failure or adverse reactions), (2) prior medication trials and responses (dates, doses, duration), (3) informed consent if required by facility/payer for genetic testing, (4) test order and specimen information, (5) laboratory report with result interpretation and variant nomenclature, and (6) documented treatment plan or clinical action taken based on test results (or plan to use results to guide prescribing). Maintain lab CLIA/certification documentation for audit.",
+  "common_modifiers": [
+    "TC - Technical component (used if a billing entity is only billing the technical portion and payer allows splitting components)",
+    "26 - Professional component (used if billing only the professional/interpretive component and payer allows splitting)",
+    "90 - Reference laboratory (used when service is performed by an outside laboratory and payer requires this modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (used when a repeat test is performed and payer allows reporting, but use only when clinically justified)"
+  ],
+  "frequency_limitations": "Frequency limits vary by payer. Many commercial and Medicare contractors restrict panel testing to once per major treatment decision or after documented failure/intolerance to standard therapy — often once per lifetime or once per several years for pharmacogenomic panels. Prior authorization is commonly required; repeat testing is frequently denied unless there is a clear clinical change (e.g., different medication decision, testing error, or testing new variants not covered previously). Check payer LCD/NCD and commercial policy for specific timeframes and medical necessity criteria.",
+  "typical_settings": [
+    "Commercial/reference clinical genetics laboratories (off-site)",
+    "Hospital outpatient laboratory when the hospital performs the test or contracts to a reference lab",
+    "Outpatient physician practice/behavioral health clinic (specimen collection with testing sent to reference lab)",
+    "Clinical pharmacogenomics or specialty psychiatry clinics"
+  ]
+}

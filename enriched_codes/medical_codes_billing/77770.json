@@ -1,0 +1,38 @@
+{
+  "code": "77770",
+  "short_description": "Hdr rdncl ntrstl/icav brchtx",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77770 describes the delivery of high-dose-rate (HDR) radionuclide interstitial and/or intracavitary brachytherapy using a remote afterloading system. It represents the procedural service of placing radiation sources into body cavities or tissues and delivering the prescribed HDR dose (including direct source loading/delivery and associated on‑site supervision activities) for a single treatment session or fraction.",
+  "clinical_context": "HDR interstitial/intracavitary brachytherapy is used to deliver very localized, high-dose radiation to tumors or tumor beds while sparing surrounding normal tissues. Common indications include gynecologic malignancies (e.g., cervical or endometrial cancer), prostate cancer boost treatments, and palliative intraluminal/soft-tissue applications (e.g., esophageal or bronchial). This modality is typically part of a definitive, boost, or palliative radiotherapy course and requires coordination between the radiation oncologist, medical physicist, and treatment team for planning, applicator placement, and quality assurance.",
+  "common_use_cases": [
+    "HDR intracavitary brachytherapy for cervical cancer following external beam radiotherapy as part of definitive treatment",
+    "HDR interstitial brachytherapy as a boost for prostate cancer in combination with EBRT",
+    "Palliative HDR intraluminal brachytherapy for obstructing esophageal or bronchial tumors to relieve symptoms",
+    "Interstitial HDR for soft tissue or recurrent tumor deposits where focal high-dose delivery is indicated"
+  ],
+  "example_scenarios": [
+    "A 56-year-old woman with stage IIB cervical carcinoma receives external beam radiotherapy followed by three fractions of HDR tandem-and-ovoids intracavitary brachytherapy; each HDR delivery session is billed with 77770.",
+    "A 68-year-old man with intermediate‑risk prostate cancer receives two HDR interstitial brachytherapy fractions as a boost after EBRT; each HDR implant and delivery session is reported with 77770."
+  ],
+  "related_diagnoses": [
+    "C53.9 - Malignant neoplasm of cervix uteri (cervical cancer)",
+    "C61 - Malignant neoplasm of prostate (prostate cancer)",
+    "C15.9 - Malignant neoplasm of esophagus, unspecified (esophageal cancer/palliation)",
+    "C20 - Malignant neoplasm of rectum (rectal/anal region tumors for brachytherapy)"
+  ],
+  "billing_considerations": "77770 is a procedure-level code for HDR brachytherapy delivery and payers commonly expect it billed per treatment session/fraction. Be careful not to double-bill for services that are bundled (example: some payers consider facility use, afterloading device rental, or routine imaging for verification as included). Distinguish the technical (device, delivery, nursing/tech time) and professional (physician, physicist) components—use modifier TC and 26 when appropriate. Common denials occur for missing or inadequate documentation of fraction number, lack of a signed treatment plan, absence of physician presence or physicist QA, or billing HDR delivery without corresponding applicator insertion or imaging when required. Prior authorization is commonly required for brachytherapy; check payer policies for frequency limits and coverage criteria.",
+  "documentation_requirements": "Medical record must include: indication and relevant diagnosis; signed informed consent; detailed radiation treatment plan (prescribed dose per fraction, total fractions, target volumes and constraints); applicator type/identification and insertion notes; imaging used for planning (CT/MRI/X-ray) and fused images if applicable; source strength and dwell times; fraction number and dates; physician presence/performance notes; medical physicist QA/checks and time/date; start and stop times of radiation delivery; any sedation/anesthesia records if applicable.",
+  "common_modifiers": [
+    "26 - Professional component (use when reporting only the physician/medical direction portion)",
+    "TC - Technical component (use when reporting only the facility/technical portion)",
+    "RT/LT - Right/Left (rarely used, only if payer requires side-specific reporting for distinct sites)",
+    "59 (or X{EPSU}) - Distinct procedural service when a separate, distinct brachytherapy service is performed on the same date for a different lesion/site",
+    "76/77 - Repeat procedure by same/another physician when an HDR fraction is repeated on the same day or on subsequent days beyond the usual course (use per payer rules)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers expect 77770 to be billed per HDR fraction; coverage and allowed number of fractions depend on diagnosis and established treatment protocols. Prior authorization is often required; payers may limit coverage to medically necessary indications (e.g., specific gynecologic, prostate, or palliative indications) and may deny if fractions exceed typical treatment regimens without documented justification. Verify payer-specific rules for bundling with applicator insertion, imaging, and planning codes.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology center / ambulatory radiation therapy facility",
+    "Cancer center / academic medical center (operating room or dedicated brachytherapy suite for applicator insertion and HDR delivery)"
+  ]
+}

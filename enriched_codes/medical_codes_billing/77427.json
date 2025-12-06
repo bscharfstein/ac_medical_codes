@@ -1,0 +1,39 @@
+{
+  "code": "77427",
+  "short_description": "Radiation tx management x5",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77427 is the radiation treatment management code reported for each set of five treatment fractions provided during an active course of external beam radiation therapy. It represents the radiation oncologist’s ongoing management/weekly on‑treatment visits (assessments, toxicity management, treatment modifications) associated with delivering a course of radiation, billed as one unit per five fractions delivered.",
+  "clinical_context": "This service is performed during a patient’s radiation therapy course to monitor response and toxicity, manage side effects (e.g., nausea, dermatitis, mucositis), and make any necessary adjustments to the plan or supportive care. It is central to safe delivery of fractionated radiotherapy for malignancies and some benign conditions and complements treatment planning and technical delivery codes.",
+  "common_use_cases": [
+    "Routine weekly on‑treatment visits for a patient receiving a multi‑fraction course of external beam radiation for localized cancer (e.g., breast, prostate, head & neck).",
+    "Active management of acute radiation toxicities (skin reactions, mucositis, pain control) during a multi‑week treatment course.",
+    "Adjustment of supportive medications or treatment breaks during ongoing fractionated radiotherapy when the physician documents management decisions."
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old woman receiving 30 fractions of adjuvant whole‑breast irradiation. The radiation oncologist documents weekly OTVs managing skin care and fatigue; 77427 billed for each set of five fractions (30 fractions = 6 units).",
+    "A 70‑year‑old man undergoing 35 fractions to a pelvic malignancy develops grade 2 diarrhea. The oncologist documents assessment, prescribes antidiarrheal medications, and adjusts supportive care—77427 billed for that five‑fraction interval.",
+    "A 55‑year‑old with oropharyngeal cancer receiving 33 fractions has weekly toxicity visits for mucositis and weight loss; radiation management services are documented and 77427 billed per five‑fraction groups."
+  ],
+  "related_diagnoses": [
+    "C50.912 (Malignant neoplasm of unspecified site of right female breast)",
+    "C61 (Malignant neoplasm of prostate)",
+    "C34.90 (Malignant neoplasm of unspecified part of unspecified bronchus or lung)",
+    "C71.9 (Malignant neoplasm of brain, unspecified)",
+    "C76.2 (Malignant neoplasm of head, face and neck region)"
+  ],
+  "billing_considerations": "77427 is billed per each group of five treatment fractions (one unit per five fractions); verify payer rules for unit calculation and rounding. Do not duplicate management services with other radiation management CPTs; correlate units billed to delivered fractions in treatment records. E/M codes on the same day may be bundled unless a significant, separately identifiable E/M is documented (use modifier 25 where appropriate) — check NCCI edits and local payer policies. Common denials arise from missing weekly OTV documentation, billing units that do not match delivered fractions, or billing 77427 for short courses without meeting payer minimums. Some payers have specific rules for hypofractionated or stereotactic courses — verify coverage policies for IMRT/SBRT where different management reporting may apply.",
+  "documentation_requirements": "Record of the active radiation treatment plan (prescription, fractionation schedule and total fractions), dates and number of fractions delivered, contemporaneous on‑treatment visit (OTV) notes documenting history of tolerance, exam, toxicity grading (e.g., CTCAE), medication changes or supportive measures, any treatment modifications or breaks, physician/authorized practitioner signature and date, and linkage between the management note and the radiation course (e.g., plan ID or course name).",
+  "common_modifiers": [
+    "25 — Significant, separately identifiable E/M on same day as another procedure (use if an E/M is distinct from the radiation management visit and payer allows).",
+    "59 / XU / XE — Distinct procedural service (use cautiously to indicate the service is distinct from another billed procedure when appropriate and supported by documentation; verify payer rules).",
+    "RT / LT — Used when laterality designation is required by payer or local policy for radiation therapy codes.",
+    "76 / 77 — Repeat procedure by same/other physician (rare; use only when a repeat of the same service is legitimately performed on the same day or different day as allowed)."
+  ],
+  "frequency_limitations": "Typical reporting is one unit of 77427 per five fractions delivered (e.g., 30 fractions = 6 units). Many payers expect weekly OTVs and will not pay more frequently than one unit per five treatments. Short courses or single‑fraction treatments often are not eligible for multiple 77427 units; payer-specific policies vary (especially for hypofractionation and SBRT), so verify medical necessity rules and LCD/NCD guidance for your Medicare contractor or commercial payers.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology clinic / center",
+    "Academic medical center (radiation oncology service)",
+    "Comprehensive cancer center (outpatient infusion/radiation unit)"
+  ]
+}

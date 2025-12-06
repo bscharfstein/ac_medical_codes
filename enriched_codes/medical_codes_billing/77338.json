@@ -1,0 +1,39 @@
+{
+  "code": "77338",
+  "short_description": "Design mlc device for imrt",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77338 describes the physics/planning service for design of a device used to modulate radiation beams for intensity modulated radiation therapy (IMRT) — specifically the design and creation of a multileaf collimator (MLC) leaf sequence or equivalent modulating device/compensator. This is a patient‑specific treatment preparation activity performed by a qualified medical physicist or dosimetrist using planning system software and usually results in a finalized MLC leaf sequence or compensator specification that will be used for treatment delivery.",
+  "clinical_context": "This service is performed as part of IMRT treatment planning to shape and modulate dose distribution so high doses conform tightly to target volumes while sparing normal tissues and critical structures. It is used for many malignancies (head & neck, brain, prostate, lung, breast boosts) or complex benign conditions requiring highly conformal dose distributions. The design step links the physician’s prescribed dose and target/organ segmentation to the technical parameters used at the treatment machine.",
+  "common_use_cases": [
+    "Creation of MLC leaf sequence for an IMRT plan for a head and neck cancer to spare salivary glands and spinal cord",
+    "Design of compensator or MLC modulation for a prostate IMRT plan to protect rectum and bladder",
+    "MLC design for stereotactic or complex pelvic IMRT where multiple dose levels or tight conformity required",
+    "Development of custom MLC sequences following inverse planning for CNS tumors adjacent to critical structures"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old male with locally advanced prostate adenocarcinoma (physician prescribes IMRT). The physics team generates the MLC leaf sequences and documents the device design files for treatment delivery — 77338 billed once for the plan.",
+    "A 55‑year‑old female with oropharyngeal squamous cell carcinoma requiring bilateral neck and primary target coverage with complex avoidance of parotid glands. After inverse planning, a dosimetrist produces the MLC modulation files and physicist approves them — 77338 billed to reflect the MLC design.",
+    "A 48‑year‑old patient with a recurrent brain metastasis near optic chiasm; an IMRT plan is generated with multiple non‑coplanar fields and a custom MLC pattern to limit chiasm dose — 77338 documented and billed for device design."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung",
+    "C71.9 - Malignant neoplasm of brain, unspecified",
+    "C11.9 - Malignant neoplasm of nasopharynx, unspecified",
+    "C50.911 - Malignant neoplasm of unspecified site of right female breast"
+  ],
+  "billing_considerations": "77338 is a physics/planning code and is typically reported once per unique treatment plan/course; many payers will not allow multiple payments for repeated re‑design unless a new plan is medically necessary (e.g., replanning after anatomical change). Determine whether payer requires TC/26 split billing — some facilities bill the technical component (TC) and physicians/physicists bill the professional component (26). Common denials occur when: no documentation that an MLC/compensator design was performed, code billed without a contemporaneous IMRT plan or without IMRT delivery, multiple units billed without justification, or the billing provider is not credentialed to perform the service. Some payers bundle 77338 into broader IMRT planning/delivery payment (verify with payer-specific policies); prior authorization may be required for IMRT in some plans.",
+  "documentation_requirements": "The medical record should include: the physician’s radiation prescription (dose, fractionation, target volumes), delineated target and organ‑at‑risk structures, the finalized treatment plan identifier, dated physics/dosimetry note describing the MLC/compensator design work, software and algorithm used, electronic leaf‑sequence files or compensator specifications, approval signatures (physicist and supervising physician), date of design, and a statement of medical necessity for IMRT when required by payer. If the service is billed with a 26/TC split, documentation should delineate the professional vs technical components performed by each entity or provider.",
+  "common_modifiers": [
+    "26 - Professional component: when only the physician/physicist professional portion is billed by the practitioner",
+    "TC - Technical component: when the facility or department bills the technical portion (if payer allows split billing)",
+    "59 or XE/XU - Distinct procedural service: rarely used; only when a separate, unrelated design service was performed on same day and payer requires modifier to indicate distinct procedure (use cautiously and document distinctness)"
+  ],
+  "frequency_limitations": "Many payers, including Medicare contractors, expect 77338 to be billed once per treatment plan/course. Rebilling requires clear documentation of a new, medically necessary replanning event (e.g., tumor shrinkage, weight loss, significant anatomic change). Some commercial payers require prior authorization for IMRT and will deny retrospective claims without prior approval. Check local Medicare Administrative Contractor (MAC) and individual payer policy for frequency and bundling rules.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology center / cancer center",
+    "Academic medical center radiation oncology clinics",
+    "Radiation therapy departments within comprehensive cancer centers"
+  ]
+}

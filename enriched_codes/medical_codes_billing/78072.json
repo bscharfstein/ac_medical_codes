@@ -1,0 +1,41 @@
+{
+  "code": "78072",
+  "short_description": "Parathyrd planar w/spect&ct",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78072 describes nuclear medicine parathyroid imaging that includes planar imaging with single-photon emission computed tomography (SPECT) combined with CT (SPECT/CT) for anatomic localization of radiotracer-avid parathyroid tissue. The procedure involves administration of a parathyroid radiopharmaceutical (commonly 99mTc-sestamibi or equivalent), acquisition of planar and tomographic SPECT images and low-dose CT for localization/corregistration, and interpretation by a qualified nuclear medicine/radiology physician.",
+  "clinical_context": "This study is used to localize hyperfunctioning parathyroid glands in patients with primary, secondary, or recurrent/persistent hyperparathyroidism and to identify ectopic parathyroid tissue (e.g., mediastinal). Localization with SPECT/CT improves preoperative planning for focused or minimally invasive parathyroidectomy by combining functional information (radiotracer uptake) with precise anatomic localization from CT.",
+  "common_use_cases": [
+    "Preoperative localization in a patient with biochemical evidence of primary hyperparathyroidism (elevated calcium and PTH) prior to minimally invasive parathyroidectomy",
+    "Persistent or recurrent hyperparathyroidism after prior neck surgery when previous imaging was inconclusive",
+    "Localization of suspected ectopic parathyroid tissue (e.g., mediastinal or retroesophageal) when ultrasound is negative or nondiagnostic",
+    "Correlation and problem solving when ultrasound and other imaging provide discordant or non-localizing results"
+  ],
+  "example_scenarios": [
+    "A 58-year-old woman with hypercalcemia (serum calcium 11.5 mg/dL) and elevated PTH undergoes preoperative parathyroid localization imaging after neck ultrasound fails to definitively identify an adenoma; 78072 is performed to localize a left inferior parathyroid adenoma for targeted surgery.",
+    "A 45-year-old man with persistent hypercalcemia six months after bilateral neck exploration has nondiagnostic ultrasound and CT; SPECT/CT (78072) is ordered to detect residual or ectopic parathyroid tissue in the mediastinum.",
+    "A patient with MEN syndrome and biochemical evidence of hyperparathyroidism has multiple prior neck ultrasounds; SPECT/CT is performed to map multiple hyperfunctioning glands before a planned surgical approach."
+  ],
+  "related_diagnoses": [
+    "E21.0 - Primary hyperparathyroidism",
+    "E83.52 - Hypercalcemia",
+    "D35.0 - Benign neoplasm of parathyroid gland (parathyroid adenoma)",
+    "E21.1 - Secondary hyperparathyroidism (e.g., chronic kidney disease-related)",
+    "E21.2 - Other hyperparathyroidism/unspecified hyperparathyroidism"
+  ],
+  "billing_considerations": "Document medical necessity (e.g., elevated calcium/PTH, prior nondiagnostic imaging) to support payment. Many payers consider the CT portion as part of the SPECT/CT study; billing the CT separately may be denied unless a diagnostic-quality CT was intentionally performed and separately interpreted, in which case payer policies vary and prior authorization is often required. Append appropriate professional (26) and technical component (TC) modifiers if interpreting and technical services are billed separately. Common denials occur for lack of documentation of biochemical indication, incorrect use of planar-only codes when SPECT/CT was performed (or vice versa), and attempts to bill the diagnostic CT as an additional service without meeting payer criteria. Also ensure radiopharmaceuticals are billed appropriately (HCPCS) when separate billing is allowed by the payer.",
+  "documentation_requirements": "Indication for the study (e.g., labs showing elevated calcium and PTH or persistent/recurrent disease), prior imaging and results (ultrasound, prior scans), radiopharmaceutical name and dose administered, time of injection and imaging times, detailed imaging protocol (planar views, SPECT acquisition parameters, CT acquisition parameters), images and fused SPECT/CT localization, formal signed interpretation by a credentialed nuclear medicine/radiology physician including anatomic localization and impression, and any comparison to prior studies.",
+  "common_modifiers": [
+    "26 - Professional component (when only the physician interpretation/reading is billed)",
+    "TC - Technical component (when only equipment/tech service is billed)",
+    "59 - Distinct procedural service (rare; use cautiously if billing separate imaging procedures the same day)",
+    "76/77 - Repeat procedure by same/different physician (if the study is repeated on the same day or later and clinically necessary)",
+    "52 - Reduced services (if partial or limited study performed)"
+  ],
+  "frequency_limitations": "Most payers do not have a fixed numeric limit but require medical necessity for repeat studies. Repeating 78072 without a new clinical indication (changed labs, persistent symptoms, or postsurgical recurrence) often results in denial; many Medicare Administrative Contractors and commercial payers expect documentation supporting the need for repeated imaging (e.g., new/worsening labs or failed prior surgery). Prior authorization may be required by some payers, especially for repeat or bilateral studies.",
+  "typical_settings": [
+    "Hospital outpatient imaging center / nuclear medicine department",
+    "Freestanding outpatient radiology or nuclear medicine center",
+    "Large physician practice with nuclear medicine capability",
+    "Academic medical center preoperative localization clinics"
+  ]
+}

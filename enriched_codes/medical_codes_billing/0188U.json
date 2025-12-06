@@ -1,0 +1,40 @@
+{
+  "code": "0188U",
+  "short_description": "Ge gnotyp gypc exons 1-4",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0188U is a proprietary laboratory analytic (PLA) code that reports targeted genotyping of the GYPC gene (glycophorin C) covering exons 1–4 to identify sequence variants that determine Gerbich (Ge) red blood cell antigen status. The service is a molecular diagnostic test (DNA-based) that detects known single-nucleotide variants, insertions/deletions, or exon-level changes in GYPC relevant to erythrocyte antigen expression and transfusion compatibility.",
+  "clinical_context": "GYPC (glycophorin C) encodes membrane glycoproteins that carry Gerbich blood group antigens; genotyping is performed when serologic typing is inconclusive, when a patient is alloimmunized, for prenatal assessment of fetal risk for hemolytic disease of the fetus/newborn (HDFN), or for complex pre‑transfusion compatibility workups. Identifying GYPC variants guides transfusion decisions, donor selection, and perinatal management when Gerbich antibodies are present or suspected.",
+  "common_use_cases": [
+    "Workup of a patient with unexplained or discrepant serologic RBC typing for Gerbich antigens",
+    "Evaluation of a pregnant patient with anti‑Gerbich (anti‑Ge) antibodies to assess fetal risk for HDFN",
+    "Pre‑transfusion genotyping for chronically transfused or alloimmunized patients to locate compatible blood",
+    "Investigation following a suspected transfusion reaction where antigen mismatch is suspected",
+    "Molecular confirmation of rare or null GYPC alleles in donor or patient for transfusion/donor registry"
+  ],
+  "example_scenarios": [
+    "A pregnant woman’s antibody screen is positive and serology suggests anti‑Ge reactivity but the fetal Rh/ABO testing is unremarkable; GYPC exons 1–4 genotyping is ordered to determine fetal genotype and risk of HDFN so obstetric management can be planned.",
+    "A multiply transfused sickle cell disease patient has multiple alloantibodies and serologic methods cannot resolve Gerbich antigen status; the transfusion service orders GYPC genotyping to identify compatible donor units and avoid hemolytic transfusion reactions.",
+    "A patient experiences a delayed hemolytic transfusion reaction with atypical serology; molecular testing of GYPC is performed to detect variant or null alleles that explain serologic discrepancies and guide future crossmatching."
+  ],
+  "related_diagnoses": [
+    "P55.0 Hemolytic disease of fetus and newborn due to Rh isoimmunization (use as example of HDFN codes when evaluating fetal risk)",
+    "P55.1 Hemolytic disease of fetus and newborn due to ABO isoimmunization (related HDFN category; specify appropriate P55 subcode as indicated)",
+    "D59.9 Hemolytic anemia, unspecified (used when hemolysis/alloimmunization is suspected)",
+    "O36.8x Maternal care for other fetal problems (used in pregnancies with fetal blood disorders/alloimmunization — select the specific O36 subcode as clinically appropriate)",
+    "T80.5 (or local equivalent) Transfusion reaction — use the correct T80.x code matched to the reaction type when testing follows a transfusion reaction"
+  ],
+  "billing_considerations": "0188U is a PLA/proprietary molecular test code and payer coverage varies; many payers require demonstration of medical necessity (e.g., alloimmunization, discrepant serology, prenatal indication). Documentation should link a covered ICD‑10 diagnosis to the test order. Common denials arise from lack of documented medical necessity, using the test for routine screening without justification, or billing when serologic testing could have resolved the issue. Because PLA codes are lab‑based, technical components are generally included in the single code; modifiers 26/TC are usually not applicable. Some payers require prior authorization or consider the test investigational; check individual payer policies and the laboratory’s contract pricing. If the ordering provider bills and the test is sent to a reference lab, modifier 90 (reference laboratory) may be needed per payer rules.",
+  "documentation_requirements": "Order with clear clinical indication (e.g., positive/discordant RBC antibody screen, prenatal alloimmunization, transfusion reaction), relevant prior serology/immunohematology results, transfusion and pregnancy history, informed consent for genetic testing if required by local rules, specimen source and collection date, the lab report with method description (assay type, exons analyzed), variants detected (nomenclature), interpretation of clinical significance, and recommended clinical action (e.g., transfusion guidance, fetal monitoring). Maintain CLIA certification and lab performing the test in the record when relevant for auditors/payers.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — when a non‑billing provider sends the specimen to an outside laboratory and payer requires documentation of reference testing",
+    "91 (Repeat clinical diagnostic laboratory test) — when a repeat of the same test is performed on the same date for verification per payer rules",
+    "59 (Distinct procedural service) — rarely used; only if another unrelated billed service on same date meets requirements for distinctness (document justification)"
+  ],
+  "frequency_limitations": "No universal frequency rule — most payers will pay once per clinical episode or when medically indicated; repeated testing usually requires justification (e.g., new clinical event, indeterminate initial result, variant reclassification). Many payers restrict genotyping to specific indications (alloimmunization, unresolved serologic typing, prenatal risk assessment) and may require prior authorization. Medicare/local contractors may have molecular/genetic testing policies that require demonstration of necessity; check payer‑specific LCDs/NCDs and lab policy.",
+  "typical_settings": [
+    "Hospital blood bank / transfusion service (in‑house molecular lab or sent to reference lab)",
+    "Reference molecular diagnostics laboratory",
+    "Academic medical center specialized immunohematology lab",
+    "Prenatal specialty clinics or maternal–fetal medicine units (sample sent to a reference lab)"
+  ]
+}

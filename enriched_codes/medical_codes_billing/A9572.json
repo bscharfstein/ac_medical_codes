@@ -1,0 +1,41 @@
+{
+  "code": "A9572",
+  "short_description": "Indium In-111 pentetreotide",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9572 is the HCPCS A‑code that describes the radiopharmaceutical Indium In‑111 pentetreotide (commonly called Octreoscan) supplied for use in somatostatin receptor scintigraphy. This code represents the drug/kit component only (the radiopharmaceutical material) and does not include the nuclear medicine imaging procedure or professional interpretation, which are billed separately with CPT nuclear medicine procedure codes.",
+  "clinical_context": "Indium In‑111 pentetreotide binds somatostatin receptors and is used to localize and stage somatostatin‑receptor–positive neuroendocrine tumors (NETs), carcinoid tumors, and other receptor‑expressing neoplasms, or to evaluate suspected recurrence/metastasis. Its role is to help identify primary tumor sites, extent of disease (especially liver and bone metastases), and to help determine patient eligibility for somatostatin‑receptor–targeted therapies.",
+  "common_use_cases": [
+    "Localization of a suspected or known neuroendocrine tumor (carcinoid, gastrinoma, insulinoma) when cross‑sectional imaging is equivocal or to survey for occult primary",
+    "Staging or restaging of known NETs to detect metastatic disease (liver, lymph nodes, bone)",
+    "Pre‑therapeutic assessment of somatostatin receptor status to determine suitability for peptide receptor radionuclide therapy (PRRT)",
+    "Evaluation of biochemical suspicion for NET (e.g., elevated chromogranin A) when other imaging is non‑diagnostic",
+    "Assessment of disease recurrence after surgery or systemic therapy"
+  ],
+  "example_scenarios": [
+    "A 58‑year‑old patient with flushing, diarrhea and elevated chromogranin A with negative CT abdomen undergoes somatostatin receptor scintigraphy to localize an occult carcinoid primary — A9572 billed for the radiopharmaceutical and the appropriate CPT nuclear medicine code billed for imaging and interpretation.",
+    "A 65‑year‑old patient with biopsy‑proven small bowel neuroendocrine tumor with rising liver lesion markers — Indium In‑111 pentetreotide is used to evaluate extent of hepatic and osseous metastases prior to systemic therapy; A9572 billed for the agent.",
+    "A patient with metastatic NET being considered for PRRT requires demonstration of somatostatin receptor expression throughout disease sites; In‑111 pentetreotide is administered and A9572 is billed with imaging CPT codes documenting the study."
+  ],
+  "related_diagnoses": [
+    "C7A (ICD‑10 category) — Malignant neuroendocrine tumors (site‑specific subcodes)",
+    "C7A.* (site‑specific malignant neuroendocrine tumor codes) — e.g., malignant carcinoid/neuroendocrine tumor of small intestine or lung (use correct 4–6 character subcode for site)",
+    "C78.7 — Secondary malignant neoplasm of liver and intrahepatic bile duct (common metastatic site for NETs)",
+    "R94.5 — Abnormal results of tumor marker studies (used when investigating biochemical suspicion such as elevated chromogranin A)",
+    "R10.9 — Abdominal pain, unspecified (common presenting symptom prompting NET workup)"
+  ],
+  "billing_considerations": "A9572 is a drug supply (radiopharmaceutical) HCPCS code and should be billed separately from the nuclear medicine procedure CPT codes that represent image acquisition and interpretation; many payers require billing the A‑code by the entity that acquires and administers the radiopharmaceutical. Common payer issues include: lack of prior authorization for indication, billing the radiopharmaceutical and imaging as a bundled item when payer treats the drug as inclusive, missing NDC/lot/unit documentation, incorrect units or dosing logged, and failing to append JW modifier for discarded portion when required. Medicare and some commercial plans may have special payment policies or limits; check payer policy for coverage criteria and frequency limits. Ensure the CPT imaging code(s) used correspond to the In‑111 whole‑body planar and SPECT imaging performed (and any CT fusion) — do not bill A9572 in place of the imaging CPTs.",
+  "documentation_requirements": "Medical record must include: signed order indicating indication and clinical necessity, history and relevant physical findings or lab results (e.g., chromogranin A, symptoms), radiopharmacy records (lot number, NDC, activity/dose administered, date/time of administration, person preparing), informed consent if required, imaging acquisition times and protocols, nuclear medicine procedure note and interpretive report documenting findings and impressions, and documentation of any prior authorizations. If partial vial waste occurs, document amount administered and amount discarded for JW modifier support.",
+  "common_modifiers": [
+    "JW — Amount discarded of single‑dose vial (use when applicable to report wasted portion of radiopharmaceutical)",
+    "26 — Professional component (applies to the interpreting physician’s professional portion of the nuclear medicine study CPT code, not to A9572 itself)",
+    "TC — Technical component (applies to the facility/technical portion of the nuclear medicine CPT code, not to A9572 itself)",
+    "59 (or XU/XE) — Distinct procedural service when imaging and another distinct nuclear medicine procedure are performed on same date and payer allows (use with caution and document distinctness)"
+  ],
+  "frequency_limitations": "Coverage/frequency is payer‑dependent; Medicare and many commercial payers require documented medical necessity and often limit repeat studies unless there is a change in clinical status, new symptoms, or to assess therapy response. Prior authorization is commonly required for initial and repeat studies; routine surveillance without objective evidence of change is frequently denied. Check local Medicare Administrative Contractor (MAC) and commercial payer rules for any specified time intervals or criteria.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department",
+    "Independent outpatient nuclear medicine or imaging center",
+    "Ambulatory surgery center with nuclear medicine service (less common)",
+    "Inpatient hospital setting when the hospital pharmacy/radiopharmacy supplies and administers the agent"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "code": "74176",
+  "short_description": "Ct abd & pelvis",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 74176 describes a computed tomography (CT) scan of the abdomen and pelvis performed without the administration of intravenous contrast material. It is a diagnostic radiologic cross-sectional study that acquires axial (and usually reformatted) images of both the abdominal and pelvic cavities to evaluate organs, bowel, bones and soft tissues for pathologic processes.",
+  "clinical_context": "A non-contrast CT abdomen and pelvis is used when visualization of calcifications, urinary tract stones, acute hemorrhage, or certain acute abdominal conditions is required without the obscuring effects of IV contrast. It plays a role in emergent evaluation (e.g., suspected renal colic), initial assessment when contrast is contraindicated (e.g., severe renal impairment or recent contrast allergy), and situations where non-contrast imaging provides the needed diagnostic information.",
+  "common_use_cases": [
+    "Suspected renal/ureteral calculi (acute flank pain, hematuria) where non-contrast CT is the preferred initial test",
+    "Initial assessment of suspected acute hemorrhage or calcified lesions where IV contrast is not needed or contraindicated",
+    "When IV contrast is contraindicated due to severe renal insufficiency or recent contrast reaction",
+    "Follow-up of known calcified lesions or renal stones when contrast would not change management",
+    "Triage imaging in emergency/ED setting when rapid, non-contrast evaluation is sufficient"
+  ],
+  "example_scenarios": [
+    "A 34-year-old male presents to the ED with sudden-onset right flank pain and gross hematuria; the clinician orders a non-contrast CT abdomen and pelvis to evaluate for ureteral calculus (code 74176).",
+    "A patient with chronic kidney disease (eGFR 28 mL/min/1.73m2) and new-onset severe abdominal pain for whom IV contrast is contraindicated; a non-contrast CT abdomen and pelvis is ordered to look for obstruction, free air, or calcified lesions.",
+    "A 50-year-old with prior documented renal stones presents with recurrent colicky flank pain; a repeat non-contrast CT abdomen and pelvis is obtained to determine stone size and location for management planning."
+  ],
+  "related_diagnoses": [
+    "N20.0 - Calculus of kidney",
+    "N20.1 - Calculus of ureter",
+    "R10.9 - Unspecified abdominal pain",
+    "K35.80 - Acute appendicitis (as a potential differential; often CT with contrast is used but non-contrast may be used in specific situations)",
+    "S36.6X0A / S36.6 - Injury of other intra-abdominal organs (trauma evaluation contexts)"
+  ],
+  "billing_considerations": "74176 is a global CT diagnostic code that includes image acquisition and processing. Do not separately bill for routine IV contrast injection (it is included in contrast codes) or report IV contrast administration CPTs separately for CT. If both non-contrast and contrast-enhanced imaging of the abdomen and pelvis are performed in the same session, report 74178 (CT abdomen and pelvis, without and with contrast) instead of billing 74176 and 74177 separately. Use 26 (professional component) and TC (technical component) only when separating components between physician and facility. Common denials include lack of documented medical necessity, billing non-contrast when contrast-enhanced study was clinically indicated, or incorrect use when both non-contrast and contrast studies were performed without using the appropriate combined code. Payers often apply multiple-procedure payment reductions when several imaging studies are performed the same day.",
+  "documentation_requirements": "Order with specific clinical indication and supporting signs/symptoms; radiology requisition; informed consent if contrast contemplated; pre-imaging renal function (eGFR/creatinine) documentation when IV contrast is a consideration; technologist notes (patient positioning, oral/rectal contrast if used, contrast administration record if attempted), CT acquisition parameters, comparison studies (if available), and a signed final radiology report documenting findings and impression. If a limited or targeted study is performed, documentation must explain why full study could not be completed.",
+  "common_modifiers": [
+    "26 - Professional component (when physician bills interpretation only)",
+    "TC - Technical component (when facility bills equipment/tech portion only)",
+    "52 - Reduced services (if a limited or incomplete CT is performed)",
+    "59 - Distinct procedural service (used cautiously; typically not used just because abdomen and pelvis imaged together)",
+    "76 / 77 - Repeat procedure by same/another physician (if the exact study is legitimately repeated)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require medical necessity for repeat CT imaging; local coverage determinations (LCDs) may restrict frequency (for example, serial CTs for the same indication may require documented clinical change). Preauthorization may be required by certain payers for CT scans, especially with contrast or for surveillance imaging. Repeating CT within short intervals without new clinical information commonly triggers denials.",
+  "typical_settings": [
+    "Hospital emergency department / hospital outpatient imaging",
+    "Dedicated outpatient radiology or imaging centers (freestanding)",
+    "Inpatient hospital radiology departments",
+    "Ambulatory care centers with on-site imaging (less common for diagnostic CTs)"
+  ]
+}

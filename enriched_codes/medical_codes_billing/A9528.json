@@ -1,0 +1,37 @@
+{
+  "code": "A9528",
+  "short_description": "\"Iodine I-131 iodide cap, dx\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS code A9528 denotes a diagnostic radiopharmaceutical: Iodine I-131 iodide supplied as a capsule for diagnostic nuclear medicine use. The code is used to bill the radiopharmaceutical product (the isotope/capsule) administered for thyroid uptake studies or diagnostic whole-body thyroid imaging, separate from the imaging/interpretation CPT codes when payer policy allows separate reimbursement.",
+  "clinical_context": "I-131 diagnostic capsules are used to evaluate thyroid physiology and anatomy (thyroid uptake and scan) and to localize functioning thyroid tissue or metastases in differentiated thyroid cancer. Although I-123 is often preferred for diagnostic imaging because of lower radiation, diagnostic I-131 is still used in some settings for uptake measurement or when I-123 is not available; its role is to provide functional information about iodine uptake and distribution that guides diagnosis, staging, and subsequent therapy.",
+  "common_use_cases": [
+    "Thyroid uptake and scan to evaluate hyperthyroidism (e.g., Graves disease versus toxic nodule)",
+    "Localization of functioning thyroid tissue or metastases in patients with differentiated thyroid carcinoma (pre- or post-thyroidectomy diagnostic whole-body scan)",
+    "Assessment of thyroid nodule(s) to determine if nodule is 'hot' (functioning) versus 'cold' when nuclear characterization is indicated",
+    "Situations where I-123 is unavailable or supply-constrained and diagnostic I-131 is used as an alternative"
+  ],
+  "example_scenarios": [
+    "A 45-year-old female with new onset palpitations and suppressed TSH undergoes a thyroid uptake and scan; the nuclear medicine department administers an I-131 diagnostic capsule and images to differentiate Graves disease from a toxic multinodular goiter.",
+    "A 60-year-old male status post total thyroidectomy for papillary thyroid carcinoma presents for surveillance; a diagnostic whole-body thyroid scan is performed using an I-131 capsule to detect residual thyroid tissue or distant metastases prior to considering therapeutic radioiodine.",
+    "A 38-year-old patient with a solitary 2 cm thyroid nodule and indeterminate ultrasound undergoes nuclear medicine imaging; an I-131 diagnostic capsule is used when I-123 is not available to determine whether the nodule is hyperfunctioning."
+  ],
+  "related_diagnoses": [
+    "E05.90 - Thyrotoxicosis, unspecified, without thyrotoxic crisis or storm",
+    "E04.1 - Nontoxic single thyroid nodule",
+    "C73 - Malignant neoplasm of thyroid gland (differentiated thyroid carcinoma)",
+    "D34 - Benign neoplasm of thyroid gland"
+  ],
+  "billing_considerations": "A9528 bills for the radiopharmaceutical supply only and is often reported in addition to the nuclear medicine CPT procedure codes (for example, thyroid uptake and/or imaging CPT codes). Payment and bundling vary by payer: some payers (or local Medicare carriers) bundle the radiopharmaceutical into the imaging reimbursement and deny separate payment for A-codes, while others reimburse the A-code separately. Always check local coverage and payer policies. Report the correct number of units corresponding to capsules/doses administered; include NDC/lot number on claim if required by the payer. Common denials result from missing medical necessity, using A9528 for therapeutic I-131 doses (therapeutic dosing is billed under different codes), lack of documentation of dose administered or use of an imaging code that payer considers inclusive of the radiopharmaceutical. If any portion of a single-dose vial/capsule is discarded, payers may require reporting of the discarded amount with modifier JW or may not reimburse discarded amounts—follow specific payer guidance.",
+  "documentation_requirements": "Medical record must include the clinical indication/diagnosis supporting medical necessity, written order for the diagnostic radiopharmaceutical, date/time of administration, activity administered (millicurie/mCi), number of capsules given, lot number/manufacturer, route (oral), informed consent when required, signed nuclear medicine procedure note with interpretation, and radiation safety/radio-pharmacy records (receipt, calibration, decay, and disposal/return documentation). For women of childbearing potential, documentation of pregnancy status or a negative pregnancy test is often required. Retain documentation of prior iodine exposures or therapies (which affect uptake) when relevant.",
+  "common_modifiers": [
+    "JW - Item discarded/unreimbursable portion of a single-dose vial (use only if payer allows and policies require reporting of discarded radiopharmaceutical)",
+    "GP/RA/etc. are not typically applied to A-codes; modifier 59 is rarely appropriate but may be used per payer policy if distinct, separate services must be indicated (use cautiously and document)",
+    "No 26/TC split applies to the A9528 product code; do not append 26 or TC to this supply code"
+  ],
+  "frequency_limitations": "There is no single national CMS frequency limit for diagnostic I-131 reported by A9528, but repeated diagnostic I-131 studies are judged by medical necessity and radiation exposure; many payers require clinical justification for repeat studies within short intervals. Therapeutic uses of I-131 are governed by different codes and prior authorization requirements for higher activity doses may apply. Check local coverage determinations (LCDs) and payer policies for specific frequency and prior authorization rules.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine departments (hospital outpatient department)",
+    "Freestanding outpatient imaging centers / nuclear medicine centers",
+    "Physician offices or clinics with licensed nuclear medicine capability (when permitted by state and payer rules)"
+  ]
+}

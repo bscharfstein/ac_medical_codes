@@ -1,0 +1,43 @@
+{
+  "code": "0221U",
+  "short_description": "Abo gnotyp next gnrj seq abo",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0221U is a Proprietary Laboratory Analysis (PLA) code describing ABO genotyping performed using next-generation sequencing (NGS) technology. It represents a molecular laboratory test that determines a patientâs ABO blood group genotype (A, B, AB, O and subgroups) by sequencing the ABO gene rather than by serologic typing.",
+  "clinical_context": "ABO genotyping by NGS is performed when serologic blood typing is inconclusive, unreliable, or insufficient (for example, after recent transfusion, in neonates with maternal antibodies, or when weak/subgroup phenotypes are suspected). It supports transfusion medicine decisions, hemolytic disease of the fetus/newborn evaluation, and pre-transplant compatibility assessment by providing definitive genetic ABO assignment.",
+  "common_use_cases": [
+    "Discrepant or inconclusive serologic ABO typing (mixed-field agglutination, weak subgroup or autoantibodies interfering with tests).",
+    "Newborns with suspected hemolytic disease of the fetus/newborn where maternal antibodies obscure serologic typing.",
+    "Patients who recently received blood transfusions or have been given donor blood products and require accurate ABO typing for further transfusion decisions.",
+    "Pre-transplant or organ transplant candidates where precise ABO genotype is needed for donor-recipient matching.",
+    "Investigation of rare or weak ABO subgroups (e.g., A2, cis-AB) that affect transfusion or pregnancy management."
+  ],
+  "example_scenarios": [
+    "A 28-year-old woman with a positive direct antiglobulin test and strong maternal anti-A antibodies in pregnancy has mixed-field ABO serologic typing; the clinician orders NGS ABO genotyping (0221U) to determine fetal/newborn risk and guide perinatal management.",
+    "A trauma patient received multiple emergency transfusions and now requires further transfusion; serologic ABO tests show mixed-field results. The transfusion service orders ABO genotyping by NGS (0221U) to determine the patient's true ABO genotype before additional blood products are given.",
+    "A kidney transplant candidate has discrepant serologic ABO typing between different labs and a history of prior allogeneic bone marrow transplant; NGS genotyping (0221U) is ordered to clarify the patientâs genotype and inform donor selection and immunologic risk assessment."
+  ],
+  "related_diagnoses": [
+    "Z67. (Blood type: codes for documentation of blood type / blood group)",
+    "P55.- (Hemolytic disease of fetus and newborn / ABO incompatibility of newborn)",
+    "O36.0- (Maternal care for known or suspected fetal isoimmunization / pregnancy-related immune incompatibility)",
+    "T86.- or Z94.- (Post-transplant status or complications where ABO matching is relevant)",
+    "D75.81 or D75.89 (Disorders that may complicate transfusion needs such as hypersplenism/other hematologic conditions)"
+  ],
+  "billing_considerations": "0221U is a PLA molecular laboratory code; confirm payer policies for acceptance of PLA codes. Many payers require documentation of medical necessity (e.g., discrepant serology, recent transfusion, neonatal isoimmunization) before payment. Do not assume it reimburses in addition to routine serologic ABO/Rh testing without justification; some payers may consider molecular genotyping redundant and deny if serologic typing suffices. Verify whether the lab bills globally or requires modifiers for professional (26) or technical (TC) components, and whether reference lab reporting (modifier 90) is needed. Common denials arise from lack of documented clinical indication, billing when routine serologic testing was adequate, or failure to follow payer-specific prior authorization and submission rules.",
+  "documentation_requirements": "Order should include: clinical indication for molecular ABO testing, prior serologic test results (showing discrepancy or limitation), date/time of specimen collection and specimen type, processing lab and method (NGS), signed order by authorized provider, and final laboratory report including genotype, interpretation (phenotype prediction), and any limitations (e.g., impact of recent transplant or donor cell chimerism). For transplant or neonatal cases, documentation of impact on clinical decision-making (e.g., donor selection, transfusion plan) strengthens medical necessity.",
+  "common_modifiers": [
+    "26 (Professional component) - if only professional interpretation is billed separately and allowed by the lab/payer.",
+    "TC (Technical component) - if only the technical component is billed by the performing laboratory.",
+    "90 (Reference laboratory) - when testing is performed by an outside/reference laboratory and payer requires this modifier.",
+    "59 (Distinct procedural service) - rarely used; only when another distinct lab procedure is reported the same day and documentation supports separate service.",
+    "91 (Repeat clinical diagnostic test) - if an identical test is repeated for validation/verification and payer allows; must document clinical necessity for repeat testing."
+  ],
+  "frequency_limitations": "Payer policies vary; many insurers allow ABO genotyping when indicated but may limit repeat testing unless there is a new clinical reason (e.g., new transfusion, transplant, or newborn evaluation). Medicare and some commercial payers typically require clear medical necessity and may deny routine use for all patients; prior authorization may be required for non-emergent testing. Repeating genotyping without change in clinical status is commonly denied.",
+  "typical_settings": [
+    "Hospital transfusion service / blood bank",
+    "Reference molecular diagnostic laboratories",
+    "Academic medical centers with transfusion medicine or immunohematology services",
+    "Prenatal specialty clinics and perinatal centers",
+    "Transplant centers and pre-transplant evaluation clinics"
+  ]
+}

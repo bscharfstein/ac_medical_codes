@@ -1,0 +1,40 @@
+{
+  "code": "Q9957",
+  "short_description": "\"Inj perflutren lip micros,ml\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "Q9957 is an HCPCS Level II code that identifies perflutren lipid microspheres (an ultrasound contrast agent) billed by volume (per mL) for intravenous use. It is used to report the drug component when perflutren lipid microspheres are administered to enhance ultrasound imaging (most commonly echocardiography) and is reported in addition to the imaging procedure code.",
+  "clinical_context": "Perflutren lipid microspheres are microbubble contrast agents used to improve delineation of endocardial borders, enhance Doppler signals, and increase the diagnostic quality of transthoracic (and some transesophageal) echocardiograms when native images are suboptimal. They help assess left ventricular function, detect wall motion abnormalities, identify intracardiac shunts or thrombi, and support diagnostic or therapeutic decision-making in patients with suspected or known cardiac disease.",
+  "common_use_cases": [
+    "Transthoracic echocardiography with suboptimal acoustic windows where endocardial border definition is inadequate",
+    "Evaluation of left ventricular function and regional wall motion abnormalities in patients with suspected ischemia or after acute coronary syndrome",
+    "Stress echocardiography when image quality is insufficient to interpret inducible ischemia",
+    "Assessment for intracardiac thrombus or shunt (e.g., patent foramen ovale) when contrast enhances diagnostic clarity"
+  ],
+  "example_scenarios": [
+    "A 68-year-old man status-post non-ST elevation MI has a transthoracic echo with poor acoustic windows due to obesity; perflutren lipid microspheres are administered to opacify the left ventricle and accurately assess ejection fraction and wall motion.",
+    "A 55-year-old woman undergoing pharmacologic stress echocardiography has suboptimal endocardial visualization at baseline; contrast agent is given to permit reliable interpretation for inducible ischemia.",
+    "A hospitalized patient with new onset heart failure and inconclusive standard echo images receives contrast-enhanced echo to better define ventricular chamber borders and rule out apical thrombus."
+  ],
+  "related_diagnoses": [
+    "I50.9 - Heart failure, unspecified",
+    "R06.00 - Dyspnea, unspecified",
+    "I21.99 - Acute myocardial infarction of unspecified site (use most specific acute coronary dx applicable)",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "R94.31 - Abnormal electrocardiogram [ECG] [EKG] (if echo ordered for abnormal cardiac testing)"
+  ],
+  "billing_considerations": "Q9957 is reported for the drug (per mL) in addition to the corresponding echocardiography procedure codes when contrast is used; quantity billed must reflect the actual mL administered. Payers vary: some require mapping the HCPCS to an NDC on the claim, some have specific LCD/NCD guidance, and some carriers may bundle agent cost into the global payment for the imaging service (check local coverage). Common denials arise from missing documentation of medical necessity, billing per vial instead of per mL (leading to incorrect quantity/units), lack of NDC or proper drug pricing linkage, and failure to report partially discarded drug using JW (discarded) or JZ (no discarded) modifiers when applicable.",
+  "documentation_requirements": "Medical record must include: the clinical indication/medical necessity for contrast-enhanced imaging; specific drug administered (perflutren lipid microspheres), dose in mL and total quantity used, route of administration, date/time, lot number and expiration date (per facility policy), any patient consent (if required), monitoring of patient vitals and any adverse reaction notes, linkage to the imaging study report that documents how use of contrast impacted diagnostic interpretation, and the ordering provider’s signature/authorization.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/not administered (used when part of a single-use vial is discarded) — attach to the same HCPCS when reporting discarded portion per payer rules",
+    "JZ - No drug was discarded (used when entire single-use vial was administered) — payer-specific acceptance varies",
+    "26 - Professional component (applies to the interpreting physician for the imaging service, not to the drug itself)",
+    "TC - Technical component (applies to the facility/technical portion of the imaging service)"
+  ],
+  "frequency_limitations": "There is no universal Medicare global frequency limit for Q9957, but payers require clear medical necessity for repeat administrations; many payers expect contrast use to be limited to situations where noncontrast imaging is inadequate. Some carriers or local coverage determinations (LCDs) may restrict repeat dosing on the same day or require documentation when multiple doses/encounters occur; always check the applicable payer policy and the drug’s FDA labeling regarding use in critically ill patients.",
+  "typical_settings": [
+    "Hospital outpatient echocardiography lab",
+    "Inpatient hospital (cardiology service or ICU) for bedside echocardiography",
+    "Physician office-based echocardiography/imaging centers",
+    "Ambulatory surgical center or diagnostic imaging center performing cardiac ultrasound studies"
+  ]
+}

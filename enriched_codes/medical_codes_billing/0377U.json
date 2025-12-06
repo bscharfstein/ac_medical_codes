@@ -1,0 +1,40 @@
+{
+  "code": "0377U",
+  "short_description": "Cv ds quan advsrm/plsm lprtn",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0377U is a PLA (proprietary laboratory analytic) code that represents a quantitative laboratory assay performed on serum or plasma to measure an advanced lipoprotein or biomarker used for cardiovascular disease (CVD) risk stratification. The short descriptor suggests it is a cardiovascular disease (Cv ds) quantitative advanced serum/plasma lipoprotein test used to provide additional risk information beyond a standard lipid panel.",
+  "clinical_context": "This test is ordered when clinicians need more detailed information about a patient’s atherosclerotic cardiovascular disease risk than that provided by a basic lipid panel (total cholesterol, LDL-C, HDL-C, triglycerides). Advanced lipoprotein or biomarker assays can detect particle number, particle size, or specific biomarkers (for example, Lp(a), apolipoprotein B, small dense LDL, or ceramides) that refine risk assessment and guide decisions about initiating or intensifying lipid-lowering or other preventive therapies.",
+  "common_use_cases": [
+    "Risk stratification in patients with intermediate 10-year ASCVD risk to guide primary prevention (statin initiation/intensity).",
+    "Evaluation of patients with premature or unexplained atherosclerotic cardiovascular disease despite near-normal LDL-C on standard testing.",
+    "Assessment of residual risk or need for additional lipid-lowering therapy in patients already on statins.",
+    "Clarifying risk in patients with strong family history of premature coronary disease where standard lipid measurements are inconclusive."
+  ],
+  "example_scenarios": [
+    "A 52-year-old man with borderline LDL-C and a calculated 10-year ASCVD risk of 8%: the clinician orders the advanced lipoprotein plasma assay (0377U) to determine whether particle number or a biomarker indicates higher risk warranting statin therapy.",
+    "A 45-year-old woman with early-onset myocardial infarction and near-normal LDL-C on standard panel: laboratory performs 0377U to evaluate for elevated Lp(a) or small dense LDL that could explain premature atherosclerosis.",
+    "A 67-year-old patient on moderate-intensity statin with persistent cardiovascular events in the family: clinician orders 0377U to quantify residual risk (e.g., apolipoprotein B or ceramide levels) to consider adding PCSK9 inhibitor or other therapy."
+  ],
+  "related_diagnoses": [
+    "I25.10 Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I20.9 Angina pectoris, unspecified",
+    "E78.5 Hyperlipidemia, unspecified",
+    "I21.9 Acute myocardial infarction, unspecified",
+    "Z13.6 Encounter for screening for cardiovascular disorders (e.g., risk assessment)"
+  ],
+  "billing_considerations": "0377U is a PLA code (proprietary lab test). Verify payer coverage and whether prior authorization is required; many payers treat PLA codes as investigational until they review clinical utility. Do not bundle this test with routine lipid panels if the analytes are different, but expect payers to deny duplicate or substantially similar testing if clinical indication is lacking. Verify CLIA certification of the performing laboratory; Medicare may require that the test be performed by a CLIA-certified high-complexity lab. Common denials occur for lack of medical necessity, missing ICD-10 linkage, missing documentation that results would change management, or if the payer requires use of a different CPT/PLA code for the same analyte.",
+  "documentation_requirements": "Documentation should include: clinical indication and rationale for ordering the advanced lipoprotein/biomarker test; relevant risk factors (family history, prior events, LDL-C values, calculated ASCVD risk); date/time of specimen collection and specimen type (serum/plasma); name of the performing laboratory and CLIA number; test result with interpretation and how results affected clinical decision-making (treatment initiated/changed or not); ordering provider name and credentials. If prior authorization was obtained, include authorization documentation.",
+  "common_modifiers": [
+    "26 — Professional component: use if a separate physician professional interpretation component is billed (rare for most proprietary lab reports unless independent interpretation billed).",
+    "TC — Technical component: use if billing only the technical component when the performing lab is separate from ordering entity.",
+    "90 — Reference laboratory: use when testing is performed by an outside/reference laboratory and payer requires identification.",
+    "91 — Repeat clinical diagnostic laboratory test: use when a repeat test is performed on the same day for verification/serial monitoring (use per payer policy)."
+  ],
+  "frequency_limitations": "Frequency limits are payer-specific. Medicare and many commercial payers require clear medical necessity to justify testing frequency and may limit repeat testing within a set interval (e.g., several months) unless there is a documented clinical change that warrants re-testing. Prior authorization may be required for initial or repeat testing. Check local coverage determinations (LCDs) and individual payer policies for restrictions.",
+  "typical_settings": [
+    "Independent/reference clinical laboratory",
+    "Hospital outpatient laboratory",
+    "Specialty cardiovascular clinics (samples sent to reference lab)",
+    "Large physician group or healthcare system lab with CLIA high-complexity designation"
+  ]
+}

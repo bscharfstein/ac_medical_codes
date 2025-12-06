@@ -1,0 +1,40 @@
+{
+  "code": "P9615",
+  "short_description": "Urine specimen collect mult",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "P9615 is a HCPCS-level code that denotes collection of multiple urine specimens from a single patient during a clinical encounter. It is used to report the work and resources associated with obtaining, labeling, and preparing more than one urine specimen (for example, split specimens, multiple containers, or sequential collections) for laboratory testing or transport to a reference lab.",
+  "clinical_context": "Multiple urine specimens are collected when clinicians need separate samples for different tests (e.g., routine urinalysis, culture, and drug confirmation), when split specimens are required for chain-of-custody or confirmatory testing, or when repeat/serial collections are medically indicated. Proper specimen collection supports accurate diagnosis and management of urinary tract infections, hematuria, toxicology/drug monitoring, and other urinary abnormalities.",
+  "common_use_cases": [
+    "Patient requires both urinalysis (dipstick/microscopy) and a separate specimen for urine culture — two containers collected at the same visit.",
+    "Observed urine drug testing with a split specimen: one bottle for initial screening, a second secured bottle for confirmatory testing or forensic chain-of-custody.",
+    "Serial or timed urine collections during a single visit (for example, separate pre- and post-provocation samples, or repeat collection due to inadequate first specimen).",
+    "Collection of multiple specimens for different laboratories or tests that cannot be performed from a single container (e.g., toxicology panel plus microbiology)."
+  ],
+  "example_scenarios": [
+    "A 28-year-old female presents with dysuria and frequency. Provider orders a point-of-care urinalysis and a urine culture; the nurse collects two labeled urine containers (one for immediate dipstick/microscopy, one for culture) and P9615 is used to document multiple specimen collection.",
+    "A patient in a medication-assisted treatment program is observed providing urine for drug screening. A split collection is taken (primary and secondary containers) to allow confirmatory GC-MS testing if the initial immunoassay is positive; P9615 supports billing for the multiple specimen collection process.",
+    "An elderly patient provides an inadequate first sample (insufficient volume); a repeat specimen is collected during the same visit to complete requested testing (urinalysis and culture), and the multiple-collection code is reported to reflect the extra collection effort."
+  ],
+  "related_diagnoses": [
+    "N39.0 - Urinary tract infection, site not specified",
+    "R31.9 - Hematuria, unspecified",
+    "R82.90 - Urinary abnormality, unspecified",
+    "F11.20 - Opioid dependence, uncomplicated (commonly associated with urine drug testing)"
+  ],
+  "billing_considerations": "Many payers treat specimen collection as bundled into the payment for the laboratory test(s) and will not reimburse separately for specimen collection unless specifically allowed by policy; always verify the payer's laboratory and specimen collection coverage rules. For Medicare and many commercial plans, separate specimen-collection codes may be denied if the collection is considered an integral part of the lab test (CPT 80000 series). Common denials arise from missing orders, lack of documentation showing multiple distinct specimens were collected, or billing the collection when the performing reference lab bills collection as part of its service. Verify whether the lab or the collecting facility is responsible for billing specimen-collection services to avoid duplicate billing.",
+  "documentation_requirements": "The medical record must include a dated and timed order for the tests, explicit indication of why multiple specimens were required, the collector's name/credentials, the date/time of each specimen collection, specimen labels and identifiers, chain-of-custody documentation if applicable (for forensic/toxicology specimens), and confirmation that specimens were processed/transported to the laboratory. If a repeat collection was due to an inadequate specimen, documentation should state the reason (insufficient volume, contamination, etc.).",
+  "common_modifiers": [
+    "91 - Repeat clinical diagnostic laboratory test (may be used when the same lab test is repeated on a separate specimen during the same encounter; payer-dependent)",
+    "76 / 77 - Repeat procedure by same / different physician (rarely used; only if payer guidance permits for repeat collection procedures)",
+    "RT/LT - Not typically applicable (laterality not relevant for urine)",
+    "59 - Distinct procedural service (only if payer requires evidence that multiple specimen collections represent distinct services separate from other billed services; use cautiously)"
+  ],
+  "frequency_limitations": "Frequency limits are payer-specific. Medicare and many commercial carriers will require medical necessity for repeat or serial collections and may restrict payment for routine or excessive repeat testing. For urine drug testing, Local Coverage Determinations (LCDs) and payer policies often specify allowable test frequency and circumstances (e.g., initial assessment, monitoring during treatment). Always check the applicable LCDs, payer policy manuals, and any program-specific rules (e.g., addiction treatment programs) before billing.",
+  "typical_settings": [
+    "Physician office / ambulatory clinic",
+    "Hospital outpatient department",
+    "Independent or hospital outreach laboratory",
+    "Substance use disorder treatment centers / behavioral health clinics",
+    "Urgent care centers and long-term care facilities (when onsite collection is performed)"
+  ]
+}

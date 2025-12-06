@@ -1,0 +1,40 @@
+{
+  "code": "0338U",
+  "short_description": "Onc sld tum crcg tum cl slct",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0338U is a proprietary clinical laboratory analyte code used to report a molecular oncology assay performed on a solid tumor specimen to generate tumor classification and/or therapy-selection information. The service typically consists of nucleic acid–based testing (DNA/RNA sequencing, expression profiling, or similar genomic analysis) that identifies molecular features used to guide targeted therapy or clinical decision-making.",
+  "clinical_context": "This test is performed when clinicians need biologic (genomic or transcriptomic) information about a patient’s solid tumor to inform diagnosis, prognosis, or targeted treatment selection (for example, identifying actionable mutations, gene fusions, or tumor‑type signatures). It is commonly used in the workup of newly diagnosed advanced or metastatic solid tumors, tumors of unknown primary, or recurrent disease where results may change systemic therapy choice. Use of this assay can affect patient management by helping select targeted agents, immunotherapy eligibility, or enrollment in biomarker‑driven clinical trials.",
+  "common_use_cases": [
+    "Molecular profiling of a newly diagnosed or metastatic solid tumor to identify actionable mutations for targeted therapy.",
+    "Testing a tumor of unknown primary to assist with tumor classification and site‑of‑origin determination.",
+    "Re-biopsy or testing of recurrent/progressive disease to detect new resistance mutations that would influence therapy choice.",
+    "Comprehensive genomic/transcriptomic profiling to determine eligibility for biomarker‑based clinical trials."
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old patient with metastatic non‑small cell lung carcinoma has insufficient immunohistochemistry results to choose therapy; the oncologist orders comprehensive tumor profiling to detect EGFR, ALK, ROS1, BRAF, and other actionable alterations to guide first‑line targeted therapy.",
+    "A 55‑year‑old presents with metastatic adenocarcinoma in the liver with no clear primary; the oncology team orders a tumor classification genomic assay to help determine tissue of origin and appropriate site‑specific therapy.",
+    "A 48‑year‑old with metastatic colorectal cancer progresses on standard therapy; a repeat biopsy is sent for molecular profiling to identify emergent RAS/RAF mutations or other alterations that would change second‑line targeted treatment."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung",
+    "C18.9 — Malignant neoplasm of colon, unspecified",
+    "C50.919 — Malignant neoplasm of unspecified site of unspecified female breast",
+    "C61 — Malignant neoplasm of prostate",
+    "C80.1 — Malignant (primary) neoplasm, unspecified"
+  ],
+  "billing_considerations": "0338U is a proprietary laboratory (‘‘U‑code’’) CPT billing code and is frequently subject to payer‑specific coverage policies. Many commercial payers and Medicare contractors require prior authorization or have LCDs/NCDs that limit coverage to specific indications; claims are commonly denied for lack of documented medical necessity or if the test is considered investigational. Because these assays are often send‑out tests, verify whether the performing laboratory bills directly (using its CLIA lab NPI) or if the ordering facility submits the claim; modifier 90 (reference lab) or appropriate Medicare G‑modifiers (GA/GY) may be relevant. Be aware of potential bundling with pathology/surgical services: the molecular test is usually billed separately, but documentation must clearly show the test is distinct from routine pathology panels. Common denial reasons include missing clinical indication, prior authorization not obtained, or billing with incompatible CPT molecular panels (duplicate testing).",
+  "documentation_requirements": "Medical record must include: (1) signed clinician order/request for the specific test; (2) clinical indication and problem list explaining why genomic profiling is necessary (e.g., metastatic disease, unknown primary, progression after therapy); (3) relevant prior pathology report and specimen source/adequacy; (4) documentation of prior therapies and how results would change management; (5) informed consent/genetic counseling if germline testing may be incidentally detected; and (6) final laboratory report with methodology, results, interpretation, and recommended clinical actionability.",
+  "common_modifiers": [
+    "90 — Reference laboratory (use when another laboratory performs the service and billing arrangement requires identifying the performing lab)",
+    "91 — Repeat clinical diagnostic laboratory test (use only for distinct repeat testing of the same analyte when appropriate and documented)",
+    "59 — Distinct procedural service (rare; use only if there is a separate, distinct service that would otherwise be bundled)",
+    "GA/GY — Medicare notification modifiers (GA when ABN signed and beneficiary accepts financial liability for non‑covered service; GY when service is statutorily non‑covered)"
+  ],
+  "frequency_limitations": "Frequency limits are payer‑dependent. Many payers (including some Medicare LCDs) limit comprehensive tumor profiling to once per primary diagnosis or once per course of disease unless there is documented disease progression, a new primary tumor, or compelling clinical justification (e.g., resistance after targeted therapy). Prior authorization is commonly required to establish medical necessity for repeat testing.",
+  "typical_settings": [
+    "Reference commercial molecular diagnostic laboratories (send‑out testing)",
+    "Hospital outpatient and hospital‑based molecular pathology labs",
+    "Academic medical center molecular oncology laboratories",
+    "Oncology clinics that send specimens to a central lab"
+  ]
+}

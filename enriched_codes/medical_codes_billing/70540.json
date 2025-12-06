@@ -1,0 +1,43 @@
+{
+  "code": "70540",
+  "short_description": "Mri orbit/face/neck w/o dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 70540 describes a magnetic resonance imaging (MRI) study of the orbit, face, and/or neck performed without administration of intravenous contrast material. The code covers the technical acquisition of non-contrast MR images and the professional interpretation/report of those images when billed globally (or the professional/component part when using -26 or -TC modifiers).",
+  "clinical_context": "Non-contrast MRI of the orbit/face/neck is performed to evaluate soft-tissue structures (ocular/orbital contents, extraocular muscles, orbital apex, facial soft tissues, paranasal sinuses, salivary glands, and superficial neck structures) when contrast is not required or contraindicated. It is used to assess inflammatory/infectious processes, traumatic injury, masses or suspected intrinsic orbital/soft-tissue disease, cranial nerve/optic nerve pathology, and some congenital abnormalities as part of diagnostic workup and treatment planning.",
+  "common_use_cases": [
+    "Evaluation of suspected orbital cellulitis, orbital abscess, or peri-orbital soft tissue infection when contrast is contraindicated or initial non-contrast imaging is requested",
+    "Assessment of traumatic injury to the orbit or facial soft tissues (e.g., blunt trauma with suspected soft-tissue entrapment) when metal or contrast concerns exist",
+    "Workup of new-onset diplopia or cranial/optic nerve palsy to evaluate compressive lesions or intrinsic nerve/extraocular muscle pathology",
+    "Imaging of palpable neck/face mass or lymphadenopathy in patients where CT is contraindicated (e.g., contrast allergy or young patients) or to better characterize soft-tissue detail",
+    "Follow-up imaging of known benign lesions (e.g., cavernous hemangioma, neurilemoma) when prior imaging was non-contrast and comparison is needed"
+  ],
+  "example_scenarios": [
+    "A 7-year-old child presents with fever, eyelid swelling, and pain after sinusitis; the clinician orders a non-contrast MRI orbit/face to assess for orbital cellulitis vs subperiosteal abscess, but the child has a documented severe iodine-based contrast allergy, so 70540 is used.",
+    "A 56-year-old patient presents after blunt facial trauma with restricted upward gaze; initial CT showed no displaced fracture but concern remains for muscle entrapment/soft tissue injury; a non-contrast MRI of the orbit/face is ordered to evaluate extraocular muscles and soft tissues (70540).",
+    "A 45-year-old patient has sudden diplopia and optic nerve dysfunction with metal orbital hardware from prior surgery precluding contrast CT; non-contrast MRI of the orbit/face/neck is performed to evaluate for compressive lesions or demyelinating changes—coded as 70540."
+  ],
+  "related_diagnoses": [
+    "H05.011 - Orbital cellulitis (and related H05.x disorders of the orbit)",
+    "S02.4xxA - Fracture of orbital floor/facial bones (facial/orbital trauma)",
+    "H49.x / H51.x - Ocular motor nerve palsy / diplopia (cranial nerve palsies)",
+    "R22.1 - Localized swelling, mass and lump, neck (evaluation of neck mass/adenopathy)",
+    "D35.x / C44.x - Benign or malignant orbital/soft-tissue mass evaluation (neoplasm workup and staging)"
+  ],
+  "billing_considerations": "70540 is the non-contrast code for MRI of orbit/face/neck; do not report 70540 together with the corresponding contrast-only code for the same anatomic study (use 70542 for contrast only or 70543 for both without and with contrast when both are performed). Ensure correct use of professional (-26) and technical (-TC) component modifiers when billing components separately. Common denials occur for lack of documented medical necessity, missing order/indication, performing a non-contrast study when contrast was clinically indicated without explanation, or duplicate billing for the same study. Prior authorization requirements are common for MRI studies—verify payer rules. Be aware of NCCI edits that may bundle MRI of overlapping anatomic areas or associate imaging with a related procedure on the same day.",
+  "documentation_requirements": "Include a signed order or referral with clinical indication and signs/symptoms, relevant history and physical exam findings, prior imaging and comparison studies, contraindications to contrast if applicable, specific body part(s) imaged (orbit/face/neck), MRI technique and sequences performed, whether contrast was administered (and agent/dose if used), any complications, and a formal radiologist interpretation with findings and impression. Date/time, technologist and interpreting physician identifiers, and images stored in PACS should be documentable.",
+  "common_modifiers": [
+    "26 (professional component) - when billing only the radiologist's interpretation",
+    "TC (technical component) - when billing only the technical imaging services (scanner, technologist)",
+    "59 (distinct procedural service) - used rarely; only if two separate, unrelated imaging procedures on the same day meet modifier 59 criteria and are properly documented",
+    "Q0/Q2 (telemedicine/telehealth modifiers) - if applicable in tele-radiology contexts",
+    "RT / LT - not typically required for MRI of orbit/face/neck but may be used per payer policy if laterality reporting is requested"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require medical necessity for each MRI exam; there is no universal global frequency limit but repeat MRIs need justification (change in clinical status, post-treatment follow-up, or interval progression). Many payers require prior authorization for MRI of head/neck/orbit; routine repeat imaging within short intervals without documented change is commonly denied. Contrast administration may have separate authorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient radiology/imaging department",
+    "Freestanding diagnostic imaging center / ambulatory imaging center",
+    "Emergency department (stat imaging)",
+    "Outpatient physician office with MRI capability (less common)",
+    "Inpatient hospital setting when ordered for admitted patients"
+  ]
+}

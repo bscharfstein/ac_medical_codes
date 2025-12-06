@@ -1,0 +1,39 @@
+{
+  "code": "0226U",
+  "short_description": "Svnt sarscov2 elisa plsm srm",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0226U is a Proprietary Laboratory Analyses (PLA) code for an ELISA-based surrogate virus neutralization test (sVNT) performed on plasma or serum to detect and quantify SARS‑CoV‑2 neutralizing antibodies. The code is used to report a specific laboratory-developed or manufacturer-specific immunoassay that measures functional neutralizing antibody activity rather than direct viral detection.",
+  "clinical_context": "This assay is performed to evaluate humoral immune response to prior SARS‑CoV‑2 infection or vaccination, to screen convalescent plasma donors for neutralizing antibody activity, and to support research or epidemiologic seroprevalence studies. It is not intended for diagnosis of acute infection (for which NAAT/PCR is required) but to assess immune status or potential protective antibody titers in clinical or public health contexts.",
+  "common_use_cases": [
+    "Assessing neutralizing antibody response in an immunocompromised patient after SARS‑CoV‑2 vaccination to inform additional vaccine doses or prophylaxis decisions",
+    "Screening and qualifying convalescent plasma donors by measuring neutralizing antibody levels in plasma/serum",
+    "Post-infection serologic evaluation when assessing prior exposure and functional antibody activity for clinical management or specialist consultation",
+    "Population seroprevalence or vaccine-response studies performed by reference or public health laboratories"
+  ],
+  "example_scenarios": [
+    "A 62-year-old solid-organ transplant recipient visits the clinic 6 weeks after completing a COVID-19 vaccine series; clinician orders 0226U to assess neutralizing antibody response to determine need for additional immunization or monoclonal prophylaxis.",
+    "A 45-year-old recovered COVID-19 patient volunteers for convalescent plasma donation; the blood bank orders 0226U to quantify neutralizing antibody activity to qualify the unit for therapeutic use.",
+    "A hospital infectious disease team requests an sVNT (0226U) for a patient with suspected prior COVID-19 to help explain persistent symptoms and guide referrals to a post-COVID clinic (not for acute diagnosis)."
+  ],
+  "related_diagnoses": [
+    "U07.1 - COVID-19 (confirmed active infection if present) - note: sVNT is NOT diagnostic for acute infection",
+    "Z86.16 - Personal history of COVID-19",
+    "Z20.822 - Contact with and (suspected) exposure to COVID-19",
+    "Z23 - Encounter for immunization (used when assessing vaccine response) "
+  ],
+  "billing_considerations": "0226U is a PLA/proprietary lab test code; coverage, payment and allowed amounts vary widely by payer. Many payers consider antibody testing investigational or not medically necessary for routine screening or to determine 'immunity' after vaccination — expect denials without documented medical necessity. Medicare/local coverage contractors may have specific policies; confirm local coverage determinations. Because this is a laboratory test, facility billing rules apply: report the PLA code as billed by the performing laboratory. Use modifier 90 if the specimen was sent to a reference laboratory when payer requires it. Common denial reasons include lack of medical necessity (screening/immunity check only), incorrect/unsupported diagnosis codes, missing documentation of indication, or billing the test for acute diagnosis instead of NAAT/PCR.",
+  "documentation_requirements": "Order with a clear clinical indication (e.g., post-vaccine immunologic assessment, donor qualification), date and type of specimen (plasma or serum), date(s) of COVID-19 vaccination or prior infection if relevant, relevant clinical history (immunocompromise, symptoms, reason for test), signed provider order, and the final lab report including test method (ELISA sVNT), manufacturer/LDT identification and quantitative/qualitative result. Retain CLIA certification information and any lab-specific validation documents for audit support if this is a lab-developed test.",
+  "common_modifiers": [
+    "90 - Reference laboratory service (use when specimen is sent to an outside/reference lab and payer requires modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (use when the same test is repeated on the same day for verification when payer allows)",
+    "QW - CLIA-waived test (only if test is actually CLIA-waived; unlikely for sVNT ELISA)",
+    "None/NA - TC, 26, RT/LT generally not applicable to clinical laboratory tests billed by performing lab"
+  ],
+  "frequency_limitations": "No universal Medicare national frequency limit for PLA codes; coverage and frequency limits are payer-specific. Many payers consider repeat serologic testing within short intervals medically unnecessary; testing for routine 'immunity' checks (e.g., employer screening) may be denied. For vaccine response monitoring, document a medically reasonable interval (commonly several weeks post-vaccination) and clinical rationale for repeats.",
+  "typical_settings": [
+    "Independent/reference clinical laboratories",
+    "Hospital clinical laboratories (inpatient or hospital outpatient lab)",
+    "Public health laboratories and academic/research labs performing validated LDTs",
+    "Blood banks or transfusion services (for convalescent plasma donor screening)"
+  ]
+}

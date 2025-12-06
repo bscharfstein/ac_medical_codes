@@ -1,0 +1,39 @@
+{
+  "code": "A9616",
+  "short_description": "Gallium gozellix 1 millicuri",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9616 is an HCPCS Level II code that identifies the radiopharmaceutical product “gallium gozellix” billed per 1 millicurie (mCi) unit. It represents the drug/supply portion of a nuclear medicine/PET diagnostic study in which a gallium-based tracer is administered to the patient to enable imaging of biologic targets (commonly somatostatin receptor imaging for neuroendocrine tumors).",
+  "clinical_context": "This radiopharmaceutical is used as the injectable imaging agent that localizes to tissues expressing the tracer’s molecular target (e.g., somatostatin receptors) to permit PET or nuclear medicine visualization of disease. It is typically used for initial staging, restaging, localization of occult disease, or to determine receptor expression prior to targeted radionuclide therapy (for example, peptide receptor radionuclide therapy, PRRT). Appropriate use is driven by clinical signs, tumor markers, prior imaging, and established guidelines for the targeted disease.",
+  "common_use_cases": [
+    "Staging or restaging of known or suspected neuroendocrine tumors (NETs) to identify primary tumor or metastatic disease.",
+    "Localization of somatostatin receptor–positive lesions prior to planning peptide receptor radionuclide therapy (PRRT).",
+    "Evaluation of patients with metastatic disease of unknown primary when NET is in the differential (e.g., liver metastases suspicious for NET).",
+    "Assessing extent of disease when biochemical markers (chromogranin A, serotonin, etc.) are elevated or rising and cross-sectional imaging is equivocal."
+  ],
+  "example_scenarios": [
+    "A 58-year-old patient with a history of a resected pancreatic NET now has rising chromogranin A and new indeterminate liver lesions on CT; the clinician orders PET with a somatostatin-receptor gallium tracer. A9616 is billed for the radiopharmaceutical dose administered.",
+    "A 65-year-old patient presents with multiple hepatic metastases and no identified primary; the oncology team orders a somatostatin-receptor PET to search for a NET primary. The imaging facility administers gallium gozellix (A9616) and performs the PET/CT.",
+    "A 49-year-old patient being considered for PRRT requires documentation of sufficient receptor expression on PET imaging; the facility uses the gallium tracer (A9616) to determine eligibility before proceeding with therapy."
+  ],
+  "related_diagnoses": [
+    "Neuroendocrine tumor (NET) — staging or restaging (clinical condition frequently associated with this radiopharmaceutical)",
+    "Suspected metastatic NET or hepatic metastases of unknown primary",
+    "Assessment for PRRT eligibility (somatostatin receptor–positive disease)",
+    "Evaluation of biochemical suspicion of NET (elevated chromogranin A or serotonin metabolites)"
+  ],
+  "billing_considerations": "A9616 is a radiopharmaceutical supply code and is typically billed in addition to the imaging procedure CPT/HCPCS for the PET or nuclear medicine study. Verify payer policy: some payers reimburse the radiopharmaceutical separately, while others bundle it into the imaging APC or facility payment. Bill units according to mCi actually supplied or administered (follow payer/unit rules). Common denials arise from lack of prior authorization, missing linkage to a covered imaging CPT, billing incorrect units (e.g., billing mCi administered vs. vial size), omission of required diagnosis or medical necessity documentation, or billing the drug when the tracer was provided by another party (e.g., included in an all-inclusive contract). Check whether the payer requires use of a J-code (less common) or has specific NDC reporting requirements.",
+  "documentation_requirements": "The medical record must contain: a signed order with indication and relevant history; documentation of medical necessity (e.g., prior imaging results, tumor markers, symptoms); dose administered (mCi), date/time of administration, route, lot number, manufacturer, and expiration; name of the person who administered the dose; correlation between the administered radiopharmaceutical and the imaging study (procedure note and final imaging interpretation). If only a portion of a vial was administered, document quantity wasted and disposal per facility policy (some payers require documentation for discarded amounts). Retain prior authorization/coverage determination when required.",
+  "common_modifiers": [
+    "TC — technical component: used when billing the technical portion of the imaging study (note: A9616 is the supply; the imaging procedure CPT may require TC/26 separation).",
+    "26 — professional component: used when billing interpretation only (applies to the physician interpretation CPT, not to the A-code itself).",
+    "59/XS/XE — distinct procedural service or separate encounter: used when the imaging study is distinct from other services on the same day (use per payer rules).",
+    "JW — discarded drug amount (use only if payer allows this modifier on the HCPCS level II code and facility documents discarded portion; note many payers restrict JW to J-codes—verify payer policy)."
+  ],
+  "frequency_limitations": "Coverage and frequency are payer-specific. Many payers require demonstration of medical necessity for each study (e.g., new symptoms, biochemical progression, or change in staging) and may limit routine repeat scans to clinically justified intervals. Medicare and commercial plans often require prior authorization for certain radiopharmaceutical PET studies; they may not cover repeat imaging without documentation of changed clinical status. Always confirm payer medical necessity criteria and any mandated intervals or limits.",
+  "typical_settings": [
+    "Hospital outpatient imaging department (nuclear medicine / PET center)",
+    "Freestanding PET/CT imaging centers and ambulatory imaging centers",
+    "Academic medical center nuclear medicine departments",
+    "Selected physician offices or clinics with onsite nuclear medicine capability (depending on local licensing and radiopharmaceutical handling capabilities)"
+  ]
+}

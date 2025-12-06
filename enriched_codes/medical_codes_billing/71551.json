@@ -1,0 +1,41 @@
+{
+  "code": "71551",
+  "short_description": "Mri chest w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 71551 describes magnetic resonance imaging (MRI) of the chest performed with intravenous contrast material (gadolinium-based agent) to assess thoracic structures. The code is reported when contrast-enhanced MRI sequences of the chest are performed; do not report 71550 (without contrast) or 71552 (without and with contrast) when 71551 alone applies.",
+  "clinical_context": "Contrast-enhanced chest MRI is used to characterize mediastinal and chest wall masses, evaluate vascular lesions (e.g., aortic pathology, vascular malformations), assess tumor extent and soft-tissue invasion, and clarify indeterminate findings from CT or radiographs. It plays a role when superior soft-tissue contrast or vascular flow information is required, when iodinated contrast is contraindicated, or when radiation exposure should be minimized (e.g., certain younger patients or pregnancy when appropriate).",
+  "common_use_cases": [
+    "Characterization and staging of known or suspected thoracic malignancy (mediastinal masses, chest wall tumors, superior sulcus tumors)",
+    "Evaluation of suspected or known thoracic vascular disease (thoracic aortic aneurysm, dissection, or vascular malformation) when MRI angiographic sequences are needed",
+    "Assessment of chest wall, brachial plexus, or mediastinal invasion in patients with lung cancer or recurrent disease",
+    "Problem-solving for indeterminate chest/mediastinal findings seen on CT or chest X-ray when better soft-tissue contrast is required",
+    "Imaging in patients with contraindication to iodinated contrast or concern about radiation exposure"
+  ],
+  "example_scenarios": [
+    "A 62-year-old smoker with a newly identified 3.5 cm right upper lobe mass on CT and possible chest wall invasion; the radiologist performs a contrast-enhanced MRI chest to evaluate soft-tissue and neurovascular involvement prior to surgical planning.",
+    "A 45-year-old woman with persistent anterior mediastinal mass on CT after inconclusive biopsy; contrast MRI chest is ordered to characterize tissue composition and enhancement pattern to differentiate thymoma from lymphoma.",
+    "A 70-year-old patient with a history of aortic root dilation; MRI chest with contrast (MRA sequences) is performed to better delineate the extent of thoracic aortic aneurysm and involvement of branch vessels when iodinated contrast is contraindicated"
+  ],
+  "related_diagnoses": [
+    "C34.90 – Malignant neoplasm of unspecified part of bronchus or lung",
+    "C38.2 – Malignant neoplasm of mediastinum",
+    "R91.1 – Solitary pulmonary nodule",
+    "I71.2 – Thoracic aortic aneurysm, ruptured or nonruptured",
+    "R91.8 – Other nonspecific abnormal findings of lung field"
+  ],
+  "billing_considerations": "Do not report 71550 (MRI chest without contrast) in addition to 71551; if both non-contrast and contrast sequences are performed and documentation supports pre- and post-contrast imaging as a single comprehensive study, report 71552 (MRI chest without and with contrast). Use separate technical (-TC) and professional component (-26) billing when the facility and interpreting physician bill separately. Common denials occur for lack of documented medical necessity, missing imaging order, or failure to justify contrast use. Some payers require prior authorization for MRI chest or for contrast-enhanced studies. Contrast agent charges may be billed separately depending on facility and payer rules.",
+  "documentation_requirements": "Complete imaging order with clinical indication and relevant history; documentation of informed consent for contrast administration (if required by facility/payer); record of allergy screening and premedication if given; recent renal function (eGFR/creatinine) available and reviewed when indicated; type, dose, lot number, and route of contrast agent administered; detailed radiology report including sequences performed, comparison studies, findings, impression, and any complications; technologist log and images retained in PACS.",
+  "common_modifiers": [
+    "26 – Professional component: reporting the interpreting physician's service when facility bills technical component separately",
+    "TC – Technical component: imaging equipment, technologist, and contrast administration charges when billed by the facility",
+    "59 – Distinct procedural service: rarely used; may be required if two separate imaging procedures are legitimately distinct and performed same day (use with caution and proper documentation)",
+    "Q0/Q1 – FDA investigational device exemption or clinical trial modifiers when applicable (per payer/contract rules)"
+  ],
+  "frequency_limitations": "Coverage and frequency are payer-dependent; Medicare and many commercial payers require medical necessity documentation for each exam and may deny repeat MRIs within short intervals without justification. Prior authorization is commonly required for chest MRI and/or contrast in many plans. For gadolinium-based contrast, follow institutional and payer policies regarding eGFR thresholds (many require eGFR within 30 days or clinical justification if unavailable) and document risk/benefit discussion for patients with severe renal impairment.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Independent or hospital-affiliated outpatient imaging center",
+    "Emergency department (urgent/stabilized patients)",
+    "Inpatient hospital (for hospitalized patients requiring MRI)"
+  ]
+}

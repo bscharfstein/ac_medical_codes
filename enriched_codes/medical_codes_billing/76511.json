@@ -1,0 +1,39 @@
+{
+  "code": "76511",
+  "short_description": "Ophth us quant a only",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 76511 describes a diagnostic ophthalmic ultrasound consisting of a quantitative A-scan only. This procedure obtains one-dimensional axial measurements (e.g., axial length, anterior chamber depth) using A-mode ultrasonography and is commonly used for intraocular lens (IOL) power calculations and assessment of globe dimensions when optical biometry is not possible.",
+  "clinical_context": "Quantitative A-scan ultrasound is performed when optical biometry is unavailable or inaccurate (dense cataract, corneal scarring, media opacity) or when precise axial measurements are required for IOL calculation, diagnosis of globe size abnormalities (microphthalmia, buphthalmos), or assessment after ocular trauma. It complements the ophthalmic exam and other imaging (B-scan) by providing accurate axial length and tissue distance measurements that directly affect surgical planning and refractive outcomes.",
+  "common_use_cases": [
+    "Preoperative axial length measurement for IOL power calculation when optical biometry is not possible (e.g., dense cataract, corneal opacity).",
+    "Measurement of axial length and intraocular distances in eyes with media opacity or vitreous hemorrhage that prevent visualizing landmarks for optical biometry.",
+    "Post-trauma assessment of globe length or intraocular foreign body workup when optical methods are not feasible.",
+    "Assessment of ocular globe size abnormalities (microphthalmia, buphthalmos) for diagnostic/surgical planning."
+  ],
+  "example_scenarios": [
+    "An 78-year-old with a dense white cataract that prevents optical biometry; the ophthalmologist orders a quantitative A-scan (76511) to obtain axial length for IOL power calculation prior to cataract extraction.",
+    "A 55-year-old presents with sudden vision loss and dense vitreous hemorrhage after trauma; optical fundus visualization is impossible, so a quantitative A-scan is performed to document axial length and assist in surgical planning.",
+    "A pediatric patient with suspected microphthalmia where axial length measurement using A-scan is needed to confirm small globe size and guide management."
+  ],
+  "related_diagnoses": [
+    "H25.9 - Age-related cataract, unspecified (preoperative IOL measurement)",
+    "H43.1 - Vitreous hemorrhage (precludes optical biometry)",
+    "H33.0 - Retinal detachment (evaluation when media opacity prevents fundus view)",
+    "H52.1 - Myopia (axial length assessment for high myopia planning)",
+    "S05.2 - Traumatic rupture of globe or other trauma codes (post-traumatic globe assessment)"
+  ],
+  "billing_considerations": "76511 is specific to quantitative A-scan only; do not bill 76511 if a combined B-scan and quantitative A-scan service was performed—use the appropriate combined code (per CPT) instead. Append modifier -26 (professional component) when only the physician interpretation is billed, or -TC for the technical component when the facility bills the test. Common denials arise from incorrect code selection (billing 76511 when B-scan was performed or when optical biometry codes apply), lack of documented medical necessity (routine preoperative testing without justification), missing laterality, or billing both the A-scan and a combined code for the same eye on the same date. Verify payer-specific coverage for preoperative measurements—some payers require documentation that optical biometry was not possible or is contraindicated.",
+  "documentation_requirements": "Record the indication/medical necessity for the A-scan (e.g., dense cataract preventing optical biometry), eye laterality, date/time, specific measurements obtained (axial length, A-scan velocities, peaks), technique used (contact vs immersion), device make/model, name and credentials of the performing technologist and interpreting physician (if applicable), comparison to prior measurements if available, and how the measurements will be used (e.g., IOL power calculation). Include signed interpretation/report if physician provides diagnostic interpretation.",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when only the physician read is billed",
+    "TC - Technical component when the facility bills for instrumentation/technician",
+    "59 (or X{E,S,U,P}) - Distinct procedural service if appropriately supported (use sparingly and per payer rules)"
+  ],
+  "frequency_limitations": "No universal national limitation, but payers commonly allow preoperative axial length measurement once per cataract episode; repeat testing requires documented medical necessity (e.g., prior measurements unreliable, ocular changes, trauma). Medicare/local payers may require justification when tests are repeated within a short interval.",
+  "typical_settings": [
+    "Ophthalmologist/optometrist office or clinic",
+    "Hospital outpatient department",
+    "Ambulatory surgery center (preoperative evaluation)",
+    "Emergency department (trauma evaluation)"
+  ]
+}

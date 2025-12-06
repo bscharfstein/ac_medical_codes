@@ -1,0 +1,40 @@
+{
+  "code": "71555",
+  "short_description": "Mri angio chest w or w/o dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 71555 describes magnetic resonance angiography (MRA) of the chest — an MRI exam focused on imaging the thoracic vasculature (aorta, pulmonary arteries, central pulmonary vasculature and major mediastinal vessels) that may be performed with or without intravenous contrast (dye). The code is used when dedicated angiographic MR sequences are obtained to evaluate vascular anatomy and pathology rather than a routine non-angiographic chest MRI.",
+  "clinical_context": "MRA chest is performed to evaluate suspected or known vascular disease of the thorax — for example aortic aneurysm or dissection, congenital vascular anomalies, pulmonary artery pathology, or to map vasculature prior to thoracic or endovascular surgery. It provides cross-sectional, high-resolution images of vessel lumen, wall and surrounding structures and can play a diagnostic, surveillance, or preoperative planning role, particularly when iodinated contrast or ionizing radiation should be avoided.",
+  "common_use_cases": [
+    "Evaluation of suspected thoracic aortic aneurysm or aortic dissection when noninvasive vascular imaging is needed",
+    "Surveillance imaging of known thoracic aortic aneurysm or postoperative/endovascular repair (e.g., TEVAR) when MRI is preferred",
+    "Assessment of pulmonary artery anatomy or pulmonary arteriovenous malformation when CT angiography is contraindicated",
+    "Preoperative vascular mapping for thoracic surgery or complex endovascular planning"
+  ],
+  "example_scenarios": [
+    "A 62-year-old male with hypertension and a known ascending thoracic aortic aneurysm on prior CT undergoes an MRA chest (71555) for surveillance because of renal insufficiency limiting iodinated contrast use.",
+    "A 48-year-old female with abrupt onset severe chest pain and widened mediastinum on chest x-ray — when CT is contraindicated (contrast allergy or renal failure), an MRA chest is ordered to evaluate for aortic dissection.",
+    "A 35-year-old patient with a suspected pulmonary arteriovenous malformation identified on chest CT undergoes dedicated MRA chest to better delineate feeding and draining vessels prior to embolization planning."
+  ],
+  "related_diagnoses": [
+    "I71.0 — Dissection of thoracic aorta (aortic dissection)",
+    "I71.2 / I71.3 — Thoracic aortic aneurysm (surveillance of aneurysm)",
+    "I26.* — Pulmonary embolism / acute pulmonary artery thromboembolism (when CT contraindicated; MRA is less commonly used)",
+    "Q25.* / Q27.* — Congenital anomalies of heart and great vessels (pulmonary AV malformation, vascular anomalies)",
+    "I72.* / I77.* — Other arterial aneurysms or arterial malformations of thoracic vasculature"
+  ],
+  "billing_considerations": "Verify payer policy for coverage of MRA of the chest and obtain prior authorization when required; some payers prefer CT angiography as first-line for pulmonary embolism and may deny MRA for that indication without a documented contraindication. Do not unbundle angiographic MRA from a general MRI chest exam if payer rules define the angiographic sequences as inclusive — check specific payer/NCCI edits; the technical component (imaging) and professional component (interpretation) may be billed separately using TC and 26 if appropriate (facility vs physician). Common denials arise from lack of documented medical necessity (e.g., routine surveillance without change or justification), missing contrast contraindication when MRA used instead of CTA, incomplete documentation of sequences/technique, or billing a non-angiographic chest MRI code in addition to 71555 for the same session.",
+  "documentation_requirements": "Medical record must include: specific clinical indication and relevant history supporting vascular imaging; the provider order for MRA chest; documentation of contraindications to alternative preferred tests when applicable (e.g., renal insufficiency or iodinated contrast allergy when CTA is refused/contraindicated); informed consent for contrast if used and details of contrast agent/amount; detailed radiology procedure note including technique and sequences (angiographic sequences, with/without contrast), comparison studies if available, complete findings and impression, and the interpreting physician's signature and credentials.",
+  "common_modifiers": [
+    "26 — Professional component (interpretation) when the radiologist bills separately from the facility",
+    "TC — Technical component when the facility bills only the imaging service",
+    "RT / LT — Right or left side modifiers if payer requires site-specific reporting (not commonly applicable for chest vascular studies but sometimes requested)",
+    "59 / XU / XS — Distinct procedural service modifiers when an additional separately identifiable procedure is performed during the same session (use cautiously; ensure documentation supports distinct service)",
+    "76 / 77 — Repeat procedure by same or different physician (if an exam is legitimately repeated)"
+  ],
+  "frequency_limitations": "There is no single national Medicare frequency limit for CPT 71555, but many payers require documentation of medical necessity for repeated studies within short intervals (for example, multiple surveillance MRAs in months without interval change). Prior authorization is commonly required for elective surveillance or repeat MRA; for acute indications (e.g., suspected dissection) emergent imaging is typically allowed. Follow local coverage determinations and payer-specific imaging policies for precise frequency/necessity rules.",
+  "typical_settings": [
+    "Hospital outpatient radiology department or emergency department (inpatient when clinically indicated)",
+    "Independent or hospital-owned outpatient imaging centers / MRI centers",
+    "Academic medical centers or tertiary care centers (preoperative planning, complex vascular cases)"
+  ]
+}

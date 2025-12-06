@@ -1,0 +1,40 @@
+{
+  "code": "77767",
+  "short_description": "Hdr rdncl skn surf brachytx",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77767 describes high-dose-rate (HDR) remote afterloading radionuclide skin surface brachytherapy services billed per fraction. The code represents delivery of HDR brachytherapy to a superficial skin lesion using a remote afterloader and surface applicator, including source placement and radiation delivery for that single treatment fraction.",
+  "clinical_context": "HDR surface brachytherapy is used to deliver concentrated radiation to superficial skin lesions (most commonly non-melanoma skin cancers) while sparing deeper tissues. It is chosen for lesions in cosmetically or functionally sensitive areas, for patients who are poor surgical candidates, or for recurrent disease after surgery. This service is part of a prescribed fractionation course planned by a radiation oncologist with dosimetry and image guidance as required.",
+  "common_use_cases": [
+    "Primary treatment of non-melanoma skin cancers (basal cell carcinoma, squamous cell carcinoma) in cosmetically sensitive areas (e.g., nose, ear, lip).",
+    "Treatment of recurrent superficial skin malignancy after prior surgical excision or radiation where additional surgery is not preferred.",
+    "Palliative treatment of superficial metastatic skin nodules to control bleeding, pain, or ulceration.",
+    "Treatment of small superficial lesions where a limited number of high-dose fractions (hypofractionation) is planned to optimize cosmesis and convenience."
+  ],
+  "example_scenarios": [
+    "An 82-year-old patient with a 1.2 cm basal cell carcinoma on the nasal ala who is a poor surgical candidate due to comorbidities. Radiation oncology prescribes HDR surface brachytherapy, 5 fractions, and bills CPT 77767 for each delivered fraction.",
+    "A 67-year-old with recurrent squamous cell carcinoma on the helix of the ear after prior excision. The team places a customized surface applicator and delivers HDR brachytherapy in 6 fractions; each treatment session is reported with 77767.",
+    "A patient with an ulcerated superficial cutaneous metastasis on the anterior chest causing bleeding; the radiation oncologist prescribes a short course HDR surface brachytherapy for symptom control and bills 77767 per fraction delivered."
+  ],
+  "related_diagnoses": [
+    "C44._ (Malignant neoplasm of skin — e.g., C44.3x series for face; use the specific subsite code appropriate to lesion)",
+    "D04._ (Carcinoma in situ of skin — when treating in situ lesions)",
+    "L91.0 (Keloid and hypertrophic scar — when brachytherapy is used for keloid treatment in select cases)",
+    "C44.9 (Malignant neoplasm of skin, unspecified — used when specific site coding is not available)"
+  ],
+  "billing_considerations": "77767 is reported per fraction; bill one unit for each distinct HDR surface brachytherapy treatment session. Check payer policy for whether professional (26) and technical (TC) components are allowed separately — some payers bundle the global brachytherapy service. Do not double-bill for the same fraction; document fraction number and total planned fractions. Radiation planning (e.g., CPT 77336/77370) and simulation codes may be reported separately when performed and appropriately documented, but some elements (applicator placement, source loading) may be included in the brachytherapy code depending on payer rules. Common denials arise from lack of evidence of medical necessity, missing documentation of fractionation/treatment records, or if payer requires prior authorization for HDR brachytherapy. If an E/M is provided on the same day, append modifier 25 only when a significant, separately identifiable E/M is documented.",
+  "documentation_requirements": "Record must include: clinical indication and diagnosis; lesion location, size, and prior treatments; informed consent; treatment plan and prescription (dose per fraction, number of fractions, total dose); description of applicator type and placement; dosimetry and source details (isotope, activity); imaging used for localization; date and fraction number for each treatment; treatment delivery record (start/stop times, dwell times if applicable); supervising radiation oncologist signature. Maintain device calibration and source exchange logs as required by facility and regulators.",
+  "common_modifiers": [
+    "26 — Professional component (use only if payer separates professional and technical components for this service).",
+    "TC — Technical component (if payer allows splitting components and the facility bills technical portion).",
+    "RT / LT — Right or left modifiers when laterality reporting is required by the payer (use when applicable to identify laterality).",
+    "25 — Significant, separately identifiable E/M service on the same day (only when documentation supports a distinct E/M).",
+    "59 — Distinct procedural service (rarely used; only when there is a separate, clearly distinct procedure not normally reported with the brachytherapy and documentation supports it)."
+  ],
+  "frequency_limitations": "Medicare and commercial payers treat 77767 as a per-fraction code; there is no universal numeric limit but payment is contingent on medical necessity and appropriate fractionation schedules. Local Coverage Determinations (LCDs) or medical policy may specify recommended fractionation or limitations for skin HDR brachytherapy (e.g., typical courses of 3–10 fractions); prior authorization is commonly required. Check individual payer policies for allowable number of fractions, required documentation, and any bundled services.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology center / clinic",
+    "Ambulatory outpatient clinics with radiation therapy capability",
+    "Occasionally in specialized dermatology centers with HDR capabilities (under radiation oncology supervision)"
+  ]
+}

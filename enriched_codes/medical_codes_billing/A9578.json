@@ -1,0 +1,40 @@
+{
+  "code": "A9578",
+  "short_description": "Inj multihance multipack",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS code A9578 describes the radiology contrast agent Multihance (gadobenate dimeglumine) supplied as a multipack. It is used as an MRI parenteral contrast medium to enhance visualization of vascular structures and tissue characterization during magnetic resonance imaging studies.",
+  "clinical_context": "Multihance is a gadolinium-based intravenous MRI contrast agent used to improve lesion conspicuity and vascular definition in MRI examinations (brain, spine, liver and body). It is used when contrast enhancement is required to detect, characterize, or stage pathology (e.g., tumors, inflammatory disease, breakdown of the blood–brain barrier, or to evaluate vascular anatomy) and thus plays a key role in diagnostic decision-making and treatment planning.",
+  "common_use_cases": [
+    "Contrast-enhanced MRI of the brain or spine to evaluate suspected neoplasm, metastasis, or active demyelinating lesions",
+    "Liver MRI to characterize focal hepatic lesions (to differentiate benign from malignant lesions)",
+    "Contrast-enhanced MR angiography to evaluate vascular anatomy, stenosis or aneurysm",
+    "Body MRI to assess inflammatory, infectious, or neoplastic processes where enhancement pattern aids diagnosis"
+  ],
+  "example_scenarios": [
+    "A 58-year-old with new-onset focal seizures and an MRI brain ordered to evaluate for a mass: MRI with and without contrast is performed and Multihance is administered to enhance detection of a small cortical neoplasm.",
+    "A 64-year-old with a history of colorectal cancer and a newly found liver lesion on CT: MRI liver with multiphase contrast using Multihance is performed to characterize the lesion for potential metastasis versus benign lesion.",
+    "A 45-year-old with progressive lower extremity weakness and suspected spinal cord lesion: MRI of the spine with gadolinium (Multihance) is administered to evaluate for enhancing intradural/extradural pathology."
+  ],
+  "related_diagnoses": [
+    "C71.9 — Malignant neoplasm of brain, unspecified",
+    "C78.7 / C79.31 — Secondary malignant neoplasm of liver / brain metastasis",
+    "G35 — Multiple sclerosis",
+    "K75.9 / K76.9 — Unspecified inflammatory liver disease / liver disease, unspecified (for focal liver lesion workup)",
+    "I72.9 / I65.29 — Aneurysm of unspecified artery / occlusion and stenosis of cerebral arteries (for MR angiography)"
+  ],
+  "billing_considerations": "Contrast agents are typically billed separately from the MRI procedure when payers recognize and reimburse HCPCS A-codes for contrast. Verify payer policy: some payers bundle contrast into the MRI global payment or require a specific HCPCS/J-code instead of the A-code. Always report correct units as required by payer (some expect vial/pack units), include NDC and amount/volume when requested, and do not bill both an A-code and a J-code for the same product. Common denials arise from lack of medical necessity documentation, failure to report discarded drug units (see modifiers below), incorrect units or mismatched NDC/HCPCS, and billing when the payer considers contrast included in the imaging CPT. Preauthorization requirements for contrast-enhanced MRI may apply for some payers.",
+  "documentation_requirements": "Order specifying MRI with contrast and clinical indication; informed consent for contrast (if required by facility); name of contrast agent (Multihance) with lot number and NDC (if payer requires), dose administered (mg or mL and units), route (IV), date/time of administration, administering practitioner, patient weight if dose-based, injection technique (bolus, power injector), any adverse reactions and management, and final imaging report linking use of contrast to diagnostic findings (e.g., description of enhancement and how it affected interpretation).",
+  "common_modifiers": [
+    "JW — Drug amount discarded (use when part of a single-use vial is discarded and payer requires reporting of discarded portion)",
+    "JZ — No drug was discarded (where applicable/payer accepts)",
+    "GP or QL — payer-specific program or supply modifiers may be required by some carriers (check local payer guidelines)",
+    "None/Not applicable — radiology technical component (TC) / professional component (26) modifiers are not typically applied to drug HCPCS; drug reimbursement is usually reported without 26/TC but follow payer-specific instructions"
+  ],
+  "frequency_limitations": "There is no universal Medicare national frequency limit that dictates how often Multihance can be used; frequency is driven by medical necessity and clinical guidelines. Some payers may have defined interval limits (e.g., for routine surveillance imaging) or require prior authorization for repeat contrast-enhanced studies within a specified timeframe. Repeat dosing within a single exam should be supported by documentation.",
+  "typical_settings": [
+    "Hospital outpatient radiology or MRI department",
+    "Freestanding outpatient imaging center",
+    "Physician office-based MRI (where available)",
+    "Academic medical center/teaching hospital outpatient facilities"
+  ]
+}

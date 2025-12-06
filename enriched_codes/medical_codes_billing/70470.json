@@ -1,0 +1,40 @@
+{
+  "code": "70470",
+  "short_description": "Ct head/brain w/o & w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 70470 describes a computed tomography (CT) scan of the head/brain performed both without and with intravenous contrast material during the same encounter. It represents one complete CT examination that includes acquisition and interpretation of non-contrast images followed by contrast-enhanced images to evaluate parenchymal, vascular-pattern, or enhancing lesions of the brain.",
+  "clinical_context": "This combined non-contrast and contrast CT of the brain is used when both unenhanced imaging (to detect acute hemorrhage, calcification, or acute ischemia) and contrast-enhanced imaging (to identify tumors, abscesses, areas of breakdown of the blood-brain barrier, or focal enhancement) are clinically required. It plays a role in diagnosis and management of neoplasm, infection, subacute stroke evaluation, and characterization of indeterminate lesions seen on prior imaging.",
+  "common_use_cases": [
+    "Characterization of a suspected brain mass or metastasis where enhancement pattern is needed in addition to baseline noncontrast images",
+    "Evaluation of focal neurologic deficits with prior imaging or clinical suspicion that requires both hemorrhage exclusion and assessment for enhancing lesions (e.g., tumor or abscess)",
+    "Workup of suspected intracranial infection (abscess) where both noncontrast and contrast phases aid diagnosis",
+    "Pre- and post-treatment comparison for known intracranial lesions (tumor follow-up) when both phases are needed"
+  ],
+  "example_scenarios": [
+    "A 62-year-old with 2 weeks of progressive headaches and new right-sided weakness; a CT without contrast shows an ill-defined hypodense lesion — the radiologist performs contrast-enhanced images in the same session to assess for tumor enhancement (70470).",
+    "A 45-year-old with fever, focal seizure, and focal neurologic deficit where noncontrast imaging is done to exclude hemorrhage and contrast-enhanced imaging is then obtained to evaluate for a ring-enhancing brain abscess (70470).",
+    "A 58-year-old with known lung cancer who develops new confusion and imaging is needed to characterize a new lesion seen on prior CT — both noncontrast and contrast phases are used to evaluate for metastatic disease (70470)."
+  ],
+  "related_diagnoses": [
+    "I63.9 - Cerebral infarction, unspecified (when additional contrast imaging is clinically indicated)",
+    "I61.9 - Intracerebral hemorrhage, unspecified (often associated with initial noncontrast imaging; contrast may be used in follow-up)",
+    "C71.9 - Malignant neoplasm of brain, unspecified (evaluation of primary brain tumor)",
+    "D33.9 - Benign neoplasm of brain, unspecified (characterization of benign enhancing lesions)",
+    "G45.9 - Transient cerebral ischemic attack, unspecified (when further contrast imaging is warranted)"
+  ],
+  "billing_considerations": "70470 represents a single combined service (both without and with contrast) and should be billed instead of billing 70450 (without contrast) and 70460 (with contrast) separately for the same encounter. Many payers will deny or downcode duplicate claims if both the combined code and component codes are billed. Distinguish 70470 from CT angiography/CT perfusion codes (for example, CTA head/neck codes such as 70496/70498 or perfusion codes) which are separately reportable when performed. Document medical necessity for both phases; payers may question contrast use if noncontrast alone would have sufficed (e.g., acute head trauma where only noncontrast is typical). Some payers require prior authorization for advanced imaging or have specific frequency rules — lack of authorization may result in denial. If the facility separately bills contrast agent supplies or drugs, follow payer rules; some payers bundle contrast material into the technical component and do not separately reimburse the contrast agent or the injection supplies.",
+  "documentation_requirements": "The record must include a clear clinical indication/history supporting the need for both noncontrast and contrast phases, relevant signs/symptoms (e.g., focal deficits, new neurologic symptoms), and prior imaging comparisons if available. Documentation must list the technique used (noncontrast then contrast), IV contrast type and dose, route of administration, any pre-procedure renal function assessment (e.g., serum creatinine or eGFR consistent with facility/payer policy) and allergy assessment or informed consent if required, and the radiologist's signed interpretation including findings and comparison studies. For repeat studies or multiple CTs over time, document the change in clinical status that justifies additional imaging.",
+  "common_modifiers": [
+    "26 - Professional component (used when billing the interpreting physician service separately)",
+    "TC - Technical component (used when billing facility/technical portion separately)",
+    "59 - Distinct procedural service (rare; only when a separate, unrelated CT study of a different anatomical area/session is performed and must be justified)",
+    "GA/GE/GC - When payer-specific indicators are required (e.g., GA for voluntary ABN, GE for ESRD-related modifier for Medicare, GC for resident involvement) depending on local billing rules"
+  ],
+  "frequency_limitations": "There is no universal CPT frequency limit for 70470, but Medicare and commercial payers may apply medical necessity rules or local coverage determinations (LCDs) that limit repeat imaging without documented change in clinical condition. Many institutions require recent renal function (eGFR) before IV iodinated contrast — typically within 30 days for outpatients or according to facility protocol — and some payers require prior authorization for non-urgent advanced imaging.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Emergency department (ED) / inpatient hospital setting",
+    "Freestanding outpatient imaging center",
+    "Ambulatory surgery center (less common for diagnostic head CTs)"
+  ]
+}

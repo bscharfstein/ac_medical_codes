@@ -1,0 +1,47 @@
+{
+  "code": "0596U",
+  "short_description": "Neuro alzds plsm 3dstnct isp",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0596U is a Proprietary Laboratory Analysis (PLA) code describing a plasma-based laboratory assay that measures three distinct biomarker isoforms associated with Alzheimer disease (neurodegenerative Alzheimer’s plasma 3‑distinct isoforms). The test is intended to provide biomarker evidence to aid in diagnostic evaluation, risk stratification, or clinical trial screening for Alzheimer-type pathology using a validated reference laboratory method.",
+  "clinical_context": "This assay is performed when a clinician needs biomarker support for suspected Alzheimer disease (AD) or to distinguish AD from other causes of cognitive impairment. Plasma biomarkers offer a less invasive, lower-cost alternative to CSF testing or amyloid PET imaging and can be used for diagnostic workup, triage to more definitive testing (PET/CSF), or enrollment/screening for disease‑modifying therapy or clinical trials.",
+  "common_use_cases": [
+    "Evaluation of a patient with new or progressive cognitive impairment (MCI or dementia) where a biomarker would change diagnosis or management.",
+    "Triage test to determine whether more invasive or expensive confirmatory testing (amyloid PET or CSF) is needed.",
+    "Pre‑screening for clinical trial eligibility or for consideration of anti‑amyloid disease‑modifying therapy that requires biomarker confirmation.",
+    "Monitoring or baseline biomarker assessment in specialty neurology clinics as part of a diagnostic workup."
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old with 18 months of progressive episodic memory decline and MoCA 21; clinician orders the 0596U plasma Alzheimer biomarker panel to obtain noninvasive supportive evidence of Alzheimer pathology prior to ordering amyloid PET.",
+    "A 74‑year‑old with mild cognitive impairment and equivocal MRI findings; the neurologist orders the plasma 3‑isoform assay to help differentiate Alzheimer disease from other neurodegenerative etiologies and to determine eligibility for an Alzheimer disease clinical trial.",
+    "A 71‑year‑old being evaluated for possible initiation of anti‑amyloid monoclonal antibody therapy; payer/clinic protocol requires a plasma biomarker triage test prior to referral for confirmatory CSF or PET testing."
+  ],
+  "related_diagnoses": [
+    "G30.9 - Alzheimer's disease, unspecified",
+    "G31.84 - Mild cognitive impairment, so stated",
+    "F03.90 - Unspecified dementia without behavioral disturbance",
+    "R41.81 - Age-related cognitive decline (or R41.3 Other amnesia/ cognitive symptoms as appropriate)"
+  ],
+  "billing_considerations": "0596U is a proprietary/plasma laboratory code typically billed by the performing CLIA‑certified laboratory (not as a physician office CPT procedure). Coverage and reimbursement are payer‑dependent; many payers consider novel plasma biomarkers investigational without documented medical necessity and may deny claims. Prior authorization may be required by some commercial plans or the provider’s clinical pathway for anti‑amyloid therapies. Ensure the test is not billed together with a bundled laboratory panel that includes identical analytes; check payer edits for PLA codes and for clinical trial billing restrictions. Medicare contractors and MACs may have local coverage determinations; confirm whether the specific PLA code is recognized and reimbursed by the patient’s carrier. Common denials occur for lack of medical necessity, missing diagnosis codes, or use for screening of asymptomatic patients.",
+  "documentation_requirements": "Medical record must include: a clinician order specifying the test; pertinent history and symptoms (e.g., cognitive changes, duration); results of cognitive screening (MoCA, MMSE) or neurological exam that justify testing; rationale for test (diagnostic triage, trial enrollment, therapy consideration); prior/concurrent diagnostic tests (MRI, CT, basic labs) when available; informed consent if required by institutional or trial protocol; final test report and clinician interpretation in the chart linking results to care decisions. Retain CLIA documentation and lab report showing specimen handling and assay methodology if requested by payer.",
+  "common_modifiers": [
+    {
+      "modifier": "90",
+      "when_to_use": "Reference laboratory; used when the service was performed by a laboratory other than the billing provider (subject to payer rules)."
+    },
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic laboratory test; used when multiple specimens are tested to obtain a single result (check payer policy for appropriate use)."
+    },
+    {
+      "modifier": "QW",
+      "when_to_use": "Indicates CLIA–waived test — rarely applicable for PLA molecular assays; include only if the performing test is CLIA‑waived and payer permits the modifier."
+    }
+  ],
+  "frequency_limitations": "No universal Medicare frequency limit established; frequency and medical necessity are payer‑dependent. Many payers will allow a single baseline/plausible interval test and may restrict repeat testing unless there is a documented clinical change, trial protocol requirement, or therapy monitoring need. Prior authorization or documentation that the result will affect management reduces denial risk. Routine population screening in asymptomatic individuals is frequently considered not medically necessary.",
+  "typical_settings": [
+    "Reference/central clinical laboratory (performed and billed by the lab)",
+    "Hospital outpatient laboratory (sent-out testing)",
+    "Specialty neurology or memory disorder clinics (ordering provider) with specimen shipped to performing lab",
+    "Academic medical centers and clinical trial sites"
+  ]
+}

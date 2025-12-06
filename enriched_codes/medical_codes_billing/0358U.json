@@ -1,0 +1,41 @@
+{
+  "code": "0358U",
+  "short_description": "Neuro alys ?-amyl 1-42&1-40",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0358U describes a proprietary laboratory analysis that quantitatively measures amyloid-beta peptides 1-42 and 1-40 (Aβ1-42 and Aβ1-40) as a biomarker panel used in the evaluation of neurodegenerative disease. The assay reports absolute concentrations and/or the Aβ1-42/Aβ1-40 ratio (typically performed by mass spectrometry or validated immunoassay) to assist with detecting cerebral amyloid pathology.",
+  "clinical_context": "Aβ1-42 and Aβ1-40 testing is used in the diagnostic evaluation of patients with cognitive impairment or suspected Alzheimer disease (AD) to provide biochemical evidence of amyloid pathology alongside clinical assessment, neuroimaging, and other biomarkers. Results can help differentiate AD from other causes of dementia, support diagnosis in mild cognitive impairment (MCI) patients at risk of progression, and may be used for patient selection or monitoring in clinical trials of anti-amyloid therapies.",
+  "common_use_cases": [
+    "Workup of progressive cognitive decline or suspected Alzheimer disease when additional biomarker evidence of amyloid pathology is needed",
+    "Evaluation of patients with mild cognitive impairment to stratify risk of progression to Alzheimer disease",
+    "Pre-screening or enrollment biomarker for clinical trials targeting amyloid pathology",
+    "Adjunct testing when amyloid PET is unavailable, contraindicated, or to complement CSF results",
+    "Follow-up testing in a specialized memory disorders clinic when clinically indicated"
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient presents with 2 years of progressive short-term memory loss and impaired daily functioning; clinician orders Aβ1-42 and Aβ1-40 assay (0358U) to support suspected Alzheimer disease after neuropsychological testing and MRI show atrophy.",
+    "A 62-year-old patient with mild cognitive impairment (complaint of memory lapses but preserved independence) is evaluated with the Aβ1-42/Aβ1-40 plasma assay to determine amyloid status and estimate risk of conversion to Alzheimer disease for counseling and trial eligibility.",
+    "A neurology practice screening participants for an anti-amyloid clinical trial orders the quantitative Aβ1-42 and Aβ1-40 panel to determine biomarker-positive participants prior to enrollment."
+  ],
+  "related_diagnoses": [
+    "G30.9 - Alzheimer disease, unspecified",
+    "G31.84 - Mild cognitive impairment, so stated",
+    "F02.80 - Dementia in other diseases classified elsewhere without behavioral disturbance",
+    "R41.3 - Other amnesia (memory loss)",
+    "R41.81 - Age-related cognitive decline"
+  ],
+  "billing_considerations": "0358U is a Proprietary Laboratory Analyses (PLA) code and must be billed by the performing (CLIA-certified) laboratory. Payers often treat PLA codes as high-cost, novel tests and may require prior authorization or consider the test investigational; many Medicare contractors and commercial payers have restricted coverage for novel plasma/CSF amyloid assays — check payer policy. Do not report overlapping amyloid peptide tests by different PLA/CPT codes for the same specimen/episode; ensure no duplicate billing when an amyloid PET or CSF panel is billed (payers may consider PET and biomarker assays complementary but may deny if considered redundant). Common denials stem from lack of documented medical necessity, missing CLIA/performance details, or billing the test inappropriately when used solely for screening/research without coverage. If the specimen is sent to a reference lab, use modifier 90 per payer rules when appropriate.",
+  "documentation_requirements": "Medical record must include: clinical indication and symptoms (e.g., progressive memory loss, MCI), ordering provider's rationale tying the test to diagnostic/therapeutic decision-making, specimen type and collection date/time, name of the performing CLIA-certified laboratory and test method (e.g., LC-MS/MS or validated immunoassay), the laboratory report with numeric results, reference ranges and/or ratio, interpretive commentary, and any prior authorization or payer coverage documentation if required.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (when specimen is sent to another CLIA-certified lab and payer requires reporting of reference lab modifier)",
+    "91 - Repeat clinical diagnostic test (if same test is repeated in a defined short time period for monitoring/verification and payer requires this modifier)",
+    "QW - CLIA-waived tests (rarely applicable; only if test is CLIA-waived which is uncommon for this analyte)",
+    "26/TC - Professional/Technical component modifiers (infrequent for high-complexity lab tests but may apply in unusual billing splits; check payer rules)"
+  ],
+  "frequency_limitations": "Many payers require demonstration of medical necessity and may limit frequency (commonly one baseline biomarker panel per diagnostic episode or per 6–12 months) unless there is a documented clinical change or specific monitoring/clinical trial requirement. Medicare Local Coverage Determinations (LCDs) and commercial policies vary — verify prior authorization and frequency rules with the specific contractor/payer before billing.",
+  "typical_settings": [
+    "Reference/central clinical laboratory (most common)",
+    "Hospital outpatient laboratory",
+    "Specialty memory disorders or neurology clinics (specimen collection and send-out)",
+    "Academic medical center/research institutions (for clinical/research testing)"
+  ]
+}

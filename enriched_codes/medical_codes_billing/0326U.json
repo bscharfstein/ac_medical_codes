@@ -1,0 +1,52 @@
+{
+  "code": "0326U",
+  "short_description": "Trgt gen seq alys pnl 83+",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0326U is a proprietary laboratory analysis code for a targeted genomic sequencing panel that interrogates 83 or more cancer-related genes. The service is typically performed by next‑generation sequencing (NGS) and reports clinically relevant sequence variants (single nucleotide variants and small insertions/deletions) and, depending on the assay design, may also include copy‑number alterations, gene fusions, tumor mutational burden or microsatellite instability.",
+  "clinical_context": "This test is performed for molecular profiling of tumors to identify diagnostic, prognostic or predictive genomic alterations that guide targeted therapy selection, immunotherapy decisions, clinical trial eligibility, and monitoring of disease progression or resistance. It is most commonly used in oncology (solid tumors and selected hematologic malignancies) when broader genomic information beyond single‑gene assays is required to support treatment planning.",
+  "common_use_cases": [
+    "Comprehensive molecular profiling of a newly diagnosed or recurrent solid tumor to identify actionable driver mutations and guide targeted therapy.",
+    "Assessment of genomic alterations in metastatic disease when first‑line targeted therapy options or clinical trial enrollment are being considered.",
+    "Follow‑up testing for tumor progression or acquired resistance to targeted therapy when broader genomic changes (including secondary resistance mutations) must be evaluated.",
+    "Profile tumors with unknown primary origin to help characterize tumor type and identify lineage‑specific alterations for treatment selection."
+  ],
+  "example_scenarios": [
+    "A 64‑year‑old patient with stage IV non‑small cell lung cancer whose tumor biopsy is sent for an 83+ gene NGS panel to detect EGFR, ALK, ROS1, BRAF, MET exon 14, RET, NTRK alterations and other actionable mutations to determine targeted therapy or trial options.",
+    "A 58‑year‑old patient with metastatic colorectal cancer after progression on first‑line therapy — clinician orders an 83+ gene panel to evaluate RAS/RAF status, HER2 amplifications, and other alterations that could inform second‑line targeted agents or clinical trials.",
+    "A 45‑year‑old patient with recurrent high‑grade glioma — an 83+ gene panel is ordered to search for IDH1/2 mutations, BRAF, EGFR amplifications/mutations and other alterations to guide therapy and clinical trial enrollment."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified part of unspecified bronchus or lung (NSCLC)",
+    "C18.9 — Malignant neoplasm of colon, unspecified (colorectal cancer)",
+    "C50.912 — Malignant neoplasm of unspecified site of right female breast (breast cancer)",
+    "C71.9 — Malignant neoplasm of brain, unspecified (glioma/brain tumors)",
+    "C43.9 — Malignant melanoma of skin, unspecified"
+  ],
+  "billing_considerations": "0326U is a proprietary/PLA (U‑code) molecular test; payer coverage and payment vary widely. Common issues: duplicate billing with single‑gene CPT molecular codes or other panels (do not bill component gene tests separately when panel code covers them), lack of payer recognition (some payers require billing under an unlisted molecular pathology code if they do not accept the PLA code), and prior authorization requirements. Medicare/contracted payers may apply Local Coverage Determinations (LCDs) with specific indications or limit payment to tests meeting clinical utility evidence. Common denial reasons include lack of documented medical necessity, billing multiple overlapping molecular tests for the same specimen/date, or using an incorrect diagnosis code (e.g., screening rather than active malignancy).",
+  "documentation_requirements": "Record must include: signed test order with clinical indication and relevant ICD‑10 diagnosis, pathology/cytology report or operative note identifying specimen and tumor site, prior test results if applicable (to justify need for broader panel), documentation of how results may impact treatment (treatment plan or intent), specimen details (type, collection date/time), informed consent when germline implications possible, and final laboratory report with interpretation and clinical actionability statement.",
+  "common_modifiers": [
+    {
+      "modifier": "26",
+      "when_to_use": "Use only if payer allows separate billing of the professional component (interpretation) from the technical component; many PLA codes are billed as a single unit and 26 may not be applicable."
+    },
+    {
+      "modifier": "TC",
+      "when_to_use": "Use only if payer allows separate billing of the technical component (laboratory processing) and the lab performs split billing; often not applicable for PLA codes."
+    },
+    {
+      "modifier": "90",
+      "when_to_use": "Reference (outside) laboratory — when the performing lab is different from the billing provider and payer requires this modifier (use per payer rules)."
+    },
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic test performed on the same day on the same specimen — use per payer policy when applicable."
+    }
+  ],
+  "frequency_limitations": "There is no universal frequency rule for 0326U; coverage and limits are payer‑specific. Medicare and many commercial payers require medical necessity documentation and may restrict testing frequency (commonly once at initial diagnosis and repeated only for disease progression, acquired resistance, or new clinical indications). Prior authorization is frequently required.",
+  "typical_settings": [
+    "Independent or reference molecular pathology laboratories (commercial lab)",
+    "Hospital outpatient laboratory or cancer center molecular diagnostics lab",
+    "Academic medical center / pathology department",
+    "Specimen collection in physician offices or outpatient clinics with testing performed at a reference lab"
+  ]
+}

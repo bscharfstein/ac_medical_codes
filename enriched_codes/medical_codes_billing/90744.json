@@ -1,0 +1,39 @@
+{
+  "code": "90744",
+  "short_description": "Hepb vacc 3 dose ped/adol im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 90744 describes the Hepatitis B vaccine product for pediatric/adolescent dosage given by intramuscular injection as part of a 3-dose schedule. This code bills for the vaccine product (not the administration) when a pediatric/adolescent strength Hepatitis B vaccine dose is supplied and administered.",
+  "clinical_context": "Hepatitis B vaccination is given to prevent infection with hepatitis B virus (HBV), which can cause acute hepatitis, chronic infection, cirrhosis, and hepatocellular carcinoma. Vaccination is part of routine childhood and adolescent immunization schedules and is also used for catch-up immunization, post‑exposure prophylaxis in susceptible contacts, and to protect high‑risk pediatric patients.",
+  "common_use_cases": [
+    "Routine well‑child immunization visit where a newborn/infant/child receives a scheduled Hep B dose (part of the 3‑dose pediatric series).",
+    "Catch‑up vaccination for an under‑immunized adolescent starting or completing a 3‑dose pediatric Hep B series.",
+    "First dose given to a newborn prior to hospital discharge (birth dose).",
+    "Post‑exposure prophylaxis for a susceptible pediatric contact of a confirmed HBV case (often given with HBIG per guidance)."
+  ],
+  "example_scenarios": [
+    "Newborn delivery: A healthy newborn receives the first pediatric Hepatitis B vaccine prior to discharge from the birth hospital — 90744 billed for the vaccine product plus appropriate administration code.",
+    "11‑year‑old catch‑up: An 11‑year‑old whose infant series was missed presents for catch‑up and receives the first of the 3 pediatric Hep B doses — 90744 billed for the vaccine product and 90460/90461 or 90471/90474 for administration as applicable.",
+    "Household exposure: A 6‑month‑old exposed to a household member with acute HBV receives Hep B vaccine (with HBIG as indicated) — vaccine product billed with 90744 and documentation of exposure and timing."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization",
+    "Z00.129 - Routine child health examination (well-child visit)",
+    "Z22.51 - Carrier of viral hepatitis B (household exposure/carrier in family)",
+    "Z28.1 - Immunization not carried out (when documenting incomplete vaccination history that prompts catch-up)",
+    "B16.9 - Acute hepatitis B, unspecified (context: exposure events where vaccination may be part of post‑exposure management, note vaccine is not a treatment for established infection)"
+  ],
+  "billing_considerations": "90744 is a vaccine product code and must be billed with the appropriate immunization administration code (CPT 90460–90474) or the payer’s required administration codes; many payers require inclusion of NDC, CVX, manufacturer, lot number and expiration date on the claim line. Do not bill the pediatric code if the adult strength/series was used (use 90746 for adult 3‑dose Hep B). Medicare Part B covers Hepatitis B vaccine only for certain high‑risk beneficiaries (e.g., at risk or ESRD) — other beneficiaries may be covered under Part D or commercial plans; verify payer policy. Common denials result from missing administration code, missing NDC/manufacturer/lot/VIS documentation, billing the wrong age/strength code, or doses given too soon relative to recommended minimum intervals.",
+  "documentation_requirements": "Record patient identity, date of administration, vaccine name and CVX code, manufacturer, lot number, expiration date, dose administered, route (IM) and site (e.g., right deltoid), VIS edition and date given, informed consent or counseling (if required), indication for vaccine (routine, catch‑up, exposure), name/title of administering clinician, and any concomitant medications (e.g., HBIG) and adverse reactions. For payers requiring NDC on claims, include the NDC and unit of measure on the pharmacy/immunization line.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable E/M on same day as immunization administration when a same‑day E/M is unrelated to vaccination (applies to E/M line, not vaccine product)",
+    "59 (or X{EPS}) - Distinct procedural service modifier when necessary to indicate separate services on the same day (use sparingly and only if documentation supports distinctness)",
+    "76/77 - Repeat procedure by same/different physician (if a dose was repeated during the same encounter and payer allows billing for repeat)"
+  ],
+  "frequency_limitations": "Vaccine is billed per dose; follow ACIP minimum intervals: dose 1→dose 2 minimum 4 weeks (28 days), dose 2→dose 3 minimum 8 weeks (56 days), and dose 1→dose 3 minimum 16 weeks. Payers may deny doses given too soon or outside approved age/strength indications. Verify payer medical necessity rules and age restrictions (pediatric strength for pediatric/adolescent ages; adult strength billed with 90746). Some payers limit reimbursement by place of service or require prior authorization for non‑routine indications.",
+  "typical_settings": [
+    "Pediatric and family medicine offices (outpatient clinic)",
+    "Hospital outpatient clinics and newborn nursery (birth dose)",
+    "Public health/community immunization clinics",
+    "School‑based vaccination clinics or pharmacy (where pediatric administration permitted)"
+  ]
+}

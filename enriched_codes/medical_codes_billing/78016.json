@@ -1,0 +1,53 @@
+{
+  "code": "78016",
+  "short_description": "Thyroid met imaging/studies",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78016 describes a nuclear medicine thyroid imaging and uptake study using a radiopharmaceutical (for example Tc-99m pertechnetate, I-123 or I-131) to obtain planar images of the thyroid gland and to quantify radionuclide uptake. The service is used to evaluate thyroid anatomy and function, characterize nodules and diffuse thyroid disease, and/or detect functioning metastatic thyroid tissue when applicable; it typically includes acquisition of images and a documented quantitative uptake measurement and interpretation by a qualified provider.",
+  "clinical_context": "This nuclear medicine procedure is performed when clinicians need physiologic and anatomic information about thyroid function and focal lesions that cannot be provided by ultrasound or lab testing alone. It is used in the workup of thyrotoxicosis (to distinguish Graves’ disease, toxic nodular goiter, and thyroiditis), in characterization of hyperfunctioning versus nonfunctioning nodules, for pre-therapeutic planning before radioiodine therapy, and in selected cases to identify functioning metastatic thyroid tissue following differentiated thyroid cancer treatment.",
+  "common_use_cases": [
+    "Evaluation of new-onset hyperthyroidism to differentiate Graves’ disease, toxic multinodular goiter, and thyroiditis.",
+    "Characterization of a palpable or ultrasound-identified thyroid nodule to determine if it is a 'hot' (functioning) nodule.",
+    "Pre-radioiodine therapy planning to quantify uptake prior to therapeutic I-131 administration.",
+    "Surveillance or localization of functioning metastatic disease in patients with differentiated thyroid carcinoma when indicated by elevated thyroglobulin or other clinical concern.",
+    "Assessment of persistent or recurrent hyperthyroidism after prior thyroid surgery or ablation."
+  ],
+  "example_scenarios": [
+    "A 45-year-old female presents with weight loss, palpitations, and suppressed TSH. The endocrinologist orders a thyroid uptake & scan to determine whether diffuse uptake (suggesting Graves’) or focal uptake (suggesting a toxic nodule) is present prior to selecting definitive therapy.",
+    "A 60-year-old male with a 2.5 cm cold nodule on ultrasound and nondiagnostic FNAB undergoes thyroid scintigraphy to assess whether the nodule is functioning; the scan demonstrates no increased uptake, supporting further workup (repeat biopsy or surgery).",
+    "A 38-year-old woman with history of papillary thyroid carcinoma and rising thyroglobulin after thyroidectomy is referred for a radioiodine whole-body scan/thyroid uptake to localize functioning metastatic disease prior to consideration of therapeutic I-131."
+  ],
+  "related_diagnoses": [
+    "E05.00 - Thyrotoxicosis with diffuse goiter (Graves’ disease)",
+    "E05.90 - Thyrotoxicosis, unspecified",
+    "C73 - Malignant neoplasm of thyroid gland (differentiated thyroid cancer surveillance)",
+    "E04.9 - Nontoxic goiter, unspecified",
+    "E06.9 - Thyroiditis, unspecified (subacute or silent thyroiditis evaluation)"
+  ],
+  "billing_considerations": "78016 is a nuclear medicine procedure with distinct technical (equipment, radiopharmaceutical administration) and professional (interpretation, report) components; billers must determine whether to report the full global code or to append modifier 26 (professional component) or TC (technical component) when only one component is billed. Radiopharmaceuticals are often billed separately (HCPCS A95xx or applicable payer-specific codes) or may be bundled by some payers—confirm payer rules. Common denials arise from lack of documented medical necessity (no indication or abnormal TSH/clinical rationale), missing physician interpretation/signature, incorrect radiopharmaceutical coding, or attempting to bill 78016 on the same day as other nuclear thyroid procedures without appropriate modifiers or justification. Verify NCCI edits and local payer policies for bundling with other nuclear medicine or imaging services and for preauthorization requirements for I-131 studies/therapies.",
+  "documentation_requirements": "The medical record must include: clinical indication and relevant history (symptoms, lab results such as TSH/free T4, prior surgery/ablation, cancer history), date/time and type/dose of radiopharmaceutical administered, imaging acquisition details (views and timing), quantitative uptake values with methodology, a formal signed interpretation by the reading physician (including impression and comparison to prior studies when applicable), and any patient consent for use of radiopharmaceuticals. For post-thyroid-cancer studies, document thyroglobulin levels, preparatory measures (thyroid hormone withdrawal or recombinant TSH), and any prior therapies.",
+  "common_modifiers": [
+    {
+      "modifier": "26",
+      "when_to_use": "Professional component—use when only the physician interpretation is billed and the technical component is billed by another entity."
+    },
+    {
+      "modifier": "TC",
+      "when_to_use": "Technical component—use when billing only for equipment, technologist time, and radiopharmaceutical administration and another provider bills the interpretation."
+    },
+    {
+      "modifier": "QS or GZ (payer-dependent)",
+      "when_to_use": "Some payers may require specific modifiers for services involving radioactive materials or when a particular supplier provides the radiopharmaceutical; follow payer guidance."
+    },
+    {
+      "modifier": "59 or XE/XU (use cautiously)",
+      "when_to_use": "Used rarely to indicate distinct procedural service if another service is legitimately separate on the same day; misuse can trigger denials—ensure clinical justification and payer rules support modifier use."
+    }
+  ],
+  "frequency_limitations": "No universal Medicare frequency limit is encoded in CPT for 78016, but many payers require demonstration of medical necessity for repeat studies (for example, repeat imaging within a short interval may be denied without new findings or clinical change). For thyroid cancer surveillance or post-therapy scans, timing is often guided by clinical protocols (e.g., waiting a specified interval after I-131 therapy). Always check individual payer medical policies and preauthorization rules (especially for I-131 related imaging and therapy).",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine / radiology department",
+    "Freestanding nuclear medicine or imaging center",
+    "Endocrinology clinics with accredited nuclear medicine services",
+    "Ambulatory surgical centers with nuclear medicine capability (less common)"
+  ]
+}

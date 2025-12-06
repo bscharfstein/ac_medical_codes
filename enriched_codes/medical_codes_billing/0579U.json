@@ -1,0 +1,38 @@
+{
+  "code": "0579U",
+  "short_description": "Nfro dbtc ckd elisa apoa4",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0579U is a Proprietary Laboratory Analytic (PLA) code describing a laboratory immunoassay (ELISA) for quantitation of apolipoprotein A-IV (APOA4) used as a biomarker related to diabetic kidney disease/CKD risk. The code represents a discrete laboratory analyte measurement (APOA4) reported by a performing laboratory and billed to payers as a separate clinical laboratory test.",
+  "clinical_context": "This test is used in the context of diabetes and kidney disease to help identify patients at higher risk of diabetic kidney disease (DKD) or to aid early detection of CKD when traditional markers (creatinine, eGFR, urine albumin) are inconclusive. Its role is generally adjunctive — providing additional prognostic or diagnostic information to guide monitoring intensity, nephrology referral, or treatment decisions — and it is often ordered when clinicians seek biomarker-based risk stratification.",
+  "common_use_cases": [
+    "Type 2 diabetic patient with borderline/normal urine albumin but clinical concern for early diabetic kidney disease where additional biomarker information is desired.",
+    "Diabetic patient with progressive decline in eGFR despite controlled blood pressure and glucose, to assess risk of ongoing nephropathy.",
+    "Risk stratification prior to changes in therapy (e.g., initiation of SGLT2 inhibitor or referral to nephrology) to justify more aggressive monitoring or treatment.",
+    "Clinical research protocols or specialty clinics evaluating novel biomarkers for CKD progression in diabetic populations."
+  ],
+  "example_scenarios": [
+    "A 54-year-old patient with type 2 diabetes has two prior urine albumin-to-creatinine ratios in the high-normal range and an eGFR of 78 mL/min/1.73m2. The PCP orders APOA4 ELISA (0579U) to better assess risk of early diabetic kidney disease and determine monitoring frequency.",
+    "A 62-year-old person with longstanding type 1 diabetes demonstrates a gradual rise in serum creatinine over 6 months with minimal albuminuria. The nephrologist orders the APOA4 assay to help determine if the pattern is consistent with diabetic kidney disease versus another cause.",
+    "Participant in a clinical trial of a nephroprotective agent with diabetes undergoes baseline APOA4 measurement as part of biomarker panel to stratify risk and track response."
+  ],
+  "related_diagnoses": [
+    "E11.22 - Type 2 diabetes mellitus with diabetic chronic kidney disease",
+    "E10.22 - Type 1 diabetes mellitus with diabetic chronic kidney disease",
+    "N18.3 - Chronic kidney disease, stage 3 (or other N18.x for CKD staging)",
+    "R80.9 - Proteinuria, unspecified"
+  ],
+  "billing_considerations": "PLA (U) codes are often subject to variable payer coverage and reimbursement. Many payers consider tests for novel biomarkers investigational or not covered unless specific medical necessity criteria are met; Medicare may not reimburse if no Local Coverage Determination (LCD) exists. Labs must bill the PLA code exactly and include the performing lab's CLIA number; if testing is performed by a reference lab, modifier 90 or billing by the reference lab may apply. Common denials arise from lack of documented medical necessity, missing supporting diagnosis codes, or payer policies excluding experimental/ LDT (laboratory-developed test) biomarkers. Ensure correct mapping to payer-required test name/manufacturer when submitting claims, and check for any payer-specific coding guidance or prior authorization requirements.",
+  "documentation_requirements": "The medical record should include: (1) clear clinical indication for ordering the APOA4 test (e.g., diabetes with suspected early DKD, progressive decline in eGFR), (2) relevant prior kidney function data (eGFR, serum creatinine) and urine albumin/protein results, (3) ordering provider signature and date, (4) specimen type and collection date/time documented, and (5) interpretation/plan documenting how the test result will affect management. For payer audits, retain test result reports showing method (ELISA), performing lab, CLIA certificate, and kit/manufacturer information if applicable.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (use if a referring provider bills and the test was performed by another lab)",
+    "91 - Repeat clinical diagnostic laboratory test (use when same test is repeated within a short interval for monitoring and payer allows repeat coding)",
+    "TC - Technical component (rare for lab codes since labs usually bill global; use only if professional/technical split is permitted and appropriate)"
+  ],
+  "frequency_limitations": "Because 0579U typically represents an emerging biomarker test, many payers have no established frequency rules but may limit coverage to once per 6–12 months or deny repeated testing absent documented change in clinical status. Medical necessity must be documented for repeat testing; prior authorization may be required by some commercial payers. Always check individual payer policies/LCDs for coverage and frequency limits.",
+  "typical_settings": [
+    "Independent clinical/reference laboratory",
+    "Hospital outpatient laboratory",
+    "Specialty nephrology or endocrinology clinics when send-out testing is required",
+    "Academic or research laboratory settings participating in clinical studies"
+  ]
+}

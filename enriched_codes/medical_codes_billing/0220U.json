@@ -1,0 +1,40 @@
+{
+  "code": "0220U",
+  "short_description": "Onc brst ca ai assmt 12 feat",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0220U is a proprietary laboratory analysis (PLA) code for an AI-based breast cancer assessment that algorithmically evaluates 12 pre-specified features from a submitted specimen (e.g., digitized histology slide or imaging dataset) and returns a quantitative/qualitative result intended to aid diagnostic, prognostic, or therapeutic decision-making. The code identifies the laboratory analytic service (software/algorithm plus associated data processing) rather than a surgical or pathology procedure and is reported by the performing laboratory or testing entity.",
+  "clinical_context": "This service is used when additional computational analysis is needed to characterize a breast lesion or tumor beyond routine histopathology or imaging interpretation — for example to refine diagnosis, stratify risk, predict behavior, or help guide treatment choices. It is most often applied in the workup of suspected or confirmed breast malignancy (invasive carcinoma or in situ disease) where AI-derived feature quantification can provide adjunctive information to pathologists, radiologists, and treating clinicians. Use of the test is intended to complement — not replace — standard pathology, receptor testing (ER/PR/HER2), and clinical staging.",
+  "common_use_cases": [
+    "Adjunctive analysis of a breast biopsy specimen with indeterminate or borderline pathological features to support diagnostic classification",
+    "Risk stratification/prognostic assessment in a newly diagnosed breast cancer to inform multidisciplinary treatment planning (e.g., adjuvant therapy decisions)",
+    "Secondary analysis of digitized histology when additional feature quantification is requested by pathology for case review or tumor board discussion",
+    "Evaluation of recurrent or progressive disease when prior histology is available and an updated computational assessment may affect management",
+    "Supplemental test following imaging (mammography/MRI) and biopsy when conventional results are inconclusive"
+  ],
+  "example_scenarios": [
+    "A 62-year-old woman undergoes core needle biopsy for a suspicious 1.8 cm mass. Routine histology is suggestive but not definitive for invasive carcinoma. The pathologist orders the 0220U AI 12-feature assessment on the digitized slide to provide additional morphologic feature quantification to support the diagnosis and guide further management.",
+    "A 47-year-old woman has confirmed ER+/HER2- invasive ductal carcinoma. The multidisciplinary team requests the 0220U AI assessment to refine risk stratification for adjuvant chemotherapy decisions by quantifying features associated with aggressive behavior.",
+    "A 55-year-old woman with prior breast-conserving surgery develops a new suspicious lesion on surveillance imaging. Biopsy is performed and the laboratory runs the 0220U AI panel on the slide images to compare features with the prior specimen and help determine if this represents recurrence versus a new primary."
+  ],
+  "related_diagnoses": [
+    "C50.9 - Malignant neoplasm of breast, unspecified",
+    "C50.912 - Malignant neoplasm of left female breast (or use laterality-appropriate C50.x)",
+    "D05.9 - Carcinoma in situ of breast, unspecified",
+    "N63 - Unspecified lump in breast",
+    "R92.8 - Other abnormal and inconclusive findings on diagnostic imaging of breast"
+  ],
+  "billing_considerations": "0220U is a PLA/technology-specific laboratory code and payers vary widely in coverage and payment. Many commercial insurers and Medicare require demonstration of medical necessity and supporting documentation; some payers consider PLA tests investigational and may deny. Confirm whether the performing laboratory has a CLIA-certified facility and whether the payer requires prior authorization. Be aware of potential bundling with other pathology or molecular tests — payers may deny if they consider the AI analysis included in a pathology interpretation or panel. Submit the appropriate CPT/PLA code with the specimen source and include the lab NPI and CLIA number. Common denials arise from lack of medical necessity, absence of an appropriate ICD-10 linkage, missing ordering provider signature, or billing the test more frequently than allowed by payer policy.",
+  "documentation_requirements": "Order requisition with clinical indication and relevant history; identification of specimen source and accession number; pathology or imaging reports that prompted the test; signed physician order; laboratory test report with results and interpretation uploaded to the medical record; documentation of how the test result will impact patient management (treatment decisions, staging, or additional diagnostics); CLIA certification number of performing lab; date of specimen collection and testing; if payer requires prior authorization, evidence of approval.",
+  "common_modifiers": [
+    "90 - Reference laboratory: when the testing is performed by a separate reference laboratory (report payer-specific rules for modifier 90 use).",
+    "91 - Repeat clinical diagnostic laboratory test: when an exact repeat of the same test is performed on the same specimen for verification (use sparingly and per payer policy).",
+    "Note: TC/26 (technical/professional) modifiers are not typically applicable to standalone lab PLA codes; always verify payer-specific modifier guidance."
+  ],
+  "frequency_limitations": "There is no universal Medicare frequency edit for PLA codes; frequency limits and medical necessity criteria are payer-specific. Common payer policies permit testing once at initial diagnosis and may restrict repeats to clinically justified situations (e.g., recurrence, change in tumor biology). Prior authorization may be required for repeat testing or for initial testing in some plans. Always check commercial payer policy and Medicare contractor guidance before billing.",
+  "typical_settings": [
+    "Independent/central reference clinical laboratory (performing digital slide/AI analysis)",
+    "Hospital outpatient pathology laboratory",
+    "Academic medical center pathology department",
+    "Specialty diagnostic laboratory affiliated with oncology practices"
+  ]
+}

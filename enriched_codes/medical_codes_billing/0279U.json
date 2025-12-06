@@ -1,0 +1,41 @@
+{
+  "code": "0279U",
+  "short_description": "Hem vw factor&clgn iii bndg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0279U describes a clinical laboratory assay that measures von Willebrand factor (VWF) binding to type III collagen — a functional VWF collagen-binding (VWF:CB) test. The assay evaluates the ability of circulating VWF multimers to bind collagen, providing information about VWF functional activity and multimer structure used in the diagnosis and subtyping of von Willebrand disease (VWD) and other qualitative VWF defects.",
+  "clinical_context": "This test is ordered when there is clinical suspicion of a bleeding disorder, particularly von Willebrand disease, or when routine VWF tests (VWF antigen, VWF activity/ristocetin cofactor or platelet-binding assays) give discordant or inconclusive results. VWF:CB to type III collagen helps differentiate type 1 (quantitative deficiency) from type 2 (qualitative defects affecting high-molecular-weight multimers) VWD and is useful when multimer analysis is unavailable or as an adjunct to multimer testing. It also can be used to assess response to desmopressin or VWF concentrate therapy and to evaluate acquired VWF dysfunction in certain medical conditions.",
+  "common_use_cases": [
+    "Initial laboratory workup of a patient with mucocutaneous bleeding (epistaxis, menorrhagia, easy bruising) after abnormal or borderline VWF antigen or activity results",
+    "Clarification of discordant VWF antigen (VWF:Ag) and ristocetin cofactor (VWF:RCo or VWF:GPIbM) results to help subtype suspected VWD (e.g., suspect type 2 vs type 1)",
+    "Preoperative bleeding risk assessment in a patient with a personal or family history of abnormal bleeding and abnormal preliminary VWF testing",
+    "Monitoring VWF functional activity after desmopressin (DDAVP) or VWF concentrate administration when evaluation of collagen binding is clinically indicated",
+    "Evaluation for acquired von Willebrand syndrome in patients with cardiovascular disease (e.g., aortic stenosis, LVAD) or lymphoproliferative disorders with unexplained bleeding"
+  ],
+  "example_scenarios": [
+    "A 22-year-old woman with heavy menstrual bleeding and easy bruising has VWF:Ag = low-normal and VWF:RCo decreased; the clinician orders 0279U (VWF collagen III binding) to determine whether the defect is qualitative (suggesting VWD type 2) or quantitative (type 1).",
+    "A 65-year-old man with a history of gastrointestinal bleeding and aortic stenosis has normal VWF:Ag but reduced VWF activity on initial screening; the laboratory performs the VWF collagen III binding assay to evaluate for acquired VWF dysfunction related to high shear stress.",
+    "A patient with known type 2A VWD shows suboptimal response to desmopressin; the hematologist orders collagen III binding testing to document persistent qualitative VWF dysfunction and to guide need for VWF concentrate therapy."
+  ],
+  "related_diagnoses": [
+    "D68.0 - von Willebrand disease",
+    "D68.9 - Coagulation defect, unspecified",
+    "R04.0 - Epistaxis (nosebleed) — used when ordering evaluation for localized mucosal bleeding",
+    "R58 - Hemorrhage, not elsewhere classified (for acute bleeding evaluation)",
+    "D68.4 - Acquired coagulation factor deficiency (e.g., acquired von Willebrand syndrome)"
+  ],
+  "billing_considerations": "0279U is a laboratory-specific/clinical lab code and payer recognition may vary — some payers may not accept the U-code and instead require a PLA or local lab billing code. Ensure the performing laboratory is CLIA-certified for high-complexity testing; Medicare and commercial payers typically adjudicate such specialized assays under the lab fee schedule or individual contract terms. Common denial reasons include lack of documented medical necessity (no bleeding symptoms or abnormal initial VWF tests), absence of supporting/preceding VWF antigen or activity results, incorrect specimen type/handling, or submission of an unrecognized code. Verify whether the test is considered part of a panel or bundled with other coagulation tests by the payer; avoid duplicate billing for the same analyte when performed as part of a panel.",
+  "documentation_requirements": "Order must include a clear clinical indication (bleeding symptoms, abnormal screening VWF results, preoperative bleeding risk, monitoring therapy, or suspected acquired VWF dysfunction). Medical record should contain relevant history (bleeding history, family history), prior laboratory results (VWF:Ag, VWF activity/ristocetin cofactor, platelet count, aPTT, PT), specimen type and collection/handling notes, the laboratory report with numerical result and interpretation, and clinician review/signature. If used for monitoring therapy, include date/time of therapy relative to specimen collection and therapeutic intent.",
+  "common_modifiers": [
+    "TC - Technical component, if billing only for the laboratory testing performed by the performing facility",
+    "26 - Professional component, if billing only for the physician interpretation or consultation (rare for automated lab assays but applicable if a pathologist provides a separate interpretive service)",
+    "90 - Reference lab, when a sending facility bills for tests performed by an outside/reference laboratory",
+    "91 - Repeat clinical diagnostic laboratory test (when a repeat is performed on the same day for valid clinical reasons); use per payer rules"
+  ],
+  "frequency_limitations": "There is no universally mandated frequency limit documented for VWF collagen binding assays; most payers require demonstration of medical necessity for each repeat test. Common payer practice is to allow testing at initial evaluation and after a therapeutic intervention or clinical change — routine repeated testing without new clinical indication may be denied. Check local coverage determinations (LCDs) and commercial policies for any limits or prior authorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient coagulation/hemostasis laboratory",
+    "Reference or specialty coagulation laboratory",
+    "Hematology clinic associated with academic medical centers",
+    "Large commercial clinical laboratories that perform specialized hemostasis testing"
+  ]
+}

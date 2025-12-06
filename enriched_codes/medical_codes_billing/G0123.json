@@ -1,0 +1,37 @@
+{
+  "code": "G0123",
+  "short_description": "Screen cerv/vag thin layer",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "G0123 is a HCPCS screening cytology code for a cervical or vaginal screening Pap test prepared from a specimen collected in a preservative fluid using an automated thin-layer preparation method (e.g., ThinPrep, SurePath). It identifies a screening (not diagnostic) cytologic evaluation of exfoliated cells from the cervix or vagina that is processed by a laboratory using a liquid-based/monolayer technique.",
+  "clinical_context": "This service is performed as part of routine cervical cancer screening to detect precancerous changes (dysplasia) or early malignant cells in asymptomatic women. Thin-layer (liquid-based) cytology improves specimen adequacy and allows reflex HPV testing or ancillary testing from the same specimen; it plays a central role in preventive gynecologic care and in guiding follow-up (colposcopy, repeat cytology, or HPV testing) based on results.",
+  "common_use_cases": [
+    "Asymptomatic woman undergoing routine cervical cancer screening during a preventive/well-woman exam using a liquid-based Pap test",
+    "Cervical cytology collected in preservative fluid when clinician plans reflex or co-testing with HPV from the same specimen",
+    "Screening test ordered by a primary care provider, OB/GYN or family medicine physician as part of population-based cervical cancer screening programs"
+  ],
+  "example_scenarios": [
+    "A 28-year-old woman presents for an annual well-woman exam with no gynecologic symptoms. A cervical cytology specimen is collected in a preservative fluid and processed as a ThinPrep—bill G0123 with an appropriate screening diagnosis (e.g., Z12.4).",
+    "A 36-year-old woman presents for routine screening; clinician collects a liquid-based cervical specimen to allow HPV co-testing. The lab processes the thin-layer cytology (G0123) and runs an HPV test (CPT 87624) if ordered.",
+    "A 45-year-old asymptomatic woman attends a community clinic screening event; a liquid-based cervical sample is collected and sent to a certified laboratory for automated thin-layer cytology processing (bill G0123)."
+  ],
+  "related_diagnoses": [
+    "Z12.4 - Encounter for screening for malignant neoplasm of cervix",
+    "Z11.51 - Encounter for screening for human papillomavirus (HPV)",
+    "Z01.419 - Encounter for gynecological examination (routine) without abnormal findings",
+    "N87.9 - Dysplasia of cervix uteri, unspecified (may be used if cytology abnormal and diagnostic services follow)"
+  ],
+  "billing_considerations": "G0123 is a screening laboratory service and many payers (including Medicare) treat it as a lab test under their clinical lab fee schedule — verify payer-specific billing rules. Do not use G0123 for diagnostic cytology obtained for evaluation of symptoms (e.g., abnormal bleeding) or for follow-up of known abnormal cytology; those situations may require different codes. Common denials occur for: (1) wrong diagnosis code (screening vs diagnostic), (2) frequency/medical-necessity limits exceeded, (3) missing or incorrect specimen type (must be preservative fluid/liquid-based), and (4) billing the test under the wrong provider type (physician vs independent lab). When HPV co-testing is performed, ensure correct separate coding (and payer policy) for HPV molecular testing and check whether the payer bundles or reimburses separately. Ensure CLIA certification information is correct on lab claims where required.",
+  "documentation_requirements": "Medical record must show: date of service; indication/reason for test (screening vs diagnostic); specimen source (cervical or vaginal) and collection method (liquid-based, preservative fluid, ThinPrep/SurePath); ordering provider and laboratory information (including CLIA certification if required by payer); results/report and pathologist/technologist signature or final report; any associated orders (HPV co-test) and prior abnormal results if applicable. If screening exceptions apply (e.g., high-risk annual screening), documentation of high-risk status must be present.",
+  "common_modifiers": [
+    "26 - Professional component: used if only the physician/pathologist interpretation is being billed separately (rare for G0123; many labs bill the complete lab service)",
+    "TC - Technical component: used if only the technical/lab component is billed separately (often the default for lab claims; check payer rules)",
+    "59 - Distinct procedural service: seldom appropriate; if used, must meet strict documentation standards to show distinct service"
+  ],
+  "frequency_limitations": "Coverage and frequency vary by payer. Medicare commonly covers cervical cytology screening at specified intervals (many policies reference once every 24 months for average-risk women, with annual coverage for high-risk individuals) — confirm current Medicare local coverage determinations (LCDs). Commercial payers often follow USPSTF recommendations (Pap alone every 3 years for ages 21–29; Pap+HPV every 5 years for ages 30–65 or Pap alone every 3 years) but policies differ — always check the payer's preventive services and medical necessity rules. Document high-risk conditions when billing more frequent screens.",
+  "typical_settings": [
+    "Physician office (OB/GYN, family medicine, internal medicine) during well-woman visits",
+    "Independent or hospital outpatient clinical laboratories",
+    "Community health clinics and federally qualified health centers (FQHCs)",
+    "Hospital outpatient departments when screening specimens are collected there"
+  ]
+}

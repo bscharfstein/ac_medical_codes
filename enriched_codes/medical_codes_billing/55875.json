@@ -1,0 +1,39 @@
+{
+  "code": "55875",
+  "short_description": "Transperi needle place pros",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 55875 describes the transperineal placement of needles or catheters into the prostate for interstitial radiation therapy (brachytherapy), and when performed it includes placement, imaging guidance and dosimetry. In practice this code is reported for the procedural portion of implanting temporary catheters (for HDR) or placing permanent radioactive seeds/catheters (for LDR) into the prostate via a transperineal approach.",
+  "clinical_context": "This service is performed as part of definitive or boost treatment for localized prostate cancer, or occasionally for recurrent/local control in selected patients. Brachytherapy delivers high radiation dose directly to the prostate with rapid fall-off to spare surrounding tissues and is used alone or in combination with external beam radiation, hormonal therapy, or surgical treatment.",
+  "common_use_cases": [
+    "Low-dose-rate (LDR) permanent seed implantation for clinically localized prostate adenocarcinoma (monotherapy for low-risk disease).",
+    "High-dose-rate (HDR) temporary catheter placement for fractionated brachytherapy (as monotherapy or as a boost combined with external beam radiation).",
+    "Salvage focal brachytherapy for a locally recurrent prostate tumor after prior external beam radiation (selected cases).",
+    "Placement of transperineal needles/catheters for intraoperative planning and dosimetry during prostate brachytherapy."
+  ],
+  "example_scenarios": [
+    "A 65-year-old male with biopsy-proven Gleason 3+3 prostate adenocarcinoma, clinical stage T1c, elects LDR seed implantation; the radiation oncologist performs transperineal placement of permanent seeds under ultrasound guidance and documents dosimetry—report CPT 55875.",
+    "A 72-year-old male with intermediate-risk prostate cancer receives combined modality therapy: external beam radiation followed by HDR brachytherapy boost; during the boost session the team places transperineal catheters under imaging guidance and completes intraoperative dosimetry—report CPT 55875 for the catheter placement/dosimetry component.",
+    "A 68-year-old male with a small local recurrence after prior external beam radiation undergoes focal HDR brachytherapy salvage; transperineal needle placement with intraoperative imaging and dosimetry is performed and supported by documentation—report CPT 55875."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate (primary indication for prostate brachytherapy)",
+    "Z85.46 - Personal history of malignant neoplasm of prostate (recurrent disease/workup context)",
+    "N40.0 - Enlarged prostate with lower urinary tract symptoms (may be listed in history but is NOT alone adequate to support CPT 55875)",
+    "D29.1 - Benign neoplasm of prostate (rare; generally not an indication for brachytherapy but may appear in records)"
+  ],
+  "billing_considerations": "55875 normally includes the work of needle/catheter placement and intraoperative imaging guidance and dosimetry when performed, so related imaging-guidance codes (e.g., separate ultrasound guidance codes) and dosimetry technical codes may be considered inclusive and can be denied if billed separately—verify specific payer edits. Anesthesia, facility fees, and radioactive sources/materials are billed separately. Common denials occur for lack of an appropriate cancer diagnosis, missing operative/dosimetry reports, duplicate billing for included imaging/dosimetry, or failure to document medical necessity for brachytherapy (e.g., using BPH alone). Always check payer-specific policies for bundling, preauthorization requirements, and whether brachytherapy supplies (radioisotopes) require separate HCPCS/C-codes or special billing.",
+  "documentation_requirements": "Operative/procedure note that specifically describes transperineal approach, number/type of needles or catheters placed, seed or source type if applicable, imaging guidance used (ultrasound/fluoroscopy/CT), intraoperative dosimetry plan and results, indication and relevant staging/biopsy results, informed consent, anesthesia record (if applicable), and postoperative instructions. Include time in and time out, personnel involved (physician, physicist), and any manufacturer/lot numbers for radioactive sources if required by facility/payer.",
+  "common_modifiers": [
+    "59 or X{E,P,S,T} (to indicate a distinct procedural service) — used rarely and only when documentation supports a distinct and separate service on the same date",
+    "76 (repeat procedure by same physician) / 77 (repeat procedure by another physician) — when a repeat needle placement is medically necessary on the same day",
+    "AA/QK/G8 (anesthesia modifiers) — if separate anesthesia services are provided and reported",
+    "RT/LT — generally not applicable (prostate is a single midline organ) but used by some payers in error; avoid unless payer explicitly requires"
+  ],
+  "frequency_limitations": "Medicare and commercial payers generally expect CPT 55875 to be reported once per implant episode; repeat reporting is permitted only for distinct separate implant procedures (e.g., staged implants or clinically necessary re-implantation) and must be supported by documentation. Some payers require preauthorization for brachytherapy and may have specific clinical criteria (stage, prior treatments) to establish medical necessity.",
+  "typical_settings": [
+    "Hospital outpatient department (radiation oncology/brachytherapy suite)",
+    "Ambulatory surgery center (ASC) when equipped for brachytherapy",
+    "Academic medical centers or specialty cancer centers",
+    "Certain freestanding radiation oncology clinics with appropriate operating rooms and radionuclide handling capabilities"
+  ]
+}

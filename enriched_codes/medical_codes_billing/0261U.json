@@ -1,0 +1,39 @@
+{
+  "code": "0261U",
+  "short_description": "Onc clrct ca img alys w/ai",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "Category III code 0261U describes an artificial intelligence (AI)-assisted quantitative imaging analysis service applied to imaging studies to detect, segment, and/or quantify colorectal cancer (primary tumor or metastatic disease) features. The service represents a software-based analytic output delivered to the treating clinician or radiologist to support staging, treatment planning, or therapy response assessment from existing diagnostic images.",
+  "clinical_context": "This AI imaging analysis is used in the workup and management of patients with known or suspected colorectal cancer to improve detection of lesions, volumetric measurement of tumors/metastases (commonly liver metastases), and objective assessment of treatment response. It supplements standard radiology interpretation by providing automated measurements, lesion tracking, or risk stratification that can influence surgical planning, systemic therapy decisions, or surveillance strategies.",
+  "common_use_cases": [
+    "Baseline staging of newly diagnosed colorectal adenocarcinoma to identify and quantify hepatic or pulmonary metastases on CT or MRI",
+    "Quantitative assessment of tumor burden and change in lesion volume during/after chemotherapy to evaluate treatment response",
+    "Postoperative surveillance imaging to detect early recurrence or new metastatic disease",
+    "Second-opinion or computer-aided detection for small liver metastases that are equivocal on standard read"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with newly diagnosed sigmoid adenocarcinoma undergoes contrast-enhanced liver MRI; the radiology department runs the AI colorectal cancer imaging analysis to detect and volumetrically measure suspected hepatic metastases to guide surgical resection planning.",
+    "A 55-year-old patient receiving neoadjuvant chemotherapy for rectal cancer has pre- and mid-treatment CT scans; the oncologist orders AI-based quantitative imaging analysis to objectively quantify change in primary tumor and hepatic lesions to determine therapy effectiveness and next steps.",
+    "A 68-year-old patient with rising CEA and prior colon cancer history has a CT chest/abdomen/pelvis; AI analysis is used to highlight suspicious small liver lesions and provide measurements for comparison with prior studies."
+  ],
+  "related_diagnoses": [
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C20 - Malignant neoplasm of rectum",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct",
+    "R97.2 - Elevated carcinoembryonic antigen (CEA)",
+    "Z85.038 - Personal history of malignant neoplasm of large intestine"
+  ],
+  "billing_considerations": "0261U is a Category III (temporary) code for new technology; payer coverage and payment are variable and some payers (including Medicare locally) may not recognize or reimburse Category III codes. Verify payer policy and, if required, prior authorization. Confirm whether the AI analysis is considered a separate billable service versus part of the primary imaging interpretation — some payers may bundle the AI output into the imaging study or consider it included in the professional interpretation, causing denials for separate billing. Ensure you do not bill 0261U in addition to an imaging CPT when payer policy treats the AI analysis as part of the interpretation. Common denials occur for lack of medical necessity, no documentation of clinical impact, or billing a non-covered Category III service.",
+  "documentation_requirements": "Medical record must document: clinical indication supporting need for colorectal cancer imaging analysis (diagnosis and reason), date and modality of the source imaging study, clear report of the AI-generated output (measurements, segmented images, scores), name and version of the AI software used (including FDA clearance status if applicable), interpreting physician's correlation/confirmation of AI findings and how results impacted clinical management, and patient identifiers linking AI output to the imaging study. Retain images or annotated outputs used for billing/quality review.",
+  "common_modifiers": [
+    "26 - Professional component: use if billing only the physician interpretation component separate from the technical/software service and payer permits splitting",
+    "TC - Technical component: use if billing only the technical/software processing component (images/AI output) when facility or vendor provides the technical service",
+    "59 - Distinct procedural service: rarely used to indicate a distinct service when payer requires separation from the primary imaging CPT (use cautiously and document distinctness)"
+  ],
+  "frequency_limitations": "There is no uniform national Medicare frequency limit for Category III codes; payer-specific policies may limit billing to once per imaging study or impose periodicity (e.g., baseline and then as clinically indicated). Many payers require demonstration of medical necessity for repeat analyses (for example, significant change in clinical status or interval imaging) and may deny repetitive routine use without justification. Check commercial and Medicare Administrative Contractor (MAC) guidance and obtain prior authorization if required.",
+  "typical_settings": [
+    "Hospital outpatient radiology/imaging departments",
+    "Ambulatory imaging centers (free-standing CT/MRI centers)",
+    "Radiology group/physician offices processing AI analyses",
+    "Clinical laboratories or software vendors providing image analysis as a service to treating clinicians"
+  ]
+}

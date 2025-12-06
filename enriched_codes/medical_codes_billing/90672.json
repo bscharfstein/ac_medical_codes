@@ -1,0 +1,39 @@
+{
+  "code": "90672",
+  "short_description": "LAIV4 vaccine intranasal",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 90672 describes administration of the live attenuated influenza vaccine, quadrivalent (LAIV4), formulated for intranasal delivery (e.g., FluMist Quadrivalent). The code identifies the vaccine product itself (not the administration service) and is used when the vaccine dose is supplied to a patient for active immunization against seasonal influenza.",
+  "clinical_context": "LAIV4 is used for prevention of seasonal influenza in eligible individuals by stimulating mucosal and systemic immune responses via a live attenuated intranasal vaccine. It is intended for use in persons within the approved age range (manufacturer/ACIP guidance — typically 2 through 49 years) who have no contraindications (e.g., pregnancy, severe immunosuppression) and when the live intranasal formulation is appropriate and available.",
+  "common_use_cases": [
+    "Routine seasonal influenza vaccination for eligible pediatric patients (age-appropriate) during annual flu season.",
+    "School- or clinic-based influenza immunization programs offering intranasal vaccine to healthy children and adolescents.",
+    "Patient declining intramuscular injection who is eligible for and prefers intranasal live vaccine.",
+    "Public health mass vaccination events where LAIV4 is stocked and administered to age-eligible individuals without contraindications."
+  ],
+  "example_scenarios": [
+    "A healthy 6-year-old child presents to the pediatric clinic for a well-child visit in October. The parent opts for the intranasal live attenuated influenza vaccine; the clinic bills CPT 90672 for the vaccine product and the appropriate administration code.",
+    "A 21-year-old college student receives influenza vaccination at a campus health fair and chooses the intranasal vaccine. The campus clinic documents eligibility and contraindication screening and bills 90672 for the LAIV4 product plus the immunization administration code.",
+    "A 3-year-old who has received influenza vaccine in prior seasons but never the intranasal formulation returns for annual vaccination; provider documents no contraindications and uses 90672 to bill the quadrivalent intranasal vaccine."
+  ],
+  "related_diagnoses": [
+    "Z23 (Encounter for immunization)",
+    "Z71.89 (Other specified counseling) — vaccine counseling/education when documented",
+    "Z20.828 (Contact with and (suspected) exposure to other viral communicable diseases) — exposure concern prompting vaccination",
+    "J10.1 (Influenza due to identified seasonal influenza virus with other respiratory manifestations) — related disease code context (prevention vs treatment)",
+    "Z00.129 (Routine child health check) — preventive visit during which vaccine administered"
+  ],
+  "billing_considerations": "90672 is a vaccine product code only; a separate immunization administration code must be billed (payer-dependent — commonly CPT immunization administration codes such as 90460/90461 when counseling is provided or 90471–90474 depending on patient age, route and payer rules). Always supply vaccine product identifiers (NDC, CVX, MVX) on the claim if the payer requires them. Medicare Part B covers one influenza vaccine and its administration per influenza season for eligible beneficiaries — use appropriate rules for Medicare Advantage and commercial payers. Common denial reasons include billing the vaccine without the required administration code, billing for a patient outside the approved age range or with contraindications, duplicate billing for the same vaccine on the same date, missing NDC/lot/manufacturer data when required, or billing when the vaccine is included in a bundled payment (inpatient/DRG settings or certain outpatient contracts). For patients covered by state VFC programs, follow VFC billing/ reporting rules — VFC vaccines should not be billed to third-party payers.",
+  "documentation_requirements": "Medical record must document: vaccine product name and CPT (90672); manufacturer and lot number; NDC if required by payer; date and time of administration; route (intranasal) and dose given; VIS edition and date provided and that the patient/guardian received it; screening for contraindications/allergies; informed consent (or parental consent for minors); name/credentials of the person administering the vaccine; and any vaccine counseling provided. If administration is billed separately, document clinical notes that support any E/M service billed on the same day (use modifier -25 when applicable).",
+  "common_modifiers": [
+    "25 — Significant, separately identifiable E/M service on the same day as vaccination (used on the E/M code, not the vaccine product code)",
+    "59 or XE/XU/XS — Rarely appropriate; use only if another distinct procedural service meets criteria (document why services are distinct)",
+    "GP or SN — Provider- or payer-specific location/coverage modifiers may be required by some payers (check local payer policy)"
+  ],
+  "frequency_limitations": "Typical recommendation is one influenza vaccine dose per influenza season (annual). Children 6 months through 8 years receiving influenza vaccine for the first time or who have not previously completed a 2-dose primary series may require two doses separated by at least 4 weeks; LAIV4 may not be appropriate for all children who require a two-dose primary series (check ACIP guidance). Medicare Part B and many commercial plans cover one influenza vaccine per season; multiple claims for the same beneficiary and season are often denied unless medical necessity and clinical guidance support additional dosing. Check payer-specific medical necessity rules and seasonal ACIP recommendations (some seasons ACIP has restricted or not recommended LAIV use).",
+  "typical_settings": [
+    "Primary care / pediatrician offices",
+    "Public health clinics / school-located vaccination clinics",
+    "Community pharmacies (where state law and pharmacy policy permit intranasal vaccine administration)",
+    "College or occupational health clinics"
+  ]
+}

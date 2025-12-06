@@ -1,0 +1,41 @@
+{
+  "code": "A9598",
+  "short_description": "\"Pet dx for non-tumor id, noc\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS A9598 is a supply-level code for a positron emission tomography (PET) diagnostic radiopharmaceutical used for non‑tumor identification (not otherwise classified). It represents the billed radiopharmaceutical product administered to the patient for PET imaging studies addressing non-oncologic indications (e.g., infection, inflammation, neurologic or cardiac metabolic evaluation) when no more specific HCPCS radiopharmaceutical code applies.",
+  "clinical_context": "This radiopharmaceutical is used to permit PET imaging of physiologic or pathologic processes other than tumor localization — for example, to image metabolic brain disorders, inflammatory/infectious foci, or myocardial viability. The tracer enables visualization of biologic targets or metabolic activity so the interpreting physician can diagnose, localize, or assess extent of disease and guide clinical management. Use is typically paired with a PET or PET/CT imaging procedure code and interpretation.",
+  "common_use_cases": [
+    "PET imaging to evaluate suspected infection or inflammation (e.g., fever of unknown origin, prosthetic joint infection) when a tracer other than tumor-specific agents is used",
+    "Neurologic PET studies for dementia or seizure localization using non-oncologic tracers (e.g., FDG brain PET, or other approved tracers not separately coded)",
+    "Cardiac PET for assessment of myocardial viability or perfusion when a non‑tumor PET radiopharmaceutical is administered",
+    "Specialized metabolic or receptor PET studies where no specific HCPCS radiopharmaceutical code exists (i.e., not otherwise classified)"
+  ],
+  "example_scenarios": [
+    "An 72-year-old patient with progressive memory loss undergoes a brain PET study using a non-oncologic radiotracer to evaluate metabolic patterns consistent with Alzheimer disease — the imaging facility bills A9598 for the radiopharmaceutical and the PET CPT for the imaging and interpretation.",
+    "A 58-year-old with a persistent low‑grade fever and negative conventional imaging undergoes PET to search for occult infection or inflammation (e.g., infected vascular graft). The nuclear medicine department administers a non-tumor PET tracer that is billed with A9598 in addition to the PET procedure code.",
+    "A 65-year-old post‑myocardial infarction patient is evaluated for myocardial viability with PET perfusion/metabolism imaging; the facility bills A9598 for the non‑oncologic PET radiopharmaceutical along with the appropriate cardiac PET CPT."
+  ],
+  "related_diagnoses": [
+    "G30.9 - Alzheimer disease, unspecified (dementia evaluation / cognitive decline workup)",
+    "R50.9 - Fever, unspecified (fever of unknown origin / infection localization)",
+    "M86.9 - Osteomyelitis, unspecified (suspected bone infection / prosthetic joint infection)",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris (cardiac viability/perfusion PET)",
+    "G40.901 - Epilepsy, unspecified, not intractable, without status epilepticus (seizure focus localization PET)"
+  ],
+  "billing_considerations": "A9598 is a HCPCS A‑code for the radiopharmaceutical supply and is typically billed in addition to the PET imaging CPT (technical and/or professional components). Payers vary: some reimburse radiopharmaceuticals separately, others bundle them into the global imaging payment; check individual payer policy. Common denial reasons include lack of medical necessity (insufficient clinical indication), missing prior authorization (many commercial plans and some Medicare Advantage plans require pre-authorization), incorrect or missing linkage to the imaging CPT, and use for indications specifically excluded by payer policy (for example, certain amyloid or investigational tracers may be noncovered). Ensure correct units/dose and NDC/lot documentation if required by payer.",
+  "documentation_requirements": "Medical record must include: a signed order with clinical indication/diagnosis supporting the non-tumor PET; documentation of the specific radiopharmaceutical administered (name, NDC if available, dose, route, date/time, lot number); consent if required; technician record of administration; complete imaging procedure note and formal interpreting physician report correlating findings to the stated indication; and any prior authorization or approval documentation when required by payer.",
+  "common_modifiers": [
+    "TC - Technical component (applies to the PET imaging CPT when facility bills the technical portion; not typically appended to the A‑code)",
+    "26 - Professional component (applies to the interpreting physician CPT claim for the PET read; not typically appended to the A‑code)",
+    "JW - Drug amount discarded (use if payer accepts JW for discarded portion of a single‑use radiopharmaceutical dose and the payer requires JW reporting)",
+    "Q0 - Investigational clinical service (use when the radiopharmaceutical is part of an approved clinical trial and payer requires this modifier)",
+    "59 - Distinct procedural service (occasionally used on CPT imaging services when another separate, distinct procedure is performed the same day; use cautiously and per payer guidance)"
+  ],
+  "frequency_limitations": "Frequency limits depend on payer policy and the clinical indication. Medicare and many commercial payers require documentation of medical necessity for repeat PET studies and may limit repeat scans within specified timeframes unless there is new clinical information. Certain tracers (for example, amyloid PET agents) have more restrictive coverage or require enrollment in specific coverage-with-evidence programs or registries; verify national and local coverage determinations and any prior authorization requirements before scheduling/billing.",
+  "typical_settings": [
+    "Hospital outpatient imaging department",
+    "Freestanding PET/CT or nuclear medicine imaging centers",
+    "Academic medical centers and tertiary care hospitals (nuclear medicine departments)",
+    "Ambulatory surgery centers or physician office settings that provide PET imaging (less common)"
+  ]
+}

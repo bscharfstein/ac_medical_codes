@@ -1,0 +1,38 @@
+{
+  "code": "0017M",
+  "short_description": "Onc dlbcl mrna 20 genes alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0017M represents a clinical laboratory molecular diagnostic assay that measures expression of a 20-gene mRNA signature specific to diffuse large B‑cell lymphoma (DLBCL) and applies a defined algorithm to classify tumor biology and provide prognostic/therapeutic information. The service covers the analytic measurement (laboratory processing, gene-expression quantification) and the algorithmic interpretation that yields a reported subtype/prognostic score used by treating clinicians.",
+  "clinical_context": "This test is ordered for patients with newly diagnosed or relapsed/refractory DLBCL to determine tumor cell-of-origin (for example, germinal center B‑cell-like versus activated B‑cell-like), prognostic risk, and potential eligibility for targeted therapies or clinical trials. It complements histopathology and immunophenotyping, helps refine risk stratification beyond standard clinical prognostic indices, and can influence decisions on chemotherapy intensity, addition of targeted agents, or enrollment in biomarker-driven trials.",
+  "common_use_cases": [
+    "Newly diagnosed DLBCL where cell‑of‑origin classification is needed to guide therapy selection",
+    "DLBCL with ambiguous immunohistochemistry or limited tissue where mRNA expression clarifies subtype",
+    "Relapsed or refractory DLBCL to inform next-line targeted therapies or clinical-trial eligibility",
+    "Prognostic assessment to assist in risk‑adapted treatment intensity planning"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old patient with biopsy‑proven DLBCL: immunohistochemistry is inconclusive for cell‑of‑origin; oncologist orders the 20‑gene mRNA algorithm (0017M) to determine GCB versus ABC subtype to decide on adding a targeted agent in frontline therapy.",
+    "A 70‑year‑old with newly diagnosed bulky DLBCL: the treating team requests the mRNA 20‑gene assay to better estimate prognosis to determine whether to pursue standard R‑CHOP versus a more intensive regimen or clinical trial.",
+    "A 55‑year‑old with relapsed DLBCL after first‑line therapy: the oncologist orders the assay to evaluate tumor biology and identify patients who may benefit from novel agents or CAR‑T therapy trials that require molecular subtype data."
+  ],
+  "related_diagnoses": [
+    "C83.3 - Diffuse large B‑cell lymphoma",
+    "C85.9 - Non‑Hodgkin lymphoma, unspecified",
+    "R59.9 - Enlarged lymph nodes, unspecified (when biopsy/diagnostic workup is ongoing)"
+  ],
+  "billing_considerations": "This is a molecular pathology/clinical laboratory test typically billed by the performing laboratory as a distinct laboratory code. Coverage is payer‑dependent: many payers consider proprietary multigene expression algorithms investigational or require prior authorization and strict documentation of medical necessity. Common denials stem from lack of documented impact on management, absence of a confirmed lymphoma diagnosis in the record, or duplicate testing (another gene expression or NGS assay billed for the same clinical question). Modifier use: most performing reference labs bill globally (no 26/TC split); adding 90 (reference lab) or 91 (repeat measurement) is uncommon but may apply in specific billing scenarios—follow payer rules. Be aware of LCDs/MAC policies limiting coverage for gene expression tests in hematologic malignancies and potential requirement to submit the full test report or clinical validation data on appeal.",
+  "documentation_requirements": "Medical record must include: (1) an explicit diagnosis or strong clinical suspicion of DLBCL (pathology report/biopsy preferred), (2) clinical indication explaining how results will affect management (treatment selection, prognosis, trial eligibility), (3) specimen source and collection details, (4) signed order by an authorized provider, and (5) final laboratory report with numeric results, algorithm classification, interpretation and method description, performing laboratory CLIA certification, and date performed. For repeat testing, documentation of change in clinical status or why repeat is necessary is required.",
+  "common_modifiers": [
+    "90 - Reference laboratory (when billing provider is not the performing laboratory and payer allows modifier 90)",
+    "26 - Professional component (rare; only if separate interpretation by a physician is billed apart from the performing lab and payer requires split billing)",
+    "TC - Technical component (rare; used only if the technical component is billed separately by the facility performing the analytic testing)",
+    "59 - Distinct procedural service (rare; only when another unrelated lab or service is billed on same date and payer requires separation)"
+  ],
+  "frequency_limitations": "Many payers limit this type of multigene expression testing to a single test at initial diagnosis of DLBCL unless there is a documented change in clinical status or new therapeutic decision point; repeat testing is often denied as not reasonable/necessary without justification. Prior authorization or pre‑certification is commonly required. Medicare/local coverage determinations may specify coverage criteria — check the applicable MAC LCDs and individual payer policies before billing.",
+  "typical_settings": [
+    "Reference/central commercial molecular pathology laboratories",
+    "Hospital (inpatient/outpatient) clinical laboratories or academic medical center molecular labs",
+    "Oncology clinics or infusion centers (ordering and sample collection; testing performed offsite)",
+    "Pathology departments supporting lymphoma diagnostic workups"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "code": "19296",
+  "short_description": "Place po breast cath for rad",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 19296 describes percutaneous placement of catheter(s) into the breast or chest wall specifically for delivery of radiation therapy (typically interstitial brachytherapy such as HDR/APBI), and it includes imaging guidance when performed. The code represents the technical procedure of inserting and securing the radiation delivery catheters/implants (not the subsequent delivery of radiation dose).",
+  "clinical_context": "This procedure is performed to place temporary or permanent catheters for interstitial brachytherapy used to treat primary breast cancer (commonly as accelerated partial breast irradiation after lumpectomy) or to palliate chest wall or recurrent disease. It enables focal high-dose radiation to the target while sparing surrounding normal tissue and is coordinated with the radiation oncology treatment plan.",
+  "common_use_cases": [
+    "Placement of multi-catheter interstitial applicators after lumpectomy for accelerated partial breast irradiation (APBI)",
+    "Insertion of catheters into chest wall recurrence for localized high-dose-rate (HDR) brachytherapy/palliative treatment",
+    "Placement of temporary percutaneous catheters to facilitate a planned brachytherapy boost to the tumor bed following external-beam radiation"
+  ],
+  "example_scenarios": [
+    "A 62-year-old woman with stage I left breast invasive ductal carcinoma undergoes lumpectomy; on postoperative planning she is scheduled for APBI via HDR interstitial brachytherapy — the radiation oncologist and interventional team place multiple percutaneous catheters into the surgical cavity under ultrasound/fluoroscopic/CT guidance (CPT 19296 billed).",
+    "A 70-year-old woman with a recurrent right chest wall breast cancer after prior mastectomy is evaluated for local control; the team places percutaneous catheters into the chest wall recurrence under CT guidance to deliver palliative HDR brachytherapy (CPT 19296 billed)."
+  ],
+  "related_diagnoses": [
+    "C50.911 — Malignant neoplasm of unspecified site of right female breast",
+    "C50.912 — Malignant neoplasm of unspecified site of left female breast",
+    "D05.90 — Lobular carcinoma in situ of unspecified breast (or other carcinoma in situ of breast)",
+    "C79.81 — Secondary malignant neoplasm of breast (for recurrent/metastatic chest wall disease)",
+    "Z85.3 — Personal history of malignant neoplasm of breast (when documenting prior cancer and plan for localized brachytherapy)"
+  ],
+  "billing_considerations": "Verify payer policy for brachytherapy catheter placement — some payers bundle catheter placement with other radiation delivery or consider it integral to a radiation course; others reimburse it separately. Imaging guidance (CT/ultrasound/fluoroscopy) may be billed separately only if documentation supports a distinct image-guidance service per payer rules. Common denials arise from lack of medical necessity documentation (e.g., no radiation oncology plan), missing imaging guidance documentation, incorrect use of laterality modifiers, or billing placement when catheters were inserted as part of a surgical procedure that payer policy bundles. Prior authorization is frequently required for brachytherapy services; check local/national coverage decisions.",
+  "documentation_requirements": "Operative/procedure note must document indication, informed consent, laterality, number and type of catheters placed, anatomic locations (quadrant, depth, tumor bed/chest wall), imaging modality(ies) used for guidance and verification, complications (if any), tie/secure method, and the intended brachytherapy regimen (dose/fractionation) or plan reference. Also include the radiation oncology treatment plan or consult that demonstrates medical necessity and coordination of catheter placement with planned brachytherapy delivery.",
+  "common_modifiers": [
+    "RT / LT — use to indicate laterality when applicable (many payers prefer RT/LT rather than modifier 50)",
+    "59 (or X{E,P,S,U} modifiers) — when reporting catheter placement as a distinct procedural service from other services on the same date (use per NCCI/payer guidance)",
+    "76 / 77 — for repeat procedure by same/another physician on the same day if a repeat placement is medically necessary",
+    "GA / GY / GZ — when used to indicate prior authorization situations or noncoverage as required by specific payer policies (use only per payer rules)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers expect catheter placement to be medically necessary for a specific course of brachytherapy and may limit payment to one placement per radiation course; repeat placements require documentation of clinical necessity. Prior authorization is commonly required; coverage and allowable frequency (e.g., single course vs. multiple placements) vary by payer — confirm payer-specific coverage and medical necessity rules before scheduling.",
+  "typical_settings": [
+    "Hospital outpatient department (radiation oncology or interventional radiology suite)",
+    "Ambulatory surgery center (ASC) when local policies allow percutaneous brachytherapy placement",
+    "Radiation oncology department procedure room",
+    "Interventional radiology suite (if image-guidance / anesthesia support required)"
+  ]
+}

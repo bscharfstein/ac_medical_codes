@@ -1,0 +1,40 @@
+{
+  "code": "76977",
+  "short_description": "Us bone density measure",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 76977 describes an ultrasonic bone density measurement (quantitative ultrasound, QUS) performed at peripheral skeletal site(s) (for example, calcaneus/heel), producing one or more numeric measurements per report. This code is for the ultrasound-based assessment of bone properties (speed of sound, broadband ultrasound attenuation or derived indices) and is distinct from central DXA (CPT 77080/77081/77082).",
+  "clinical_context": "Quantitative ultrasound of bone is used as a noninvasive screening or risk-assessment tool for low bone mass and fracture risk, typically at peripheral sites when DXA is unavailable or as an initial screening. It can help identify patients who may need further evaluation with central DXA or fracture-prevention interventions, but QUS is generally not accepted as the definitive diagnostic test for osteoporosis by many payers and clinical guidelines.",
+  "common_use_cases": [
+    "Screening for low bone mass in postmenopausal women or older men when central DXA is not available",
+    "Risk stratification in patients with clinical risk factors for osteoporosis (e.g., long‑term glucocorticoid use, family history) prior to ordering DXA",
+    "Community or outreach screening programs using portable QUS devices (e.g., health fairs, primary care outreach)",
+    "Adjunctive assessment when central DXA is inaccessible or to monitor suspected peripheral bone changes (note: many payers prefer DXA for monitoring)"
+  ],
+  "example_scenarios": [
+    "A 68-year-old postmenopausal woman presents for osteoporosis screening; clinic has a portable heel QUS device available and performs CPT 76977 to assess fracture risk and determine need for central DXA.",
+    "A 55-year-old man has been on chronic systemic glucocorticoids for >3 months; provider obtains a peripheral QUS (76977) to rapidly assess bone status and decide whether to refer for DXA and start preventive therapy.",
+    "A community health fair offers peripheral heel ultrasound screening (76977) to older adults; individuals with abnormal results are referred for formal DXA testing."
+  ],
+  "related_diagnoses": [
+    "M81.0 — Age-related osteoporosis without current pathological fracture",
+    "M80.* — Osteoporosis with current pathological fracture (site-specific subcodes as appropriate)",
+    "Z13.820 — Encounter for screening for osteoporosis",
+    "Z79.52 — Long term (current) use of systemic steroids (risk factor warranting bone assessment)",
+    "E21.* or E83.* (conditions causing secondary bone loss, e.g., hyperparathyroidism or disorders of calcium metabolism) — listed as associated conditions"
+  ],
+  "billing_considerations": "Many payers (including Medicare) consider QUS (76977) inferior to central DXA for diagnosis and management of osteoporosis; coverage varies and some payers deny QUS as screening or investigational. CPT 76977 is separate from central bone density CPTs (77080/77081/77082) — do not report DXA codes for the same test. If billing both QUS and central DXA on the same date of service, expect medical necessity review; simultaneous billing may be denied as redundant. Common denials arise from lack of documented medical necessity, use of QUS when payer requires DXA, missing order, or failure to meet frequency rules. Verify individual payer policies prior to routine use and obtain prior authorization when required.",
+  "documentation_requirements": "Chart must include a signed order or indication for bone assessment, patient clinical history and risk factors (e.g., age, menopausal status, steroid use), site(s) measured (e.g., right calcaneus), measurement values and units (e.g., SOS, BUA, T-score if derived), interpretation by qualified practitioner, comparison to prior study if available, date/time of service, identity of operator, and clinician signature. Also document device make/model and calibration/QA records if required by facility or payer (some payers require documentation that device meets manufacturer/CLIA standards).",
+  "common_modifiers": [
+    "26 — Professional component: use if reporting only the physician interpretation of the QUS when the technical component is billed separately",
+    "TC — Technical component: use if billing only the equipment/operator portion and a separate professional component is billed",
+    "59 / XE / XS — Distinct procedural service: use cautiously if a distinct service is performed same day (medical necessity must be clearly documented)",
+    "RT / LT — Right/Left: apply when laterality of peripheral site is reportable by payer policy (use if payer requires site-specific reporting)"
+  ],
+  "frequency_limitations": "Payer policies vary. Medicare and many payers restrict bone mass measurements generally to once every 24 months for routine surveillance, with exceptions (e.g., initiation of glucocorticoid therapy, documented recent fracture, or other medical necessity) that may allow more frequent testing; however, many payers do not cover QUS at all or do not accept it as a covered bone mass measurement. Always check specific payer medical policy for allowable frequency and whether QUS is a covered modality.",
+  "typical_settings": [
+    "Physician office (primary care, endocrinology, geriatrics, rheumatology) with portable QUS device",
+    "Outpatient imaging centers and bone density clinics",
+    "Hospital outpatient departments",
+    "Community screening events / mobile health units (screening contexts)"
+  ]
+}

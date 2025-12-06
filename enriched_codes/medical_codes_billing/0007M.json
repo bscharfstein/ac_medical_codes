@@ -1,0 +1,39 @@
+{
+  "code": "0007M",
+  "short_description": "Onc gastro 51 gene nomogram",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0007M is a Proprietary Laboratory Analyses (PLA) code that represents a specific multigene expression assay — a 51-gene gastrointestinal (onc-gastro) nomogram — that provides a quantitative recurrence or prognostic score for gastrointestinal/colorectal cancers. The code is reported by the performing laboratory when it runs the proprietary 51-gene panel on tumor tissue (usually FFPE) and returns a validated nomogram-based risk estimate to inform prognosis and management.",
+  "clinical_context": "This test is used in the post‑surgical staging and prognostication of patients with primary colorectal or other gastrointestinal malignancies to refine risk of recurrence beyond conventional TNM staging. Results can influence decisions about adjuvant chemotherapy, surveillance intensity, and patient counseling. It is typically ordered by medical oncologists, surgical oncologists, or pathologists when additional molecular prognostic information is needed to guide therapy.",
+  "common_use_cases": [
+    "Risk stratification of stage II colon cancer patients to inform the decision whether to offer adjuvant chemotherapy",
+    "Providing additional prognostic information for patients with early‑stage colorectal cancer who have conflicting conventional risk factors",
+    "Assessing recurrence risk in resected gastrointestinal tumors where molecular-based nomograms are part of institutional protocol or clinical decision-making",
+    "When clinicians need a validated multigene recurrence score to discuss expected benefit/risks of adjuvant therapy with patients"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with stage II (T3N0) colon adenocarcinoma without high‑risk histologic features: the oncologist orders the 51‑gene nomogram to quantify recurrence risk and assist in deciding whether to recommend adjuvant chemotherapy.",
+    "A 58-year-old patient with resected sigmoid colon cancer and equivocal high‑risk features (lymphovascular invasion present but negative nodes): the multidisciplinary tumor board requests the proprietary 51‑gene test to provide additional prognostic data to guide an adjuvant therapy recommendation.",
+    "A 70-year-old patient with stage II rectal cancer who is borderline for chemotherapy based on comorbidities: the treating physician orders the assay to estimate individualized recurrence probability to support shared decision making."
+  ],
+  "related_diagnoses": [
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C19 - Malignant neoplasm of rectosigmoid junction",
+    "C20 - Malignant neoplasm of rectum",
+    "D01.0 - Carcinoma in situ of colon (if used for very early lesions in certain protocols)"
+  ],
+  "billing_considerations": "0007M is a PLA (Proprietary Laboratory Analyses) code and is billed by the performing laboratory. Coverage, reimbursement and medical necessity criteria vary widely by payer; many payers require prior authorization and specific clinical indications (for example, node‑negative colon cancer) before payment. Common denial reasons include: lack of documentation of tumor type/stage, ordering for an unsupported indication, duplicate/repeat testing without justification, or missing pathology confirmation. Some payers may consider the assay investigational or non‑covered; always check payer policy/LCDs for molecular prognostic tests. If the sending provider bills separately for a professional or technical component, apply appropriate modifiers (see below) per payer rules; many labs bill globally. Medicare rules and local coverage determinations (LCDs) may have specific limits and documentation requirements.",
+  "documentation_requirements": "Medical record should contain: signed physician order with indication, pathology/surgical pathology report confirming primary gastrointestinal malignancy and TNM stage, specimen information (block ID, FFPE confirmation), clinical rationale for testing (e.g., stage II colon, decision about adjuvant therapy), documentation of prior authorization when required, and the laboratory report with numeric score and interpretation. Documentation must also show how results were used in clinical decision making if a payer requires demonstration of clinical utility.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: when the test is performed by a separate reference laboratory but billed by the ordering laboratory/provider (use per payer rules)",
+    "TC - Technical component: rarely used unless the performing lab and ordering entity split TC/26 billing; verify lab billing practice",
+    "26 - Professional component: used when only the professional interpretation/reporting portion is billed separately (rare for PLA codes)",
+    "59 or X{E,P,S,U} - Distinct procedural service: used only when another distinct lab service is appropriately reported on the same day (use payer guidance carefully)"
+  ],
+  "frequency_limitations": "Most payers limit multigene prognostic assays to a single test per primary tumor; repeat testing is generally not covered unless there is a new primary tumor or a clear clinical justification (e.g., different tumor site). Local Coverage Determinations (LCDs) and individual payer policies often specify eligible stages (commonly stage II colon) and may require that testing be done only once per diagnosis. Prior authorization requirements are common.",
+  "typical_settings": [
+    "Commercial/reference molecular diagnostic laboratories (sent-out testing)",
+    "Hospital molecular pathology or oncology laboratory",
+    "Academic medical center clinical laboratories",
+    "Specialty oncology clinics that utilize integrated lab services"
+  ]
+}

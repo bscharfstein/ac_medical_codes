@@ -1,0 +1,40 @@
+{
+  "code": "79300",
+  "short_description": "Nuclr rx interstit colloid",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 79300 describes radiopharmaceutical therapy consisting of an interstitial or intracavitary injection of a radiolabeled colloid for local therapeutic effect (commonly used for radiosynovectomy or intracavitary control of malignant effusions). The code represents the nuclear medicine therapeutic procedure (administration of the colloid radiopharmaceutical) rather than diagnostic imaging.",
+  "clinical_context": "This service is performed to deliver localized radiation to a confined space or tissue — for example to ablate inflamed synovium in refractory inflammatory arthropathies (radiosynovectomy) or to control recurrent malignant pleural or peritoneal effusions by intracavitary radiocolloid instillation. It is used when local control is desired and when systemic therapy or repeated mechanical drainage have failed or are inappropriate.",
+  "common_use_cases": [
+    "Radiosynovectomy (intra-articular injection of radiocolloid) for chronic synovitis in rheumatoid arthritis or hemophilic arthropathy when conservative therapies (steroid injection, DMARDs) have failed",
+    "Intrapleural instillation of radiocolloid (e.g., P-32 colloid) to control recurrent malignant pleural effusion",
+    "Intraperitoneal radiocolloid administration to manage recurrent malignant ascites",
+    "Occasional use for localized interstitial therapy in other small cavities or tumor beds where a colloid radiopharmaceutical is indicated"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with long-standing rheumatoid arthritis has persistent, painful synovitis of the knee despite intra-articular steroid injections and DMARD escalation; the nuclear medicine physician performs radiosynovectomy by injecting a radiocolloid into the joint to ablate synovial tissue.",
+    "A 70-year-old patient with metastatic lung cancer presents with recurrent malignant pleural effusion requiring repeated thoracenteses; after evaluation and consent, an intrapleural P-32 colloid is instilled to reduce effusion recurrence.",
+    "A 56-year-old patient with ovarian carcinoma has recurrent symptomatic malignant ascites despite repeated paracenteses; intraperitoneal radiocolloid therapy is administered to attempt longer-term control."
+  ],
+  "related_diagnoses": [
+    "M06.9 – Rheumatoid arthritis, unspecified (or more specific M05/M06 RA codes depending on documentation)",
+    "J90 – Pleural effusion, not elsewhere classified (often malignant pleural effusion with an associated malignancy code)",
+    "R18.0 – Malignant ascites",
+    "C34.90 – Malignant neoplasm of unspecified part of bronchus or lung (example underlying malignancy for pleural effusion)",
+    "C56.9 – Malignant neoplasm of ovary, unspecified (example underlying malignancy for malignant ascites)"
+  ],
+  "billing_considerations": "Payer rules vary widely. Determine whether the radiopharmaceutical preparation and supply are included in CPT 79300 or must be billed separately via HCPCS (many payers require separate billing for the drug/product or apply pass-through rules). The code may have professional (26) and technical (TC) components billed separately if applicable; verify local coverage and Medicare contractor guidance. Common denials arise from lack of documented medical necessity (failure of conservative measures), missing prior authorization, missing drug/dose documentation, or incorrect linkage to an appropriate ICD-10 code. Ensure appropriate use of modifiers when another distinct service is performed on the same date (e.g., modifier 59 if required and supported by documentation).",
+  "documentation_requirements": "Medical record must support medical necessity: indication and prior/concurrent therapies tried; informed consent specific to radiopharmaceutical therapy and radiation risks; exact radiopharmaceutical name, dose administered, lot number and activity (mCi or MBq), route (intra-articular, intrapleural, intraperitoneal), site of injection, date/time, supervising physician and credentials, staff administering, any imaging or aspiration performed before/after administration, patient monitoring and follow-up plan, and radiation safety/disposal documentation.",
+  "common_modifiers": [
+    "26 – Professional component (when physician interpretation/management is billed separate from the facility/technical component)",
+    "TC – Technical component (when facility or nuclear medicine department bills for technical services only)",
+    "59 – Distinct procedural service (use only when another unrelated procedure on same date is performed and documentation supports distinctness)",
+    "JW – Drug discarded unused portion (may apply in limited situations where radiopharmaceutical waste is billable per payer policy; follow payer rules for single-dose vial waste reporting)"
+  ],
+  "frequency_limitations": "There is no single nationwide Medicare frequency edit for 79300; frequency and medical necessity limits are payer-specific. Many payers require prior authorization and will limit repeat treatments (for example, a single treatment per joint/cavity with documentation required for repeat dosing). Expect review for medical necessity if repeated within months; supply and drug billing may have separate limits. Check local Medicare Administrative Contractor (MAC) and commercial payer policies before billing repeat procedures.",
+  "typical_settings": [
+    "Hospital outpatient department (nuclear medicine or radiation oncology)",
+    "Free-standing nuclear medicine or radiation therapy clinic",
+    "Physician office or ambulatory clinic with appropriate radiopharmaceutical handling and licensing",
+    "Occasionally inpatient (hospital) when clinical status requires admission"
+  ]
+}

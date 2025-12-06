@@ -1,0 +1,38 @@
+{
+  "code": "78832",
+  "short_description": "Rp loclzj tum spect w/ct 2",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 78832 describes a radiopharmaceutical (nuclear medicine) tumor localization study performed with single photon emission computed tomography combined with computed tomography (SPECT/CT) that covers two distinct anatomic regions. The code covers acquisition, reconstruction, and interpretation of the SPECT images fused with CT localization/attenuation correction for two separate regions of the body as part of tumor localization or staging.",
+  "clinical_context": "SPECT/CT tumor localization is used to detect and anatomically localize radiotracer uptake related to primary tumors, metastatic disease, or tumor-associated processes (for example, localizing bone metastases, localizing thyroid cancer recurrence with radioiodine, or identifying sentinel nodes/lesional uptake for surgical planning). The CT component provides anatomic detail for precise localization and improves specificity of nuclear medicine findings, guiding further treatment or biopsy.",
+  "common_use_cases": [
+    "Localization of suspected or known metastatic lesions in two separate body regions (e.g., pelvis and thoracic spine) when planar imaging is inconclusive",
+    "Anatomic localization of radiotracer uptake for staging or restaging of cancer involving two regions (e.g., neck and chest for thyroid cancer follow-up)",
+    "Preoperative or radiation therapy planning when SPECT provides functional uptake information and CT provides anatomic landmarks across two regions",
+    "Problem-solving study when prior planar or single-region SPECT is non-diagnostic and two-region SPECT/CT is needed for correlation"
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with prostate adenocarcinoma and rising PSA has bone pain in the pelvis and lower thoracic spine. A SPECT/CT of the pelvis and thoracic spine (two regions) is ordered to localize suspected osseous metastatic lesions prior to radiation planning.",
+    "A 45-year-old woman with a history of differentiated thyroid cancer and elevated thyroglobulin but non-diagnostic ultrasound undergoes SPECT/CT of the neck and chest to localize residual or metastatic iodine-avid disease in two anatomic regions."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "C73 - Malignant neoplasm of thyroid gland",
+    "C79.51 - Secondary malignant neoplasm of bone",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct",
+    "C50.9 - Malignant neoplasm of breast, unspecified (use side-specific code when available)"
+  ],
+  "billing_considerations": "The CT component used for localization/attenuation correction is generally considered part of the SPECT/CT nuclear medicine procedure and usually not billed separately as a diagnostic CT unless the CT qualifies as a separately reportable diagnostic study (documented advanced CT technique and interpretation that meets payer criteria). Radiopharmaceuticals and their supply are typically billed separately using appropriate HCPCS drug/supply codes — verify payer-specific lists. This code may be billed globally or split into professional (26) and technical (TC) components when appropriate. Common denials occur from billing the CT portion separately, insufficient documentation of medical necessity for multi-region imaging, incorrect area counting (billing for two regions when images cover overlapping continuous areas), and missing or incorrect radiopharmaceutical charges. Prior authorization requirements vary by payer; failure to obtain authorization when required can result in denial.",
+  "documentation_requirements": "Order or referral with specific clinical indication and target regions; patient history and prior imaging used to justify the SPECT/CT; radiopharmaceutical name, dose, route, and administration time; technical details: regions imaged, SPECT acquisition parameters, CT technique (if used for localization), image timestamps; signed diagnostic report with interpretation, correlation with prior studies, and how SPECT and CT findings were fused/localized; technologist notes and any complications; for separate billing of CT, documentation supporting diagnostic CT-level acquisition and interpretation.",
+  "common_modifiers": [
+    "TC - Technical component (when billing only the technical portion of the SPECT/CT)",
+    "26 - Professional component (when billing only the physician interpretation/report)",
+    "59 or XU/XE/XS - Distinct procedural service modifiers (when multiple separately identifiable services are performed; use cautiously and per payer guidance)",
+    "76/77 - Repeat procedure by same/another physician (if a repeat SPECT/CT is medically necessary during same encounter)"
+  ],
+  "frequency_limitations": "No universally fixed national frequency rule; payers (including Medicare contractors) generally require medical necessity for repeat studies and may limit repetitive SPECT/CT exams performed within a short timeframe unless there is a clear change in clinical status or new information. Some private payers and Medicare Advantage plans require prior authorization for advanced nuclear imaging or multi-region studies — verify payer policy prior to scheduling.",
+  "typical_settings": [
+    "Hospital outpatient imaging / nuclear medicine department",
+    "Freestanding diagnostic imaging centers that provide nuclear medicine SPECT/CT",
+    "Large multispecialty clinics or physician offices with nuclear medicine capability and appropriate licensure"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "0721T",
+  "short_description": "Quan ct tiss charac w/o ct",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 0721T is a Category III (temporary) code describing quantitative computed tomography (CT) tissue characterization performed without intravenous contrast, including image acquisition, automated or manual quantitation and interpretation. It represents a dedicated CT-based analysis that generates numeric tissue characterization metrics (for example, attenuation values, texture or density-based indices) used to inform diagnosis or disease quantification.",
+  "clinical_context": "This service is used when CT imaging is applied to quantitatively characterize tissue composition or texture (for example, hepatic fat quantification, characterization of indeterminate pulmonary or adrenal lesions, or other organ-specific tissue phenotyping) without IV contrast. The test supports clinical decision-making by providing objective, reproducible metrics to monitor disease burden, distinguish benign from suspicious tissue characteristics, or track response to therapy. As a Category III code, it documents an emerging technique and may not be widely covered by payers.",
+  "common_use_cases": [
+    "Quantitative assessment of hepatic steatosis (non-contrast CT liver attenuation measurement) to estimate liver fat fraction.",
+    "Texture/attenuation analysis of an indeterminate pulmonary nodule or focal lung lesion on non-contrast chest CT to aid characterization.",
+    "Non-contrast CT characterization of an indeterminate adrenal or renal lesion where attenuation/density metrics are required.",
+    "Quantitative CT-based tissue phenotyping in research or clinical trial settings when contrast is contraindicated or not used."
+  ],
+  "example_scenarios": [
+    "A 58-year-old patient with elevated liver enzymes and suspected nonalcoholic fatty liver disease undergoes a non-contrast CT that includes quantitative liver attenuation measurements to estimate hepatic steatosis; 0721T is billed for the quantitative analysis and interpretation.",
+    "A 67-year-old smoker with a 6 mm indeterminate pulmonary nodule on screening CT receives a dedicated non-contrast CT texture analysis to provide quantitative density and texture metrics to help risk-stratify the nodule; 0721T is used for the acquisition/quantitation/interpretation.",
+    "A 52-year-old patient with an incidentally found 1.5 cm adrenal lesion that is indeterminate on routine imaging undergoes non-contrast CT attenuation quantitation to assist in differentiating adenoma from non-adenoma; the facility/physician bills 0721T for the tissue characterization analysis."
+  ],
+  "related_diagnoses": [
+    "K76.0 - Fatty (change of) liver (hepatic steatosis)",
+    "R91.8 - Other nonspecific abnormal finding of lung field (indeterminate pulmonary nodule/lesion)",
+    "D44.4 / D30.0 - Indeterminate or benign neoplasm of adrenal gland / kidney (indeterminate renal/adrenal mass)",
+    "R93.8 - Abnormal findings on diagnostic imaging of other specified body structures (nonspecific imaging abnormality)"
+  ],
+  "billing_considerations": "0721T is a Category III code (temporary) used for emerging services and many payers either deny, consider investigational, or require preauthorization; reimbursement is variable. Do not bill 0721T in addition to routine CT acquisition codes for the exact same imaging work — if quantitative characterization is performed as part of a contrast or non-contrast CT study, review payer-specific bundling rules; many payers will not separately pay for both the primary CT code and the Category III analysis. There is a sister code 0722T for the contrast-enhanced version; do not report both for the same exam. Medicare may not have national coverage and local coverage determinations or individual Medicare Administrative Contractors (MACs) may deny as experimental. Common denials arise from lack of demonstrated medical necessity, absence of a distinct quantitation report, or incorrect reporting when the analysis was performed automatically as part of routine CT without additional specialized processing. If split billing for professional and technical components is desired, verify payer policy on allowing 26/TC modifiers with Category III codes.",
+  "documentation_requirements": "Medical record must include: (1) clinical indication and relevant history demonstrating medical necessity for quantitative tissue characterization; (2) description of CT technique (non-contrast), scanner parameters and any post-processing software or algorithm used; (3) images retained in PACS; (4) a formal quantitative report that lists numeric results (attenuation values, texture indices or other metrics), method of measurement, comparison to prior studies (if available), and an interpretive impression tied to clinical management; (5) signed interpretation by the performing radiologist. If performed as part of a research protocol or clinical trial, include trial documentation and relevant consent/IRB identifiers when applicable.",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when payer allows splitting the code into professional and technical components.",
+    "TC - Technical component when the facility bills for image acquisition and processing and payer allows splitting.",
+    "59 - Distinct procedural service, if the quantitative CT characterization is a separate identifiable service from other CT procedures on the same day (use cautiously and document distinctness).",
+    "GA / GY - GA when ABN/Waiver of Liability is on file for an item/service that may be denied; GY to indicate an item/service not covered by Medicare (payer-specific use)."
+  ],
+  "frequency_limitations": "No nationally uniform Medicare frequency limits exist for this Category III code; coverage and frequency are payer-dependent. Many payers require documented medical necessity for each instance and may limit repeated testing (for example, serial quantification only when clinically indicated such as monitoring therapy). Preauthorization is commonly required for repeat studies or for initial coverage; if performed for research/clinical trials, append the appropriate clinical trial or investigational modifiers/codes as required by the payer.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding outpatient imaging center",
+    "Academic medical centers and tertiary care centers with advanced imaging post-processing capabilities",
+    "Specialized diagnostic centers or facilities participating in clinical trials/research"
+  ]
+}

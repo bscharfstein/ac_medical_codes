@@ -1,0 +1,39 @@
+{
+  "code": "0106U",
+  "short_description": "Gstr emptg 7 timed brth spec",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0106U is a Proprietary Laboratory Analyses (PLA) code that describes a gastric emptying breath test performed using collection of seven timed breath specimens after administration of a standardized 13C‑labeled test meal or substrate. The assay measures 13C exhalation over the specified time points to calculate gastric emptying parameters (e.g., half‑emptying time) and provides a noninvasive alternative to nuclear gastric emptying scintigraphy.",
+  "clinical_context": "This breath test is used to evaluate suspected delayed or accelerated gastric emptying (gastroparesis or rapid gastric emptying) in patients with symptoms such as chronic nausea, vomiting, early satiety, postprandial fullness, bloating or unexplained weight loss. It serves as a diagnostic tool to guide therapy (prokinetic agents, dietary changes) and to monitor response to treatment when scintigraphic testing is unavailable, contraindicated, or when a non‑radioactive test is preferred.",
+  "common_use_cases": [
+    "Evaluation of suspected gastroparesis in a diabetic patient with chronic nausea, early satiety, and postprandial vomiting when a non‑radioactive test is preferred.",
+    "Workup of unexplained chronic nausea and vomiting when prior tests (endoscopy, labs) are unrevealing and a physiologic test of gastric emptying is indicated.",
+    "Assessment of gastric emptying before initiating or adjusting prokinetic therapy and for subsequent monitoring of treatment response.",
+    "Evaluation of post‑surgical patients (e.g., post vagotomy, fundoplication) with new onset dyspeptic symptoms to assess for altered gastric emptying."
+  ],
+  "example_scenarios": [
+    "A 45‑year‑old woman with long‑standing type 1 diabetes presents with 6 months of early satiety, nausea, and intermittent vomiting. After upper endoscopy is normal, the clinician orders a 7‑sample 13C gastric emptying breath test (0106U) to document delayed gastric emptying before starting a prokinetic medication.",
+    "A 60‑year‑old man develops persistent postprandial fullness and 10 lb weight loss after abdominal surgery. Nuclear gastric emptying is contraindicated due to recent radiation concerns; the gastroenterologist orders the 7‑timed breath specimen test to evaluate for gastroparesis.",
+    "A patient with known idiopathic gastroparesis is being evaluated for response to a new prokinetic regimen; the provider repeats the 7‑sample breath test to objectively measure change in gastric emptying kinetics."
+  ],
+  "related_diagnoses": [
+    "K31.84 (Gastroparesis)",
+    "K30 (Functional dyspepsia)",
+    "R11.0 / R11.2 (Nausea and/or vomiting)",
+    "R63.4 (Abnormal weight loss)",
+    "Post‑procedural/iatrogenic gastric motility disorder (e.g., post‑vagotomy) — document appropriate post‑op code/description"
+  ],
+  "billing_considerations": "0106U is a PLA code describing a specific laboratory assay and is typically billed by the performing laboratory as a standalone test; it is distinct from CPT nuclear medicine gastric emptying study codes (e.g., 78264). Verify payer coverage — some payers require prior authorization or limit coverage to cases where standard workup (e.g., EGD, basic labs) is documented. Common denials occur when the medical necessity is not clearly documented, when an alternative test already billed for the same event (potential duplicate testing), or when payer policy excludes proprietary breath tests. Ensure correct facility/provider taxonomies and CLIA certification information are included on claims; some payers require billing by the performing CLIA‑certified lab (not the ordering provider).",
+  "documentation_requirements": "The medical record should include a clear clinical indication and symptoms prompting the test (duration/severity), relevant prior diagnostic workup (e.g., EGD, metabolic labs), the signed laboratory order, documentation of informed consent if applicable, time‑stamped collection records showing the seven specimen times relative to ingestion of the test meal/substrate, the specific assay method (13C substrate used), the lab report with numeric results and interpreted gastric emptying parameters, and a documented plan of care describing how results will affect management.",
+  "common_modifiers": [
+    "91 — Repeat clinical diagnostic laboratory test (if the same test is legitimately repeated within a short interval and payer accepts modifier 91)",
+    "59 or XS — May be used per payer rules to indicate a distinct procedural service if multiple unrelated services are performed same day (use with caution and payer guidance)",
+    "TC / 26 — Not typically used for PLA laboratory tests because the laboratory generally bills globally; only use if payer requires technical/professional component split and documentation supports it"
+  ],
+  "frequency_limitations": "Coverage and frequency vary by payer; many payers consider repeat testing reasonable only when there is a change in clinical status, prior treatment has been instituted and response must be documented, or when symptoms recur. Some Medicare contractors or commercial payers may limit testing frequency or require prior authorization — check local coverage determinations (LCDs) and individual payer policies for limits and medical necessity criteria.",
+  "typical_settings": [
+    "Independent clinical laboratory / reference lab (performing the PLA assay)",
+    "Hospital outpatient laboratory",
+    "Gastroenterology clinic or physician office (specimen collection or coordination, with testing performed by reference lab)",
+    "Ambulatory diagnostic centers (if they collect and ship specimens to the performing CLIA lab)"
+  ]
+}

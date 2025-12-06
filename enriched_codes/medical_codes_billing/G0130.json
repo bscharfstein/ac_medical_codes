@@ -1,0 +1,39 @@
+{
+  "code": "G0130",
+  "short_description": "Single energy x-ray study",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "G0130 is an HCPCS G‑code that describes a single‑energy x‑ray absorptiometry (SEXA) study of the axial skeleton (examples: spine, pelvis) used to assess bone mineral density. The code represents the technical and professional components of a single‑energy bone density measurement when reported by the performing supplier/provider according to payer guidance.",
+  "clinical_context": "Bone mineral density measurement by single‑energy x‑ray absorptiometry is used to diagnose osteoporosis/low bone mass, estimate fracture risk, and monitor response to osteoporosis treatment. It is ordered for patients with clinical risk factors for accelerated bone loss (age, long‑term glucocorticoid use, endocrine disorders, prior fragility fracture) or when a baseline/interval measurement is required to guide therapy.",
+  "common_use_cases": [
+    "Initial bone density assessment in a postmenopausal woman at risk for osteoporosis (screening/diagnosis).",
+    "Monitoring bone mineral density after initiation of osteoporosis pharmacotherapy to evaluate treatment effect.",
+    "Evaluation of bone loss in a patient receiving long‑term systemic corticosteroids.",
+    "Assessment after a low‑impact/fragility fracture to determine underlying osteoporosis."
+  ],
+  "example_scenarios": [
+    "A 67‑year‑old woman with no prior BMD testing presents for preventive care; primary care orders a single‑energy axial skeleton study to screen for osteoporosis.",
+    "A 58‑year‑old man on chronic prednisone for interstitial lung disease undergoes a bone density measurement to assess steroid‑related bone loss and help determine need for treatment.",
+    "A 72‑year‑old woman with a recent vertebral compression fracture is referred for bone density testing to confirm osteoporosis and establish baseline values prior to starting therapy."
+  ],
+  "related_diagnoses": [
+    "M81.0 — Age‑related osteoporosis without current pathological fracture",
+    "M80.0x* — Osteoporosis with current pathological fracture (use appropriate 4th/5th character)",
+    "Z79.52 / Z79.51 — Long term (current) use of systemic steroids (or specify corticosteroid use code per ICD‑10 guidance)",
+    "Z13.820 — Encounter for screening for osteoporosis"
+  ],
+  "billing_considerations": "Verify payer policy before billing: some payers prefer CPT codes for bone densitometry (e.g., 77080/77081) while others accept HCPCS G‑codes; do not bill both an overlapping CPT and G‑code for the same service. Determine whether the claim should reflect the technical (TC) and/or professional (26) component — submit appropriate modifiers per payer rules. Common denials include lack of documented medical necessity, billing frequency violations (exams too soon), missing signed physician order or interpretation, and use of an incorrect code for the device/technique. Check local Medicare LCDs and private payer policies for coverage criteria and coding guidance.",
+  "documentation_requirements": "The medical record must include a signed order or referral, clinical indication and relevant risk factors (e.g., steroid use, prior fracture), site and type of study performed, device/technique (single‑energy) and anatomical site(s) scanned, numeric BMD results with T‑score/Z‑score, comparison to prior studies when applicable, interpretation and impression signed and dated by the interpreting clinician, and any supporting notes justifying frequency if performed sooner than routine intervals.",
+  "common_modifiers": [
+    "26 — Professional component: use when only the physician interpretation/report is billed separately",
+    "TC — Technical component: use when only the equipment/technologist component is billed",
+    "GA/GF/GY — Payer‑specific or coverage‑related modifiers (e.g., GA for ABN accepted; GY for noncovered services) when applicable per payer policy",
+    "59/XS — Rarely used; only when reporting a distinct procedural service that is separately identifiable and supported by documentation (use with caution and payer guidance)"
+  ],
+  "frequency_limitations": "Many Medicare and commercial policies limit routine bone density testing to approximately once every 24 months; shorter intervals (e.g., annually or sooner) may be covered if medical necessity is documented (e.g., recent fracture, new long‑term glucocorticoid therapy, evidence of rapid bone loss). Always review the payer's local coverage determination (LCD) or policy for exact frequency limits and accepted medical necessity criteria.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Independent diagnostic testing facility / outpatient imaging center",
+    "Physician office with on‑site bone densitometry equipment",
+    "Ambulatory surgery center or multispecialty clinic with imaging services"
+  ]
+}

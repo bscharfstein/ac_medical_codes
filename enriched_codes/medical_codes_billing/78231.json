@@ -1,0 +1,41 @@
+{
+  "code": "78231",
+  "short_description": "Serial salivary imaging",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78231 (Serial salivary imaging) is a nuclear medicine diagnostic procedure that obtains serial (dynamic or time-sequenced) scintigraphic images of the salivary glands after administration of a radiopharmaceutical (commonly technetium-99m pertechnetate) to evaluate gland uptake and excretory function. The test documents functional activity over time and may include baseline images and post-stimulation images following a sialogogue to assess clearance.",
+  "clinical_context": "This study is performed to evaluate salivary gland function and differentiate obstructive, inflammatory, or autoimmune processes (for example, sialolithiasis, sialadenitis, radiation-induced salivary dysfunction, or Sjögren syndrome). It helps quantify relative uptake and excretion, guides management (conservative vs interventional), and can be used to monitor progression or response to therapy.",
+  "common_use_cases": [
+    "Evaluation of suspected Sjögren syndrome or autoimmune salivary hypofunction presenting with xerostomia and keratoconjunctivitis sicca",
+    "Assessment of recurrent painful salivary gland swelling, especially periprandial swelling suggestive of sialolithiasis or ductal obstruction",
+    "Investigation of chronic or recurrent sialadenitis to determine functional impairment and guide surgical vs conservative management",
+    "Assessment of salivary gland function after head and neck radiation therapy to document radiation-induced hypofunction",
+    "Pre- and post-procedural functional assessment when considering gland-sparing interventions"
+  ],
+  "example_scenarios": [
+    "A 52-year-old woman with dry mouth and dry eyes, positive anti-SSA antibodies, and an order for salivary imaging to assess glandular uptake/excretion and support diagnosis of Sjögren syndrome.",
+    "A 45-year-old man with episodic, painful submandibular swelling that occurs at mealtimes; serial salivary imaging performed to demonstrate delayed/absent excretion from the affected gland consistent with ductal obstruction from a sialolith.",
+    "A 63-year-old head-and-neck cancer survivor complaining of progressive xerostomia after radiotherapy; serial imaging ordered to quantify residual salivary gland function and inform symptomatic management and rehabilitation."
+  ],
+  "related_diagnoses": [
+    "M35.0 — Sjögren syndrome",
+    "K11.5 — Sialolithiasis (salivary gland stone)",
+    "K11.6 — Sialadenitis (inflammation of salivary gland)",
+    "K11.7 — Xerostomia (dry mouth)",
+    "T66.- or complications related to radiation of head and neck (use appropriate radiation sequela code) — radiation-induced salivary gland dysfunction"
+  ],
+  "billing_considerations": "78231 is a nuclear medicine imaging code; the radiopharmaceutical is typically billed separately with the applicable HCPCS code for the tracer and the dose should be documented. Many payers require modifier delineation of technical (TC) vs professional (26) components when billed separately by different entities. Confirm payer-specific bundling rules (e.g., supervision, image acquisition, interpretation generally included in the CPT unless billed separately as 26/TC). Common denials arise from lack of documented medical necessity (e.g., vague 'dry mouth' without objective findings), missing order/indication, missing radiopharmaceutical documentation, or incorrect use of modifiers. Prior authorization may be required by some payers for repeat studies or for certain indications (check commercial policy).",
+  "documentation_requirements": "Order with specific clinical indication and relevant symptoms/exam findings; informed consent if required by facility; radiopharmaceutical name, dose, lot number, route, and time administered; time-stamped images and image acquisition protocol (timing of serial images, any sialogogue used and time given); formal technical report and separate interpretive report with findings (uptake, excretion metrics, comparison to prior studies if available) and impression; provider signature and credentials. For repeat studies, documentation must support interval change or ongoing clinical need.",
+  "common_modifiers": [
+    "26 — Professional component (interpretation) when billed separately from the performing facility",
+    "TC — Technical component (equipment, technologist, acquisition) when billed separately",
+    "RT / LT — Right or left side modifiers if payer requires laterality designation or when only one gland is studied",
+    "59 or X{E, U}X — Distinct procedural service modifier when another unrelated procedure is performed the same day and payer requires linkage to show distinct service (use with caution and payer guidance)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers do not publish a specific CPT-based frequency limit for salivary scintigraphy, but repeat studies generally require documented medical necessity (new/worsening symptoms, change in management). Some payers may restrict repeat imaging within a set period (for example, annually) unless clinical documentation justifies earlier testing. Prior authorization may be required by some commercial plans, particularly for repeat or surveillance studies.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department",
+    "Freestanding outpatient imaging center with nuclear medicine capability",
+    "Radiology or nuclear medicine section of an academic medical center",
+    "Hospital inpatient when requested by the treating team (less common unless clinically indicated)"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "0570U",
+  "short_description": "Neurol tbi alys gfap&uch-l1",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0570U is a Proprietary Laboratory Analyses (PLA) code that describes a combined blood-based biomarker assay measuring glial fibrillary acidic protein (GFAP) and ubiquitin C-terminal hydrolase L1 (UCH‑L1) for evaluation of traumatic brain injury (TBI). The test provides quantitative results used to help risk‑stratify patients with head trauma for the likelihood of intracranial injury and to inform imaging and triage decisions.",
+  "clinical_context": "This biomarker panel is used in the acute evaluation of patients with suspected TBI—most commonly mild traumatic brain injury or concussion—to aid in identifying patients at low or elevated risk for intracranial lesions on head CT. It is used as an adjunct to clinical assessment (history, mechanism of injury, Glasgow Coma Scale, neurologic exam) to reduce unnecessary CT imaging or to prompt expedited neuroimaging and monitoring when the biomarker results suggest higher risk.",
+  "common_use_cases": [
+    "Emergency department evaluation of adult patients with head trauma and suspected mild TBI to help decide whether head CT is needed",
+    "Triage of patients on anticoagulation or with a concerning mechanism of injury to determine need for immediate neuroimaging or observation",
+    "Adjunct testing in patients with equivocal neurologic exam or symptoms (e.g., amnesia, brief loss of consciousness) where CT decision is uncertain",
+    "As part of an acute head‑injury protocol in hospital observation units to decrease unnecessary CT use in low‑risk patients"
+  ],
+  "example_scenarios": [
+    "A 32‑year‑old pedestrian struck by a bicycle with transient confusion, GCS 15, no focal deficit — clinician orders GFAP/UCH‑L1 assay to help determine whether a head CT is necessary.",
+    "A 78‑year‑old on warfarin falls at home with a brief loss of consciousness and persistent headache — GFAP/UCH‑L1 ordered on arrival to ED to assist in risk stratification while awaiting CT or neurosurgical evaluation.",
+    "A collegiate football player sustains a helmet-to-helmet collision, presents with dizziness and amnesia but normal GCS — biomarker panel used as an adjunct to the concussion evaluation to guide imaging and return‑to‑play decisions."
+  ],
+  "related_diagnoses": [
+    "S06.0X0A - Concussion without loss of consciousness, initial encounter",
+    "S06.0X1A - Concussion with loss of consciousness of 30 minutes or less, initial encounter",
+    "S06.2X0A - Diffuse traumatic brain injury, initial encounter",
+    "S09.90XA - Unspecified injury of head, initial encounter",
+    "S06.5X0A - Traumatic subdural hemorrhage without loss of consciousness, initial encounter"
+  ],
+  "billing_considerations": "0570U is a single PLA code that represents a combined GFAP + UCH‑L1 assay; do not separately bill additional CPT codes for the individual analytes. Coverage and reimbursement are payer‑specific — many payers (including Medicare contractors) evaluate medical necessity on a case‑by‑case basis and may require documentation of recent head trauma and clinical justification. Common reasons for denial include lack of documented mechanism of injury or timeframe, testing performed outside the validated time window (per the test's FDA clearance/label), use for screening without trauma, or billing both the PLA and separate analyte codes. Ensure CLIA certification of performing lab and verify whether local coverage determinations or prior authorization are required. If the test is performed by a reference lab for a hospital, biller should follow payer rules for facility vs professional billing; typically the performing lab bills the test and includes the full service.",
+  "documentation_requirements": "Medical record must include the ordering clinician's written order and clinical indication (description of mechanism of injury), time and date of injury, time and date/time of specimen collection, relevant exam findings (GCS, focal deficits), anticoagulation use or other risk factors, imaging performed and results (if obtained), the lab report with numeric results and interpretation, and clinical decision or disposition that used the test result. For repeat testing, documentation must justify medical necessity for re‑testing.",
+  "common_modifiers": [
+    "91 - Repeat clinical diagnostic laboratory test (when the test is legitimately repeated and documentation supports repeat)",
+    "59 - Distinct procedural service (rare; only if another unrelated service is performed same day and documentation supports separate reporting)",
+    "None (26/TC generally not used) - Professional (26) and technical (TC) components are typically not appended to PLA codes; the performing laboratory bills the test"
+  ],
+  "frequency_limitations": "Many payers limit use to one test per acute head‑injury episode unless a clear clinical change justifies repeat testing. The underlying test's intended use and FDA clearance typically specify an acute timeframe for specimen collection (commonly within the first hours after injury)—testing outside that validated window may be considered not medically necessary. Confirm payer‑specific frequency and medical necessity policies or local coverage determinations prior to billing.",
+  "typical_settings": [
+    "Hospital emergency department (ED)",
+    "Hospital outpatient/observation unit",
+    "Inpatient hospital (acute care) when assessing new head injury",
+    "Reference/central clinical laboratory (specimen collected in ED/clinic and sent to performing lab)"
+  ]
+}

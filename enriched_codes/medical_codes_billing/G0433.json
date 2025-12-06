@@ -1,0 +1,40 @@
+{
+  "code": "G0433",
+  "short_description": "ELISA HIV-1/HIV-2 screen",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "G0433 is a HCPCS G-code for an HIV-1/HIV-2 screening test performed using an enzyme immunoassay (commonly ELISA/EIA). It represents a screening laboratory assay intended to detect HIV antibodies (and in some assay designs combined antibodies to HIV-1 and HIV-2) and is used as an initial screening test — reactive/positive results require confirmatory testing per established algorithms.",
+  "clinical_context": "HIV screening is performed to identify persons with undiagnosed HIV infection so they can receive prompt confirmatory testing, linkage to care, antiretroviral therapy, and prevention counseling. It is used for routine preventive care (population screening), targeted screening of persons with risk factors or exposures, and screening in pregnancy or occupational exposures. Early detection reduces morbidity, prevents onward transmission, and informs public health reporting and partner services.",
+  "common_use_cases": [
+    "Routine preventive screening in adolescents or adults with no signs of acute infection (screening visit or annual exam).",
+    "Initial prenatal screening at the first prenatal visit (and repeated later in pregnancy when indicated by risk or local policy).",
+    "Screening after a known potential exposure (e.g., sexual exposure or occupational needle stick) to identify baseline status.",
+    "Screening at sexually transmitted infection (STI) clinics, community testing events, or substance use treatment settings where patients are at increased risk."
+  ],
+  "example_scenarios": [
+    "A 24-year-old sexually active woman attends an annual well visit; the clinician orders an HIV screening ELISA (G0433) as part of routine preventative screening.",
+    "A 29-year-old pregnant patient presents for first prenatal visit; the obstetrical clinic orders HIV screening (G0433) to detect maternal infection early for treatment and prevention of perinatal transmission.",
+    "A healthcare worker has a reported percutaneous exposure to a patient’s blood; the worker’s employer orders baseline HIV screening (G0433) and documents plan for follow-up testing."
+  ],
+  "related_diagnoses": [
+    "Z11.4 - Encounter for screening for human immunodeficiency virus (HIV)",
+    "Z20.2 - Contact with and (suspected) exposure to human immunodeficiency virus [HIV]",
+    "Z72.51 - High‑risk sexual behavior",
+    "O98.7 - Human immunodeficiency virus [HIV] disease complicating pregnancy, childbirth and the puerperium (relevant when screening/management in pregnancy)",
+    "R75 - Inconclusive laboratory evidence of human immunodeficiency virus [HIV] (used in follow-up/diagnostic contexts)"
+  ],
+  "billing_considerations": "G0433 is a screening code (preventive) — payers may require it be billed as screening (ICD Z11.4) rather than diagnostic; if the test is ordered for diagnostic reasons (symptoms or follow-up of a known exposure), use the appropriate diagnostic lab CPT codes or payer-specified code. Some commercial plans and labs prefer CPT lab codes (e.g., antibody or antigen/antibody CPT codes) instead of the G-code—verify payer policy. Reactive screening results require separate confirmatory assays (e.g., HIV-1/HIV-2 differentiation assay or nucleic acid test) that are billed separately and are not bundled with G0433. Common denial reasons: inappropriate use of screening code when diagnostic indication documented, missing/incorrect ICD-10 screening code, duplicate billing (laboratory bills CPT while provider bills G-code), lack of documentation of medical necessity when screening frequency exceeds payer limits, or failure to follow confirmatory testing algorithms. If an E/M visit occurs the same day, use modifier 25 on the E/M when documentation shows a separately identifiable service; do not use modifier 25 to bypass payer rules for bundling of lab tests into preventive visits if payer policy prohibits separate payment.",
+  "documentation_requirements": "Order and indication (screening vs diagnostic) documented in the chart; relevant ICD-10 code supporting screening (e.g., Z11.4) or diagnostic reason if not screening; informed consent for HIV testing where state/local law requires it; risk assessment or exposure history when applicable; date and time of specimen collection and type of specimen; lab method (EIA/ELISA) and result recorded; plan for follow-up and confirmatory testing if result reactive (including orders for confirmatory assay and counseling/referral notes); performing facility/lab CLIA status (if required by payer) and ordering provider NPI and signature.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable evaluation and management service by the same physician on the same day (when applicable and documented).",
+    "26/TC - Professional component/Technical component (rare for routine lab tests but may apply when separate physician interpretation is billed apart from the lab; verify payer rules).",
+    "QW - CLIA waived test modifier (used with some payers/labs to indicate a CLIA-waived test was performed; applicability varies by payer).",
+    "59 or XS - Distinct procedural service modifier (rare; use only if services are truly distinct and documentation supports modifier per payer guidance)."
+  ],
+  "frequency_limitations": "Follow payer-specific frequency policies. CDC guidance: at least once for all adolescents/adults and at least annually for persons at increased risk; pregnant persons screened at first prenatal visit and again in the third trimester if at high risk or in high-prevalence areas. Medicare/commercial payers may limit routine screening frequency (commonly once per 12 months for average-risk patients) or allow more frequent screening for documented high-risk or exposure events — check each payer’s preventive services and laboratory coverage rules before billing.",
+  "typical_settings": [
+    "Primary care/Family medicine/OB-GYN outpatient clinics",
+    "Public health clinics and sexually transmitted infection (STI) clinics",
+    "Hospital outpatient laboratories and emergency departments (when screening or baseline testing is indicated)",
+    "Community screening events, mobile testing sites, and walk-in clinics"
+  ]
+}

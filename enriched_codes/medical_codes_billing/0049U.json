@@ -1,0 +1,39 @@
+{
+  "code": "0049U",
+  "short_description": "Npm1 gene analysis quan",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0049U is a PLA (Proprietary Laboratory Analyses) molecular diagnostic code that represents a quantitative assay for detecting and measuring mutations in the NPM1 (nucleophosmin 1) gene. The test reports presence/absence of NPM1 mutations and provides a quantitative mutant allele fraction (MAF) usually by targeted next‑generation sequencing (NGS) or allele‑specific PCR to support diagnosis, prognostic stratification, and minimal residual disease (MRD) monitoring in myeloid neoplasms.",
+  "clinical_context": "NPM1 mutation testing is most commonly used in the evaluation and management of acute myeloid leukemia (AML). Detection of an NPM1 mutation at diagnosis informs prognosis and can influence risk stratification and treatment planning; quantitative measurement of mutation burden is used for MRD surveillance after induction/consolidation therapy and to detect early relapse. The assay complements morphology, flow cytometry, and cytogenetics in comprehensive workup of suspected or known myeloid malignancies.",
+  "common_use_cases": [
+    "Initial molecular workup of newly diagnosed acute myeloid leukemia (AML) to determine NPM1 mutation status for prognostic stratification.",
+    "Quantitative MRD monitoring in a patient with known NPM1‑mutated AML during remission surveillance or after therapy to detect early molecular relapse.",
+    "Assessment of residual disease prior to hematopoietic stem cell transplantation to guide transplant timing and conditioning intensity.",
+    "Clarification of ambiguous bone marrow morphology or flow cytometry when a molecular marker (NPM1) could confirm clonal myeloid disease."
+  ],
+  "example_scenarios": [
+    "A 58‑year‑old patient presents with pancytopenia and 30% blasts on bone marrow. NPM1 quantitative testing (0049U) is ordered on diagnostic marrow to detect a mutation that would support an AML diagnosis and inform prognosis.",
+    "A 45‑year‑old patient with previously NPM1‑mutated AML who achieved morphological remission after induction therapy is undergoing scheduled MRD surveillance. The lab performs the quantitative NPM1 assay to detect low‑level persistent disease (reported as mutant allele fraction).",
+    "A 62‑year‑old patient in first remission is evaluated prior to allogeneic stem cell transplant. Quantitative NPM1 testing is performed to document MRD status and help transplant risk assessment."
+  ],
+  "related_diagnoses": [
+    "C92.0 — Acute myeloblastic leukemia not having achieved remission",
+    "C92.1 — Acute myeloblastic leukemia in remission",
+    "C92.4 — Acute myelomonocytic leukemia",
+    "D46.9 — Myelodysplastic syndrome, unspecified (when molecular testing used to evaluate progression or transformation)"
+  ],
+  "billing_considerations": "0049U is a PLA/test‑specific molecular code; coverage and reimbursement vary by payer. Many commercial payers and some Medicare contractors will require the specific test name, CLIA certification of performing lab, and medical necessity documentation. Common denials arise from: using a non‑specific molecular panel code instead of the PLA code; lack of documented indication (diagnosis or MRD rationale); payer policy excluding proprietary tests; or duplicate billing when a broader molecular panel already includes NPM1. PLA codes may not be recognized by all payers — some adjudicate them as unlisted molecular tests (CPT 81479) or require prior authorization. Ensure lab NPI, test methodology, and specimen source are reported; bill only once per specimen unless repeat testing is medically indicated.",
+  "documentation_requirements": "Medical record must include: clinical indication supporting test (new AML diagnosis, MRD surveillance, pre‑transplant assessment, suspected relapse), ordering physician signature and date, specimen type and collection date/time, test requisition with diagnosis code, laboratory report with methodology (NGS/PCR), result including mutant allele fraction or quantitative result, interpretation of clinical significance, and CLIA accreditation of performing laboratory. For consecutive MRD tests, documentation should state clinical purpose/frequency and how results will alter management.",
+  "common_modifiers": [
+    "TC — Technical component (use only if the performing laboratory bills separately for technical component and another party bills the professional interpretation).",
+    "26 — Professional component (report when a pathologist or molecular specialist separately bills for interpretation/reporting distinct from the performing lab's technical work).",
+    "90 — Reference laboratory (used when billing provider is submitting charges on behalf of a third‑party reference lab; many payers prefer the performing lab bill directly).",
+    "91 — Repeat clinical diagnostic laboratory test (use if a medically necessary repeat test is performed on the same day on the same patient)."
+  ],
+  "frequency_limitations": "There is no single nationwide Medicare frequency limit specific to 0049U; payers commonly require documentation of medical necessity for serial MRD testing and may limit frequency (for example, post‑induction, post‑consolidation, and then at defined surveillance intervals). Commercial carriers or local coverage determinations (LCDs) may require prior authorization or restrict routine surveillance frequency. Repetitive testing without documented change in clinical status or management rationale is a common basis for denials.",
+  "typical_settings": [
+    "Reference molecular diagnostic laboratory performing specialized NGS or AS‑PCR assays",
+    "Hospital or academic medical center molecular pathology laboratory",
+    "Hospital outpatient laboratory associated with hematology/oncology services",
+    "Sent‑out testing from physician office/oncology clinic to an outside CLIA‑certified lab"
+  ]
+}

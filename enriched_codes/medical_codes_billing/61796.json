@@ -1,0 +1,39 @@
+{
+  "code": "61796",
+  "short_description": "SRS cranial lesion simple",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 61796 describes the delivery component of stereotactic radiosurgery (SRS) for a 'simple' cranial lesion. It represents the procedural billing for a single-session (or single-course) highly conformal, high‑dose radiation treatment to a localized intracranial target using stereotactic localization and image guidance; planning, immobilization and physics services are billed separately as appropriate.",
+  "clinical_context": "Stereotactic radiosurgery is used to treat small, well‑defined intracranial lesions (benign or malignant) when a high ablative radiation dose with steep dose fall‑off is desired to spare surrounding normal brain. Typical indications include single brain metastasis, small primary brain tumors, certain benign neoplasms (e.g., vestibular schwannoma), and some vascular malformations or functional targets. SRS is an alternative to open surgery for patients who are poor surgical candidates or when lesion location makes surgery high‑risk.",
+  "common_use_cases": [
+    "Treatment of a single, small brain metastasis (solitary intracranial metastatic deposit) with single‑fraction SRS.",
+    "SRS for a small primary brain tumor (e.g., low‑volume glioma or meningioma) in a patient not undergoing open resection.",
+    "Ablative radiosurgery for a small vestibular schwannoma or other benign cranial neoplasm where precise dose delivery is required.",
+    "SRS for radiosensitive intracranial lesions where surgical approach is infeasible due to location or patient comorbidity."
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old patient with a 1.5 cm solitary metastasis to the left parietal lobe from lung cancer; after multidisciplinary review, stereotactic radiosurgery is performed to deliver a single high‑dose fraction to the lesion — CPT 61796 is used to bill the SRS delivery.",
+    "A 48‑year‑old patient with a 1.2 cm vestibular schwannoma causing hearing changes but deemed high risk for surgical resection; the radiation oncologist prescribes single‑session SRS with frameless immobilization and image guidance; 61796 is billed for the treatment delivery."
+  ],
+  "related_diagnoses": [
+    "C79.31 - Secondary malignant neoplasm of brain and cerebral meninges (brain metastasis)",
+    "C71.9 - Malignant neoplasm of brain, unspecified",
+    "D33.3 - Benign neoplasm of brain",
+    "D35.2 - Benign neoplasm of pituitary gland (when applicable for small sellar lesions)",
+    "D43.0 - Neoplasm of uncertain behavior of brain"
+  ],
+  "billing_considerations": "61796 represents the treatment delivery portion of cranial SRS; treatment planning (simulation, dosimetry, and physics), image guidance, and any immobilization devices or anesthesia may be billed separately using the appropriate radiation therapy and ancillary codes — however payer policies vary and some payers bundle planning and delivery. Verify whether the payer requires prior authorization for SRS, whether they distinguish 'simple' versus 'complex' SRS (different CPTs may apply), and whether multiple lesions require separate reporting or caps on payment. Common denials arise from insufficient documentation of medical necessity, lack of plan/target documentation, billing SRS when the treatment delivered was fractionated stereotactic radiotherapy (SRT) instead of single‑fraction SRS, duplicate billing for planning/delivery, and failure to use the correct professional (26) or technical (TC) component modifiers when appropriate.",
+  "documentation_requirements": "Medical record must support medical necessity and include: indication and relevant history, diagnostic imaging with lesion size/location, multidisciplinary decision or radiation oncology consult, informed consent, simulation/siting/imaging used for stereotactic localization, immobilization method, detailed treatment plan (target contour, margins, prescribed dose and fractionation, isodose line), physics plan approval, treatment delivery record (dates, image guidance verification, beam parameters), and post‑treatment notes. Prior authorization and correspondence should be retained when required by payer.",
+  "common_modifiers": [
+    "26 - Professional component (when billing only the physician interpretation/management portion)",
+    "TC - Technical component (when billing only the technical delivery/equipment portion)",
+    "59 or X{E,B,U} - Distinct procedural service modifiers when another unrelated procedure is performed on the same date (use per payer guidance)",
+    "RT / LT - Right or left laterality modifiers when payer requires laterality reporting"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require documentation of medical necessity and often prior authorization for SRS. SRS is typically a single high‑dose fraction or a very limited number of fractions; if treatment is delivered in multiple fractions (stereotactic radiotherapy, SRT), different coding or modifiers may apply. Payers may limit the number of lesions covered per session or require justification for retreatment; check individual payer policies for allowed frequency, intervals for retreatment, and lesion‑count rules.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department (RTDN/OPD)",
+    "Free‑standing radiation therapy center / freestanding radiation oncology facility",
+    "Academic medical center / tertiary care hospital",
+    "Comprehensive cancer center with stereotactic radiosurgery capability"
+  ]
+}

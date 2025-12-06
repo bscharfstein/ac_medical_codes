@@ -1,0 +1,39 @@
+{
+  "code": "0036U",
+  "short_description": "Xome tum & nml spec seq alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0036U is a proprietary laboratory (PLA) molecular pathology/sequencing code that describes a paired tumor-and-normal specimen exome sequencing analysis using next-generation sequencing (NGS) methodologies. The service includes laboratory processing, sequencing of the coding regions (exome) from both tumor and matched normal tissue (or blood), bioinformatic analysis to identify somatic and germline variants, and generation of a clinical report summarizing actionable findings.",
+  "clinical_context": "This test is used in oncology to comprehensively profile a patient’s tumor while distinguishing somatic mutations from germline variants by comparing tumor DNA to a matched normal sample. It helps identify potentially actionable genomic alterations (single nucleotide variants, indels, copy-number changes, and certain structural events) to guide targeted therapy selection, clinical trial eligibility, prognostication, and assessment of resistance mechanisms after therapy.",
+  "common_use_cases": [
+    "Comprehensive molecular profiling of advanced or metastatic solid tumors to identify actionable targets when limited or no actionable results were found on smaller gene panels.",
+    "Assessment of mechanisms of acquired resistance in a patient with tumor progression after targeted therapy (paired tumor–normal sequencing can reveal new somatic changes).",
+    "Evaluation of a tumor of unknown primary to find molecular clues for tissue of origin or therapy selection.",
+    "Prior to enrollment in comprehensive genomic-medicine clinical trials that require broad genomic characterization."
+  ],
+  "example_scenarios": [
+    "A 62-year-old with metastatic non–small cell lung cancer whose single-gene/limited panel testing was negative; the oncologist orders paired tumor-normal exome sequencing to search for rare actionable mutations or trial-matching alterations.",
+    "A 48-year-old with recurrent colorectal cancer who progressed on anti-EGFR therapy. Physician orders tumor and normal exome sequencing to identify secondary resistance mutations and to distinguish somatic changes from germline variants.",
+    "A 55-year-old with an undifferentiated metastatic malignancy where standard pathologic workup is inconclusive; tumor-normal exome sequencing is ordered to help identify a probable tissue of origin or actionable biomarkers for targeted therapy."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung",
+    "C18.9 — Malignant neoplasm of colon, unspecified",
+    "C50.919 — Malignant neoplasm of unspecified site of unspecified female breast",
+    "C79.31 — Secondary malignant neoplasm of liver and intrahepatic bile duct",
+    "D49.1 — Neoplasm of uncertain behavior of digestive organs (or other neoplasm codes when diagnosis uncertain)"
+  ],
+  "billing_considerations": "0036U is a PLA code; coverage and payment are payer-specific. Verify that the performing laboratory is CLIA-certified and that the payer recognizes and reimburses the PLA code. Many payers require documentation of medical necessity (e.g., advanced/metastatic disease, previous testing results, impact on treatment decisions) and prior authorization. Common denials arise from lack of appropriate diagnosis linkage, absence of a matched normal specimen, billing of overlapping molecular tests (duplicate panels) without clinical justification, or failure to follow payer-specific billing rules. Some payers consider large-panel exome tests investigational or non-covered for initial diagnostic use; check local coverage determinations (LCDs)/molecular diagnostic policies (e.g., MolDx). Because PLA codes often represent bundled testing (technical + professional components), applying TC/26 modifiers may not be appropriate unless the payer requires separation; follow payer guidance.",
+  "documentation_requirements": "Order requisition with clinical indication and relevant history (stage, prior therapies, diagnostic uncertainty), pathology report confirming tumor type and specimen adequacy, specimen source and date/time of collection for both tumor and matched normal samples, documentation of informed consent if germline/incidental findings may be reported, prior molecular testing results (if any), and the laboratory final report including methodology, coverage statistics, identified variants with clinical interpretation/actionability, and recommendations. Retain shipping and chain-of-custody documentation for specimens.",
+  "common_modifiers": [
+    "59 — Distinct procedural service: when a separate, unrelated molecular test is performed on the same date and clinical justification exists (use sparingly and per payer rules).",
+    "91 — Repeat clinical diagnostic laboratory test: if the exact test is legitimately repeated for new specimen or verification; only when payer allows repeat billing.",
+    "26/TC — Professional/technical component separation: not commonly used with PLA codes because many are bundled; apply only if the payer specifically requires separate billing of professional and technical components."
+  ],
+  "frequency_limitations": "Frequency and medical necessity criteria vary by payer. Medicare/MAC MolDx programs and many private payers often limit broad exome-level tumor profiling to patients with advanced, metastatic, or recurrent cancers when results could impact treatment decisions or trial eligibility; initial early-stage cancers or routine screening are often non-covered. Repeat testing typically requires documented change in clinical status (e.g., progression after therapy) and prior authorization; unrestricted repeat billing is commonly denied. Always check payer LCDs and prior authorization requirements before ordering.",
+  "typical_settings": [
+    "Reference (commercial) molecular diagnostic laboratories and specialty anatomic pathology labs",
+    "Academic medical centers and comprehensive cancer centers",
+    "Hospital outpatient laboratories (specimen sent to reference lab)",
+    "Large oncology clinics or molecular tumor boards (sample collected in clinic and sent to testing lab)"
+  ]
+}

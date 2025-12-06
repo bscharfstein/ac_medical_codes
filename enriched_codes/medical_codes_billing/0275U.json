@@ -1,0 +1,41 @@
+{
+  "code": "0275U",
+  "short_description": "Hem heprn nduc trmbctpna srm",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0275U is a proprietary laboratory (PLA) code for a serum assay to detect antibodies associated with heparin‑induced thrombocytopenia (HIT) — commonly assays that detect anti‑PF4/heparin antibodies or other HIT‑associated antibodies using an ELISA or similar immunoassay platform. The code represents the laboratory analytic service performed on a serum specimen to aid in the diagnosis of HIT and does not by itself convey the clinical interpretation or confirmatory functional testing.",
+  "clinical_context": "This test is ordered when there is clinical suspicion of HIT after exposure to heparin (unfractionated or low‑molecular‑weight), typically when a patient has a >30–50% drop in platelet count or new thrombosis occurring within days of heparin exposure. The immunoassay is used as an initial screen because it is sensitive for anti‑PF4/heparin antibodies; positive results often require confirmation with a functional platelet activation assay (e.g., serotonin release assay) and correlation with the clinical 4Ts score before changing anticoagulation.",
+  "common_use_cases": [
+    "Evaluation of an unexplained platelet count drop in a hospitalized patient with recent heparin exposure",
+    "Workup of new or worsening thrombosis (DVT/PE) in the setting of recent heparin use",
+    "Pre‑operative or peri‑procedural testing when HIT is suspected and future heparin use must be avoided",
+    "Screening test prior to switching anticoagulation from heparin to a non‑heparin alternative when HIT is possible",
+    "As part of an algorithmic diagnostic approach: immunoassay screen followed by confirmatory functional assay if positive"
+  ],
+  "example_scenarios": [
+    "A 67‑year‑old postoperative patient who received unfractionated heparin prophylaxis develops a 60% fall in platelet count on post‑op day 6; clinician orders 0275U to detect anti‑PF4/heparin antibodies as part of HIT evaluation.",
+    "A 54‑year‑old patient on LMWH for acute coronary syndrome develops new unilateral leg swelling and thrombocytopenia; 0275U is ordered as the initial immunoassay screen for HIT antibodies prior to changing anticoagulation.",
+    "An outpatient with recent dialysis using heparin presents with petechiae and platelet drop; the outpatient clinic sends serum for the 0275U HIT antibody test to a reference laboratory to guide immediate management."
+  ],
+  "related_diagnoses": [
+    "D75.82 — Heparin‑induced thrombocytopenia (HIT)",
+    "D69.6 — Thrombocytopenia, unspecified (used when thrombocytopenia is documented but etiology pending)",
+    "I82.4x — Acute embolism and thrombosis of veins (e.g., deep vein thrombosis) associated with suspected HIT",
+    "I26.x — Pulmonary embolism (when thrombosis and HIT are suspected)",
+    "T45.515A — Adverse effect of low‑molecular‑weight heparin, initial encounter (or other medication‑induced adverse effect codes when relevant)"
+  ],
+  "billing_considerations": "0275U is a PLA (proprietary laboratory) code; payer acceptance and reimbursement vary — some payers or Medicare contractors may not recognize all PLA codes or may require provider/lab to submit additional test description and manufacturer information. Immunoassays for HIT are screening tests and may be denied if documentation lacks clinical suspicion (e.g., no heparin exposure, no platelet count trend, low 4Ts score). Functional confirmatory testing (e.g., SRA) is a separate test (different code) and may be required for definitive diagnosis; do not double‑bill the same service. Common denials arise from missing clinical indication, lack of recent platelet counts/heparin exposure documentation, or payer policy excluding certain proprietary tests. Venipuncture (CPT 36415) is sometimes bundled with lab charges — verify payer rules before billing separately.",
+  "documentation_requirements": "Medical record must document recent heparin exposure (type and dates), serial platelet counts with magnitude/timing of drop, clinical reasoning (e.g., 4Ts score or narrative explaining suspicion), indication for the test, specimen type (serum), test ordered and performing lab (if reference lab used), and the result with clinician interpretation and subsequent management decisions. For payer medical necessity review include date/time of heparin administration, dates of platelet counts, and any imaging or evidence of thrombosis if present.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory: when the performing laboratory is not the billing physician laboratory",
+    "91 — Repeat clinical diagnostic laboratory test: when the exact same test is repeated on the same day for valid clinical reasons",
+    "TC/26 — Technical/Professional component: rarely used for standalone lab tests but may apply if split billing is performed (confirm payer rules)",
+    "QW — CLIA waived test modifier: generally not applicable for specialized HIT assays but included to note that CLIA status affects billing"
+  ],
+  "frequency_limitations": "No universal Medicare frequency limit exists for HIT immunoassays; coverage is based on medical necessity. Many payers require documentation of a clinical indication (e.g., platelet fall, timing of heparin exposure, or intermediate/high 4Ts score) before payment. Repeat testing should be clinically justified (e.g., persistent suspicion, changing clinical status) — routine serial screening without new clinical information may be denied.",
+  "typical_settings": [
+    "Hospital inpatient laboratory (testing ordered during admission)",
+    "Hospital outpatient/ED laboratory (evaluation of suspected HIT in ED or clinic)",
+    "Reference / commercial clinical laboratory (many PLA tests are performed at centralized labs)",
+    "Physician office laboratory / hospital clinic (if the office sends serum to reference lab for testing)"
+  ]
+}

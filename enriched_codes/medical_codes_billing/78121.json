@@ -1,0 +1,40 @@
+{
+  "code": "78121",
+  "short_description": "Red cell mass multiple",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 78121 describes a red cell mass study using radioisotope-labeled red blood cells with multiple timed blood samples to calculate total red cell mass (RCM) and often plasma volume. The procedure quantifies circulating red cell volume (commonly using Cr-51 or technetium-labeled RBCs), and results are reported as measured RCM and comparison to predicted/normal values.",
+  "clinical_context": "Red cell mass determination is performed when differentiation between true erythrocytosis (increased red cell mass) and relative erythrocytosis (decreased plasma volume) or to quantify anemia/blood loss is required. It helps diagnose conditions such as polycythemia vera versus secondary causes of erythrocytosis, assess blood volume status in complex anemia cases, and guide management decisions (phlebotomy, cytoreductive therapy or further hematology workup).",
+  "common_use_cases": [
+    "Evaluation of suspected polycythemia vera or unexplained erythrocytosis to confirm increased red cell mass",
+    "Distinguishing absolute erythrocytosis from relative (dehydration) in patients with elevated hemoglobin/hematocrit",
+    "Quantification of red cell mass/plasma volume in patients with complex or refractory anemia to assess true blood volume status",
+    "Pre-therapeutic assessment when precise red cell mass is required for dosing or planning (e.g., hematology management)"
+  ],
+  "example_scenarios": [
+    "A 58-year-old male with hemoglobin 19.2 g/dL and hematocrit 58% after smoking and COPD evaluation — RBC mass study is ordered to distinguish polycythemia vera from secondary erythrocytosis.",
+    "A 42-year-old woman with persistent symptoms and a hematocrit of 52% but signs of volume depletion — multiple-sample red cell mass measurement is obtained to determine if the elevation is relative (low plasma volume) versus absolute increase in RBC mass.",
+    "A 70-year-old patient with chronic anemia where hemoglobin does not correlate with clinical blood loss; a red cell mass study is performed to quantify true RBC mass and direct further hematology workup."
+  ],
+  "related_diagnoses": [
+    "D45 - Polycythemia vera",
+    "D75.1 - Secondary polycythemia (erythrocytosis)",
+    "D62 - Acute posthemorrhagic anemia",
+    "D64.9 - Anemia, unspecified",
+    "R71.8 / R71.9 - Other/unspecified abnormality of red blood cells (used variably when describing erythrocytosis)"
+  ],
+  "billing_considerations": "This test is a nuclear medicine/blood volume procedure and may be billed with separate technical (TC) and professional (26) components if the provider bills them separately; confirm whether the performing entity bills globally. Radiopharmaceuticals may be billed separately per payer rules. Verify whether the payer considers this a laboratory test or a nuclear medicine procedure—coverage, allowable rates, and place-of-service rules may differ. Common denials arise from lack of documented medical necessity, missing physician order, insufficient clinical indication (e.g., routine polycythemia screening without prior workup), or billing the radiopharmaceutical incorrectly. If additional imaging or nuclear procedures are performed same day, use appropriate modifiers (e.g., 59) only when services are distinct and supported by documentation. Consult payer-specific LCDs for coverage criteria (Medicare contractors may require specific indications and limit repeat testing).",
+  "documentation_requirements": "Medical record must include: (1) a clear clinical indication and rationale for measuring red cell mass (why other tests are insufficient), (2) physician order for the procedure, (3) details of the technique (isotope used, activity administered), timing and labeling of multiple blood samples, and calculations/formulae used to derive RCM and plasma volume, (4) numeric results with comparison to predicted/normal values and interpretive statement, and (5) signed interpretation by the performing physician/qualified provider. Retain logs of radiopharmaceutical dose and waste per radiation safety rules where applicable.",
+  "common_modifiers": [
+    "26 - Professional component: use when physician interpretation is billed separately from the technical component",
+    "TC - Technical component: use when the facility/technician bills for equipment, radiopharmaceuticals and technical work only",
+    "59 (or X{EPSU} modifier per payer guidance) - Distinct procedural service if another separate nuclear medicine or lab procedure was done the same day and documentation supports distinctness",
+    "RT/LT - Not typically applicable for blood-volume studies (used for lateralized procedures only) but verify payer rules"
+  ],
+  "frequency_limitations": "No universal national Medicare frequency edit for 78121, but many payers require documentation of medical necessity for repeat studies and may limit repeats to specific clinical intervals. Local Coverage Determinations (LCDs) or medical policies may require prior conservative workup (e.g., CBC, EPO level, oxygenation studies) before granting coverage. Repeats within a short period (days to weeks) without new clinical justification often deny as not medically necessary.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine or radiology department",
+    "Inpatient hospital when ordered for hospitalized patients",
+    "Independent diagnostic testing facility (IDTF) or outpatient imaging center with nuclear medicine capability",
+    "Specialized clinical laboratory/nuclear medicine lab associated with a hematology service (occasionally in larger physician offices with nuclear medicine capability)"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "A9608",
+  "short_description": "Flotufolastat f18 diag 1 mci",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9608 is an HCPCS Level II code for flotufolastat F-18, a positron-emitting diagnostic radiopharmaceutical, billed per millicurie (1 mCi). It represents the drug/supply portion of an F-18 PET radiotracer dose used to perform diagnostic PET imaging (radiopharmaceutical material only) and is reported in addition to the PET imaging procedure code.",
+  "clinical_context": "Flotufolastat F-18 is used as an F-18 PET radiotracer for diagnostic imaging — commonly as a PSMA-targeted agent in the evaluation of prostate cancer to detect and localize primary, recurrent, or metastatic disease. The imaging helps guide staging, detect sites of biochemical recurrence, and inform eligibility for PSMA-targeted therapies; exact clinical indications and coverage depend on FDA labeling and payer policy.",
+  "common_use_cases": [
+    "Localization of recurrent prostate cancer in a patient with rising PSA after prostatectomy or radiation (biochemical recurrence).",
+    "Staging in a newly diagnosed high-risk prostate cancer patient to detect nodal or distant metastases.",
+    "Restaging to evaluate for metastatic disease progression when conventional imaging is equivocal.",
+    "Imaging to determine eligibility or target selection for PSMA-targeted radionuclide therapy."
+  ],
+  "example_scenarios": [
+    "A 68-year-old man post-radical prostatectomy with a rising PSA of 0.8 ng/mL. Provider orders PSMA PET using flotufolastat F-18 to identify potential sites of local recurrence or metastasis prior to salvage therapy—A9608 billed for the radiopharmaceutical (units corresponding to mCi administered) plus the PET scan CPT.",
+    "A 74-year-old man newly diagnosed with high-risk prostate cancer (Gleason 9, PSA 28 ng/mL). Multidisciplinary team requests F-18 PSMA PET to assess for nodal and distant disease to guide treatment planning—A9608 billed for the agent; imaging and interpretation billed separately.",
+    "A 65-year-old with prior prostate cancer therapy and rising PSA where conventional CT and bone scan are inconclusive; provider orders F-18 PSMA PET to clarify disease extent prior to systemic therapy decisions—A9608 reported for the radiopharmaceutical dose."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "R97.2 - Elevated prostate specific antigen [PSA]",
+    "Z85.46 - Personal history of malignant neoplasm of prostate",
+    "C79.51 - Secondary malignant neoplasm of bone and bone marrow (common metastatic site)",
+    "C79.82 - Secondary malignant neoplasm of liver (when evaluating suspected metastasis)"
+  ],
+  "billing_considerations": "A9608 describes only the radiopharmaceutical (billed per mCi) and must be billed separately from the PET imaging procedure (CPT codes for PET tumor imaging). Unit reporting must reflect the actual amount dispensed/used (and/or wasted) and comply with payer rules; do not double-bill the radiopharmaceutical if it is included in a bundled payment. Prior authorization is commonly required; many payers have specific medical necessity criteria (e.g., PSA thresholds, prior imaging results). Common denials arise from lack of prior authorization, insufficient documentation of medical necessity, incorrect units (billing full vial rather than mCi administered), or failure to report discarded/wasted amounts appropriately.",
+  "documentation_requirements": "Medical record must include: clinical indication/diagnosis supporting medical necessity (e.g., PSA trend, prior imaging), ordering physician’s signed order, date/time of radiopharmaceutical administration, total dose administered in mCi, lot number and manufacturer, route of administration, patient consent if required, PET acquisition and interpretation report signed by the interpreting physician, and documentation of any unused/wasted portion (if applicable). Retain pharmacy compounding/dosing records.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/not administered (use if applicable and allowed by payer) when reporting discarded portion of single-dose vial",
+    "JZ - No drug wastage (if applicable and payer accepts) to indicate no amount discarded",
+    "26 - Professional component (use on PET technical/professional CPTs when applicable; not typically appended to A9608 itself)",
+    "TC - Technical component (used on imaging CPTs when facility bills technical component; not usually used on the radiopharmaceutical A-code)"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer and LCD/MCD. Medicare and many commercial payers may restrict use to specific clinical situations (e.g., biochemical recurrence or staging of high-risk prostate cancer) and may limit repeat imaging unless there is a meaningful change in clinical status that would affect management. Prior authorization is frequently required; repeated scans without new clinical indication are often denied.",
+  "typical_settings": [
+    "Hospital outpatient radiology/nuclear medicine department",
+    "Freestanding PET/CT imaging center",
+    "Academic medical center or cancer center nuclear medicine",
+    "Outpatient imaging centers affiliated with urology/oncology practices"
+  ]
+}

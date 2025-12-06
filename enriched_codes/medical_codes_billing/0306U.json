@@ -1,0 +1,40 @@
+{
+  "code": "0306U",
+  "short_description": "Onc mrd nxt-gnrj alys 1st",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0306U is a proprietary laboratory (PLA) CPT code that reports a next-generation sequencing (NGS)–based assay to detect and quantify minimal residual disease (MRD) in oncology patients. The test identifies and measures tumor-specific nucleic acid variants (DNA/RNA) at very low allele frequencies to assess treatment response or early relapse risk.",
+  "clinical_context": "MRD testing by NGS is used primarily in hematologic malignancies (for example acute leukemias, chronic lymphoid leukemias, multiple myeloma and some lymphomas) to detect residual cancer cells after therapy, guide post-remission treatment decisions, and inform prognosis. It complements morphologic and flow cytometry assessment and can detect disease below the sensitivity of conventional methods, enabling earlier therapeutic intervention or de-escalation when appropriate.",
+  "common_use_cases": [
+    "Post-induction or post-consolidation MRD assessment to determine depth of response and guide further therapy (e.g., transplant or maintenance decisions).",
+    "Surveillance testing during remission to detect molecular relapse earlier than clinical or radiographic signs.",
+    "Baseline tumor mutation profiling to establish patient-specific molecular markers for subsequent MRD tracking.",
+    "Confirmatory testing when flow cytometry or cytomorphology are equivocal but clinical concern for residual disease remains."
+  ],
+  "example_scenarios": [
+    "A 7-year-old child with B-cell acute lymphoblastic leukemia (ALL) in clinical remission after induction chemotherapy; physician orders NGS MRD testing to quantify residual leukemic clones and decide whether patient should intensify therapy.",
+    "A 62-year-old patient with multiple myeloma after autologous stem cell transplant; oncologist orders NGS-based MRD to determine if the patient has achieved MRD-negative status and whether maintenance lenalidomide dosing can be adjusted.",
+    "A patient with acute myeloid leukemia (AML) who achieved morphologic complete remission but has ambiguous flow cytometry findings; clinician orders the NGS MRD assay to look for persistent molecular disease before proceeding to allogeneic transplant."
+  ],
+  "related_diagnoses": [
+    "C91.0 — Acute lymphoblastic leukemia (ALL)",
+    "C92.0 — Acute myeloblastic leukemia (AML)",
+    "C90.0 — Multiple myeloma",
+    "C83.* — Non-Hodgkin lymphoma (selected subtypes monitored with MRD)",
+    "D46.* — Myelodysplastic syndromes (when molecular MRD assays are used for progression monitoring)"
+  ],
+  "billing_considerations": "0306U is a PLA/molecular pathology-type code reported by the performing laboratory. Verify payer-specific coverage policies — many payers require documentation of medical necessity and may restrict routine surveillance testing without clinical justification or prior authorization. Confirm whether there are companion/add-on codes (e.g., codes for additional targets or repeat analyses) and do not duplicate billing with other molecular or cytogenetic panels that include the same analytes. Ensure claims use the performing laboratory's CLIA number and follow payer guidance for LDTs; common denial reasons include lack of supporting diagnosis, absence of prior baseline to justify MRD tracking, incorrect specimen type, billing a non-validated use (e.g., solid tumor application if the assay is validated only in hematologic malignancies), and missing preauthorization when required.",
+  "documentation_requirements": "Order must include clinical indication and relevant diagnosis, date and type of specimen collected, prior baseline molecular/genomic profile or statement that baseline markers are not available, physician rationale for MRD testing (e.g., post-induction surveillance, pre-transplant evaluation), signed physician order, and a clear link between test results and treatment plan (e.g., how results will change management). Retain laboratory report with analytical sensitivity, detected variant(s) with allele frequencies, interpretation, and limitations of the assay.",
+  "common_modifiers": [
+    "TC — Technical component (if billing for the laboratory’s technical component separately under specific payer rules)",
+    "26 — Professional component (rare for most high-complexity lab tests but may apply if a separate interpretation fee is billed by a physician)",
+    "91 — Repeat clinical diagnostic laboratory test (use when the exact same test is repeated on the same day for the same patient and the payer accepts modifier 91)",
+    "59 or X{E,P,S,U,G} — Distinct procedural service modifiers (use cautiously; only if reporting an unrelated separate service on same date and supported by documentation)"
+  ],
+  "frequency_limitations": "Medicare and commercial payers commonly require that MRD testing be medically necessary and may limit frequency (for example, denying routine periodic surveillance without documented change in clinical status). Some payers approve MRD testing at key clinical milestones (post-induction, post-consolidation, pre-transplant, or when relapse is suspected) rather than at fixed short intervals; check individual payer policy for specified time frames and prior authorization requirements.",
+  "typical_settings": [
+    "Reference/central molecular diagnostics laboratories",
+    "Academic medical center clinical molecular pathology laboratory",
+    "Hospital outpatient laboratory supporting oncology clinics",
+    "Specialty oncology clinics that send specimens to a certified external lab"
+  ]
+}

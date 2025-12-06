@@ -1,0 +1,40 @@
+{
+  "code": "0307U",
+  "short_description": "Onc mrd nxt-gnrj alys sbsq",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0307U is a PLA (Proprietary Laboratory Analyses) code describing a next‑generation sequencing (NGS)–based oncology assay used to detect and quantify measurable/minimal residual disease (MRD) in cancer patients on a subsequent (follow‑up) specimen. The code represents a lab analytic service that applies NGS technology to identify tumor‑derived variants at low allele fractions for surveillance or therapy‑response monitoring rather than initial tumor characterization.",
+  "clinical_context": "This service is performed to monitor treatment response and detect persistent or recurrent disease at levels below conventional morphology or flow cytometry detection, particularly in hematologic malignancies and some solid tumors where MRD status influences prognosis and management. MRD results can guide decisions about additional therapy, consolidation, transplant timing, or enrollment in clinical trials and are used serially over time to assess disease burden.",
+  "common_use_cases": [
+    "Post‑induction or consolidation surveillance in acute leukemias (e.g., AML/ALL) to detect residual clonal disease after chemotherapy",
+    "Monitoring for relapse after hematopoietic stem cell transplant in patients with hematologic malignancies",
+    "Serial surveillance in multiple myeloma or lymphomas following treatment to detect molecular relapse before clinical or radiographic progression",
+    "Assessing response to targeted therapy in molecularly defined malignancies where low‑level residual disease may predict resistance"
+  ],
+  "example_scenarios": [
+    "A 52‑year‑old patient with acute myeloid leukemia achieves morphologic remission after induction. A peripheral blood specimen is sent 3 months later for NGS‑based MRD testing to detect low‑level residual disease for transplant decision‑making.",
+    "A 40‑year‑old patient with B‑cell acute lymphoblastic leukemia undergoes allogeneic stem cell transplant. Serial bone marrow specimens are sent at scheduled intervals post‑transplant to monitor for MRD via a tumor‑informed NGS panel; this is a follow‑up (subsequent) test after the baseline assay.",
+    "A 67‑year‑old multiple myeloma patient in suspected biochemical relapse has a follow‑up NGS MRD blood test to determine whether low‑level clonal plasma cell DNA is detectable, guiding timing of salvage therapy."
+  ],
+  "related_diagnoses": [
+    "C92.0 — Acute myeloblastic leukemia, not having achieved remission (or more generally AML: C92.0–C92.9 range)",
+    "C91.0 — Acute lymphoblastic leukemia (ALL)",
+    "C90.0 — Multiple myeloma and malignant plasma cell neoplasms",
+    "C83.9 — Non‑Hodgkin lymphoma, unspecified",
+    "Z85.0–Z85.79 — Personal history of malignant neoplasm (used to support surveillance testing)"
+  ],
+  "billing_considerations": "0307U is a PLA lab code and payers may have specific coverage, coding, and payment rules — verify payer policies before billing. Common issues include: (1) Some payers require prior authorization or will deny as not medically necessary without supporting documentation of disease status and treatment timeline; (2) payers may expect an initial (baseline) MRD PLA code for the first test and a different ‘subsequent’ code for follow‑up—do not bill a 'subsequent' code for the baseline specimen; (3) if a payer does not recognize the PLA code, labs may need to bill an appropriate molecular pathology CPT (e.g., 81479 or other molecular codes) or submit the proprietary code with full supporting documentation; (4) bundling: check for edits that may bundle MRD testing with other molecular panels or with pathology services; (5) denials commonly occur for lack of medical necessity, missing linkage to appropriate ICD‑10, or absence of prior baseline test when a payer expects a tumor‑informed approach.",
+  "documentation_requirements": "The medical record should include: (1) specific clinical indication for MRD testing (e.g., post‑induction surveillance, post‑transplant monitoring), (2) relevant diagnosis and staging/treatment history with dates of recent chemotherapy or transplant, (3) specimen type and collection date, (4) documentation of prior (baseline) tumor characterization if this is a tumor‑informed assay, (5) signed laboratory report showing methodology (NGS), limit of detection, variants detected and quantitative results (allele fractions), and an interpretive comment with clinical significance and recommended actions, (6) prior authorization or medical necessity documentation if required by the payer.",
+  "common_modifiers": [
+    "26 — Professional component: used if a physician bills for the professional interpretation separate from the performing laboratory",
+    "TC — Technical component: used if billing entity performed only the technical portion (sequencing) and another provider billed the professional interpretation",
+    "90 — Reference laboratory: sometimes used when specimen is sent to an outside/reference lab (payer dependent)",
+    "59 — Distinct procedural service: rarely applicable, only when a payer requires differentiation that two separate lab services are distinct and unrelated"
+  ],
+  "frequency_limitations": "Medicare and commercial payers commonly require demonstration of medical necessity for repeat MRD testing and may limit frequency to clinically appropriate intervals (e.g., post‑induction, predefined surveillance intervals, or at suspected relapse). There is no universally accepted fixed frequency; prior authorization or coverage policies may specify allowable intervals (for example, only at defined milestones or when a change in management is likely). Check payer‑specific LCDs/NCDs and the performing laboratory’s clinical utility documentation.",
+  "typical_settings": [
+    "Independent/reference clinical molecular laboratories (most common)",
+    "Hospital or health‑system molecular pathology laboratories (hospital outpatient department)",
+    "Academic medical center laboratories involved in oncology care",
+    "Oncology clinics that collect specimens and send to specialized labs for testing"
+  ]
+}

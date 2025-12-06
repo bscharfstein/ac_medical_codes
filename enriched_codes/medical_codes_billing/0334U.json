@@ -1,0 +1,40 @@
+{
+  "code": "0334U",
+  "short_description": "Onc sld orgn tgsa dna 84/+",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0334U is a proprietary molecular pathology (laboratory) code that describes a targeted DNA sequencing assay for oncology performed on solid tumor tissue, evaluating a panel of ~84 or more cancer-related genes to identify somatic mutations, copy number changes, and other DNA alterations. The report typically provides actionable genomic findings used to guide targeted therapy selection, prognosis, and clinical trial eligibility for patients with solid malignancies.",
+  "clinical_context": "This assay is used in precision oncology to characterize the genomic profile of a patient’s solid tumor, identify driver mutations or resistance alterations, and match patients to approved targeted therapies or clinical trials. It is most commonly ordered for patients with advanced, recurrent, or metastatic solid tumors, or for tumors of unknown primary, where genomic information can change management decisions.",
+  "common_use_cases": [
+    "Profiling metastatic or unresectable solid tumors to identify actionable somatic mutations for targeted therapy selection.",
+    "Workup of a tumor of unknown primary to help infer tissue of origin and guide therapy.",
+    "Re-biopsy or molecular testing at progression to detect acquired resistance mutations and inform next-line therapy.",
+    "Screening patients for clinical trial eligibility based on specific genomic alterations."
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with metastatic carcinoma in the liver and no clear primary (unknown primary). The oncologist orders comprehensive tumor panel testing on core biopsy tissue to help determine tissue of origin and identify actionable mutations — 0334U would be billed when the lab performs the targeted DNA panel.",
+    "A 57-year-old patient with advanced non–small cell lung cancer who progressed on first-line therapy. A repeat tumor biopsy is sent for targeted DNA sequencing to look for EGFR T790M or MET amplification to guide second-line targeted therapy — bill 0334U for the assay performed on the tumor tissue.",
+    "A 49-year-old patient with recurrent colorectal adenocarcinoma where the oncologist orders an 84+ gene tumor DNA panel to detect RAS, BRAF, and other alterations to inform targeted therapy or trial options — lab bills 0334U for the test."
+  ],
+  "related_diagnoses": [
+    "C80.1 - Malignant neoplasm without specification of site (cancer of unknown primary)",
+    "C34.90 - Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C50.919 - Malignant neoplasm of unspecified site of unspecified breast",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct"
+  ],
+  "billing_considerations": "0334U is a PLA/unique molecular test code and should be billed by the performing laboratory. Confirm payer-specific coverage policies (e.g., Medicare/LCD MolDx policies) because sequencing panels have variable medical necessity criteria; many payers limit coverage to advanced/metastatic disease or when results will impact treatment. Common denials occur for: testing in early-stage disease without demonstrated need, lack of documentation of metastatic/advanced status, testing performed on inadequate specimen, or missing prior authorization where required. Avoid double-billing the same test under multiple CPT/PLA codes; if additional separate sequencing or reflex testing is medically necessary, document the rationale. Be aware some payers require use of CPT molecular pathology Tier 1/2 codes or will deny PLA codes if not supported by coverage rules.",
+  "documentation_requirements": "Medical record must include: clinical indication and medical necessity (diagnosis, stage or metastatic/recurrent status, and how results will influence management), signed test order, pathology report with specimen type and tumor site, specimen adequacy and tumor cellularity assessment (minimum tumor fraction or note of microdissection), informed consent if germline testing is possible/likely, and final molecular report with interpretation. For Medicare/local policies, include evidence patient has advanced/metastatic disease or has exhausted standard therapies when required. Maintain CLIA accreditation and test method validation documents (lab side) to support reimbursement if requested.",
+  "common_modifiers": [
+    "TC (Technical component) — used if billing only the laboratory technical portion and payer requires split billing.",
+    "26 (Professional component) — used if a separate professional (interpretive) component is billed by a physician/lab director.",
+    "90 (Reference laboratory) — sometimes used when the test is performed by an outside reference lab (payer-specific).",
+    "59 (Distinct procedural service) — rarely used; only when another distinct procedure would otherwise be considered bundled and documentation supports separate service."
+  ],
+  "frequency_limitations": "Coverage/frequency varies by payer: many Medicare LCDs and commercial policies limit comprehensive tumor profiling to patients with advanced, recurrent, or metastatic solid tumors and may restrict testing to one assay per primary tumor or per episode of care unless new clinical events (e.g., progression) justify repeat testing. Prior authorization is increasingly required. Check local coverage determinations (MolDx) and commercial payer policies for specifics.",
+  "typical_settings": [
+    "Independent CLIA-certified molecular diagnostic laboratories / reference labs",
+    "Hospital or health-system molecular pathology laboratories",
+    "Cancer centers and academic medical centers",
+    "Hospital outpatient laboratory services (e.g., oncology clinic specimens submitted to reference lab)"
+  ]
+}

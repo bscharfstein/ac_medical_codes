@@ -1,0 +1,41 @@
+{
+  "code": "0274U",
+  "short_description": "Hem gen pltlt do 62 genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0274U is a Proprietary Laboratory Analyses (PLA) code that describes a next-generation sequencing (NGS) multi-gene panel for evaluation of hereditary platelet disorders, reporting sequence and relevant variant interpretation across a 62-gene content specifically associated with platelet number and/or platelet function abnormalities. The code represents the complete laboratory service (analytic sequencing, bioinformatic analysis, and written interpretive report) performed by a CLIA-certified molecular laboratory for diagnostic or diagnostic-support purposes.",
+  "clinical_context": "This panel is used to identify germline genetic variants that cause inherited thrombocytopenias or congenital platelet function disorders when patients present with unexplained bleeding, bruising, mucocutaneous hemorrhage, or chronic thrombocytopenia. Results can establish a molecular diagnosis, guide management (surveillance, avoidance of medications that worsen bleeding), inform family cascade testing and genetic counseling, and could alter decisions about platelet transfusion, surgery, or pregnancy management.",
+  "common_use_cases": [
+    "Evaluation of unexplained chronic thrombocytopenia after initial hematologic workup (CBC, peripheral smear) is unrevealing",
+    "Workup of mucocutaneous bleeding (epistaxis, easy bruising, menorrhagia) with abnormal platelet function testing (e.g., abnormal aggregometry or PFA)",
+    "Genetic confirmation and subtype classification in a patient with suspected inherited platelet disorder to guide family testing and counseling",
+    "Preoperative assessment in a patient with lifelong bleeding symptoms and suspicion for a genetic platelet disorder to plan perioperative management"
+  ],
+  "example_scenarios": [
+    "A 12-year-old with lifelong easy bruising, recurrent epistaxis, and platelet count at the low end of normal with abnormal light transmission aggregometry – ordering physician requests a 62-gene platelet disorder panel to identify a causative germline variant.",
+    "A 34-year-old woman with heavy menstrual bleeding and a family history of bleeding disorders, normal von Willebrand testing but suspicious platelet aggregation studies; the hematologist orders the 62-gene hereditary platelet panel to obtain a definitive diagnosis prior to pregnancy planning.",
+    "An adult with persistent unexplained thrombocytopenia after excluding immune causes and bone marrow disease; a genetic panel for inherited thrombocytopenia is requested to determine whether the patient has a congenital cause that would change surveillance and family testing."
+  ],
+  "related_diagnoses": [
+    "D69.6 - Thrombocytopenia, unspecified",
+    "D69.3 - Immune thrombocytopenic purpura (often used when platelet disorder is in differential; clarify if inherited vs acquired)",
+    "D69.5 - Secondary thrombocytopenia (when ruling out inherited causes in the workup of secondary etiologies)",
+    "R04.0 - Epistaxis (symptom commonly prompting evaluation for bleeding disorders)",
+    "Z13.79 - Encounter for other screening for genetic and chromosomal anomalies (used when doing family/cascade or presymptomatic testing)"
+  ],
+  "billing_considerations": "0274U is a PLA (proprietary) molecular pathology code; payers vary in coverage and payment. Key considerations: many payers require documentation of medical necessity (bleeding history, prior platelet/bleeding studies) and prior authorization before testing; duplication denials may occur if other overlapping panels or prior sequencing of the same genes exist; some payers prohibit billing both a multi-gene panel PLA and single-gene or smaller-panel CPT codes covering the same genes (consider bundling/alignment rules). For Medicare and some commercial payers, local coverage determinations (LCDs) or policy bulletins may restrict frequency and require specific indications. Incorrect or nonspecific ICD-10 codes, lack of clinical documentation, or missing requisition information are common denial reasons.",
+  "documentation_requirements": "Medical record must include: relevant clinical history (bleeding symptoms, onset, severity, ISTH-BAT or equivalent bleeding assessment if available), prior laboratory results (CBC with platelet count, peripheral smear, platelet function tests, von Willebrand studies), family history of bleeding or thrombocytopenia, the reason the test will affect patient management, informed consent for genetic testing when required by state or payer, the signed laboratory requisition, specimen type/collection date, and the final laboratory report with variant classification and interpretation. Documentation of genetic counseling or plan for cascade testing is recommended.",
+  "common_modifiers": [
+    "26 (Professional component) — when the interpreting physician bills separately for the professional (interpretation) component and the laboratory/facility bills the technical component (use only if payer allows separate billing)",
+    "TC (Technical component) — when the facility or lab bills only the technical component and interpretation is billed separately",
+    "90 (Reference laboratory) — used by some payers to indicate testing performed by an outside/reference lab (payer-specific acceptance varies)",
+    "91 (Repeat clinical diagnostic laboratory test) — when an identical test is repeated on the same patient within a short time frame for verification (use sparingly and per payer rules)",
+    "59 (Distinct procedural service) — rarely used; only when another distinct, separately reportable test is performed that meets modifier 59 criteria (payers scrutinize usage)"
+  ],
+  "frequency_limitations": "Frequency limits are payer-specific. Many payers consider multi-gene hereditary panels medically reasonable only once per lifetime or only when there is a new clinical indication (e.g., new symptoms, new family member affected, reanalysis request). Medicare and commercial LCDs may require demonstration that prior targeted testing was non-diagnostic and may deny repeat testing within a short interval; prior authorization is commonly required. Re-testing is generally justified only for new technological methods, reanalysis after a VUS reclassification, or if new pertinent genes are added and clinical management would change.",
+  "typical_settings": [
+    "Reference/clinical molecular diagnostic laboratories (sent-out testing by hospital or physician office)",
+    "Hospital outpatient laboratory / academic medical center molecular pathology labs",
+    "Specialty hematology clinics and inherited bleeding disorder centers",
+    "Genetics clinics / genetic counseling services"
+  ]
+}

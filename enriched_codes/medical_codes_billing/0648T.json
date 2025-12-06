@@ -1,0 +1,38 @@
+{
+  "code": "0648T",
+  "short_description": "Quan mr alys tiss w/o mri",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "0648T is a Category III (temporary) CPT code describing a stand‑alone quantitative magnetic resonance (MR) analysis of tissue performed without the MR acquisition (i.e., post‑processing/analysis only). The service typically consists of software‑based or manual measurement and generation of quantitative tissue metrics (volumes, relaxometry values, diffusion metrics, fat/iron fraction, etc.) with a written result/interpretation provided to the ordering clinician.",
+  "clinical_context": "This code is used when advanced image post‑processing is performed on previously acquired MR image data to extract objective, quantitative information that aids diagnosis, staging, monitoring, or research. Clinical uses include longitudinal disease monitoring (for example neurodegeneration or tumor response), tissue characterization (eg, myocardial extracellular volume, liver fat/iron quantification), and measurement of lesion or organ volumes where quantitative metrics alter management or document treatment response.",
+  "common_use_cases": [
+    "Quantitative brain volumetry or lesion load measurement for monitoring multiple sclerosis or dementia progression using prior MR image sets",
+    "Tumor volume and perfusion parameter quantification from existing MR studies to assess response to chemotherapy or radiation",
+    "Cardiac MR tissue characterization (eg, T1/T2 mapping or extracellular volume fraction) performed as a separate analysis on previously acquired cardiac MR datasets",
+    "Liver proton density fat fraction (PDFF) or iron quantification performed using MR images already in the PACS for staging steatosis or iron overload"
+  ],
+  "example_scenarios": [
+    "A 52‑year‑old patient with known multiple sclerosis undergoes routine brain MR. A neuroradiology service bills 0648T when a separate quantitative brain volumetry/lesion segmentation software is run on the MR images and a numeric lesion load and trend report is generated for the neurologist.",
+    "A 64‑year‑old oncology patient had a liver MR last month. During tumor board review the radiologist runs an advanced post‑processing package to measure tumor volume and perfusion metrics on the archived MR images and provides a quantitative report; the facility bills 0648T for that post‑processing service.",
+    "A 58‑year‑old patient with cardiomyopathy had a cardiac MR performed at an outside facility. A tertiary center imports the images and performs T1 mapping post‑processing to calculate extracellular volume and creates a formal quantitative report — billed with 0648T as the analysis-only service."
+  ],
+  "related_diagnoses": [
+    "G35 – Multiple sclerosis (for quantitative brain lesion/atrophy monitoring)",
+    "C71.- – Malignant neoplasm of brain (or other tumor codes relevant to lesion quantification)",
+    "I42.- / I50.- – Cardiomyopathy/Heart failure (for cardiac tissue characterization)",
+    "K76.0 / K74.6 – Fatty liver/unspecified cirrhosis (for liver fat/iron quantification)"
+  ],
+  "billing_considerations": "0648T is a Category III (temporary) code and reimbursement is payer‑specific; many payers treat advanced post‑processing as investigational or deny without documented medical necessity. Do not double‑bill for the MR acquisition: if the MRI global or TC (technical component) was billed for the same study, this analysis may be considered bundled unless payer allows separate post‑processing reporting. Confirm whether the payer accepts Category III codes and whether a separate professional (26) vs technical (TC) component billing is required. Common denials occur for lack of medical necessity, missing supporting imaging/study reference, or when the payer considers the analysis part of the primary imaging service.",
+  "documentation_requirements": "Medical record must document the clinical indication and how the quantitative result will affect management; identify the specific prior MR dataset or accession number analyzed; include method/software used (including version), parameters/algorithms, numeric results with units and reference ranges or normative comparison, an interpretation/summary by the performing clinician, date/time of analysis, and the identity of the performing and supervising providers. If the service is billed separately from the MRI acquisition, document why analysis is separate (eg, performed at a later date, by a different provider, or using a specialized proprietary algorithm).",
+  "common_modifiers": [
+    "26 – Professional component (use if billing only the physician/interpretation component and payer accepts modifier on Cat III codes)",
+    "TC – Technical component (use if billing only the technical/software processing component and payer accepts modifier)",
+    "59 or XS – Distinct procedural service (only when required to indicate the analysis is separate and not bundled with the MRI acquisition; use per payer guidance)"
+  ],
+  "frequency_limitations": "No universal Medicare national coverage or frequency edit exists for 0648T; frequency and coverage are payer‑specific. Many payers require documented medical necessity for repeat quantitative analyses (eg, documentation of clinical change or decision based on prior results). Prior authorization is recommended when available. Repeated analyses at routine intervals without clinical justification are commonly denied.",
+  "typical_settings": [
+    "Hospital outpatient radiology or advanced imaging center",
+    "Teleradiology or remote image analysis company (post‑processing services)",
+    "Academic or tertiary referral centers performing second‑opinion quantitative analyses",
+    "Specialty clinics (eg, cardiology, neurology, oncology) that perform advanced image post‑processing"
+  ]
+}

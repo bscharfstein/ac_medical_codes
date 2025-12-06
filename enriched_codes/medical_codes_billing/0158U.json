@@ -1,0 +1,40 @@
+{
+  "code": "0158U",
+  "short_description": "Mlh1 mrna seq alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0158U describes a laboratory-based MLH1 mRNA sequencing analysis — a targeted nucleic acid sequencing assay that evaluates MLH1 transcript(s) to detect sequence changes, aberrant splicing, exon skipping, or fusion events that alter MLH1 mRNA. The test is typically used to clarify the functional effect of DNA variants or explain loss of MLH1 protein expression detected by immunohistochemistry (IHC).",
+  "clinical_context": "MLH1 is a DNA mismatch repair (MMR) gene; abnormalities contribute to microsatellite instability and are a hallmark of Lynch syndrome and some sporadic colorectal and endometrial cancers. MLH1 mRNA sequencing is performed when DNA-level testing (germline or tumor sequencing) or IHC yields results that are inconclusive — for example to demonstrate that a suspected splice-site variant results in abnormal transcript(s) or to distinguish between somatic and germline mechanisms of MLH1 loss. Results inform diagnosis (hereditary cancer evaluation), therapeutic decisions (immunotherapy eligibility tied to MMR/MSI status), and cascade testing of relatives.",
+  "common_use_cases": [
+    "Investigation of a DNA variant of uncertain significance (VUS) in MLH1 to determine whether it disrupts splicing or transcript structure.",
+    "Clarification of MLH1 protein loss on tumor IHC to determine whether the cause is an abnormal transcript (rather than promoter hypermethylation or technical artifact).",
+    "Evaluation of a patient with a strong personal or family history of colorectal or endometrial cancer when prior germline testing was negative or inconclusive.",
+    "When targeted mRNA testing is required by a laboratory or molecular tumor board to resolve discordant tumor/germline testing results before recommending management or family testing."
+  ],
+  "example_scenarios": [
+    "A 45-year-old patient with newly diagnosed right-sided colon adenocarcinoma has absent MLH1 staining on tumor IHC. MLH1 promoter hypermethylation testing is negative and germline DNA sequencing found a MLH1 intronic variant of uncertain significance; MLH1 mRNA sequencing (0158U) is ordered to determine if the variant causes exon skipping.",
+    "A 38-year-old woman with early-onset endometrial cancer and a family history of colorectal cancer had prior germline panel testing reported as negative. Because tumor testing shows loss of MLH1 and discordant results raise suspicion for a cryptic splice event, MLH1 mRNA sequencing is performed to evaluate for abnormal transcripts.",
+    "A patient with a reported MLH1 splice-region variant on clinical laboratory DNA testing needs functional evidence of altered splicing to support pathogenic classification prior to recommending cascade germline testing for relatives."
+  ],
+  "related_diagnoses": [
+    "C18.9 — Malignant neoplasm of colon, unspecified",
+    "C54.1 — Malignant neoplasm of endometrium (corpus uteri/endometrial carcinoma)",
+    "Z15.09 — Genetic susceptibility to other malignant neoplasms (use when evaluating for hereditary cancer syndrome)",
+    "Lynch syndrome / hereditary nonpolyposis colorectal cancer (use appropriate hereditary condition code or Z-code per payer guidance)",
+    "Loss of MLH1 expression on tumor immunohistochemistry (documented IHC result as supporting medical necessity)"
+  ],
+  "billing_considerations": "0158U is a PLA/U-code for a specific laboratory test and should generally be reported by the performing laboratory. Coverage and payment vary by payer; many commercial and Medicare contractors require medical necessity documentation (prior DNA testing, IHC/MSI results, or clinical indication) and may require prior authorization. Do not double-bill this U-code with molecular pathology CPT 8xx/81x series for the same service; check payer-specific bundling rules. Common denials occur for lack of supporting clinical indication, absence of prior tumor or DNA testing results, billing by both sending and reference labs without modifier 90, or when the payer considers the specific mRNA assay experimental/investigational. Verify local LCDs/NCDs and lab-specific billing guidance (claims may need to include specimen type and sequencing method).",
+  "documentation_requirements": "Medical record must contain: a signed test order with clinical indication; relevant prior test results (IHC for MMR proteins, MSI testing, MLH1 promoter methylation testing, prior germline/tumor DNA sequencing results); documentation of patient consent for genetic testing if required by payer/state; specimen source and collection date; copy of the laboratory report including method (mRNA sequencing platform), results, interpretation, and recommended follow-up. If used to support hereditary testing, document family history and why the mRNA test is needed to resolve a diagnostic question.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory (use when the ordering/practicing provider bills and the test was performed by another lab; many payers instead require the performing lab to bill directly).",
+    "91 — Repeat clinical diagnostic laboratory test (use per payer rules when an exact repeat is performed within a short interval and payer allows; document reason for repeat).",
+    "59 — Distinct procedural service (rare; only when another unrelated procedure on the same day meets criteria for distinct service; use cautiously — many payers disallow modifier 59 on lab tests).",
+    "26 / TC — Generally NOT applicable for standalone clinical laboratory tests; do not append routinely (lab tests are normally global/technical component only)."
+  ],
+  "frequency_limitations": "There is no universally applied frequency rule for MLH1 mRNA sequencing — repeats are driven by clinical necessity (e.g., additional specimen or clarifying result). Many payers and Medicare contractors require prior authorization for advanced molecular tests and will not reimburse repetitive testing without new clinical justification. Check applicable local coverage determinations (LCDs), Medicare Administrative Contractor (MAC) guidance, and commercial payer policies for prior auth and allowable frequencies.",
+  "typical_settings": [
+    "Independent reference molecular diagnostic laboratories / CLIA-certified specialty labs",
+    "Academic medical center molecular pathology or genetics laboratories",
+    "Hospital outpatient laboratory (when hospital has molecular testing capability)",
+    "Oncology clinics or genetic counseling programs that send specimens to a reference lab"
+  ]
+}

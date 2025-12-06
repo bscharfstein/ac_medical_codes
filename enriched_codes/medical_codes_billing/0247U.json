@@ -1,0 +1,38 @@
+{
+  "code": "0247U",
+  "short_description": "Ob prtrm brth ibp4 shbg meas",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0247U reports a proprietary clinical laboratory proteomic assay that measures the concentrations of insulin-like growth factor binding protein 4 (IBP4) and sex hormone binding globulin (SHBG) and applies an algorithm to estimate a pregnant patient’s risk of spontaneous preterm birth. The output is a risk score used to stratify patients in the mid‑trimester (typically a single maternal serum draw in the second trimester) for increased surveillance or preventive management.",
+  "clinical_context": "This blood-based biomarker test is performed during the mid‑trimester to identify asymptomatic pregnant patients at increased risk for spontaneous preterm birth (<37 weeks). Identifying elevated risk can guide closer surveillance (for example, serial cervical length monitoring), consideration of interventions (e.g., cerclage or progesterone where appropriate under existing guidelines), referral to maternal–fetal medicine, and counseling about signs/symptoms of preterm labor. Payers and clinicians may use the test result together with obstetric history and ultrasound findings to inform care decisions.",
+  "common_use_cases": [
+    "Mid‑trimester risk stratification in an otherwise low‑risk, asymptomatic singleton pregnancy to identify elevated risk for spontaneous preterm birth",
+    "Adjunct risk assessment in patients with unclear prior obstetric history (e.g., prior late second‑trimester loss) to decide on enhanced surveillance",
+    "Used by obstetric teams to triage patients for increased monitoring, referral to high‑risk clinic, or targeted preventive strategies",
+    "When a clinician seeks objective biomarker data to inform counseling about preterm birth risk in the second trimester"
+  ],
+  "example_scenarios": [
+    "A 28‑year‑old nulliparous woman at a routine 20‑week prenatal visit with an otherwise uneventful pregnancy; clinician orders the IBP4/SHBG proteomic assay (0247U) to stratify baseline risk and determine whether to increase surveillance.",
+    "A 32‑year‑old woman with a single prior late‑preterm delivery now at 19 weeks; provider orders the assay in conjunction with cervical length assessment to refine risk and consider interventions or referral to a maternal–fetal medicine specialist."
+  ],
+  "related_diagnoses": [
+    "Z34.90 – Encounter for supervision of normal pregnancy, unspecified (commonly used when ordering risk‑assessment testing in routine prenatal care)",
+    "Z3A.20 – 20 weeks gestation (gestational age documentation code often reported on claims/records)",
+    "O09.891 / O09.89* – Supervision of pregnancy with history of other complications (used when history of prior preterm birth or other risk factors present)",
+    "O30.* – Multiple gestation (multiple pregnancy is a clinical context where preterm risk assessment is relevant)",
+    "O60.* – Preterm labor and delivery (related clinical condition that the test aims to predict/prevent)"
+  ],
+  "billing_considerations": "0247U is a Proprietary Laboratory Analyses (PLA) code; it must be billed by the performing laboratory. Many commercial payers consider this test investigational or require prior authorization and specific documentation of medical necessity, so preauthorization is commonly needed. Medicare coverage is limited and may deny as not reasonable/necessary for most beneficiaries; check local coverage determinations and payer policies. Because this is a single‑analyte algorithmic assay, it is not normally bundled with other unrelated lab tests, but coverage and bundling rules vary by carrier. Common denial reasons include lack of documented gestational age, missing indication or obstetric history, testing outside the recommended timeframe (mid‑trimester), and lack of prior authorization. Ensure the performing lab is CLIA-certified for high‑complexity testing and that billing is submitted by that lab (provider offices typically bill only the phlebotomy service or specimen handling per payer rules).",
+  "documentation_requirements": "Medical record should document gestational age (with supporting LMP or ultrasound date), indication for testing (reason for risk assessment), relevant obstetric history (e.g., prior preterm delivery), informed consent or counseling about the purpose and limits of the test, date/time of specimen collection and type (maternal serum), ordering clinician name and signature, the lab result (risk score) and how the result influenced clinical management (surveillance plan, referral, or interventions). The performing laboratory must retain CLIA certification and test method documentation to support coding/billing inquiries.",
+  "common_modifiers": [
+    "Modifier -91 (Repeat clinical diagnostic laboratory test) — when the identical test is repeated on the same day and payer rules allow reporting as a repeat; document clinical reason for repeat testing.",
+    "Modifier -90 (Reference laboratory) — used by some payers to indicate testing was performed by an outside/reference lab; payer-specific—confirm payer requirements.",
+    "Modifiers -26 (professional component) and -TC (technical component) — generally NOT applicable to PLA clinical lab codes like 0247U because the test is reported by the performing laboratory as a single global service."
+  ],
+  "frequency_limitations": "Most clinical use is a single test in the mid‑trimester; payers that cover the test often restrict to one test per pregnancy (or per specified gestational age window). Many payers deem repeated or out‑of‑window testing not medically necessary. Always check commercial payer policy and prior authorization requirements; Medicare coverage is limited and typically infrequent for pregnancy‑related tests.",
+  "typical_settings": [
+    "Physician office (blood draw with specimen sent to a reference laboratory)",
+    "Hospital outpatient laboratory (specimen drawn inpatient/outpatient, testing performed by a reference or in‑house CLIA‑certified lab)",
+    "Commercial/reference clinical laboratory performing proprietary proteomic assays",
+    "Maternal‑fetal medicine or high‑risk pregnancy clinics ordering the assay to inform management"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "Q9958",
+  "short_description": "\"HOCM <=149 mg/ml iodine, 1ml\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS Q9958 is a temporary national-level supply code that describes high-osmolar iodinated contrast material with an iodine concentration of up to 149 mg of iodine per milliliter, reported per 1 mL of product. It is used to bill the actual amount (in milliliters) of this specific contrast agent supplied for diagnostic or interventional radiology imaging procedures when the payer permits separate reporting of contrast agents.",
+  "clinical_context": "This contrast agent is administered intravenously or intra-arterially to enhance radiologic imaging (CT, angiography, fluoroscopy) by opacifying vascular structures and parenchymal organs, improving lesion detection and vascular definition. It is used when a lower-iodine concentration, high-osmolar contrast medium is clinically chosen (e.g., specific angiographic procedures, certain allergies or renal considerations), and its use is documented as medically necessary to answer the clinical question.",
+  "common_use_cases": [
+    "CT angiography or conventional angiography where a specific HOCM ≤149 mg/mL iodine concentration is ordered by the interpreting physician",
+    "Diagnostic fluoroscopic studies (e.g., certain myelograms or cystograms) in which the facility supplies this specific concentration of iodinated contrast",
+    "Interventional radiology procedures requiring this concentration for vessel visualization or lesion localization and billed separately when payer policy allows",
+    "When a facility/clinic stocks this specific product and bills contrast by milliliter rather than including it in the bundled imaging fee (subject to payer rules)"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with suspected peripheral arterial disease undergoes lower-extremity angiography. The imaging center uses an HOCM contrast agent with 140 mg iodine/mL and bills Q9958 with units equal to the total mL administered.",
+    "A patient with acute abdominal pain receives a CT angiogram to evaluate for mesenteric ischemia. The radiology department documents use of 80 mL of an iodinated contrast at 120 mg I/mL and bills Q9958 for 80 units (80 mL) in accordance with facility policy and payer rules.",
+    "During an inpatient interventional embolization procedure the hospital supplies a small volume (15 mL) of HOCM ≤149 mg/mL; the hospital bills Q9958 for 15 units tied to the procedure when allowed by the patient’s payer."
+  ],
+  "related_diagnoses": [
+    "I26.9 - Pulmonary embolism (suspected/confirmed; CTA chest with contrast)",
+    "R10.9 - Abdominal pain, unspecified (CT abdomen/pelvis with contrast)",
+    "I71.4 - Abdominal aortic aneurysm without rupture (CT angiography/contrast study)",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct (staging with contrast-enhanced imaging)",
+    "I63.9 - Cerebral infarction, unspecified (CTA head/neck or perfusion studies requiring contrast)"
+  ],
+  "billing_considerations": "Q9958 is reported per milliliter (1 unit = 1 mL); accurate unit reporting is essential (e.g., 100 mL administered = 100 units). Many payers (including some Medicare contractors) consider contrast material part of the technical component of radiology procedures and will not pay separately — verify payer policy before billing. Common denials occur when contrast is billed in settings/payers that bundle contrast into the imaging procedure, when the billed concentration does not match documentation, when units are incorrect (e.g., vial count rather than mL), or when NDC/lot information is missing if required. Some payers require NDC and unit price or require contrast to be billed by J-code if an appropriate J-code exists; others require use of the facility UB-04 supply charge instead of HCPCS. Prior authorization may be required for certain imaging studies or frequent repeat studies.",
+  "documentation_requirements": "Medical record must document clinical indication and medical necessity for contrast-enhanced imaging, the specific product name/manufacturer, concentration (mg iodine/mL), total volume administered (mL), date/time of administration, route of administration, lot number and NDC if payer requires, name of ordering and administering clinician, consent (if applicable), and linkage to the imaging study report that documents how the contrast impacted the diagnostic outcome.",
+  "common_modifiers": [
+    "None specific to Q-codes in most situations — many payers do not use professional/technical component modifiers (26/TC) with supply Q-codes.",
+    "JW (Drug amount discarded) — rarely applied; some payers require reporting discarded amount for certain injectable drugs; check payer policy before using.",
+    "Modifier -GA/-GZ (Waiver of liability/prior auth) — used to indicate beneficiary agreement or absence of prior authorization in Medicare/private payer contexts when required for the underlying imaging service, not specific to the Q-code itself."
+  ],
+  "frequency_limitations": "There is no universal per-code frequency limit, but payers require medical necessity for repeated contrast-enhanced studies and may limit reimbursement for multiple studies in short intervals. Medicare and many commercial plans will deny separate payment if the contrast is considered bundled into the primary radiology service. Prior authorization requirements and clinical appropriateness criteria (e.g., ACR guidelines) may restrict frequency.",
+  "typical_settings": [
+    "Hospital outpatient radiology department / imaging center",
+    "Inpatient hospital (contrast supplied by hospital for inpatient imaging/interventional procedures)",
+    "Freestanding diagnostic imaging center",
+    "Physician-owned office imaging suite (only if payer allows separate billing for contrast supplies)"
+  ]
+}

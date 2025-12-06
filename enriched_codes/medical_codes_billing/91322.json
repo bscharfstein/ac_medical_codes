@@ -1,0 +1,38 @@
+{
+  "code": "91322",
+  "short_description": "Sarscov2 vac 50 mcg/0.5ml im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 91322 is a vaccine product code that describes a SARS‑CoV‑2 (COVID‑19) mRNA vaccine supplied as 50 mcg in 0.5 mL for intramuscular use (product-only code). This code represents the vaccine dose itself and does not include administration; the vaccine product must be reported on the claim separately from the immunization administration CPT code(s).",
+  "clinical_context": "This vaccine dose (50 mcg/0.5 mL) is typically used as a booster (or other dosage regimen determined by the manufacturer/CDC) rather than the original 100 mcg primary series dose for mRNA vaccines; it is intended to active immunize patients against SARS‑CoV‑2 to prevent COVID‑19 infection or reduce severity. Use of this specific dose follows current public health/ACIP recommendations and manufacturer labeling regarding eligible populations and recommended intervals after primary series or prior doses.",
+  "common_use_cases": [
+    "Administration of a COVID‑19 booster dose in an adult who completed a primary mRNA vaccine series and meets CDC-recommended interval for booster dosing.",
+    "Providing a manufacturer-specified half-dose booster (50 mcg) when that product is the vaccine offered in the clinic/pharmacy and is appropriate for the patient’s age/clinical status.",
+    "Mass vaccination clinics or outpatient practice clinics documenting and billing the vaccine product separately from administration for Medicare/Medicaid/payer reporting requirements."
+  ],
+  "example_scenarios": [
+    "A 65‑year‑old patient completed a Moderna primary series 6 months ago and presents for an updated booster. The clinic administers the 50 mcg/0.5 mL booster and bills 91322 for the vaccine product plus the appropriate administration CPT (e.g., 90471).",
+    "A 30‑year‑old immunocompromised patient completed a primary series and is eligible for a booster per current guidance; the clinician documents indication, obtains consent, administers the 50 mcg intramuscular dose, and bills 91322 (vaccine) plus the administration code and documents NDC/lot/manufacturer.",
+    "A pharmacy provides a CDC‑recommended COVID‑19 booster to a patient during a public health vaccination drive; the pharmacist records lot number, manufacturer and NDC, administers the shot, and bills the vaccine product (91322) and appropriate administration code to the patient’s payer."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization",
+    "Z20.822 - Contact with and (suspected) exposure to COVID-19",
+    "U07.1 - COVID-19 (when relevant to clinical context; not typically used solely to justify routine immunization)",
+    "D84.9 - Immunodeficiency, unspecified (example of an immunocompromised condition that may affect vaccine recommendations)",
+    "Z71.89 - Other specified counseling (e.g., vaccine counseling documented separately)"
+  ],
+  "billing_considerations": "91322 is a vaccine product code only and must be billed in addition to the appropriate immunization administration CPT (e.g., 90471 first vaccine administration, 90472 each additional vaccine administered). Include NDC and manufacturer on the claim as many payers (and CMS) require the product identifier; some payers require the vaccine CPT plus the NDC for payment. Be careful not to bill the product code twice for the same dose, and ensure the product/dose matches clinical documentation (50 mcg not 100 mcg). Common denials arise from: missing NDC or lot number, billing the wrong product CPT (dose mismatch or wrong manufacturer), billing product but failing to bill administration or vice versa, age/interval ineligibility per payer policy, or submitting the vaccine on incorrect claim type (e.g., Part B vs Part D for Medicare beneficiaries depending on coverage period/policy). Check payer rules for whether vaccine administration is bundled into other services or payable separately (some commercial plans or employer contracts may handle immunizations differently).",
+  "documentation_requirements": "Document the patient’s vaccination consent or refusal discussion, clinical indication/eligibility, date/time of administration, vaccine product name and CPT (91322), NDC, manufacturer, lot number, dose (50 mcg/0.5 mL), route (IM), anatomical site (e.g., right deltoid), name/title of person administering, VIS given and date, any adverse events or counseling provided, and the medical necessity or adherence to current CDC/ACIP guidance if applicable.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable E/M service on the same day as the immunization administration (use on the E/M code when appropriate and document separate work).",
+    "RT/LT - Right/Left (used when payer requires site laterality for administration coding or reporting; typically applied to administration codes when site specified).",
+    "59 or XS - Distinct procedural service modifier (rare; use only when administration is billed with another procedure on the same day and payer requires evidence of a separately identifiable service)."
+  ],
+  "frequency_limitations": "Coverage/frequency follows CDC/ACIP recommendations and individual payer policies. Medicare and many commercial payers cover COVID‑19 vaccines according to current public health guidance without patient cost-sharing, but payers may limit payment frequency to clinically appropriate intervals (e.g., booster timing rules). Always verify the patient’s payer policy for eligible populations, allowable intervals between doses/boosters, and whether the vaccine product is covered under medical (Part B) or pharmacy (Part D) benefits for Medicare patients.",
+  "typical_settings": [
+    "Physician offices and primary care clinics",
+    "Pharmacies and community vaccination sites",
+    "Hospital outpatient clinics and health system ambulatory centers",
+    "Public health clinics and mass vaccination events"
+  ]
+}

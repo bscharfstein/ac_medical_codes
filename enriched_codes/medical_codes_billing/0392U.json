@@ -1,0 +1,53 @@
+{
+  "code": "0392U",
+  "short_description": "Rx metab genrx ia 16 genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0392U is a PLA (proprietary laboratory analyte) code describing a multi-gene pharmacogenomic/metabolism panel that analyzes 16 genes involved in drug metabolism and response to guide medication selection and dosing. The code represents a laboratory molecular test (genotype-based pharmacogenomic assay) performed by a CLIA-certified lab that returns gene variants and an interpreted report with actionable prescribing recommendations.",
+  "clinical_context": "Pharmacogenomic panels are ordered to predict how a patient will metabolize or respond to commonly prescribed medications (psychiatric drugs, analgesics, cardiovascular agents, anticoagulants, statins, etc.). Results help clinicians avoid adverse drug reactions, choose safer/more effective medications, and select initial doses. In patient care they are typically used when initiating or changing therapy, or after prior treatment failures or intolerances.",
+  "common_use_cases": [
+    "A patient with depression or anxiety who has failed one or more antidepressants — PGx panel used to guide selection of next medication.",
+    "A patient with chronic pain on opioids or being considered for opioid therapy — test used to predict opioid metabolism (e.g., CYP2D6) and risk of nonresponse or toxicity.",
+    "Before starting antiplatelet or anticoagulant therapy or warfarin dosing decisions — to evaluate genes (e.g., CYP2C19, CYP2C9, VKORC1) that affect efficacy or bleeding risk.",
+    "Patients with hyperlipidemia or statin intolerance — to assess SLCO1B1 and other genes that increase risk of statin myopathy and guide statin choice/dose.",
+    "Polypharmacy patients (multiple drugs with PGx interactions) to consolidate gene information to optimize overall medication therapy management."
+  ],
+  "example_scenarios": [
+    "A 42-year-old woman with major depressive disorder who has had poor response and intolerable side effects with two SSRI/SNRI agents; clinician orders the 16-gene pharmacogenomic panel to inform selection of a different antidepressant and dosing.",
+    "A 68-year-old man with atrial fibrillation being considered for warfarin therapy; clinician orders the panel to evaluate CYP2C9/VKORC1 genotype to help determine initial warfarin dosing and bleeding risk.",
+    "A 55-year-old man with hyperlipidemia who previously developed severe myalgias on simvastatin; PGx panel ordered to evaluate SLCO1B1 and other genes to select an alternative statin and dose."
+  ],
+  "related_diagnoses": [
+    "F32.9 - Major depressive disorder, single episode, unspecified",
+    "F41.1 - Generalized anxiety disorder",
+    "G89.29 - Other chronic pain",
+    "I48.91 - Unspecified atrial fibrillation (anticoagulation/warfarin consideration)",
+    "E78.5 - Hyperlipidemia, unspecified (statin therapy guidance)"
+  ],
+  "billing_considerations": "0392U is a PLA (novel/proprietary) molecular test code; payer recognition varies and many commercial and Medicare contractors may consider broad multi-gene PGx panels investigational or not covered. Always check payer policy and obtain prior authorization when required. Common denials arise for lack of medical necessity (broad panel instead of targeted gene testing), missing prior auth, or use of panel when single-gene testing would suffice. Do not bill both the panel and individual single-gene CPT codes for the same genes (bundling/duplicate testing). If the payer does not recognize the PLA code, some laboratories submit CPT 81479 (unlisted molecular pathology) with full test description and documentation; others may require the manufacturer/test name on the claim. Ensure the performing (CLIA) lab is identified; incorrect ordering/rendering NPI or missing CLIA can trigger denials.",
+  "documentation_requirements": "Record clinical indication and specific medication question(s) (which drug(s) or class); patient medication history including prior failures or adverse reactions; informed consent for genetic testing if required by state/payer; order with test name and reason; CLIA-certified performing lab name and test report uploaded to chart; provider interpretation of results and a clear plan for how results will change prescribing (drug/dose selection). Retain prior authorization documentation and any correspondence with payer if preauthorization was obtained.",
+  "common_modifiers": [
+    {
+      "modifier": "90",
+      "when_to_use": "Reference (outside) laboratory — if applicable when billing provider is not the performing lab"
+    },
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic lab test — for repeat testing on the same day when appropriate"
+    },
+    {
+      "modifier": "26",
+      "when_to_use": "Professional component — rarely used; only when separate professional interpretation is billed by provider and allowable by payer"
+    },
+    {
+      "modifier": "TC",
+      "when_to_use": "Technical component — used if laboratory/organization bills only the technical component and payer allows split-billing"
+    }
+  ],
+  "frequency_limitations": "Coverage and frequency are payer-specific; many payers restrict broad panels and will not cover routine repeat testing unless there is a change in clinical status or therapy. Medicare contractors and many commercial insurers often consider multi-gene PGx panels investigational; exceptions exist for targeted single-gene tests with established utility (e.g., TPMT/NUDT15 before thiopurines, DPYD before fluoropyrimidines). Document medical necessity (e.g., prior medication failures or high-risk medication start) to support frequency.",
+  "typical_settings": [
+    "Independent/contract clinical molecular diagnostic laboratories (specimen collection via physician office or draw site)",
+    "Hospital outpatient laboratory or hospital outpatient clinic",
+    "Physician offices (sample collection; testing performed by reference lab)",
+    "Specialty clinics (psychiatry, pain management, cardiology, oncology) where medication selection is managed"
+  ]
+}

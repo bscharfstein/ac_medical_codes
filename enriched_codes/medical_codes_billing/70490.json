@@ -1,0 +1,42 @@
+{
+  "code": "70490",
+  "short_description": "Ct soft tissue neck w/o dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 70490 describes a computed tomography (CT) examination of the soft tissues of the neck performed without administration of intravenous contrast material. The service includes acquisition of axial and reformatted images as needed to evaluate the soft-tissue structures of the neck (airway, soft tissues, glands, vascular silhouette when visible without contrast) and a radiology report documenting technique and findings.",
+  "clinical_context": "CT soft tissue neck without contrast is performed to evaluate neck masses, traumatic injury, suspected foreign bodies, or other soft-tissue abnormalities when intravenous contrast is not indicated or contraindicated (e.g., allergy, severe renal insufficiency). It plays a role in initial anatomic assessment, surgical planning, and as an alternative when contrast-enhanced imaging cannot be obtained; however, contrast-enhanced CT or MRI may be preferred for evaluation of infection, vascular lesions, or tumor staging when clinically safe.",
+  "common_use_cases": [
+    "Evaluation of a palpable neck mass or cervical lymphadenopathy when initial assessment requires anatomic delineation and contrast is contraindicated",
+    "Imaging for suspected radiopaque foreign body in the pharynx/oropharynx when contrast is unnecessary",
+    "Initial imaging after blunt neck trauma to assess soft-tissue swelling/airway compromise when IV contrast is not used",
+    "Follow-up imaging of a known benign neck lesion where prior contrast studies exist and a noncontrast comparison is requested",
+    "Patients with renal insufficiency or documented severe iodinated contrast allergy for whom contrast administration is unsafe"
+  ],
+  "example_scenarios": [
+    "A 62-year-old with a new, enlarging lateral neck mass and eGFR of 25 mL/min/1.73 m2; radiology performs CT soft tissue neck without IV contrast to define mass location and relationship to adjacent structures prior to biopsy planning.",
+    "A 34-year-old presents with throat discomfort after eating fish; a noncontrast CT soft tissue neck is ordered to detect a suspected fish bone lodged in the hypopharynx that may be radiopaque.",
+    "A 45-year-old involved in a motor vehicle collision with neck swelling and hoarseness but a documented anaphylactic reaction to iodinated contrast; a noncontrast CT soft tissue neck is obtained to assess for airway compromise and soft-tissue injury."
+  ],
+  "related_diagnoses": [
+    "R22.0 - Localized swelling, mass and lump, head, face and neck",
+    "J36 - Peritonsillar abscess (may require imaging if atypical or deep extension suspected; often needs contrast but noncontrast used if contraindicated)",
+    "K11.3 - Sialadenitis (acute) or sialolithiasis when evaluating salivary gland stones without contrast",
+    "C77.0 - Secondary and unspecified malignant neoplasm of lymph nodes of head, face and neck (staging or workup of neck nodes)",
+    "S10.81XA - Other injury of other and unspecified parts of neck, initial encounter (trauma evaluation)"
+  ],
+  "billing_considerations": "Do not bill 70490 together with a contrast CT code (70491) for the same encounter — when both noncontrast and contrast phases are performed the correct CPT is typically the code that describes both phases (e.g., the combined without and with contrast code if applicable) rather than billing 70490 + 70491; many payers will deny duplicate CT charges. Distinguish technical component (TC) and professional component (26) billing: facilities typically bill the TC, and interpreting physicians bill the 26. Common denials arise from lack of documented medical necessity, billing both noncontrast and contrast codes for the same study, or incorrect use of modifiers. Many commercial payers and Medicare require prior authorization for CT imaging in the outpatient setting — verify payer policies. Be careful with global vs component billing when services are provided in hospital outpatient departments vs freestanding imaging centers.",
+  "documentation_requirements": "Order with clinical indication and relevant history/symptoms, documentation of contraindications to contrast if used as the reason for noncontrast study (e.g., known severe contrast allergy, eGFR value), signed imaging order, description of technique (scanner, slice thickness, planes, reconstructions), comparison studies if available, radiologist interpretation including findings and impression, time/date of service, and identity of the performing and interpreting personnel. If contrast was considered but not given due to allergy/renal impairment, document the rationale and any premedication attempts.",
+  "common_modifiers": [
+    "26 - Professional component: used when billing only the interpreting physician's service",
+    "TC - Technical component: used when billing only the facility/equipment portion of the service",
+    "59 - Distinct procedural service: rarely appropriate for CT imaging; only used when a separate, distinct procedure was performed that is not ordinarily reported together (use with caution and payer-specific rules)",
+    "76 - Repeat procedure or service by same physician: when the exact CT study is repeated same day by same provider",
+    "77 - Repeat procedure or service by another physician: when the exact CT study is repeated by a different physician"
+  ],
+  "frequency_limitations": "No universal numeric frequency limit from Medicare but payers commonly require documentation of medical necessity for repeated CT neck imaging; repeated CT within short intervals (e.g., <48–72 hours) often requires clear justification (change in clinical status, monitoring of known condition). Many commercial payers and Medicare Advantage plans require prior authorization for outpatient CT necks; verify payer-specific prior auth and repeat-imaging policies. Excessive repeat imaging may be denied as not medically necessary.",
+  "typical_settings": [
+    "Hospital outpatient imaging department / radiology",
+    "Emergency department (ED) imaging suites",
+    "Freestanding outpatient imaging centers / ambulatory imaging centers",
+    "Inpatient hospital (when ordered during admission)"
+  ]
+}

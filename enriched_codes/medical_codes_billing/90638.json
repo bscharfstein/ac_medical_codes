@@ -1,0 +1,41 @@
+{
+  "code": "90638",
+  "short_description": "Vacc qirv mrna 60mcg/.5ml im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 90638 describes the influenza virus vaccine, quadrivalent, recombinant hemagglutinin (rHA), intramuscular product (per the CPT descriptor noted as 60 mcg/0.5 mL). It represents the vaccine product code (not the administration) for a recombinant quadrivalent seasonal influenza vaccine typically used to immunize adults against the four WHO-recommended influenza strains for a given season.",
+  "clinical_context": "This vaccine is administered as an annual preventive immunization to reduce the risk of influenza A and B infection and related complications. It is part of routine seasonal influenza programs and is particularly important for adults with chronic medical conditions, older adults, and patients with egg allergy where a recombinant (non–egg-based) vaccine is preferred. The vaccine’s role is primary prevention—reducing influenza-related morbidity, hospitalizations, and mortality.",
+  "common_use_cases": [
+    "Routine annual influenza immunization for an adult patient during flu season.",
+    "Vaccination of an adult patient with documented egg allergy where a non–egg-based recombinant vaccine is preferred.",
+    "Vaccination of adults with chronic conditions (e.g., COPD, diabetes, congestive heart disease) to reduce risk of influenza complications.",
+    "Vaccination given in a long-term care facility, pharmacy, or primary care visit as part of preventive care."
+  ],
+  "example_scenarios": [
+    "45-year-old male presents to primary care in October for annual wellness; clinician administers the recombinant quadrivalent influenza vaccine. Claim: CPT 90638 (vaccine product) + CPT 90471 (vaccine administration), ICD-10: Z23.",
+    "72-year-old female with COPD and a history of severe egg-induced anaphylaxis receives the recombinant quadrivalent influenza vaccine to avoid egg-based vaccine exposure. Documentation includes egg allergy history, vaccine product/manufacturer/lot, VIS given, and administration details.",
+    "Long-term care facility records show a flu clinic where residents are immunized: an 82-year-old resident with heart failure receives the recombinant quadrivalent vaccine; facility documents informed consent, lot number, site/route, and administers per standing order."
+  ],
+  "related_diagnoses": [
+    "Z23 — Encounter for immunization (most commonly used when billing routine vaccines)",
+    "Z91.018 — Allergy to eggs (supports use of recombinant vaccine when egg allergy present)",
+    "J44.9 — Chronic obstructive pulmonary disease, unspecified (example high-risk comorbidity warranting vaccination)",
+    "E11.9 — Type 2 diabetes mellitus without complications (chronic disease increasing influenza risk)",
+    "I10 — Essential (primary) hypertension (common comorbidity in adults receiving influenza vaccine)"
+  ],
+  "billing_considerations": "90638 is the vaccine product code and is typically billed in addition to an immunization administration code (CPT 90471 for the first vaccine administered, 90472 for each additional vaccine administered). Payers frequently require reporting of the vaccine NDC on the claim or submission via specialized pharmacy billing; some payers expect HCPCS or NDC-level reporting for inventory tracking. Medicare Part B generally covers one influenza vaccine and its administration per influenza season for eligible beneficiaries; private payer policies vary. Common denials arise from: missing or incorrect administration code, lack of VIS documentation, billing more than the allowed frequency (multiple flu vaccines in one season without medical necessity), incorrect age indication, or failure to supply NDC/manufacturer/lot when required. Inpatient hospital inpatient stays may have vaccine charges bundled into the DRG and not separately payable by certain payers. Pharmacies sometimes bill differently (direct to plan or under pharmacy benefits) — check contract and payer rules.",
+  "documentation_requirements": "Medical record must include: patient consent/acceptance of vaccine; date of administration; vaccine name and CPT (90638); manufacturer; lot number and expiration date; dose and volume administered; route (IM) and anatomical site (e.g., left deltoid); name/title of person who administered the vaccine; publication and date of Vaccine Information Statement (VIS) provided and date given; ICD-10 diagnosis code supporting immunization (e.g., Z23); screening for contraindications/precautions and any relevant allergy history (e.g., egg allergy). If vaccine is not covered by payer, document that an ABN (Advance Beneficiary Notice) was provided when required.",
+  "common_modifiers": [
+    "25 — Significant, separately identifiable evaluation and management service on the same day as the vaccine administration (use when an E/M visit is performed and distinct from routine vaccine administration).",
+    "GA — Used with Medicare when an ABN is on file indicating the patient has been informed services are expected to be denied as not reasonable and necessary (rare for seasonal flu but used when applicable).",
+    "GY — Item or service statutorily not covered by Medicare; used when filing to indicate noncoverage (payer-specific).",
+    "59 — Distinct procedural service, used rarely to indicate procedures/services not normally reported together are separate and distinct (use cautiously and only when documentation supports distinct services)."
+  ],
+  "frequency_limitations": "Typically allowed once per influenza season (annual). Medicare Part B covers one influenza vaccine and its administration per season for eligible beneficiaries. Additional doses in the same season are rarely covered except in extraordinary, documented medical circumstances; payer medical necessity policies differ. Follow ACIP recommendations and manufacturer age/indication limits (manufacturer labeling and FDA approval typically indicate adult age limits — verify current label; recombinant quadrivalent products are generally approved for adults).",
+  "typical_settings": [
+    "Physician or advanced practice provider office (primary care, internal medicine, family practice)",
+    "Pharmacy-based vaccination clinics and community pharmacies",
+    "Hospital outpatient clinic or ambulatory care clinic",
+    "Long-term care and skilled nursing facilities (standing orders/vaccine clinics)",
+    "Public health or community vaccination events/clinics"
+  ]
+}

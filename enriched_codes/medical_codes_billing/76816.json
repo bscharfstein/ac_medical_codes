@@ -1,0 +1,42 @@
+{
+  "code": "76816",
+  "short_description": "Ob us follow-up per fetus",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 76816 represents an obstetrical ultrasound follow-up study reported per fetus. It is used for targeted follow-up examinations (for example, fetal growth studies or reassessment of a previously identified concern) rather than a complete obstetric survey.",
+  "clinical_context": "This service is performed when a prior ultrasound or clinical finding requires reassessment of fetal status (growth, amniotic fluid, placental position, targeted anatomy reassessment). It is commonly used in ongoing prenatal care for high‑risk pregnancies (intrauterine growth restriction, multiple gestation, abnormal fundal height, or abnormal prior imaging) to guide clinical management and timing of delivery.",
+  "common_use_cases": [
+    "Serial fetal growth assessment for suspected or confirmed intrauterine growth restriction (IUGR)",
+    "Follow-up imaging of a previously noted fetal structural concern or anomaly to reassess evolution or resolution",
+    "Repeat evaluation of amniotic fluid volume (oligohydramnios/polyhydramnios) after an initial abnormal study",
+    "Ongoing surveillance of individual fetuses in a multiple gestation pregnancy (per fetus)",
+    "Targeted reassessment after nonreassuring antepartum testing (e.g., decreased fetal movement or abnormal NST/BPP)"
+  ],
+  "example_scenarios": [
+    "28‑week pregnant patient with discordant growth in a twin pregnancy. A follow-up growth ultrasound is ordered to measure and track each twin's biometry — 76816 billed per fetus.",
+    "Patient at 34 weeks previously found to have borderline low estimated fetal weight for gestational age. A repeat fetal growth study is performed 2 weeks later to document interval growth and amniotic fluid — 76816 billed.",
+    "After a routine anatomy scan detected a questionable cardiac finding, a focused reassessment targeted to that finding is performed on a subsequent visit to determine persistence/progression — 76816 used for the follow-up per fetus imaging."
+  ],
+  "related_diagnoses": [
+    "Z34.90 — Encounter for supervision of normal pregnancy (use as appropriate with high‑risk modifiers)",
+    "Z3A.## — Weeks of gestation (document and report appropriate Z3A code for GA)",
+    "O36.5 — Maternal care for known or suspected fetal abnormality/complication (use specific subcode per clinical detail)",
+    "O36.592 / O36.593 (categories often used for poor fetal growth or suspected fetal abnormality — select correct 7th character per documentation)",
+    "O42.0 / O42.1 (Premature rupture of membranes / oligohydramnios or polyhydramnios if relevant) — choose the specific ICD‑10 code that matches the clinical indication"
+  ],
+  "billing_considerations": "76816 is a per‑fetus follow‑up obstetric ultrasound and should not be billed inappropriately in place of a complete obstetrical ultrasound (e.g., CPT 76815/76811). For multiple gestation pregnancies bill per fetus as supported by documentation; payers may require separate line items or units. Distinguish professional (modifier 26) and technical (modifier TC) components when applicable; do not report both 76815 and 76816 for the same fetus on the same day (complete study supersedes follow‑up). Common denials arise from lack of medical necessity (routine or screening without indication), missing prior study or trend documentation when a follow‑up is billed, incorrect unitization for multiple gestations, and failure to append TC/26 appropriately. Payer rules vary for frequency (e.g., serial growth scans) — obtain prior authorization when payer requires it.",
+  "documentation_requirements": "Medical record must include: clear indication/clinical reason for follow‑up (e.g., abnormal prior US, IUGR, decreased fetal movement), gestational age (GA), comparison to prior ultrasound findings (date and summary), biometric measurements (BPD/HC/AC/FL), estimated fetal weight and percentile, amniotic fluid assessment (AFI or MVP), placental location if relevant, interpretation/conclusion and recommended follow‑up or management, number of fetuses and identification of which fetus was imaged, identity of performing and interpreting providers, and whether the professional or technical component was furnished.",
+  "common_modifiers": [
+    "26 — professional component (interpretation) when billing only the physician interpretation",
+    "TC — technical component when billing only the facility/technical portion (sonographer, equipment)",
+    "59 — distinct procedural service (rare; only if a different procedural service is performed that is separate and distinct)",
+    "76/77 — repeat procedure by same/different physician (use only when a repeat exam is medically necessary and performed on the same day and payer allows)",
+    "RT/LT — right/left not generally applicable for fetal studies but may be used per payer rules when laterality is required for other concurrent procedures"
+  ],
+  "frequency_limitations": "Frequency limits vary by payer. Many payers (including Medicare) require documentation of medical necessity for repeated growth ultrasounds; routine, scheduled ultrasounds without changing clinical indication may be denied. Typical clinical practice: growth scans every 2–4 weeks for documented fetal growth restriction or multiples, but check specific payer policies and obtain prior authorization when the frequency exceeds payer guidelines. Some commercial plans and state Medicaid programs limit the number of non‑diagnostic ultrasounds or require justification for serial studies.",
+  "typical_settings": [
+    "Hospital outpatient imaging/OB ultrasound center (technical component billed as facility)",
+    "Physician office or maternal‑fetal medicine clinic (professional and/or technical components depending on ownership)",
+    "Fetal medicine / MFM specialty clinic",
+    "Ambulatory surgery centers are less common but possible if ultrasound services are offered"
+  ]
+}

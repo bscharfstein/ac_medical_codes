@@ -1,0 +1,41 @@
+{
+  "code": "97763",
+  "short_description": "Orth/prostc mgmt sbsq enc",
+  "category": "Physical/Occupational Therapy & Speech-Language Pathology",
+  "detailed_description": "CPT 97763 is a time-based therapy code for subsequent orthotic and/or prosthetic management and training, billed in 15-minute increments. It covers skilled assessment and training related to an existing orthosis or prosthesis (donning/doffing, skin inspection, adjustment recommendations, functional training, gait training, device troubleshooting) when the initial fitting/assessment has already been reported.",
+  "clinical_context": "This service is performed to optimize patient function, safety, and device use after the initial fitting of an orthotic or prosthetic device. It addresses issues such as gait deviations, difficulty with donning/doffing, skin breakdown risks, device alignment or fit changes, and training in activities of daily living with the device. The goal is to provide skilled intervention to achieve measurable functional outcomes and to document ongoing medical necessity for continued use or modification of the device.",
+  "common_use_cases": [
+    "Follow-up gait training and prosthetic alignment after a lower-limb amputation once the initial prosthetic fitting visit has occurred",
+    "Subsequent training for a patient with a newly issued ankle-foot orthosis (AFO) to improve ambulation and transfers",
+    "Ongoing education and skin care monitoring for a patient using a trans-tibial prosthesis who develops residual-limb irritation",
+    "Troubleshooting and progressive training when a patient’s functional status changes (e.g., after a fall or hospitalization) requiring re-training in orthotic/prosthetic use"
+  ],
+  "example_scenarios": [
+    "A 62-year-old male, 6 weeks post transtibial amputation, returns for a 30-minute session to address gait asymmetry and prosthetic foot alignment after initial fitting — therapist provides gait training, alignment checks and records 2 units of 97763.",
+    "A 45-year-old female with a long-standing AFO presents with new heel skin redness and difficulty donning the device; therapist spends 15 minutes performing skin inspection, educates on padding and donning technique, and documents interventions — 1 unit of 97763.",
+    "An 80-year-old stroke patient with a previously issued KAFO requires training to safely transfer and climb stairs after discharge from inpatient rehab; therapist provides 45 minutes of skilled training and documents progress — 3 units of 97763."
+  ],
+  "related_diagnoses": [
+    "Z44.0x — Encounter for fitting and adjustment of external prosthetic device (e.g., artificial limb)",
+    "Z89.- — Acquired absence of limb (amputation status) commonly associated with prosthetic training",
+    "M21.6x — Deformities of ankle/foot or other musculoskeletal conditions requiring orthotic management",
+    "I70.- / E11.- — Peripheral vascular disease or diabetic complications that contributed to amputation and ongoing prosthetic/orthotic needs",
+    "G81.- or I63.- — Hemiplegia/hemiparesis or stroke resulting in need for orthotic management (AFO/KAFO)"
+  ],
+  "billing_considerations": "97763 is time-based and reported in 15-minute units; many payers require the initial fitting/assessment code be reported first (e.g., initial orthotic/prosthetic management codes) and then subsequent 97763 for follow-ups. It represents skilled therapeutic work and should not be used to bill simple supply dispensing or non-skilled device adjustments. Verify bundling with HCPCS L-codes for the device itself — L-codes report the device/supply while 97763 reports the skilled training; some payers bundle or limit concurrent payment. Common denials occur for lack of documentation of skilled service, missing time logs, billing multiple units without sufficient supporting notes, or billing 97763 on the same date as initial fitting without justification. Payer policies vary — confirm Medicare/Medicaid and commercial carrier rules, prior authorization requirements, and whether a certified prosthetist/qualified therapist must perform the service.",
+  "documentation_requirements": "Record the start/stop or total timed minutes for the therapy provided and the number of units billed; document specific assessments performed, objective findings (skin status, gait metrics, ROM, strength), skilled interventions (what training/education was provided), progress toward measurable functional goals, device identification (type/model/side), rationale for skilled care and medical necessity, patient's response to treatment, and plan including follow-up. Include provider credentials (PT/OT/prosthetist) and signature/date.",
+  "common_modifiers": [
+    "RT / LT — use to indicate laterality when applicable (right/left orthosis or prosthesis)",
+    "59 — distinct procedural service (use with caution and only when services are separate and documentation supports distinctness)",
+    "KX — when payer requires attestation of medical necessity for services exceeding a payer-specific threshold (payer dependent)",
+    "GA or GY — Medicare-specific modifiers in rare situations (GA when ABN signed for noncovered service; GY indicates not payable by Medicare) — use per Medicare policy and only when appropriate"
+  ],
+  "frequency_limitations": "There is no single national frequency limit for 97763; Medicare and commercial payers expect medical necessity and appropriate progression toward goals. Many payers expect limited units per visit (15-minute increments) and may require justification for multiple units on the same day. Prior authorization may be required for repeated or high-frequency sessions, and documentation must justify continued skilled services (failed progress or new complications). Check individual payer policies for specific caps, bundling edits, or documentation requirements.",
+  "typical_settings": [
+    "Outpatient physical or occupational therapy clinics",
+    "Hospital outpatient departments",
+    "Inpatient rehabilitation facilities and skilled nursing facilities (for covered therapy stays)",
+    "Home health or home-based therapy visits",
+    "Prosthetics/orthotics specialty clinics"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "code": "0545U",
+  "short_description": "Achr antb id imfluor livecll",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0545U is a Proprietary Laboratory Analysis (PLA) code used to report a laboratory test that identifies antibodies (or antigen/antibody reactivity) to Achromobacter species using an immunofluorescence method performed on live cells. The code represents a specific manufacturer/assay method (immunofluorescence with live cell substrate) rather than a generic methodology and is billed when the named proprietary test is performed and reported.",
+  "clinical_context": "This immunofluorescence assay is used in the microbiology/immunology laboratory to detect host antibodies or antigenic reactivity to Achromobacter species, organisms that can cause respiratory tract infections and chronic colonization — particularly among patients with cystic fibrosis, bronchiectasis, or immunocompromise. Results support diagnosis, infection surveillance, differentiation from other nonfermenting Gram‑negative bacilli, and clinical decision‑making about targeted antimicrobial therapy or infection-control measures.",
+  "common_use_cases": [
+    "Evaluation of a cystic fibrosis patient with new or worsening pulmonary symptoms to identify Achromobacter colonization or infection",
+    "Workup of recurrent or nonresolving respiratory infections where routine cultures and standard identification methods are inconclusive",
+    "Surveillance testing during a suspected clinic or unit outbreak to confirm Achromobacter involvement",
+    "Pre‑transplant infectious disease screening or post‑transplant monitoring in patients at risk for atypical Gram‑negative pathogens"
+  ],
+  "example_scenarios": [
+    "A 16‑year‑old patient with cystic fibrosis presents with increased cough and sputum production despite standard therapy; sputum culture is non‑diagnostic and the clinician orders the proprietary Achromobacter immunofluorescence assay to detect specific antibody reactivity and guide therapy.",
+    "A 45‑year‑old immunocompromised inpatient with persistent fever and pulmonary infiltrates; routine bacteria identification techniques yield an unknown nonfermenter and the lab performs the live‑cell immunofluorescence Achromobacter test to clarify the organism identity for targeted antibiotic selection.",
+    "An outpatient clinic with several patients who developed similar respiratory infections where cultures suggested nonfermenting Gram‑negative bacilli; the laboratory uses the assay to confirm Achromobacter in an infection‑control investigation."
+  ],
+  "related_diagnoses": [
+    "E84.0 - Cystic fibrosis with pulmonary manifestations",
+    "E84.9 - Cystic fibrosis, unspecified",
+    "J15.9 - Bacterial pneumonia, unspecified",
+    "J18.9 - Pneumonia, unspecified organism",
+    "B96.89 - Other specified bacterial agents as the cause of diseases classified elsewhere (used when Achromobacter is identified as the etiologic agent)"
+  ],
+  "billing_considerations": "0545U is a PLA (proprietary) code; accurate billing requires that the billed test matches the manufacturer's proprietary assay described in the PLA code. Payers may require the test name/manufacturer on the claim or in attachments. Verify payer coverage and any prior‑authorization requirements — some payers consider this testing investigational or deny as not medically necessary for screening/ surveillance without documented clinical indication. Common denials arise from lack of documented medical necessity, using a PLA code without listing the commercial test name where required, billing duplicate/serial tests without justification, or incorrect specimen/source coding. Professional (26) and technical (TC) component splits typically do not apply to single‑entity laboratory PLA codes; if testing is performed by an outside/reference lab, use modifier 90 per payer rules.",
+  "documentation_requirements": "Medical record must show: ordering provider; clinical indication/signs and symptoms justifying the test (e.g., CF exacerbation, nonresolving pneumonia); specimen type and date/time collected; laboratory report with method and result; correlation with culture/microbiology when applicable; prior test results if repeat testing is ordered; and any documentation of why the proprietary assay was needed (e.g., inability to identify organism by routine methods). If required by payer, document the exact commercial test name/manufacturer corresponding to 0545U.",
+  "common_modifiers": [
+    "-90 (Reference laboratory) — when the performing laboratory is different from the billing entity and payer accepts modifier 90",
+    "-91 (Repeat clinical diagnostic laboratory test) — when an identical test is repeated on the same patient to confirm a prior result, if payer allows and documentation supports repeat testing"
+  ],
+  "frequency_limitations": "There is no universal Medicare national frequency limit specific to 0545U; frequency and medical necessity are adjudicated by individual payers and local coverage determinations. Repeated testing without new clinical information is commonly denied. Prior authorization or demonstration of failed/indeterminate routine testing may be required by some payers before payment for the proprietary assay.",
+  "typical_settings": [
+    "Hospital clinical microbiology laboratory",
+    "Reference or commercial molecular/serology laboratory",
+    "Academic medical center microbiology laboratories",
+    "Outpatient hospital lab or specialty infectious disease clinics (specimens sent to reference lab)"
+  ]
+}

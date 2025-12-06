@@ -1,0 +1,40 @@
+{
+  "code": "0308U",
+  "short_description": "Crd cad alys 3 prtn 3 param",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0308U is a proprietary laboratory test (PLA-style CPT code) that represents a multi‑analyte cardiac test analyzing three proteins across three parameters to aid assessment of coronary artery disease (CAD) or cardiac risk. It is reported by the performing laboratory when the specific proprietary 3‑protein/3‑parameter assay is run and the laboratory issues the result.",
+  "clinical_context": "This test is used in the evaluation or risk stratification of patients with suspected or known coronary artery disease (for example, to help triage chest pain or determine pretest probability of obstructive CAD). It is an adjunct to standard clinical assessment, ECG, and cardiac biomarkers and may influence decisions about further noninvasive cardiac testing or referral for coronary imaging.",
+  "common_use_cases": [
+    "Outpatient evaluation of stable chest pain in a patient with intermediate pretest probability of CAD to guide need for further testing",
+    "Emergency department/acute care triage of low-to-intermediate risk chest pain when troponin and ECG are non-diagnostic",
+    "Primary care risk stratification for symptomatic patients with multiple cardiac risk factors to decide on cardiology referral or imaging",
+    "As part of a diagnostic algorithm to reduce unnecessary imaging in patients with equivocal presentations"
+  ],
+  "example_scenarios": [
+    "A 58‑year‑old man with exertional chest discomfort, non‑ischemic ECG, and negative initial troponin—provider orders the 3‑protein/3‑parameter CAD panel to refine likelihood of obstructive CAD before ordering coronary CTA.",
+    "A 47‑year‑old woman presenting to urgent care with atypical chest pain and multiple risk factors; clinician uses the assay to help determine whether to refer for stress testing or manage conservatively.",
+    "A 72‑year‑old diabetic patient being evaluated pre‑operatively for noncardiac surgery where additional cardiac risk stratification is desired to decide on further cardiac workup."
+  ],
+  "related_diagnoses": [
+    "I20.9 - Angina pectoris, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "R07.9 - Chest pain, unspecified",
+    "I21.9 - Acute myocardial infarction, unspecified",
+    "Z13.6 - Encounter for screening for cardiovascular disorders"
+  ],
+  "billing_considerations": "0308U is a proprietary laboratory (PLA) code; coverage and payment are payer‑specific. Common issues include: lack of established NCD/LCD may lead to denials as investigational or not reasonable/necessary; payers may require prior authorization or limit to specific indications; some payers require use of a different CPT/HCPCS crosswalk for reimbursement; the test is typically billed by the performing/reference laboratory (not the ordering clinician) — ensure correct billing entity. Bundle edits: check for edits with other cardiac biomarker panels (e.g., troponin, natriuretic peptides) — some payers may consider overlapping services duplicative. Common denial reasons: missing or non‑specific diagnosis code, lack of documented medical necessity, lab not CLIA‑certified for the test, or payer policy excluding the assay as experimental.",
+  "documentation_requirements": "Medical record should include: a dated order for the specific test with clinical indication; relevant history and symptom description (e.g., chest pain characteristics, risk factors); supporting diagnostic data (ECG, troponin results if performed); specimen source, collection date/time and handling notes; laboratory report with quantitative/qualitative results and interpretation; ordering provider signature; documentation of how results influenced management (e.g., decision to obtain imaging or refer). Retain CLIA certification/capability documentation for the performing lab if requested by payer.",
+  "common_modifiers": [
+    "90 — Reference laboratory (use when another provider's facility sends the specimen to a reference lab that bills separately)",
+    "91 — Repeat clinical diagnostic laboratory test (use when a repeat is medically necessary within a short timeframe and payer requires explicit modifier)",
+    "QW — CLIA waived test (only if the specific assay is CLIA‑waived; otherwise do NOT apply)",
+    "26 / TC — Rarely used; only if payer requires separation of professional and technical components and the laboratory/provider splits billing (most lab PLA codes are billed globally by the performing lab)"
+  ],
+  "frequency_limitations": "There is no universal Medicare national frequency limit for PLA codes; frequency and medical‑necessity limits are payer‑specific. Many payers will restrict repeat testing to clinically justified intervals (e.g., once per acute episode or as specified in a coverage policy). Prior authorization may be required. Check local payer/NCD/LCD and the performing laboratory's billing guidance for specific limits.",
+  "typical_settings": [
+    "Reference/clinical laboratories (commercial molecular or specialty labs)",
+    "Hospital outpatient laboratory (when performed in‑house or as send‑out)",
+    "Emergency department (ordering provider, but test typically performed by a reference lab)",
+    "Ambulatory care/physician office as a send‑out test"
+  ]
+}

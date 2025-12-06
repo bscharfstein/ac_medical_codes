@@ -1,0 +1,40 @@
+{
+  "code": "78492",
+  "short_description": "Myocrd img pet mlt rst&strs",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78492 is a myocardial positron emission tomography (PET) perfusion imaging code that represents comprehensive PET cardiac imaging including both rest and stress acquisitions (multiple rest and stress images) with interpretation. It is used to evaluate myocardial perfusion/ischemia by acquiring PET images after administration of an appropriate cardiac radiopharmaceutical and performing the qualifying stress protocol (exercise or pharmacologic) and rest imaging in the same encounter.",
+  "clinical_context": "Cardiac PET myocardial perfusion imaging is performed to detect and quantify myocardial ischemia and infarct/viability, to assess extent and severity of coronary artery disease (CAD), and to guide revascularization decisions or risk stratification. PET offers higher spatial/temporal resolution than SPECT and allows quantification of myocardial blood flow and coronary flow reserve in many practices; it is used when accurate perfusion assessment is needed (e.g., obese patients, equivocal SPECT, or when flow quantification is desired).",
+  "common_use_cases": [
+    "Evaluation of suspected obstructive coronary artery disease in patients with intermediate pre-test probability of CAD",
+    "Assessment of myocardial ischemia and viability prior to consideration of coronary revascularization (CABG/PCI)",
+    "When SPECT myocardial perfusion imaging is nondiagnostic or technically limited (obesity, breast attenuation, prior equivocal study)",
+    "Risk stratification in patients with known CAD who have new/worsening symptoms or discordant noninvasive test results",
+    "When quantification of myocardial blood flow/coronary flow reserve is required for clinical decision-making"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with exertional chest pain and multiple CAD risk factors has an intermediate pre-test probability for CAD; his cardiologist orders PET myocardial perfusion imaging with rest and pharmacologic stress to evaluate for inducible ischemia — 78492 is billed.",
+    "A 70-year-old woman with prior inconclusive SPECT study due to obesity and persistent dyspnea is referred for PET myocardial perfusion imaging (rest and stress) to obtain diagnostic perfusion images and assess viability before possible revascularization — 78492 is billed.",
+    "A 58-year-old man with known multi-vessel CAD and recurring chest pain after conservative therapy requires assessment of ischemic burden and myocardial blood flow quantification to guide revascularization—rest and stress PET perfusion imaging is performed and billed with 78492."
+  ],
+  "related_diagnoses": [
+    "I20.9 - Angina pectoris, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "R07.9 - Chest pain, unspecified",
+    "I21.A1 / I21.9 (use with caution) - Recent myocardial infarction/acute coronary syndrome when evaluating residual ischemia or viability (documentation must support testing for that indication)"
+  ],
+  "billing_considerations": "Verify payer policy: many payers require prior authorization for PET myocardial perfusion and have specific medical necessity criteria. 78492 represents combined rest and stress PET myocardial perfusion imaging; do not report 78491 (single study/rest or stress only) in addition to 78492 for the same encounter. Check payer rules about separate billing for radiopharmaceuticals — some allow separate HCPCS for certain tracers (e.g., rubidium-82, N-13 ammonia) while others consider the tracer inclusive. Avoid billing a SPECT myocardial perfusion code for the same service on the same day; imaging component (TC) and interpretation (26) may be billed separately if technical and professional components are split (use -TC and -26). Common denials arise from insufficient documentation of medical necessity, missing stress protocol details, absence of documented hemodynamic response/ECG monitoring, or failure to follow payer-specific prior authorization rules.",
+  "documentation_requirements": "Order/indication stating clinical reason for PET perfusion (symptoms, prior test results, pre-op evaluation, etc.); documentation of prior authorization when required; type of stress provocation (exercise or pharmacologic), agent used, dosage and timing; radiopharmaceutical name, dose, lot number, and administration times; rest and stress acquisition parameters and images; ECG/hemodynamic monitoring records including blood pressure and heart rate responses; interpretation report with comparison to prior studies (if available), quantification results (if performed), diagnostic impression, and recommended next steps; name, credentials, and signature of interpreting physician. Time/date stamps for images and interventions should be in the record.",
+  "common_modifiers": [
+    "26 - Professional component: use when billing interpretation only (physician work) for 78492",
+    "TC - Technical component: use when billing only equipment/tech/staff/imaging portion of 78492",
+    "76 - Repeat procedure by same physician: use if the study was legitimately repeated the same day for technical reasons",
+    "77 - Repeat procedure by another physician: use if another provider repeats the study and payer accepts modifier"
+  ],
+  "frequency_limitations": "Many Medicare contractors and commercial payers require documented medical necessity and may limit frequency of repeat cardiac PET imaging; prior authorization is commonly required. Repeat testing without a change in clinical status is frequently denied. Time-based limits vary by payer (e.g., repeat studies are generally expected only with new/worsening symptoms or following intervention); check local coverage determinations (LCDs) and payer policy for specific timeframes (often single study per acute episode unless justified).",
+  "typical_settings": [
+    "Hospital outpatient imaging center/radiology department",
+    "Freestanding PET/CT or nuclear cardiology center",
+    "Academic medical center/cardiology diagnostic service",
+    "Large ambulatory surgical centers or integrated health system imaging facilities with PET capability"
+  ]
+}

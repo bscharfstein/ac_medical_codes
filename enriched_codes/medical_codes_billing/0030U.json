@@ -1,0 +1,52 @@
+{
+  "code": "0030U",
+  "short_description": "Rx metab warf trgt seq alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "Category III CPT code 0030U describes a targeted next‑generation sequencing (NGS) or targeted sequencing analysis of genes that influence warfarin pharmacokinetics and pharmacodynamics (for example, CYP2C9 and VKORC1 or other warfarin‑response loci) to generate a pharmacogenetic profile to guide warfarin dosing. The service returns genotype/variant calls and an interpretive report linking variants to predicted metabolizer status and dosing recommendations.",
+  "clinical_context": "This test is ordered to reduce variability in warfarin dose requirements and to help avoid under‑ or over‑anticoagulation (bleeding or thromboembolic events) by identifying inherited variants that alter warfarin metabolism or target sensitivity. It is used in anticoagulation management when genotype information could influence initial dose selection, rapid dose adjustment, or explanation of unstable INR despite adherence.",
+  "common_use_cases": [
+    "Pre‑treatment pharmacogenetic testing for a patient about to start warfarin to assist with initial dose selection.",
+    "Unexplained or extreme INR variability (high or labile INRs) while on stable warfarin therapy to identify a genetic contributor.",
+    "Recurrent bleeding or thromboembolic events on warfarin where genotype results could explain altered drug response and prompt therapy change.",
+    "Prior to elective procedures where rapid, safe anticoagulation management is needed and genotype could affect bridging/dosing decisions."
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old patient with newly diagnosed nonvalvular atrial fibrillation is planned for warfarin therapy. Clinician orders targeted warfarin pharmacogenetic sequencing (0030U) to guide the initial dosing instead of empiric dosing.",
+    "A 55‑year‑old patient on chronic warfarin therapy for a recent DVT presents with repeated supratherapeutic INRs despite dose reductions and good adherence; the clinician orders 0030U to assess for CYP2C9 or VKORC1 variants that would slow metabolism or increase sensitivity.",
+    "A patient with a history of variable anticoagulant response and a major bleed on warfarin — physician requests targeted sequencing to determine whether genetic variants contributed and to guide future anticoagulant selection."
+  ],
+  "related_diagnoses": [
+    "I48.91 — Unspecified atrial fibrillation",
+    "I82.401 — Acute embolism and thrombosis of right popliteal vein (example DVT code; use appropriate DVT code for site)",
+    "I26.99 — Other pulmonary embolism without acute cor pulmonale",
+    "Z79.01 — Long term (current) use of anticoagulants",
+    "R79.1 — Abnormal coagulation profile (when used to investigate abnormal anticoagulation testing)"
+  ],
+  "billing_considerations": "0030U is a Category III (temporary) CPT code. Coverage and reimbursement are highly payer‑specific; many commercial and Medicare contractors may treat it as experimental/investigational or non‑covered. Prior authorization is commonly required. Because this is a molecular diagnostic test, ensure billing aligns with lab billing policies (CLIA certification) and local coverage. Do not bill 0030U in addition to other overlapping pharmacogenomic panel tests that include the same gene targets without justification (potential bundling/duplicate testing denials). Expect denials for lack of documented medical necessity, absence of a clear clinical decision tied to results, or when a payer requires use of a different CPT or proprietary panel code. Reimbursement rates and acceptance may change as Category III codes are temporary and subject to replacement by Category I codes or proprietary HCPCS.",
+  "documentation_requirements": "Medical record must include: clinical indication for the test and how results will affect management (e.g., initial warfarin dosing plan or explanation of unstable INR), signed physician order, specimen type and collection details, CLIA‑certified laboratory report with methodology (targeted sequencing), genotype/variant calls, interpretive report with clinical significance and dosing guidance, date/time of test, and documentation of how results were used in the patient’s care plan. Retain consent documentation if required by institution or payer.",
+  "common_modifiers": [
+    {
+      "modifier": "26",
+      "when_to_use": "Professional component — if physician bills separately for interpretation/consultation distinct from the technical lab run (rare for reference lab tests)."
+    },
+    {
+      "modifier": "TC",
+      "when_to_use": "Technical component — when the laboratory bills only for performing the test; used when split billing between lab and ordering facility applies."
+    },
+    {
+      "modifier": "90",
+      "when_to_use": "Reference laboratory — used when the test is performed by a reference lab and the ordering physician’s facility wants to indicate reference lab processing (payer dependent)."
+    },
+    {
+      "modifier": "91",
+      "when_to-use": "Repeat clinical diagnostic laboratory test — may be used sparingly when the identical test is repeated on the same day for verification (use per payer policy)."
+    }
+  ],
+  "frequency_limitations": "No universal Medicare national coverage; coverage and allowable frequency are payer‑specific. Some payers limit pharmacogenetic warfarin testing to once before initiation of therapy or only when INR instability is documented. Repeated testing without new clinical indication is frequently denied. Always check payer medical policy for frequency and medical necessity criteria before ordering.",
+  "typical_settings": [
+    "Reference molecular diagnostic laboratories (commercial labs)",
+    "Hospital or academic medical center molecular pathology / genomics laboratories",
+    "Anticoagulation clinics (ordering and interpreting the test)",
+    "Outpatient physician clinics (order entry; specimen sent to external lab)"
+  ]
+}

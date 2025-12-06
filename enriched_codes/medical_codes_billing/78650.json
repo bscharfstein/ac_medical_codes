@@ -1,0 +1,40 @@
+{
+  "code": "78650",
+  "short_description": "CSF leakage imaging",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78650 describes radionuclide cerebrospinal fluid (CSF) leakage imaging (cisternography) performed to localize a leak of CSF using an intrathecally administered radiopharmaceutical and subsequent planar or tomographic imaging. The study includes the administration of the tracer into the thecal sac (typically via lumbar puncture or existing intrathecal access), serial imaging to follow tracer migration, and a diagnostic interpretation to identify site(s) of leakage.",
+  "clinical_context": "Radionuclide cisternography is used when a CSF leak is suspected clinically (e.g., clear rhinorrhea/otorrhea, persistent positional headache after trauma or surgery) or when noninvasive imaging (CT or MR) is inconclusive. It helps localize active leaks from the skull base or spine and guides surgical planning or conservative management; it can also be used to document persistence or resolution of a leak. The test is particularly useful for intermittent leaks that may not be visualized on static imaging and for functional confirmation of CSF communication.",
+  "common_use_cases": [
+    "Patient with suspected traumatic or spontaneous skull base CSF rhinorrhea where CT/MR are non-diagnostic",
+    "Persistent positional headache and clear nasal discharge after sinus or ENT surgery to localize a suspected postoperative CSF leak",
+    "Suspected spinal CSF leak in patients with orthostatic headaches and inconclusive MRI myelography",
+    "Preoperative localization of leak site to guide minimally invasive repair"
+  ],
+  "example_scenarios": [
+    "A 45-year-old patient presents with clear watery nasal drainage that increases with leaning forward after an automobile accident. CT shows a possible small skull-base defect but no active leak; radionuclide cisternography (78650) is ordered to confirm and localize active CSF leak prior to surgical repair.",
+    "A 36-year-old patient develops severe orthostatic headaches months after a lumbar puncture. MRI myelography is inconclusive. The nuclear medicine service performs intrathecal Tc-99m DTPA cisternography (78650) demonstrating tracer accumulation along a thoracic nerve root sleeve consistent with a spinal CSF leak.",
+    "A patient with recurrent meningitis of unclear source and intermittent clear otorrhea undergoes cisternography (78650) to detect cranial CSF fistula when prior CT and nasal endoscopy were non-diagnostic."
+  ],
+  "related_diagnoses": [
+    "G96.0 - Cerebrospinal fluid leak",
+    "R04.89 / R09.89 - Other specified symptoms and signs involving the circulatory and respiratory systems (used for rhinorrhea when unspecified)",
+    "R51 - Headache (orthostatic headache presentation)",
+    "S02.4X- / S02.8X- - Fracture of skull/cranial base (traumatic CSF leak)",
+    "G03.9 - Meningitis, unspecified (used when assessing source of recurrent meningitis)"
+  ],
+  "billing_considerations": "Verify payer policy for whether radiopharmaceuticals are separately billable (HCPCS A- or C- codes) and whether the intrathecal injection (lumbar puncture) is included or billed separately (e.g., spinal puncture codes) — many payers bundle the technical injection into the imaging code depending on setting and who performs the LP. If SPECT or SPECT/CT is performed in addition to planar imaging, check correct codes for tomographic imaging and whether they are payable in addition to 78650. Common denials stem from insufficient documentation of medical necessity, missing informed consent for intrathecal injection, or lack of clear indication after prior noninvasive imaging. Prior authorization may be required by some payers.",
+  "documentation_requirements": "Procedure note documenting indication/clinical symptoms (e.g., CSF rhinorrhea, orthostatic headache), informed consent for intrathecal radiopharmaceutical injection, date/time and technique of tracer administration (agent, dose, route), description of imaging protocol and timepoints, images archived, and a signed diagnostic interpretation describing presence/location of leak and comparison to prior studies. If a separate lumbar puncture code is billed, document that the LP was medically necessary and distinct from the imaging service.",
+  "common_modifiers": [
+    "26 - Professional component (use when billing only the physician interpretation)",
+    "TC - Technical component (use when billing only the equipment/technologist portion)",
+    "59 - Distinct procedural service (use cautiously if imaging is outside the same session as another radiologic procedure; follow payer rules)",
+    "RT / LT - Right or Left (rarely applicable but may be used if payer requires laterality reporting for anatomic localization)"
+  ],
+  "frequency_limitations": "There is no national Medicare frequency limitation specific to 78650, but many payers require evidence of clinical necessity (persistent symptoms, prior inconclusive imaging) and may require prior authorization for repeat studies. Repeated cisternography should be justified in the chart (e.g., new/worsening symptoms, preoperative reassessment).",
+  "typical_settings": [
+    "Hospital outpatient radiology/nuclear medicine department",
+    "Academic medical center or tertiary care hospital",
+    "Freestanding outpatient imaging center with nuclear medicine capability",
+    "Inpatient hospital setting when performed for acute postoperative or posttraumatic evaluation"
+  ]
+}

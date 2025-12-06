@@ -1,0 +1,39 @@
+{
+  "code": "0594U",
+  "short_description": "Nfct ds sepsis pncrtc spc",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0594U is a Proprietary Laboratory Analyses (PLA) code assigned to a specific commercial laboratory assay intended to detect infectious disease markers associated with sepsis in a pancreatic-related clinical context (short description: \"Nfct ds sepsis pncrtc spc\" — interpreted as an infectious disease/sepsis assay pancreatic-specific). This code represents a defined laboratory test method (often a molecular or multiplex pathogen detection assay) supplied by a named manufacturer rather than a generic CPT chemistry or microbiology code.",
+  "clinical_context": "This assay is used when clinicians suspect sepsis originating from or involving the pancreas (for example infected pancreatic necrosis or pancreatic-source bacteremia) and require rapid identification of pathogens or pathogen-specific markers to guide targeted antimicrobial therapy. It plays a role in early pathogen detection in critically ill patients, informing antimicrobial stewardship and source-directed interventions (e.g., drainage, surgery). As a PLA code, clinical use is tied to the specific test claims, performance characteristics, and intended use provided by the manufacturer.",
+  "common_use_cases": [
+    "Critically ill patient with acute pancreatitis who develops new-onset fever, hypotension and suspected infected pancreatic necrosis requiring rapid pathogen identification.",
+    "Patient post-pancreatic surgery or endoscopic pancreatic procedure (ERCP) with signs of systemic inflammatory response and concern for pancreatic-source sepsis.",
+    "Sepsis of unknown source in a patient with known pancreatic disease (e.g., chronic pancreatitis) where standard cultures are negative or too slow and rapid molecular identification is needed.",
+    "Monitoring or confirmatory testing in hospitalized patients with pancreatic infection to tailor antimicrobial therapy when culture results are pending or discordant."
+  ],
+  "example_scenarios": [
+    "A 54-year-old man with severe acute necrotizing pancreatitis develops fever, leukocytosis, hypotension and rising CRP on hospital day 7. CT suggests infected necrosis. The team orders the manufacturer’s pancreatic sepsis pathogen panel (0594U) on aspirated fluid to rapidly identify causative organisms and resistance markers to guide targeted antibiotics.",
+    "A 67-year-old woman 48 hours after pancreaticoduodenectomy becomes febrile with escalating vasopressor needs. Blood cultures are pending. Clinician orders the pancreatic-specific infectious disease molecular assay (0594U) on intra-abdominal drain fluid to look for bacterial or fungal pathogens that would change surgical or antimicrobial management."
+  ],
+  "related_diagnoses": [
+    "A41.9 - Sepsis, unspecified organism",
+    "R65.21 - Severe sepsis with septic shock",
+    "K85.1 - Necrotizing pancreatitis",
+    "K85.9 - Acute pancreatitis, unspecified",
+    "K86.1 - Alcohol-induced chronic pancreatitis (when chronic pancreatic infection suspected)"
+  ],
+  "billing_considerations": "0594U is a PLA code tied to a specific manufacturer's assay; confirm the exact product name and its CPT/PLA assignment before billing. Payers vary in coverage for PLA codes — many require the manufacturer name, test kit documentation, and demonstration of medical necessity. Common denial reasons: billing without documentation of clinical indication (sepsis/pancreatic infection), test considered investigational/not covered by the payer, duplicate testing (another similar panel billed for the same specimen), or ordering provider not authorized for the test. PLA codes may have bundling interactions with other infectious panels or culture procedures — check payer policies and local coverage determinations (LCDs). Some payers require that molecular panels only be used when cultures are negative or when results will change management; others allow upfront molecular testing in critically ill patients.",
+  "documentation_requirements": "Medical record must include: clinical indication (signs/symptoms of sepsis or infected pancreatic process), specimen source and collection date/time, ordering provider signature and rationale for choosing this specific assay, prior/concurrent microbiology results (cultures, gram stain) if available, and documentation of how results will affect treatment. Include the manufacturer's test name and lot/assay identifiers in the lab report. For Medicare/Medicaid, retain CLIA certification of performing laboratory or reference lab documentation and, if applicable, any consults justifying use of an advanced molecular assay.",
+  "common_modifiers": [
+    "No routine CPT professional/technical split modifiers (26/TC) are generally used for PLA lab codes; the performing laboratory bills the full test.",
+    "Modifier QW — CLIA-waived test indicator (only applicable if the specific assay is CLIA-waived; verify before use).",
+    "Modifier 91 — repeat clinical diagnostic laboratory test (use if same assay is repeated on the same day for clinical reasons and payer accepts).",
+    "Modifier 90 — reference laboratory (occasionally used to indicate testing performed by a reference lab; check payer guidance as use of -90 is inconsistent)."
+  ],
+  "frequency_limitations": "There is no universal frequency rule for PLA codes; frequency and medical necessity are payer-specific. Many payers require documentation that repeat testing is medically necessary (e.g., change in clinical status). Medicare contractors may have LCDs that restrict use to specific clinical scenarios (e.g., suspected infected pancreatic necrosis or sepsis of pancreatic origin) and may deny routine or screening use. Always check payer-specific coverage, local coverage determinations, and the manufacturer’s instructions for use for recommended testing intervals.",
+  "typical_settings": [
+    "Hospital inpatient (especially ICU) — ordered by intensivists or surgical teams",
+    "Hospital outpatient (emergency department or observation) when rapid result is needed",
+    "Reference laboratories / commercial molecular laboratories (test often performed off-site)",
+    "Academic medical centers and specialty infectious disease laboratories"
+  ]
+}

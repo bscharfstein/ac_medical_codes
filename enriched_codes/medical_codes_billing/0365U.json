@@ -1,0 +1,40 @@
+{
+  "code": "0365U",
+  "short_description": "Onc bldr 10 ur hrbr urthl ca",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0365U is a CPT Proprietary Laboratory Analytic (PLA) code that describes a 10-gene urinary molecular assay (Oncotype®/Oncotype DX Bladder 10) performed on a urine specimen to evaluate gene expression associated with urothelial (bladder) carcinoma. The test uses RNA expression profiling to generate a score or risk stratification intended to inform diagnosis, prognosis, or surveillance decisions for patients with known or suspected urothelial carcinoma.",
+  "clinical_context": "This molecular urine assay is used in the clinical work-up and surveillance of patients with suspected or confirmed urothelial carcinoma (bladder cancer), particularly non–muscle-invasive disease. It can aid in risk stratification for recurrence or progression, help determine need for invasive procedures (e.g., cystoscopy, transurethral resection), or complement cytology and cystoscopy findings. Use is intended to improve detection sensitivity of urothelial malignancy or to refine management decisions in surveillance protocols.",
+  "common_use_cases": [
+    "Surveillance of patients with a history of non–muscle-invasive urothelial carcinoma to assess risk of recurrence between cystoscopies",
+    "Adjunctive testing when urinary cytology is atypical or indeterminate and clinical management is uncertain",
+    "Triage of patients with gross or microscopic hematuria and negative/ambiguous cystoscopy and cytology to determine need for further invasive evaluation",
+    "Risk stratification after transurethral resection of bladder tumor (TURBT) to guide intravesical therapy decisions"
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with prior low-grade Ta bladder cancer in surveillance presents with new microscopic hematuria; cystoscopy is inconclusive and cytology is negative. The clinician orders the 10-gene urinary assay to help determine recurrence risk and whether an early cystoscopic re-evaluation is warranted.",
+    "A 74-year-old woman with an indeterminate urine cytology (atypical urothelial cells) and normal imaging undergoes the urinary molecular test to help decide between repeat cystoscopy versus close observation.",
+    "A 62-year-old patient recently underwent TURBT for a high-risk non–muscle-invasive tumor; the provider orders the assay during follow-up surveillance to assist with decisions about initiating or intensifying intravesical therapy."
+  ],
+  "related_diagnoses": [
+    "C67.9 - Malignant neoplasm of bladder, unspecified",
+    "D09.0 - Carcinoma in situ of bladder",
+    "R31.9 - Hematuria, unspecified",
+    "Z85.51 - Personal history of malignant neoplasm of bladder",
+    "D41.4 - Neoplasm of uncertain behavior of bladder (when lesion/cytology indeterminate)"
+  ],
+  "billing_considerations": "0365U is a PLA (category III/PLA-style U) code specific to a manufacturer's proprietary assay; coverage and reimbursement vary widely by payer. Many payers consider novel urinary molecular tests investigational or have specific medical necessity criteria—obtain prior authorization when available. Do not bill traditional molecular pathology CPT codes for the same assay; use the PLA code as specified by the performing laboratory. Payment may be denied for lack of documented medical necessity, absence of an appropriate ICD-10 diagnosis, or if the test is considered experimental by the payer. If the provider only collects the specimen, check whether separate collection/courier charges are billable to the ordering physician or handled by the reference lab. Common denials also arise from missing CLIA information or from billing this test in addition to other laboratory tests that payers consider duplicative. Always verify local coverage determinations (LCDs) and payer-specific coding guidance.",
+  "documentation_requirements": "Medical record must document the clinical indication (e.g., history of bladder cancer, hematuria, atypical cytology), relevant prior tests (cystoscopy findings, urine cytology, imaging), date/time and type of specimen collected (urine—voided vs. catheterized), ordering provider signature, and how results will impact management. The laboratory report should include methodology, gene panel used, numeric score or risk category, interpretation, and qualifications/CLIA certification of the performing lab. Retain documentation of prior authorization when required by the payer.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: when specimen is sent to a reference lab and payer requires explicit modifier (check payer rules)",
+    "91 - Repeat clinical diagnostic laboratory test: for immediate repeat testing on the same patient if clinically justified (use per payer rules)",
+    "QW - Indicates CLIA-waived test: typically NOT applicable for this high-complexity assay (include only if lab-specific guidance requires)",
+    "GQ/GT - Remote/telemetry services: generally not applicable (include only per payer-specific billing instructions)"
+  ],
+  "frequency_limitations": "There is no universal Medicare national coverage for most proprietary urinary molecular assays—coverage and allowed frequency are payer-specific and often limited to specific clinical contexts. Many payers limit repeat testing to situations with new clinical change, indeterminate prior testing, or at defined surveillance intervals (e.g., not more frequently than every 3–12 months). Prior authorization may be required; document medical necessity for each instance. Check local coverage determinations (LCDs) and individual commercial policies for precise frequency limits.",
+  "typical_settings": [
+    "Reference clinical molecular laboratory (performing laboratory)",
+    "Hospital outpatient laboratory (specimen collection and send-out)",
+    "Urology clinic/physician office (specimen collection and ordering)",
+    "Ambulatory surgical center (specimen collection at time of procedure but testing performed off-site)"
+  ]
+}

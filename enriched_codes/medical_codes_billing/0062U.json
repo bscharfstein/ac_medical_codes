@@ -1,0 +1,48 @@
+{
+  "code": "0062U",
+  "short_description": "Ai sle igg&igm alys 80 bmrk",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0062U is a Proprietary Laboratory Analyses (PLA) code representing a multiplex immunoassay that measures IgG and IgM autoantibodies to a panel of biomarkers (~80 targets) associated with systemic lupus erythematosus (SLE) and related connective tissue diseases. The code reports the performance of the specific laboratory-developed/marketed assay (analytic and technical components) by the performing laboratory.",
+  "clinical_context": "This assay is used when clinicians need a broad serologic evaluation for SLE or overlapping autoimmune/connective tissue disorders, particularly when standard single-analyte tests (ANA, anti-dsDNA, anti-Sm) are inconclusive. It can aid in diagnosis, help subtype disease, or clarify etiology in patients with multisystem symptoms suggestive of SLE. Results are interpreted in the context of clinical presentation and other laboratory findings.",
+  "common_use_cases": [
+    "Initial workup of a patient with suspected systemic lupus erythematosus who has non-specific symptoms and an unclear or weakly positive ANA",
+    "Evaluation of patients with multisystem autoimmune symptoms (arthralgia, rash, cytopenias, serositis) when conventional autoantibody testing is negative or discordant",
+    "Further serologic characterization when prior autoantibody panels are partially informative and a broader biomarker profile could influence diagnosis or treatment",
+    "Triage testing in specialty clinics (rheumatology/immunology) to help determine need for additional targeted testing or referrals"
+  ],
+  "example_scenarios": [
+    "A 28-year-old woman with photosensitive rash, arthralgia, and new-onset proteinuria: standard ANA is weakly positive but anti-dsDNA and anti-Sm are negative — physician orders the 0062U multiplex IgG/IgM SLE panel to look for a broader set of autoantibodies that could support diagnosis.",
+    "A 45-year-old man with unexplained cytopenias, serositis, and persistent fatigue who had negative standard ENA panel; rheumatologist orders the 0062U assay to evaluate an expanded repertoire of SLE-associated IgG and IgM autoantibodies.",
+    "A pediatric patient with refractory inflammatory symptoms and inconclusive prior serologies: clinician orders the 0062U panel to assess a broad autoantibody profile to guide subspecialty management and further targeted testing."
+  ],
+  "related_diagnoses": [
+    "M32.9 - Systemic lupus erythematosus, unspecified",
+    "M32.0 - Drug-induced systemic lupus erythematosus",
+    "M35.0 - Sicca syndrome [Sjögren]",
+    "M35.1 - Systemic sclerosis (scleroderma) and overlap/connective tissue disease",
+    "R53.1 / R53.2 - Fatigue/malaise (as nonspecific presenting symptoms prompting autoimmune evaluation)"
+  ],
+  "billing_considerations": "0062U is a PLA (proprietary lab) code and is typically billed by the performing/reference laboratory. Coverage and reimbursement are payer-specific; many payers require demonstration of medical necessity and may deny as experimental/ investigational without supporting documentation. Do not bill duplicate or highly overlapping autoimmune panels concurrently without documentation explaining distinct medical necessity — denials commonly occur when similar autoantibody assays or older panel codes/individual antibody CPTs are billed for the same clinical indication. Prior authorization is often required. Modifier 26/TC are generally not applicable for routine clinical laboratory PLA codes (the code usually represents the technical service); verify payer rules for split billing. Labs must ensure CLIA certification for the level of complexity of the test and comply with any state licensing rules. Common denial reasons: lack of documented medical necessity (screening), missing order/physician signature, documentation not supporting ordering frequency, and bundling/duplicate testing.",
+  "documentation_requirements": "Order requisition with date, ordering provider and signature; clear clinical indication and relevant signs/symptoms (e.g., rash, arthralgia, cytopenias, serositis) explaining why a broad SLE panel is needed; prior laboratory results (ANA, ENA, anti-dsDNA, etc.) when available to justify escalation to multiplex testing; specimen accession and chain-of-custody details; final laboratory report with methodology, list of biomarkers tested, interpretation/comments, and result values; documentation of any prior authorization when required by the payer.",
+  "common_modifiers": [
+    {
+      "modifier": "90",
+      "when_to_use": "Reference laboratory; used when the performing laboratory is different from the billing laboratory or to indicate a reference laboratory service when payer requires it."
+    },
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic laboratory test — used when a repeat of the same test is medically necessary and performed within a short timeframe (follow payer rules)."
+    },
+    {
+      "modifier": "59",
+      "when_to_use": "Distinct procedural service — rarely appropriate for PLA panels; may be applied only if a truly separate and distinct service is performed the same day and documentation supports it (use cautiously; payers often scrutinize)."
+    }
+  ],
+  "frequency_limitations": "No universally applicable Medicare national frequency limit exists for this PLA code; coverage, acceptable frequency, and medical necessity criteria are payer-specific. Many payers restrict broad multiplex autoimmune testing to diagnostic workup (initial evaluation) rather than routine screening or frequent monitoring; prior authorization is commonly required for repeat testing. Document clinical changes or rationale for repeat testing to avoid denials.",
+  "typical_settings": [
+    "Independent/reference clinical diagnostic laboratories (specialty immunology labs)",
+    "Hospital outpatient laboratory / hospital-based diagnostic services",
+    "Academic medical centers and specialty rheumatology clinics (as send-out testing)",
+    "Large multispecialty physician groups that utilize reference labs for advanced serologic testing"
+  ]
+}

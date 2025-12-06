@@ -1,0 +1,40 @@
+{
+  "code": "0636T",
+  "short_description": "Ct breast w/3d bi c-",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 0636T is a Category III code describing computed tomography (CT) of the breast performed with intravenous contrast and three-dimensional (3D) image reconstruction/rendering. It is used to report a bilateral (both breasts) contrast-enhanced breast CT exam with 3D post-processing intended to characterize breast parenchyma and lesions beyond conventional 2D mammography/ultrasound.",
+  "clinical_context": "Contrast-enhanced breast CT with 3D rendering is performed as an advanced problem-solving and staging tool: to further evaluate suspicious findings on mammography/ultrasound, assess extent of disease for surgical planning, or provide additional characterization in patients with dense breasts when MRI is contraindicated or unavailable. It complements other breast imaging modalities and can help define lesion size, multiplicity, and relationship to surrounding tissue.",
+  "common_use_cases": [
+    "Further characterization of a suspicious mammographic/ultrasound finding when MRI is contraindicated or inconclusive",
+    "Pre-operative planning to determine extent of disease (size and multifocality) in known breast cancer",
+    "Adjunct evaluation in patients with extremely dense breasts where mammography is limited",
+    "Assessment of implant-related complications or to evaluate implant-adjacent masses when MRI cannot be used"
+  ],
+  "example_scenarios": [
+    "A 57-year-old woman with dense breasts has a BI-RADS 4 lesion on diagnostic mammography and inconclusive targeted ultrasound; the breast surgeon requests contrast-enhanced breast CT with 3D rendering to better define lesion size and relation to surrounding tissue prior to lumpectomy.",
+    "A 48-year-old patient with newly diagnosed invasive ductal carcinoma undergoes contrast-enhanced bilateral breast CT with 3D reconstructions to assess for multifocal or multicentric disease in both breasts to guide surgical planning (lumpectomy vs. mastectomy).",
+    "A 65-year-old with history of breast augmentation and MRI-incompatible implant presents with new focal fullness on exam and a suspicious mammographic area; contrast-enhanced breast CT with 3D rendering is ordered to evaluate implant integrity and adjacent breast tissue."
+  ],
+  "related_diagnoses": [
+    "N63 - Unspecified lump in breast",
+    "R92.8 - Other abnormal and inconclusive findings on diagnostic imaging of breast",
+    "R92.1 - Nonspecific mammographic abnormality",
+    "C50.911 - Malignant neoplasm of unspecified site of right female breast (or other C50.x variant for known breast cancer)",
+    "D05.90 - Lobular carcinoma in situ of breast, unspecified site (or D05.x for other in situ neoplasms)"
+  ],
+  "billing_considerations": "0636T is a Category III (temporary) CPT code: payer coverage is variable and many commercial payers and Medicare contractors may consider it investigational or noncovered. Documentation of medical necessity (supporting diagnosis and prior imaging) and preauthorization are commonly required. Do not assume routine reimbursement — check individual payer policy. Some payers will not pay Category III codes or will require claim review; denials commonly occur for lack of medical necessity, missing supporting imaging reports, or when billed as a routine screening study. Because this code describes a bilateral breast CT, do not append a bilateral modifier if the code descriptor already specifies bilateral — check current code descriptor and payer guidance. The professional (-26) and technical (-TC) components may be reported separately when applicable. Avoid unbundling or duplicate billing for the same imaging acquisition; confirm whether the 3D rendering is included in the code or needs separate reporting per payer policy.",
+  "documentation_requirements": "Key documentation should include: exam order with clinical indication and relevant ICD-10 code(s); prior imaging reports and reason CT is needed; informed consent if contrast is used; procedural details (contrast agent, route and dose, injection protocol), laterality (if applicable), statement that 3D reconstruction was performed, complete radiology report with measured lesion sizes, comparison to prior imaging, impression with recommendations, and radiologist signature/credentials. If split billing is performed, document which entity performed acquisition (technical) and which provided interpretation (professional). Retain images and 3D renderings in PACS for audit.",
+  "common_modifiers": [
+    "26 — professional component: used when only the radiologist’s interpretation is billed separately from technical component",
+    "TC — technical component: used when the imaging facility bills for equipment/technique only",
+    "59 or XS — distinct procedural service: may be used if another unrelated imaging procedure is performed the same day and payer requires a modifier to indicate distinct service (use cautiously and document distinctness)",
+    "RT / LT — right/left: use only if payer requires laterality reporting and the CPT descriptor or payer requires separate laterality reporting (verify if 0636T is bilateral by descriptor before appending)"
+  ],
+  "frequency_limitations": "There is no universally established Medicare LCD for this specific Category III code; many payers impose medical necessity and prior authorization requirements and may limit frequency absent a clear interval justification. It is generally not appropriate for routine screening; repeat exams within short intervals are likely to be denied unless documented clinical change or treatment response monitoring is provided. Check individual payer policies for explicit frequency and coverage rules.",
+  "typical_settings": [
+    "Hospital outpatient radiology/imaging departments",
+    "Dedicated breast imaging centers or breast clinics",
+    "Independent diagnostic imaging centers (outpatient)",
+    "Academic medical centers with advanced breast imaging services"
+  ]
+}

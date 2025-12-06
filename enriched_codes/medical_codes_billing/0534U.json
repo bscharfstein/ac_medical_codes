@@ -1,0 +1,38 @@
+{
+  "code": "0534U",
+  "short_description": "Onc prst8 mirna snp 32 vrnt",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0534U is a Proprietary Laboratory Analysis (PLA) code for a genomic laboratory assay that measures a panel of microRNAs and 32 single-nucleotide polymorphisms (SNPs) associated with prostate cancer biology. The test is a molecular diagnostic service performed on patient tissue or blood to provide prognostic or predictive information to help guide management decisions for prostate neoplasia.",
+  "clinical_context": "This assay is used in the workup of patients with known or suspected prostate cancer to refine risk stratification (prognosis of aggressiveness or likelihood of progression) and to inform decisions such as active surveillance versus definitive therapy. It supplements histopathology, PSA, and clinical staging by providing molecular-level information about tumor behavior that may alter treatment planning.",
+  "common_use_cases": [
+    "Risk stratification for newly diagnosed prostate cancer where Gleason score/clinical stage alone leave management uncertain (active surveillance vs curative therapy).",
+    "Further prognostic assessment for men with favorable-intermediate or intermediate-risk prostate cancer to guide treatment intensity.",
+    "Assessment of molecular risk in patients being considered for active surveillance to support continued observation or trigger intervention.",
+    "Informing eligibility or stratification for clinical trial enrollment that requires molecular profiling of prostate cancer."
+  ],
+  "example_scenarios": [
+    "A 65-year-old man with PSA 7.2 ng/mL and biopsy showing Gleason 3+4 (Grade Group 2) confined to one lobe: clinician orders the miRNA/SNP 32-variant assay to determine whether active surveillance is reasonable or if definitive therapy should be recommended.",
+    "A 58-year-old patient with low-volume Gleason 3+3 prostate cancer who prefers conservative management but has borderline clinical features: test ordered to corroborate suitability for ongoing active surveillance.",
+    "A 72-year-old with newly diagnosed intermediate-risk prostate cancer where the multidisciplinary team needs additional molecular prognostic information to choose between radiation alone versus radiation plus androgen-deprivation therapy."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "R97.2 - Elevated prostate specific antigen [PSA]",
+    "N40.0 - Benign prostatic hyperplasia with lower urinary tract symptoms (when differentiating management or symptoms overlap)",
+    "Z85.46 - Personal history of malignant neoplasm of prostate"
+  ],
+  "billing_considerations": "0534U is a PLA code representing a complete laboratory test (usually billed globally by the performing lab). Many commercial payers and Medicare contractors evaluate genomic assays under molecular diagnostics local coverage determinations (LCDs) or molecular panels policies (e.g., MolDx) and may require prior authorization and specific clinical criteria. Common denial reasons include lack of documented medical necessity, use for screening rather than management, missing or inappropriate diagnosis code, or billing when a payer considers the assay investigational/not covered. Avoid duplicate billing for tests that the payer views as overlapping (other prostate genomic or SNP panels) and confirm whether the billing lab should bill (modifier 90) or the ordering provider (rare).",
+  "documentation_requirements": "Medical record must include: the test order with clinical indication; relevant history (PSA, biopsy pathology including Gleason grade/percent cores involved, clinical stage); objective reason demonstrating how results will affect management (e.g., decision point between surveillance and treatment); specimen type and collection/handling documentation; and any prior authorization/coverage determination. The lab must maintain CLIA certification and the report should include methodology, variants tested, interpretation, and recommended clinical implications.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (when the performing lab is different from the billing entity)",
+    "91 - Repeat clinical diagnostic laboratory test (used when an immediate repeat is performed and payer allows this modifier)",
+    "CG/GN/GO - (payer-specific molecular modifiers for professional components may be required by some carriers; verify local payer rules) "
+  ],
+  "frequency_limitations": "Coverage and frequency vary by payer. Many payers limit these types of genomic profiles to a single test per diagnosis or only when results will impact a discrete management decision; prior authorization is commonly required. Medicare/Medicaid coverage is variable and often governed by local MolDX policies—check the applicable LCD and payer policy for specific time/frequency limits and required clinical criteria.",
+  "typical_settings": [
+    "Reference commercial molecular diagnostic laboratory (testing performed remotely)",
+    "Hospital or health system molecular pathology laboratory",
+    "Academic medical center pathology/molecular lab (ordered by urology or oncology providers)",
+    "Outpatient urology or oncology clinics (ordering site; specimen collection and shipping)"
+  ]
+}

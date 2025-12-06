@@ -1,0 +1,39 @@
+{
+  "code": "77771",
+  "short_description": "Hdr rdncl ntrstl/icav brchtx",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77771 is a radiation therapy code used to report high dose rate (HDR) remote afterloading radionuclide brachytherapy delivered to an intracavitary or intraluminal site. It represents the delivery of an HDR brachytherapy treatment fraction using afterloaded radioactive sources and may include image guidance or treatment verification required to deliver that fraction.",
+  "clinical_context": "HDR intracavitary/intraluminal brachytherapy is used to deliver a highly localized, high dose of radiation to a tumor or tumor bed while limiting dose to surrounding normal tissues. It is commonly employed in gynecologic malignancies (e.g., cervical, vaginal, endometrial vault), intraluminal palliation of esophageal or bronchial tumors, and certain other sites where applicators/catheters can be placed. This service is part of a multi-fraction or single‑fraction brachytherapy treatment course and is coordinated with the radiation oncologist and medical physicist.",
+  "common_use_cases": [
+    "Intracavitary HDR brachytherapy for cervical cancer using tandem and ovoid/tandem and ring applicators as part of a definitive chemoradiation regimen",
+    "Vaginal cylinder HDR brachytherapy for endometrial cancer adjuvant treatment to the vaginal cuff",
+    "Intraluminal HDR brachytherapy for palliative treatment of obstructing esophageal or endobronchial tumors to relieve dysphagia or airway compromise",
+    "Interstitial/intracavitary HDR treatments where afterloaded sources are used and fractions are delivered in a radiation oncology setting"
+  ],
+  "example_scenarios": [
+    "A 54-year-old woman with stage IIB cervical cancer who receives external beam radiotherapy followed by three fractions of intracavitary HDR brachytherapy (tandem and ovoids). Each HDR delivery session is billed with CPT 77771 for the fraction delivered.",
+    "A 72-year-old man with an obstructing esophageal carcinoma undergoes an intraluminal HDR brachytherapy procedure for palliation; each session in which the afterloaded source is delivered and dwell times are executed is reported with CPT 77771.",
+    "A 66-year-old woman with recurrent endometrial cancer at the vaginal cuff treated with an HDR vaginal cylinder applicator in multiple fractions; each treatment fraction where the afterloader is run is billed with 77771."
+  ],
+  "related_diagnoses": [
+    "C53.9 - Malignant neoplasm of cervix uteri, unspecified",
+    "C54.1 - Malignant neoplasm of endometrium",
+    "C15.9 - Malignant neoplasm of esophagus, unspecified",
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung",
+    "C52 - Malignant neoplasm of vagina"
+  ],
+  "billing_considerations": "77771 is typically billed per delivered HDR fraction. Confirm whether your payer separates professional (modifier 26) and technical (modifier TC) components or requires global billing. Treatment planning, simulation (e.g., 77295, 77301), applicator insertion or anesthesia, and physics services (e.g., 77336, 77370) may be billed separately only if payer policy allows; many elements (imaging for verification, routine treatment delivery time) are bundled into the brachytherapy delivery code. Common denials arise from missing documentation of the fraction or dose delivered, lack of a documented treatment plan signed by the radiation oncologist/physicist, and inappropriate unbundling (billing imaging or planning when the payer considers them included). Verify local coverage determinations and commercial payer rules for bundling, hospital outpatient vs freestanding clinic differences, and prior authorization requirements for brachytherapy courses.",
+  "documentation_requirements": "Medical record must include a dated and signed radiation oncologist order, informed consent, indication/diagnosis, detailed treatment plan (prescribed dose per fraction, total dose, target volume and critical structure constraints), applicator/catheter insertion note with device details, image verification or simulation images, physicist report/chart with source strength and dwell times, record of fraction delivered (date, start/end time, radiation oncologist presence/verification), and any anesthesia or sedation notes if applicable. Document medical necessity and goals (curative vs palliative) for the course.",
+  "common_modifiers": [
+    "26 (professional component) - when billing physician professional interpretation/supervision separate from the technical component",
+    "TC (technical component) - when the facility bills only the technical portion of the service",
+    "59 or XS - used cautiously to indicate distinct procedural service if another unrelated procedure is performed same day; ensure clinical justification and payer rules",
+    "GA/GY/GZ - as required by payers for advance beneficiary notice or denied services (payer-specific)"
+  ],
+  "frequency_limitations": "This code is reported per HDR fraction; payers may limit the number of fractions considered medically necessary for a specific diagnosis or require prior authorization for multiple fractions or repeated courses. Medicare and commercial carriers vary on payment for associated planning/simulation codes—confirm medical necessity documentation for each fraction and the overall course. Some payers have specific coverage policies for palliative versus curative intent.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology center / ambulatory radiation therapy center",
+    "Academic medical center with brachytherapy program"
+  ]
+}

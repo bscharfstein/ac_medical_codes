@@ -1,0 +1,36 @@
+{
+  "code": "0047U",
+  "short_description": "Onc prst8 mrna 17 gene alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0047U is a Category III molecular diagnostic test code that describes a 17-gene RT‑PCR based prostate cancer assay (Oncotype DX Prostate Genomic Prostate Score [GPS] algorithm). The assay measures expression of 12 cancer‑related genes normalized to 5 reference genes and generates a continuous score (0–100) that helps predict adverse pathology and risk of disease recurrence to inform risk stratification and treatment decisions in men with localized prostate cancer.",
+  "clinical_context": "This genomic test is ordered after prostate biopsy in men with newly diagnosed, localized prostate cancer to refine prognostic risk beyond clinical features (PSA, clinical stage, Gleason/Grade Group). The GPS result can influence decisions between active surveillance and definitive therapy (radical prostatectomy or radiation), guide counseling about treatment aggressiveness, and help identify patients at higher risk of adverse pathology or biochemical recurrence.",
+  "common_use_cases": [
+    "Risk stratification for a patient with newly diagnosed low‑ or favorable intermediate‑risk prostate cancer (e.g., to decide about active surveillance vs definitive therapy).",
+    "Supplementing clinical and pathologic features (PSA, Gleason/Grade Group, number/extent of positive cores) to personalize treatment planning prior to prostatectomy or radiation.",
+    "Providing prognostic information when biopsy pathology is borderline between surveillance and treatment (e.g., Gleason 3+4 with limited cores).",
+    "When a clinician and patient seek additional objective molecular information to support a shared decision‑making discussion about management intensity."
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old man with PSA 6.2 ng/mL and biopsy showing Gleason 3+3 (Grade Group 1) in two cores is considering active surveillance; the urologist orders the 17‑gene GPS test to assess the probability of adverse pathology and reassure or redirect management.",
+    "A 68‑year‑old man with PSA 8.0 ng/mL and Gleason 3+4 (Grade Group 2) in multiple cores has conflicting imaging and pathology; the treating team orders the genomic assay to decide between immediate definitive therapy and a surveillance approach.",
+    "A patient with newly diagnosed localized prostate cancer and borderline clinicopathologic risk where the multidisciplinary tumor board requests molecular prognostic data to inform whether to recommend radical prostatectomy or radiation with androgen deprivation."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "Z85.46 - Personal history of malignant neoplasm of prostate",
+    "R97.2 - Elevated prostate specific antigen [PSA]",
+    "N40.0 - Benign prostatic hyperplasia with lower urinary tract symptoms (occasionally present as comorbidity when PSA/biopsy evaluation occurs)"
+  ],
+  "billing_considerations": "0047U is a Category III (temporary) CPT code for a proprietary genomic assay and may not be widely covered; payer policies vary. Many payers require prior authorization and specific clinical criteria (e.g., newly diagnosed localized disease, documented clinical risk factors) to establish medical necessity; denials commonly cite investigational/experimental status or lack of medical necessity. Do not bill this alongside other prostate genomic prognostic assays for the same clinical indication; duplicate testing may be denied. Some laboratories bill under a miscellaneous molecular pathology code (eg, 81599) if payer does not recognize 0047U. Medicare coverage is variable by MAC and often limited—check local coverage decisions. If the ordering physician bills for the service provided by an external reference lab, include modifier -90 (reference lab) per payer rules when required.",
+  "documentation_requirements": "Medical record must include: indication for testing (diagnosis and clinical rationale), relevant clinical data (PSA level, clinical stage, biopsy report with Gleason/Grade Group and number/percentage of positive cores), signed test order, informed consent or documentation of discussion about how results will affect management, the final laboratory report with numeric GPS and interpretation, and documentation of how results were used in treatment planning. Lab performing the test must be CLIA‑certified; include lab name and CLIA number in documentation when required by payer.",
+  "common_modifiers": [
+    "90 - Reference laboratory service (use when physician/practice bills for a test performed by an external CLIA lab and payer requires modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (use when the exact test is repeated on the same day for clarification or quality control, per payer rules)"
+  ],
+  "frequency_limitations": "Generally performed once at the time of initial diagnostic risk stratification; repeat testing is uncommon and typically not covered unless there is a new clinical indication (eg, new biopsy with different pathology). Many payers explicitly limit coverage to one test per diagnosis/event and require documentation that results will change management. Prior authorization and demonstration of medical necessity (meeting payer clinical criteria) are commonly required.",
+  "typical_settings": [
+    "Urology clinic/office (ordering provider) with specimen sent to a reference molecular laboratory",
+    "Outpatient oncology clinics",
+    "Hospital outpatient laboratory (specimen processing) or centralized/contract reference lab"
+  ]
+}

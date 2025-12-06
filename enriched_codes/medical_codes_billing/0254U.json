@@ -1,0 +1,38 @@
+{
+  "code": "0254U",
+  "short_description": "Reprdtve med alys 24 chrmsm",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0254U is a Proprietary Laboratory Analyses (PLA) code describing a reproductive medicine laboratory assay that performs comprehensive 24‑chromosome analysis (chromosomes 1–22, X, Y) to detect whole‑chromosome aneuploidy and large copy‑number abnormalities. The test is typically performed using next‑generation sequencing (NGS) or comparable genomic methods on preimplantation embryo biopsy specimens (trophectoderm) or other reproductive specimens as part of assisted reproductive technology (ART) workflows.",
+  "clinical_context": "This service is used in the context of in vitro fertilization (IVF) and other assisted reproductive treatments to identify euploid embryos for transfer, reduce risk of implantation failure and miscarriage associated with aneuploidy, and assist clinical decision making in couples with infertility, advanced maternal age, or recurrent pregnancy loss. It complements clinical evaluation and counseling, and often guides embryo selection and management of ART cycles.",
+  "common_use_cases": [
+    "Preimplantation genetic testing for aneuploidy (PGT‑A) on trophectoderm biopsy specimens during an IVF cycle to select euploid embryos for transfer.",
+    "Investigation in couples with recurrent pregnancy loss or recurrent implantation failure to identify aneuploid embryos as a potential cause.",
+    "Embryo testing when maternal age is advanced (commonly ≥35 years) to reduce the likelihood of transferring an aneuploid embryo.",
+    "Testing of embryos created with donor gametes when clinics/patients request comprehensive aneuploidy screening."
+  ],
+  "example_scenarios": [
+    "A 38‑year‑old woman undergoing IVF elects PGT‑A; the clinic orders 0254U on trophectoderm biopsies from five blastocysts so clinicians can prioritize transfer of euploid embryos.",
+    "A couple with two prior first‑trimester miscarriages has IVF and the reproductive endocrinologist orders 24‑chromosome analysis to determine whether embryo aneuploidy explains recurrent pregnancy loss.",
+    "A same‑sex female couple using donor sperm requests embryo aneuploidy screening prior to elective embryo transfer; the laboratory performs 24‑chromosome analysis on biopsied blastocysts."
+  ],
+  "related_diagnoses": [
+    "N97.x — Female infertility (e.g., N97.9 female infertility, unspecified)",
+    "N96 — Recurrent pregnancy loss (recurrent spontaneous abortions)",
+    "Z31.x — Encounters for fertility treatments/assisted reproductive procedures (clinic/IVF encounter codes)",
+    "Advanced maternal age / diminished ovarian reserve as a clinical reason to order testing (clinical condition, often documented in chart)"
+  ],
+  "billing_considerations": "0254U is a PLA (proprietary) molecular/genetic laboratory code and should be billed by the performing CLIA‑certified laboratory. Coverage and reimbursement vary widely by payer; many payers require prior authorization and documentation of medical necessity (e.g., infertility diagnosis, recurrent loss, advanced maternal age). Common denial reasons include absence of a documented diagnosis supporting medical necessity, missing test order/consent, or billing by the wrong provider (e.g., clinic vs performing lab). Do not duplicate billing for the same analytic service under another genetic test CPT/PLA code; be aware of potential bundling with other genetic analyses (some payers consider comprehensive 24‑chromosome testing inclusive of large CNV detection). For services performed by a reference lab, modifier 90 may be applicable when billing by a non‑performing provider; technical/physician components (TC/26) are not typically used on laboratory codes.",
+  "documentation_requirements": "Documented physician order containing test name/indication, specimen source (e.g., trophectoderm biopsy), date/time of collection, chain‑of‑custody/accession number, clinical indication (infertility, recurrent loss, advanced maternal age, IVF cycle ID), informed consent for genetic testing, pre‑ and/or post‑test genetic counseling notes if provided, embryo biopsy report and embryo identifiers, and final laboratory report with interpretation. Retain correspondence of donor/recipient IDs when donor material used.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory (used when a non‑performing provider bills for testing performed by another lab; payer rules vary)",
+    "91 — Repeat clinical diagnostic laboratory test (use with caution; only when repeat testing is clinically indicated and documented)",
+    "24/25/59 — Not typically appropriate for this laboratory assay; modifier 59 (or X{E,P,S,T,U}) should only be used per payer guidance when distinct procedural service rules apply"
+  ],
+  "frequency_limitations": "Payer policies vary; many commercial payers limit coverage to one comprehensive 24‑chromosome analysis per embryo or per IVF cycle and require prior authorization. Medicare typically does not cover PGT‑A (considered fertility/reproductive service) — check Medicare local coverage determinations. Repeat testing without new clinical indication may be denied. Document medical necessity for repeats or additional embryos tested.",
+  "typical_settings": [
+    "Specialized molecular/reference laboratories with CLIA certification",
+    "Fertility clinics / IVF centers (specimens collected and sent to performing lab)",
+    "Academic medical centers with reproductive genetics labs",
+    "Hospital outpatient laboratories that provide specialized reproductive molecular services"
+  ]
+}

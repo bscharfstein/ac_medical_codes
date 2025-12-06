@@ -1,0 +1,41 @@
+{
+  "code": "61800",
+  "short_description": "Apply SRS headframe add-on",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 61800 is an add-on code describing the application of a stereotactic radiosurgery (SRS) rigid head frame (frame placement/affixation to the skull) to provide a fixed reference for high-precision intracranial radiation delivery or stereotactic procedures. It is reported in addition to the primary stereotactic radiosurgery or stereotactic neurosurgical procedure and reflects the work and supplies associated with frame placement.",
+  "clinical_context": "Frame-based stereotactic systems are used to localize intracranial targets with submillimeter accuracy for single-fraction radiosurgery (e.g., Gamma Knife) or certain stereotactic neurosurgical interventions. The head frame secures the patient’s skull and serves as a coordinate reference for stereotactic imaging, planning, and treatment delivery — used for tumors, vascular lesions, and functional targets where precision is critical.",
+  "common_use_cases": [
+    "Rigid headframe application immediately before single-fraction stereotactic radiosurgery (Gamma Knife or frame-based LINAC SRS) for a brain metastasis.",
+    "Frame placement for frame-based stereotactic radiosurgery to treat trigeminal neuralgia or other functional targets.",
+    "Frame application for stereotactic radiosurgery of benign intracranial tumors (e.g., vestibular schwannoma, meningioma) where a fixed reference is required.",
+    "Frame placement prior to stereotactic radiosurgical treatment of an intracranial arteriovenous malformation (AVM)."
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with a solitary 2-cm brain metastasis is scheduled for single-fraction Gamma Knife radiosurgery. The neurosurgeon/radiation team applies a rigid stereotactic head frame in the pre-procedure area, documents frame placement, and the patient proceeds to stereotactic imaging and treatment the same day. CPT 61800 is billed as an add-on with the primary SRS procedure code.",
+    "A 48-year-old patient with medically refractory trigeminal neuralgia undergoes frame-based stereotactic radiosurgery. The frame is attached under local anesthesia and documented; the frame application is reported with 61800 along with the SRS treatment code.",
+    "A 55-year-old patient with a small meningioma unsuitable for resection is treated with frame-based LINAC SRS. The radiation oncology/neurosurgery team documents the indication, consent, frame placement details, imaging localization, and uses 61800 as an add-on to the SRS delivery code."
+  ],
+  "related_diagnoses": [
+    "C79.31 — Secondary malignant neoplasm of brain and cerebral meninges (brain metastasis)",
+    "C71.9 — Malignant neoplasm of brain, unspecified",
+    "G50.0 — Trigeminal neuralgia",
+    "Benign intracranial neoplasms (e.g., vestibular schwannoma, meningioma) — D33.x or specific diagnosis code as appropriate",
+    "Intracranial vascular malformations (e.g., AVM) — specific ICD-10 code per payer/clinical documentation"
+  ],
+  "billing_considerations": "61800 is an add-on CPT code and should never be reported alone; it must be billed in conjunction with the primary stereotactic radiosurgery or stereotactic neurosurgical procedure code. Some payers or Medicare contractors may bundle frame application into the primary SRS code or apply local coverage determinations — check payer policy. Common denials arise from billing 61800 without an associated primary SRS code, incomplete documentation proving frame-based localization, duplicate billing for multiple applications without clinical justification, or billing by an inappropriate provider type. Verify whether the payer requires professional (26) vs technical (TC) component billing, and whether facility CPT billing rules treat the service as inclusive to the treatment episode.",
+  "documentation_requirements": "Medical record should include: indication for stereotactic procedure/SRS and medical necessity; informed consent specific for frame placement and procedure; date/time of frame application and removal; identity and credentials of the practitioner applying the frame; description of frame type, pin locations and torque or fixation details; anesthesia/local anesthetic used; complications or immediate issues; imaging/localization studies obtained using the frame and linkage to the planning/treatment record; contemporaneous operative/procedure note that supports billing of both the add-on code and the primary SRS procedure.",
+  "common_modifiers": [
+    "26 — Professional component: used if reporting only the physician’s professional service when payer requires separation of professional vs technical components.",
+    "TC — Technical component: used by a facility when reporting only the technical portion (if payer requires separation).",
+    "76 / 77 — Repeat procedure by same physician (76) or different physician (77) if the frame application is repeated and payer allows billing for repeated applications; documentation must justify repeat application.",
+    "52 — Reduced services: if the headframe application was performed but service was reduced; use with caution and document reason.",
+    "59 — Distinct procedural service: rarely appropriate; only when a separate, distinct service occurred on the same day and documentation supports that the head frame application was a distinct, separately identifiable service from other billed procedures."
+  ],
+  "frequency_limitations": "Typically billed once per frame application. If a patient requires reapplication of a head frame on a different day for a distinct SRS treatment session, 61800 may be billed again if medically necessary and documented. Some payers or Medicare local coverage determinations may consider frame application part of the global SRS treatment and may not allow separate reimbursement — check payer policy and medical necessity rules. Authorization/precertification may be required by some commercial plans.",
+  "typical_settings": [
+    "Hospital outpatient department (radiation oncology or neurosurgery)",
+    "Ambulatory surgical center (ASC) with stereotactic capability",
+    "Dedicated radiosurgery center (e.g., Gamma Knife center)",
+    "Inpatient operating room when stereotactic surgery is performed in the hospital setting"
+  ]
+}

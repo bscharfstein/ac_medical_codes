@@ -1,0 +1,39 @@
+{
+  "code": "0019U",
+  "short_description": "Onc rna tiss predict alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0019U is a Proprietary Laboratory Analyses (PLA) code for a tumor tissue–based RNA expression algorithm used to generate a predictive score or classification intended to inform oncology treatment decisions or prognosis. The service represents a molecular diagnostic laboratory test analyzing RNA expression patterns from a patient’s tumor specimen to predict clinical outcomes such as treatment response, risk of recurrence, or likelihood of benefit from a specific therapy.",
+  "clinical_context": "This test is used in the oncology setting to refine prognosis and help guide therapeutic decision-making when conventional clinicopathologic factors are insufficient. It addresses clinical questions such as risk stratification for adjuvant therapy, selection between systemic therapy options, or estimation of benefit from targeted or immune therapies. Results are intended to be integrated with clinical history, pathology, and imaging to support individualized care planning.",
+  "common_use_cases": [
+    "Decision-making about adjuvant systemic therapy for patients with early-stage solid tumors when risk of recurrence is uncertain",
+    "Assessment of likelihood of response to specific systemic therapies (e.g., chemotherapy, targeted agents, immunotherapy) in metastatic or locally advanced cancers",
+    "Prognostic stratification in clinical trial enrollment or for eligibility for specific therapeutic pathways",
+    "When conventional biomarkers (IHC, single-gene mutation testing) are inconclusive and a multi-gene expression profile may alter management"
+  ],
+  "example_scenarios": [
+    "A 58-year-old woman with stage II, node‑negative colon adenocarcinoma in whom standard pathologic features are intermediate risk; the oncologist orders the RNA-based predictive algorithm to estimate recurrence risk and decide whether to offer adjuvant chemotherapy.",
+    "A 66-year-old man with resected stage IIA non–small cell lung cancer with marginal features; the tumor board uses the RNA tissue predictive algorithm to determine the likely benefit from adjuvant systemic therapy.",
+    "A 54-year-old patient with metastatic melanoma being considered for immunotherapy vs combination therapy; the oncology team orders the RNA expression predictive algorithm to help predict response to checkpoint inhibitors and guide regimen selection."
+  ],
+  "related_diagnoses": [
+    "C18.9 – Malignant neoplasm of colon, unspecified",
+    "C34.90 – Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "C50.911 – Malignant neoplasm of unspecified site of right female breast",
+    "C61 – Malignant neoplasm of prostate",
+    "C43.9 – Malignant melanoma of skin, unspecified"
+  ],
+  "billing_considerations": "0019U is a PLA (proprietary) molecular test code; billing should reflect the performing CLIA-certified laboratory and the specific PLA code rather than generic molecular codes when appropriate. Coverage and payment vary widely by payer—many commercial payers and Medicare contractors make determinations based on clinical utility and evidence; prior authorization is commonly required. Common denials arise from lack of documented medical necessity, absence of an appropriate diagnosis linking the test to management, or billing the test in addition to overlapping molecular assays (potential bundling). Do not stack other molecular panel codes for the same analytic content; if the test is performed by a reference lab, check payer rules about using modifier 90 (reference lab) vs billing by the sending provider. If a PLA code exists for the commercial test, do not substitute unlisted molecular pathology codes (e.g., 81479) without payer agreement.",
+  "documentation_requirements": "The medical record must include a signed order for the specific molecular test, the clinical indication and how results are expected to affect management, pathology/pathologist report describing tumor type and specimen accession details (site, block/slide ID), prior relevant biomarker testing and treatments, and the laboratory report with interpretation and recommended clinical actions. Evidence of informed consent or genetic counseling should be documented if the test has potential germline implications. Retain documentation linking the result to treatment decisions to support medical necessity for billing and appeals.",
+  "common_modifiers": [
+    "90 — Reference laboratory when the test was performed by an outside laboratory and payer requires this modifier",
+    "91 — Repeat testing modifier (use only when repeat testing is clinically indicated and documented)",
+    "59 — Distinct procedural service (rare; only if separate, unrelated services are performed on the same date and well documented)"
+  ],
+  "frequency_limitations": "Frequency and medical necessity limits are payer-specific. Many payers allow a single baseline predictive test per tumor episode or per specified time period (e.g., once per diagnosis or once per adjuvant decision) unless there is clear clinical rationale for repeat testing (disease progression, new primary). Medicare contractors/local coverage determinations (LCDs) vary; prior authorization or documented guideline-based justification is frequently required to avoid denial.",
+  "typical_settings": [
+    "Hospital outpatient laboratory or pathology department",
+    "Reference/centralized molecular diagnostics laboratory (send-out testing)",
+    "Oncology clinic / physician office (specimen collection and send-out)",
+    "Academic medical center with integrated molecular pathology services"
+  ]
+}

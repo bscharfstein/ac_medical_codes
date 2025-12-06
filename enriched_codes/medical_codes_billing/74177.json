@@ -1,0 +1,43 @@
+{
+  "code": "74177",
+  "short_description": "Ct abd & pelv w/contrast",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 74177 describes a computed tomography (CT) scan of the abdomen and pelvis performed with the administration of intravenous contrast material(s). The code represents the imaging acquisition, processing, and radiologist interpretation for a contrast-enhanced CT exam covering both the abdominal and pelvic compartments (single-episode, contrast-enhanced study).",
+  "clinical_context": "CT abdomen and pelvis with IV contrast is used to evaluate abdominal and pelvic organs (liver, spleen, pancreas, kidneys, bowel, vasculature, lymph nodes, and pelvis) for acute and chronic pathology; it improves lesion conspicuity, vascular assessment, and identification of infectious or inflammatory processes. It plays a central role in diagnosing causes of acute abdominal pain, staging or surveillance of intra-abdominal malignancy, assessment of suspected abscess/diverticulitis, and evaluation of solid-organ injury in trauma when contrast enhancement of parenchyma and vessels is required.",
+  "common_use_cases": [
+    "Evaluation of acute abdominal pain with suspected appendicitis, diverticulitis, abscess, or bowel ischemia where IV contrast will improve detection",
+    "Staging, restaging or surveillance of abdominal and pelvic malignancies (e.g., colorectal, ovarian, hepatobiliary tumors)",
+    "Assessment of blunt abdominal trauma to detect solid-organ lacerations, active hemorrhage, or vascular injury",
+    "Investigation of unexplained fever or suspected intra-abdominal abscess after surgery",
+    "Workup of suspected vascular pathology (e.g., mesenteric ischemia) when contrast-enhanced vascular phases are part of the protocol"
+  ],
+  "example_scenarios": [
+    "A 45-year-old male presents to the ED with 24 hours of right lower quadrant pain, fever, and leukocytosis. A CT abdomen/pelvis with IV contrast is ordered to confirm or exclude acute appendicitis and to identify any perforation or abscess.",
+    "A 62-year-old female with a recent colon cancer diagnosis requires cross-sectional imaging for staging to evaluate for liver metastases and pelvic nodal disease; a contrast-enhanced CT abdomen and pelvis is performed.",
+    "A 30-year-old involved in a motor vehicle collision with abdominal tenderness and hypotension undergoes an urgent contrast-enhanced CT abdomen/pelvis to identify solid organ injury and active intra-abdominal bleeding."
+  ],
+  "related_diagnoses": [
+    "R10.9 - Abdominal pain, unspecified",
+    "K35.80 - Acute appendicitis without perforation or abscess (use appropriate K35.x as clinically indicated)",
+    "K57.32 - Diverticulitis of large intestine with perforation and abscess (use appropriate K57.x based on presentation)",
+    "C18.9 - Malignant neoplasm of colon, unspecified (representative of colorectal cancer staging)",
+    "S36.119A - Unspecified injury of spleen, initial encounter (trauma evaluation)"
+  ],
+  "billing_considerations": "74177 is a single, contrast-enhanced CT abdomen and pelvis code and is mutually exclusive with 74176 (without contrast) and 74178 (without and with contrast) for the same encounter; do not bill both for the same full study. Separate professional (26) and technical (TC) components may be billed if the radiologist and facility split services. Prior authorization may be required by some payers; verify payer-specific rules for contrast use and facility reimbursement. Common denial reasons include inadequate documentation of medical necessity, failure to document renal function/contrast consent, billing both with/without contrast codes for the same study, or submitting the wrong CPT for the performed protocol. When a diagnostic CT and a separate CT-guided intervention are performed, bill the diagnostic study and the interventional procedure codes separately but ensure documentation clearly supports both distinct services and check NCCI edits for bundling.",
+  "documentation_requirements": "Order with a clear clinical indication and relevant history; contemporaneous documentation of signs/symptoms supporting medical necessity; documentation of renal function (serum creatinine and/or eGFR) within the timeframe required by facility/payer if IV iodinated contrast is used; allergy history and documented contrast consent or contraindication discussion; contrast type, route (IV), dose and volume, and any premedication if given; radiology technical details (phases acquired, oral/enteric contrast if used) and images; a signed radiologist report with findings and impression; comparison studies if available.",
+  "common_modifiers": [
+    "26 - Professional component (use when billing radiologist interpretation separate from facility technical component)",
+    "TC - Technical component (use when facility bills only the imaging equipment and staff; radiologist bills 26)",
+    "59 (or XU/XE) - Distinct procedural service (apply when a separate, distinct CT service was performed the same day and is not bundled; use cautiously and according to NCCI/payer guidance)",
+    "76 - Repeat procedure or service by same physician (use when the CT is legitimately repeated the same day for technical reasons)",
+    "77 - Repeat procedure by another physician (use when a different physician repeats the imaging the same day for documented reasons)"
+  ],
+  "frequency_limitations": "There is no universal CPT-imposed frequency; payers and Medicare LCDs determine medical necessity and may limit repeat CT abdomen/pelvis studies without new or worsening clinical indications. Some payers require prior authorization for repeat imaging within short intervals (e.g., 7–30 days) or for surveillance imaging beyond guideline-based intervals. Ensure each repeat exam has documented new clinical justification to avoid denial.",
+  "typical_settings": [
+    "Hospital emergency department / hospital outpatient radiology",
+    "Inpatient hospital radiology",
+    "Outpatient imaging centers / independent diagnostic testing facilities (IDTF)",
+    "Ambulatory surgical centers (less common for diagnostic CT)",
+    "Large multispecialty physician practices with on-site CT capability"
+  ]
+}

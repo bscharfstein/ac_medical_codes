@@ -1,0 +1,41 @@
+{
+  "code": "90732",
+  "short_description": "PPSV23 vacc 2 yrs+ subq/im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 90732 describes administration of the 23-valent pneumococcal polysaccharide vaccine (PPSV23) for persons aged 2 years and older, given intramuscularly or subcutaneously. The code represents the vaccine product itself (pneumococcal polysaccharide, 23-valent) and is used to bill for provision of that specific vaccine dose.",
+  "clinical_context": "PPSV23 is given to prevent invasive pneumococcal disease (pneumonia, bacteremia, meningitis) in older adults and people with medical or anatomical conditions that increase pneumococcal risk (e.g., asplenia, immunocompromise, chronic heart/lung/liver disease, diabetes, alcoholism, smokers). It is part of age- and risk-based immunization schedules and is sometimes given in combination with pneumococcal conjugate vaccines according to current ACIP guidance to broaden serotype protection.",
+  "common_use_cases": [
+    "Routine pneumococcal immunization for adults aged ≥65 years who have not previously received PPSV23 (per current ACIP guidelines).",
+    "Vaccination of persons ≥2 years old with high-risk conditions (e.g., asplenia, sickle cell disease, immunocompromising conditions).",
+    "Revaccination in selected high-risk patients when indicated (e.g., certain immunocompromised individuals who received a prior PPSV23 dose ≥5 years earlier).",
+    "Catch-up or missed-dose vaccination during a primary care or specialty visit for a patient with chronic lung, heart, liver disease, diabetes, or heavy alcohol use.",
+    "Vaccination of adults who are current smokers as part of preventive services."
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient presents for a wellness visit and has never received a pneumococcal vaccine — clinician administers PPSV23 and bills CPT 90732 (with appropriate administration code).",
+    "A 32-year-old patient with a history of splenectomy presents after surgical recovery; clinician administers PPSV23 for asplenia-related pneumococcal risk and bills CPT 90732.",
+    "A 54-year-old patient with COPD and active tobacco use presents for chronic disease management; clinician provides PPSV23 as part of risk-reduction and bills CPT 90732."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization (most commonly appended to vaccine claims)",
+    "Z90.81 - Acquired absence of spleen / post-splenectomy (indication for vaccination)",
+    "D57.0 / D57.x - Sickle cell disease (high risk for invasive pneumococcal disease)",
+    "J44.9 - Chronic obstructive pulmonary disease, unspecified (chronic lung disease indication)",
+    "E11.9 - Type 2 diabetes mellitus without complications (chronic disease increasing risk)"
+  ],
+  "billing_considerations": "90732 denotes the vaccine product; many payers allow separate billing for vaccine administration (CPT 90471–90474 for single or multiple administrations depending on age and circumstances) but some bundle product and administration—check payer policy. Medicare Part B generally covers pneumococcal vaccines and associated administration when medically indicated; some payers may require specific diagnosis linkage (Z23 or high-risk diagnosis). Common denials arise from age or indication mismatch, duplicate dosing outside recommended intervals, missing immunization history (claim appears as duplicate), lack of proper NDC/lot/manufacturer on claim where required, or billing only the administration code without the vaccine CPT (or vice versa). Pharmacies may bill differently (Part D vs Part B) depending on patient coverage and setting. Always verify state pharmacy vaccination rules and payer-specific vaccine guidance.",
+  "documentation_requirements": "Record patient consent and clinical indication; date of administration; vaccine name, manufacturer, lot number, and expiration date; dose, route (IM or SC) and anatomical site; VIS (Vaccine Information Statement) provided and date; any screening for contraindications/precautions and notes of adverse reactions; prior pneumococcal vaccination history with dates; ordering/prescribing clinician and administering clinician signatures. If revaccination or concurrent PCV use, document rationale and interval since prior pneumococcal vaccines.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable E/M service same day as vaccine (apply to the E/M code, not 90732, when appropriate).",
+    "59 (or XU/XS/XE as payer-accepted PRT modifiers) - Distinct procedural service when another procedure on same day is unrelated to vaccine (use per payer rules).",
+    "GA/GY/GZ - Medicare or payer-specific denial/advance notice modifiers as applicable (e.g., GA for ABN on non-covered items, GY for statutorily excluded items) — apply only per payer requirements."
+  ],
+  "frequency_limitations": "Follow ACIP timing rules: PPSV23 is generally given once to adults ≥65 (if not previously received) and to persons ≥2 with specified risk conditions; select high-risk individuals may receive a second PPSV23 dose ≥5 years after the first. Do not give PPSV23 to children <2 years. Payers may limit reimbursement to the schedule consistent with ACIP; prior PPSV23 doses and appropriate intervals must be documented to support additional doses. Verify Medicare/Commercial policy for coverage of revaccination.",
+  "typical_settings": [
+    "Primary care / family medicine / internal medicine office",
+    "Public health clinics and community vaccination clinics",
+    "Hospital outpatient clinics and specialty clinics (e.g., hematology for asplenic patients)",
+    "Retail pharmacies / ambulatory pharmacy clinics (billing and coverage may differ)",
+    "Long-term care and skilled nursing facilities (often administered on-site)"
+  ]
+}

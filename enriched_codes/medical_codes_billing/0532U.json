@@ -1,0 +1,39 @@
+{
+  "code": "0532U",
+  "short_description": "Rare ds whlgen&mitochdrl dna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT PLA code 0532U describes a proprietary laboratory assay for comprehensive whole genome sequencing that explicitly includes analysis of both nuclear (whole-genome) DNA and mitochondrial DNA to detect rare genetic variants associated with suspected rare disorders. The service includes laboratory processing, sequencing, bioinformatic analysis and generation of an interpreted report identifying single-nucleotide variants, indels, copy number variants and mitochondrial genome variants relevant to the clinical question.",
+  "clinical_context": "This test is ordered when a clinician suspects a genetic etiology for unexplained, complex phenotypes (for example multi-system involvement, neurodevelopmental disorders, or suspected mitochondrial disease) and when narrower tests (single-gene tests, panels, or exome sequencing) have been non-diagnostic or are unlikely to detect relevant mitochondrial variants. It plays a diagnostic role in clarifying etiology, guiding management, informing prognosis, and enabling genetic counseling and cascade testing for family members.",
+  "common_use_cases": [
+    "Child with global developmental delay, intellectual disability, or multiple congenital anomalies where previous chromosomal microarray and targeted gene panels were non-diagnostic.",
+    "Patient with suspected mitochondrial disorder presenting with exercise intolerance, lactic acidosis, multi-organ involvement, or progressive neuromuscular symptoms where mitochondrial DNA mutations are suspected.",
+    "Unexplained progressive neurologic decline, refractory epilepsy, or movement disorder with negative prior single-gene or panel testing.",
+    "Adult with atypical cardiomyopathy or multisystem disease suggesting a hereditary cause and where comprehensive genome-level analysis is required."
+  ],
+  "example_scenarios": [
+    "A 2-year-old child with hypotonia, global developmental delay, intermittent lactic acidosis and normal chromosomal microarray and epilepsy gene panel — clinician orders whole genome + mitochondrial sequencing to evaluate for nuclear and mtDNA variants explaining the phenotype.",
+    "A 35-year-old with progressive external ophthalmoplegia, exercise intolerance and family history of similar symptoms; prior mtDNA targeted testing was inconclusive — comprehensive nuclear + mitochondrial genome sequencing is performed to identify causative mitochondrial DNA deletions or nuclear-encoded mitochondrial gene defects.",
+    "An adolescent with multiple congenital anomalies and intellectual disability who had non-diagnostic exome sequencing at another lab; provider orders this combined whole genome and mitochondrial analysis to search for structural variants or mitochondrial variants missed previously."
+  ],
+  "related_diagnoses": [
+    "R62.0 - Delayed milestone (developmental delay)",
+    "R56.9 - Unspecified convulsions (seizures/epilepsy when genetic etiology suspected)",
+    "G71.3 - Mitochondrial myopathy",
+    "Q89.9 - Congenital malformation, unspecified (use when a genetic syndrome is suspected)"
+  ],
+  "billing_considerations": "As a PLA (U) molecular test, payers will treat 0532U as a specific lab test; check payer policies for coverage and whether a proprietary PLA code is recognized. Common issues include: (1) denial for lack of documented medical necessity — many payers require prior testing (e.g., CMA, panels) or specific clinical criteria; (2) duplicate testing — payers may deny if exome or other genome testing already billed within a defined time frame; (3) bundling/overlap — do not separately bill additional sequencing CPTs for the same service; (4) prior authorization requirements — obtain PA per payer rules; (5) Medicare/Medicaid policies vary: some MACs require use of their LCD criteria for comprehensive genomic testing and may limit coverage absent criteria. Confirm CLIA certification and that the performing lab is in-network if required.",
+  "documentation_requirements": "Order must include specific clinical indication and signs/symptoms supporting genetic testing, relevant prior genetic test results (e.g., CMA, targeted panels) or explanation why those tests are insufficient, family history if available, informed consent for genomic testing (per institutional/payer rules), documentation of genetic counseling or a counseling note when required, and the lab report with interpretation retained in the medical record. For prior authorization, retain the PA approval and any submitted justification.",
+  "common_modifiers": [
+    "26 (Professional component) — applicable only if the interpreting physician's professional component is billed separately from the performing laboratory (rare for centralized molecular labs).",
+    "TC (Technical component) — used if the technical component is billed separately (labs typically bill both components together; use only when appropriate).",
+    "91 (Repeat clinical diagnostic laboratory test) — when an identical test is repeated on the same specimen for quality control/verification and payer permits; confirm payer policy before using.",
+    "59 (Distinct procedural service) — rarely appropriate; use with caution and only when documentation supports a separate, distinct molecular service unrelated to the genome test."
+  ],
+  "frequency_limitations": "Many payers restrict comprehensive genome-level testing to one evaluation per diagnostic odyssey or per lifetime unless new clinical findings arise; prior authorization often required to establish medical necessity. Medicare coverage follows local LCDs and typically requires documentation that sequencing will impact patient management and that less comprehensive tests were insufficient. Check specific payer LCDs and commercial policies for frequency limits and re-analysis policies.",
+  "typical_settings": [
+    "Reference/clinical molecular diagnostic laboratories (commercial or academic)",
+    "Hospital outpatient laboratories and academic medical centers",
+    "Specialty genetic clinics, pediatric genetics or neurology outpatient settings",
+    "Tertiary care centers managing complex multisystem or rare disease patients"
+  ]
+}

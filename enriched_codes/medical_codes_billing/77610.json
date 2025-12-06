@@ -1,0 +1,40 @@
+{
+  "code": "77610",
+  "short_description": "Hyperthermia treatment",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77610 describes hyperthermia therapy (superficial or deep) delivered for the first treatment hour. It is a timed procedure code that represents delivery of therapeutic heating to a tumor or treatment area (local or regional) as a standalone modality or as an adjunct to radiation/chemotherapy to enhance tumor response.",
+  "clinical_context": "Hyperthermia raises tumor temperature to increase tumor cell sensitivity to radiation and some chemotherapies and can produce direct cytotoxic effects at higher temperatures. It is most commonly used as an adjunct to external beam radiation for locally recurrent or superficial malignancies (e.g., chest wall recurrence of breast cancer, superficial sarcoma, cutaneous metastases) or in clinical protocols; it is rarely used alone except for palliation or symptom control.",
+  "common_use_cases": [
+    "Adjunctive regional or local hyperthermia added to external beam radiation for recurrent chest wall breast carcinoma.",
+    "Regional hyperthermia combined with radiation/chemotherapy for soft-tissue sarcoma to increase local control prior to surgery.",
+    "Superficial hyperthermia for palliation of painful or bleeding superficial metastatic skin lesions or melanoma deposits.",
+    "Adjunct hyperthermia as part of a clinical trial protocol for treatment-refractory superficial tumors."
+  ],
+  "example_scenarios": [
+    "A 62-year-old woman with recurrent chest wall breast cancer after mastectomy receives external beam radiation with concurrent superficial hyperthermia applied for one hour per session to the chest wall — bill 77610 for the first hour of hyperthermia.",
+    "A 48-year-old man with a high-grade soft-tissue sarcoma of the thigh is scheduled for preoperative external beam radiation with regional deep hyperthermia delivered for one hour to the treatment field — 77610 billed as the initial hour of hyperthermia per session.",
+    "A 70-year-old patient with multiple painful cutaneous melanoma metastases receives superficial hyperthermia for palliation; each first hour treatment session is billed with 77610."
+  ],
+  "related_diagnoses": [
+    "C50.- Malignant neoplasm of breast (e.g., recurrent chest wall disease)",
+    "C49.- Malignant neoplasm of other connective and soft tissue (soft-tissue sarcoma)",
+    "C43.- Malignant melanoma of skin",
+    "C44.- Other malignant neoplasm of skin (cutaneous metastases)",
+    "C79.- Secondary malignant neoplasm (local/predominant metastatic lesion treated regionally)"
+  ],
+  "billing_considerations": "77610 is a timed service (reported for the first hour). Additional time beyond the first hour is reported with the appropriate add-on/time codes (confirm current CPT add-on code for subsequent increments with your code set). Many payers treat hyperthermia as adjunctive or investigational—prior authorization is commonly required and many Medicare contractors and commercial payers may deny coverage as experimental except in approved clinical trials. Hyperthermia is often billed on the same day as radiation therapy; payers may bundle or deny payment if they consider it part of the radiation course—do not routinely append a modifier to circumvent bundling without clear documentation that services are separate and medically necessary. Common denials arise from lack of documented medical necessity, lack of temperature/time logs, missing treatment plan, or payer policy exclusions for hyperthermia.",
+  "documentation_requirements": "Medical record must include: physician order and indication; detailed treatment plan describing target site and relationship to radiation/chemotherapy; signed informed consent if applicable; timing documentation (start/stop times) showing the length of heating (to support timed code reporting); device/equipment used and settings; maximum achieved temperature(s) and monitoring data; treatment tolerance and any adverse events; progress notes showing response or intent (curative vs palliative); justification for use (e.g., radiosensitization, prior therapies tried). If used within a clinical trial, include trial protocol documentation and enrollment/consent.",
+  "common_modifiers": [
+    "26 (professional component) — if reporting the physician professional component separately when payer requires splitting professional/technical components",
+    "TC (technical component) — when the facility bills the equipment/technical portion separately",
+    "59 (distinct procedural service) or X{EPSU}/XS — rarely used to indicate distinct services from concurrently billed radiation therapy, but use cautiously and only when documentation supports separate, distinct services",
+    "76 / 77 (repeat procedure by same/different physician) — for repeat sessions when appropriate"
+  ],
+  "frequency_limitations": "No universal CPT frequency limit—billing is per treatment hour. However, many Medicare contractors and commercial payers restrict coverage, consider hyperthermia investigational, or only allow when part of an approved clinical trial; prior authorization is frequently required. Payers may limit the number of sessions per course or deny repeated courses without documented medical necessity. Always check local Medicare LCDs and commercial policy for coverage criteria.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology clinic",
+    "Freestanding radiation/oncology center",
+    "Academic cancer center / research center (clinical trials)",
+    "Occasionally inpatient hospital setting for select cases"
+  ]
+}

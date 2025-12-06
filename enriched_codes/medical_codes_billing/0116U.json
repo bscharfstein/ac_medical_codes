@@ -1,0 +1,39 @@
+{
+  "code": "0116U",
+  "short_description": "Rx mntr nzm ia 35+oral flu",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0116U is a CPT Category III (temporary) clinical laboratory code that, per its abbreviated descriptor, corresponds to a proprietary laboratory assay for therapeutic/drug-level monitoring related to an oral antiviral used in influenza management. The short description provided is truncated; confirm the exact AMA CPT/PLA descriptor and intended analyte with the CPT code set and the test manufacturer before billing.",
+  "clinical_context": "This code is used when a laboratory performs a quantitation/monitoring assay to measure drug concentration or a drug-related biomarker in a patient receiving an oral antiviral for influenza (or similar indicated therapy). Therapeutic drug monitoring can be performed to ensure adequate drug exposure, guide dose adjustment in renal/hepatic impairment, detect subtherapeutic levels or accumulation, and inform clinical decisions in high-risk or immunocompromised patients.",
+  "common_use_cases": [
+    "Therapeutic drug monitoring for an adult patient on an oral anti‑influenza medication with altered renal function requiring dose adjustment.",
+    "Monitoring antiviral drug levels in an immunocompromised patient (e.g., transplant recipient) to confirm adequate exposure during treatment or prophylaxis.",
+    "Measurement of drug level or drug-related biomarker as part of a clinical trial or post‑marketing study for a proprietary oral influenza therapeutic.",
+    "Follow-up monitoring after suspected drug‑drug interaction (e.g., a strong CYP inhibitor) that could alter oral antiviral concentrations."
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient hospitalized with lab-confirmed influenza A and stage 3 chronic kidney disease is started on an oral neuraminidase inhibitor; the clinician orders 0116U to quantify the antiviral level to guide dose reduction.",
+    "A 45-year-old solid-organ transplant recipient on immunosuppression develops influenza and is prescribed an oral antiviral; the transplant team orders quantitative monitoring (0116U) to ensure therapeutic exposure and avoid treatment failure.",
+    "A patient enrolled in a sponsor‑led pharmacokinetic study of a new oral influenza drug has scheduled drug‑level monitoring by the reference lab using the proprietary assay assigned CPT 0116U."
+  ],
+  "related_diagnoses": [
+    "J10.1 - Influenza due to identified seasonal influenza virus with other respiratory manifestations",
+    "J11.1 - Influenza, virus not identified, with other respiratory manifestations",
+    "J11.00 - Influenza due to unidentified influenza virus with pneumonia (or use appropriate influenza-specific code)",
+    "Z79.899 - Other long term (current) drug therapy (when documenting chronic antiviral prophylaxis or therapy monitoring)"
+  ],
+  "billing_considerations": "0116U is a Category III/temporary code: many payers (including Medicare) treat Category III codes variably and may deny as experimental or not covered. Confirm that the performing lab is CLIA‑certified for the testing complexity and that the test method/LOINC is documented. Check for bundling with panels—payers may bundle single analyte monitoring into broader influenza panels or decline separate payment. Prior authorization or medical necessity documentation may be required. Do not assume automatic Medicare coverage; some payers require use of a miscellaneous or unlisted CPT if the code is not recognized in their system.",
+  "documentation_requirements": "Medical record must include: signed test order with indication; diagnosis supporting medical necessity; specimen type and collection time relative to drug dosing; CLIA certification of performing lab (if applicable); assay method and result; interpretation of result and how it informed clinical management (e.g., dose change, continuation/cessation); for repeat testing, rationale and timing. For research/clinical trial billing, documentation should clearly indicate whether the test is part of standard care (billable) or research protocol (often non‑billable to payers).",
+  "common_modifiers": [
+    "26 - Professional component (when billing only the laboratory professional interpretation, if allowed)",
+    "TC - Technical component (when billing only the laboratory technical component)",
+    "91 - Repeat clinical diagnostic laboratory test (when the same test is performed multiple times on the same day and payer requires this modifier)",
+    "90 - Reference (when a test is performed by a reference laboratory and the billing arrangement requires this modifier; payer-specific)"
+  ],
+  "frequency_limitations": "No universal frequency limit exists in CPT itself; payers may impose limits and require documented medical necessity for serial monitoring. Medicare and many commercial payers may deny repeated testing without clear rationale (e.g., unnecessary repeated measurements within a short interval). For Category III codes, expect additional scrutiny and possible coverage restrictions—verify local and payer policies and obtain prior authorization where required.",
+  "typical_settings": [
+    "Hospital outpatient laboratory (hospital-based clinical lab)",
+    "Reference/central laboratory contracted by hospitals/clinics",
+    "Physician office laboratory (POL) if the lab has required CLIA classification and validated method",
+    "Clinical trial sponsor or research laboratory when used in investigational protocols"
+  ]
+}

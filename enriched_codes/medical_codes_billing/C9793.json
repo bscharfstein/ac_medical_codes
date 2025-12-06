@@ -1,0 +1,40 @@
+{
+  "code": "C9793",
+  "short_description": "Pre 3d mdl w/ccta and/or mri",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "C9793 is a HCPCS temporary code that describes a pre-procedural 3‑D anatomic model created from cardiac imaging datasets obtained by coronary CT angiography (CCTA) and/or MRI. The service covers image processing/segmentation and generation of a 3‑D model used for preoperative or procedural planning rather than the underlying diagnostic imaging itself.",
+  "clinical_context": "This service is performed to create a tactile/visual 3‑dimensional representation of patient-specific cardiac or vascular anatomy to aid planning of complex cardiovascular procedures (for example TAVR, complex valve repair/replacement, congenital cardiac surgery or complex coronary interventions). It helps procedural teams understand spatial relationships, anticipate technical challenges, select device sizes, and reduce intraoperative uncertainty and procedure time.",
+  "common_use_cases": [
+    "Pre‑TAVR planning for severe aortic stenosis to determine optimal device selection and access route",
+    "Preoperative planning for complex congenital heart defect repair (e.g., complex VSD, outflow tract anomalies)",
+    "Planning for complex coronary or structural interventions (e.g., multi‑vessel revascularization with anomalous coronary anatomy)",
+    "Preprocedural planning for left atrial appendage occlusion or complex mitral valve repairs where spatial relationships matter"
+  ],
+  "example_scenarios": [
+    "Elderly patient with symptomatic severe aortic stenosis (I35.0) scheduled for TAVR — CCTA is obtained and a 3‑D printed model is created to size and orient the chosen transcatheter valve and plan access.",
+    "Infant with complex ventricular septal defect and multiple outflow tract obstructions (Q21.1) — cardiac MRI used to create a 3‑D model for surgical team to plan repair approach and device selection.",
+    "Patient with prior coronary bypass and anomalous coronary anatomy (I25.10) undergoing repeat intervention — CCTA used to segment and produce a 3‑D model to guide interventional strategy."
+  ],
+  "related_diagnoses": [
+    "I35.0 - Nonrheumatic aortic (valve) stenosis",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina",
+    "Q21.1 - Ventricular septal defect",
+    "I21.09 - ST elevation (STEMI) of other sites of anterior wall (example acute coronary syndrome where anatomy planning may help)",
+    "Q20.0 - Common anomalies of cardiac chamber septation/ congenital structural heart disease (group example)"
+  ],
+  "billing_considerations": "Verify payer coverage and local Medicare OPPS/ASC guidance before billing — temporary C‑codes are payer‑specific and may be packaged into other payments or require prior authorization. Ensure the imaging study (CCTA/MRI) is billed separately with appropriate technical (TC) and professional (26) components as applicable; the 3‑D model service may be denied as duplicative if the segmentation/3D model is considered included in the imaging global. Common denials occur for insufficient medical necessity, lack of an order specifying preprocedural planning, or if the model is created solely for education/marketing. If the 3‑D service is performed in the hospital outpatient department, check OPPS payment status indicators and any pass‑through rules.",
+  "documentation_requirements": "Order/indication documenting medical necessity for preprocedural 3‑D modeling; the original imaging study (CCTA or MRI) report and linked image set used for segmentation; a segmentation/processing report describing methods, software, and personnel performing segmentation; description of the final model (digital file and/or printed model), date produced, and how the model informed planning (clinician review/interpretation notes); operative/procedure note referencing use of the model if applicable. Retain any device sizing or planning decisions that relied on the model.",
+  "common_modifiers": [
+    "26 - Professional component (when billing interpretation/physician planning work separate from technical production)",
+    "TC - Technical component (when billing facility/technical production of the model separate from physician professional component)",
+    "59 or XS - Distinct procedural service (use cautiously when billing this service on the same day as other imaging/services if payer requires separation)",
+    "RT/LT - Right/Left (rarely applicable but used if payer requires laterality reporting for specific vascular models)"
+  ],
+  "frequency_limitations": "Coverage and allowed frequency vary by payer; Medicare and many commercial plans require documented medical necessity and commonly will limit payment to situations where the model changes management or is essential for planning (not for routine cases or educational use). Prior authorization is recommended for repeat models or when performed for the same procedure within a short interval; check local coverage determinations for specific limits.",
+  "typical_settings": [
+    "Hospital outpatient imaging department (radiology/cardiac CT/MRI labs)",
+    "Tertiary academic medical centers with structural heart programs",
+    "Specialized cardiac centers and high‑complexity interventional suites",
+    "Independent advanced imaging centers with 3‑D printing capabilities"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "91323",
+  "short_description": "Sarscov2 vac 10 mcg/0.2ml im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 91323 is the vaccine product code for a SARS‑CoV‑2 (COVID‑19) mRNA vaccine supplied as a 10 microgram dose in 0.2 mL for intramuscular administration. This code represents the vaccine product (drug/vaccine) itself and is reported in addition to the appropriate vaccine administration CPT when the vaccine is given to a patient.",
+  "clinical_context": "This vaccine product is used for active immunization against SARS‑CoV‑2 to prevent COVID‑19 infection or reduce severity of disease. It is administered according to public health/CDC guidance (age‑ and indication‑specific) as part of primary series, booster dosing, or additional dosing for certain immunocompromised patients. Vaccination reduces risk of severe disease, hospitalization, and community spread.",
+  "common_use_cases": [
+    "Routine immunization visit where the 10 mcg/0.2 mL formulation is age‑ or indication‑appropriate (per CDC guidance) and the product is administered intramuscularly.",
+    "Booster dose given to a patient for whom this specific dosage/formulation is recommended (e.g., specific pediatric or bivalent/updated formulation indications).",
+    "Additional or supplemental dose for an immunocompromised patient when the 10 mcg dose is the recommended formulation.",
+    "Mass vaccination clinics or pharmacy vaccination encounters using this specific vaccine product."
+  ],
+  "example_scenarios": [
+    "A 5‑year‑old child presents for a scheduled COVID‑19 vaccination and is given the 10 mcg/0.2 mL intramuscular dose per the current CDC pediatric dosing recommendations; the clinic bills CPT 91323 (vaccine product) plus the appropriate administration CPT (e.g., 90460 with counseling).",
+    "An adult or adolescent who is eligible for a specific updated formulation/booster that is supplied as 10 mcg/0.2 mL receives the shot in a primary care clinic; the practice bills 91323 for the vaccine product and 90471/90472 (or 90460/90461 if counseling and patient is under 18) for administration.",
+    "An immunocompromised patient requires an additional dose using the 10 mcg/0.2 mL preparation; provider documents medical necessity and bills 91323 with the corresponding administration code and supporting ICD‑10 for high‑risk status."
+  ],
+  "related_diagnoses": [
+    "Z23 — Encounter for immunization (primary code for routine vaccination)",
+    "Z20.822 / Z20.828 — Contact/exposure to COVID‑19 (encounter for prophylactic vaccination after exposure)",
+    "U07.1 — COVID‑19 (used when vaccination occurs in context of recent/ongoing infection considerations; check payer guidance)",
+    "E11.9 — Type 2 diabetes mellitus (example high‑risk comorbidity often noted when documenting medical necessity for additional doses)",
+    "J45.909 — Unspecified asthma, uncomplicated (another common comorbidity flagged for risk stratification)"
+  ],
+  "billing_considerations": "91323 is a vaccine product code and must be billed with the appropriate administration CPT (90460/90461 for vaccine administration with counseling for patients <18, or 90471/90472 for IM injection for adults; payers differ). Always report NDC, manufacturer, lot number, and vaccine CVX code when required by payer; many payers require electronic NDC mapping. Do not bill the product code alone without an administration CPT when the vaccine was administered. Check payer policies for coverage (Medicare Part B vs Part D or commercial) and for state‑supplied vaccine programs (e.g., Vaccines for Children or state stock) where the product may not be billable. Common denial reasons: wrong product code for dose/age, missing administration code, lack of documentation (NDC/lot/date/site), billing when patient not eligible per payer policy, or duplicate billing.",
+  "documentation_requirements": "Document in the medical record: patient identity and eligibility, date/time of administration, vaccine product name and CPT (91323), NDC, manufacturer, lot number, expiration date, dose and route (IM), anatomical site, name/title/signature of person administering, VIS (vaccine information statement) provided and date, informed consent or counseling (when applicable), medical indication/diagnosis supporting the vaccine (Z23 or appropriate comorbidity/medical necessity), and billing codes used (administration CPT and product code). For off‑label or additional doses, include clinical justification referencing CDC or other guidelines.",
+  "common_modifiers": [
+    "25 — Significant, separately identifiable E/M service on same day as vaccine administration (use when appropriate documentation supports a separate E/M)",
+    "59 — Distinct procedural service (rare; only when another distinct procedure is performed on same day and documentation supports use)",
+    "76 — Repeat procedure by same physician (e.g., if a second attempt at administration was required the same day; use payer rules)"
+  ],
+  "frequency_limitations": "Coverage and frequency follow CDC recommendations and payer policies; Medicare and commercial plans generally cover recommended primary series and boosters per CDC guidance. Payers may limit payment to doses consistent with CDC schedule (e.g., minimum intervals between doses, age‑specific dosing). Additional or early doses require medical necessity documentation (e.g., immunocompromised status). Verify current payer/Medicare guidance because public health policies and coverage rules can change.",
+  "typical_settings": [
+    "Physician office / pediatric clinic",
+    "Pharmacy vaccination clinic",
+    "Community vaccination or public health clinic",
+    "Hospital outpatient clinic / ambulatory care"
+  ]
+}

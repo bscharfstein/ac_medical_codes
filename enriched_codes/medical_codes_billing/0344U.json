@@ -1,0 +1,52 @@
+{
+  "code": "0344U",
+  "short_description": "Hep nafld semiq evl 28 lipid",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA 0344U is a proprietary laboratory test code for a semi-quantitative 28‑lipid panel designed to evaluate hepatic steatosis and help stratify risk of nonalcoholic fatty liver disease (NAFLD)/nonalcoholic steatohepatitis (NASH). The assay measures a predefined set of lipid species in a patient specimen (usually serum or plasma) and reports a semi‑quantitative profile used as an adjunct to clinical, laboratory, and imaging data for NAFLD evaluation.",
+  "clinical_context": "This test is used in the clinical workup of patients suspected of having NAFLD/NASH or metabolic liver disease when additional biochemical phenotyping may help risk‑stratify disease, guide need for further noninvasive fibrosis assessment or biopsy, or monitor response to therapy. It is an adjunctive diagnostic/laboratory tool rather than a standalone diagnostic — results are interpreted alongside liver enzymes, imaging (ultrasound, FibroScan), metabolic markers, and clinical risk factors such as obesity and diabetes.",
+  "common_use_cases": [
+    "Patient with obesity, type 2 diabetes and mildly elevated ALT/AST where provider wants additional biochemical profiling to support risk stratification for NAFLD/NASH.",
+    "Clinical evaluation of a patient with imaging evidence of hepatic steatosis (ultrasound/CT) to support noninvasive assessment prior to deciding on further fibrosis testing or biopsy.",
+    "Monitoring biochemical response in a patient undergoing weight‑loss therapy or a pharmacologic trial targeting fatty liver where lipidomic changes are used as adjunctive endpoints.",
+    "Differentiation/phenotyping in a patient with metabolic syndrome and atypical lipid panel where a detailed hepatic lipid profile may affect management decisions."
+  ],
+  "example_scenarios": [
+    "A 52‑year‑old man with BMI 34, type 2 diabetes and persistent ALT 70 U/L (≥ upper limit of normal) has an ultrasound showing fatty infiltration of the liver. The hepatologist orders the 28‑lipid NAFLD semi‑quantitative panel to help determine likelihood of progressive disease and whether to proceed to fibroelastography or referral for biopsy.",
+    "A 45‑year‑old woman with metabolic syndrome and routine labs showing dyslipidemia and mildly elevated transaminases presents for pre‑bariatric surgery evaluation. The surgical team orders the lipidomic NAFLD panel as part of preoperative liver assessment and to document baseline hepatic lipid profile for postoperative monitoring.",
+    "A 60‑year‑old patient enrolled in a clinical trial of a new NASH therapy has serial NAFLD 28‑lipid panels ordered at baseline and 12 weeks to measure semi‑quantitative lipid changes as exploratory biomarkers of treatment response."
+  ],
+  "related_diagnoses": [
+    "K76.0 — Fatty (change of) liver, not elsewhere classified (NAFLD)",
+    "K75.81 — Nonalcoholic steatohepatitis (NASH)",
+    "E11.9 — Type 2 diabetes mellitus without complications",
+    "E78.5 — Hyperlipidemia, unspecified",
+    "R74.0 — Nonspecific elevations of levels of transaminase and lactic acid dehydrogenase"
+  ],
+  "billing_considerations": "0344U is a PLA (U‑code) for a proprietary/diagnostic lab assay and is frequently billed by the performing CLIA‑certified laboratory. Coverage and payment vary by payer — many commercial insurers require prior authorization and some consider proprietary lipidomic/LDT assays investigational and may deny. Common payer denials cite lack of medical necessity, investigational classification, or failure to document how the result will change management. Do not double‑bill for the same analytes measured elsewhere; document if the test was sent to a reference lab (modifier 90 may be used where applicable). Be aware of potential overlap with routine lipid panels or other NAFLD panels — payers may bundle or deny as duplicate testing. Check local Medicare contractor and commercial payer policies for any special coding, payment, or reporting requirements for PLA/U‑codes.",
+  "documentation_requirements": "To support medical necessity include: the clinical indication (signs/symptoms such as elevated liver enzymes, imaging showing steatosis, obesity/diabetes), relevant prior labs and imaging (ALT/AST, ultrasound/FibroScan reports), how the test result will influence management (need for fibrosis testing, biopsy, or treatment decisions), ordering provider's signature/credentials, specimen source and collection date/time, and the laboratory report with interpretation and guiding recommendations. Retain any prior authorization approvals and communication with payer.",
+  "common_modifiers": [
+    {
+      "modifier": "TC",
+      "when_to_apply": "Used if billing only the technical component (rare when the performing CLIA lab bills; may apply when a hospital bills only the technical services)."
+    },
+    {
+      "modifier": "26",
+      "when_to_apply": "Used if billing only the professional/interpretive component (if a physician provides a separate interpretation distinct from the performing lab)."
+    },
+    {
+      "modifier": "90",
+      "when_to_apply": "Reference laboratory modifier — used when the test is performed by a third‑party lab and submitted by another provider (payer‑specific; confirm payer rules)."
+    },
+    {
+      "modifier": "91",
+      "when_to_apply": "Repeat clinical diagnostic lab test — used when repeating the same test on the same day and payer requires this modifier to indicate distinct repeat testing (payer‑specific)."
+    }
+  ],
+  "frequency_limitations": "There is no universal Medicare frequency limit for PLA U‑codes; frequency and medical necessity are payer dependent. Many payers will limit repeat testing to clinically justified intervals (commonly no more than once every 3–12 months) unless a change in clinical status or therapy justification is documented. Prior authorization is commonly required — verify each payer’s medical policy for NAFLD/LDT testing frequency and allowed indications.",
+  "typical_settings": [
+    "Independent clinical/reference laboratory (performing lab bills the test)",
+    "Hospital outpatient laboratory (specimen collection performed at hospital, testing may be sent out)",
+    "Physician office (ordering provider’s office for specimen collection and send‑out to reference lab)",
+    "Specialty diagnostic centers or hepatology clinics (used in subspecialty workup and clinical programs)"
+  ]
+}

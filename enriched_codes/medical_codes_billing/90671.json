@@ -1,0 +1,40 @@
+{
+  "code": "90671",
+  "short_description": "Pcv15 vaccine im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 90671 denotes the pneumococcal conjugate vaccine, 15-valent (PCV15), administered intramuscularly. The code identifies the vaccine product itself (not the administration service) and is used on claims to report provision of the PCV15 vaccine dose to a patient.",
+  "clinical_context": "PCV15 is given to prevent invasive and noninvasive disease caused by Streptococcus pneumoniae (e.g., bacteremia, meningitis, pneumonia, otitis media). It is used according to immunization schedules and risk-based guidance (age-based routine childhood series or adult immunization for persons at increased risk), often as part of routine preventive care or as targeted prevention in patients with chronic medical conditions or immunocompromise.",
+  "common_use_cases": [
+    "Routine childhood immunization series when PCV15 is the product chosen per local immunization program or provider preference",
+    "Adult vaccination for pneumococcal disease prevention in an immunization visit or chronic disease clinic (e.g., diabetes, chronic heart/lung disease) per current ACIP/payer guidance",
+    "Vaccination of persons with high-risk conditions (e.g., asplenia, immunocompromising conditions) when PCV15 is indicated",
+    "Catch-up vaccination for children or adults who have not previously received a pneumococcal conjugate vaccine and are eligible per schedule"
+  ],
+  "example_scenarios": [
+    "A 2-month-old infant presents for well-child care and receives the first dose of the pneumococcal conjugate vaccine; the office bills CPT 90671 for the PCV15 product and an appropriate administration code.",
+    "A 67-year-old patient with chronic obstructive pulmonary disease (COPD) presents to the primary care clinic for recommended adult vaccines; the clinician administers PCV15 and documents the decision to follow with PPSV23 per immunization guidance.",
+    "An asplenic adult who has never received a conjugate pneumococcal vaccine receives PCV15 during a preoperative vaccination visit; CPT 90671 is billed for the vaccine, plus an administration code and modifier 25 on a separate E/M if a distinct evaluation was performed."
+  ],
+  "related_diagnoses": [
+    "Z23 (Encounter for immunization)",
+    "Z76.0 (Encounter for health supervision and care of foundling and healthy infant, if applicable in pediatric well visit context) — or use appropriate well-child visit code",
+    "E11.9 (Type 2 diabetes mellitus without complications) — example chronic disease prompting vaccination",
+    "J44.9 (Chronic obstructive pulmonary disease, unspecified) — example chronic lung disease indicating pneumococcal vaccination",
+    "D57.0/D57.1 or D73.8 (Asplenia or sickle cell disease / other immunocompromised states) — high-risk conditions for which pneumococcal vaccination is indicated"
+  ],
+  "billing_considerations": "90671 reports only the vaccine product; an immunization administration code must usually be reported separately (see payer rules). Payers vary on which administration CPT to accept: commonly 90471/90472 for injection administration or 90460/90461 when counseling is provided (pediatric-specific rules apply). Medicare Part B covers pneumococcal vaccines per coverage criteria—verify whether the vaccine falls under medical (Part B) or pharmacy (Part D) benefit for the specific patient and payer. Common denials arise from: missing NDC/lot/manufacturer on the claim or in supporting documentation, billing the vaccine when it is a pharmacy benefit, duplicate vaccination or frequency conflicts with payer policy, and failure to support medical necessity for non-routine/extra doses. When multiple vaccines are given same visit, report the vaccine product code for each product and appropriate administration codes (first and additional administration codes as required).",
+  "documentation_requirements": "Medical record must document: indication for vaccine, informed consent/permission, vaccine name/manufacturer and NDC, lot number and expiration date, dose, route (intramuscular) and anatomical site (e.g., left deltoid), date and time of administration, VIS (Vaccine Information Statement) provided and date, name and title of the person administering, any counseling provided and any immediate adverse reactions or contraindications screening. For payers requiring it, include clinical rationale for off‑schedule or additional doses and reference to ACIP recommendations if applicable.",
+  "common_modifiers": [
+    "25 — when a significant, separately identifiable evaluation and management (E/M) service is performed on the same day as the vaccine and the E/M is documented separately",
+    "RT/LT — laterality modifiers are not typically required for vaccine CPT codes but may be used for administration site reporting if a payer requires laterality for the administration code",
+    "76/77 — for repeat procedure by same/other provider only in rare circumstances where a vaccine was administered again during the same day and documentation supports repeat dosing per clinical necessity (use sparingly and verify payer rules)"
+  ],
+  "frequency_limitations": "Follow ACIP immunization schedule and payer-specific frequency rules. Pediatric PCV schedules require multiple doses at specified intervals — documentation must support where the dose fits in the series. For adults, many payers (including Medicare) cover pneumococcal conjugate vaccines per current guidelines; additional doses beyond recommended schedule may require prior authorization or documented medical necessity. Verify individual payer policies for lifetime limits, timing between PCV and PPSV23, and whether PCV15 is covered under medical or pharmacy benefit.",
+  "typical_settings": [
+    "Physician office / primary care clinic",
+    "Pediatric clinic / well-child visit",
+    "Hospital outpatient clinic / ambulatory care",
+    "Long-term care facility / public health clinic (mass immunization events)",
+    "Pharmacy (note: pharmacies frequently bill through pharmacy benefit/claims systems rather than medical claims)"
+  ]
+}

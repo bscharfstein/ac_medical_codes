@@ -1,0 +1,42 @@
+{
+  "code": "84478",
+  "short_description": "Assay of triglycerides [only when billed with ICD-10-CM code Z13.6]",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 84478 is the quantitative laboratory assay for measuring triglyceride concentration in blood (serum or plasma). It covers the single analyte test for triglycerides when billed as a discrete laboratory service rather than as part of a multi-analyte panel.",
+  "clinical_context": "Triglyceride measurement is used to evaluate lipid metabolism, estimate cardiovascular risk (as part of a lipid profile), identify hypertriglyceridemia that can contribute to pancreatitis, and to monitor response to lipid-lowering therapy. The test guides clinical decisions about lifestyle modification, pharmacologic therapy, and risk stratification in patients with dyslipidemia, diabetes, metabolic syndrome, or acute pancreatitis risk.",
+  "common_use_cases": [
+    "Screening for dyslipidemia during preventive care or cardiovascular risk assessment (often billed with Z13.6 when payer policy allows)",
+    "Diagnostic evaluation of suspected hypertriglyceridemia or severe hypertriglyceridemia in a patient with xanthomas or family history",
+    "Evaluation of acute pancreatitis when triglyceride-induced pancreatitis is suspected (very high TG levels)",
+    "Monitoring triglyceride response to therapy (fibrate, omega-3, statin adjunct) or lifestyle interventions",
+    "Part of targeted testing when a full lipid panel is not required but triglycerides are clinically important (e.g., baseline prior to initiating certain drugs)"
+  ],
+  "example_scenarios": [
+    "A 55-year-old patient with type 2 diabetes and hypertension attends an annual preventive visit. The clinician orders lipid screening (including triglycerides) to assess cardiovascular risk and medication needs.",
+    "A 40-year-old patient presents with severe epigastric abdominal pain and elevated lipase. The ED orders triglycerides to evaluate for hypertriglyceridemia-induced acute pancreatitis.",
+    "A 62-year-old patient on fenofibrate therapy returns for follow-up; the clinician orders a triglyceride level to document therapeutic response and determine need for dose adjustment."
+  ],
+  "related_diagnoses": [
+    "E78.1 - Pure hyperglyceridemia (hypertriglyceridemia)",
+    "E78.2 - Mixed hyperlipidemia",
+    "E78.5 - Hyperlipidemia, unspecified",
+    "K85.9 - Acute pancreatitis, unspecified",
+    "Z13.6 - Encounter for screening for cardiovascular disorders (used by some payers for preventive lipid screening)"
+  ],
+  "billing_considerations": "Do not bill 84478 separately when it is included in a paid lipid panel (CPT 80061) or other bundled chemistry panels — check payer bundling edits and NCCI rules. Many payers require a specific preventive screening diagnosis (e.g., Z13.6) or other acceptable diagnosis for screening coverage; incorrect use of screening diagnosis on a medically necessary/diagnostic test may trigger denials. Fasting status may be required by some payers for interpretation/coverage—document fasting when requested. Labs must bill under correct CLIA certification level; if services are split between facilities and physicians, apply professional (26) or technical (TC) component billing as appropriate. Common denials arise from missing medical necessity, duplicate/subsumed testing, use of improper diagnosis code, or failure to follow payer frequency limits.",
+  "documentation_requirements": "Written/ electronic lab order indicating reason for test and ordering provider; specimen type and collection date/time; fasting status if required by payer or for clinical interpretation; clinical notes documenting symptoms, screening intent, risk factors or therapy monitoring justification; test result and interpretive comment if performed by clinician; provider signature or electronic authentication. If used for preventive screening (Z13.6), documentation should support screening context separate from diagnostic indications.",
+  "common_modifiers": [
+    "26 - Professional component (use if billing only the physician interpretation/overread of the lab result)",
+    "TC - Technical component (use if billing only the laboratory technical component)",
+    "90 - Reference (outside) laboratory (used when service performed by an outside laboratory; check payer guidance)",
+    "91 - Repeat clinical diagnostic laboratory test (used when the same test is repeated on the same day for validity/accuracy)"
+  ],
+  "frequency_limitations": "Frequency and coverage limits vary by payer. Preventive screening policies may limit lipid screening to specific intervals (e.g., annually or per payer-specific interval) while diagnostic/monitoring tests may be more frequent if medically necessary. Laboratory monitoring after therapy initiation/change is often considered medically necessary (commonly 4–12 weeks after drug start/change), but verify payer-specific policies to avoid denials.",
+  "typical_settings": [
+    "Physician office / outpatient clinic (draw sent to laboratory)",
+    "Independent reference laboratory or hospital outpatient laboratory",
+    "Hospital emergency department or inpatient service (diagnostic evaluation)",
+    "Community health clinic or preventive screening programs",
+    "Point-of-care/waived testing sites (when CLIA-waived procedures are used and payer accepts QW billing rules)"
+  ]
+}

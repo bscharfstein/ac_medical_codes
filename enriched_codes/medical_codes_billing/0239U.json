@@ -1,0 +1,39 @@
+{
+  "code": "0239U",
+  "short_description": "Trgt gen seq alys pnl 311+",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0239U describes a targeted genomic sequence analysis panel that sequences and analyzes 311 or more genes (large NGS panel) to detect genomic variants (e.g., single-nucleotide variants, small insertions/deletions and, depending on the assay, selected copy-number changes and gene rearrangements) in a patient specimen. The code applies to high‑throughput (typically next‑generation sequencing) laboratory testing performed under CLIA to generate a multi‑gene molecular profile used for diagnostic, prognostic or therapeutic decision‑making.",
+  "clinical_context": "Large targeted gene panels are used primarily in oncology to comprehensively profile tumor DNA (or less commonly germline DNA) to identify actionable alterations, resistance mechanisms, or enrollment criteria for clinical trials. They help guide targeted therapy selection, determine eligibility for precision‑medicine trials, and inform prognosis and disease monitoring. Use also occurs when prior smaller panels were non‑informative and broader genomic interrogation is clinically indicated.",
+  "common_use_cases": [
+    "Comprehensive somatic tumor profiling in advanced/metastatic solid tumors to identify actionable mutations for targeted therapy",
+    "Broad genomic profiling when prior single‑gene or small panel tests were non‑diagnostic and additional targets are sought",
+    "Assessment of molecular alterations to determine eligibility for biomarker‑driven clinical trials",
+    "Evaluation of recurrent or progressive cancer to detect acquired resistance mutations"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old with metastatic non‑small cell lung carcinoma who progressed on first‑line therapy: oncologist orders a 311+ gene NGS panel to identify targetable resistance mutations (e.g., MET amplification, RET fusion) to guide next‑line therapy.",
+    "A 48‑year‑old with recurrent colorectal cancer after standard therapy: broad tumor profiling using a 311+ gene panel is ordered to look for uncommon actionable alterations (e.g., NTRK fusion, HER2 amplification) that may allow targeted treatment or clinical trial enrollment.",
+    "A 55‑year‑old with an undifferentiated metastatic malignancy of unknown primary: comprehensive genomic profiling via a 311+ gene panel is requested to identify tumor lineage markers and potential targeted therapeutic options."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung",
+    "C18.9 — Malignant neoplasm of colon, unspecified",
+    "C50.919 — Malignant neoplasm of unspecified site of unspecified female breast",
+    "C79.9 — Secondary malignant neoplasm of unspecified site",
+    "Z85.3 / Z80.0 — Personal/family history of malignant neoplasm or family history of malignant neoplasm (when relevant for germline testing context)"
+  ],
+  "billing_considerations": "0239U is a PLA/molecular diagnostics panel code; payers vary widely in coverage and may consider large panels investigational or require prior authorization. Do not bill the panel plus component single‑gene/mutation CPTs for the same specimen (unbundling); many payers allow either the panel or individual tests but not both. Common denials occur for lack of documented medical necessity, missing prior authorization, billing more than one broad genomic panel for the same episode, or use for screening/low‑risk indications. Medicare/contractors and commercial payers have differing LCD/NCD and vendor policy positions — verify payer policy before submitting. Reimbursement rates and coding guidance may change; check payer bulletins for PLA code pricing/coverage.",
+  "documentation_requirements": "Medical record must include: (1) a specific clinical indication/diagnosis supporting the need for broad genomic profiling (e.g., metastatic disease, treatment resistance), (2) the ordering clinician’s signed test order, (3) specimen type and collection date, (4) prior related molecular testing results if applicable, (5) clinical notes documenting how results will affect management or trial eligibility, (6) informed consent for germline testing when applicable, and (7) the molecular laboratory report containing methodology, genes/regions analyzed, detected variants with interpretation, and limitations of the assay.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory: when testing is performed by an outside/reference lab",
+    "91 — Repeat clinical diagnostic laboratory test: when the same test is repeated on the same date of service for quality control or clinical reasons (use per payer rules)",
+    "59 or X{E,S,U,Z} — Distinct procedural service: rarely used when two unrelated molecular tests are performed on different specimens or samples from the same patient on the same date; must meet strict documentation criteria to avoid denials"
+  ],
+  "frequency_limitations": "Frequency limits are payer dependent. Many Medicare contractors and commercial payers limit broad panel testing to once per disease course or once when decision‑making for advanced/metastatic disease, or require documentation of disease progression/new therapy decision. Prior authorization is commonly required; repeat testing typically requires new clinical justification (e.g., new progression or relapse).",
+  "typical_settings": [
+    "Reference/central molecular diagnostic laboratories (commercial genomic labs)",
+    "Hospital or health‑system clinical molecular laboratories (CAP/CLIA certified)",
+    "Academic medical center molecular oncology labs",
+    "Specialty cancer centers and large outpatient oncology clinics that send specimens to specialized labs"
+  ]
+}

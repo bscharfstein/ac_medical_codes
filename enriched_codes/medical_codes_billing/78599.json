@@ -1,0 +1,40 @@
+{
+  "code": "78599",
+  "short_description": "Respiratory nuclear exam",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78599 is an unlisted diagnostic nuclear medicine procedure code used to report a respiratory-related nuclear imaging exam that is not described by a specific CPT code. It covers atypical or novel nuclear medicine respiratory studies (ventilation, perfusion, or combined protocols) or modified techniques that lack a dedicated CPT descriptor and therefore require supplemental documentation for billing and reimbursement.",
+  "clinical_context": "This code is used when a physician orders a nuclear medicine respiratory study to evaluate pulmonary ventilation and/or perfusion, quantify regional lung function, or assess suspected pulmonary embolism or regional lung impairment when no specific CPT code accurately describes the exact procedure performed. It is typically used when standard V/Q or other nuclear respiratory codes do not capture the radiopharmaceutical, acquisition method, or quantitative analysis performed, and it supports diagnosis, treatment planning (for example prior to lung resection) or when CT angiography is contraindicated.",
+  "common_use_cases": [
+    "Ventilation-perfusion study using a nonstandard radiopharmaceutical, dual-isotope or novel imaging protocol not represented by a listed CPT code",
+    "Quantitative regional lung function test prior to lung resection when performed with a technique not covered by specific CPT codes",
+    "Pulmonary perfusion imaging in a patient with contraindication to CT pulmonary angiography where the performed study differs from standard coded procedures",
+    "Research or advanced clinical protocols (e.g., SPECT/CT hybrid or high-resolution quantitation) that change acquisition/processing beyond listed code descriptors"
+  ],
+  "example_scenarios": [
+    "Pregnant patient with suspected pulmonary embolism in whom CT angiography was deferred and the nuclear medicine department performed a novel low-dose ventilation-perfusion SPECT protocol using a radiopharmaceutical not described by existing CPT codes.",
+    "Patient with chronic lung disease being evaluated for lobectomy where the team requested an advanced quantitative perfusion SPECT/CT to estimate segmental contribution to overall lung function using a validated but uncoded imaging algorithm.",
+    "Renally impaired patient with contrast allergy who underwent an atypical perfusion-only nuclear study with additional quantitative post-processing software that alters the reported service beyond standard perfusion imaging descriptions."
+  ],
+  "related_diagnoses": [
+    "I26.9 (Pulmonary embolism, unspecified)",
+    "R06.02 (Shortness of breath)",
+    "J44.9 (Chronic obstructive pulmonary disease, unspecified) — used when evaluating regional function prior to surgery",
+    "I82.409 (Acute embolism and thrombosis of unspecified deep veins of lower extremity) — clinical scenario prompting PE evaluation",
+    "Z98.890 (Other specified postprocedural states) — post-surgical assessment of regional pulmonary function"
+  ],
+  "billing_considerations": "78599 is an unlisted code and payers routinely require a detailed narrative of the procedure, a complete imaging report, and a crosswalk to a comparable CPT code for reimbursement determination. Use a specific CPT code for standard V/Q, ventilation-only, or perfusion-only studies when applicable; payers may deny 78599 if a specific code exists. Always include the radiopharmaceutical name and dose, imaging modality (planar, SPECT, SPECT/CT), number and type of images acquired, and interpretation. Common denials arise from lack of justification for using an unlisted code, missing supporting documentation, use of improper modifiers, and failure to supply operative/clinical notes on appeal. Prior authorization may be required by some payers for nuclear respiratory studies, especially novel or high-cost protocols.",
+  "documentation_requirements": "Medical record must include: clinical indication and relevant history (symptoms, D-dimer, prior studies), justification for nuclear respiratory study over alternatives, signed order, radiopharmaceutical name and dose (and lot if required), detailed description of imaging technique (ventilation vs perfusion, radiotracer used, acquisition parameters, views, SPECT/CT details), time stamps (injection and imaging times), number and type of images, quantitative results if applicable, physician interpretation/impression, and signature/date of interpreting physician. For 78599 specifically, include a comparison to a similar CPT code and an explanation why the standard code does not describe the service (this is often required by payers for payment determination).",
+  "common_modifiers": [
+    "26 — professional component: apply when billing only the interpretation/report (physician's reading) and technical component billed separately",
+    "TC — technical component: apply when billing only equipment/technologist/imaging acquisition",
+    "59 or XU — distinct procedural service: use when the unlisted respiratory nuclear exam is distinct from another procedure performed on the same day (use with caution and follow payer rules)",
+    "76/77 — repeat procedure by same/another physician: if study repeated the same day for clinical reasons, append as appropriate"
+  ],
+  "frequency_limitations": "There is no universal CPT-specified frequency limit for 78599; coverage and frequency constraints are payer-specific. Medicare and many commercial payers expect medical necessity documentation for each repeat study and may require prior authorization for advanced or nonstandard protocols. Use of 78599 for routine, standard V/Q exams may trigger audits or denials—use an appropriate specific CPT when available. Document clinical change or new indication for repeats.",
+  "typical_settings": [
+    "Hospital outpatient imaging/nuclear medicine department",
+    "Freestanding radiology or nuclear medicine center",
+    "Inpatient hospital (nuclear medicine service for hospitalized patients)",
+    "Emergency department (when performed emergently and hospital-based nuclear medicine obtains images)"
+  ]
+}

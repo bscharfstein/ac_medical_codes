@@ -1,0 +1,39 @@
+{
+  "code": "C2641",
+  "short_description": "\"Brachytx, non-stranded,P-103\"",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "HCPCS code C2641 represents a single non-stranded (loose) brachytherapy radioactive source of Palladium‑103 (P‑103) supplied for use in low‑dose‑rate (LDR) interstitial brachytherapy. It is reported per individual source and is used to document and bill the physical radioactive seed units implanted as part of a brachytherapy treatment.",
+  "clinical_context": "Palladium‑103 non‑stranded seeds are used for LDR interstitial brachytherapy, most commonly for definitive or boost treatment of localized prostate cancer and occasionally for select ocular or head/neck lesions. The seeds are implanted directly into or adjacent to the tumor to deliver a therapeutic radiation dose locally while minimizing exposure to surrounding normal tissue.",
+  "common_use_cases": [
+    "Permanent LDR prostate seed implantation using loose (non‑stranded) Palladium‑103 sources",
+    "Small ocular tumors (e.g., choroidal melanoma) or other small accessible tumor sites where individual P‑103 sources are implanted",
+    "Boost or focal implant to a residual tumor nodule as part of combined modality therapy",
+    "Cases where treatment planning or anatomy requires loose (non‑stranded) seeds rather than stranded/linked sources"
+  ],
+  "example_scenarios": [
+    "A 67‑year‑old man with clinically localized prostate adenocarcinoma (Gleason 3+4, PSA 6.8) undergoes LDR brachytherapy using 60 loose Palladium‑103 seeds implanted transperineally; C2641 is billed with a quantity of 60 to report the individual seeds supplied and implanted.",
+    "A 55‑year‑old patient with a small choroidal melanoma receives an ocular brachytherapy implant using 6 loose P‑103 seeds placed in a scleral plaque; each seed is documented and billed using C2641 with quantity = 6.",
+    "A patient with a small recurrent tumor nodule receives a focal LDR seed implant using 10 non‑stranded Pd‑103 seeds as a boost following external beam radiation; C2641 is used to report the number of Pd‑103 seeds used."
+  ],
+  "related_diagnoses": [
+    "C61 — Malignant neoplasm of prostate",
+    "C69.3 — Malignant neoplasm of choroid (ocular melanoma)",
+    "C69.4 — Malignant neoplasm of retina (select ocular tumors)",
+    "C79.89 — Secondary malignant neoplasm of other specified sites (when used for metastatic focal treatment)"
+  ],
+  "billing_considerations": "C2641 is billed per source and the billed quantity must match the number of seeds supplied and implanted; many payers require itemized device/supply charges and an implant log. Some payers bundle radioactive source supply into the facility's brachytherapy procedure payment—verify payer/contract rules and OPPS/APC status. Common denials arise from mismatches between units billed and operative/implant documentation, missing isotope or lot number details, lack of medical necessity (unsupported diagnosis), or absence of preauthorization when required. Always check individual payer policies for coverage criteria, bundling, and whether stranded vs non‑stranded supplies are separately payable.",
+  "documentation_requirements": "Operative/procedure note documenting the implant procedure and number of seeds implanted; detailed implant log with isotope (P‑103), lot numbers, manufacturer, and activity per source; treatment plan and dosimetry (pre‑ and/or post‑implant) showing planned dose and seed placement; informed consent specifying brachytherapy with Pd‑103; indications/medical necessity (diagnosis, staging, prior treatments); and any preauthorization/coverage determination correspondence if required by the payer.",
+  "common_modifiers": [
+    "59 — Distinct procedural service: when payer requires delineation from another service on same date (use per payer rules)",
+    "GA — Waiver of liability statement on file (Medicare) when an ABN applies and services may be denied",
+    "GZ/GY/GX — Payer‑specific or contractor required modifiers when noncoverage or advanced notice applies (use according to payer guidance)",
+    "JW — Discarded drug/biological (rare): some payers allow JW when partial radioactive material is wasted — verify payer policy before use"
+  ],
+  "frequency_limitations": "There is no universal per‑patient frequency limit for C2641 beyond the clinical requirement for the number of seeds; coverage is contingent on medical necessity and the specific diagnosis. Many payers require preauthorization for brachytherapy supplies and will only cover Pd‑103 for specified indications (commonly localized prostate cancer). For Medicare and other payers, ensure documentation supports each implanted source and the overall treatment plan to avoid denials.",
+  "typical_settings": [
+    "Hospital outpatient department (radiation oncology / ambulatory surgery)",
+    "Ambulatory surgery center (ASC) when brachytherapy implants are performed there",
+    "Freestanding radiation oncology clinics with capability for interstitial LDR brachytherapy",
+    "Ophthalmic surgery centers (for ocular plaque/seed implants)"
+  ]
+}

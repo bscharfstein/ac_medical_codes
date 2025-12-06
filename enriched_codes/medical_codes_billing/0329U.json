@@ -1,0 +1,40 @@
+{
+  "code": "0329U",
+  "short_description": "Onc neo xome&trns seq alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0329U is a proprietary laboratory code describing a next‑generation sequencing (NGS) oncology assay that analyzes tumor (and often matched normal) DNA and RNA to profile the cancer genome and transcriptome. The test typically reports somatic single nucleotide variants, indels, copy number changes, gene fusions, transcriptomic alterations and other genomic features used to identify actionable targets, resistance mechanisms, and immuno‑oncology biomarkers.",
+  "clinical_context": "This assay is performed to comprehensively profile a patient’s tumor at the molecular level when molecular information may influence targeted therapy, immunotherapy, clinical trial eligibility, or prognosis. It is most often used in advanced, metastatic, or recurrent solid tumors where broader genomic and transcriptomic data (including fusion detection and expression-based markers) can reveal therapeutic options not found on limited panels.",
+  "common_use_cases": [
+    "Comprehensive tumor profiling for patients with advanced or metastatic solid tumors to identify actionable somatic variants and gene fusions",
+    "Evaluation of patients with cancer who are candidates for targeted therapies or immune checkpoint inhibitors when standard single‑gene tests are negative or incomplete",
+    "Molecular profiling to determine eligibility for clinical trials requiring specific genomic or transcriptomic alterations",
+    "Investigation of acquired resistance mechanisms after progression on targeted therapy (re‑biopsy and re‑profiling)",
+    "Generation of neoantigen or tumor‑mutational‑burden data to support personalized vaccine or immunotherapy approaches"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old patient with metastatic non‑small cell lung cancer who tested negative on routine EGFR/ALK/ROS1 panels: comprehensive tumor DNA/RNA NGS is ordered to search for rare actionable fusions or mutations and to assess tumor mutational burden.",
+    "A 48‑year‑old with recurrent colorectal cancer after standard chemotherapy: physician orders tumor genome and transcriptome sequencing to identify possible mismatch‑repair deficiency, gene amplifications, or fusions and to evaluate eligibility for a phase I targeted therapy trial.",
+    "A 55‑year‑old with metastatic melanoma progressing after targeted therapy: NGS including transcriptome analysis is requested to look for secondary resistance mutations and novel fusion events that might direct next‑line therapy."
+  ],
+  "related_diagnoses": [
+    "C34.90 (Malignant neoplasm of unspecified part of unspecified bronchus or lung)",
+    "C18.9 (Malignant neoplasm of colon, unspecified)",
+    "C50.919 (Malignant neoplasm of unspecified site of unspecified female breast)",
+    "C61 (Malignant neoplasm of prostate)",
+    "C71.9 (Malignant neoplasm of brain, unspecified)"
+  ],
+  "billing_considerations": "0329U is a proprietary NGS laboratory code typically billed by the performing laboratory. Coverage and payment vary by payer; many commercial plans and Medicare require documentation of medical necessity (advanced/metastatic disease or actionable intent) and prior authorization. Common denial reasons include lack of clinical indication, absence of documentation that results will guide treatment, and testing considered investigational by a payer. Be cautious about billing duplicate molecular codes for overlapping services; do not separately bill other molecular panel CPT codes for analyses included in 0329U. If a performing lab splits technical and professional components and the payer allows split billing, use appropriate modifiers per payer policy.",
+  "documentation_requirements": "Medical record must include the test order with clinical indication, relevant history (tumor type, stage, prior therapies), and documentation that results may guide therapy or trial enrollment. Include informed consent if germline or matched‑normal analysis is performed, pathology report and percent tumor cellularity, specimen source and collection date, and final molecular laboratory report with methods, quality metrics (coverage/depth, tumor fraction), identified variants and clinical interpretation/actionability. Retain prior test results when comparing for resistance or emergent alterations.",
+  "common_modifiers": [
+    "TC — technical component (if payer permits separate billing by a referring entity and the performing lab allows split billing)",
+    "26 — professional component (when a separate professional interpretation is billed by a different entity than the performing lab and payer permits split billing)",
+    "59 (or XU/XS) — distinct procedural service modifier may be used rarely when multiple unrelated molecular tests are performed on separate specimens, but must be supported by documentation and payer rules"
+  ],
+  "frequency_limitations": "Payers often limit broad NGS testing to once per diagnosis or once per course of treatment unless there is a clinically significant change (e.g., disease progression, new primary tumor, or a significant change in management is anticipated). Medicare local coverage policies and commercial payers may require documented progression or treatment decision rationale for repeat testing; prior authorization is commonly required.",
+  "typical_settings": [
+    "Reference molecular diagnostic laboratories / commercial genomic testing labs",
+    "Academic medical center molecular pathology labs",
+    "Hospital outpatient laboratory with NGS capabilities (molecular diagnostics)",
+    "Outpatient oncology clinics (specimen collection with testing performed off‑site)"
+  ]
+}

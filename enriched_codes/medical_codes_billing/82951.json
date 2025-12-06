@@ -1,0 +1,41 @@
+{
+  "code": "82951",
+  "short_description": "Glucose tolerance test (GTT) [only when billed with ICD-10-CM code Z13.1]",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 82951 represents a glucose tolerance test (GTT), a quantitative laboratory procedure that measures blood (or plasma) glucose levels at baseline and at specified timed intervals after administration of a standardized oral glucose load to assess the body’s ability to clear glucose. This code is used when the laboratory performs the full glucose tolerance testing protocol (timed specimen collection and analysis) rather than a single random or fasting glucose measurement.",
+  "clinical_context": "The GTT is performed to screen for or diagnose abnormal glucose metabolism, including impaired glucose tolerance, prediabetes, diabetes mellitus, and gestational diabetes. It provides dynamic information about glucose handling over time that a single fasting or random glucose cannot, and is used when screening recommendations or clinical suspicion (e.g., pregnancy screening, symptoms suggestive of glucose intolerance, equivocal fasting glucose results) require timed post‑glucose measurements.",
+  "common_use_cases": [
+    "Screening for gestational diabetes mellitus (patient fails initial screening or per local obstetric protocol) with documented glucose load and timed draws",
+    "Evaluation of suspected impaired glucose tolerance or prediabetes when fasting glucose or A1c are inconclusive",
+    "Diagnostic testing for patients with symptoms suggestive of diabetes (polyuria, polydipsia, unexplained weight loss) where a timed tolerance test is appropriate",
+    "Occupational or health screening programs using a formal oral glucose tolerance protocol (when clinically indicated)"
+  ],
+  "example_scenarios": [
+    "A 28-year-old pregnant patient at 24–28 weeks gestation has a positive 50 g 1-hour screening test; the clinician orders a 3-hour 100 g oral glucose tolerance test with baseline, 1-, 2- and 3-hour draws — 82951 billed for the lab performing the timed glucose measurements.",
+    "A 45-year-old patient with borderline fasting glucose and an A1c of 5.8% undergoes a 2-hour 75 g oral glucose tolerance test to clarify glucose tolerance status; the lab performs baseline and 2-hour plasma glucose measurements and bills 82951.",
+    "A patient with intermittent symptoms of hyperglycemia but normal fasting glucose undergoes a formal oral glucose tolerance test with serial timed draws to evaluate for impaired glucose tolerance — 82951 billed for the series of glucose assays."
+  ],
+  "related_diagnoses": [
+    "Z13.1 — Encounter for screening for diabetes mellitus (screening scenario)",
+    "R73.01 — Impaired fasting glucose",
+    "R73.03 — Prediabetes",
+    "E11.9 — Type 2 diabetes mellitus without complications (when GTT performed for diagnostic clarification)",
+    "O24.4x — Gestational diabetes mellitus (use appropriate 4th/5th characters for pregnancy-specific coding)"
+  ],
+  "billing_considerations": "82951 is a laboratory procedure code for a timed glucose tolerance protocol and should not be billed for a single random or fasting glucose measurement (use 82947/82950/82962 etc. as appropriate). Check payer policy: some payers require the screening diagnosis Z13.1 for preventive coverage and may treat tests ordered for symptoms as diagnostic (different coverage rules). Avoid unbundled billing for component glucose tests if the GTT code already represents the service; conversely, if the lab bills professional (26) and technical (TC) components separately, use the corresponding modifiers. Common denials occur for missing/incorrect diagnosis (screening vs diagnostic), lack of documentation of glucose load dose or timed draws, or billing 82951 together with overlapping chemistry panels without clear medical necessity. For claims forwarded to reference laboratories, use modifier 90 or follow payer-specific rules. Always verify local and commercial payer medical policies for frequency and coverage of GTTs.",
+  "documentation_requirements": "Physician/lab order with indication and diagnosis code; explicit documentation of fasting status; type and dose of oral glucose load given (e.g., 75 g or 100 g); exact times of glucose ingestion and each specimen collection (baseline and timed intervals); lab results with numeric glucose values and units; specimen accession numbers; interpretation and follow-up plan documented by ordering/provider; CLIA status of performing lab if relevant to payer rules.",
+  "common_modifiers": [
+    "26 — Professional component: use when billing only the physician interpretation component",
+    "TC — Technical component: use when billing only the laboratory/technical part of the test",
+    "90 — Reference (outside) laboratory: use when testing is performed by an outside/reference laboratory (payer-specific)",
+    "91 — Repeat clinical diagnostic laboratory test: use when a repeat test of the same type is performed on the same day/encounter (use per payer rules)",
+    "59 (or XU) — Distinct procedural service: use cautiously and only when a separate, distinct service unrelated to the GTT is performed the same day and documentation supports distinctness"
+  ],
+  "frequency_limitations": "Frequency and coverage are payer-dependent. Some payers cover a GTT as a screening test under Z13.1 with specific age/risk criteria and may limit frequency (e.g., one per pregnancy for gestational screening protocols or limited intervals for general screening). Medicare and commercial payers have differing policies — verify prior to billing. Repeated testing without documented clinical rationale or lack of timed collection documentation is a common cause for denial.",
+  "typical_settings": [
+    "Hospital outpatient laboratory",
+    "Independent/central reference laboratory",
+    "Physician office or clinic laboratory (including OB/GYN clinic)",
+    "Community health or screening clinics"
+  ]
+}

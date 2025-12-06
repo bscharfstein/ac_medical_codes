@@ -1,0 +1,37 @@
+{
+  "code": "0038U",
+  "short_description": "Vitamin d srm microsamp quan",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0038U is a Proprietary Laboratory Analysis (PLA) code for a quantitative measurement of vitamin D from a serum microsample (microsampling technique such as capillary or small-volume serum), typically reporting total 25-hydroxyvitamin D concentration. The code represents the laboratory analytic service (the assay) and not the phlebotomy or clinical encounter.",
+  "clinical_context": "This test is performed to evaluate vitamin D status for diagnosis and management of vitamin D deficiency or insufficiency, to monitor replacement therapy, and to support evaluation of bone health, malabsorption, chronic kidney disease, or conditions affecting vitamin D metabolism. It aids clinicians in decisions about supplementation, further endocrine evaluation, or bone disease management.",
+  "common_use_cases": [
+    "Initial evaluation of suspected vitamin D deficiency in patients with bone pain, muscle weakness, or risk factors for deficiency.",
+    "Monitoring response to vitamin D supplementation or dose adjustments (therapy follow-up).",
+    "Testing in patients with malabsorption (e.g., celiac disease, bariatric surgery) or chronic kidney disease where vitamin D metabolism is altered.",
+    "Remote or pediatric collection scenarios where only a small-volume (microsample) specimen can be obtained (dried blood spot or capillary serum)."
+  ],
+  "example_scenarios": [
+    "A 68-year-old woman with recent low-trauma wrist fracture and osteoporosis is ordered a quantitative vitamin D (25‑OH D) microsample assay to assess baseline vitamin D status before initiating therapy.",
+    "A 35-year-old patient with a history of Roux-en-Y gastric bypass and persistent fatigue comes for follow-up; provider orders 0038U to check 25‑hydroxyvitamin D levels using a capillary microsample.",
+    "A pediatric patient receiving vitamin D supplementation after neonatal risk factors undergoes microsample quantitative vitamin D testing to monitor adequacy of therapy without venipuncture."
+  ],
+  "related_diagnoses": [
+    "E55.9 - Vitamin D deficiency, unspecified",
+    "M81.0 - Age-related osteoporosis without current pathological fracture (osteoporosis management/monitoring)",
+    "K90.0 - Celiac disease (malabsorption leading to vitamin D deficiency)",
+    "N18.9 - Chronic kidney disease, unspecified (altered vitamin D metabolism)"
+  ],
+  "billing_considerations": "0038U is a PLA (U-code) laboratory test and should be billed by the performing laboratory under the lab's CLIA certification and billing rules. Do not duplicate-bill an existing CPT vitamin D code (e.g., 82306) for the same analytic service; payers may deny as a duplicate test. Specimen-collection and phlebotomy charges are often bundled into the lab fee—verify payer policy before billing separate collection CPT codes (e.g., 36415). Many payers, including Medicare contractors, require documented medical necessity for vitamin D testing and have local coverage determinations or LCD policies that limit screening or repetitive testing; check the applicable LCD/NCD and commercial payer policies. Common denials occur for 'not medically necessary' (screening without indication), duplicate testing, or missing documentation of indication.",
+  "documentation_requirements": "The medical record must include a signed clinician order, the clinical indication or diagnosis supporting the test (symptoms, risk factors, or monitoring plan), date and type of specimen (microsample/dried blood spot vs venous serum), prior relevant vitamin D test dates/results if monitoring, and the treatment plan or how results will affect management (e.g., supplementation change). Include notes supporting why microsampling was used if relevant (patient preference, pediatric, remote collection).",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: when the ordering/provider bills but the test was performed by an outside/reference lab.",
+    "91 - Repeat clinical diagnostic laboratory test: when the same test is repeated on the same patient within a short time and payer accepts this modifier per policy.",
+    "RT/LT are generally not applicable to lab analytic codes; TC/26 are not used for standalone laboratory tests."
+  ],
+  "frequency_limitations": "Coverage and frequency vary by payer. Many Medicare contractors and private payers consider routine screening not medically necessary and limit frequency for monitoring (commonly once per 90–365 days for routine surveillance) unless there is a documented change in clinical status or treatment that justifies more frequent testing. Check applicable LCDs, NCDs and commercial payer policies for specific time intervals and medical necessity criteria.",
+  "typical_settings": [
+    "Independent/Reference clinical laboratory (specialty lab performing microsample LC‑MS/MS assays)",
+    "Hospital outpatient laboratory (when validated and performed in-house)",
+    "Point-of-care collection with remote laboratory analysis (clinic, pediatric office, home collection kits sent to lab)"
+  ]
+}

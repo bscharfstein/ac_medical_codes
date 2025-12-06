@@ -1,0 +1,42 @@
+{
+  "code": "72196",
+  "short_description": "Mri pelvis w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 72196 describes a magnetic resonance imaging (MRI) study of the pelvis performed with intravenous contrast material (gadolinium-based or equivalent) and includes image acquisition and the radiologist's interpretation. This code is used when contrast-enhanced sequences are obtained to better characterize pelvic organs, masses, inflammation, infection, or vascularity.",
+  "clinical_context": "A contrast-enhanced pelvic MRI is performed when additional tissue characterization, lesion enhancement patterns, staging, or assessment of vascularity is needed beyond non-contrast imaging. It is commonly used in the evaluation and staging of pelvic neoplasms, characterization of adnexal masses, assessment of active inflammatory disease or abscess, and evaluation of suspected recurrent disease. Contrast improves sensitivity and specificity for many pelvic pathologies and guides clinical management (surgery, biopsy, therapy).",
+  "common_use_cases": [
+    "Characterization and staging of a pelvic mass (e.g., ovarian or uterine neoplasm) detected on ultrasound or CT",
+    "Evaluation of suspected endometriosis, deep pelvic infiltrative disease, or complex adnexal pathology when contrast enhancement helps delineate lesions",
+    "Staging or local assessment of prostate cancer, suspected local recurrence, or pelvic nodal disease (when a pelvic MRI is appropriate)",
+    "Investigation of pelvic pain with concern for abscess, pelvic inflammatory disease, or inflammatory/infectious processes where contrast helps identify enhancement and fluid collections",
+    "Problem-solving after inconclusive ultrasound or CT for complex pelvic anatomy or post-surgical changes"
+  ],
+  "example_scenarios": [
+    "A 42-year-old woman with persistent pelvic pain and an indeterminate 4 cm complex ovarian lesion on transvaginal ultrasound; the ordering physician requests a pelvic MRI with contrast to characterize solid vs cystic components and enhancement to guide surgical planning.",
+    "A 67-year-old man with rising PSA after prostatectomy; pelvic MRI with contrast is ordered to evaluate for local recurrence and pelvic nodal disease.",
+    "A 30-year-old woman with fever and worsening pelvic pain after an IUD insertion; ultrasound is inconclusive and contrast-enhanced pelvic MRI is requested to evaluate for tubo-ovarian abscess and delineate inflammatory enhancement."
+  ],
+  "related_diagnoses": [
+    "R10.2 - Pelvic and perineal pain (or symptom codes such as R10.2)",
+    "N80.0 - Endometriosis of uterus (or N80.x for endometriosis general)",
+    "C56.9 - Malignant neoplasm of ovary, unspecified",
+    "C61 - Malignant neoplasm of prostate",
+    "N83.2 - Ovarian torsion (or other adnexal torsion/complex adnexal mass codes)"
+  ],
+  "billing_considerations": "72196 represents MRI pelvis with contrast only — do not separately bill 72195 (without contrast) for the same exam; if both without-and-with contrast sequences are performed and documented, the correct code is 72197. The service has distinct professional (interpretation) and technical (imaging equipment, technologist) components; bill modifiers 26 and TC as appropriate when components are split. Many payers require prior authorization and documentation of medical necessity; lack of prior auth or insufficient clinical indication are common denial reasons. In inpatient settings the hospital may bundle the imaging into the DRG for facility reimbursement while the radiologist bills the professional component. Be cautious about duplicate billing if multiple pelvic/abdominal imaging studies are done the same day—use appropriate area-specific codes and modifiers per payer policy rather than inappropriately appending modifier 59 unless criteria for distinct procedural services are met.",
+  "documentation_requirements": "Order with clinical indication and history supporting medical necessity, prior relevant imaging for comparison (if available), contrast consent and allergy screening, documentation of IV access and contrast agent administered (type and amount), complete imaging protocol and sequences performed, comparison studies, signed radiologist report with findings and impression, and indication of whether both technical and professional components are being billed. If pre-authorization is required by the payer, retain the authorization reference in the record.",
+  "common_modifiers": [
+    "26 - Professional component (use when only the interpretation by the radiologist is billed)",
+    "TC - Technical component (use when only the facility/equipment/technologist portion is billed)",
+    "59 - Distinct procedural service (use only if documentation supports a separate, distinct service per payer rules; rarely appropriate for multiple imaging codes without clear separation)",
+    "XS or XU (if payer requires use of specific HCPCS modifiers to indicate distinct service or separate encounter when applicable per payer guidance)"
+  ],
+  "frequency_limitations": "There is no single national frequency limit for 72196, but most Medicare Advantage and commercial payers require documented medical necessity for repeat studies and may impose prior authorization or temporal limits (commonly 30–90 days for routine follow-up unless clinical change is documented). Repeated scans without clear clinical change, missing prior authorization, or lack of documentation are frequent reasons for denials.",
+  "typical_settings": [
+    "Hospital outpatient imaging center",
+    "Academic medical center radiology department",
+    "Freestanding outpatient MRI/diagnostic imaging center",
+    "Emergency department (for urgent diagnostic imaging, billing may vary)",
+    "Ambulatory surgical center (preoperative or diagnostic imaging when available)"
+  ]
+}

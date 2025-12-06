@@ -1,0 +1,39 @@
+{
+  "code": "98985",
+  "short_description": "Rtm dev sply mscsk sys 2-15d",
+  "category": "Physical/Occupational Therapy & Speech-Language Pathology",
+  "detailed_description": "CPT 98985 describes remote therapeutic monitoring (RTM) device supply and collection of musculoskeletal system data covering an interval of 2–15 days. It is used when a provider supplies and configures an RTM device (or app/sensor system) that collects musculoskeletal therapeutic metrics (e.g., range of motion, movement compliance, therapy adherence, pain scores) and transmits those data to the clinician for review for that 2–15 day monitoring period.",
+  "clinical_context": "RTM musculoskeletal monitoring supports rehabilitation and follow-up of patients with orthopedic or musculoskeletal conditions by providing objective home-based measurements between in-person visits. It is used to track recovery after surgery or injury, assess adherence to prescribed therapeutic exercises, monitor functional progress or worsening, and guide remote treatment adjustments by the treating clinician or rehabilitation team.",
+  "common_use_cases": [
+    "Postoperative monitoring after total knee or shoulder arthroplasty to track range of motion, activity, and pain during the early recovery period (days 2–15).",
+    "Home-based physical therapy programs where wearable sensors record exercise repetition, joint angles, and adherence to prescribed regimens over the 2–15 day interval.",
+    "Early-phase monitoring after tendon/ligament repair (e.g., rotator cuff, ACL) to document motion restrictions, compliance with immobilization/therapeutic limits, and pain trends.",
+    "Monitoring of acute flare or escalation in chronic musculoskeletal conditions (e.g., acute low back flare) to guide remote treatment changes."
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient discharged after total knee arthroplasty is sent home with an RTM sensor that records knee flexion/extension and patient-reported pain. The device transmits continuous data for days 2–15 post-op; the surgeon bills 98985 for that monitoring interval.",
+    "A 45-year-old with rotator cuff repair is enrolled in a remote PT program. Wearable sensors capture shoulder range-of-motion and exercise adherence for the second through fifteenth days following device setup; the treating therapist/practitioner bills 98985 for the musculoskeletal RTM data collection period.",
+    "A patient with acute exacerbation of chronic low back pain receives an RTM device that logs activity levels and patient-reported pain scores for a 2–15 day home-monitoring episode to inform medication and therapy adjustments; 98985 is used to bill the device supply and data collection."
+  ],
+  "related_diagnoses": [
+    "M17.11 - Unilateral primary osteoarthritis, right knee (example associated with knee RTM)",
+    "M54.5 - Low back pain (common chronic musculoskeletal monitoring indication)",
+    "M75.10 - Unspecified rotator cuff tear or shoulder injury (used for shoulder/rotator cuff monitoring)",
+    "S83.241A - Bucket-handle tear of medial meniscus, current injury (postoperative/rehab monitoring example)",
+    "Z96.651 - Presence of right knee joint prosthesis (post-arthroplasty monitoring)"
+  ],
+  "billing_considerations": "98985 is specific to remote therapeutic monitoring of the musculoskeletal system for the 2–15 day interval. Distinguish RTM from remote physiologic monitoring (RPM) codes (e.g., 99453/99454); do not bill RTM device-supply codes inappropriately as RPM. 98975 (initial device setup/patient education) is typically billed once at setup and may be reported separately from 98985 when payer allows. Check whether your payer treats 98985 as a per-episode (15-day) service and whether multiple units/episodes can be billed in a month; policies vary. Common denial reasons include insufficient documentation of the device/data transmission, missing patient consent for remote monitoring, billing 98985 for day 1 data (should be 2–15 days), billing both RTM and RPM for the same monitoring data, or failing to show that data were reviewed and used to manage care. Verify payer-specific bundling, preauthorization, and credentialing requirements for therapists delivering RTM services.",
+  "documentation_requirements": "Document patient consent for remote therapeutic monitoring and device use; device make/model or software used; dates of device setup and date range covered by 98985 (specifically identifying the 2–15 day interval); types of musculoskeletal data collected (e.g., ROM, activity, pain scores, adherence metrics); evidence that data were transmitted and received; clinician review/interpretation of the data and any resulting treatment decision or management change; time associated with monitoring/interpretation if required by the payer; and records of patient education and troubleshooting related to device use.",
+  "common_modifiers": [
+    "25 — If a significant, separately identifiable E/M is performed on the same day as an RTM service and the E/M is billed with the visit, append 25 to the E/M when supported by documentation.",
+    "59 or XU — To indicate a distinct procedural service when applicable (use payer guidance to support distinct procedural relationships).",
+    "95 — Some payers require telehealth/telemedicine modifiers for remote services; however, RTM is asynchronous and many payers do not require 95. Verify payer policy before appending."
+  ],
+  "frequency_limitations": "CPT 98985 is defined for a 2–15 day collection interval; many payers expect it to be billed once per 2–15 day episode. Medicare and commercial payers have varying policies on how many RTM episodes may be billed per month and how device-setup (98975) and device-supply (98985) interact with monthly treatment management codes (e.g., 98980/98981). Confirm payer-specific frequency limits and medical necessity rules before repeated billing. Some payers require a minimum number of days of data or documented events to support billing.",
+  "typical_settings": [
+    "Outpatient physical therapy/occupational therapy clinics",
+    "Physician offices (orthopedics, physiatry, sports medicine)",
+    "Hospital outpatient rehabilitation departments",
+    "Home health programs and post-acute care coordinated remote monitoring"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "90688",
+  "short_description": "IIV4 vacc splt 0.5 ml im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 90688 describes an inactivated influenza virus vaccine, quadrivalent (IIV4), split virus, preservative free formulation, supplied as a 0.5 mL dose for intramuscular (IM) administration. This code represents the vaccine product itself (the biological), not the administration service — administration is billed separately with the appropriate immunization administration CPT or HCPCS code per payer rules.",
+  "clinical_context": "Seasonal influenza vaccination with a quadrivalent inactivated vaccine is performed to reduce the incidence and severity of influenza infection by inducing protective immunity against two influenza A and two influenza B strains selected for the season. It is a routine preventive service recommended for most patients (with age/manufacturer-specific contraindications) and plays a key role in protecting high-risk individuals, reducing hospitalizations, and limiting community spread.",
+  "common_use_cases": [
+    "Routine annual seasonal influenza immunization for adults and children when the specific IIV4 product is appropriate per age and clinical guidance.",
+    "Vaccination of high-risk patients (e.g., chronic pulmonary disease, diabetes, immunocompromised) to prevent influenza-related complications.",
+    "Immunization of healthcare personnel and other occupational groups to reduce transmission in clinical settings.",
+    "Employee or public health clinic influenza clinics using a preservative-free quadrivalent product."
+  ],
+  "example_scenarios": [
+    "A 67-year-old patient presents to their primary care clinic in October requesting their annual influenza shot. The nurse documents consent and administers a 0.5 mL IM dose of the preservative-free quadrivalent vaccine; the office bills 90688 for the product and the appropriate administration code.",
+    "A pregnant patient in her second trimester receives an inactivated quadrivalent influenza vaccine during a prenatal visit after counseling on benefits and risks. The clinician documents product NDC/lot, route/site, VIS given, and bills 90688 plus the administration code.",
+    "A hospital employee attends an employee health vaccination event and receives a 0.5 mL IM dose of an IIV4 preservative-free vaccine. Employee health documents lot number, site, and bills 90688 (or reports to the appropriate occupational health billing process)."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization (primary preventive diagnosis for vaccine administration)",
+    "J10.1 - Influenza due to other identified influenza virus with other respiratory manifestations (used when treating documented influenza but also relevant in vaccination context)",
+    "J11.1 - Influenza, virus not identified, with other respiratory manifestations",
+    "J45.909 - Asthma, unspecified, uncomplicated (example of a chronic condition indicating priority vaccination)",
+    "E11.9 - Type 2 diabetes mellitus without complications (example of a chronic condition indicating priority vaccination)"
+  ],
+  "billing_considerations": "90688 is the vaccine product code; administration must be billed separately (commonly CPT 90471 for the first immunization administration and 90472 for each additional injection, or payer-specific HCPCS G0008 for Medicare influenza administration). Always include the vaccine NDC on the claim if payer requires it; some payers require reporting via NDC and charge amount instead of CPT product codes or have specific pharmacy billing pathways. Confirm whether the payer considers the vaccine under the medical benefit (physician office/Hospital Outpatient) or the pharmacy benefit — this affects where and how it is billed. Common denials occur for missing administration code, incorrect or missing NDC/lot number, billing the wrong product code for the specific vaccine actually given (e.g., high-dose/adjuvanted products require different CPTs), billing more than one influenza dose per patient per season without documented medical necessity, or using an inappropriate diagnosis code instead of Z23 for routine immunization. For children 6 months–8 years receiving influenza vaccine for the first season, clinical guidance may require two doses — document and bill administration appropriately (90471/90472 sequence).",
+  "documentation_requirements": "Medical record must include: patient name/DOB, date/time of vaccine administration, specific vaccine product name and manufacturer, NDC, lot number, expiration date, dose (0.5 mL) and route (IM), anatomic site (e.g., right deltoid), VIS (Vaccine Information Statement) provided and date given, informed consent/brief counseling, name and title of person administering the vaccine, and indication/diagnosis (typically Z23 for routine immunization). If billing more than one vaccine or if administration occurred during an E/M visit, document medical necessity and a clearly separate, significant E/M service when modifier 25 is used.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable evaluation and management service by the same physician on the same day (use with E/M when applicable and documented)",
+    "RT / LT - Right or left side (used when payer requires laterality for injections/sites)",
+    "59 (or X{E,P,S,T,U} subset modifiers) - Rarely used; only when distinct procedural service rules require unbundling — use with caution and document strongly",
+    "GA / GY / GZ - Medicare or payer-specific modifiers indicating waiver of liability/assignment or service not covered (use per payer guidance when appropriate)"
+  ],
+  "frequency_limitations": "Most payers, including Medicare Part B, cover one influenza vaccine per influenza season per beneficiary; check payer policy for season definitions. Children 6 months–8 years who are influenza vaccine–naïve may require two doses in the first vaccination season — document clinical reason and follow CDC guidance. Some payers may restrict duplicate vaccinations or require medical necessity for additional doses outside routine seasonal coverage.",
+  "typical_settings": [
+    "Physician offices / primary care clinics",
+    "Pharmacies and community immunization clinics",
+    "Hospital employee health clinics and outpatient departments",
+    "Public health clinics and school-based vaccination programs"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "A9597",
+  "short_description": "\"Pet, dx, for tumor id, noc\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS A9597 is a Level II code that describes a positron emission tomography (PET) diagnostic radiopharmaceutical used for tumor identification (not otherwise classified). This code represents the drug/agent portion supplied for PET tumor imaging and does not represent the imaging procedure or interpretation (those are reported with CPT PET procedure codes such as 78811–78816).",
+  "clinical_context": "This radiopharmaceutical is administered to provide physiologic/metabolic imaging to detect, stage, or evaluate suspected or known malignancies; it highlights areas of increased metabolic activity to localize primary tumors, metastatic disease, or recurrent cancer. PET tumor imaging plays a central role in oncologic workup, treatment planning (including radiation therapy planning), and monitoring response to therapy or detecting recurrence.",
+  "common_use_cases": [
+    "Initial staging of suspected or confirmed malignancy when metabolic imaging is clinically indicated (e.g., lung cancer, melanoma, colorectal cancer).",
+    "Evaluation of suspected recurrent cancer when conventional imaging is equivocal or tumor markers are rising.",
+    "Assessment of extent of disease or detection of metastatic lesions prior to definitive therapy or surgical planning.",
+    "Therapy response assessment for malignancies where PET is validated to assess metabolic response (e.g., lymphoma)."
+  ],
+  "example_scenarios": [
+    "A 64-year-old with a newly diagnosed non–small cell lung cancer undergoes PET/CT for staging; the facility bills CPT 78815 (PET/CT full body) for the imaging and A9597 for the PET radiopharmaceutical used to identify tumor sites.",
+    "A 58-year-old with prior colorectal cancer has rising CEA and an inconclusive CT; PET imaging is ordered to localize recurrence. The NDC, dose and administration of the PET agent are documented and A9597 is billed for the radiopharmaceutical.",
+    "A 42-year-old with newly diagnosed Hodgkin lymphoma requires baseline PET for staging and treatment planning; PET/CT imaging CPT is billed with A9597 for the radiopharmaceutical supply."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung",
+    "C50.912 - Malignant neoplasm of unspecified site of right female breast",
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C77.0 - Secondary and unspecified malignant neoplasm of lymph nodes of head, face and neck",
+    "C79.31 - Secondary malignant neoplasm of liver and intrahepatic bile duct"
+  ],
+  "billing_considerations": "A9597 represents the radiopharmaceutical (drug) and should be billed separately from the PET imaging CPT (78811–78816); verify payer policy because some payers or OPPS/APC packaging rules may bundle radiopharmaceutical costs into facility payments—check Medicare OPPS/ASC/APC rules and local coverage determinations (LCDs). Common denials occur when: (1) the radiopharmaceutical is billed without a corresponding PET procedure or documented medical necessity; (2) lack of NDC/lot/dose documentation; (3) use of A9597 when the specific agent has a distinct HCPCS/J-code (use the specific code when available); (4) missing or insufficient prior authorization for PET in indications restricted by the payer. Avoid double-billing the same drug dose and ensure correct units and dosing conventions per payer instructions.",
+  "documentation_requirements": "Medical record must include a signed physician order indicating clinical indication and diagnosis, documentation of prior authorization when required, clinical notes supporting medical necessity (symptoms, staging need, rising tumor markers, etc.), radiopharmaceutical administration record with agent name, NDC, lot number, dose (mCi), route, date/time of administration and amount administered/discarded, the PET imaging report and signed interpretation, and correlation of imaging to the clinical reason for the study.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/not administered (when part of the single-dose vial is discarded) — use with drug codes when applicable per payer rules.",
+    "JZ - No drug administered (when zero drug was administered) — use if applicable and supported by documentation.",
+    "RT/LT - Right/Left modifiers apply to associated CPT imaging when laterality is required; not typically applied to radiopharmaceutical drug code itself but may be required on imaging claim lines.",
+    "GA/GY/GZ - Use payer-specific modifiers for waived services, not medically necessary (with appropriate documentation), or when prior authorization was not obtained, per payer policy."
+  ],
+  "frequency_limitations": "Frequency and medical necessity for PET tumor imaging are payer-dependent; Medicare and many commercial plans require clinical justification and prior authorization for repeat PETs, and some LCDs limit PET for surveillance without specific indications. There is no universal global frequency rule for A9597 — always check the patient's plan policy, applicable LCDs, and medical necessity criteria (e.g., intervals for restaging or surveillance).",
+  "typical_settings": [
+    "Hospital outpatient imaging departments (PET/CT centers)",
+    "Freestanding diagnostic imaging centers accredited for PET",
+    "Comprehensive cancer centers and academic medical centers",
+    "Occasionally specialty physician offices with on-site PET capability (rare)"
+  ]
+}

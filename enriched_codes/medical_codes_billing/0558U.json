@@ -1,0 +1,39 @@
+{
+  "code": "0558U",
+  "short_description": "Onc clrct elisa bf7 ag serum",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0558U is a Proprietary Laboratory Analysis (PLA) code that describes an enzyme‑linked immunosorbent assay (ELISA) performed on serum to detect the BF7 antigen for oncology‑related use. The code is used to bill the specific laboratory-performed BF7 antigen ELISA as a discrete serum tumor marker or antigen test.",
+  "clinical_context": "This assay is ordered when clinicians need to detect or quantify a tumor‑associated antigen (BF7) in serum for purposes such as initial evaluation of a suspected malignancy, monitoring treatment response, or surveillance for recurrence. In the continuum of cancer care it is an adjunctive laboratory test—used alongside imaging, pathology and clinical assessment—to help guide management decisions.",
+  "common_use_cases": [
+    "Baseline tumor marker assessment in a patient with a newly diagnosed or suspected malignancy where BF7 is a relevant marker",
+    "Serial monitoring of BF7 antigen levels during systemic therapy to assess treatment response",
+    "Surveillance testing for cancer recurrence after curative-intent therapy when BF7 has been previously shown to correlate with disease burden",
+    "Differential diagnosis or workup of a patient with nonspecific signs/symptoms and elevated nonspecific tumor markers where BF7 might help narrow the differential"
+  ],
+  "example_scenarios": [
+    "A 58-year-old patient with biopsy-proven colorectal cancer: ordering BF7 ELISA (0558U) at baseline and every 6–8 weeks during chemotherapy to monitor biochemical response alongside imaging.",
+    "A 65-year-old patient treated with surgery and adjuvant therapy for gastric carcinoma: BF7 antigen measured (0558U) every 3 months during surveillance because prior disease showed BF7 correlation with recurrence.",
+    "A 47-year-old patient with an indeterminate liver lesion on CT and equivocal tumor markers: BF7 ELISA (0558U) ordered to provide additional tumor-marker data to help determine need for biopsy or further imaging."
+  ],
+  "related_diagnoses": [
+    "C18.9 - Malignant neoplasm of colon, unspecified (example: colorectal cancer)",
+    "C16.9 - Malignant neoplasm of stomach, unspecified (example: gastric cancer)",
+    "C50.9 - Malignant neoplasm of breast, unspecified (when tumor marker used for breast cancer management)",
+    "Z08 - Encounter for follow-up exam after completed treatment for malignant neoplasm (surveillance)",
+    "R97.8 - Other abnormal tumor markers (when test ordered for evaluation of abnormal marker)"
+  ],
+  "billing_considerations": "0558U is a PLA (proprietary) lab code—coverage and payment are payer‑specific and may require prior authorization or demonstration of medical necessity. Many payers will bundle related antigen/marker tests or deny as not medically necessary if indications are not documented. Be aware that Medicare/Medicaid contractors and commercial payers may require a crosswalk/gapfill price determination; reimbursement may vary. Specimen collection (e.g., CPT 36415) and handling may be billed separately if payer allows, but some payers consider collection included. Tests performed by a reference lab should be billed according to payer rules for reference lab reporting (some payers require modifier -90 or other payer-specific indicator). Common denial reasons include missing clinical indication, incorrect or unsupported diagnosis code, lack of prior authorization, non‑CLIA certified performing lab, incorrect specimen type, or billing a proprietary PLA test that the payer considers experimental/investigational.",
+  "documentation_requirements": "Keep a complete laboratory order and result in the medical record: signed order with clinical indication and ICD‑10 diagnosis code linking to medical necessity; date/time of specimen collection and type (serum); test name and method (ELISA for BF7 antigen); quantitative result with reference range and interpretive comment; performing laboratory name, address and CLIA certification number; ordering provider identity and signature; any prior results used for comparison. If billing for serial monitoring, document the rationale and planned monitoring interval. Retain documentation of prior authorizations or medical necessity submissions when applicable.",
+  "common_modifiers": [
+    "91 - Repeat clinical diagnostic laboratory test: use when the same test is repeated on the same patient on the same day for confirmation/quality control (payer rules apply)",
+    "90 - Reference laboratory: some payers historically used modifier 90 to indicate testing performed by another laboratory (payer‑specific; many payers no longer require or accept this modifier)",
+    "RT/LT or site modifiers are not typically applicable for laboratory PLA testing; use only if payer guidance specifically requires a site modifier"
+  ],
+  "frequency_limitations": "Frequency limits are payer‑driven. Many payers require documentation of medical necessity for repeat testing (e.g., baseline and then at defined intervals during therapy or surveillance). Medicare local coverage determinations (LCDs) and commercial plans may limit testing frequency (for example: only when results will change management — often monthly to quarterly during active therapy and less frequently during surveillance). Prior authorization may be required for routine surveillance testing or testing considered investigational.",
+  "typical_settings": [
+    "Reference/central commercial laboratory (most common)",
+    "Hospital outpatient clinical laboratory (send-out or in-house if validated)",
+    "Outpatient oncology clinic (phlebotomy with sample sent to lab)",
+    "Independent diagnostic testing facility (IDTF) or large integrated health system labs"
+  ]
+}

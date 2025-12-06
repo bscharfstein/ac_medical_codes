@@ -1,0 +1,37 @@
+{
+  "code": "0268U",
+  "short_description": "Hem ahus gen seq alys 15 gen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0268U is a proprietary molecular diagnostic code for a targeted next‑generation sequencing panel that analyzes 15 genes associated with atypical hemolytic uremic syndrome (aHUS) / complement-mediated thrombotic microangiopathy. The test detects sequence variants (single nucleotide variants and small indels) across a defined 15-gene set to identify inherited or de novo pathogenic variants that influence diagnosis, prognosis, and targeted therapy decisions.",
+  "clinical_context": "This panel is ordered when a patient presents with thrombotic microangiopathy (TMA) or hemolytic uremic syndrome (HUS) to identify complement pathway or other genetic predispositions to aHUS, distinguish aHUS from other causes of TMA (for example TTP or shiga-toxin HUS), and guide management decisions such as initiation or continuation of complement inhibitor therapy (e.g., eculizumab) and need for family cascade testing. Genetic results can impact transplant planning, lifelong therapy decisions, and genetic counseling.",
+  "common_use_cases": [
+    "Patient with microangiopathic hemolytic anemia, thrombocytopenia and acute kidney injury after ADAMTS13 activity is >10% and shiga-toxin testing is negative, to evaluate for aHUS.",
+    "Recurrent or relapsing HUS episodes in a child or adult where underlying complement gene variants are suspected.",
+    "Pre-transplant evaluation for kidney transplant candidates with prior history of aHUS to assess recurrence risk and guide peri‑transplant prophylaxis.",
+    "When planning long-term complement inhibitor therapy and payer requires genetic confirmation of complement-mediated disease for coverage."
+  ],
+  "example_scenarios": [
+    "A 28-year-old woman presents with sudden onset anemia, fragmented RBCs on peripheral smear, platelets 35,000/µL, rising creatinine; ADAMTS13 activity returns 45% and shiga-toxin is negative — the clinician orders the 15-gene aHUS sequencing panel (0268U) to evaluate for complement gene mutations prior to initiating eculizumab.",
+    "A 6-year-old child with two prior episodes of HUS (at ages 2 and 5) is evaluated for risk of recurrence; the pediatric nephrologist orders the aHUS 15-gene panel to identify an inherited mutation and recommend family testing and transplant planning."
+  ],
+  "related_diagnoses": [
+    "D59.3 (Hemolytic-uremic syndrome)",
+    "M31.1 (Thrombotic microangiopathy)",
+    "N17.9 (Acute kidney failure, unspecified)",
+    "D59.2 (Hemolytic anemia, other) — when TMA with hemolysis is documented"
+  ],
+  "billing_considerations": "0268U is a proprietary (U-code) molecular test; payer coverage is highly variable. Common issues: lack of prior authorization or documented medical necessity, billing both the panel and individual gene codes (leading to bundling denials), or use of unlisted molecular codes instead of the specific U-code. Many payers require clinical documentation excluding TTP (ADAMTS13) and shiga toxin prior to approving genetic panels. Some payers require that testing be performed by a CLIA-certified lab and may demand test-specific technical/professional component billing rules; verify whether the performing laboratory bills the test globally (usual) or whether a split TC/26 is needed. Denials commonly occur for 'experimental/investigational' determinations, missing clinical indication, or repeat testing without new clinical justification.",
+  "documentation_requirements": "Order with specific clinical indication (signs/symptoms consistent with TMA/aHUS), lab results that prompted testing (ADAMTS13 activity, peripheral smear, platelet count, creatinine, LDH, haptoglobin, shiga-toxin test), prior authorization reference if obtained, signed informed consent for genetic testing where required, specimen type and collection documentation, the laboratory report with variant classification (pathogenic/likely pathogenic/VUS), and any genetic counseling notes if performed. For payers, documentation tying test results to management decisions (e.g., plan for eculizumab or transplant management) supports medical necessity.",
+  "common_modifiers": [
+    "TC — technical component, if the lab and ordering provider split technical/professional billing (rare; most reference labs bill globally).",
+    "26 — professional component, when a separate interpretation by the ordering physician/lab director is billed separately.",
+    "90 — reference (outside) laboratory, when an entity bills but testing was performed by another laboratory (use per payer rules)."
+  ],
+  "frequency_limitations": "There is no universally published Medicare national frequency limit for proprietary aHUS panels, but many payers restrict repeat testing unless there is new clinical information, changed phenotype, or initial result was inconclusive. Prior authorization is commonly required; payers may require documentation of prior ADAMTS13 and shiga-toxin testing and/or evidence that results will impact management. Institutional policies often recommend against routine repeat sequencing within 1–2 years unless clinically indicated.",
+  "typical_settings": [
+    "Reference commercial molecular diagnostic laboratories (sent-out testing)",
+    "Hospital-based molecular/genetics laboratories (inpatient or outpatient)",
+    "Academic medical centers / tertiary care nephrology or hematology clinics",
+    "Large commercial lab or specialty genetics clinics performing genetic counseling and cascade testing"
+  ]
+}

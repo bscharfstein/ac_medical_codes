@@ -1,0 +1,41 @@
+{
+  "code": "93970",
+  "short_description": "Extremity study",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 93970 describes a noninvasive duplex ultrasound evaluation of the veins of an extremity (venous duplex), performed in real time with image documentation and interpretation. The study assesses venous patency, compressibility, flow direction (reflux), and presence of thrombus or obstruction in the deep and/or superficial venous system of the limb.",
+  "clinical_context": "This service is performed whenever there is clinical suspicion of venous disease such as acute or chronic deep vein thrombosis (DVT), venous insufficiency, varicosities, or to map veins prior to interventions (e.g., venous ablation or central access). It helps confirm or exclude thrombus, evaluate venous reflux and obstruction, guide treatment decisions (anticoagulation, intervention), and monitor response to therapy.",
+  "common_use_cases": [
+    "Evaluation of unilateral leg swelling and pain to rule in/out acute DVT",
+    "Pre-procedural venous mapping before sclerotherapy, ablation, or central venous access",
+    "Assessment of chronic venous insufficiency or recurrent varicose vein symptoms with suspected reflux",
+    "Post-operative or post-intervention surveillance when new symptoms suggest recurrent thrombosis"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient presents with sudden onset right calf pain and swelling after a long airplane flight; the clinician orders a venous duplex to evaluate for acute DVT.",
+    "A 48-year-old woman with progressive leg heaviness, edema, and visible varicosities is referred for venous duplex mapping prior to planned endovenous ablation.",
+    "A 70-year-old post-hip-replacement patient develops new left lower-extremity swelling on post-op day 5; a venous duplex is ordered to assess for post-surgical DVT."
+  ],
+  "related_diagnoses": [
+    "Deep vein thrombosis (DVT)",
+    "Chronic venous insufficiency / venous reflux",
+    "Superficial thrombophlebitis",
+    "Lower-extremity edema of unclear etiology",
+    "Varicose veins (pre-procedural mapping)"
+  ],
+  "billing_considerations": "Verify payer policy for unilateral vs bilateral reporting and whether the code represents a complete or limited study for that payer; some payers differentiate complete vs limited duplex and require use of separate codes or modifiers. Report appropriate technical (TC) and professional (26) components when billing separately. Ensure laterality modifiers (RT/LT) are used if the payer requires them; some carriers expect separate codes/modifiers for each limb. Common denials arise from lack of documented clinical indication/symptoms, duplicate studies without documented change in clinical status, and mismatched coding when a limited rather than complete study was performed. Prior authorization may be required by some payers for non-acute surveillance or outpatient pre-op mapping.",
+  "documentation_requirements": "Documented clinical indication (symptoms, onset, risk factors), referring provider, limb(s) examined and laterality, date/time of study, name/credentials of sonographer and interpreting physician, clear image documentation stored in the PACS, a formal written interpretation with findings and impression (including presence/absence of thrombus, compressibility, flow direction/reflux, and velocity measurements if obtained), comparison to prior studies when available, and any technical limitations.",
+  "common_modifiers": [
+    "TC — Technical component (when billing facility component only)",
+    "26 — Professional component (when billing physician interpretation only)",
+    "RT / LT — Right or left side (when payer requires laterality reporting)",
+    "59 or X{U, E, S} — Distinct procedural service if another procedure on the same day is unrelated (use sparingly and per payer guidance)",
+    "52 — Reduced services (if only a partial/limited exam was performed and payer accepts)"
+  ],
+  "frequency_limitations": "Payer frequency limits vary. Common practice: repeat venous duplex studies are generally considered medically necessary if there is a new clinical change or worsening symptoms; routine repeat imaging without change in clinical status is often denied. Some Medicare/carriers may consider duplicate scans within a short interval (e.g., 7–14 days) noncovered unless clear documentation supports a change in clinical condition. Check local Medicare Administrative Contractor (MAC) and commercial payer policies for specific timeframes and prior authorization rules.",
+  "typical_settings": [
+    "Hospital outpatient imaging / vascular laboratory",
+    "Physician office-based vascular lab or ultrasound suite",
+    "Emergency department (point-of-care or formal vascular ultrasound)",
+    "Ambulatory imaging centers / outpatient surgery centers (for pre-procedural mapping and follow-up)"
+  ]
+}

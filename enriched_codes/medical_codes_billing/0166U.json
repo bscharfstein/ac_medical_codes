@@ -1,0 +1,40 @@
+{
+  "code": "0166U",
+  "short_description": "Liver ds 10 biochem asy srm",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0166U is a proprietary clinical laboratory code that describes a multi‑analyte serum biochemical assay (10 biomarkers) reported with an algorithmic/composite result to aid in the evaluation of liver disease. The code represents the analytic measurement of the specified panel of serum biomarkers plus any proprietary algorithm used to generate an interpretive output (risk score or classification) rather than single analyte testing.",
+  "clinical_context": "This service is performed to help detect, stage, or risk‑stratify liver disease (for example, to evaluate fibrosis, steatohepatitis or other chronic liver injury) when noninvasive biochemical assessment is indicated. It is used as an adjunct to clinical assessment, liver enzymes, imaging and/or viral serologies to guide need for further testing (e.g., elastography, biopsy), monitoring of disease progression, or treatment decisions.",
+  "common_use_cases": [
+    "Workup of suspected nonalcoholic fatty liver disease (NAFLD)/nonalcoholic steatohepatitis (NASH) when LFTs or imaging are abnormal",
+    "Noninvasive assessment of liver fibrosis stage in patients with chronic viral hepatitis or other chronic liver disease",
+    "Triage tool to determine need for referral to hepatology or for advanced testing (fibroelastography, liver biopsy)",
+    "Assessment of unexplained persistent transaminase elevation to help distinguish likely significant liver injury from low‑risk findings"
+  ],
+  "example_scenarios": [
+    "A 55‑year‑old patient with obesity and type 2 diabetes has persistently elevated ALT and ultrasound showing hepatic steatosis; clinician orders the 10‑biomarker serum algorithm (0166U) to assess likelihood of NASH with fibrosis and to decide whether to refer for elastography.",
+    "A 48‑year‑old with chronic hepatitis C who completed antiviral therapy has borderline abnormal AST/ALT and clinician wants noninvasive fibrosis assessment to determine surveillance intensity — the lab’s 10‑marker algorithm is ordered.",
+    "A 62‑year‑old with chronic alcohol use and persistently abnormal liver tests where clinician needs additional objective data about fibrosis risk before scheduling a liver biopsy or specialty referral."
+  ],
+  "related_diagnoses": [
+    "K75.81 Nonalcoholic steatohepatitis (NASH)",
+    "K76.0 Fatty (change of) liver, not elsewhere classified (steatosis)",
+    "K74.60 Unspecified cirrhosis of liver",
+    "B18.2 Chronic viral hepatitis C",
+    "R74.0 Nonspecific elevation of levels of transaminase and lactic acid dehydrogenase"
+  ],
+  "billing_considerations": "0166U is a proprietary lab‑panel/algorithm code; coverage is payer‑specific. Many payers require documentation of medical necessity (abnormal LFTs, risk factors, or symptoms) and prior authorization for advanced biomarker/algorithm tests. Common denials arise from lack of medical necessity documentation, missing prior authorization, incorrect or non‑covered diagnosis codes, or bundling with other laboratory panels when the payer considers components inclusive. Some payers expect the test to be billed by the performing/reference laboratory (modifier 90 may be required by some payers). Check local Medicare/Medicaid LCDs and commercial medical policies for specific coverage rules.",
+  "documentation_requirements": "Medical record must support medical necessity: indication for testing (signs/symptoms, abnormal LFTs, imaging findings), date and type of specimen (serum), ordering provider’s clinical rationale, test result report in chart, and any prior authorization approvals when required. If the professional interpretation is billed separately, documentation of the interpretive report and provider signature must be present. Retain lab chain of custody/CLIA certification as applicable.",
+  "common_modifiers": [
+    "90 — Reference laboratory (used when the performing lab bills separately and payer requires this modifier)",
+    "26 — Professional component (only if a separate professional interpretation is billed by a physician and payer allows split billing)",
+    "TC — Technical component (rare for lab panels since the performing lab typically bills technical component; used if split billing is permitted)",
+    "91 — Repeat clinical diagnostic laboratory test (used when repeating the same test within a short interval and payer allows repeat reporting)"
+  ],
+  "frequency_limitations": "Frequency and medical necessity rules vary by payer; many payers limit these advanced algorithmic biomarker tests to situations where there is new or changed clinical information (e.g., new abnormal LFTs or change in symptoms) and may restrict routine repeat testing (commonly once annually or only when clinically indicated). Prior authorization requirements and LCDs may impose stricter limits — verify payer policy before ordering.",
+  "typical_settings": [
+    "Reference/central clinical laboratory (commercial specialty lab)",
+    "Hospital outpatient laboratory",
+    "Academic medical center/liver specialty clinic",
+    "Large physician practices that send specimens to outside specialty labs"
+  ]
+}

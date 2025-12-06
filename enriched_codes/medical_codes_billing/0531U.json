@@ -1,0 +1,39 @@
+{
+  "code": "0531U",
+  "short_description": "Nfct ds afb&inv fng 673orgs",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0531U is a Proprietary Laboratory Analysis (PLA) code describing a comprehensive molecular infectious disease panel that detects and identifies acid‑fast bacilli (AFB) and invasive fungal organisms. The assay is designed to report a broad panel of organisms (up to 673 organism targets as indicated in the short description) typically using high‑throughput molecular methods (e.g., targeted or shotgun next‑generation sequencing) to identify organisms not readily detected by routine culture or microscopy.",
+  "clinical_context": "This test is used when clinicians suspect mycobacterial (AFB) infection or invasive fungal disease but conventional methods (smear, culture, antigen tests, targeted PCR) are negative, slow, or insufficient for species‑level identification. It is commonly used in immunocompromised patients, complex pulmonary or disseminated infections, or culture‑negative cases to guide targeted antimicrobial or antifungal therapy and infection control decisions.",
+  "common_use_cases": [
+    "Immunocompromised patient (e.g., transplant recipient) with unexplained fever and pulmonary nodules where routine cultures and antigen tests are negative.",
+    "Suspected nontuberculous mycobacterial (NTM) pulmonary infection after negative or non‑diagnostic AFB smear/culture or when rapid species identification is needed to guide treatment.",
+    "Disseminated or deep‑seated fungal infection (e.g., suspected invasive aspergillosis, cryptococcosis, mucormycosis) with negative or slow-growing fungal cultures.",
+    "Culture‑negative osteomyelitis or prosthetic joint infection where AFB or invasive fungal pathogens are in the differential and empiric therapy decisions depend on identification."
+  ],
+  "example_scenarios": [
+    "A 58‑year‑old lung transplant recipient presents with progressive respiratory failure and multiple cavitary lung lesions on CT. AFB smears and routine bacterial/fungal cultures are negative; the clinician orders 0531U to identify potential NTM or invasive fungal pathogens to guide therapy.",
+    "A 45‑year‑old patient with chronic corticosteroid use has persistent fever and a brain abscess. Standard bacterial cultures and fungal stains are inconclusive. The neurosurgeon orders a broad molecular panel (0531U) on excised tissue to identify acid‑fast organisms or invasive fungi.",
+    "A 67‑year‑old patient with cavitary pneumonia and prior empiric antibiotics shows no growth on culture after 7 days. Given concern for mycobacterial or uncommon fungal pathogens, the infectious disease team orders 0531U to rapidly detect and speciated organisms from bronchoalveolar lavage fluid."
+  ],
+  "related_diagnoses": [
+    "A31.0 - Pulmonary mycobacterial infection (nontuberculous mycobacteria)",
+    "A31.9 - Mycobacterial infection, unspecified",
+    "B44.9 - Aspergillosis, unspecified (represents invasive fungal infections)",
+    "B37.7 - Disseminated candidiasis (example of invasive fungal disease)",
+    "R50.9 - Fever, unspecified (common presenting symptom prompting advanced pathogen testing)"
+  ],
+  "billing_considerations": "0531U is a PLA code and must be reported exactly as specified by the performing laboratory. Important considerations: ensure the performing laboratory is CLIA‑certified for high complexity testing; many payers treat broad NGS infectious panels as specialized services requiring prior authorization or documentation of medical necessity; some payers limit coverage to cases where conventional diagnostic testing was non‑diagnostic or where results will change management. Common denial reasons include lack of documented medical necessity, missing or nonspecific ICD‑10 codes, duplicate testing, or performing the panel when less‑complex tests would suffice. Verify local coverage determinations (LCDs) and payer policies for PLA/NGS infectious panels. Do not separately bill for individual organism identification tests if they are included in the panel (risk of bundling or duplicate payment).",
+  "documentation_requirements": "Record must include: clinical indication and signs/symptoms (e.g., fever, cavitary pneumonia), suspected pathogens and rationale for advanced molecular testing, prior diagnostic test results (smear, culture, antigen, PCR) showing why standard testing is inadequate, specimen type and collection details, ordering clinician signature and date, and the laboratory report with method, organisms detected, quantitative or qualitative results, and interpretive comments linking results to patient management. Retain evidence of prior authorization when required.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (use when the service is performed by an outside contractor laboratory and reporting entity requires identification)",
+    "91 - Repeat clinical diagnostic laboratory test (use when the exact same test is repeated on the same patient for confirmation within a short period as defined by payer rules)",
+    "59 - Distinct procedural service (rare; only when documentation supports that an additional distinct laboratory panel was medically necessary and not part of the 0531U panel)"
+  ],
+  "frequency_limitations": "Frequency and coverage are payer‑specific. Many payers require demonstration that conventional testing was negative or inconclusive and may limit testing to once per infectious episode or per 30–90 days unless new clinical changes justify repeat testing. Medicare coverage depends on local coverage determinations for advanced infectious disease testing; prior authorization may be required. Verify individual payer policy before testing.",
+  "typical_settings": [
+    "Reference commercial molecular laboratories (specialized NGS labs)",
+    "Hospital outpatient laboratories or hospital molecular labs (CLIA‑certified)",
+    "Academic medical center clinical microbiology laboratories",
+    "Tertiary care/infectious disease specialty clinics"
+  ]
+}

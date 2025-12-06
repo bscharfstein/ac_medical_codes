@@ -1,0 +1,39 @@
+{
+  "code": "0123U",
+  "short_description": "Mchnl fragility rbc prflg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0123U represents a laboratory assay code for mechanical fragility profiling of red blood cells (RBCs). The test quantifies RBC susceptibility to mechanical stress (shear/physical trauma) to aid evaluation of hemolysis related to intrinsic RBC membrane disorders or extrinsic mechanical causes (e.g., prosthetic devices, LVADs).",
+  "clinical_context": "This assay is performed when clinicians need objective assessment of RBC durability under mechanical stress to help distinguish causes of hemolytic anemia (membrane defects, storage or processing damage, or device-associated hemolysis). It assists in management decisions for patients with suspected device-related hemolysis, hereditary RBC membrane disorders (e.g., hereditary spherocytosis), or unexplained hemoglobin drops with hemolytic lab markers.",
+  "common_use_cases": [
+    "Evaluation of suspected hemolysis in patients with prosthetic heart valves or left ventricular assist devices (LVADs) to determine if mechanical trauma is contributing to RBC destruction.",
+    "Diagnostic workup for suspected RBC membrane disorders (e.g., hereditary spherocytosis, elliptocytosis) when standard hemolysis testing is inconclusive.",
+    "Assessment of hemolysis risk or blood product quality in transfusion medicine or during research/clinical trials evaluating RBC storage/processing methods.",
+    "Investigation of unexplained acute drops in hemoglobin/hematocrit with laboratory evidence of hemolysis (elevated LDH, low haptoglobin, indirect hyperbilirubinemia) when other etiologies are ruled out."
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with a mechanical aortic valve develops a progressive drop in hemoglobin, elevated LDH and indirect bilirubin. The clinician orders RBC mechanical fragility profiling (0123U) to evaluate whether shear from the prosthetic valve is causing hemolysis.",
+    "A 12-year-old child with chronic mild anemia, jaundice, and family history of hemolytic anemia has negative spherocyte testing and ambiguous osmotic fragility. The hematologist orders mechanical fragility profiling to support a diagnosis of hereditary spherocytosis or another membrane disorder.",
+    "A patient with newly implanted LVAD presents with hemolysis markers and hemoglobin decline shortly after surgery. The team orders the mechanical fragility assay to help determine if device-related hemolysis or another cause is responsible and to guide device management."
+  ],
+  "related_diagnoses": [
+    "D59.9 Hemolytic anemia, unspecified",
+    "D58.0 Hereditary spherocytosis",
+    "D59.1 Other autoimmune hemolytic anemias",
+    "T82.7xxA Mechanical complication of cardiac and vascular prosthetic devices, initial encounter (used when device-related hemolysis suspected)",
+    "Z95.2 Presence of prosthetic heart valve (contextual code when evaluating valve-associated hemolysis)"
+  ],
+  "billing_considerations": "0123U is a PLA/unique laboratory (U-code) test and payer policies vary; many commercial payers and Medicare contractors may require demonstration of medical necessity and may treat the assay as new/experimental. Check payer-specific coverage policies and LCDs for acceptance. Common denial reasons include lack of documented medical necessity (no evidence of hemolytic process or device-related concern), incorrect use of lab modifiers, failure to submit appropriate ordering provider or specimen information, or bundling with routine hemolysis panels when the payer considers the specialized assay investigational. If the specimen is forwarded to a reference lab, use of modifier 90 (reference lab) may be required by some payers.",
+  "documentation_requirements": "Order must include a documented clinical indication (e.g., suspicion of device-associated hemolysis, suspected RBC membrane disorder), relevant history and physical findings (drop in hemoglobin, jaundice), supporting laboratory data (LDH, haptoglobin, bilirubin, reticulocyte count, peripheral smear), date/time of specimen collection and source, method used for the assay, result with interpretation, and the ordering provider's signature. CLIA certification and lab validation records should be maintained by the performing laboratory.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — when the specimen is forwarded to and tested by an outside/reference lab.",
+    "91 (Repeat clinical diagnostic laboratory test) — when the same test is repeated on the same day for monitoring purposes; use per payer rules.",
+    "26/TC — generally not used for routine laboratory tests; may be applicable if there is a separately billable professional interpretation (26) or technical component (TC) split depending on payer and local billing practice."
+  ],
+  "frequency_limitations": "There is no universal national Medicare frequency limit published for this PLA code; coverage and allowed frequency are payer-specific. Many payers require documentation of changed clinical status or ongoing monitoring justification for repeats. Prior authorization may be necessary when the assay is considered investigational or when performed frequently without new clinical indications.",
+  "typical_settings": [
+    "Hospital outpatient clinical laboratory",
+    "Specialty/reference hematology laboratory (reference lab)",
+    "Academic medical center laboratories",
+    "Inpatient hospital laboratory (test ordered by treating team, performed in-house or sent out)"
+  ]
+}

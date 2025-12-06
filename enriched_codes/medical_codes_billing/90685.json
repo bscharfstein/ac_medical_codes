@@ -1,0 +1,39 @@
+{
+  "code": "90685",
+  "short_description": "IIV4 vacc no prsv 0.25 ml im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 90685 is the code for the influenza virus vaccine, quadrivalent (IIV4), split virus, preservative-free, 0.25 mL dose, administered intramuscularly. This code represents the vaccine product itself (not the administration) and is typically used for the pediatric 0.25 mL pediatric dose formulation (commonly for children 6 through 35 months of age).",
+  "clinical_context": "This vaccine is given as seasonal influenza immunization to reduce the risk of influenza infection and its complications; annual vaccination is recommended for most patients and is particularly important for young children and patients with chronic medical conditions. In children receiving influenza vaccine for the first time (or with uncertain prior dosing), two age-appropriate doses separated by at least 4 weeks may be required for adequate immune response.",
+  "common_use_cases": [
+    "Routine annual influenza vaccination for children 6–35 months using the 0.25 mL pediatric dose",
+    "Well-child visit where the clinician administers age-appropriate flu vaccine",
+    "Community or public health influenza immunization clinics targeting toddlers and preschool children",
+    "Catch-up vaccination for a child who missed the earlier seasonal influenza dose(s) — may require two doses if first season"
+  ],
+  "example_scenarios": [
+    "A 12-month-old presents for a well-child visit in October; clinician administers IIV4 0.25 mL intramuscularly for the current season and documents vaccine product, lot number, site, and provides the VIS — bill 90685 for the vaccine plus the appropriate administration code.",
+    "A 30-month-old with moderate persistent asthma receives the preservative-free 0.25 mL quadrivalent influenza vaccine during a pediatric clinic visit to lower the child’s risk of influenza-related complications — document indication (high-risk condition) and bill 90685 with administration code.",
+    "A 7-month-old presenting to a public health clinic for first-time flu vaccination: clinician administers the first of two recommended pediatric 0.25 mL doses this season and schedules a second dose in 4 weeks — bill 90685 for the vaccine product for the first dose and appropriate administration code."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization",
+    "Z00.129 - Encounter for routine child health examination without abnormal findings",
+    "J45.909 - Unspecified asthma, uncomplicated (high-risk condition often prompting influenza vaccination)",
+    "D84.9 - Immunodeficiency, unspecified (immunocompromised patients are prioritized for influenza vaccination)",
+    "Q20.9 - Congenital heart anomaly, unspecified (chronic cardiac disease increases influenza risk)"
+  ],
+  "billing_considerations": "90685 is the vaccine product code only; a separate immunization administration code (for example 90460/90461 if counseling is provided, or 90471/90472 for single/each additional injection without counseling) must be submitted unless the payer requires an alternate administration HCPCS (e.g., Medicare G0008 for influenza administration per some local Medicare contractor rules). Always check payer rules for required use of G-codes, NDC reporting, or state VFC billing procedures. Common denials arise from age/dose mismatch (billing 0.25 mL product for patients outside the 6–35 month dosing range), missing or incorrect NDC/lot number, billing vaccine product without administration (or vice versa), duplicate billing if vaccine is included in a capitated/global visit payment, and failure to follow VFC/Medicaid vaccine reporting rules. Facility inpatient claims may bundle vaccines into the DRG and not allow separate payment.",
+  "documentation_requirements": "Medical record must document vaccine name/manufacturer, NDC, lot number, expiration date, dose administered (0.25 mL), route (intramuscular), anatomical site (e.g., right deltoid, left thigh), date/time, name/title of person who administered the vaccine, informed consent, Vaccine Information Statement (VIS) given with date, indication for vaccination (e.g., routine seasonal immunization or high-risk condition), and any adverse reaction or counseling notes. If two-dose pediatric series required, document scheduling/plan for second dose.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable E/M service on same day as vaccine administration (apply to E/M code, not to 90685)",
+    "RT / LT - Right or Left if payer requires laterality for injection site documentation (rarely required for vaccine CPT itself but used in clinical documentation)",
+    "GA / GZ - Medicare/Medicaid-related modifiers if the beneficiary refused and vaccine was not administered (use per payer policy) - do not apply when vaccine is given"
+  ],
+  "frequency_limitations": "Influenza vaccine is typically given once per influenza season (annual). Pediatric patients 6 months through 8 years receiving influenza vaccine for the first time in a season may require two doses at least 4 weeks apart; document medical necessity for additional doses. Medicare Part B and most commercial plans cover one influenza immunization per season; verify payer-specific rules for frequency, age restrictions, and coverage (and whether G0008 or standard administration CPT is required).",
+  "typical_settings": [
+    "Pediatrician / family medicine physician offices",
+    "Public health / community immunization clinics",
+    "Retail pharmacies (billing via pharmacy billing formats; check payer rules)",
+    "Hospital outpatient clinics and federally qualified health centers"
+  ]
+}

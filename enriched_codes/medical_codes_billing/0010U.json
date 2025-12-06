@@ -1,0 +1,41 @@
+{
+  "code": "0010U",
+  "short_description": "Nfct ds strn typ whl gen seq",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT code 0010U describes infectious disease strain typing performed using whole genome sequencing (WGS) methodology. It denotes a laboratory service that sequences the entire genome of an infectious organism recovered from a clinical specimen to determine strain relatedness, variant/lineage, and genetic markers relevant to epidemiology and infection control.",
+  "clinical_context": "Whole genome strain typing is used to detect and characterize pathogen isolates for outbreak investigation, transmission mapping, antimicrobial resistance surveillance, and public health surveillance. It helps clinicians and infection prevention/public health teams distinguish relapse from reinfection, identify sources of transmission, and inform targeted control measures and epidemiologic links between cases.",
+  "common_use_cases": [
+    "Hospital or healthcare-associated outbreak investigation to determine whether isolates from multiple patients are clonal",
+    "Public health investigation of a cluster of foodborne infections (e.g., Salmonella, Listeria) to link cases to a common source",
+    "Surveillance and tracking of multidrug-resistant organisms (MDROs) or emerging pathogen variants",
+    "Differentiation of relapse versus reinfection in chronic or recurrent infections (e.g., Mycobacterium tuberculosis or recurrent C. difficile)"
+  ],
+  "example_scenarios": [
+    "Several patients in the intensive care unit develop bloodstream infections with the same species of Gram-negative bacillus; WGS strain typing is ordered to determine whether the isolates are genetically indistinguishable, supporting an outbreak and need for enhanced infection control measures.",
+    "A regional increase in Salmonella cases is reported; public health orders WGS strain typing on isolates from patients and implicated food samples to confirm a common source and guide food recalls.",
+    "A patient with prior tuberculosis completes therapy but presents months later with a new positive culture; WGS is used to determine whether this represents relapse with the same strain or reinfection with a different strain, impacting clinical management."
+  ],
+  "related_diagnoses": [
+    "A41.9 - Sepsis, unspecified organism",
+    "A02.0 - Salmonella enteritis",
+    "A04.7 - Enterocolitis due to Campylobacter",
+    "J15.9 - Bacterial pneumonia, unspecified",
+    "B95.8 - Other streptococcus and staphylococcus as the cause of diseases classified elsewhere (use as an additional code to identify infectious agent)"
+  ],
+  "billing_considerations": "0010U is a proprietary/PLA-style laboratory sequencing code and is billed by the performing laboratory. Ensure the performing laboratory is CLIA-certified for high-complexity testing. Payers vary widely in coverage; many require clear medical necessity (e.g., outbreak investigation, treatment-impacting information) and may deny testing done solely for public health surveillance unless contractual arrangements exist. Do not duplicate-bill other molecular or culture procedure codes for the same service — sequencing-based strain typing may be considered bundled with other molecular diagnostic services for the same specimen by some payers. Common denials arise from lack of documentation of medical necessity, absence of CLIA certification, or billing when the test was performed for non-patient surveillance purposes (public health lab investigations billed to the patient insurer instead of the public health agency).",
+  "documentation_requirements": "Medical record should include: clinical indication and rationale for strain typing (e.g., suspected outbreak, treatment decision, public health investigation), specimen source and collection date/time, prior culture or organism identification results, ordering provider information, informed consent when required, and final laboratory report including methodology (WGS), interpretation of relatedness, and any resistance markers detected. Laboratory must retain CLIA certification documentation and chain-of-custody/processing details if used for public health actions.",
+  "common_modifiers": [
+    "26 - Professional component (only if payer and laboratory split professional/technical components; most clinical labs bill global)",
+    "TC - Technical component (if splitting technical portion from professional interpretation; rare for reference labs)",
+    "90 - Reference laboratory (used when a performing/reference lab performs the test on behalf of another entity; payer-specific acceptance)",
+    "91 - Repeat clinical diagnostic laboratory test (used when the exact test is repeated on the same patient, per payer rules)",
+    "59 or XE/XU - Distinct procedural service (rare; only when documentation supports a distinct, separate service per payer guidance)"
+  ],
+  "frequency_limitations": "There is no universal frequency limit; coverage and allowable frequency are payer-dependent. Medicare and many commercial payers require medical necessity (e.g., outbreak investigation, clinically actionable information) and may limit repeat testing during a single infectious episode or require prior authorization. Public health laboratory testing performed for surveillance or outbreak control may be funded outside of standard payer reimbursement and should not be billed to patient insurers without approval.",
+  "typical_settings": [
+    "Reference/clinical molecular laboratories and commercial sequencing labs",
+    "Public health laboratories (state or local health departments)",
+    "Academic medical center or hospital reference laboratories with WGS capability",
+    "Specialized infectious disease or genomic laboratories supporting outbreak investigations"
+  ]
+}

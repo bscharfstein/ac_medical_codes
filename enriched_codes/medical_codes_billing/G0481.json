@@ -1,0 +1,39 @@
+{
+  "code": "G0481",
+  "short_description": "Drug test def 8-14 classes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "G0481 is a HCPCS Level II code describing a definitive (confirmatory) drug test performed on a single clinical specimen that evaluates 8 to 14 drug classes. This code is used when a laboratory performs definitive analytic confirmation (typically chromatography with mass spectrometry such as GC/MS, LC-MS/MS) to identify and/or quantify specific drugs and metabolites across 8–14 drug classes.",
+  "clinical_context": "Definitive multi-class drug testing is performed to confirm and quantify substances when clinical decisions require high specificity and sensitivity (for example, when a presumptive screen is positive, for monitoring controlled substance therapy, or to evaluate suspected overdose or drug diversion). It plays a role in substance use disorder management, chronic pain program monitoring, emergency toxicology evaluation, and forensic or medico-legal situations.",
+  "common_use_cases": [
+    "Confirmatory testing after a positive or inconclusive immunoassay/presumptive screen when the provider needs definitive identification/quantitation.",
+    "Periodic monitoring of patients on chronic opioid or other controlled substance therapy in a pain management program to verify medication adherence and rule out undisclosed drug use.",
+    "Emergency department evaluation of suspected overdose or intoxication when identifying specific substances and concentrations will guide treatment.",
+    "Pre- and post-procedural or inpatient testing where definitive identification of multiple drug classes is required for clinical decision-making (e.g., before anesthesia in patients at high risk)."
+  ],
+  "example_scenarios": [
+    "A 52-year-old patient on long-term opioid therapy has a routine urine drug test: the point-of-care immunoassay is positive for multiple targets; the provider orders definitive testing by LC-MS/MS for 10 drug classes to confirm opioid and benzodiazepine concentrations — bill G0481 (one unit for the specimen).",
+    "An emergency department patient arrives with altered mental status and an initial urine screen shows multiple presumptive positives; the ED orders a confirmatory definitive panel for 12 drug classes to identify specific agents and concentrations to direct antidote/monitoring decisions — bill G0481.",
+    "A pain-management clinic documents concerns about possible diversion after pill counts and behavior changes; the clinic orders a definitive urine test covering 9 drug classes to quantify prescribed opioid levels and detect non-prescribed substances — bill G0481."
+  ],
+  "related_diagnoses": [
+    "F11.20 — Opioid use disorder, uncomplicated",
+    "Z79.891 — Long-term (current) use of opiate analgesic",
+    "R78.89 — Other specified abnormal findings of blood chemistry (used for abnormal drug test findings)",
+    "T40.2X1A — Poisoning by other opioids, accidental (common in overdose presentations)",
+    "F10.20 — Alcohol use disorder, uncomplicated (often co-occurring or differential)"
+  ],
+  "billing_considerations": "G0481 is reported once per specimen and represents definitive testing for 8–14 drug classes; it should not be reported in duplicate for the same specimen. Many payers (and some Medicare MAC LCDs) require documentation of medical necessity and may expect presumptive testing first unless justification for direct definitive testing is documented. Do not report a presumptive immunoassay code for the same specimen when definitive testing is performed on that same specimen (check payer rules). Labs must be CLIA-certified for the complexity of testing performed. Common denials occur for lack of medical necessity, missing or inadequate documentation, billing for tests ordered for non-covered purposes (e.g., routine employment screens for Medicare beneficiaries), or incorrect use of modifiers. Verify local MAC/LCD policies and private payer rules — some payers have frequency edits, step edits, or require specific order/diagnosis combinations.",
+  "documentation_requirements": "The medical record should include: the ordering provider's signed order, clinical indication/medical necessity (reason for testing), specimen type and date/time of collection, method of testing (e.g., LC-MS/MS or GC/MS), list of drug classes/analytes requested and reported, quantitative or qualitative results with interpretation, chain-of-custody documentation when testing is forensic/medico-legal, and any prior presumptive screen result when applicable. For repeat or frequent testing, documentation must support why additional tests are medically necessary.",
+  "common_modifiers": [
+    "91 — Repeat clinical diagnostic laboratory test (use when the test is a repeat on the same day for a clinical reason)",
+    "None/Not applicable — Do not append technical (TC) or professional (26) modifiers for independent clinical lab billing; these modifiers are generally not applicable to reference laboratory claims",
+    "QW — NOT appropriate for this code (QW indicates CLIA-waived testing; G0481 describes high-complexity definitive testing)"
+  ],
+  "frequency_limitations": "There is no single national frequency limit, but Medicare Administrative Contractors and private payers often impose local coverage decisions (LCDs) or edit-based frequency controls and may require documentation to justify repeat testing. Testing solely for employment or non-medical reasons is frequently non-covered by Medicare. Always check the applicable MAC LCD or payer policy for step edits (e.g., requiring a presumptive screen before confirmatory testing) and any limits on how often definitive panels will be paid.",
+  "typical_settings": [
+    "Independent reference laboratories and commercial clinical laboratories",
+    "Hospital outpatient and emergency department laboratories",
+    "High-complexity physician office labs or hospital labs that perform LC-MS/MS or GC/MS",
+    "Addiction medicine clinics, pain management clinics, and forensic/toxicology laboratories"
+  ]
+}

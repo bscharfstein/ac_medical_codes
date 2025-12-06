@@ -1,0 +1,41 @@
+{
+  "code": "73501",
+  "short_description": "X-ray exam hip uni 1 view",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 73501 describes a radiologic examination of a single hip (unilateral) consisting of one view (typically an anteroposterior or single targeted projection). It covers the technical acquisition of the image and the interpretation/reporting when billed without component modifiers; when only technical or professional component is provided, the -TC or -26 modifier is appended as appropriate.",
+  "clinical_context": "A single-view hip x-ray is performed to evaluate focal hip pain, suspected fracture or dislocation after trauma, and to screen for gross bony abnormalities or prosthesis position. It is often used as an initial imaging test in emergency, urgent care, or office settings to determine need for further imaging (additional views, cross-sectional imaging) or immediate management such as immobilization, reduction, or orthopedics referral.",
+  "common_use_cases": [
+    "Initial imaging for acute hip or groin pain after a fall or trauma to evaluate for femoral neck or peritrochanteric fracture",
+    "Assessment of focal pain in a patient with a known hip prosthesis to evaluate gross prosthesis position or obvious complications",
+    "Follow-up radiograph when only a single view is clinically justified (for example, limited mobility preventing multiple views)",
+    "Rapid screening in the emergency department or urgent care when clinical suspicion for major abnormality is low but some imaging is required"
+  ],
+  "example_scenarios": [
+    "Elderly patient slipped at home, presents with right hip pain and inability to bear weight; ED orders an AP single-view right hip x-ray to evaluate for femoral neck fracture (73501 RT/73501 with -RT as required).",
+    "Middle-aged patient with a painful total hip replacement presents with new onset groin pain; clinician requests a single AP view of the left hip to document prosthesis alignment before obtaining additional views or CT if indicated.",
+    "Patient with limited range of motion due to severe pain after minor trauma where only one comfortable projection can be obtained; a single-view unilateral hip x-ray is taken to screen for obvious fracture or dislocation."
+  ],
+  "related_diagnoses": [
+    "S72.001A - Fracture of unspecified part of neck of right femur, initial encounter for closed fracture (example traumatic hip fracture)",
+    "M25.551 - Pain in right hip",
+    "M16.11 - Unilateral primary osteoarthritis, right hip",
+    "M16.12 - Unilateral primary osteoarthritis, left hip",
+    "T84.010A - Dislocation of hip prosthesis, initial encounter (when evaluating prosthesis position)"
+  ],
+  "billing_considerations": "73501 is for a unilateral one-view hip study. If two or more views are taken, bill the appropriate multi-view CPT (e.g., 73521 for 2 views). Do not use modifier -50 to indicate bilateral studies; use the specific bilateral CPT (73502) or bilateral modifiers only per payer policy. Append -TC when billing only the technical component and -26 for the professional component if separated. Common denials arise from lack of documented medical necessity, billing 73501 when multiple views were actually obtained, incorrect use of -50 instead of bilateral code, and failure to match laterality or component billing rules. Some payers bundle certain hip x-rays into global imaging packages—check payer-specific radiology LCDs and fee schedules for bundling rules and reimbursement differences between facility and non-facility settings.",
+  "documentation_requirements": "The medical record must include the clinical indication (history and reason for imaging), laterality (right or left hip), the ordering/provider name, the date and time of service, number and type of views obtained, explicit radiologist/clinician interpretation and signature, any comparison studies used, and correlation with physical exam findings. If only one view is taken due to patient limitation, document the reason why additional standard views were not obtained. For repeated or subsequent imaging, document medical necessity for repeat imaging.",
+  "common_modifiers": [
+    "-26 (Professional component) — when only interpretation is billed",
+    "-TC (Technical component) — when only the imaging acquisition is billed by the facility",
+    "-RT / -LT (Right/Left) — when payer requires explicit laterality modifier; many payers accept unilateral CPT codes without these modifiers but some require them",
+    "-50 (Bilateral) — generally discouraged for radiology; use CPT bilateral code 73502 instead unless payer specifically permits -50",
+    "-76 / -77 (Repeat procedure) — when the study is repeated the same or subsequent day by same (-76) or different (-77) provider for technical reasons or positioning"
+  ],
+  "frequency_limitations": "There is no universal numeric frequency limit in CPT; medical necessity must support each repeated exam. Medicare and many commercial payers require documentation of clinical change or specific reason for repeat imaging and may deny frequent or routine imaging without justification. Review local Medicare LCDs or payer policies for any specified limitations or prior authorization requirements for repeated or advanced imaging.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Emergency department / Urgent care center",
+    "Office-based imaging within orthopedics or primary care practices",
+    "Ambulatory imaging center / freestanding radiology center"
+  ]
+}

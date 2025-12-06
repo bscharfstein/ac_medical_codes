@@ -1,0 +1,39 @@
+{
+  "code": "0280U",
+  "short_description": "Hem vw factor&clgn iv bndg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0280U is a proprietary laboratory (PLA) code for a specialized von Willebrand factor (vWF) test that measures vWF antigen/function together with vWF binding to collagen type IV (collagen IV-binding assay). The service is a clinical laboratory assay that evaluates both the quantity and collagen-binding functional activity of vWF to help diagnose or characterize von Willebrand disease and related qualitative vWF defects.",
+  "clinical_context": "This test is performed when there is clinical suspicion of von Willebrand disease or other qualitative vWF disorders (eg, abnormal mucocutaneous bleeding, excessive surgical bleeding, menorrhagia, recurrent epistaxis). The collagen-binding component helps detect qualitative defects (especially some type 2 variants) that may not be evident from antigen measurement alone and aids in subtyping and treatment planning (eg, desmopressin responsiveness, replacement therapy).",
+  "common_use_cases": [
+    "Evaluation of unexplained mucocutaneous bleeding (bruising, epistaxis, easy bleeding) when initial screening suggests a vWF abnormality",
+    "Workup of abnormal preoperative coagulation history or abnormal screening coagulation studies where vWF disease is suspected",
+    "Characterization/subtyping of known or suspected von Willebrand disease (to differentiate quantitative vs qualitative defects)",
+    "Monitoring response to therapy (eg, desmopressin challenge or von Willebrand factor concentrate) when functional collagen-binding activity is relevant"
+  ],
+  "example_scenarios": [
+    "A 22-year-old woman with heavy menstrual bleeding and easy bruising has low-normal vWF antigen but a history suggestive of qualitative vWF defect; the clinician orders 0280U to assess collagen IV binding and functional activity for subtyping.",
+    "A 35-year-old male with recurrent spontaneous epistaxis and a prolonged bleeding time has ambiguous standard vWF results; 0280U is ordered to determine whether a collagen-binding defect explains the bleeding phenotype and to guide therapy.",
+    "A patient with mild bleeding after minor surgery and discordant vWF antigen vs activity results: the hematologist orders the collagen IV-binding assay (0280U) to clarify whether a functional defect is present prior to treatment decisions."
+  ],
+  "related_diagnoses": [
+    "D68.0 - von Willebrand disease",
+    "R04.0 - Epistaxis (frequent nosebleeds prompting hemostasis workup)",
+    "N92.0 - Excessive and frequent menstruation (menorrhagia) related to bleeding disorders",
+    "R58 - Hemorrhage, not elsewhere classified (unexplained bleeding)",
+    "D68.9 - Coagulation defect, unspecified (when a specific bleeding disorder has not yet been diagnosed)"
+  ],
+  "billing_considerations": "0280U is a PLA/proprietary laboratory code; payers vary in coverage—verify medical necessity and any payer-specific coverage policies or prior authorization requirements before billing. Common denials arise from lack of documented bleeding symptoms/history, billing for duplicate/overlapping vWF assays on the same specimen, or using 0280U concurrently with traditional vWF CPT codes (eg, established vWF antigen/activity CPT codes) without justification—check whether payers consider the PLA test a replacement or supplement to standard CPT vWF tests. Ensure the performing lab is CLIA-certified and that the test-specific billing aligns with payer lab test lists (some commercial plans require billing under a specific LOINC/PLA mapping). When the specimen is sent to a reference lab, use modifier 90 as required by some payers.",
+  "documentation_requirements": "The medical record must include the clinical indication (bleeding history, physical findings, pre-op evaluation, or abnormal prior screening tests), the order for 0280U, relevant prior lab values (PT/PTT, platelet count, prior vWF antigen/activity if available), specimen source and collection/handling notes (eg, citrate tube, time to processing), test results with reference ranges, interpretation by the ordering clinician or lab specialist, and any resulting management decisions (eg, treatment initiated, further testing). For payer audits, document why this specific collagen-binding assay was required beyond routine vWF antigen testing.",
+  "common_modifiers": [
+    "90 - Reference laboratory (when the test is performed by an outside/reference laboratory and payer requires this modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (when the identical test is repeated on the same day for monitoring or verification and payer allows repeat)",
+    "TC / 26 - Generally not applicable (most clinical lab PLA codes are global; do not append 26/TC unless payer specifically instructs splitting technical/professional components)"
+  ],
+  "frequency_limitations": "Many payers (including Medicare contractors) require documentation of medical necessity for each instance; routine surveillance without new clinical indication may be denied. Some payers limit repeat functional vWF testing to situations of treatment monitoring, change in clinical status, or pre-procedural reassessment—check local LCDs/NCDs and commercial policy for exact frequency limits and prior authorization requirements.",
+  "typical_settings": [
+    "Clinical/reference laboratory (hospital or independent reference lab performing the assay)",
+    "Hospital outpatient laboratory (hematology/coagulation lab)",
+    "Specialty hematology clinic (ordering, specimen collection, interpretation)",
+    "Academic medical center diagnostic laboratory"
+  ]
+}

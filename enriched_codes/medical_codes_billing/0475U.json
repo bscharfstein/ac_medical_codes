@@ -1,0 +1,39 @@
+{
+  "code": "0475U",
+  "short_description": "Hered prst8 ca gsap 23 genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0475U is a CPT Category III (temporary) clinical laboratory code that describes a multigene germline panel for hereditary prostate cancer susceptibility analyzing a defined 23-gene set. The code is used by a CLIA-certified laboratory to report comprehensive sequencing and/or deletion/duplication analysis performed to identify pathogenic or likely pathogenic variants associated with inherited increased risk of prostate cancer.",
+  "clinical_context": "This test is ordered to evaluate patients with early-onset, aggressive, or familial prostate cancer or individuals with a family history of prostate or related cancers to determine inherited cancer risk. Results can inform risk assessment and management (screening, prophylactic measures), guide targeted therapy decisions (for example, consideration of PARP inhibitors when actionable homologous recombination repair gene variants are found), and facilitate cascade testing of at-risk relatives.",
+  "common_use_cases": [
+    "A male patient diagnosed with prostate cancer at a young age (e.g., <55 years) to assess for germline predisposition.",
+    "A man with a strong family history of prostate and/or other BRCA‑associated cancers (breast, ovarian, pancreatic) seeking hereditary risk evaluation.",
+    "Prostate cancer patient being evaluated for targeted therapy eligibility (e.g., presence of BRCA1/2, ATM, PALB2) as part of precision oncology workup.",
+    "Unaffected male relative of a known pathogenic variant carrier undergoing cascade genetic testing to determine personal cancer risk and screening strategy."
+  ],
+  "example_scenarios": [
+    "A 48-year-old man diagnosed with high‑grade prostate adenocarcinoma and a family history of prostate cancer in two first‑degree relatives; the oncologist orders the 23-gene hereditary prostate cancer panel to look for germline variants that could influence systemic therapy and family counseling.",
+    "A 52-year-old man with recurrent metastatic prostate cancer being considered for a PARP inhibitor; molecular testing for germline BRCA1/2 and other homologous recombination genes is ordered to evaluate eligibility.",
+    "A 38-year-old asymptomatic man whose father was recently found to have a pathogenic BRCA2 variant; cascade testing is requested to determine if the son carries the familial variant and needs enhanced surveillance."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "Z80.42 - Family history of malignant neoplasm of prostate (family history of prostate cancer)",
+    "Z15.09 - Genetic susceptibility to other malignant neoplasm (used when genetic risk is suspected but not specified)",
+    "Z13.79 - Encounter for screening for other suspected genetic and chromosomal anomalies",
+    "Z31.5 - Encounter for genetic counseling (or documentation of pre-/post-test counseling)"
+  ],
+  "billing_considerations": "0475U is a Category III code (temporary), and commercial and public payers vary widely in coverage — many payers may consider it investigational or require prior authorization; verify payer policy before ordering. The test must be performed in a CLIA-certified lab; the billing laboratory should bill the test (do not have the ordering physician bill laboratory charges unless performing the testing). Do not report both this panel code and individual single-gene CPT codes for the same genes (avoid unbundling/duplicate reporting). Common denials arise from lack of documented medical necessity, absence of pretest genetic counseling or informed consent, or payer policy excluding multigene panels. Some payers require that specific genes be clinically indicated (e.g., family history or personal cancer history) or limit reimbursement to a subset of genes; prior authorization and submission of relevant clinical notes and family history often prevent denials.",
+  "documentation_requirements": "Medical record should include: clinical indication and signs/symptoms (e.g., early-onset or aggressive prostate cancer), detailed family history (three-generation pedigree when available), evidence of pre-test genetic counseling and informed consent for germline testing, documentation of how results will affect management, ordering provider information, specimen collection details, and the laboratory report with methodology, gene list tested, variant classifications (ACMG/AMP terminology), and interpretive comments. For payer audits, include prior authorization approval (if obtained) and any related pathology or treatment notes supporting medical necessity.",
+  "common_modifiers": [
+    "90 - Reference laboratory (used when a performing/reference laboratory other than the billing provider performed the test; payer-specific acceptance varies)",
+    "91 - Repeat clinical diagnostic laboratory test (used when the same test is repeated for quality control/verification or to resolve an indeterminate result; use per payer rules)",
+    "None (No-charge) - Many laboratory services do not routinely use professional component (26) / technical component (TC) modifiers; do not append 26/TC unless contract/payer specifically requires splitting components."
+  ],
+  "frequency_limitations": "Frequency and coverage limitations are payer-specific. Many payers permit one comprehensive hereditary cancer panel per lifetime or per major disease episode unless there is a documented change in clinical status or new family information; others require an interval and proof of medical necessity for repeat testing. Medicare contractors may consider certain multigene panels non-covered or require strong documentation of medical necessity and genetic counseling; obtain prior authorization when required.",
+  "typical_settings": [
+    "Independent/Commercial molecular genetics reference laboratories (CLIA-certified)",
+    "Hospital-based molecular pathology or genetics laboratories",
+    "Oncology clinics and cancer centers (ordering specimen and coordinating testing)",
+    "Urology practices and specialty clinics (ordering genetic evaluation)"
+  ]
+}

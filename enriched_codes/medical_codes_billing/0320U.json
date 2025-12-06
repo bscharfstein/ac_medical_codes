@@ -1,0 +1,38 @@
+{
+  "code": "0320U",
+  "short_description": "Neph rna psttrnspl perph bld",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0320U is a Proprietary Laboratory Analyses (PLA) / temporary CPT Category III-style code for a molecular diagnostic assay labeled “NephRNA” that analyzes RNA expression signatures from peripheral blood in the post–kidney-transplant setting. The test provides a noninvasive molecular assessment intended to detect or risk-stratify allograft injury or immune activation (possible rejection) and to support clinical decision-making about further workup (for example, need for biopsy or change in immunosuppression).",
+  "clinical_context": "This assay is used in kidney transplant recipients to monitor for immune-mediated allograft injury (acute cellular or antibody-mediated rejection) and to help differentiate rejection from other causes of graft dysfunction. It is typically ordered when there is clinical concern for rejection (rising creatinine, proteinuria, unexplained graft dysfunction) or as part of risk-stratified surveillance protocols to guide the need for invasive testing (transplant biopsy) or immunosuppression adjustments.",
+  "common_use_cases": [
+    "Evaluation of new or unexplained rise in serum creatinine in a kidney transplant recipient to assess likelihood of rejection before performing an allograft biopsy",
+    "Noninvasive surveillance of stable kidney transplant recipients at predefined intervals to detect subclinical immune activation",
+    "Monitoring molecular response after treatment for biopsy-proven rejection to document decreasing immune activity",
+    "Triage test when clinical presentation is equivocal (infection vs rejection) to help direct further diagnostic steps"
+  ],
+  "example_scenarios": [
+    "A 52-year-old man 6 months after deceased-donor kidney transplant presents with a gradual increase in serum creatinine from baseline 1.2 mg/dL to 1.8 mg/dL over 2 weeks. The transplant nephrologist orders 0320U (NephRNA peripheral blood) to assess probability of acute rejection prior to scheduling an invasive biopsy.",
+    "A 35-year-old woman one year post-transplant with stable graft function but recent adjustment of immunosuppression for drug toxicity undergoes routine surveillance testing including NephRNA (0320U) to assess subclinical immune activation and guide whether immunosuppression should be further modified.",
+    "A 60-year-old transplant recipient with nonspecific malaise and low-grade fever where lab tests show mild graft dysfunction; NephRNA (0320U) is ordered to help differentiate immune-mediated rejection from infection-related causes and to inform urgency of biopsy."
+  ],
+  "related_diagnoses": [
+    "Z94.0 — Kidney transplant status",
+    "N18.5 — Chronic kidney disease, stage 5 (common in transplant population or pre-transplant baseline)",
+    "N18.9 — Chronic kidney disease, unspecified (used when stage not documented)",
+    "Complication/concern entries such as 'allograft dysfunction', 'suspected acute rejection', or 'surveillance after kidney transplant' (document clinical problem if ICD-10 code not specific)"
+  ],
+  "billing_considerations": "0320U is a PLA/unique laboratory test code; coverage and reimbursement are payer-dependent. Common considerations: many payers require demonstration of medical necessity (documentation of transplant status, clinical indication such as rising creatinine or surveillance protocol); prior authorization may be required. Avoid billing duplicative molecular transplant tests (for example, donorderived cfDNA tests or other RNA assays) simultaneously without clear separate medical necessity — payers may bundle or deny as duplicate. Use caution with specimen/source coding (peripheral blood vs plasma/serum) and ensure the laboratory performing the test is CLIA-certified and that the billing lab/provider relationship is clear. Common denials arise from lack of documented transplant status, absence of a clinical indication, prior authorization/coverage policy exclusions, or submission of an incorrect CPT/CPT-II/HCPCS code instead of the PLA code.",
+  "documentation_requirements": "Documentation should include: patient transplant status and transplant date, current clinical indication for testing (rising creatinine, proteinuria, routine surveillance interval, change in immunosuppression), pertinent lab values (creatinine trend, urinalysis), prior biopsy results if applicable, ordering provider’s rationale for testing, specimen type and collection date/time, and any prior related molecular/transplant testing with dates. If testing is performed to avoid biopsy, document why noninvasive testing is being pursued and how results will influence management.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory: apply when another laboratory performs the test and a different entity bills for the service",
+    "91 — Repeat clinical diagnostic laboratory test: use when the same test is repeated on the same day for verification or monitoring when payer allows",
+    "RT/LT not typically applicable for this blood-based laboratory test; professional (26) and technical (TC) components are generally not used for standalone proprietary lab assay billing"
+  ],
+  "frequency_limitations": "There is no universal national coverage determination for PLA tests of this type; frequency limits and medical necessity requirements vary by payer. Many payers will limit repeat testing to defined clinical events (e.g., new/worsening graft dysfunction) or to specified surveillance intervals; routine repeated testing without clinical change may be denied. Document clinical justification for repeat testing and check payer-specific policies or local coverage articles.",
+  "typical_settings": [
+    "Reference commercial molecular laboratories performing proprietary transplant assays",
+    "Hospital outpatient laboratory or hospital-based molecular lab (billing by hospital or reference lab)",
+    "Transplant clinic or transplant center (ordering location; specimen often collected in clinic and sent to reference lab)",
+    "Ambulatory physician office for specimen collection (testing performed off-site by the performing lab)"
+  ]
+}

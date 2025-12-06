@@ -1,0 +1,38 @@
+{
+  "code": "0327U",
+  "short_description": "Ftl aneuploidy trsmy dna seq",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0327U is a proprietary laboratory analysis (PLA) code describing a cell-free fetal DNA sequencing assay performed on maternal plasma to screen for common fetal aneuploidies (for example trisomy 21, 18, 13). The service covers the laboratory sequencing and bioinformatic analysis used to detect fetal chromosomal trisomies from maternal cell‑free DNA and report generation; it is a screening (non‑diagnostic) test.",
+  "clinical_context": "This test is used in prenatal care to screen pregnant patients for fetal chromosomal aneuploidy early in pregnancy, typically using a maternal blood draw after the minimum gestational age required by the performing lab. It addresses risk assessment for Down syndrome, Edwards syndrome and Patau syndrome and is commonly ordered for patients with advanced maternal age, abnormal serum or ultrasound screening results, prior pregnancy affected by aneuploidy, or on parental request. Positive or suspicious results require confirmatory diagnostic testing (chorionic villus sampling or amniocentesis) because this test is not diagnostic.",
+  "common_use_cases": [
+    "Pregnant patient age ≥35 requesting noninvasive prenatal screening for trisomies",
+    "Positive first‑trimester combined serum screen prompting reflex cell‑free DNA testing",
+    "Ultrasound finding (e.g., increased nuchal translucency) leading to aneuploidy screening",
+    "Patient with prior pregnancy affected by chromosomal aneuploidy seeking screening in a subsequent pregnancy"
+  ],
+  "example_scenarios": [
+    "A 38‑year‑old woman at 11 weeks gestation requests noninvasive prenatal testing for trisomy screening due to advanced maternal age; provider orders the maternal cell‑free DNA sequencing assay (0327U).",
+    "A 12‑week ultrasound shows increased nuchal translucency; the obstetrician orders maternal plasma cell‑free DNA sequencing to assess risk for trisomies prior to discussing invasive diagnostic testing.",
+    "A 30‑year‑old patient had a positive maternal serum screen for trisomy 21; the clinician orders a cell‑free fetal DNA sequencing assay to further stratify risk before recommending invasive confirmation if positive."
+  ],
+  "related_diagnoses": [
+    "Z36 - Encounter for antenatal screening for fetal abnormality",
+    "Z34.90 - Encounter for supervision of normal pregnancy, unspecified trimester",
+    "Advanced maternal age (maternal age ≥35 years) — clinical indication (documented in chart)",
+    "Ultrasound abnormality or marker (e.g., increased nuchal translucency, fetal structural anomaly) — clinical indication"
+  ],
+  "billing_considerations": "0327U is a PLA/laboratory test code; payer coverage and medical necessity criteria vary widely. Key considerations: 1) Many commercial payers cover NIPT only for pregnancies meeting high‑risk criteria (advanced maternal age, abnormal serum screen, ultrasound findings, prior affected pregnancy) or require prior authorization. 2) This is a screening test — positive results generally require diagnostic confirmation; reporting as diagnostic without documentation can trigger denials. 3) Technical collection charges (venipuncture CPT 36415) or courier fees may be billed separately per payer rules; the laboratory typically bills the assay globally. 4) Do not bill TC/26 modifiers for routine lab PLA codes; use modifier 90 (reference lab) if required by payer when another lab performs the test. 5) Common denials arise from missing medical necessity, incorrect diagnosis linkage (use appropriate antenatal screening/high‑risk diagnosis), or billing duplicates for multiple NIPT panels in same pregnancy.",
+  "documentation_requirements": "Medical record must include: documented pregnancy and gestational age (labs usually require minimum gestational age), specific clinical indication/risk factor justifying testing (eg, advanced maternal age, abnormal screen, ultrasound finding, prior affected pregnancy), signed order from an authorized provider, informed consent/ counseling statement noting screening versus diagnostic nature and potential need for confirmatory testing, specimen type and collection date/time, and the laboratory report with methodology, analytes tested, result interpretation and limitations.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (when the performing reference lab requires it and payer accepts modifier 90)",
+    "91 - Repeat clinical diagnostic laboratory test (when a repeat run is medically necessary and payer permits billing a repeat)",
+    "Note: 26/TC are not typically reported for clinical laboratory PLA codes; verify payer rules before using"
+  ],
+  "frequency_limitations": "Many payers limit noninvasive prenatal screening to once per pregnancy unless there is a new clinical indication (e.g., new ultrasound abnormality) or testing of a different indication. Labs commonly require testing after a minimum gestational age (often ≥9–10 weeks); confirm payer and lab‑specific policy and obtain prior authorization when required.",
+  "typical_settings": [
+    "Outpatient obstetrics/gynecology clinic (order placed; specimen shipped to reference lab)",
+    "Maternal‑fetal medicine (high‑risk pregnancy clinic)",
+    "Hospital outpatient laboratory or phlebotomy center with specimens sent to reference testing lab",
+    "Commercial reference laboratory performing high‑complexity molecular testing"
+  ]
+}

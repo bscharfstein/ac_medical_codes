@@ -1,0 +1,40 @@
+{
+  "code": "0245U",
+  "short_description": "Onc thyr mut alys 10 gen&37",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0245U is a Proprietary Laboratory Analysis (PLA) code for a molecular next‑generation sequencing (NGS)–based thyroid oncology panel that interrogates mutations in a specified set of genes (10 genes) and detects a defined set of gene fusions (37 fusions) relevant to thyroid neoplasia. The service covers the laboratory analysis of a clinical specimen (usually fine needle aspiration or formalin‑fixed paraffin‑embedded tissue) to identify somatic alterations used to assist diagnosis, prognosis, and targeted therapy selection in patients with thyroid nodules or thyroid cancer.",
+  "clinical_context": "This test is performed when cytology or clinical presentation of a thyroid nodule is indeterminate or when additional molecular information is required to risk‑stratify a nodule, confirm malignancy, or identify actionable mutations/fusions for targeted therapy in thyroid carcinoma. It supports decision making for surgery versus surveillance for indeterminate nodules and can guide systemic therapy choices in advanced or recurrent thyroid cancer.",
+  "common_use_cases": [
+    "Indeterminate thyroid fine needle aspiration cytology (e.g., Bethesda III or IV) to help determine risk of malignancy and need for diagnostic vs therapeutic surgery",
+    "Characterization of a thyroid nodule with suspicious ultrasound features when cytology is nondiagnostic or indeterminate",
+    "Molecular profiling of confirmed thyroid carcinoma to identify actionable mutations or fusions (e.g., BRAF, RET, NTRK) for targeted therapy selection",
+    "Recurrent or metastatic thyroid cancer where targeted molecular information could change systemic treatment",
+    "Preoperative risk stratification to guide extent of thyroidectomy (lobectomy versus total thyroidectomy) and lymph node management"
+  ],
+  "example_scenarios": [
+    "A 48‑year‑old woman with a 1.8 cm thyroid nodule and FNA cytology reported as Bethesda III (atypia of undetermined significance). Physician orders the 0245U thyroid mutation/fusion panel to better estimate malignancy risk and decide between lobectomy and total thyroidectomy.",
+    "A 63‑year‑old man with metastatic papillary thyroid carcinoma progressing on standard therapy. The oncologist orders the 0245U panel on a recent biopsy to look for RET or NTRK fusions or other actionable mutations to inform targeted therapy options.",
+    "A 35‑year‑old patient with a growing thyroid nodule and nondiagnostic repeat FNA. The clinician orders the molecular panel to provide additional diagnostic information prior to recommending diagnostic surgery."
+  ],
+  "related_diagnoses": [
+    "C73 – Malignant neoplasm of thyroid gland (for confirmed thyroid cancer and molecular profiling)",
+    "D34 – Benign neoplasm of thyroid gland (when assessing a nodule suspected to be benign vs malignant)",
+    "E04.1 – Nontoxic single thyroid nodule (common indication for molecular testing)",
+    "R22.1 – Localized swelling, mass and lump, neck (used when documenting neck/thyroid mass/nodule)",
+    "Z12.31 – Encounter for screening for malignant neoplasm of thyroid (less commonly used but may appear)"
+  ],
+  "billing_considerations": "0245U is a PLA/unique laboratory test code tied to a specific manufacturer's or laboratory's assay; coverage and payment vary by payer. Many Medicare contractors and commercial payers require demonstration of medical necessity (e.g., indeterminate cytology, documented nodule characteristics) and may have specific Local Coverage Determinations (LCDs) or Molecular Diagnostics (MolDx) policies. Common denial reasons include: lack of documented medical necessity, using an incorrect or non‑specific CPT code (e.g., generic 81479 instead of the PLA code), failure to follow payer‑specific preauthorization/coverage rules, or submitting the test without required pathology/cytology documentation. Do not unbundle this PLA code with other molecular codes unless clinical lab guidance and payer policy explicitly allow it. Verify whether the payer requires use of a specific ordering or reporting format and whether the performing lab is in the payer's approved provider list.",
+  "documentation_requirements": "Medical record should include: (1) the clinical indication and rationale for molecular testing (e.g., indeterminate FNA cytology with Bethesda category), (2) relevant imaging and cytology/pathology reports (FNA report, ultrasound report), (3) specimen type, collection date and adequacy, and chain of custody/identifying information, (4) treating physician order and signed requisition, (5) test report with results and interpretation from the performing CLIA‑certified laboratory, and (6) documentation of how results will influence management (surgical plan or systemic therapy). Retain prior authorization documentation if required by the payer.",
+  "common_modifiers": [
+    "91 – Repeat clinical diagnostic laboratory test (for separate same‑day repeat testing when clinically necessary; document justification)",
+    "90 – Reference laboratory (used by some payers to indicate test performed by another laboratory; payer policies vary and some discourage use)",
+    "26/TC – Generally not applicable because this is a single‑report laboratory test (do not split professional/technical components unless a payer explicitly allows and the lab bills separately)"
+  ],
+  "frequency_limitations": "Payers frequently limit coverage to when results are expected to change management (for example, one baseline molecular assay per nodule/event). Medicare and commercial carriers may have LCDs with specific frequency or clinical criteria (e.g., testing only for indeterminate cytology or progressive/metastatic disease). Prior authorization may be required; repeating the same test without new clinical indications is commonly denied. Always check current payer LCDs, MolDx policies, and the performing laboratory's coverage guidance.",
+  "typical_settings": [
+    "Reference/central molecular diagnostic laboratory (test performed at a specialty lab)",
+    "Hospital outpatient laboratory (specimens collected onsite, testing often sent out)",
+    "Physician office or endocrinology clinic (specimen collection via FNA and shipped to performing lab)",
+    "Ambulatory surgery center (tissue sent to reference lab after thyroidectomy)"
+  ]
+}

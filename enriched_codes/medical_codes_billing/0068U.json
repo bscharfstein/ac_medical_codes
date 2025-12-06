@@ -1,0 +1,38 @@
+{
+  "code": "0068U",
+  "short_description": "Candida species pnl amp prb",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0068U is a Proprietary Laboratory Analyses (PLA) code for a molecular diagnostic assay that detects and differentiates Candida species using an amplified probe (nucleic acid amplification) technique. The code represents the laboratory test itself (analytic procedure) and is reported by the performing laboratory to describe species-level Candida identification from an appropriate clinical specimen.",
+  "clinical_context": "This test is performed when invasive candidiasis or candidemia is suspected or when rapid species identification is needed to guide antifungal therapy and infection control. Rapid molecular identification of Candida species helps direct appropriate antifungal selection (for example, identifying Candida glabrata or Candida krusei which may be azole-resistant) and can shorten time-to-therapy compared with culture-based methods.",
+  "common_use_cases": [
+    "Patient in ICU with sepsis and yeast seen on Gram stain of blood culture (need rapid species ID)",
+    "Immunocompromised patient (e.g., chemotherapy, transplant) with fever and suspected invasive fungal infection",
+    "Monitoring or confirming suspected breakthrough candidemia in a patient already on empiric antifungal therapy",
+    "Evaluation of sterile-site specimens (blood, peritoneal fluid) for rapid Candida species identification to guide therapy"
+  ],
+  "example_scenarios": [
+    "A 62-year-old ICU patient develops hypotension and fever; blood cultures show yeast on Gram stain. Provider orders a Candida species panel (0068U) on the positive blood culture to rapidly identify species and tailor antifungal treatment.",
+    "A 45-year-old bone marrow transplant recipient presents with persistent fever despite broad-spectrum antibiotics. A molecular Candida species panel is ordered on a peripheral blood sample to detect occult candidemia and inform antifungal selection.",
+    "A postoperative patient with peritonitis and purulent intra-abdominal fluid has a molecular Candida panel ordered on the aspirated fluid to quickly determine if Candida species are present and which antifungal agents are likely to be effective."
+  ],
+  "related_diagnoses": [
+    "Suspected candidemia / invasive candidiasis (e.g., candidemia, fungemia, sepsis in which Candida is a possible pathogen)",
+    "Fever in immunocompromised host (neutropenia, transplant recipient with suspected fungal infection)",
+    "Positive yeast on blood culture Gram stain (unspecified organism pending ID)",
+    "Peritonitis or intra-abdominal infection where Candida is suspected"
+  ],
+  "billing_considerations": "0068U is a PLA/proprietary molecular lab code and may have payer-specific coverage, pricing, and documentation requirements; verify local Medicare contractor (LCD) and private payer policies. Common denial reasons include lack of medical necessity, missing or incorrect diagnosis linking to suspected invasive fungal infection, performance by non–CLIA-certified labs, or billing when a bundled culture-based identification is included in a global/more inclusive lab panel. Some payers require prior authorization for molecular fungal testing. If no PLA code exists for a performed assay or if an analyte is not covered, carriers may default to an unlisted code (e.g., 87999/87799) or deny.",
+  "documentation_requirements": "Written order/clinical indication for the test; specimen source, date and time of collection; signs/symptoms supporting suspicion of invasive candidiasis (fever, sepsis, immunosuppression); prior culture or Gram stain results if applicable; test method and manufacturer/assay name (if required by payer); result with interpretation and how it impacted clinical management; lab CLIA certification and performing laboratory name.",
+  "common_modifiers": [
+    "90 — Reference laboratory (use when testing is performed by an outside/reference lab)",
+    "91 — Repeat clinical diagnostic laboratory test (use when same test is repeated on the same patient within a short time frame and payer permits)",
+    "59 — Distinct procedural service (rare; use only when documentation supports that this test is a distinct service from other billed tests)"
+  ],
+  "frequency_limitations": "Frequency and medical necessity requirements vary by payer; many carriers require justification for repeat testing and may limit payment for repeat molecular Candida testing within a defined period (e.g., several days) unless new clinical information is documented. Medicare/local coverage determinations may restrict use to specific clinical scenarios (e.g., suspected candidemia or positive blood culture with yeast) — verify the applicable LCD/NCD and private payer policies.",
+  "typical_settings": [
+    "Hospital clinical microbiology / molecular laboratory (inpatient and outpatient hospital settings)",
+    "Reference / commercial molecular laboratory",
+    "Large physician group or health system laboratory with molecular testing capability",
+    "Specialized infectious disease or transplant center laboratories"
+  ]
+}

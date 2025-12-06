@@ -1,0 +1,38 @@
+{
+  "code": "C2638",
+  "short_description": "\"Brachytx, stranded, I-125\"",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "C2638 is an institutional HCPCS code describing stranded I-125 radioactive sources (permanent low‑dose‑rate brachytherapy seeds) used as part of brachytherapy treatment. It represents the supply/device (stranded I-125 seeds) implanted into tissue to deliver localized radiation over time and is reported on institutional claims when the hospital or facility supplies these sources for a patient procedure.",
+  "clinical_context": "Stranded I-125 seeds are used for low‑dose‑rate (LDR) permanent brachytherapy where small radioactive sources are placed in or near a tumor to deliver continuous, localized radiation. The most common clinical application is definitive treatment of localized prostate cancer; other uses include select ocular plaques and some soft‑tissue or gynecologic applications. This service is part of a multidisciplinary radiation oncology treatment plan that includes imaging, treatment planning/dosimetry, and procedural implantation.",
+  "common_use_cases": [
+    "Permanent LDR prostate brachytherapy (definitive treatment for localized prostate adenocarcinoma) using stranded I-125 seeds",
+    "Salvage or retreatment brachytherapy in selected recurrent prostate cancer cases after prior external beam radiation",
+    "Use as part of an I-125 ocular plaque procedure (note: plaque-specific device coding may vary by payer/institution)",
+    "Institutional billing for the radioactive source devices supplied by the hospital for an outpatient brachytherapy implant"
+  ],
+  "example_scenarios": [
+    "A 64-year-old man with localized, low‑intermediate risk prostate adenocarcinoma (Gleason 3+4, PSA 7.2) elects definitive LDR brachytherapy. The hospital supplies stranded I-125 seeds implanted transperineally; C2638 is reported by the facility for the seeds provided.",
+    "A 70-year-old man with recurrent localized prostate cancer after prior external beam radiation undergoes salvage LDR seed implantation. The facility bills C2638 to report the stranded I‑125 sources used during the implant.",
+    "A patient with a small choroidal melanoma is treated with an I-125 ocular plaque (institution supplies the radioactive seeds placed into the plaque). The hospital may report C2638 for the stranded I‑125 sources if payer guidance supports use of this code for plaque seeds."
+  ],
+  "related_diagnoses": [
+    "C61 — Malignant neoplasm of prostate (most common indication)",
+    "C69.3 — Malignant neoplasm of choroid (ocular melanoma — plaque brachytherapy indication)",
+    "C79.11 — Secondary malignant neoplasm of lymph nodes (when brachytherapy used for local control in select metastatic settings)",
+    "D09.0 or D07.5 — Carcinoma in situ of prostate or high‑risk premalignant prostatic lesions (selected cases where brachytherapy considered)"
+  ],
+  "billing_considerations": "C2638 is an institutional HCPCS (often reported on UB‑04) for the radioactive source device; professional services (physician/implant CPT codes) are billed separately by the physician. Payers vary: some pay separately for C‑codes as pass‑through/device payments in outpatient settings, while others may consider the seeds bundled into the procedure (and deny separate payment). Common denials arise from using the wrong claim type (professional claim vs institutional), lack of linkage to an appropriate procedure code or diagnosis, or missing supplier invoices/lot numbers. Verify payer-specific rules for stranded vs loose seeds (different HCPCS codes may apply) and for ocular plaques vs percutaneous seed implants.",
+  "documentation_requirements": "Medical record should include: signed informed consent, pre‑treatment evaluation and staging, indication/diagnosis supporting medical necessity, detailed operative/procedure note describing implantation approach and number of seeds implanted, implant log with seed lot numbers and individual source strengths (activity in mCi or U), manufacturer invoice, treatment plan and dosimetry report (pre‑ and/or post‑implant), and any post‑procedure imaging used for seed localization and dose verification.",
+  "common_modifiers": [
+    "RT / LT — when payer requires laterality reporting for the associated procedure (less commonly used for midline organs like the prostate)",
+    "59 — (or X{EPS}) when distinct procedural service rules require separation of the supply/device charge from another service on the same date (use with caution and payer guidance)",
+    "None — many institutional supply codes are billed without professional modifiers; follow payer-specific guidance for device modifier use"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers consider radioactive source supplies to be one‑time per implantation/course. Payment may be limited to medically necessary indications (e.g., localized malignancy) and may require prior authorization. Repeat billing for the same course without documented medical necessity (e.g., seed replacement due to migration without documented complication) is commonly denied. Check individual payer policies for pass‑through device status and any hospital outpatient prospective payment system (OPPS) packaging rules.",
+  "typical_settings": [
+    "Hospital outpatient department (HOPD) — common for institutional billing of radioactive seeds",
+    "Hospital inpatient (rare — typically inpatient only when implant occurs during an admission for other reasons)",
+    "Ambulatory surgery center or freestanding radiation oncology center (depending on payer rules and whether the facility supplies seeds)",
+    "Radiation oncology clinics associated with hospitals (facility bills for device, physician bills professional services)"
+  ]
+}

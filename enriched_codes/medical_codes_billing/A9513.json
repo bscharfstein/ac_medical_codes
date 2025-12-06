@@ -1,0 +1,39 @@
+{
+  "code": "A9513",
+  "short_description": "Lutetium Lu 177 dotatat ther",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "HCPCS A9513 describes Lutetium Lu 177 dotatate (a radiolabeled somatostatin analog) supplied for therapeutic use and is billed per unit (typically per millicurie). It represents the radiopharmaceutical product used for peptide receptor radionuclide therapy (PRRT) and is reported in addition to the administration/infusion procedure codes when the drug is furnished to the patient.",
+  "clinical_context": "Lutetium Lu 177 dotatate (brand example: Lutathera) is used to treat somatostatin receptor–positive, unresectable or metastatic gastroenteropancreatic neuroendocrine tumors (GEP-NETs) and other somatostatin-receptor expressing neuroendocrine tumors. It delivers targeted beta radiation to tumor cells via binding to somatostatin receptors and is typically given as a series of outpatient infusions; its role is to reduce tumor burden, control symptoms from hormonally active tumors, and slow disease progression after demonstration of receptor positivity.",
+  "common_use_cases": [
+    "Peptide receptor radionuclide therapy (PRRT) for progressive, metastatic, somatostatin receptor–positive gastroenteropancreatic neuroendocrine tumor (GEP-NET) after imaging confirmation (e.g., Ga-68 DOTATATE PET/CT).",
+    "Treatment of symptomatic carcinoid syndrome or hormone-producing NETs not controlled by somatostatin analog therapy, when patient is appropriate for PRRT.",
+    "Salvage or subsequent-line therapy in metastatic NET patients who have progressed on somatostatin analogs, targeted therapy, or chemotherapy when SSTR imaging is positive.",
+    "Administration in clinical protocols/trials using Lu-177 dotatate for SSTR-positive neuroendocrine tumors (billed per dose if non-experimental supply is dispensed and billable)."
+  ],
+  "example_scenarios": [
+    "A 62-year-old with metastatic small-bowel neuroendocrine tumor, progressive liver metastases on serial imaging despite octreotide therapy; Ga-68 DOTATATE PET/CT shows high somatostatin receptor uptake — Lu-177 dotatate is ordered and administered (A9513 billed per mCi supplied).",
+    "A 55-year-old with pancreatic neuroendocrine tumor and worsening carcinoid symptoms despite long-acting somatostatin analog; positive SSTR imaging and meets criteria for PRRT — Lu-177 dotatate infusion planned as a four-cycle regimen and A9513 billed for each dose supplied.",
+    "A 70-year-old with metastatic NET previously treated with surgery and systemic therapy now with progressive somatostatin-receptor–positive disease; provider obtains prior authorization and administers Lu-177 dotatate — A9513 reported with corresponding administration codes."
+  ],
+  "related_diagnoses": [
+    "Malignant neuroendocrine tumors (GEP-NETs) — see ICD-10-CM category C7A.* (use the specific 4th/5th character to indicate primary site)",
+    "Secondary malignant neoplasm of liver and intrahepatic bile duct — ICD-10-CM C78.7 (common site of NET metastasis)",
+    "Neuroendocrine tumor of pancreas (use appropriate C7A subcode for pancreas primary)",
+    "Carcinoid syndrome / hormonally active NETs — report underlying NET malignant neoplasm code (C7A.*) and symptom codes as appropriate"
+  ],
+  "billing_considerations": "A9513 is a radiopharmaceutical HCPCS code billed for the drug product itself (units usually represent millicuries or the billing unit defined by payer). It is typically billed in addition to administration/infusion CPT codes and appropriate facility/clinic APC or professional charges. Common payer requirements include prior authorization and documentation of somatostatin receptor positivity (e.g., Ga-68 DOTATATE PET/CT). Common denials arise from missing prior authorization, lack of documentation of indication or receptor positivity, incorrect units (mCi) billed, or bundling disputes when documentation does not support separate drug billing. Verify payer-specific unit definition (some payers require billing per 1 mCi unit, others per specific dispensing increment) and whether wastage reporting (JW) is accepted for this HCPCS code. For Medicare, follow local coverage determinations and billing guidance for radiopharmaceuticals; facility outpatient prospective payment rules may apply to packaged services.",
+  "documentation_requirements": "Medical record must include: physician order (drug name, total activity in millicuries or GBq, lot number), indication and staging information, results of somatostatin receptor imaging (e.g., Ga-68 DOTATATE) demonstrating receptor positivity, prior therapies and rationale for PRRT, informed consent discussing radiation risks, infusion record (date/time, dose administered, units billed, route, infusion site, start and end times), any discarded/remainder drug amount if claiming wastage, radiation safety documentation, and notes on patient monitoring and adverse events. Keep pharmacy/nuclear medicine dispensing records and lot numbers to support billing.",
+  "common_modifiers": [
+    "JW — Drug amount discarded (when applicable and payer accepts JW for HCPCS A-codes); document amount discarded and reason.",
+    "JZ — No drug wastage (when the entire vial/unit was administered and payer recognizes JZ).",
+    "25 — Significant, separately identifiable E/M service on same day as procedure (use only when an E/M is documented and distinct from the administration visit).",
+    "76 / 77 — Repeat procedure by same/another physician (rarely used; only when clinically applicable, e.g., same-day repeat administration due to specific circumstances)"
+  ],
+  "frequency_limitations": "FDA-labeled regimen for Lutetium Lu 177 dotatate typically is 4 cycles administered approximately every 8 weeks (7.4 GBq per cycle in the label); many payers base coverage and medical necessity on that regimen and may limit coverage to the labeled number of doses unless additional justification is provided. Prior authorization is commonly required; payers may deny coverage for off-label indications, lack of receptor-positive imaging, or deviation from accepted dosing intervals without documented medical necessity.",
+  "typical_settings": [
+    "Hospital outpatient oncology infusion/infusion center (nuclear medicine-capable)",
+    "Freestanding outpatient oncology center or specialty cancer center",
+    "Clinic/physician office with approved nuclear medicine/radiopharmacy arrangements",
+    "Academic medical center or tertiary referral center with radiation safety infrastructure"
+  ]
+}

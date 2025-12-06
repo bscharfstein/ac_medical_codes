@@ -1,0 +1,41 @@
+{
+  "code": "C2644",
+  "short_description": "Brachytx cesium-131 chloride",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "HCPCS C2644 is a specific HCPCS/C code that describes brachytherapy using cesium-131 chloride (Cs-131) radiopharmaceutical material and is reported per unit of activity (commonly per millicurie). It represents the implanted or placed Cs-131 product used as a therapeutic radiopharmaceutical for permanent or temporary brachytherapy applications and is billed in addition to the procedural CPT codes that describe placement of the brachytherapy source.",
+  "clinical_context": "Cesium-131 chloride is a short half-life (approximately 9.7 days) radioactive isotope used in brachytherapy to deliver focused radiation to a tumor site while reducing dose to surrounding tissues. It is used for localized treatment of malignancies (for example prostate cancer seed implants and post-resection brain metastasis cavity implantation) where permanent or temporary placement of radioactive seeds or tiles provides an effective adjuvant or primary radiation therapy option. The drug code is used to capture the cost of the radiopharmaceutical itself separate from the technical and professional brachytherapy procedure.",
+  "common_use_cases": [
+    "Permanent prostate brachytherapy (low-dose-rate seed implantation) where Cs-131 seeds are used instead of I-125 or Pd-103.",
+    "Placement of Cs-131 implants or tiles in a post-operative resection cavity for brain metastasis (intraoperative brachytherapy).",
+    "Interstitial seed implantation for select head and neck or paranasal sinus tumors where Cs-131 is selected for its higher initial dose rate and shorter half-life.",
+    "Use in specialized ocular or other small-volume tumor applications when Cs-131 is the chosen isotope (less common compared with I-125)."
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with organ‑confined prostate adenocarcinoma elects low‑dose‑rate permanent seed brachytherapy. The radiation oncologist implants Cs-131 seeds; the hospital bills the implant placement CPT code(s) and reports C2644 per mCi to capture the Cs-131 radiopharmaceutical administered.",
+    "A 59-year-old woman undergoes craniotomy to resect a solitary brain metastasis. At the time of resection, Cs-131 radioactive tiles are placed in the resection cavity for localized adjuvant radiation. The facility bills the neurosurgical procedure and reports C2644 to cover the Cs-131 tile product used, documenting the total activity implanted in mCi.",
+    "A patient with a recurrent parotid malignancy receives interstitial Cs-131 seed implantation for local control. The radiation oncology team documents number of seeds and total activity; the clinic bills the brachytherapy procedure and C2644 for the Cs-131 used."
+  ],
+  "related_diagnoses": [
+    "C61 – Malignant neoplasm of prostate",
+    "C79.31 – Secondary malignant neoplasm of brain",
+    "C71.9 – Malignant neoplasm of brain, unspecified",
+    "C69.3 – Malignant neoplasm of choroid (ocular melanoma/eye tumors)",
+    "C07–C14 / C00–C14 range (selected head and neck malignant neoplasms) — e.g., C07 (malignant neoplasm of parotid gland)"
+  ],
+  "billing_considerations": "C-codes are typically reported for pass‑through payment of high‑cost drugs/radiopharmaceuticals in the hospital outpatient setting; payers differ on whether C2644 is payable, bundled, or requires special handling. Important considerations: bill the correct unit of measurement (commonly per mCi or per specified unit as defined by payer), append wastage modifiers (JW for discarded portion, JZ when no wastage) per drug waste billing rules, and include the associated procedural CPT codes for brachytherapy placement. Common denials occur for missing or inconsistent unit reporting (e.g., charging per seed vs per mCi when payer expects the other), omitted NDC/lots when required, failure to obtain prior authorization, or billing the code in a non‑covered setting. Some payers may require translating the C-code to a different HCPCS/J-code or deny if the pass-through status has expired—always verify current payer/National Coverage Determination (NCD)/Local Coverage Determination (LCD) and OPPS status.",
+  "documentation_requirements": "Medical record must include: signed physician order for Cs-131, indication/diagnosis justifying brachytherapy, informed consent, treatment plan (including prescription dose, target volumes and dose constraints), operative/procedure note documenting number of seeds or tiles implanted and total activity (mCi administered), lot numbers and NDCs for Cs-131 product, time/date of implantation, radiation safety disposal documentation (if applicable), and the radiation oncologist's signature. For billing and compliance, show calculation of units billed (how mCi units were derived) and any wastage documentation if JW/JZ reported.",
+  "common_modifiers": [
+    "JW – Drug or biological amount discarded/not administered (use when a portion of a single‑use vial is wasted and payer accepts wastage reporting).",
+    "JZ – Drug or biological amount administered equals amount billed (use when no wastage occurred and payer accepts JZ).",
+    "26 – Professional component (used on associated CPT radiation oncology procedure codes when reporting only the physician professional component).",
+    "TC – Technical component (used on associated CPT procedure codes to report technical portion when the facility bills separately).",
+    "59/XS/XE/XU – Distinct procedural service or separate encounter modifiers when a brachytherapy service is billed on the same day as unrelated procedures and payer requires separation (use cautiously and in accordance with policy)."
+  ],
+  "frequency_limitations": "Frequency is governed by medical necessity and the total activity required for treatment; there is no standard per‑patient numeric limit but payers commonly require justification for total mCi billed and may require prior authorization. Medicare OPPS/pass‑through status and payment rules may change—verify current CMS OPPS/ASC payment guidance. Multiple implant sessions are uncommon for permanent seed implants; repeat billing for the same anatomic site typically requires documentation of recurrence or interval disease progression and clear medical necessity.",
+  "typical_settings": [
+    "Hospital outpatient department (radiation oncology/brachytherapy suite)",
+    "Operating room (inpatient or outpatient surgical setting) for intraoperative implants",
+    "Ambulatory surgery center (ASC) or specialized outpatient radiation oncology centers where permitted",
+    "Academic centers and tertiary care hospitals that perform intraoperative brachytherapy or specialized seed implant procedures"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "78458",
+  "short_description": "Ven thrombosis images bilat",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "Note: CPT code 78458 is not a valid/current CPT code in the 2024 CPT code set. The short description provided (“Ven thrombosis images bilat”) most closely corresponds to a bilateral venous duplex ultrasound study used to evaluate for deep venous thrombosis (DVT). The appropriate CPT code normally billed for a complete bilateral duplex scan of extremity veins is 93970 (Duplex scan of extremity veins, noninvasive, complete bilateral study). This service combines real-time B-mode imaging with Doppler assessment to detect thrombus, evaluate venous compressibility and flow, and document anatomic extent of thrombosis.",
+  "clinical_context": "A bilateral venous duplex ultrasound is performed when there is clinical concern for deep venous thrombosis (DVT) in the lower (or upper) extremities, to confirm or exclude thrombus and to guide treatment (anticoagulation, IVC filter, thrombectomy) and follow-up. It addresses acute symptoms (leg pain, swelling, erythema), evaluation of risk of embolization (if extensive thrombus), and monitoring resolution or progression of known thrombus. It is first-line, noninvasive imaging for suspected extremity DVT and often precedes or replaces invasive venography.",
+  "common_use_cases": [
+    "Acute unilateral or bilateral lower-extremity swelling and pain suspicious for DVT",
+    "Follow-up imaging to document propagation or resolution of a previously diagnosed DVT",
+    "Screening evaluation before or after procedures in high-risk patients (e.g., hip/knee surgery, central venous catheter placement) when DVT is suspected bilaterally",
+    "Evaluation of suspected upper-extremity DVT in patients with central venous catheters or effort thrombosis (when performed bilaterally)"
+  ],
+  "example_scenarios": [
+    "Elderly patient presents to the ED with bilateral leg swelling and shortness of breath. Bilateral complete venous duplex (93970) is ordered to evaluate for extensive lower-extremity DVT that might explain pulmonary embolism risk.",
+    "Post-operative patient with progressive swelling in both calves five days after bilateral knee replacement. A complete bilateral lower-extremity venous duplex is performed to assess for new DVT.",
+    "Oncology patient with indwelling PICC who reports bilateral arm swelling and venous congestion. Bilateral upper-extremity venous duplex imaging is performed to evaluate for catheter-associated thrombosis."
+  ],
+  "related_diagnoses": [
+    "I82.4- (Acute embolism and thrombosis of deep veins of lower extremities) - use specific 4th/5th characters for laterality/segment",
+    "I80.- (Phlebitis and thrombophlebitis) - select appropriate site subcode (e.g., I80.2 for other deep vessels of lower extremities)",
+    "I26.- (Pulmonary embolism) — when evaluating source of embolus or concurrent presentation",
+    "T80.2- (Complications of vascular device or graft) or Z45.2 (Encounter for adjustment and management of vascular device) — when catheter-associated thrombosis suspected"
+  ],
+  "billing_considerations": "• Because 78458 is not a valid CPT code, billing that code will result in denials; use the correct vascular ultrasound codes (commonly 93970 for complete bilateral venous duplex). • Duplex ultrasound codes frequently have a technical (TC) and professional (26) component; separate billing of TC/26 is acceptable when the facility and interpreting physician bill separately. • Do not report both a complete bilateral code and separate unilateral/limited codes for the same encounter (bundle rules); report complete bilateral (93970) when the study is comprehensive. • Payers may require documentation of acute signs/symptoms or specific medical necessity to distinguish from screening; routine surveillance without indication may be denied. • Common denials: wrong code (nonexistent/typo code), insufficient clinical indication, missing or incomplete ultrasound report, incorrect use of laterality modifiers when a bilateral code exists, or bundling conflicts when additional vascular procedures are billed.",
+  "documentation_requirements": "Supportive medical record elements should include: order/indication (symptoms, risk factors), date/time of study, exam performed (complete bilateral venous duplex), anatomic region(s) imaged (upper or lower extremities), description of technique (B-mode, color Doppler, spectral Doppler, and compression maneuvers), detailed findings (compressibility, presence/absence of thrombus, location/extent of thrombus, residual lumen, flow characteristics), comparison to prior study if available, interpretation and impression, name and credentials of interpreting physician, and saved images stored in PACS. If separate professional and technical components are billed, include evidence of separate billing entities and documentation showing each component was performed.",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when the reading physician bills separately from the facility",
+    "TC - Technical component when the facility or performing technologist bills for equipment and technician services",
+    "RT / LT - Right/Left modifiers (usually not appended to the bilateral code 93970, but required when billing a unilateral code such as 93971)",
+    "59 or X{EPSU} - Distinct procedural service modifier when an additional unrelated procedure is performed on the same date (use with caution and payer guidance)",
+    "76 / 77 - Repeat procedure by same or different physician when a study is legitimately repeated the same day"
+  ],
+  "frequency_limitations": "Medicare and many payers expect venous duplex studies to be driven by new or changed clinical findings; routine repeat imaging without new symptoms is often not covered. Frequency limits vary by payer — for example, repeating a full bilateral duplex within a short interval (e.g., days) may be denied unless there is documented clinical change (worsening symptoms, therapy change, concern for propagation). Local coverage determinations (LCDs) should be reviewed for specific medical necessity rules and allowed intervals for repeat studies.",
+  "typical_settings": [
+    "Hospital outpatient radiology/vascular lab",
+    "Emergency department (ED) — point-of-care or formal vascular lab study",
+    "Inpatient hospital (performed by vascular lab or radiology)",
+    "Physician office or ambulatory vascular laboratory accredited for vascular ultrasound",
+    "Ambulatory Surgery Center (ASC) if pre-/post-procedure evaluation is indicated"
+  ]
+}

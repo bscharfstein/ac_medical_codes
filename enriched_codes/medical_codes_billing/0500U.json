@@ -1,0 +1,40 @@
+{
+  "code": "0500U",
+  "short_description": "Autoinflam ds vexas synd dna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0500U is a proprietary laboratory analysis (PLA) molecular test code that describes DNA-based testing to detect somatic variants in the UBA1 gene associated with VEXAS (Vacuoles, E1 enzyme, X-linked, Autoinflammatory, Somatic) syndrome. The assay typically uses targeted next-generation sequencing or other sensitive DNA sequencing methods on peripheral blood or bone marrow to identify pathogenic UBA1 mutations and reports variant allele frequency and interpretation.",
+  "clinical_context": "This test is ordered when clinicians suspect VEXAS syndrome — an adult-onset autoinflammatory disorder most commonly affecting older males — because detection of somatic UBA1 variants establishes the diagnosis, helps distinguish VEXAS from other rheumatologic, hematologic, or infectious causes of systemic inflammation, and can influence management decisions (e.g., immunosuppressive therapy, hematology referral). It is mainly a diagnostic and prognostic molecular test rather than a screening assay.",
+  "common_use_cases": [
+    "Evaluation of an older male with unexplained chronic systemic inflammation (fever, elevated inflammatory markers) and cytopenias to confirm suspected VEXAS.",
+    "Workup of refractory relapsing polychondritis or treatment-resistant vasculitis when VEXAS is in the differential.",
+    "Assessment of patients with macrocytic anemia, neutropenia or thrombocytopenia accompanied by systemic inflammatory features and bone marrow vacuolization.",
+    "Clarifying diagnosis in patients with overlapping autoimmune/hematologic features to guide subspecialty management (rheumatology/hematology)."
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with recurrent fevers, new-onset relapsing polychondritis, unexplained macrocytic anemia and elevated CRP despite corticosteroids — clinician orders 0500U to detect somatic UBA1 variants and confirm VEXAS.",
+    "A 72-year-old male with chronic neutropenia, recurrent skin nodules and pulmonary infiltrates unresponsive to antibiotics and standard immunosuppression — bone marrow biopsy shows vacuolated myeloid precursors; 0500U ordered on peripheral blood to identify UBA1 mutation.",
+    "A 65-year-old male with steroid-dependent systemic inflammation and progressive cytopenias where differentiation between myelodysplastic syndrome and VEXAS will alter management — targeted UBA1 sequencing via 0500U is requested."
+  ],
+  "related_diagnoses": [
+    "R50.9 - Fever, unspecified",
+    "D72.8 - Other specified disorders of white blood cells (used for unexplained cytopenias/hematologic abnormalities)",
+    "M35.8 - Other specified systemic involvement of connective tissue (used for systemic inflammatory/autoimmune presentations)",
+    "D53.9 - Nutritional anemia, unspecified / or D64.9 - Anemia, unspecified (used when macrocytic anemia is present)",
+    "M94.1* - Relapsing polychondritis (use the appropriate code for polychondritis when clinically documented)"
+  ],
+  "billing_considerations": "0500U is a PLA molecular diagnostic code; payers vary in coverage — many require documentation of medical necessity (clinical presentation, prior workup). Common denials stem from lack of documented indication, ordering of a more expensive panel when a targeted UBA1 test would suffice, or incorrect use of germline vs somatic testing codes. Verify payer-specific coverage policies and whether the lab is considered in-network; some payers require prior authorization. Avoid double-billing for the same analyte if a broader NGS panel includes UBA1 (panels may be billed instead of the PLA if the panel is performed).",
+  "documentation_requirements": "Medical record should include: clinical indication and signs/symptoms prompting UBA1 testing (e.g., fever, relapsing polychondritis, cytopenias), relevant lab results (CBC, inflammatory markers), prior diagnostic studies (bone marrow findings if available), specimen type and collection details, informed consent if required by the lab for somatic testing, and documentation of how results will impact management to support medical necessity.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (when the performing lab is different from the billing entity) — use per payer rules.",
+    "91 - Repeat clinical diagnostic laboratory test (when a repeat test is clinically indicated and documented).",
+    "RT/LT not applicable for laboratory tests but may be seen mistakenly — avoid using place-of-service limb modifiers for molecular assays.",
+    "Modifiers 26/TC generally not used for standalone laboratory clinical tests (26/TC apply to physician service components and technical component respectively; verify payer rules)."
+  ],
+  "frequency_limitations": "No universal Medicare national coverage determination specific to VEXAS/UBA1 exists; frequency limits are payer-dependent. Re-testing is generally considered medically necessary only if there is a clear change in clinical status, treatment response, or initial test was non-diagnostic due to inadequate specimen; routine repeats without documented reason are likely to be denied. Prior authorization may be required by some payers.",
+  "typical_settings": [
+    "Reference molecular diagnostic laboratories / commercial commercial labs",
+    "Academic medical center molecular pathology labs",
+    "Hospital outpatient laboratory or pathology services",
+    "Specimen collected in physician office or outpatient clinic and sent to performing lab"
+  ]
+}

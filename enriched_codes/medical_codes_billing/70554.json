@@ -1,0 +1,40 @@
+{
+  "code": "70554",
+  "short_description": "Fmri brain by tech",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 70554 is reported for functional magnetic resonance imaging (fMRI) of the brain. It covers acquisition of task- or stimulus-based MR sequences (typically BOLD sequences) used to map regional brain function (language, motor, sensory, memory, etc.) and the associated interpretive services when performed for a clinically indicated purpose.",
+  "clinical_context": "fMRI is used to identify and localize eloquent cortex preoperatively (for tumor resection, epilepsy surgery, vascular malformation surgery) or to evaluate functional organization after injury. It complements structural MRI by showing task-related changes in blood oxygenation that correlate with neuronal activity and helps surgeons minimize post-operative deficits and plan interventions.",
+  "common_use_cases": [
+    "Pre-surgical language mapping in a patient with a left frontal brain tumor to guide resection boundaries",
+    "Motor mapping prior to resection of a peri-rolandic glioma to preserve motor cortex",
+    "Pre-operative evaluation for epilepsy surgery to determine lateralization/localization of language or motor function",
+    "Functional assessment when structural imaging does not clearly explain neurological deficits and mapping will influence clinical management"
+  ],
+  "example_scenarios": [
+    "A 52-year-old right-handed patient with a left temporal lobe glioma is scheduled for surgical resection. Neurosurgeon requests language and memory fMRI to map eloquent cortex and plan a safe surgical corridor.",
+    "A 28-year-old with medically refractory focal epilepsy being considered for anterior temporal lobectomy. fMRI motor and language tasks are ordered to determine hemispheric dominance and cortical relationship to the seizure focus.",
+    "A 45-year-old with an arteriovenous malformation near the precentral gyrus undergoes fMRI motor mapping to identify motor cortex prior to embolization or resection."
+  ],
+  "related_diagnoses": [
+    "C71.9 - Malignant neoplasm of brain, unspecified (brain tumor)",
+    "G40.909 - Epilepsy, unspecified, not intractable, without status epilepticus (epilepsy for surgical evaluation)",
+    "I63.9 - Cerebral infarction, unspecified (post-stroke functional assessment / mapping in select cases)",
+    "G44.1 - Vascular headache, not typical but may be associated when mapping required (less common)",
+    "D33.9 - Benign neoplasm of brain, unspecified (e.g., low-grade glioma for resection planning)"
+  ],
+  "billing_considerations": "Verify payer policies: many payers cover fMRI for pre-surgical mapping when documentation demonstrates it will change management; some consider certain indications investigational (e.g., psychiatric or purely research uses) and deny. Determine whether to bill global (no modifier), technical component (TC) when facility/technologist provides acquisition, or professional component (26) when only interpretation by radiologist. fMRI may be reported in addition to structural MRI (70551–70553) if sequences are distinct and medically necessary — however, some payers bundle; check local/contractual edits. Common denials arise from inadequate documentation of medical necessity, absence of a supervising/performing physician interpretation note, or billing research/clinical trial procedures without appropriate trial modifiers/certification.",
+  "documentation_requirements": "Order with specific clinical indication and statement that fMRI will influence management (e.g., surgical planning). Document the tasks/stimuli used (language, motor, sensory, memory), technical parameters/sequences performed, who performed (technologist) and supervised scans, radiologist's interpretation describing activation maps and their relation to lesions, and final clinical correlation/impact on surgical plan. If part of research, include IRB approval and trial identifiers and use appropriate clinical trial modifiers or coding as required. Retain images and activation maps in PACS.",
+  "common_modifiers": [
+    "TC - Technical component: when facility or imaging center bills only the technical part (scanner/technologist).",
+    "26 - Professional component: when billing only the radiologist's interpretation/report.",
+    "59 or XS - Distinct procedural service: when fMRI is performed and billed on same day as another MRI and payer requires separation (use cautiously and document separate and distinct medical necessity).",
+    "Q0 / Q1 - Clinical trial modifiers: when fMRI is part of a covered clinical trial, follow payer guidance for trial reporting (use only when appropriate and supported by trial documentation)."
+  ],
+  "frequency_limitations": "Coverage/frequency varies by payer. Medicare and many commercial plans consider fMRI medically necessary primarily for pre-surgical mapping (tumor/epilepsy/lesion near eloquent cortex) and may not cover repeated fMRI without clear new indication. Routine surveillance or repeated mapping without change in clinical status is often denied. Always check local coverage determinations and prior authorization requirements; many payers require prior authorization for fMRI.",
+  "typical_settings": [
+    "Hospital outpatient imaging center (radiology department)",
+    "Dedicated outpatient MRI center/ambulatory imaging facility",
+    "Academic medical center or tertiary care center performing pre-surgical planning",
+    "Children's hospitals or epilepsy centers (pediatric fMRI for surgical planning)"
+  ]
+}

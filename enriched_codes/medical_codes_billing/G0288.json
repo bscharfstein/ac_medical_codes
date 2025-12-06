@@ -1,0 +1,42 @@
+{
+  "code": "G0288",
+  "short_description": "\"Recon, cta for surg plan \"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "G0288 describes the reconstruction of computed tomographic angiography (CTA) data specifically performed to support surgical planning. This includes advanced post-processing such as 3-D reconstructions and bone modeling when performed, and represents image post-processing and generation of reformatted images derived from acquired CTA datasets rather than the acquisition itself.",
+  "clinical_context": "This service is performed when detailed anatomic visualization from CTA source data is required to plan an invasive or reconstructive procedure (for example endovascular aneurysm repair, carotid endarterectomy, complex vascular bypass, or intracranial aneurysm repair). The reconstruction improves surgical road-mapping, device sizing, access planning and intraoperative decision-making by providing multiplanar, 3-D, or bone-subtracted views not routinely provided in standard axial images.",
+  "common_use_cases": [
+    "Preoperative planning for endovascular aneurysm repair (EVAR) of an abdominal or thoracic aortic aneurysm",
+    "Surgical planning for carotid endarterectomy or stenting in patients with high-grade carotid stenosis",
+    "Pre-procedural mapping for peripheral arterial interventions (angioplasty/stent placement) requiring vessel sizing and assessment of runoff",
+    "Neurosurgical planning for intracranial aneurysm clipping or endovascular coiling requiring 3-D vascular anatomy",
+    "Orthopedic/trauma cases where bone modeling from CTA data aids combined vascular and skeletal surgical planning"
+  ],
+  "example_scenarios": [
+    "A 72-year-old male with a 6.2 cm infrarenal abdominal aortic aneurysm is scheduled for EVAR; the vascular surgeon requests CTA reconstructions with vessel centerline and 3-D modeling to measure neck length/diameter and iliac access for graft sizing — G0288 is billed for the reconstruction.",
+    "A 68-year-old female with symptomatic high-grade right internal carotid artery stenosis undergoes CTA; the surgeon requests bone-subtracted 3-D reconstructions to assess plaque morphology and plan endarterectomy — reconstruction billed with G0288.",
+    "A 55-year-old patient with a complex intracranial aneurysm on CTA prior to coiling requires high-resolution 3-D rotational reconstructions and vessel roadmap for catheter navigation planning — G0288 used for the post-processing reconstruction."
+  ],
+  "related_diagnoses": [
+    "Abdominal aortic aneurysm (I71.4) — pre-op EVAR planning",
+    "Thoracic aortic aneurysm (I71.3) — thoracic EVAR or open repair planning",
+    "Carotid artery stenosis (I65.2x) — planning carotid endarterectomy/stenting",
+    "Peripheral arterial disease / critical limb ischemia (I70.2x) — planning peripheral interventions",
+    "Cerebral aneurysm (I67.1) — neurosurgical or endovascular planning"
+  ],
+  "billing_considerations": "G0288 is a post-processing/reconstruction code and many payers treat it differently: some payers allow separate payment (often with 26/TC split), others consider advanced reconstructions bundled into the primary CTA acquisition CPT or into a surgical procedure and deny separate payment. Some payers prefer CPT codes 76376/76377 for 3-D reconstructions instead of G0288; check individual payer policy. Common denials arise when reconstruction is billed without documentation of surgical planning necessity, when billed on the same claim as a procedure that bundles imaging post-processing, or when the payer requires that the reconstruction be requested by the surgeon/ordering provider. Verify whether the payer requires an order/operative plan and prior authorization before billing separately.",
+  "documentation_requirements": "Medical record must include: the clinical indication and specific need for reconstruction (e.g., surgical planning for EVAR), the ordering provider/request for surgical planning reconstructions, description of the reconstruction technique and software used (e.g., 3-D, MPR, bone modeling), the source CTA study and accession number, a radiologist/technologist report that documents findings from the reconstruction and how it impacted surgical planning, date/time of service, and personnel who performed the reconstruction. For payers that separate professional/technical components, documentation must support who performed and interpreted the reconstruction.",
+  "common_modifiers": [
+    "26 — Professional component: used when billing only the physician interpretation portion (if payer allows split billing)",
+    "TC — Technical component: used when facility bills only the technical component (software/processing) and payer accepts separate technical billing",
+    "59 or XS — Distinct procedural service: used cautiously when reconstructions are unusually distinct from the primary imaging acquisition; verify payer policy because these modifiers are frequently scrutinized",
+    "Q6 or other facility-specific modifiers — where applicable per payer for distinguishing facility services"
+  ],
+  "frequency_limitations": "Most payers require documented medical necessity for each reconstruction and may limit payment to one reconstruction per surgical episode unless clinical change justifies repeat reconstructions. Medicare and many commercial carriers may require prior authorization for high-cost surgical planning imaging or restrict separate payment when the reconstruction is considered inherent to the primary CTA or bundled into the surgical procedure. Check Local Coverage Determinations (LCDs) and individual payer policies for specific frequency and authorization rules.",
+  "typical_settings": [
+    "Hospital outpatient radiology / imaging center",
+    "Inpatient hospital radiology (preoperative planning)",
+    "Freestanding outpatient imaging centers",
+    "Office-based radiology when owned/operated by the surgical practice (if payer allows separate billing)",
+    "Ambulatory surgery centers (for pre-op planning, though many ASCs do not perform advanced reconstructions onsite)"
+  ]
+}

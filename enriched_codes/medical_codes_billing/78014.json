@@ -1,0 +1,40 @@
+{
+  "code": "78014",
+  "short_description": "Thyroid imaging w/blood flow",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78014 describes a nuclear medicine thyroid study that includes imaging of thyroid blood flow (perfusion) as well as static imaging and quantitative uptake measurements using a radiopharmaceutical. The procedure typically produces dynamic (blood flow) images followed by planar/static images and percent uptake calculations to evaluate thyroid function and anatomy.",
+  "clinical_context": "This test is used to assess thyroid physiology and anatomy when hyperthyroidism, thyroid nodules, or abnormal thyroid function tests are present. Blood flow images help distinguish causes of thyrotoxicosis (for example, increased flow in Graves disease versus low flow in subacute thyroiditis) and uptake measurements quantify iodine or technetium uptake to guide treatment (including radioiodine therapy) and surgical planning.",
+  "common_use_cases": [
+    "Evaluation of suspected hyperthyroidism/thyrotoxicosis to differentiate causes (e.g., Graves disease vs thyroiditis).",
+    "Pre-therapeutic assessment and quantitative uptake measurement before radioiodine (I-131) therapy.",
+    "Characterization and functional assessment of a solitary or multinodular thyroid nodule.",
+    "Postoperative or post-treatment assessment when persistent or recurrent thyroid tissue/function is suspected."
+  ],
+  "example_scenarios": [
+    "A 45-year-old woman with palpitations, weight loss, suppressed TSH and elevated free T4; physician orders a thyroid scan with blood flow to distinguish Graves disease (expect increased flow and diffusely increased uptake) from thyroiditis (reduced uptake).",
+    "A 62-year-old man with a toxic multinodular goiter and elevated uptake on prior testing is scheduled for radioiodine therapy; the nuclear medicine team performs 78014 to obtain current percent uptake measurements to calculate therapeutic I-131 dose.",
+    "A 35-year-old patient with a palpable solitary thyroid nodule and indeterminate ultrasound; a thyroid scan with blood flow is obtained to determine if the nodule is 'hot' (functioning) or 'cold' (nonfunctioning) to aid management decisions."
+  ],
+  "related_diagnoses": [
+    "Hyperthyroidism / Thyrotoxicosis (e.g., Graves disease, toxic nodular goiter)",
+    "Thyroid nodule(s) / Solitary thyroid nodule",
+    "Subacute (de Quervain) thyroiditis / Painful thyroiditis",
+    "Evaluation prior to radioiodine therapy or post-treatment surveillance of thyroid cancer residues"
+  ],
+  "billing_considerations": "This is a nuclear medicine procedure often billed with separate technical (TC) and professional (26) components as appropriate. Radiopharmaceuticals and handling/administration fees may be billed separately (payer-specific; confirm HCPCS requirements with payers). Common denials arise from lack of documented medical necessity, missing signed order, failure to append TC/26 when facility or interpreting physician split components are required, and improper bundling with other nuclear thyroid services. Some payers bundle related thyroid imaging/uptake codes—check local coverage determinations (LCDs) and payer policies for bundling with 78012/78013 or other thyroid procedures. Use modifier -59 (or X{E,P,S} family) only when a distinct, separate imaging service is performed the same day and clearly documented.",
+  "documentation_requirements": "Documented signed order and clinical indication; relevant history and abnormal thyroid function tests that justify the study; radiopharmaceutical name, dose, lot number and time(s) of administration; timing of uptake measurements (e.g., 4- and/or 24-hour readings if applicable); description of dynamic blood flow images and static images; quantitative uptake values and how they were calculated; final interpreted report with comparative imaging if available; identity of interpreting physician and whether service billed is professional (26) or technical (TC).",
+  "common_modifiers": [
+    "26 — Professional component (when only the physician interpretation is billed)",
+    "TC — Technical component (when only facility/technical portion is billed)",
+    "59 (or XU/XE/XP/XR) — Distinct procedural service when another procedure on same day is unrelated and separately necessary (use with caution per payer policy)",
+    "76 — Repeat procedure by same physician (if legitimately repeated the same day)",
+    "77 — Repeat procedure by another physician (if legitimately repeated the same day)"
+  ],
+  "frequency_limitations": "Medicare and commercial payers typically require documentation of medical necessity; there is no universal numeric frequency limit but repeat studies are subject to payer review unless clinical change justifies repetition. Uptake studies often require specific time points (for iodine uptake, 4- and 24-hour measurements are common) — deviating from accepted protocols should be documented. Check payer LCDs and medical policy for limits on repeat testing and requirements for radiopharmaceutical billing.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine / radiology department",
+    "Freestanding outpatient imaging center with nuclear medicine capability",
+    "Nuclear medicine department within an ambulatory surgery center (if available)",
+    "Large endocrinology clinics or physician offices that maintain nuclear medicine capabilities or contract with imaging services"
+  ]
+}

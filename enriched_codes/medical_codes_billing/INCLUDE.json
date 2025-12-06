@@ -1,0 +1,42 @@
+{
+  "code": "INCLUDE",
+  "short_description": "the following CPT and HCPCS codes:",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "The entry \"INCLUDE\" is not a valid CPT or HCPCS code; it appears to be a placeholder indicating that specific CPT/HCPCS radiology codes should be provided. In general, the Radiology and Imaging Services category covers diagnostic and interventional imaging procedures (plain radiographs, CT, MRI, ultrasound, nuclear medicine, and image-guided interventions) and includes both professional (interpretation) and technical (equipment/technologist) components.",
+  "clinical_context": "Radiology/imaging services are used to visualize anatomy and pathology to aid diagnosis, guide treatment, and monitor response. They address a wide range of clinical conditions (trauma, infection, neoplasm, vascular disease, musculoskeletal complaints) and are often pivotal in emergency, inpatient, and outpatient decision-making. Imaging plays a role in triage, staging, procedural guidance, and surveillance.",
+  "common_use_cases": [
+    "Acute chest pain evaluation with chest x-ray and/or CT angiography to assess for pneumonia, pneumothorax, or pulmonary embolism (CT-PE protocol).",
+    "Neurologic symptoms (acute stroke or head trauma) with non-contrast head CT and/or MRI to identify hemorrhage, ischemia, or mass effect.",
+    "Back pain or radicular symptoms with lumbar spine MRI to evaluate disk herniation, nerve compression, or degenerative disease.",
+    "Abdominal pain with abdominal/pelvic CT with or without contrast to evaluate appendicitis, diverticulitis, obstruction, or intra-abdominal abscess.",
+    "Screening and surveillance imaging such as screening mammography or DEXA bone density testing."
+  ],
+  "example_scenarios": [
+    "A 68-year-old with sudden-onset slurred speech and right-sided weakness arrives at the ED — an emergent non-contrast CT head followed by CTA is ordered to evaluate for hemorrhage and large vessel occlusion.",
+    "A 45-year-old falls off a ladder and presents with severe hip pain and inability to bear weight — pelvis and hip radiographs are ordered to assess for femoral neck or intertrochanteric fracture.",
+    "A 52-year-old with progressive lower back pain radiating to the left leg despite conservative care — lumbar MRI with and without contrast is ordered to evaluate for disc herniation and nerve root compression."
+  ],
+  "related_diagnoses": [
+    "R07.9 - Chest pain, unspecified (commonly associated with chest x-ray / CT chest)",
+    "M54.5 - Low back pain (commonly associated with lumbar spine MRI/radiographs)",
+    "S06.0X0A - Concussion without loss of consciousness, initial encounter (head CT/MRI)",
+    "I63.9 - Cerebral infarction, unspecified (stroke evaluation with CT/MRI/CTA)",
+    "Z12.31 - Encounter for screening mammogram for malignant neoplasm of breast"
+  ],
+  "billing_considerations": "Because \"INCLUDE\" is not billable, specific CPT/HCPCS codes must be selected. For radiology codes, always determine whether the claim is for the professional component (modifier 26) or technical component (modifier TC) and bill appropriately; facility claims typically include only the technical component. Watch bundling rules: many radiology services are mutually exclusive or bundled (e.g., plain films bundled into a larger service) — consult CPT guidelines and payer-specific bundling edits (NCCI, LCDs). Common denial reasons: lack of documented medical necessity, missing or incorrect ICD-10 linkage, absence of a valid order, incorrect modifier use (missing 26/TC or using 59 improperly), and frequency rule violations. Prior authorization may be required for advanced imaging (MRI, CT, PET) by many commercial payers and some Medicare Advantage plans. Contrast material charges and IV administration may be billed separately depending on payer rules and the specific CPT/HCPCS codes used.",
+  "documentation_requirements": "A valid signed order that includes clinical indication and relevant history, documentation of medical necessity (symptoms, prior conservative therapy, or clinical status), written or electronically signed radiology report with interpretation and impression, date/time of service, identity of interpreting physician, retention of images, and comparison studies if available. If contrast is used, document indication, type/amount of contrast, any premedication, informed consent (if applicable), and post-procedure monitoring notes. For procedures requiring anesthesia or sedation, include anesthesia documentation. Retain proof of prior authorization when required.",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when billing physician interpretation separately",
+    "TC - Technical component (equipment, technologist) for facility or imaging center billing",
+    "59 - Distinct procedural service (use with caution for separate imaging services when appropriate)",
+    "76 - Repeat procedure by same physician (same day) when clinically indicated",
+    "77 - Repeat procedure by another physician (same day) when clinically indicated"
+  ],
+  "frequency_limitations": "Frequency limits vary by payer and procedure. Medicare and many payers have specific policies (Local Coverage Determinations/LCDs) — examples include DEXA scanning typically allowed every 24 months (or sooner in specific circumstances), screening mammography frequency per program (annual or biennial depending on policy), and limits on repeat advanced imaging without new clinical indication. Many commercial payers require prior authorization for MRI/CT/PET and may deny duplicate studies performed within short intervals without documentation of changed clinical status. Always check payer-specific medical necessity and frequency policies before scheduling.",
+  "typical_settings": [
+    "Hospital outpatient radiology department (emergency/outpatient imaging)",
+    "Freestanding imaging centers / independent diagnostic testing facilities (IDTFs)",
+    "Physician office-based imaging (e.g., office ultrasound, X-ray when available)",
+    "Ambulatory surgery centers (for image-guided procedures and intraoperative imaging)"
+  ]
+}

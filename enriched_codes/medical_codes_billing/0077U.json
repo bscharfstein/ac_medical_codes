@@ -1,0 +1,40 @@
+{
+  "code": "0077U",
+  "short_description": "Ig paraprotein qual bld/ur",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0077U is a proprietary/temporary clinical laboratory (\"U\") code describing a qualitative assay to detect immunoglobulin paraprotein (monoclonal immunoglobulin or light chain) in blood and/or urine. The test identifies the presence (qualitative positive/negative) of an M-protein or abnormal monoclonal light chains used in the diagnosis or monitoring of monoclonal gammopathies.",
+  "clinical_context": "This assay is performed when there is clinical suspicion of a plasma cell dyscrasia (for example multiple myeloma, MGUS, or AL amyloidosis) or when patients present with unexplained anemia, hyperproteinemia, renal dysfunction, neuropathy or bone pain. It is used as a diagnostic adjunct or monitoring tool to detect monoclonal immunoglobulins that indicate clonal plasma cell proliferation and to guide further diagnostic testing (SPEP/IFE, serum free light chains, bone marrow biopsy).",
+  "common_use_cases": [
+    "Initial workup for suspected monoclonal gammopathy when SPEP/IFE results are equivocal or unavailable",
+    "Evaluation of unexplained hyperproteinemia or elevated total protein on basic labs",
+    "Assessment of suspected AL (light-chain) amyloidosis or light-chain cast nephropathy in patients with progressive renal dysfunction",
+    "Monitoring for recurrence or persistence of monoclonal protein in patients with known multiple myeloma or MGUS when used as part of a testing algorithm"
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient with persistent normocytic anemia, bone pain, and an elevated total protein on CMP: the clinician orders the qualitative Ig paraprotein blood/urine assay to detect a monoclonal immunoglobulin as part of the initial myeloma workup.",
+    "A 57-year-old patient with rapidly rising serum creatinine and proteinuria: the nephrologist orders the qualitative paraprotein test on urine and serum to look for monoclonal light chains consistent with possible light-chain cast nephropathy.",
+    "A 72-year-old patient previously diagnosed with MGUS undergoing surveillance: clinician orders the qualitative paraprotein test to assess for appearance or change in monoclonal protein that would prompt further quantitative testing or hematology referral."
+  ],
+  "related_diagnoses": [
+    "C90.0 — Multiple myeloma",
+    "D47.2 — Monoclonal gammopathy of undetermined significance (MGUS)",
+    "AL amyloidosis (light-chain amyloidosis) — clinical condition",
+    "Unexplained hyperproteinemia / abnormal serum protein (clinical finding)",
+    "Renal dysfunction suspected due to monoclonal light chains (clinical context)"
+  ],
+  "billing_considerations": "0077U is a proprietary/temporary (\"U\") laboratory code—coverage and payment vary widely by payer and may require payer-specific documentation or prior authorization. Verify whether the payer treats this assay as a stand‑alone reimbursable test or bundles it with other paraprotein testing (SPEP, immunofixation, serum free light chains). Common denial reasons include lack of documented medical necessity, missing or incorrect specimen type (serum vs urine), and billing the test concurrently with similar modalities without clear reflex/algorithm justification. For Medicare, check local coverage determinations (LCDs) and whether the test is payable under Part B or considered investigational/not reasonable and necessary. If the service was performed by a reference lab, follow payer rules for rendering/provider IDs and use of -90 when applicable.",
+  "documentation_requirements": "Medical record must document a clear clinical indication and medical necessity (signs, symptoms, or prior abnormal tests prompting the assay), ordering provider, specimen type(s) and collection date/time, test result and interpretation, comparison to prior results when relevant, and any subsequent clinical plan or referrals based on the result. If the test is a reflex or part of an algorithm (e.g., ordered after abnormal SPEP), document the triggering result and the reflex policy. Keep laboratory accession/chain-of-custody records and CLIA certification information for the performing lab.",
+  "common_modifiers": [
+    "-TC (Technical component) — when billing only the laboratory technical component separately (rare; most labs bill full service)",
+    "-26 (Professional component) — if a separate professional interpretation/report is billed by a physician/laboratory",
+    "-90 (Reference laboratory) — when a performing/reference lab is different from the billing entity (used by some payers)",
+    "-91 (Repeat clinical diagnostic laboratory test) — when the exact same test is repeated on the same day and payer allows this modifier (use with caution and document medical necessity)"
+  ],
+  "frequency_limitations": "Frequency and medical necessity requirements are payer dependent. Medicare and many commercial payers may limit routine screening use and require documentation of symptomatic or diagnostic indications; routine surveillance frequency (e.g., asymptomatic screening) is often not supported. If used for monitoring known disease, payers may allow periodic testing (interval depends on disease status—often monthly to quarterly for active disease, less frequent for stable MGUS). Check payer LCDs and policy bulletins for explicit frequency limits and prior authorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient laboratory / pathology",
+    "Reference / commercial specialty laboratory (send-out)",
+    "Oncology/hematology clinic (specimen collection and send-out)",
+    "Nephrology clinic when evaluating suspected light-chain kidney disease"
+  ]
+}

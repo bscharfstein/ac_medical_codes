@@ -1,0 +1,39 @@
+{
+  "code": "75580",
+  "short_description": "N-invas est c ffr sw aly cta",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 75580 describes noninvasive, software-based fractional flow reserve derived from coronary computed tomographic angiography (FFR-CT) performed in conjunction with coronary CT angiography (CCTA). It represents the computational physiologic assessment of coronary lesion significance from CT image data (vendor/software analysis and physician interpretation), not an invasive catheter-based FFR measurement.",
+  "clinical_context": "FFR-CT is used to assess the physiologic significance of coronary artery stenoses identified (or suspected) on CCTA, helping to distinguish lesions causing ischemia from those that are hemodynamically insignificant. It is commonly used in patients with stable chest pain or intermediate lesions on noninvasive imaging to guide management (medical therapy vs invasive coronary angiography/PCI) and can reduce unnecessary invasive procedures when clinical and anatomic findings are equivocal.",
+  "common_use_cases": [
+    "Patient with stable chest pain and intermediate (40–70%) stenosis on CCTA where the functional significance is unclear.",
+    "Equivocal stress test or myocardial perfusion imaging combined with anatomic findings on CCTA requiring physiologic correlation.",
+    "Triage tool to avoid invasive coronary angiography in patients with suspected CAD but noncritical lesions on CTA.",
+    "Pre-procedural planning in patients with multivessel disease when deciding whether revascularization is likely to be beneficial."
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old man with exertional chest discomfort undergoes CCTA that shows a 50% stenosis in the proximal left anterior descending artery; FFR-CT is requested to determine whether the lesion is flow‑limiting before recommending invasive angiography.",
+    "A 57‑year‑old woman has atypical chest pain and a borderline abnormal stress test; CCTA identifies a moderate mid‑right coronary artery lesion and the cardiologist orders FFR‑CT to assess physiologic impact and decide between medical therapy and referral for PCI.",
+    "A 70‑year‑old diabetic patient with chronic stable angina has multiple noncritical stenoses on CCTA; FFR‑CT is used to determine which lesion(s) are ischemia‑producing to guide targeted revascularization planning."
+  ],
+  "related_diagnoses": [
+    "I20.9 - Angina pectoris, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "R07.9 - Chest pain, unspecified",
+    "I25.110 - Atherosclerotic heart disease of native coronary artery with unstable angina (when appropriate clinical context exists)"
+  ],
+  "billing_considerations": "75580 is a procedure code for CT‑derived FFR analysis and is typically billed only when CCTA data have been acquired and processed by an FDA‑cleared/authorized FFR‑CT service. Payer coverage is variable — many payers require prior authorization, documentation that CCTA was performed (and the report/images are available), and a clinical indication showing need for physiologic assessment. Common denials occur when CCTA data are not submitted, the FFR‑CT is performed without an appropriate clinical indication, or the payer considers the service investigational. Technical (TC) vs professional (26) component billing applies if the imaging center and interpreting physician bill separately. Be aware that some payers bundle FFR‑CT into the CCTA payment or require the use of specific primary CCTA CPT codes (ensure you append 75580 only when allowed). Avoid billing 75580 in addition to invasive FFR codes (these are distinct services).",
+  "documentation_requirements": "Medical record must include: clinical indication and symptoms prompting testing; CCTA acquisition report and dated images (DICOM) used for FFR‑CT processing; name/version of FFR‑CT vendor/software; transmission/processing log (if third‑party vendor used); the FFR‑CT report with vessel/segment FFR values and the interpreting physician's signed interpretation; correlation of FFR results with anatomy and recommended management plan; prior authorization documentation when required.",
+  "common_modifiers": [
+    "26 - Professional component (when physician interpretation is billed separately from the technical component)",
+    "TC - Technical component (when the facility/equipment/vendor bills the technical portion)",
+    "59 - Distinct procedural service (rare; only if an unrelated, separate procedure is performed the same day and documentation supports distinctness)",
+    "52 - Reduced services (if a limited analysis was performed and payer guidance allows reduced reporting)"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer. Many commercial and Medicare contractors require that FFR‑CT be medically necessary (symptoms, equivocal noninvasive testing or intermediate lesions on CCTA) and may limit repeat testing (commonly not warranted within 6–12 months unless new/worsening symptoms). Because some carriers consider FFR‑CT investigational, prior authorization is recommended to reduce denials.",
+  "typical_settings": [
+    "Hospital outpatient radiology/cardiac imaging department",
+    "Independent outpatient imaging center with cardiac CT capability",
+    "Tertiary care/cardiology centers that manage CAD patients and use advanced imaging",
+    "Multispecialty cardiology practices that acquire CCTA and submit for third‑party FFR‑CT processing"
+  ]
+}

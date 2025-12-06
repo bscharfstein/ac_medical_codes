@@ -1,0 +1,40 @@
+{
+  "code": "0192U",
+  "short_description": "Jk gnotyp slc14a1 exon 9",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0192U is a proprietary molecular laboratory (PLA) code for a DNA‑based genotyping assay that targets exon 9 of the SLC14A1 gene to determine Kidd (JK) blood group alleles. The test reports specific nucleotide variants in exon 9 that define Jk(a)/Jk(b) or Jk-null phenotypes and is used to resolve serologic typing discrepancies and to inform transfusion or prenatal management.",
+  "clinical_context": "SLC14A1 encodes the Kidd blood group antigens. Genotyping of exon 9 is performed when serologic testing is inconclusive, when patients have been recently transfused, when there are weak or variant Kidd antigen expressions, or in prenatal settings to assess risk of hemolytic disease of the fetus/newborn. The result guides selection of antigen‑compatible blood, management of alloimmunization, and counseling in pregnancy.",
+  "common_use_cases": [
+    "Resolve discrepant or nonreactive serologic Kidd (Jk) typing, especially after recent transfusion.",
+    "Workup of alloantibodies or suspected transfusion reaction where Kidd antibodies are suspected.",
+    "Prenatal evaluation when maternal Kidd alloantibody is present and fetal antigen status will affect management.",
+    "Donor or recipient typing when weak/variant Kidd antigen expression is suspected (e.g., transfusion or transplant planning)."
+  ],
+  "example_scenarios": [
+    "Pregnant patient with a history of anti‑Jka antibody on prenatal screen: provider orders SLC14A1 exon 9 genotyping on paternal sample (or fetal sample/cell‑free DNA if validated) to determine fetal risk and guide antenatal monitoring.",
+    "Hospitalized patient with a positive antibody screen and recent transfusion; serologic typing for Kidd antigens is inconclusive. Molecular genotyping of SLC14A1 exon 9 is ordered to determine true Kidd antigen status for compatible blood selection.",
+    "Blood donor with weak serologic reactivity for Jk antigen is genotyped by SLC14A1 exon 9 analysis to classify the donor as Jk(a), Jk(b), or Jk‑null for donor registry and transfusion safety."
+  ],
+  "related_diagnoses": [
+    "Alloimmune hemolytic anemia / prior transfusion reaction (e.g., D59.9 — hemolytic anemia, unspecified; history of transfusion reaction)",
+    "Suspicious or positive antibody screen (e.g., Z51.89 as encounter context for transfusion or antibody management) — used as clinical context rather than specific requirement",
+    "Pregnancy with maternal red cell alloimmunization (e.g., maternal isoimmunization; clinical descriptor rather than prescriptive ICD requirement)",
+    "Pre‑transfusion testing / blood group incompatibility concerns (clinical context for testing)"
+  ],
+  "billing_considerations": "0192U is a PLA/proprietary molecular test code; coverage and reimbursement are payer‑specific. Verify whether the performing laboratory bills the full service or splits professional (26) and technical (TC) components — many reference labs bill globally. Common denial reasons include lack of documented medical necessity (e.g., no prior positive/discrepant antibody or transfusion history), billing a redundant test (duplicate molecular testing or prior equivalent genotyping), or using the incorrect CPT/PLA code when the lab actually performs a broader SLC14A1 panel or full gene sequencing. Some payers require prior authorization for molecular/genetic testing and have LCDs that restrict coverage to specific indications. If testing is done by a reference lab, use modifier 90 or the reference lab billing practice per payer rules.",
+  "documentation_requirements": "Medical record must include: clinical indication/medical necessity (e.g., discrepant serology, positive antibody screen, transfusion reaction, prenatal alloimmunization), ordering clinician signature, specimen type and collection date, prior relevant serology or transfusion history, informed consent for genetic testing when required by state/payer, and the laboratory report with test methodology, exon targeted (exon 9), variant/allele calls, interpretation of antigen phenotype, and any limitations of the assay.",
+  "common_modifiers": [
+    "26 — professional component (only if the reporting laboratory separates interpretation/physician professional service from technical processing)",
+    "TC — technical component (only if the payer allows splitting components and lab bills TC separately)",
+    "90 — reference laboratory (when tests are performed by an outside laboratory and payer requires the modifier)",
+    "91 — repeat clinical diagnostic laboratory test (used when the exact same test is repeated on the same date of service for monitoring or confirmation, per payer rules)",
+    "59 — distinct procedural service (rare; only if a distinct, separate service is being performed the same day and documentation supports it)"
+  ],
+  "frequency_limitations": "Payers commonly limit repeat genotyping unless new clinical circumstances arise (e.g., new transfusion since last test, new discrepant serology, or pregnancy requiring fetal determination). Medicare and many commercial payers require documentation of medical necessity and may deny repetitive testing without clear change in clinical status. Prior authorization may be required for molecular/genetic tests depending on payer policy.",
+  "typical_settings": [
+    "Reference molecular or transfusion medicine laboratories",
+    "Hospital blood bank / transfusion service (hospital outpatient or inpatient settings)",
+    "Specialized prenatal clinics or maternal‑fetal medicine practices",
+    "Independent commercial genetic testing laboratories"
+  ]
+}

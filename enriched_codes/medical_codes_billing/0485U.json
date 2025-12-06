@@ -1,0 +1,41 @@
+{
+  "code": "0485U",
+  "short_description": "Onc sol tum cfdna&rna ngs gm",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0485U represents a proprietary clinical laboratory test that performs comprehensive next-generation sequencing (NGS) of circulating tumor cell-free DNA (cfDNA) and cell-free RNA (cfRNA) from a blood (liquid biopsy) specimen to detect genomic alterations in solid tumors. The assay typically reports single nucleotide variants, indels, copy number changes and fusions/rearrangements (the RNA component) and is used to identify actionable somatic mutations, resistance mechanisms, and biomarkers for targeted therapy or clinical trial enrollment.",
+  "clinical_context": "This test is used in oncology to noninvasively profile tumor-derived nucleic acids when tissue biopsy is unavailable, inadequate, risky, or to capture tumor heterogeneity and emerging resistance after therapy. It is commonly ordered for patients with advanced or metastatic solid tumors to guide targeted therapy selection, monitor treatment response or identify mechanisms of acquired resistance (e.g., after progression on targeted agents). The RNA component improves detection of gene fusions and expressed rearrangements that may be missed by DNA-only panels.",
+  "common_use_cases": [
+    "Initial molecular profiling of metastatic solid tumor when tissue biopsy is not feasible or insufficient",
+    "Identification of actionable driver mutations or gene fusions to select targeted therapy or clinical trial enrollment",
+    "Assessment of acquired resistance mutations after clinical progression on targeted therapy",
+    "Comprehensive genomic profiling to supplement tissue NGS when discordant or incomplete",
+    "When serial monitoring of genomic alterations is needed (treatment response or minimal residual disease surveillance) — if supported by payer and clinical context"
+  ],
+  "example_scenarios": [
+    "A 67-year-old patient with metastatic non-small cell lung cancer (NSCLC) and insufficient tissue for molecular testing: clinician orders 0485U to detect EGFR, ALK, ROS1, BRAF, MET exon 14 skipping or other actionable alterations to guide first-line targeted therapy.",
+    "A 58-year-old patient with metastatic colorectal cancer progressing on anti-EGFR therapy: 0485U is ordered to detect emerging RAS mutations or HER2 amplifications and to evaluate potential clinical trial options.",
+    "A 45-year-old patient with anaplastic-looking carcinoma and high operative risk for biopsy: liquid biopsy NGS with DNA+RNA is ordered to detect RET, NTRK or other fusions that would be actionable and may not be detectable on DNA-only testing."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung (NSCLC)",
+    "C18.9 - Malignant neoplasm of colon, unspecified (colorectal cancer)",
+    "C50.919 - Malignant neoplasm of unspecified site of unspecified female breast (breast cancer)",
+    "C61 - Malignant neoplasm of prostate (prostate cancer)",
+    "C79.9 - Secondary malignant neoplasm of unspecified site (metastatic disease)"
+  ],
+  "billing_considerations": "0485U is a proprietary/PLA-type laboratory test code and is billed by the performing CLIA-certified laboratory. Payers vary widely in coverage — many cover cfDNA NGS for advanced/metastatic disease, when tissue is not available, or for therapy selection; others deny for routine surveillance or early-stage disease. Common denials arise from lack of documented medical necessity (no metastatic/advanced diagnosis, testing too soon after a previous identical test), failure to obtain prior authorization, or billing duplicate molecular tests for the same indication (tissue NGS plus overlapping cfDNA testing without justification). Check for payer-specific guidance on bundling rules: some payers disallow concurrent payment for the same genomic targets tested by another panel or by tumor tissue testing unless clinically justified. Do not separately bill for specimen collection charges if the lab’s agreement or payer policy bundles them into the test payment. Ensure the performing lab is enrolled appropriately with payers and that the correct HCPCS/CPT/PLA code is used as required by each payer.",
+  "documentation_requirements": "To support medical necessity and payment, the record should include: (1) clinical indication and staging (e.g., metastatic disease, progression on therapy), (2) specific reason for ordering cfDNA+RNA testing (e.g., insufficient tissue, suspected fusion not detected on DNA only), (3) relevant prior pathology/tissue NGS results if available, (4) prior and current systemic therapies with dates and response/progression data, (5) signed laboratory requisition and informed consent for genomic testing if required by institution/payer, (6) specimen type and collection date, and (7) final laboratory report with method, gene list/panel content, variants detected with interpretation and clinical significance, and recommended targeted therapies or clinical trials when applicable.",
+  "common_modifiers": [
+    "26 (Professional component) — rarely used for laboratory-only PLA tests; may apply if a physician performs and bills an interpretive service separate from the lab technical component.",
+    "TC (Technical component) — applicable if billing only the laboratory technical component separate from a physician interpretation (uncommon for reference labs that bill bundled services).",
+    "91 (Repeat clinical diagnostic laboratory test) — used when the exact same test is repeated on the same patient within a short time period and payer accepts modifier 91 (document clinical rationale for repeat testing).",
+    "90 (Reference laboratory) — occasionally used when a service is performed by a reference laboratory on behalf of another provider (payer-dependent)."
+  ],
+  "frequency_limitations": "There is no universal frequency limit; Medicare and commercial payer policies differ. Many LCDs/MolDX policies limit cfDNA NGS to patients with advanced/metastatic disease or when tissue is unavailable, and consider repeat testing medically necessary primarily for disease progression or change in clinical status. Routine serial testing for surveillance without clear clinical indication is often noncovered. Prior authorization is commonly required — verify specific payer LCDs and policy language on timing and repeat testing intervals.",
+  "typical_settings": [
+    "Independent CLIA-certified reference laboratories and specialty molecular labs",
+    "Hospital outpatient laboratory / academic medical center molecular pathology labs",
+    "Oncology clinics or physician offices (specimen collection only; testing performed by reference lab)",
+    "Comprehensive cancer centers and clinical trial sites for enrollment screening"
+  ]
+}

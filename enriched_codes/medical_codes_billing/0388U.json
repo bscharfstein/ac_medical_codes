@@ -1,0 +1,39 @@
+{
+  "code": "0388U",
+  "short_description": "Onc nonsm cll lng ca 37 gen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0388U is a Proprietary Laboratory Analyses (PLA) molecular diagnostic code for a targeted 37‑gene genomic panel designed for non‑small cell lung cancer (NSCLC). The test sequences a defined set of cancer‑relevant genes to identify somatic alterations (eg, single nucleotide variants, small insertions/deletions, selected copy number changes and/or fusions depending on the assay) to guide targeted therapy, prognosis, and clinical trial eligibility.",
+  "clinical_context": "This panel is performed to characterize the tumor's actionable genomic alterations in patients with NSCLC (most commonly adenocarcinoma) so clinicians can select FDA‑approved targeted therapies, consider off‑label targeted agents, or identify clinical trial options. It is used at initial molecular workup of advanced/metastatic disease and when resistance/emergent mutations are suspected after progression on targeted therapy. Results may impact systemic therapy choice, use of targeted agents, and enrollment in precision oncology trials.",
+  "common_use_cases": [
+    "Initial molecular profiling of newly diagnosed advanced/metastatic non‑small cell lung cancer to identify actionable driver mutations.",
+    "Testing of tumor tissue (or validated plasma) when selecting targeted therapy (eg, EGFR, ALK, ROS1, BRAF alterations).",
+    "Evaluation for resistance mechanisms after progression on targeted agents (eg, secondary EGFR mutations, MET amplification).",
+    "Confirmatory profiling to determine clinical trial eligibility requiring specific genomic alterations."
+  ],
+  "example_scenarios": [
+    "A 64‑year‑old never‑smoker with newly diagnosed stage IV lung adenocarcinoma: the oncologist orders a comprehensive 37‑gene assay to identify actionable mutations to guide first‑line targeted therapy versus chemotherapy/immunotherapy.",
+    "A 58‑year‑old patient with EGFR‑mutant NSCLC who progressed after first‑line EGFR TKI: the clinician orders the 37‑gene panel on a re‑biopsy (or plasma) to detect secondary resistance mutations such as T790M or MET amplification.",
+    "A 70‑year‑old with metastatic poorly differentiated non‑small cell lung cancer and limited tissue available: the oncologist orders the validated 37‑gene panel on the available specimen to maximize chance of finding actionable alterations for treatment decisions or trial enrollment."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "C34.11 - Malignant neoplasm of upper lobe, right bronchus or lung",
+    "C34.12 - Malignant neoplasm of upper lobe, left bronchus or lung",
+    "C34.31 - Malignant neoplasm of lower lobe, right bronchus or lung",
+    "C34.91 - Malignant neoplasm of unspecified part of right bronchus or lung"
+  ],
+  "billing_considerations": "0388U is a PLA code (proprietary molecular diagnostic) reported by the performing/ordering laboratory; verify payer coverage policies for proprietary panels—many payers require prior authorization and specific medical necessity criteria (eg, metastatic/advanced disease or progression). Medicare contractors and commercial payers may have differing payment rules for PLA codes; confirm whether the performing lab bills directly or the ordering physician bills as a reference lab service. Common denials arise from lack of documented medical necessity (eg, early‑stage disease without rationale), missing pathology report, or multiple overlapping panels billed on the same specimen (bundling/duplication). Also check whether reflex testing or single‑gene testing was already paid; some payers deny if an allowed single‑gene test was recently performed and the panel duplicatively claims the same targets.",
+  "documentation_requirements": "Medical record should include: (1) pathology report confirming NSCLC histology/subtype, (2) clinical indication (staging/therapy selection/progression), (3) specimen type, collection date and adequacy, (4) prior molecular testing and results (if any), (5) physician order/consent for genomic testing when required, and (6) documentation of how results will impact management (eg, planned targeted therapy or clinical trial enrollment). Ensure CLIA‑certified performing laboratory name, address, and CLIA number appear on the lab report.",
+  "common_modifiers": [
+    "90 — Reference laboratory: used when the billing provider is a referring physician/practice and the test was performed by an outside laboratory that will not bill the payer directly.",
+    "91 — Repeat clinical diagnostic laboratory test: used if an exact test is repeated on the same patient during a short interval and payer allows repeat testing; use cautiously and document clinical justification.",
+    "59 (or XU) — Distinct procedural service: rarely used but may be applied if two different, unrelated laboratory services are performed on the same day and payer requires separation; use only when services are truly distinct and supported by documentation."
+  ],
+  "frequency_limitations": "Payers commonly restrict broad molecular panels to specific clinical intervals—eg, once at initial metastatic diagnosis and again only with documented disease progression or change in treatment plan. Medicare and many commercial policies require medical necessity (metastatic/advanced disease, selection of targeted therapy or trial eligibility) and may not pay routine repeat panels unless new clinical information justifies repeat testing. Always check the payer’s molecular oncology panel policy and prior authorization rules.",
+  "typical_settings": [
+    "Reference or commercial molecular diagnostics laboratory (send‑out)",
+    "Hospital or academic medical center molecular pathology laboratory",
+    "Outpatient oncology clinic (specimen collection with send‑out testing)",
+    "Hospital outpatient laboratory or pathology department"
+  ]
+}

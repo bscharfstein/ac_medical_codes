@@ -1,0 +1,41 @@
+{
+  "code": "A9570",
+  "short_description": "Indium In-111 auto WBC",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9570 is a HCPCS Level II code for Indium-111 labeled autologous white blood cells (WBC), diagnostic, reported per study dose. It identifies the radiopharmaceutical agent prepared by labeling a patient's own white blood cells with Indium-111 for nuclear medicine imaging to localize infection or inflammation.",
+  "clinical_context": "Indium-111 autologous WBC scans are performed to detect and localize sites of infection or inflammatory processes (for example, occult osteomyelitis, prosthetic joint infection, abdominal/pelvic abscesses, or fever of unknown origin) when conventional imaging is inconclusive. The labeled WBC radiopharmaceutical is administered and serial imaging is obtained to identify focal radiotracer accumulation consistent with leukocyte accumulation at infectious/inflammatory sites.",
+  "common_use_cases": [
+    "Evaluation of suspected osteomyelitis when MRI/CT are inconclusive or contraindicated",
+    "Assessment of suspected prosthetic joint infection or hardware-related infection",
+    "Localization of abdominal or pelvic abscess (e.g., postoperative or diverticular abscess)",
+    "Investigation of fever of unknown origin or occult infection in immunocompromised patients",
+    "Differentiation of infection vs sterile inflammation in complex postoperative patients"
+  ],
+  "example_scenarios": [
+    "A 62-year-old diabetic patient with persistent foot ulcer and equivocal MRI for underlying osteomyelitis: an Indium-111 WBC study is ordered to confirm or exclude active osteomyelitis.",
+    "A 70-year-old patient with a painful, swollen knee prosthesis and elevated inflammatory markers but nondiagnostic joint aspiration: an Indium-111 labeled WBC scan is obtained to evaluate for prosthetic joint infection.",
+    "A 45-year-old postoperative patient with fever and leukocytosis where CT suggests a possible deep pelvic collection but cannot definitively localize active infection: Indium-111 WBC imaging is used to localize the infectious focus."
+  ],
+  "related_diagnoses": [
+    "M86.9 - Osteomyelitis, unspecified",
+    "T84.5XXA - Infection and inflammatory reaction due to internal joint prosthesis, initial encounter",
+    "R50.9 - Fever, unspecified (fever of unknown origin)",
+    "K65.9 - Peritonitis, unspecified / Intra-abdominal abscess (K65.x/K66.x related codes)",
+    "A41.9 - Sepsis, unspecified organism (when localizing source of infection)"
+  ],
+  "billing_considerations": "A9570 is a radiopharmaceutical (drug) code and is typically billed in addition to the nuclear medicine procedure CPT codes that report the imaging study. Payers differ: many Medicare contractors pay separately for the radiopharmaceutical using the A-code, while some commercial payers may bundle drug costs into the technical component or the global facility fee. Common denials occur for missing medical necessity documentation, lack of linkage to the imaging/procedure CPT, incorrect or missing NDC/lot number/dose information, duplicate billing, or failure to support why alternative imaging was not adequate. Ensure correct billing entity (supplier vs facility) — suppliers of the radiopharmaceutical may bill the A-code while the facility bills the procedure codes. Some payers require preauthorization for repeat or nonstandard indications.",
+  "documentation_requirements": "Order and indication for the Indium-111 WBC study, relevant prior imaging results and rationale for nuclear medicine study, signed informed consent when required, documentation of blood draw and WBC labeling procedure (time of collection, labeling method, lot numbers), dose administered (activity in microcuries/MBq), route and time of administration, radiopharmaceutical manufacturer and NDC/lot number, patient monitoring notes, imaging acquisition times and views, final radiology/nuclear medicine report with interpretation and correlation to clinical findings, and any contemporaneous physician justification for repeat studies.",
+  "common_modifiers": [
+    "JW - Drug amount discarded: report when a portion of a single-dose vial was discarded (used with A9570 when applicable)",
+    "TC - Technical component: applies to the associated nuclear medicine imaging CPT when the facility bills only the technical component (note: A9570 itself is a drug code and typically not appended with TC/26, but the related imaging CPT may use TC/26)",
+    "26 - Professional component: applies to the physician's interpretation of the imaging study (again, for the CPT imaging code rather than the A-code)",
+    "59 - Distinct procedural service: rarely used to indicate separate and distinct services when another procedure might otherwise be considered bundled; use with caution and only when documentation supports a distinct service"
+  ],
+  "frequency_limitations": "Medicare and many payers consider one radiopharmaceutical dose per imaging study; repeat dosing or repeat studies require clinical justification. Routine repeat A9570 charges within a short interval may trigger medical review or prior authorization requirements. Some payers require documentation of trial of other imaging modalities or clinical rationale for multiple studies; local coverage determinations (LCDs) may impose more specific frequency/medical necessity criteria.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department",
+    "Freestanding imaging centers / independent diagnostic testing facilities (IDTFs)",
+    "Inpatient hospital setting when performed for acute diagnostic localization",
+    "Specialized physician offices with nuclear medicine capability (less common)"
+  ]
+}

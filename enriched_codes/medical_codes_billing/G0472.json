@@ -1,0 +1,40 @@
+{
+  "code": "G0472",
+  "short_description": "Hep c screen high risk/other",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "HCPCS code G0472 is used to report a screening test for Hepatitis C virus (HCV), generally representing an HCV antibody screening performed for individuals considered high-risk or as otherwise indicated by payer policy. The code is intended to represent a screening-level laboratory service (typically a serologic anti-HCV test) rather than diagnostic or confirmatory HCV RNA testing.",
+  "clinical_context": "HCV screening is performed to detect prior or current infection early so that patients can be linked to confirmatory testing, counseling, treatment, and monitoring to prevent liver disease progression and transmission. It is commonly used for population-based screening (e.g., persons with known risk factors, some birth-cohort screening recommendations, or other payer-specified screening programs) and serves as the first step before reflex RNA testing or further diagnostic workup when antibody is positive.",
+  "common_use_cases": [
+    "Screening persons with documented behavioral or exposure risk factors (e.g., history of injection drug use, intranasal drug use, receipt of blood transfusion before 1992).",
+    "One-time or targeted screening programs for birth cohorts or high-prevalence populations per payer or public health guidance.",
+    "Screening when asymptomatic patient has unexplained elevated liver enzymes (ALT/AST) where HCV is in the differential.",
+    "Screening during intake at substance use disorder treatment programs, needle exchange programs, or community outreach clinics."
+  ],
+  "example_scenarios": [
+    "A 52-year-old patient with a history of prior intravenous drug use presents for primary care and the clinician orders HCV screening to determine prior exposure; G0472 is billed as the screening HCV antibody test.",
+    "A 35-year-old patient undergoing enrollment in a substance use treatment program is asymptomatic but has documented high-risk behavior; the clinic performs HCV antibody screening and bills G0472.",
+    "A 68-year-old patient with mildly elevated ALT and no known cause receives HCV screening as part of workup for liver enzyme elevation; the screening antibody is billed under G0472 (with reflex to RNA if positive)."
+  ],
+  "related_diagnoses": [
+    "Z11.59 - Encounter for screening for other viral diseases (used for screening encounters)",
+    "Z11.3 - Encounter for screening for infections with a predominantly sexual mode of transmission (may be used for STD/HCV screening contexts)",
+    "R74.0 - Nonspecific elevation of levels of transaminase and lactic acid dehydrogenase (reason to screen for HCV)",
+    "Z72.51 - High-risk sexual behavior (supporting risk factor for screening)",
+    "B18.2 - Chronic viral hepatitis C (used after positive screening and diagnosis established)"
+  ],
+  "billing_considerations": "Payer policies vary: some payers (including Medicare contractors historically) require use of the G0472 screening code for covered HCV screening benefits, while other payers or labs may prefer CPT laboratory codes (e.g., HCV antibody CPT codes). Confirm payer-specific coding rules. Documented medical necessity or risk factors may be required for coverage in non-universal screening policies; lack of documented risk or incorrect use when the test is ordered for diagnostic rather than screening purposes is a common reason for denial. If antibody screening is positive, confirmatory HCV RNA testing (CPT codes for molecular/Viral RNA) is billed separately. Avoid double-billing the same service with both a CPT and a G-code for the same specimen; follow payer guidance on which code to submit. Claims also may be denied if the ordering provider is not enrolled/eligible, or if patient eligibility (e.g., Medicare Part B vs. other coverage) does not allow the service under a screening benefit.",
+  "documentation_requirements": "Medical record should include the reason for screening (e.g., specific risk factors, population screening program, birth-year cohort), the ordering provider's signed order, date/time of specimen collection, test performed and method, test result, and any follow-up plan (e.g., plan for confirmatory HCV RNA testing if antibody-positive). For public-health or programmatic screening, documentation of program enrollment or outreach encounter should be retained. If payer requires it, document that the patient met the payer's coverage criteria (e.g., listed risk factors, age cohort, pregnancy).",
+  "common_modifiers": [
+    "QW - Indicates CLIA waived test (used when applicable to identify waived point-of-care HCV antibody tests)",
+    "90 - Reference laboratory (if the performing lab is an outside/reference lab where required by payer to indicate testing performed elsewhere)",
+    "91 - Repeat clinical diagnostic laboratory test (used if the same test is repeated on the same day to confirm results per payer policy)",
+    "59 or XU - Distinct procedural service modifier (rare; only when legitimately billing a distinct separate service on same date and payer accepts modifier use)"
+  ],
+  "frequency_limitations": "Coverage frequency varies by payer. Some payers cover one-time screening for targeted populations (e.g., baby boomers) and periodic screening for ongoing high-risk exposures; more recent USPSTF/CDC guidance expanded universal adult screening recommendations, but payer adoption varies. Medicare and other payers may limit coverage unless documentation of risk or program eligibility is present; check local Medicare Administrative Contractor (MAC) and individual payer policies for specific frequency limits and medical necessity criteria.",
+  "typical_settings": [
+    "Physician office / outpatient clinic",
+    "Hospital outpatient laboratory or clinic",
+    "Public health clinics / community screening events",
+    "Substance use disorder treatment centers and needle exchange programs"
+  ]
+}

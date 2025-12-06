@@ -1,0 +1,41 @@
+{
+  "code": "0343U",
+  "short_description": "Onc prst8 xom aly 442 sncrna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA 0343U is a clinical laboratory molecular diagnostic test code that describes a prostate cancer-related oncologic assay that analyzes a panel of 442 small non‑coding RNAs (sncRNA) from patient specimen(s) to provide prognostic/predictive information about prostate disease biology. The service covers laboratory processing, analytic measurement of the sncRNA panel (per the manufacturer's methodology), and generation of a reported score or interpretation intended to inform clinical management decisions.",
+  "clinical_context": "This assay is used in the evaluation and risk stratification of men with suspected or known prostate disease (e.g., elevated PSA, abnormal DRE, or biopsy-proven prostate cancer) to help predict tumor behavior, guide decisions about the need for biopsy, active surveillance, or definitive therapy, or to provide additional prognostic information beyond traditional clinical factors. It functions as an advanced molecular diagnostic test that complements clinical, laboratory, and pathologic data to support individualized patient care.",
+  "common_use_cases": [
+    "Assessment of a patient with borderline or modestly elevated PSA to help determine whether to proceed with prostate biopsy.",
+    "Risk stratification of a patient with low- or intermediate-risk prostate cancer to support a decision between active surveillance and definitive treatment.",
+    "Post-biopsy prognostic assessment to help refine estimates of tumor aggressiveness and guide multidisciplinary treatment planning.",
+    "When conventional clinical and pathologic risk factors are inconclusive and additional molecular information is sought to guide management.",
+    "As part of a second‑opinion or tumor board review when genomic profiling is requested to inform individualized therapy decisions."
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with a PSA of 6.2 ng/mL and a prior negative prostate biopsy — clinician orders the 442-sncRNA assay to assess molecular risk and decide whether to repeat biopsy or pursue MRI-targeted biopsy.",
+    "A 68-year-old man with biopsy-proven Gleason 3+3 (Grade Group 1) prostate adenocarcinoma — physician orders the sncRNA panel to determine if molecular findings support continued active surveillance versus recommending definitive therapy.",
+    "A 70-year-old man with newly diagnosed intermediate-risk prostate cancer where traditional clinical staging is indeterminate — molecular assay performed to refine prognosis and assist shared decision-making about treatment intensity."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "R97.2 - Elevated prostate specific antigen [PSA]",
+    "N40 - Benign prostatic hyperplasia",
+    "Z85.46 - Personal history of malignant neoplasm of prostate",
+    "R94.5 - Abnormal results of tumor markers (when used to document abnormal molecular test findings)"
+  ],
+  "billing_considerations": "0343U is a proprietary/PLA molecular laboratory code and many payers treat such tests under molecular diagnostic or genomic test coverage policies; prior authorization is commonly required. Payers may deny as experimental/investigational if the test lacks payer-specific coverage (LCD/NCD) or if documentation of medical necessity is insufficient. Do not bundle with specimen procurement codes—molecular assays are billed separately from biopsy or radiology procedures, but verify payer rules regarding global surgical packages. Some payers require demonstration that less expensive or guideline-recommended testing was considered first. Claims may need to be submitted to a reference laboratory (modifier 90) when applicable, and many commercial plans negotiate payment directly with test manufacturers, so reimbursement and allowed amounts can vary widely.",
+  "documentation_requirements": "Medical record must include: clinical indication (e.g., elevated PSA, biopsy result, risk stratification question), ordering clinician identity and signature, relevant prior tests (PSA values, biopsy/Gleason grade, imaging reports), specimen type and collection date, signed informed consent if required by test manufacturer or institution, and the laboratory report with numeric score/interpretation and a clear statement of how the result will or did impact clinical management. Maintain CLIA certification details for performing lab and copy of test methodology/validation if requested by payer.",
+  "common_modifiers": [
+    "90 - Reference laboratory (when the test is performed by an outside/reference lab and payer requests modifier to indicate that fact)",
+    "91 - Repeat clinical diagnostic laboratory test (when the exact same test is repeated on the same patient within a clinically justified short interval)",
+    "RT/LT - Not typically applicable for molecular lab codes but may be erroneously appended (avoid unless specifically required by payer)",
+    "52 - Reduced services (rarely appropriate; use only if test is partially performed and payer allows)"
+  ],
+  "frequency_limitations": "Frequency limits are payer‑specific; many payers restrict molecular prognostic testing to once per diagnostic episode or once per defined interval (e.g., once per biopsy episode or once per lifetime for initial risk stratification). Medicare and many commercial plans require medical necessity documentation and may deny repeated testing unless there is clear justification (change in clinical status, new biopsy, or new clinical question). Prior authorization is commonly needed.",
+  "typical_settings": [
+    "Reference/central laboratory (most common — test often performed at manufacturer or specialty lab)",
+    "Hospital outpatient laboratory (when hospital has validated platform or has contractual arrangement)",
+    "Urology clinic (specimen collection and send-out to reference lab)",
+    "Academic medical center molecular diagnostics lab"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "0382U",
+  "short_description": "Hyprphenylalninmia mntr quan",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0382U represents a proprietary laboratory analysis for the quantitative measurement used to monitor hyperphenylalaninemia (elevated phenylalanine levels). It is a targeted clinical laboratory test reported when a laboratory performs the specific proprietary assay to measure phenylalanine concentration for diagnosis or ongoing management of phenylalanine metabolism disorders.",
+  "clinical_context": "This test is used in the evaluation and longitudinal management of disorders of phenylalanine metabolism, most commonly phenylketonuria (PKU) and other forms of hyperphenylalaninemia. Accurate quantitative phenylalanine levels guide dietary therapy, pharmacologic treatment decisions (e.g., sapropterin, pegvaliase), and monitoring during pregnancy (maternal PKU) to prevent neurologic injury and teratogenicity. Results are interpreted alongside tyrosine levels, dietary intake, and treatment history.",
+  "common_use_cases": [
+    "Follow-up quantitative phenylalanine measurement after an abnormal newborn metabolic screen to confirm and stage hyperphenylalaninemia/PKU.",
+    "Routine monitoring of phenylalanine levels in a known PKU patient to guide dietary protein limits or pharmacologic therapy.",
+    "Frequent surveillance of phenylalanine levels in pregnant patients with PKU (maternal PKU) to maintain target concentrations and reduce fetal risk.",
+    "Assessment of treatment response after initiation or change of therapy (e.g., sapropterin responsiveness testing or dose adjustment).",
+    "Evaluation of an older child or adult with new neurologic or behavioral symptoms suspicious for untreated or undertreated hyperphenylalaninemia."
+  ],
+  "example_scenarios": [
+    "A 2-week-old infant has an abnormal newborn screen reporting elevated phenylalanine; the metabolic clinician orders a quantitative phenylalanine assay (0382U) to confirm the diagnosis and determine severity.",
+    "A 7-year-old child with classical PKU on dietary therapy has routine quarterly monitoring; the metabolic clinic orders a quantitative phenylalanine level (0382U) to adjust dietary protein allowances.",
+    "A 28-year-old woman with known PKU who is planning pregnancy requires weekly phenylalanine measurements (0382U) during preconception and the first trimester to ensure levels remain in the safe target range."
+  ],
+  "related_diagnoses": [
+    "E70.0 - Classical phenylketonuria",
+    "E70.1 - Hyperphenylalaninemia (other)",
+    "E70.2 - Hyperphenylalaninemia, unspecified",
+    "Z13.220 - Encounter for screening for metabolic disorders (use when applicable for abnormal screen follow-up)",
+    "O99.89 - Other specified diseases and conditions complicating pregnancy, childbirth and the puerperium (maternal metabolic disorder monitoring - specify as appropriate)"
+  ],
+  "billing_considerations": "0382U is a PLA (proprietary laboratory) code; many payers have specific coverage and reimbursement policies for PLA codes and may require mapping to a test name or prior authorization. Common denials occur when the test is billed in addition to a newborn screening bundle (many newborn screens are capitated/bundled) or when documentation does not support medical necessity (routine screening without indication). Laboratories must ensure CLIA certification and that the test is listed in their test compendium submitted to payers. Avoid duplicate billing with general amino acid panels or other phenylalanine assays; check payer LCDs and contract terms for bundling rules and whether a more general CPT code (e.g., amino acid quantitation panels) is preferred by the payer.",
+  "documentation_requirements": "Order and laboratory report must include patient identifiers, specimen type and collection date/time, numeric phenylalanine result with units and reference range, assay method (e.g., LC-MS/MS) or proprietary test name, ordering clinician name and indication/diagnosis supporting medical necessity (e.g., abnormal newborn screen, PKU management, pregnancy), prior phenylalanine levels if monitoring, and any treatment changes or clinical notes that justify frequency of testing. For pregnancy-related testing, document gestational age and rationale for intensified monitoring.",
+  "common_modifiers": [
+    "TC - Technical component (if billing only the laboratory technical component separate from professional interpretation)",
+    "26 - Professional component (if a pathologist/clinical chemist provides separate interpretive services and is billed separately)",
+    "91 - Repeat clinical diagnostic laboratory test (used when repeat testing is medically necessary within a short time frame; follow payer rules)",
+    "QW - CLIA-waived test (only if applicable; most proprietary quantitative assays are not CLIA-waived)"
+  ],
+  "frequency_limitations": "Frequency is determined by clinical guidelines and payer medical necessity policies: newborn confirmatory testing is performed promptly after an abnormal screen; infants may require frequent (weekly to monthly) monitoring during therapy initiation, with spacing to every 1–3 months in stable children and every 3–12 months in stable adults. Many payers require justification for more frequent testing (e.g., pregnancy, therapy change). Prior authorization may be required for high-frequency monitoring or for certain proprietary assays; check payer-specific LCDs/coverage policies.",
+  "typical_settings": [
+    "Hospital outpatient clinical chemistry or molecular laboratory",
+    "Reference/centralized metabolic testing laboratory",
+    "Pediatric metabolic clinic or tertiary care center",
+    "Physician office or outpatient laboratory with phlebotomy and send-out to a reference lab"
+  ]
+}

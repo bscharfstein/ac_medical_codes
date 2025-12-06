@@ -1,0 +1,39 @@
+{
+  "code": "0089U",
+  "short_description": "Onc mlnma prame & linc00518",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0089U is a proprietary laboratory analysis (PLA) molecular diagnostic test that measures expression of the PRAME gene and the long non-coding RNA LINC00518 (typically by RT‑PCR or equivalent RNA expression assay) to aid assessment of pigmented skin lesions for malignant potential. The result is reported as expression/marker status used as an adjunct to clinical and dermoscopic evaluation to help stratify risk for melanoma and guide biopsy/management decisions.",
+  "clinical_context": "This assay is used in dermatology and dermatopathology as an adjunctive, non‑invasive or tissue-based molecular test when the clinical or dermoscopic appearance of a pigmented lesion is equivocal. It addresses diagnostic uncertainty between benign nevi and malignant/suspicious melanocytic lesions, helping clinicians decide whether immediate biopsy/excision is warranted or whether conservative monitoring is reasonable. It does not replace histopathology but supplements pre‑biopsy triage and management.",
+  "common_use_cases": [
+    "Evaluation of an atypical pigmented lesion where clinical and dermoscopic findings are indeterminate and physician seeks additional objective data to decide on biopsy vs surveillance",
+    "Triage of lesions in cosmetically or functionally sensitive sites (face, hands, feet) where invasive biopsy would have high morbidity",
+    "Assessment of a changing or new pigmented lesion in a patient with multiple atypical nevi to prioritize lesions for biopsy",
+    "Adjunct testing when initial histopathology is equivocal and additional molecular information is requested (depending on lab protocols)"
+  ],
+  "example_scenarios": [
+    "A 45‑year‑old patient with a 6 mm asymmetric pigmented macule on the cheek with equivocal dermoscopic features; the dermatologist orders the PRAME/LINC00518 assay (0089U) to help decide whether to perform an excisional biopsy.",
+    "A 32‑year‑old patient with multiple atypical nevi and a single new pigmented lesion on the sole; because surgical biopsy on the sole would be morbid, the clinician orders the molecular expression test to determine if immediate biopsy is necessary.",
+    "A patient with a previously biopsied lesion that returned borderline histology (atypical melanocytic proliferation); the clinician orders additional molecular testing (including PRAME/LINC00518) per laboratory protocol to aid final diagnosis and management."
+  ],
+  "related_diagnoses": [
+    "D22.9 - Melanocytic nevi, unspecified",
+    "D03.9 - Melanoma in situ, unspecified",
+    "C43.9 - Malignant melanoma of skin, unspecified",
+    "D23.9 - Other benign neoplasm of skin, unspecified",
+    "R23.9 - Changes in skin and subcutaneous tissue, unspecified"
+  ],
+  "billing_considerations": "0089U is a PLA (proprietary lab) molecular code; coverage is payer‑specific and many payers consider such assays investigational or require prior authorization and documentation of medical necessity. The performing (billing) CLIA‑certified lab typically bills the PLA code; if specimens are sent to a reference lab, use modifier 90 as appropriate. Common denial reasons: lack of documentation of clinical uncertainty/indication, test considered experimental/investigational by the payer, missing preauthorization, or duplicate testing without justification. Ensure correct ordering provider and CLIA lab identification on claims; do not assume Medicare national coverage — check local coverage determinations and commercial policy. When both a biopsy and this molecular test are performed, each service may be billed separately if supported by documentation (but review payer bundling rules).",
+  "documentation_requirements": "Medical record should include: detailed lesion description (size, location, clinical/dermoscopic findings), rationale for ordering the test (clinical uncertainty, intent to avoid biopsy, change in lesion), informed consent if applicable, date and method of specimen collection (adhesive patch vs tissue), ordering clinician signature, lab report with method and result, and documentation of how results affected clinical management. For payer audit, include photos/dermoscopy images and prior lesion history when available.",
+  "common_modifiers": [
+    "90 - Reference laboratory: when the test is performed and billed by an outside/reference laboratory rather than the ordering facility/provider",
+    "91 - Repeat clinical diagnostic laboratory test: when the same test is repeated on the same patient to confirm results (use per payer rules)",
+    "59 - Distinct procedural service: rarely used; may be applied if a separate unrelated service is performed the same day (use cautiously and only when criteria are met)"
+  ],
+  "frequency_limitations": "Payers that cover the test commonly limit use to once per lesion or require documentation that prior testing or clinical evaluation justifies repeat testing. Many commercial insurers require prior authorization and will deny repeat or surveillance testing without new clinical findings. Medicare coverage is variable; in many cases PLA assays are considered not reasonable and necessary unless local coverage guidance states otherwise—always verify specific payer medical necessity/frequency policies before ordering.",
+  "typical_settings": [
+    "Outpatient dermatology clinic (ordering and specimen collection via adhesive patch or referral)",
+    "Dermatopathology/molecular diagnostic reference laboratory (performing and billing the assay)",
+    "Hospital outpatient clinic or ambulatory surgical center when lesion sampling is performed in conjunction with other services",
+    "Teledermatology programs that arrange remote specimen collection and send to a CLIA lab"
+  ]
+}

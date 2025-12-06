@@ -1,0 +1,39 @@
+{
+  "code": "90677",
+  "short_description": "Pcv20 vaccine im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 90677 is the product code for the pneumococcal 20-valent conjugate vaccine (PCV20) administered intramuscularly. It identifies the vaccine product itself (not the administration service) used to immunize patients against 20 serotypes of Streptococcus pneumoniae to prevent invasive pneumococcal disease and pneumococcal pneumonia.",
+  "clinical_context": "PCV20 is given to provide active immunization against pneumococcal disease in adults and in patients with certain risk factors per ACIP guidance. It is used to reduce the incidence of invasive pneumococcal disease (bacteremia, meningitis) and pneumococcal pneumonia, and is part of routine preventive care for older adults and immunocompromised or high-risk individuals.",
+  "common_use_cases": [
+    "Routine pneumococcal immunization for adults aged ≥65 years as recommended by ACIP/CDC",
+    "Primary pneumococcal vaccination for adults 19–64 years with high-risk or immunocompromising conditions (e.g., asplenia, chronic renal failure, immunodeficiency)",
+    "Vaccination of adults who have not previously received any pneumococcal conjugate vaccine (to provide broad serotype coverage)",
+    "Replacement/upgrade of prior pneumococcal vaccine regimens per current ACIP guidance when PCV20 is appropriate"
+  ],
+  "example_scenarios": [
+    "An otherwise healthy 67-year-old patient presents for routine preventive care and receives a single dose of PCV20 (CPT 90677) intramuscularly in the deltoid as part of age-based pneumococcal vaccination.",
+    "A 54-year-old patient with chronic kidney disease stages 3–4 (N18.3–N18.4) who has never received pneumococcal conjugate vaccine receives PCV20 (90677) intramuscularly to provide protection against invasive pneumococcal disease.",
+    "A 40-year-old adult with a history of splenectomy (Z90.81) presents for immunization and is administered PCV20 (90677) intramuscularly because of increased pneumococcal risk."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization",
+    "J44.9 - Chronic obstructive pulmonary disease, unspecified (example of chronic lung disease putting patient at risk)",
+    "E11.9 - Type 2 diabetes mellitus without complications (example of chronic disease increasing pneumococcal risk)",
+    "N18.9 - Chronic kidney disease, unspecified (example high-risk condition)",
+    "Z90.81 - Acquired absence of spleen (asplenia/high-risk condition)"
+  ],
+  "billing_considerations": "90677 is a vaccine product code only; do not use it to report vaccine administration. Bill the appropriate immunization administration CPT code(s) separately (per payer rules) and use ICD-10 Z23 or an appropriate high-risk diagnosis. Verify payer coverage: Medicare Part B/Part D and commercial plans differ — historically pneumococcal vaccines for eligible adults are covered by Medicare Part B but policies can vary for new products. Common denials occur for: lack of supporting diagnosis (missing Z23 or high-risk code), improper sequencing/interval from prior pneumococcal vaccines, missing NDC/lot number submission if required, billing the product code when the service is bundled, or billing administration incorrectly. If an E/M is reported the same day for a separate problem, document distinct, medically necessary services and consider modifier 25 per payer rules.",
+  "documentation_requirements": "Medical record must include patient identifiers, vaccine product name and CPT (90677), manufacturer and NDC, lot number and expiration date, date and route (IM) and anatomical site (e.g., right deltoid), VIS version and date given, informed consent or patient agreement, indication/diagnosis supporting vaccination (e.g., Z23 or risk condition), name and title of person who administered the vaccine, and any counseling provided. If billing an E/M on the same day, clearly document separate, medically necessary evaluation unrelated to routine immunization.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable evaluation and management service on the same day as the vaccine administration (apply to E/M code, not the vaccine product code)",
+    "59 or XS/XS-like modifier - Rarely used; only when another procedural service is distinct and separate per payer rules (use with caution and proper documentation)",
+    "RT/LT - If payer requires laterality reporting for the administration site (most do not require for IM vaccines but some electronic systems capture site)"
+  ],
+  "frequency_limitations": "Follow current ACIP/CDC guidance for timing and sequencing of pneumococcal vaccines; in most adults PCV20 is given as a single dose when indicated. Coverage may be limited if the patient recently received PPSV23 or another conjugate vaccine — spacing and whether an additional PPSV23 is needed depends on prior vaccine history. Many payers require use of Z23 and may limit payment to one dose within a specified timeframe; always verify payer-specific medical necessity and coverage policies prior to billing.",
+  "typical_settings": [
+    "Physician office / primary care clinic",
+    "Public health clinics and community vaccination centers",
+    "Pharmacy-based immunization services (where state law permits and payer allows)",
+    "Hospital outpatient clinics and long-term care facilities"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "G0147",
+  "short_description": "\"Scr c/v cyto, automated sys\"",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "G0147 is an HCPCS G-code used to report a screening cervical or vaginal cytology (Pap) test that is collected in the provider's office and processed using an automated screening system. It specifically represents a screening (asymptomatic) cytology service using an automated method rather than manual slide screening and interpretation.",
+  "clinical_context": "This service is performed as a preventive screening test to detect precancerous cellular changes and early cervical cancer caused primarily by oncogenic human papillomavirus (HPV) infection. It is part of routine women's health care (well-woman visits) to identify cytologic abnormalities that require follow-up (colposcopy, biopsy, HPV testing) and thus plays a key role in early detection and prevention of cervical cancer.",
+  "common_use_cases": [
+    "Routine cervical cancer screening collected in the physician's office and sent to a lab that uses an automated screening system (e.g., automated thin-layer cytology screening).",
+    "Well-woman or preventive visit where an asymptomatic patient is due for cervical cytology screening per payer or guideline frequency.",
+    "Screening of high-risk patients (HIV+, immunosuppressed, prior abnormal Pap) when payer allows annual screening.",
+    "Community health clinic or outreach screening programs where specimens are collected on site and processed with automated cytology technology."
+  ],
+  "example_scenarios": [
+    "A 30-year-old woman presents for a routine well-woman exam; a Pap specimen is collected in the office and sent to the laboratory for automated cytology screening (billing G0147 with diagnosis Z12.4).",
+    "A 68-year-old Medicare beneficiary who is due for a screening Pap every 24 months has a cervical specimen collected in the physician's office and processed by the lab using an automated system — G0147 is billed and documented as a screening service.",
+    "A 35-year-old woman with HIV (considered high risk) receives an annual screening Pap collected in the clinic and processed via an automated cytology platform; the annual screening indication is documented to justify testing frequency."
+  ],
+  "related_diagnoses": [
+    "Z12.4 - Encounter for screening for malignant neoplasm of cervix",
+    "Z01.42 - Encounter for routine gynecological examination without abnormal findings",
+    "Z01.419 - Encounter for gynecological examination (general) (routine) (separate) without abnormal findings",
+    "N87.9 - Dysplasia of cervix uteri, unspecified (used when abnormalities are present and for follow-up care)",
+    "B20 - Human immunodeficiency virus [HIV] disease (when documenting high-risk status that justifies annual screening)"
+  ],
+  "billing_considerations": "G0147 is specifically for screening cytology processed using an automated system and should only be billed for asymptomatic screening. Do not bill G0147 if the test is diagnostic (symptoms, abnormal exam) — a diagnostic cytology or the appropriate CPT cytology codes should be used instead. Medicare historically covers screening Pap tests every 24 months (every 12 months for high-risk beneficiaries); billing more frequently without documented high-risk indication commonly results in denials as not medically necessary. Ensure correct ICD-10 screening codes (e.g., Z12.4) are used; using a symptom code may reclassify the service as diagnostic and change coverage/payment. If HPV testing is performed (co-testing or reflex testing), bill the appropriate HPV codes separately; verify payer rules about bundling/co-testing. Common denials arise from: missing or incorrect screening diagnosis codes, lack of documentation of collection/processing method, billing G0147 for manual (non-automated) cytology, or exceeding payer frequency limits.",
+  "documentation_requirements": "Document the date of collection, specimen type (cervical or vaginal), collection method, that this is a screening (asymptomatic) test and the screening indication (routine vs high-risk), patient age, lab accession number/result, name and credentials of ordering/provider, and whether the specimen was processed using an automated screening system. For beneficiaries receiving more frequent screening (e.g., annually), document high-risk status and the clinical rationale. Retain the lab report and any communication of results and follow-up instructions in the medical record.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable E/M service on the same date as the procedure (use when an E/M is reported in addition to the screening collection and properly documented)",
+    "59 or XS - Distinct procedural service (use cautiously and only when another distinct procedure is performed on the same day that is not normally bundled)",
+    "90 - Reference (outside) laboratory (use if the performing lab is an outside/reference lab distinct from the billing provider)",
+    "QW - CLIA waived test (rare for cytology; only if applicable and payer accepts this modifier)"
+  ],
+  "frequency_limitations": "Medicare coverage typically allows screening Pap tests every 24 months for most beneficiaries and annually for beneficiaries at high risk for cervical cancer (documented high-risk condition). Private payers may follow USPSTF guidance (cytology every 3 years for ages 21–65, or co-testing every 5 years for ages 30–65) or have their own frequency rules—verify individual plan policies. Medical necessity documentation is required for screening more frequently than allowed (e.g., annual for high-risk).",
+  "typical_settings": [
+    "Physician office (OB/GYN, family practice, internal medicine) where specimen is collected",
+    "Outpatient/community health clinics and federally qualified health centers (FQHCs)",
+    "Women's health clinics and family planning clinics",
+    "Hospital outpatient laboratory or independent/reference laboratory (processing site) — collection still often occurs in office/clinic"
+  ]
+}

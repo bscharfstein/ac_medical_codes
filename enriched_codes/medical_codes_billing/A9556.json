@@ -1,0 +1,40 @@
+{
+  "code": "A9556",
+  "short_description": "Ga67 gallium",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS A9556 denotes the radiopharmaceutical Gallium-67 (Ga-67) used for nuclear medicine imaging studies. It covers the supply of Ga-67 (radiolabeled agent) administered to a patient to localize sites of infection, inflammation, or certain tumors (e.g., lymphoma) as part of planar or SPECT imaging.",
+  "clinical_context": "Ga-67 imaging is used when cellular or biochemical localization of infection, inflammation or certain malignancies is needed and when other modalities (CT/MRI/PET) are inconclusive or not available. It helps detect and localize occult infection (including osteomyelitis), evaluate fever of unknown origin, and visualize lymphoma or other neoplastic lesions that concentrate gallium, thereby guiding diagnosis, treatment planning, or follow-up.",
+  "common_use_cases": [
+    "Evaluation of fever of unknown origin (FUO) when initial workup including CT/MRI is non-diagnostic",
+    "Localization of suspected chronic or multifocal infection such as osteomyelitis, especially in complex cases or when other nuclear agents are not appropriate",
+    "Staging or restaging of lymphoma when gallium uptake patterns are clinically indicated or when PET is unavailable",
+    "Assessment of inflammatory or granulomatous disease activity when targeted radiotracers are preferred"
+  ],
+  "example_scenarios": [
+    "A 62-year-old diabetic patient with persistent low-grade fever and negative blood cultures and CT chest/abdomen; Ga-67 scan is ordered to search for occult infection such as vertebral osteomyelitis or abscess.",
+    "A 45-year-old patient with newly diagnosed Hodgkin lymphoma in whom Ga-67 imaging is used (per local practice or lack of PET availability) to help stage the extent of disease prior to treatment initiation.",
+    "A 70-year-old patient with prosthetic joint and equivocal MRI findings; Ga-67 imaging is obtained to help identify ongoing prosthetic joint infection when other nuclear medicine agents are contraindicated."
+  ],
+  "related_diagnoses": [
+    "R50.9 - Fever, unspecified",
+    "M86.9 - Osteomyelitis, unspecified",
+    "C81.90 - Hodgkin lymphoma, unspecified, unspecified site",
+    "C83.9 - Non-Hodgkin lymphoma, unspecified",
+    "A41.9 - Sepsis, unspecified organism"
+  ],
+  "billing_considerations": "A9556 is a supply/drug HCPCS code for the radiopharmaceutical and is typically billed in addition to the nuclear medicine procedure CPT code for the imaging service; payers vary on whether the radiopharmaceutical is separately payable or bundled into the technical component. Verify payer-specific unit definition (per kit, per mCi, or per dose) and billing rules. Common denials result from lack of documented medical necessity, use when PET/CT is preferred by the payer, missing prior authorization, incorrect units or failing to report wasted drug (JW) when applicable. Some payers require preauthorization and may deny Ga-67 studies in favor of FDG-PET or other tracers.",
+  "documentation_requirements": "Order with clinical indication and relevant history, physician or authorized provider request, informed consent if required, radiopharmacy preparation record (dose, activity in mCi, lot number, expiration, initials of preparer), administration record (time, route, dose given, patient vitals if required), imaging report correlating findings to clinical question, and any prior authorization documentation. If doses are partially discarded, document amount discarded and reason to support JW/JZ modifier usage.",
+  "common_modifiers": [
+    "JW - drug amount discarded/not administered (use when part of a single-use vial is wasted and payer requires reporting)",
+    "JZ - no drug was discarded (when entire dispensed amount was administered; where applicable)",
+    "TC/26 - use with the paired imaging CPT when separating technical (TC) and professional (26) components; radiopharmaceutical cost is usually associated with the technical component",
+    "QA/QS - payer-specific modifiers for investigational or clinical trial drugs if applicable (verify payer rules)"
+  ],
+  "frequency_limitations": "There is no universal national Medicare frequency limit coded specifically to A9556, but most payers require documentation of medical necessity for each study and may restrict repeat Ga-67 imaging if a more appropriate modality (e.g., PET/CT) is available. Preauthorization is commonly required; check payer policy for interval limits, allowable repeat studies, and limitations when alternative imaging is preferred.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department",
+    "Freestanding imaging or nuclear medicine center",
+    "Inpatient hospital radiology/nuclear medicine service",
+    "Large ambulatory care facilities with nuclear medicine capability"
+  ]
+}

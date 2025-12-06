@@ -1,0 +1,47 @@
+{
+  "code": "A9516",
+  "short_description": "Iodine I-123 sod iodide mic",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9516 is an HCPCS Level II code for the radiopharmaceutical Iodine I-123 as sodium iodide, diagnostic, reported per millicurie (mCi). It represents the drug/supply used for nuclear medicine diagnostic studies (thyroid uptake and/or thyroid scintigraphy) and is billed in addition to the nuclear medicine procedure(s) that utilize the radiotracer.",
+  "clinical_context": "I-123 sodium iodide is a gamma-emitting radioisotope used predominantly for diagnostic evaluation of the thyroid gland: quantitative thyroid uptake measurements and scintigraphic imaging to evaluate thyroid function, nodules, Graves disease, thyroiditis, and to assess residual or metastatic differentiated thyroid cancer. It provides functional information about iodine uptake and distribution in thyroid tissue with lower radiation dose than I-131 and without therapeutic intent.",
+  "common_use_cases": [
+    "Quantitative thyroid uptake study to differentiate causes of thyrotoxicosis (e.g., Graves disease vs. thyroiditis).",
+    "Thyroid scintigraphy to characterize a thyroid nodule as ‘‘hot’’ (functioning) versus ‘‘cold’’ (nonfunctioning).",
+    "Post-thyroidectomy or post-ablation surveillance imaging to detect residual thyroid tissue or functioning metastases in differentiated thyroid cancer.",
+    "Pediatric evaluation of ectopic thyroid or congenital hypothyroidism when scintigraphy is required."
+  ],
+  "example_scenarios": [
+    "A 42-year-old woman presents with palpitations, weight loss, and a diffusely enlarged thyroid. The clinician orders a quantitative thyroid uptake and scan using I-123 to distinguish Graves disease from subacute thyroiditis; A9516 is billed for the amount (mCi) of I-123 administered.",
+    "A 58-year-old man with a history of papillary thyroid carcinoma after total thyroidectomy undergoes diagnostic whole‑neck scintigraphy to evaluate for residual functioning thyroid tissue prior to deciding on radioactive iodine therapy; the documenting nuclear medicine procedure is billed along with A9516 for the radiopharmaceutical dose given.",
+    "A 3-year-old child with an undescended thyroid on ultrasound is referred for thyroid scintigraphy to localize ectopic thyroid tissue; the nuclear medicine CPT for the imaging and A9516 per mCi of I-123 administered are billed."
+  ],
+  "related_diagnoses": [
+    "E05.00 - Thyrotoxicosis with diffuse goiter (Graves disease)",
+    "C73 - Malignant neoplasm of thyroid gland (differentiated thyroid cancer surveillance)",
+    "E04.1 - Nontoxic single thyroid nodule",
+    "E05.90 - Thyrotoxicosis, unspecified"
+  ],
+  "billing_considerations": "A9516 is a radiopharmaceutical (A-code) reported per mCi; quantity billed should reflect the mCi dispensed/used. It is typically billed in addition to the nuclear medicine procedure CPT code(s) for thyroid uptake/scan. Check payer-specific policies because some payers (and facility prospective payment systems) may bundle radiopharmaceutical costs into the global/technical component payment or require the radiopharmaceutical be furnished by an approved supplier. Common reasons for denials include incorrect unit of measure (billing per vial instead of per mCi), mismatched quantity (not equal to administered dose), missing supporting documentation (radiopharmacy invoice or lot number), or payer policy excluding separate payment for the drug. Verify whether the payer requires an NDC, invoice, or specific billing modifier for discarded portions.",
+  "documentation_requirements": "Medical record must include the clinical indication/diagnosis, specific order for I-123 sodium iodide, written consent if required, pregnancy status for women of childbearing potential (and pregnancy test results when applicable), exact amount administered (mCi), date/time of administration, lot number and manufacturer (or radiopharmacy invoice), route of administration, name of administering clinician/technologist, copy of the nuclear medicine procedure report and images, and documentation of any unused (wasted) portion including discard amount and disposal records if billing for the administered amount differs from the dispensed amount.",
+  "common_modifiers": [
+    {
+      "modifier": "JW",
+      "when_to_use": "Report when a portion of a single‑dose or single‑use drug is discarded/not administered; used to indicate discarded amount of the radiopharmaceutical."
+    },
+    {
+      "modifier": "QW",
+      "when_to_use": "When applicable for CLIA-waived laboratory tests—rare for radiopharmaceuticals; include only if payer specifically requires a Q modifier for the drug product."
+    },
+    {
+      "modifier": "RT/LT or laterality modifiers not typically applicable",
+      "when_to_use": "A9516 represents a drug/supply and is not a laterality‑dependent service; do not use RT/LT for this A-code. Note: professional/technical modifiers (26/TC) apply to the procedure CPT codes, not to this A‑code."
+    }
+  ],
+  "frequency_limitations": "There is no universal CMS frequency limit specific to A9516, but payers require medical necessity for each use; repeated studies should be justified in the record. Some commercial payers or facility payment rules may limit frequency for surveillance imaging (e.g., interval restrictions post-ablation). Verify individual payer clinical policy for repeat imaging intervals and prior authorization requirements for diagnostic nuclear medicine studies.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department",
+    "Freestanding outpatient imaging or nuclear medicine centers",
+    "Physician offices with nuclear medicine capability or on-site radiopharmacy services",
+    "Academic medical centers and specialty endocrine clinics with nuclear medicine services"
+  ]
+}

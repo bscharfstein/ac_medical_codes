@@ -1,0 +1,41 @@
+{
+  "code": "C9762",
+  "short_description": "Cardiac mri seg dys strain",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "C9762 is an OPPS HCPCS (C‑code) that identifies advanced post‑processing of a cardiac magnetic resonance imaging (MRI) study to calculate and report segmental myocardial strain (regional deformation) values. The code describes a quantitative, vendor/software‑dependent analysis performed in addition to the base cardiac MRI acquisition and interpretation to evaluate regional myocardial function.",
+  "clinical_context": "Segmental myocardial strain analysis provides sensitive measures of regional myocardial contractility that can detect early dysfunction not apparent on ejection fraction or visual inspection. It is used when more precise regional functional assessment is needed — for example in ischemic heart disease, cardiomyopathies, myocarditis, or cardiotoxicity surveillance — and it helps guide diagnosis, risk stratification and treatment decisions.",
+  "common_use_cases": [
+    "Evaluation of regional wall motion abnormalities after suspected or known myocardial infarction when more sensitive quantification than visual assessment is needed",
+    "Surveillance for cardiotoxicity in oncology patients receiving potentially cardiotoxic chemotherapy (eg, anthracyclines, trastuzumab)",
+    "Characterization and follow‑up of nonischemic cardiomyopathies to quantify regional dysfunction and guide therapy",
+    "Assessment of suspected myocarditis or inflammatory cardiomyopathy when regional strain can show focal impairment",
+    "Preoperative assessment or serial monitoring when baseline and follow‑up quantitative regional myocardial function data are required"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old man with prior inferior STEMI and borderline global ejection fraction undergoes a cardiac MRI; the clinician requests segmental strain analysis to quantify residual inferior wall dysfunction and guide revascularization/risk decisions.",
+    "A 45‑year‑old woman receiving adjuvant anthracycline chemotherapy has baseline and 3‑month follow‑up cardiac MRIs; the cardiology team requests segmental strain to detect early subclinical cardiotoxicity before ejection fraction declines.",
+    "A 28‑year‑old man with suspected myocarditis has a contrast cardiac MRI; in addition to tissue characterization (LGE/T2), the ordering physician requests segmental strain mapping to localize and quantify regional impairment."
+  ],
+  "related_diagnoses": [
+    "I50.9 - Heart failure, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I42.9 - Cardiomyopathy, unspecified",
+    "I21.9 - Acute myocardial infarction, unspecified",
+    "I40.9 / I51.4 - Acute myocarditis / Myocarditis (as clinically appropriate)"
+  ],
+  "billing_considerations": "C9762 is a hospital OPPS C‑code for advanced cardiac MRI post‑processing and may be subject to payer recognition and separate payment policies. Many payers consider advanced post‑processing part of the global MRI package and may deny separate payment unless the payer specifically recognizes this C‑code. Common denials occur when the service is not documented as distinct from the base cardiac MRI acquisition/interpretation, when appropriate software/time documentation is missing, or when a payer requires use of CPT rather than a C‑code. Also check for potential bundling with primary cardiac MRI CPTs (eg, cardiac MRI morphology/function/tissue characterization) and with other advanced image‑processing codes (3D/quantitative analysis); local Medicare/Medicaid and commercial payer OPPS/APC edits vary. Before billing, verify that the payer accepts C‑codes for the facility claim and whether the professional interpreter should bill separately (26 modifier) on the physician claim.",
+  "documentation_requirements": "Medical record must document the clinical indication and medical necessity for quantitative segmental strain, that the analysis was performed (date/time), the specific software/platform/version used, methodology (eg, feature tracking, tagging), the resulting quantitative segmental strain values (by AHA segments or other standardized schema), comparison to prior values if applicable, and the interpreting physician’s signed report including how results affected clinical management. Include technical details (breath‑hold vs free‑breathing, contrast use, sequences used) and time spent performing post‑processing when required by payer.",
+  "common_modifiers": [
+    "26 – Professional component: used when a physician bills only the interpretation portion on the professional claim",
+    "TC – Technical component: used when the facility bills only the technical component (imaging acquisition/post‑processing) on the facility claim (note: some payers treat C‑codes as facility only)",
+    "59 / XS – Distinct procedural service: when the post‑processing is a distinct service from another billed procedure (use cautiously per payer guidance)",
+    "RT / LT – Right/Left laterality: generally not applicable for global cardiac studies but used if payer requires laterality reporting (rare)"
+  ],
+  "frequency_limitations": "Payment and frequency limits are payer‑specific. Medicare and some commercial payers may not provide separate payment for routine strain analysis and may limit payment to when medical necessity is documented (eg, baseline and timed follow‑up for chemotherapy surveillance, new ischemic symptoms, or changing clinical status). Prior authorization may be required by some payers for serial/monitoring use. Verify local coverage/community payer policies for limits on repetition (eg, more than once within a short interval) and for recognized indications.",
+  "typical_settings": [
+    "Hospital outpatient radiology/cardiac imaging department (OPPS)",
+    "Freestanding imaging centers with cardiac MRI capability",
+    "Academic medical centers and tertiary care cardiac MRI programs",
+    "Cardiology clinics or offices that have arrangements with imaging facilities for MRI acquisition and separate physician interpretation"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "0037U",
+  "short_description": "Trgt gen seq rgt gen seq dna 324 genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0037U describes a targeted next-generation sequencing (NGS) assay that concurrently analyzes tumor (somatic) and germline DNA across a panel of 324 genes. The service generates a report of detected variants (single nucleotide variants, indels, copy number alterations, and selected fusions as applicable) to inform diagnosis, prognosis, targeted therapy selection, and/or clinical trial eligibility.",
+  "clinical_context": "This multi-gene tumor/germline panel is used in oncology to identify actionable somatic mutations for precision therapy and to detect germline pathogenic variants that indicate hereditary cancer predisposition. It is typically ordered for patients with advanced, recurrent, or metastatic solid tumors where comprehensive genomic profiling can change management, guide targeted therapy or immunotherapy decisions, or identify patients for clinical trials.",
+  "common_use_cases": [
+    "Comprehensive genomic profiling of advanced/metastatic solid tumors to identify actionable somatic alterations for targeted therapy",
+    "Concurrent tumor and germline testing when a hereditary cancer syndrome is suspected or when germline findings may impact treatment (e.g., PARP inhibitor eligibility)",
+    "Patients with rare, refractory, or histologically ambiguous tumors for molecular diagnosis and clinical trial matching",
+    "Assessment when prior single-gene tests were negative but broader genomic analysis may reveal actionable alterations"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with metastatic non–small cell lung cancer (NSCLC) progressing on first-line therapy: oncologist orders a 324-gene tumor/germline NGS panel to identify targetable mutations (EGFR, BRAF, MET, RET fusions) or resistance mechanisms to guide second-line treatment.",
+    "A 45-year-old woman with high-grade serous ovarian carcinoma and family history of breast cancer: clinician orders concurrent tumor and germline sequencing to detect BRCA1/2 germline/pathogenic variants that affect prognosis and eligibility for PARP inhibitors and cascade testing.",
+    "A 58-year-old patient with metastatic colorectal cancer refractory to standard therapy: large-panel NGS is ordered to look for rare actionable alterations (e.g., NTRK fusions, HER2 amplifications, MSI status via associated testing) and potential clinical trials."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of bronchus and lung, unspecified",
+    "C50.919 - Malignant neoplasm of unspecified site of right female breast",
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "Z15.01 - Genetic susceptibility to breast and ovarian cancer (germline BRCA)",
+    "Z80.3 - Family history of malignant neoplasm of breast"
+  ],
+  "billing_considerations": "0037U is a test-specific/temporary Category code and payer coverage is highly variable; many payers require prior authorization and will only cover large-panel NGS when the result is expected to impact management (e.g., advanced/metastatic disease) or when single-gene testing is insufficient. Avoid duplicate billing if an equivalent panel or multiple panel codes are submitted for the same specimen/date; many payers will deny as bundled or non‑reimbursable. Common denials arise from lack of documented medical necessity, absence of metastatic/advanced disease when payer requires it, missing preauthorization, or failing to document why smaller targeted tests are inadequate. Medicare coverage depends on local LCDs—some LCDs require that NGS panels meet specific evidence-based criteria and be ordered by treating oncologists; confirm local policy. If the laboratory separates professional and technical components, verify whether the payer requires modifiers (26/TC) or if the test is paid only to a reference lab (modifier 90).",
+  "documentation_requirements": "Medical record must include: (1) a clear clinical indication and diagnosis (e.g., stage and site of tumor, metastatic/recurrent status); (2) signed physician order for the specific NGS panel; (3) documentation explaining why testing is expected to affect patient management (e.g., therapy selection, trial eligibility); (4) pathology/cytology report confirming tumor specimen and adequacy (tumor fraction); (5) informed consent that addresses germline testing implications when germline analysis is performed; (6) prior testing results if applicable and justification for broader panel; (7) final laboratory report and interpretation in the chart.",
+  "common_modifiers": [
+    "26 - Professional component: use when billing separately for the professional (interpretive) portion and payer allows split billing",
+    "TC - Technical component: use when billing only the laboratory/technical portion if the professional component is billed separately",
+    "90 - Reference laboratory: when the test is performed by an outside/referral laboratory and payer requires this modifier",
+    "91 - Repeat clinical diagnostic laboratory test: if the exact same test is repeated and payer allows repeat testing under specific circumstances (use per payer rules)"
+  ],
+  "frequency_limitations": "Payers commonly limit coverage to once per course of disease or when there is a clinically meaningful change in disease status (e.g., progression after therapy). Medicare and private payers often require medical necessity documentation and may restrict coverage to patients with advanced/metastatic disease or when test results will guide treatment. Rebilling shortly after an initial adequate test is frequently denied unless there is documentation of new clinical indication or specimen/source change.",
+  "typical_settings": [
+    "Hospital outpatient department (molecular pathology / oncology service)",
+    "Independent or reference molecular diagnostic laboratory (specimen collected at physician office or clinic)",
+    "Academic medical centers and cancer centers",
+    "Oncology clinic/infusion center (physician orders; specimen collected and sent to lab)"
+  ]
+}

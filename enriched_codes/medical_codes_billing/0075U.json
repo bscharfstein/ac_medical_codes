@@ -1,0 +1,39 @@
+{
+  "code": "0075U",
+  "short_description": "Cyp2d6 5' gene dup/mlt",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0075U is a proprietary laboratory analytic (PLA) molecular test code that specifically describes detection of CYP2D6 5' gene duplication or multiplication (copy number variant) in a patient specimen. The assay identifies increased copy number of the 5' region of the CYP2D6 gene, an important pharmacogenetic finding that can predict an ultrarapid metabolizer phenotype for drugs metabolized by CYP2D6.",
+  "clinical_context": "This test is performed as part of pharmacogenetic evaluation to guide medication selection and dosing for drugs metabolized by CYP2D6 (e.g., codeine, tramadol, certain antidepressants, some antipsychotics, and tamoxifen). Detecting CYP2D6 gene duplications/multiplications helps clinicians identify patients at risk for supratherapeutic drug effects (ultrarapid metabolism) or altered therapeutic response, allowing safer prescribing and avoidance of adverse events. It is often ordered when there is concern for unexpected drug toxicity or therapeutic failure, or as part of pre-treatment pharmacogenomic profiling.",
+  "common_use_cases": [
+    "Investigation of unexpected opioid toxicity or lack of efficacy (e.g., unusual morphine levels after codeine use) to determine if CYP2D6 duplication explains ultrarapid metabolism.",
+    "Pre-therapy pharmacogenetic testing in patients who will receive medications significantly metabolized by CYP2D6 (antidepressants, certain antipsychotics, tamoxifen) to inform dose selection or alternative therapy.",
+    "Assessment after an unexplained adverse drug reaction or therapeutic failure where CYP2D6 metabolism is suspected to play a role.",
+    "As part of a targeted CYP2D6 genetic workup when a full comprehensive genotype/panel has not already characterized gene copy number."
+  ],
+  "example_scenarios": [
+    "A 28-year-old woman prescribed codeine after outpatient surgery presents with early signs of opioid toxicity (excessive sedation and respiratory depression). The clinician orders CYP2D6 duplication testing to evaluate for ultrarapid metabolizer status due to gene multiplication.",
+    "A 55-year-old woman with ER+ breast cancer beginning tamoxifen therapy is tested for CYP2D6 copy number to help assess likelihood of tamoxifen activation; the lab bills 0075U if a 5' CYP2D6 duplication/multiplication assay is performed.",
+    "A 40-year-old patient with treatment-resistant depression has poor response to multiple SSRIs/TCA regimens; the psychiatrist orders pharmacogenetic testing including CYP2D6 copy number analysis to guide selection of alternative agents."
+  ],
+  "related_diagnoses": [
+    "Z13.79 - Encounter for screening for other disorder (often used for pharmacogenetic screening orders)",
+    "F32.9 - Major depressive disorder, single episode, unspecified (depression where CYP2D6-metabolized antidepressants may be considered)",
+    "M54.5 - Low back pain (common chronic pain diagnosis when opioid metabolism is relevant)",
+    "Z79.891 - Long term (current) use of opiate analgesic (supports medical necessity for opioid-related pharmacogenetic testing)",
+    "T88.7XXA - Unspecified adverse effect of drug, initial encounter (used when testing follows an adverse drug event)"
+  ],
+  "billing_considerations": "0075U is a PLA/unique molecular test code—coverage, payment rules, and acceptance vary by payer. Many payers require documentation of medical necessity (drug history, adverse event or plan for a CYP2D6-metabolized drug) and may require prior authorization; Medicare has no single national coverage determination for many pharmacogenetic tests so local coverage determinations (LCDs) apply. Gene duplication/copy-number assays are sometimes bundled into broader CYP2D6 genotyping panels; payers may deny separate payment if copy-number testing is considered part of a comprehensive test already billed. Common denials arise from lack of documented indication, duplicate testing (same analyte previously performed), or billing a single-gene duplication when only panel codes are covered. Submit tests only from a CLIA-certified laboratory and follow payer-specific submission requirements (e.g., use of PLA code lists or specific lab NPI).",
+  "documentation_requirements": "Medical record must include: clinical indication and medical necessity statement (why CYP2D6 copy-number testing is needed), relevant medication history including prior adverse reactions or therapeutic failures, the specific drug therapy decision that the test will inform, signed order for the test, specimen type and collection date, the test report with genotype/copy-number result and interpreted phenotype, and documentation of how results were used in clinical management. For genetic testing, ensure any required consent per state law and institutional policy is documented. Maintain CLIA lab name and accreditation on the report.",
+  "common_modifiers": [
+    "90 - Reference laboratory (may be used historically when another lab performs the test; payer use varies and many payers no longer require 90)",
+    "91 - Repeat clinical diagnostic test (use when the exact same test is repeated for confirmation within a short time frame; check payer rules)",
+    "59 - Distinct procedural service (rarely used; only when another unrelated service is provided same day and payer requires separation)"
+  ],
+  "frequency_limitations": "Many payers consider CYP2D6 genotype and copy-number testing to be essentially a once-in-a-lifetime result; repeat testing is usually allowed only if there is a change in clinical status, question about prior result validity, or a demonstrable reason (e.g., prior test was inadequate). Specific frequency limits and medical necessity criteria vary by payer and local coverage determination; prior authorization may be required for repeat testing.",
+  "typical_settings": [
+    "Clinical molecular diagnostics / reference laboratory (testing performed here; specimen often collected at other sites)",
+    "Outpatient physician offices or clinics (specimen collection and ordering site; psychiatry, pain management, oncology clinics)",
+    "Hospital outpatient departments (pre-treatment testing or post-adverse event evaluation)",
+    "Specialty pharmacogenomics or genetic counseling clinics"
+  ]
+}

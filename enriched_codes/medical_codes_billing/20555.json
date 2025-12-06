@@ -1,0 +1,40 @@
+{
+  "code": "20555",
+  "short_description": "Place ndl musc/tis for rt",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 20555 is not a valid/recognized CPT code in the current CPT code set (and is not a standard radiation therapy code). The description you supplied (“Place ndl musc/tis for rt”) suggests a musculoskeletal injection/needle placement (for example trigger point or tendon sheath injections) on the right side; commonly billed CPT codes for those services are 20550 (tendon sheath/ligament/ganglion cyst injections), 20551/20552 (trigger point injections: 1–2 muscles or 3+ muscles). If you intended a radiation therapy needle placement (brachytherapy) or another procedure, different code ranges apply — please confirm the intended procedure and code.",
+  "clinical_context": "When the intended service is a musculoskeletal injection (e.g., trigger point or tendon sheath injection), the clinical goal is diagnostic and/or therapeutic pain relief by injecting local anesthetic and/or corticosteroid into a trigger point, tendon sheath, or bursal space. These procedures are used in pain management and musculoskeletal care to control focal myofascial pain, tendonitis, bursitis or to facilitate diagnosis by temporally numbing a suspected pain generator. If the intended service was needle placement for brachytherapy/radiation, that falls under radiation oncology (brachytherapy placement and treatment codes) rather than the trigger-point/tendon injection codes.",
+  "common_use_cases": [
+    "Myofascial trigger point injection(s) for focal musculoskeletal pain (e.g., trapezius trigger points causing neck pain/headache)",
+    "Injection into a tendon sheath or bursa for localized tendinitis or bursitis (e.g., de Quervain tenosynovitis, subacromial bursitis)",
+    "Diagnostic trigger point injection to confirm a suspected muscle pain generator when conservative therapy failed",
+    "Therapeutic injections to relieve acute exacerbations of chronic myofascial pain to permit participation in physical therapy"
+  ],
+  "example_scenarios": [
+    "A 45-year-old woman with 6 months of right-sided neck and shoulder pain with palpable taut bands in the right upper trapezius; after failed PT and NSAIDs, the physician performs trigger point injections into two right trapezius muscles using local anesthetic. (Likely CPT 20551 if 1–2 muscles.)",
+    "A 55-year-old man with persistent radial wrist pain diagnosed as de Quervain tenosynovitis; conservative care failed and clinician injects corticosteroid into the right first dorsal compartment/tendon sheath. (Likely CPT 20550.)",
+    "A 38-year-old patient with widespread myofascial pain with multiple active trigger points in the right paraspinal and gluteal muscles; clinician injects 4 distinct right-sided trigger points in a single visit. (If 3 or more muscles injected, see CPT 20552 as the likely code.)"
+  ],
+  "related_diagnoses": [
+    "M79.1 - Myalgia",
+    "M54.5 - Low back pain",
+    "M54.2 - Cervicalgia",
+    "G44.209 - Tension-type headache, unspecified",
+    "M65.4 - Radial styloid tenosynovitis (de Quervain)"
+  ],
+  "billing_considerations": "Because CPT 20555 is not a recognized CPT descriptor, do not bill 20555. Instead select the correct CPT code that matches the service (20550, 20551, 20552 for tendon sheath/trigger point injections). Common pitfalls: billing the wrong trigger-point code (use 20551 for 1–2 muscles and 20552 for 3+ muscles), failing to document distinct trigger points or muscles, incorrect laterality modifier use, unbundling with injection codes that are inclusive of other services (e.g., some joint injections are coded differently), and failing to apply modifier 25 when an E/M is billed the same day for a separate, significant service. Payers vary on whether RT/LT, 50, or bilateral modifiers are accepted for these injection codes; Medicare typically prefers RT/LT when laterality is applicable. Some insurers limit the number of trigger point injections per visit or over a time period — check local coverage determinations (LCDs) and payer policies. Denials commonly result from lack of medical necessity, missing documentation of muscles treated, or billing more units than supported by the record.",
+  "documentation_requirements": "The medical record should include: indication/diagnosis and conservative treatments tried, detailed description of the procedure (exact muscles/tendon sheath/bursa injected, side - RT/LT, number of injection sites), medication(s) used (agent, concentration, volume per site, total dose), technique (needle type/size, single vs multiple injection points), informed consent, anesthesia used (if any), start and stop times if time-based billing, patient response immediately post‑procedure and any instructions or follow-up plan. For repeat injections or multiple sites, document why additional injections are medically necessary. If an E/M is billed the same day, document the separately identifiable, medically necessary reason for the E/M and add modifier 25 where appropriate.",
+  "common_modifiers": [
+    "RT / LT - indicate side (use RT for right, LT for left) when payer accepts laterality modifiers for these procedures",
+    "25 - significant, separately identifiable E/M on same day as procedure (when an E/M is billed in addition to the injection)",
+    "59 or X{E,V,S}E - distinct procedural service modifiers when two procedures are separate and payer requires a specific modifier (use sparingly and according to payer guidance)",
+    "50 - bilateral (some payers accept RT/LT instead; check payer policy before using 50)"
+  ],
+  "frequency_limitations": "There is no single national Medicare frequency limit for trigger point/tendon sheath injections, but local coverage determinations (LCDs) and commercial payers often set limits on the number of injections per anatomic site per time period or require documented trial of conservative therapy before repeat injections. For trigger point codes, ensure the number of muscles injected matches the CPT code (20551 vs 20552). Many payers require documentation of failed conservative therapy and may limit steroid injections to a set number per year for the same anatomic site.",
+  "typical_settings": [
+    "Physician office / outpatient clinic (most common for trigger point and tendon sheath injections)",
+    "Hospital outpatient department",
+    "Ambulatory Surgery Center (ASC) for more complex or multiple injections",
+    "Pain management clinic"
+  ]
+}

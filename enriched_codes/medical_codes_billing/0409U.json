@@ -1,0 +1,40 @@
+{
+  "code": "0409U",
+  "short_description": "Onc sld tum dna 80 & rna 36",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0409U describes a next-generation sequencing (NGS) oncology panel performed on solid tumor specimens that sequences a defined set of 80 DNA genes and interrogates 36 RNA targets (typically for gene fusions). The code represents a single proprietary/plaque-based laboratory assay that reports somatic DNA variants and RNA fusion/rearrangement results used for tumor molecular profiling and therapeutic decision-making.",
+  "clinical_context": "This assay is ordered for patients with suspected or confirmed solid tumors to identify actionable somatic alterations (mutations, indels, copy number changes, and gene fusions) that guide targeted therapy selection, prognostication, or clinical trial eligibility. It is commonly used at initial diagnosis of advanced/metastatic disease, at disease progression to identify resistance mechanisms, or when standard single-gene tests are noninformative. Results should be interpreted in the context of histology, prior treatments, and other molecular testing.",
+  "common_use_cases": [
+    "Initial molecular profiling of a newly diagnosed advanced/metastatic non-small cell lung cancer (NSCLC) to identify targetable mutations and fusions.",
+    "Comprehensive tumor profiling after progression on targeted therapy to detect acquired resistance mutations.",
+    "Profiling of an available tumor biopsy when multiple candidate targeted therapies or clinical trial options are being considered.",
+    "When single-gene tests (EGFR, ALK, ROS1) are negative or insufficient and a broader panel is needed to identify rarer alterations."
+  ],
+  "example_scenarios": [
+    "A 65-year-old patient with stage IV lung adenocarcinoma and insufficient tissue for multiple single-gene assays: the oncologist orders the 80-gene DNA/36-RNA fusion NGS panel to identify any actionable driver mutations or fusions for targeted therapy.",
+    "A 54-year-old with metastatic colorectal cancer demonstrates progression on anti-EGFR therapy; comprehensive NGS is ordered to evaluate for emergent RAS or other resistance alterations and potential alternative targeted options.",
+    "A 40-year-old with an undifferentiated soft-tissue tumor where pathology suggests a possible gene-fusion–driven sarcoma: the RNA fusion portion of the panel is used to detect diagnostic/relevant fusions."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung",
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C50.919 - Malignant neoplasm of unspecified site of unspecified female breast",
+    "C71.9 - Malignant neoplasm of brain, unspecified",
+    "C49.9 - Malignant neoplasm of connective and soft tissue, unspecified"
+  ],
+  "billing_considerations": "0409U is a Proprietary Laboratory Analysis (PLA) code representing the entire assay—do not bill per gene. Confirm payer recognition of the PLA code; some payers may require prior authorization or deny coverage and request billing to CPT 81479 (unlisted molecular pathology) if they do not recognize the PLA. Avoid duplicate billing for similar comprehensive NGS panels performed on the same specimen and check for payer rules on simultaneous molecular tests (some payers bundle or limit reimbursement if overlapping panels are performed). Common denials arise from lack of documented medical necessity (no oncology diagnosis, no prior treatment history where required), incorrect specimen type, or billing both this panel and another overlapping panel for the same clinical indication. Documented CLIA certification of the performing laboratory and appropriate test-specific ordering provider may be required by payers.",
+  "documentation_requirements": "Medical record must include: clinical indication/oncology diagnosis and staging; reason for ordering (e.g., initial staging, progression, trial eligibility); prior relevant molecular testing and treatments; specimen type and source (block, FFPE, cytology, or blood if validated); signed test requisition and informed consent if required; final laboratory report including methodology (NGS platform), genes and transcripts analyzed, limit of detection, variant classifications (pathogenic/likely pathogenic/VUS), and clinical interpretation/recommendations. Retain communication of results to the treating clinician and any treatment decisions made based on results.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (use when another laboratory performs the test but the billing provider submits the claim)",
+    "TC / 26 - Technical Component / Professional Component (rare for PLA codes but may apply if components are billed separately by different entities—verify payer policy)",
+    "59 - Distinct procedural service (use cautiously if billing another unrelated molecular test for a separate specimen or distinct clinical indication; document medical necessity for separate testing)",
+    "91 - Repeat clinical diagnostic laboratory test (if an identical test is legitimately repeated for verification or new specimen; check payer rules before use)"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer and LCD; many payers and Medicare local coverage determinations limit broad NGS panels to once per course of treatment or once at diagnosis with allowance for re-testing at documented progression or when a new primary tumor is suspected. Prior authorization is commonly required. Verify individual payer NGS policies for time limits, qualifying diagnoses, and reuse rules.",
+  "typical_settings": [
+    "Reference/central commercial molecular diagnostic laboratories (send-out testing)",
+    "Hospital or academic medical center molecular pathology labs",
+    "Outpatient oncology clinics ordering send-out testing",
+    "Comprehensive cancer centers"
+  ]
+}

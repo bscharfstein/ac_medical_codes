@@ -1,0 +1,40 @@
+{
+  "code": "0156U",
+  "short_description": "Copy number sequence alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0156U is a Proprietary Laboratory Analysis (PLA) code that indicates a laboratory-performed copy number and sequence analysis — an assay that detects gene copy number changes (deletions/duplications/amplifications) along with sequence variants using technologies such as next-generation sequencing (NGS) or targeted sequencing panels. The code represents the specific, named laboratory test (proprietary assay) that reports both CNV (copy number variation) and nucleotide-level sequence results for the genes or regions included in that assay.",
+  "clinical_context": "Copy number + sequence analysis is used to identify clinically relevant gene amplifications, deletions, and sequence variants that guide diagnosis, prognosis, and therapeutic decision-making. It is commonly used in oncology (to detect actionable amplifications and mutations for targeted therapy), in constitutional genetic workups (to identify pathogenic deletions/duplications plus point mutations causing developmental disorders), and in some prenatal/diagnostic settings. The test complements other molecular diagnostics by providing both structural (CNV) and sequence-level information in a single assay.",
+  "common_use_cases": [
+    "Tumor genomic profiling to detect gene amplifications (e.g., ERBB2/HER2) and somatic mutations to guide targeted cancer therapy.",
+    "Evaluation of patients with congenital anomalies or developmental delay for microdeletions/duplications plus sequence variants in implicated genes.",
+    "Confirmation/characterization of a suspected hereditary cancer syndrome where both copy number changes and sequence mutations are possible.",
+    "Reflex testing when single-gene testing is inconclusive and both CNV and sequence analysis are clinically indicated.",
+    "Follow-up testing on tumor or germline DNA to resolve variants of uncertain significance by assessing allele dosage or concurrent mutations."
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with metastatic breast cancer has prior limited testing; oncologist orders a comprehensive tumor panel (copy number + sequence analysis) to detect HER2 amplification and actionable mutations to determine eligibility for targeted therapy.",
+    "A 4-year-old child with global developmental delay, dysmorphic features, and prior normal single-gene testing — clinician orders copy number plus sequence analysis panel for neurodevelopmental genes to evaluate for deletions and point mutations.",
+    "An adult with a strong family history of colon cancer but negative single-gene sequencing for known familial mutations; clinician orders a multi-gene panel including CNV analysis to look for deletions/duplications that standard sequencing miss."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified bronchus or lung, unspecified",
+    "C50.919 - Malignant neoplasm of unspecified site of unspecified female breast",
+    "R62.0 - Delayed milestone in childhood",
+    "Q99.9 - Chromosomal abnormality, unspecified",
+    "Z13.79 - Encounter for screening for other specified genetic conditions / screening for genetic disorders"
+  ],
+  "billing_considerations": "0156U is a PLA (proprietary) laboratory code; payers may have specific coverage and payment policies for PLA codes. Confirm that the lab's PLA descriptor and payer systems recognize 0156U — some payers require submission of the proprietary PLA code while others require molecular pathology CPT equivalents or an unlisted code (e.g., 81479) if not recognized. Common denial reasons include lack of medical necessity (missing supporting diagnosis or documentation), duplicate testing (same analyte previously performed within payer limits), incorrect ICD-10 linkage, and submitting both this PLA and overlapping molecular tests without appropriate modifier or documentation. Many payers require prior authorization for multi-gene or tumor profiling assays. Where testing is performed by a reference lab, use of modifier 90 (reference lab) may be required by some payers.",
+  "documentation_requirements": "Medical record should include: a dated and signed test order with specific clinical indication; relevant clinical history (diagnosis, stage, prior molecular results, family history when applicable); informed consent for genetic testing if required by state/payer; documentation showing medical necessity and how results will impact management; the laboratory report with methodology, genes/regions tested, CNV detection limits, analytic sensitivity/specificity, and interpretation; and clinician sign-off documenting review of results and plan. Retain prior test reports if testing is reflexive or confirmatory.",
+  "common_modifiers": [
+    "90 - Reference laboratory: used when the performing laboratory is a separate reference lab and payer requires it.",
+    "91 - Repeat clinical diagnostic laboratory test: used when a repeat of the identical test is medically necessary on the same day or within a short timeframe.",
+    "59/XS - Uncommonly used; only if reporting a distinct service that is not normally reported together with another billed service and documentation supports distinct procedural service (use with caution and payer guidance)."
+  ],
+  "frequency_limitations": "Frequency limits vary by payer and by clinical indication; many payers allow testing once per diagnostic episode (e.g., at diagnosis or when clinically indicated) and may deny repeat testing without clear new clinical justification. Medicare and commercial carriers frequently require documentation of medical necessity and may require prior authorization for panel-based or multi-gene assays. Check individual payer LCDs/NCDs and commercial policies for unit/frequency limits and indications.",
+  "typical_settings": [
+    "Independent CLIA-certified reference molecular diagnostic laboratories",
+    "Hospital-based molecular pathology laboratories (hospital outpatient and inpatient settings)",
+    "Oncology clinics and specialty centers that send specimens to reference labs",
+    "Genetics clinics and pediatric specialty centers (specimen collection performed in clinic, testing performed at reference lab)"
+  ]
+}

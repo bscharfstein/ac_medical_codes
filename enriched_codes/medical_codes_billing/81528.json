@@ -1,0 +1,36 @@
+{
+  "code": "81528",
+  "short_description": "Oncology colorectal scr",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 81528 is a molecular pathology/laboratory code for a blood-based colorectal cancer screening assay that detects methylated SEPT9 (mSEPT9) DNA and reports an algorithm-derived positive or negative result. It is used as a noninvasive screening test for colorectal cancer by analyzing circulating tumor DNA methylation in plasma.",
+  "clinical_context": "This test is performed as a colorectal cancer screening option for average-risk adults who prefer a blood-based test or decline colonoscopy or stool-based screening. It screens for epigenetic markers associated with colorectal cancer; a positive result is considered a screening abnormality that generally triggers diagnostic colonoscopy for confirmation and staging. It is not a diagnostic test for symptomatic disease or surveillance after known colorectal cancer unless payer policy allows.",
+  "common_use_cases": [
+    "Average-risk asymptomatic adult who declines colonoscopy and stool testing and elects a blood-based screening option.",
+    "Patient who requests a noninvasive alternative to colonoscopy or multi-target stool DNA testing (mt-sDNA).",
+    "Screening in outpatient primary care when patient preference or access issues preclude colonoscopy/stool testing."
+  ],
+  "example_scenarios": [
+    "A 55-year-old asymptomatic woman presents for preventive care and declines colonoscopy and FIT; the clinician orders the mSEPT9 blood-based screening test (CPT 81528) with diagnosis Z12.11.",
+    "A 48-year-old man with average risk for colorectal cancer requests a blood test rather than stool testing; provider orders the SEPT9 assay and documents shared decision-making and the plan for colonoscopy if positive.",
+    "A 67-year-old patient unable to tolerate bowel prep for colonoscopy elects noninvasive blood-based screening; the clinic performs a blood draw and sends the sample to a CLIA-certified lab billed with CPT 81528."
+  ],
+  "related_diagnoses": [
+    "Z12.11 — Encounter for screening for malignant neoplasm of colon",
+    "Z12.12 — Encounter for screening for malignant neoplasm of rectum",
+    "Z80.0 — Family history of malignant neoplasm of digestive organs",
+    "Z83.71 — Family history of colorectal cancer (when family history is the reason for earlier screening)"
+  ],
+  "billing_considerations": "81528 is a laboratory molecular pathology code typically billed by the performing CLIA-certified lab. Payer coverage varies: some payers limit or exclude coverage for blood-based SEPT9 screening or require prior authorization and strict age/indication criteria. Common denials occur when the test is billed for symptomatic patients, surveillance after known colorectal cancer or polyp history without supporting medical necessity, or when documentation lacks screening intent/age criteria. Do not bill 81528 in combination with other colorectal screening tests for the same episode unless payer policy permits; check for payer-specific bundling and frequency rules. Ensure the performing lab's CLIA certification and lab NPI are on the claim when required.",
+  "documentation_requirements": "Medical record must document: patient age and risk status (average-risk vs high-risk), indication for screening (e.g., refusal of colonoscopy/FIT), informed consent or shared decision-making discussion describing that a positive result requires diagnostic colonoscopy, specimen collection details (date/time, site), ordering provider, performing lab name and CLIA certification, and the test result with interpretation and follow-up plan. For payer audits, include any prior authorizations or coverage determinations.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory (when another lab performs the technical component)",
+    "91 — Repeat clinical diagnostic laboratory test (when an immediate repeat is clinically indicated and payer permits)",
+    "59 — Distinct procedural service (rare; only if another unrelated procedure is performed same day and documentation supports distinct service)"
+  ],
+  "frequency_limitations": "Coverage and allowable frequency vary by payer. Many policies limit screening to the USPSTF-recommended screening ages (commonly 45–75) and may restrict testing to once per year or otherwise (some payers may not cover at all). Positive results require diagnostic follow-up and are not considered repeat screening. Always verify payer medical policy for frequency, age limits, and whether prior authorization is required.",
+  "typical_settings": [
+    "Outpatient physician office (blood draw ordered by primary care or GI providers)",
+    "Independent clinical laboratory / reference lab (testing performed and billed by lab)",
+    "Hospital outpatient laboratory (when hospital lab provides the assay)"
+  ]
+}

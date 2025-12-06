@@ -1,0 +1,37 @@
+{
+  "code": "P3001",
+  "short_description": "Screening pap smear by phys",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "P3001 is a preventive screening code used to indicate that a physician performed a screening Papanicolaou (Pap) test collection for cervical cancer screening. It represents the clinician-performed specimen collection portion of a routine cervical cytology/HPV screening encounter and does not replace the laboratory cytology/HPV test codes that report processing and interpretation.",
+  "clinical_context": "Cervical cancer screening (Pap test with or without HPV testing) is performed to detect precancerous cellular changes and human papillomavirus infection before invasive cancer develops. This preventive service is part of routine well-woman care and public health screening programs and helps guide follow-up (repeat testing, colposcopy, treatment) when abnormal results are found.",
+  "common_use_cases": [
+    "Routine well-woman visit for asymptomatic cervical cancer screening (Pap only or Pap + HPV per age/guideline).",
+    "Screening performed at community health clinics, FQHCs, or preventive care outreach by a physician or mid-level provider.",
+    "Periodic screening per guideline intervals (e.g., cytology every 3 years or co-testing every 5 years) for eligible patients.",
+    "Documentation of physician-collected specimen when the lab separately bills for cytology/HPV testing."
+  ],
+  "example_scenarios": [
+    "A 25-year-old asymptomatic woman presents for an annual well-woman exam. The physician performs a pelvic exam and collects a cervical specimen for Pap cytology; P3001 is reported to indicate the physician screening Pap collection.",
+    "A 33-year-old woman presents for routine cervical cancer screening. The physician collects a liquid-based cervical specimen for Pap and HPV co-testing. P3001 documents the physician screening Pap collection; the laboratory bills the cytology and HPV test CPT codes.",
+    "A 45-year-old woman attends a community health screening event; a physician performs a pelvic exam and collects a Pap specimen for cervical cancer screening and documents the preventive service (P3001) for the screening visit."
+  ],
+  "related_diagnoses": [
+    "Z12.4 - Encounter for screening for malignant neoplasm of cervix",
+    "Z11.51 - Encounter for screening for human papillomavirus (HPV)",
+    "Z01.419 - Encounter for gynecological examination (routine) without abnormal findings"
+  ],
+  "billing_considerations": "P3001 typically documents the physician-performed specimen collection and is separate from the laboratory's cytology/HPV test charges. Confirm payer policy whether P3001 is payable or only informational; some payers may not reimburse a separate specimen collection code and consider it bundled with the office visit or laboratory services. Distinguish screening from diagnostic encounters: if symptoms or exam findings are abnormal, use diagnostic ICD-10 codes and bill according to payer rules (diagnostic tests may be reimbursed differently). Common denials arise from exceeding payer frequency limits, incorrect/missing screening diagnosis (e.g., using a diagnostic code when claiming a screening benefit), or lack of separate lab claim for cytology/HPV. Verify state Medicaid and commercial payer-specific codes and coverage for P3001 prior to submission.",
+  "documentation_requirements": "Include the date and time of service, provider name and signature, indication for the Pap (screening vs diagnostic), patient age and relevant screening interval justification, pelvic exam findings (if performed), specimen type and collection method (e.g., liquid-based cervical specimen), tests ordered (cytology, HPV), laboratory/collection accession number when available, and any counseling/consent provided regarding screening.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable evaluation and management service on the same day (use when an E/M is performed in addition to the screening collection and documented separately).",
+    "59 - Distinct procedural service (use when reporting an additional procedure that is separate from the screening collection).",
+    "26/TC - Professional and technical components (rare for specimen collection codes, but used when separating professional collection from technical lab processing if payer allows)."
+  ],
+  "frequency_limitations": "Follow evidence-based screening intervals: cytology alone typically every 3 years for ages 21–29 and 21–65 (per guideline variations), and Pap + HPV co-testing typically every 5 years for ages 30–65. Payers often restrict coverage to guideline intervals; some payers cover annual screening only for high-risk individuals. Always check Medicare/state Medicaid/commercial payer frequency policies for P3001 specifically—payers may have their own limits or require prior authorization for earlier-than-guideline screening.",
+  "typical_settings": [
+    "Physician office (OB/GYN, family medicine, internal medicine)",
+    "Community health clinic / Federally Qualified Health Center (FQHC)",
+    "Hospital outpatient clinic / ambulatory care setting",
+    "Planned Parenthood or family planning clinics"
+  ]
+}

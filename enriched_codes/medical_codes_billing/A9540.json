@@ -1,0 +1,38 @@
+{
+  "code": "A9540",
+  "short_description": "Tc99m MAA",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9540 is an HCPCS Level II code for the radiopharmaceutical technetium Tc-99m macroaggregated albumin (MAA) supplied for diagnostic use, reported per study dose (commonly up to a specified activity such as ~2 mCi depending on payer language). It represents the drug/supply component used in nuclear medicine lung perfusion imaging (the perfusion portion of a ventilation‑perfusion [V/Q] scan) and is billed separately from the imaging/procedure code.",
+  "clinical_context": "Tc-99m MAA is used to image regional pulmonary perfusion by delivering radiolabeled macroaggregated albumin particles to the pulmonary capillary bed; it helps detect perfusion defects caused by pulmonary embolism, quantify regional perfusion for preoperative planning (e.g., lung resection), and assess differential perfusion in other pulmonary vascular disorders. In patient care it complements ventilation imaging (when performed) and can be used alone when ventilation imaging is contraindicated or not needed.",
+  "common_use_cases": [
+    "Pulmonary perfusion imaging as part of a V/Q scan for suspected acute pulmonary embolism when CT angiography is contraindicated (e.g., renal insufficiency, allergy to iodinated contrast).",
+    "Preoperative regional lung perfusion assessment prior to lobectomy or pneumonectomy to estimate postoperative pulmonary function.",
+    "Pregnant patient with suspected pulmonary embolism where V/Q imaging is preferred over CT to reduce fetal radiation.",
+    "Perfusion-only studies in patients who cannot cooperate with ventilation imaging or when ventilation agents are unavailable."
+  ],
+  "example_scenarios": [
+    "An 82-year-old patient presents with sudden onset dyspnea and elevated D-dimer but has chronic kidney disease stage 4; a V/Q scan is ordered. A9540 is billed for the Tc-99m MAA administered for the perfusion study.",
+    "A 60-year-old with a diagnosed central pulmonary embolus and contrast allergy undergoes a perfusion-only nuclear medicine study to evaluate the extent of perfusion defects; A9540 is used for the radiopharmaceutical dose.",
+    "A 55-year-old scheduled for lobectomy requires quantification of the contribution of the affected lobe to overall lung function; Tc-99m MAA perfusion imaging is performed and A9540 is billed for the radiopharmaceutical supply."
+  ],
+  "related_diagnoses": [
+    "I26.9 - Pulmonary embolism without acute cor pulmonale",
+    "I26.01 - Saddle pulmonary embolus with acute cor pulmonale",
+    "R06.02 - Shortness of breath",
+    "R09.02 - Hypoxemia"
+  ],
+  "billing_considerations": "A9540 is a radiopharmaceutical supply code and is reported separately from the nuclear medicine procedure CPT codes (the imaging/interpretation). Verify payer-specific rules: some payers reimburse radiopharmaceuticals separately under Part B while others bundle payment into facility charges. Common denials occur when documentation lacks administered activity/dose or when the radiopharmaceutical is billed multiple times for a single study (billing per vial vs per study confusion). Ensure correct use when the radiopharmaceutical was provided by a third party or a pharmacy — payer policies differ on who bills and whether pass-through payment applies. Check whether waste reporting is required and whether the payer requires the drug to be reported with a JW modifier for discarded portions.",
+  "documentation_requirements": "Medical record should include: a signed order/indication for the perfusion study, clinical reason/diagnosis supporting medical necessity, documentation of the radiopharmaceutical administered (agent name Tc-99m MAA), administered activity in mCi (or MBq), lot number and manufacturer (or NDC if applicable), date/time and route of administration, name/credentials of administering technologist, procedural report with findings, and any informed consent if required. Keep radiopharmacy dispensing records and any calculation supporting weight‑adjusted dosing if used.",
+  "common_modifiers": [
+    "JW - For reporting discarded/useless portion of a single‑use radiopharmaceutical, when applicable (follow payer rules).",
+    "GA / GZ - When an advance beneficiary notice (ABN) or indication that service is expected to be denied is appropriate (Medicare) — use according to payer/beneficiary rules.",
+    "NOTE: TC/26 are NOT applicable to A‑codes for radiopharmaceutical supply; the imaging/procedure CPT codes use TC/26 for technical/professional components if split billing is required."
+  ],
+  "frequency_limitations": "No universally fixed frequency limitation exists in coding itself, but payers (including Medicare) require medical necessity for repeat studies; multiple perfusion studies are generally justified only with new/worsening symptoms or changes in clinical status. Some payers may limit reimbursement frequency (e.g., one study per acute episode) — always check individual payer medical policy and local coverage determinations (LCDs).",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine or radiology department",
+    "Freestanding imaging center / nuclear medicine clinic",
+    "Inpatient hospital nuclear medicine service",
+    "Ambulatory surgery centers when appropriate (rare for lung perfusion studies)"
+  ]
+}

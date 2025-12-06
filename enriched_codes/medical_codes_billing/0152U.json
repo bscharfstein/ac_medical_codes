@@ -1,0 +1,40 @@
+{
+  "code": "0152U",
+  "short_description": "Nfct ds dna untrgt ngnrj seq",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0152U describes an untargeted (metagenomic) next-generation sequencing (NGS) assay for detection and identification of infectious disease agents using DNA sequencing. The code represents a laboratory test that sequences nucleic acids in a clinical specimen without a priori targeting of specific pathogens and includes bioinformatic analysis to report detected microbial DNA signatures.",
+  "clinical_context": "Metagenomic NGS for infectious disease is used when conventional targeted tests (cultures, PCR panels, serology) are inconclusive or when broad, hypothesis‑free pathogen detection is needed. It addresses complex or culture‑negative infections (e.g., encephalitis, sepsis, unexplained febrile illness) and is often applied in immunocompromised patients or critically ill patients where rapid, comprehensive pathogen identification can change management.",
+  "common_use_cases": [
+    "Unexplained encephalitis or meningitis after negative standard CSF bacterial/viral panels and cultures",
+    "Sepsis or severe systemic infection with negative blood cultures and no clear source",
+    "Immunocompromised patients (e.g., transplant recipients) with persistent fever and negative routine infectious workup",
+    "Culture‑negative prosthetic device infection or deep tissue infection when broad pathogen detection is required"
+  ],
+  "example_scenarios": [
+    "A 45‑year‑old immunosuppressed lung transplant patient with prolonged fever and respiratory failure: routine bacterial and viral panels, fungal cultures, and targeted PCRs are negative. Treating team orders an untargeted NGS (0152U) on bronchoalveolar lavage fluid to search for unusual or unexpected pathogens.",
+    "A 32‑year‑old presents with rapidly progressive encephalopathy and CSF studies including bacterial culture and viral PCR panels (HSV, enterovirus) are negative. Provider orders metagenomic NGS (0152U) on CSF to identify a potential viral, bacterial, fungal, or parasitic cause.",
+    "An ICU patient with septic physiology and negative blood cultures after 48 hours; prior antibiotic exposure has limited culture yield. Team orders untargeted microbial DNA NGS (0152U) on blood to attempt pathogen identification and guide antimicrobial therapy."
+  ],
+  "related_diagnoses": [
+    "A41.9 — Sepsis, unspecified organism",
+    "R50.9 — Fever, unspecified",
+    "G04.90 — Encephalitis, unspecified",
+    "G03.9 — Meningitis, unspecified",
+    "T86.10 — Complications of transplanted organ (used when transplant patients have infection)"
+  ],
+  "billing_considerations": "0152U is a Proprietary Laboratory Analysis (PLA) / FDA‑recognized molecular test code; payer coverage is highly variable and many insurers may consider metagenomic NGS investigational or require prior authorization. PLA codes are billed as single comprehensive test codes (generally include analysis and interpretation); do not unbundle by adding additional CPT molecular sequencing codes for the same analytic service. Common denials arise from lack of medical necessity documentation, use for screening rather than diagnostic purposes, or missing prior authorization. Verify CLIA certification of the performing lab and confirm whether the payer requires use of a specific test name or code mapping. Reimbursement rates vary widely and some payers require appeals with clinical justification.",
+  "documentation_requirements": "Medical record must show a clear clinical indication for broad NGS testing (e.g., negative targeted testing, critical illness, immunocompromised state), prior test results that justify untargeted testing, the specimen type and collection details, ordering clinician’s rationale, and evidence that results informed or were intended to inform patient management. The lab report should include method, specimen processed, limitations/sensitivity, organisms detected with quantitative/semiquantitative metrics if provided, and interpretive comment. Retain prior authorization documentation when obtained.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory (use when billing provider is not the performing laboratory)",
+    "91 — Repeat clinical diagnostic laboratory test (use when a repeat of the identical test is performed within a payer‑defined interval)",
+    "26 / TC — Generally not applicable for PLA lab tests (professional/technical components are typically bundled into the PLA code)",
+    "59 — Rarely applicable; use only if reporting a distinct procedural service that meets modifier 59 criteria and is supported by documentation"
+  ],
+  "frequency_limitations": "No universal Medicare frequency limit specifically for 0152U, but many payers restrict repeat testing (often requiring new clinical change or documentation of non‑diagnostic prior testing). Insurers commonly require medical necessity documentation for initial and repeat tests and may limit testing to one sample per diagnostic episode unless clinical circumstances justify repeat assays. Prior authorization is frequently required; check individual payer policies.",
+  "typical_settings": [
+    "Reference/central clinical molecular laboratories (CLIA certified)",
+    "Academic medical centers and tertiary hospitals (inpatient and outpatient)",
+    "Hospital intensive care units or hospital outpatient departments for critically ill patients",
+    "Specialty infectious disease clinics (often via send‑out to a specialized lab)"
+  ]
+}

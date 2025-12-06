@@ -1,0 +1,55 @@
+{
+  "code": "0331U",
+  "short_description": "Onc hl neo opt gen mapping",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT code 0331U is a Category III (temporary) code that describes a proprietary clinical laboratory molecular assay reported as \"Onc hl neo opt gen mapping.\" It represents an advanced genomic/immunogenomic test that maps tumor neoantigens and relevant HLA (human leukocyte antigen) information to optimize neoantigen-targeted therapies or immune-based treatment planning in oncology. This code is used to bill for the performance and reporting of that specialized molecular profiling service when provided by a laboratory.",
+  "clinical_context": "This assay is performed to identify tumor-specific neoantigens and determine HLA binding/presentation characteristics that may predict response to immunotherapies (such as checkpoint inhibitors), guide personalized neoantigen vaccine design, or select patients for T-cell receptor (TCR)- or adoptive-cell therapies. It is most often used in patients with advanced, recurrent, or metastatic malignancies or in the setting of clinical trials where neoantigen characterization can inform experimental immunotherapeutic strategies.",
+  "common_use_cases": [
+    "Patient with metastatic solid tumor being evaluated for enrollment in a neoantigen vaccine or T-cell therapy clinical trial that requires tumor neoantigen and HLA mapping",
+    "Advanced/recurrent cancer patient being assessed for potential benefit from personalized neoantigen-directed immunotherapy after failure of standard therapies",
+    "Tumor profiling to identify potential neoantigen targets to design an individualized therapeutic vaccine or adoptive T-cell product",
+    "Research/compassionate use situations where tumor neoantigen landscape and HLA compatibility inform experimental treatment selection"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with metastatic melanoma progressed after PD-1 inhibitor therapy. The oncology team orders a tumor neoantigen/HLA mapping assay to identify candidate neoantigens for a personalized vaccine under a single-patient investigational protocol.",
+    "A 55-year-old patient with recurrent metastatic colorectal cancer is being screened for a phase II trial of a personalized neoantigen T-cell therapy; tumor tissue and peripheral blood are sent for neoantigen identification and HLA-binding prediction to confirm eligibility."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "C50.912 - Malignant neoplasm of unspecified site of right female breast",
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C61 - Malignant neoplasm of prostate",
+    "C79.9 - Secondary malignant neoplasm of unspecified site (metastasis)"
+  ],
+  "billing_considerations": "0331U is a Category III (temporary) code for emerging technology; many commercial and government payers treat such services as investigational or require prior authorization. Common payor issues include: denials as experimental/investigational, lack of reimbursement without documented medical necessity or enrolment in an appropriate clinical trial, or requirement to use a test-specific proprietary code/payer-specific claim pathway. Check payer policies for bundling or edits with other molecular pathology tests (some payers may deny if substantially similar testing already billed). If the performing lab is a reference laboratory, consider modifier 90 (reference lab) when required by payer policy. Verify CLIA certification and the performing lab’s billing practices—some payers require submission through the performing lab’s CLIA number or may require coordination of benefits. Common denial reasons: insufficient clinical indication in chart, lack of prior authorization, duplicate testing, or use of an unaccepted temporary code when payer requires an alternate code or unlisted molecular pathology code.",
+  "documentation_requirements": "Medical record must contain: clear clinical indication/diagnosis justifying the test (e.g., advanced/metastatic cancer, trial screening), pathology report confirming tumor type and site, specimen source and adequacy (tumor tissue block, slides, or fresh/frozen tissue), test order with specific reason for testing, informed consent if required for genomic testing or research/clinical trial enrollment, any prior molecular testing results (to show uniqueness/need), and the laboratory report with interpretation and how results will affect treatment plan (documentation of treatment decision or trial eligibility based on results strengthens medical necessity).",
+  "common_modifiers": [
+    {
+      "modifier": "90",
+      "when_to_use": "Reference laboratory – used when the testing was performed by a laboratory other than the billing entity (follow payer rules)."
+    },
+    {
+      "modifier": "26",
+      "when_to_use": "Professional component – used if billing only the professional/interpretive portion distinct from the technical component (use only if payer accepts split-billing for this test)."
+    },
+    {
+      "modifier": "TC",
+      "when_to_use": "Technical component – used if billing only the technical component and the professional component will be billed separately (payer-dependent)."
+    },
+    {
+      "modifier": "59",
+      "when_to_use": "Distinct procedural service – used rarely when this assay is performed on a different lesion or at a distinct encounter and payer requires separation from other services; use with caution to meet NCCI rules."
+    },
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic laboratory test – used when an identical test is repeated on the same patient within a short time period for clinical reasons (follow payer rules)."
+    }
+  ],
+  "frequency_limitations": "There is no universally established frequency rule for this Category III test; coverage and frequency limitations vary substantially by payer. Many payers will only authorize one baseline neoantigen/HLA mapping per primary tumor episode or when clinically necessary (e.g., new progression or significant change in tumor biology). Medicare contractors often do not provide separate payment for Category III codes absent specific local coverage determination; obtain prior authorization and check payer-specific medical necessity criteria. For clinical trials, documentation of trial protocol and trial sponsor requirements can affect frequency allowances.",
+  "typical_settings": [
+    "Reference/central molecular diagnostic laboratory (testing performed centrally)",
+    "Academic medical center molecular pathology laboratory",
+    "Hospital outpatient laboratory (specimen collection onsite, testing offsite)",
+    "Specialty oncology clinic coordinating sample submission to a CLIA-certified lab"
+  ]
+}

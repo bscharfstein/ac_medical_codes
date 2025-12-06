@@ -1,0 +1,40 @@
+{
+  "code": "0567U",
+  "short_description": "Rare ds whl gen seq srs&lrs",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0567U is a proprietary laboratory analysis (PLA) code that describes comprehensive whole genome sequencing for rare disease evaluation using both short-read and long-read sequencing technologies, including laboratory bioinformatics and clinical interpretation. The service covers generation of genome sequence data, variant calling across coding and noncoding regions, and an interpretive report correlating findings to the patient's phenotype.",
+  "clinical_context": "This test is performed when a patient has a suspected genetic or rare disease that has not been diagnosed by standard testing (e.g., chromosomal microarray, targeted gene panels, or clinical exome). Combining short- and long-read sequencing improves detection of structural variants, repeat expansions, complex rearrangements, and phasing—features important in diagnosing congenital anomalies, neurodevelopmental disorders, undifferentiated multisystem disease, and certain inherited metabolic or neurological conditions. Results guide diagnosis, prognosis, management, treatment decisions and genetic counseling.",
+  "common_use_cases": [
+    "Pediatric patient with global developmental delay and multiple congenital anomalies after negative chromosomal microarray and gene panels",
+    "Infant in the NICU/PICU with unexplained multi-system disease or metabolic crisis where rapid genome-level diagnosis is needed",
+    "Individual with progressive neurologic disorder (e.g., early-onset ataxia, unexplained epilepsy) where structural variants and repeat expansions are suspected",
+    "Family planning/genetic counseling when prior testing was non-diagnostic and a comprehensive genome-level evaluation is required"
+  ],
+  "example_scenarios": [
+    "A 6-month-old with hypotonia, failure to thrive, abnormal facial features and negative chromosomal microarray and targeted metabolic testing—ordering clinician requests whole genome sequencing (short- + long-read) to identify possible structural variants causing a syndromic disorder.",
+    "A newborn in the NICU with seizures, lactic acidosis and progressive encephalopathy; prior rapid panels and metabolic screens inconclusive—comprehensive WGS with long-read capability is ordered urgently to detect repeat expansions or complex rearrangements.",
+    "A 12-year-old with previously unexplained, treatment-refractory focal epilepsy and cognitive regression; prior exome sequencing was nondiagnostic—provider orders combined short- and long-read WGS to detect variants missed by exome (deep intronic, structural variants, phasing)."
+  ],
+  "related_diagnoses": [
+    "R62.0 - Delayed milestone in childhood",
+    "R62.51 - Failure to thrive (child)",
+    "Q99.9 - Chromosomal anomaly, unspecified",
+    "G40.909 - Epilepsy, unspecified, not intractable, without status epilepticus",
+    "E74.0 - Disorders of amino-acid metabolism (inborn errors of metabolism) "
+  ],
+  "billing_considerations": "0567U is a PLA/proprietary molecular diagnostic code; verify payer coverage and any associated CPT/PLA mapping. Many payers require prior authorization and documentation of medical necessity, including prior negative/ inconclusive testing (chromosomal microarray, targeted gene panels, clinical exome) when applicable. Do not separately bill for sequencing plus interpretation if the laboratory’s U code is intended to represent the complete test; check the lab’s billing guidance to avoid duplicate billing for overlap with CPT molecular codes (e.g., 81425–81479 series). Specimen collection is typically billed separately (CPT 36415 for venipuncture) if allowed by payer. Common denials occur for insufficient documentation of prior testing, missing clinical indication, or when the payer considers the test investigational/experimental. Ensure claims include appropriate ICD-10 codes that justify genetic testing.",
+  "documentation_requirements": "Medical record must include: 1) clear clinical indication and detailed phenotype (developmental features, organ systems involved, age of onset); 2) prior genetic or metabolic testing and results (e.g., microarray, gene panels, exome) and justification for escalation to whole genome sequencing; 3) signed order from an authorized clinician; 4) informed consent or documentation of genetic counseling (as required by payer and state law); 5) laboratory requisition and specimen source/collection details; and 6) final laboratory report including methods (short- and long-read platforms), limitations, variant classifications, interpretation, recommended follow-up, and provider communication/plan.",
+  "common_modifiers": [
+    "26 - Professional component: use only if the laboratory and ordering provider separately bill for interpretation and payer permits splitting components",
+    "TC - Technical component: use if the facility/lab bills only the technical sequencing portion and interpretation is reported separately",
+    "59 or XU - Distinct procedural service: rarely used but may be applied if multiple molecular tests are billed for distinct services; use cautiously and per payer guidance",
+    "91 - Repeat clinical diagnostic laboratory test: use when an identical test is repeated on the same day for validity/replicate purposes (follow payer rules)"
+  ],
+  "frequency_limitations": "Coverage and frequency limitations vary widely by payer. Many commercial payers and Medicare contractors require stepwise testing and may limit comprehensive genome sequencing to once per lifetime or only after negative prior testing; others require prior authorization and specific clinical criteria. Document medical necessity for repeat testing; common payer policy will deny as not medically necessary if prior comprehensive sequencing was recently performed without new indications.",
+  "typical_settings": [
+    "Reference/clinical genetics laboratories (commercial and academic)",
+    "Hospital inpatient settings, including NICU/PICU for critically ill neonates/infants",
+    "Outpatient genetics or metabolic clinics affiliated with academic medical centers",
+    "Specialty clinics (neurology, cardiology, metabolic clinics) that coordinate complex genetic testing"
+  ]
+}

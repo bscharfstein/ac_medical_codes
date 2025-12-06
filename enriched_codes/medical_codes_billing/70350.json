@@ -1,0 +1,52 @@
+{
+  "code": "70350",
+  "short_description": "X-ray head for orthodontia",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 70350 is a radiographic code used for a single-view head/skull radiograph commonly obtained for orthodontic evaluation (cephalometric/cranial radiograph). It represents capture of a single radiographic projection of the skull/cranial structures used to assess craniofacial relationships, tooth-jaw relationships, and skeletal growth patterns relevant to orthodontic planning.",
+  "clinical_context": "This radiograph is performed to evaluate craniofacial and dental relationships prior to or during orthodontic treatment planning. It helps clinicians assess skeletal discrepancies, growth patterns, tooth position relative to the jaws, airway concerns and planning for braces, orthognathic surgery, or other occlusal interventions. When done for non-dental medical indications (trauma, suspected skull lesion), it can also document fracture lines or gross osseous abnormalities.",
+  "common_use_cases": [
+    "Pre-orthodontic planning to analyze jaw relationships and tooth angulation (cephalometric assessment).",
+    "Periodic monitoring of craniofacial growth during active orthodontic therapy when a single-view image is sufficient.",
+    "Initial evaluation of suspected facial or skull trauma when a single-view radiograph is clinically appropriate.",
+    "Assessment of gross craniofacial asymmetry or suspected bony lesion as an initial imaging study."
+  ],
+  "example_scenarios": [
+    "Adolescent referred to orthodontist for malocclusion assessment; single-view lateral cephalometric radiograph obtained to evaluate skeletal class (I/II/III) and plan orthodontic appliance therapy.",
+    "Adult patient presents with facial asymmetry; provider obtains a single-view skull radiograph to screen for gross mandibular/maxillary skeletal discrepancy prior to ordering more advanced imaging.",
+    "Child with suspected minor facial trauma after a fall; clinician obtains a single-view radiograph of the head/skull to screen for visible fracture prior to CT or specialist referral."
+  ],
+  "related_diagnoses": [
+    "Malocclusion / dental malalignment (e.g., malocclusion requiring orthodontic treatment)",
+    "Skeletal jaw discrepancy (class II or class III skeletal relationships)",
+    "Impacted teeth or eruption abnormalities requiring orthodontic assessment",
+    "Craniofacial anomalies (e.g., cleft lip/palate) requiring orthodontic/surgical planning",
+    "Facial/skull trauma when initial plain film imaging is clinically indicated"
+  ],
+  "billing_considerations": "Determine whether the payer considers the radiograph dental or medical: many dental/orthodontic offices bill ADA dental code D0330 (cephalometric) rather than CPT; Medicare generally does not cover routine dental/orthodontic services and may deny CPT 70350 when performed solely for orthodontia. Radiology billing must separate professional (26) and technical (TC) components if services are split. Bundling: plain radiographs are often bundled with other imaging of the same session—avoid unbundling multiple views that payers consider part of a single study. Common denials occur for lack of medical necessity (orthodontic/dental purpose only), absence of a signed order or referral, or use of CPT instead of ADA codes for dental plans. If multiple studies are done same day, check payer rules before appending modifiers like 59/XE to indicate distinct procedural service.",
+  "documentation_requirements": "Order or referral with clinical indication and date/time, specifying reason for imaging (e.g., pre-orthodontic evaluation, trauma). Body part and number/type of views performed. Radiology report with interpretation and signature of the reading provider (or dictated report). Images retained in PACS or other storage. If billed to medical insurance for an orthodontic-related study, documentation of medical necessity that ties the imaging to a medical condition (airway compromise, trauma, pathology) rather than routine orthodontic care is essential to support payment.",
+  "common_modifiers": [
+    {
+      "modifier": "26",
+      "when_to_use": "When billing only the professional component (interpretation) separate from the technical component."
+    },
+    {
+      "modifier": "TC",
+      "when_to_use": "When billing only the technical component (equipment, technologist, supplies)."
+    },
+    {
+      "modifier": "59",
+      "when_to_use": "To indicate a distinct procedural service when another radiology procedure on the same day might be considered bundled; use with caution and only when documentation supports distinctness."
+    },
+    {
+      "modifier": "76",
+      "when_to_use": "For repeat radiograph by the same provider on the same day (repeat procedure)."
+    }
+  ],
+  "frequency_limitations": "There is no universal Medicare frequency limit for CPT 70350, but payers often have local policies and may deny repeat imaging without documented medical necessity. Medicare and many commercial plans consider routine orthodontic imaging non-covered; if imaging is for dental/orthodontic purposes, expect denial unless there is a documented medical indication (trauma, suspected pathology, airway compromise). Check medical necessity policies and any plan-specific preauthorization requirements.",
+  "typical_settings": [
+    "Orthodontic or dental offices (often using dental ADA codes instead of CPT)",
+    "Hospital outpatient radiology departments",
+    "Independent imaging centers or ambulatory imaging facilities",
+    "Emergency departments for trauma screening"
+  ]
+}

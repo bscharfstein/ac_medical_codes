@@ -1,0 +1,40 @@
+{
+  "code": "0467U",
+  "short_description": "Onc bldr dna ngs 60gen&aneup",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0467U is a Proprietary Laboratory Analysis (PLA) code that describes a next-generation sequencing (NGS) assay performed on circulating tumor (cell‑free) DNA from blood (liquid biopsy). The assay interrogates a 60‑gene panel for somatic (oncogenic) variants and includes an assessment for aneuploidy (chromosomal copy number abnormalities), producing a comprehensive tumor genomic profile used to guide oncology care.",
+  "clinical_context": "This test is used in oncology to identify actionable somatic mutations and chromosomal alterations when tissue is unavailable, insufficient, or when a less invasive approach is preferred. It supports therapy selection (targeted agents, immunotherapy decisions in some contexts), detection of emerging resistance mutations during treatment, and may be used for disease monitoring or to corroborate progression in advanced/recurrent solid tumors. Use and coverage depend on tumour type, stage, prior therapies, and payer policies for NGS/liquid biopsy tests.",
+  "common_use_cases": [
+    "Initial genomic profiling in a patient with metastatic solid tumor when archival tissue is inadequate or unobtainable",
+    "Detection of acquired resistance mutations in a patient who progresses on targeted therapy (for example, EGFR T790M in NSCLC)",
+    "Identification of actionable somatic alterations to guide targeted therapy selection in advanced or metastatic cancer",
+    "Supplemental testing when tissue NGS is negative or discordant and clinical suspicion for targetable alteration remains"
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old patient with metastatic non‑small cell lung cancer (NSCLC) has insufficient core biopsy tissue for comprehensive molecular testing. The oncologist orders a plasma NGS 60‑gene + aneuploidy panel to search for EGFR, ALK, ROS1, BRAF, MET, and other actionable alterations to determine targeted therapy options.",
+    "A 59‑year‑old patient with metastatic colorectal cancer who initially responded to anti‑EGFR therapy develops progression. The oncologist orders a liquid biopsy using the 60‑gene NGS panel to detect emergent KRAS/NRAS mutations or other resistance mechanisms to guide next‑line therapy.",
+    "A 62‑year‑old patient with metastatic breast cancer and new liver lesions where re‑biopsy is high risk; the clinician orders the 0467U plasma NGS test to identify PIK3CA, ESR1, or other alterations that could influence systemic treatment selection."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified bronchus or lung",
+    "C18.9 — Malignant neoplasm of colon, unspecified",
+    "C50.919 — Malignant neoplasm of unspecified site of unspecified breast",
+    "C79.9 — Secondary malignant neoplasm of unspecified site",
+    "C78.7 — Secondary malignant neoplasm of liver and intrahepatic bile duct"
+  ],
+  "billing_considerations": "0467U is a PLA (proprietary) test code and payer acceptance varies — some payers accept PLA codes, others require mapping to established molecular CPT codes (814XX, 81479) or deny LDT/PLA claims. Medicare and many commercial payers have specific NGS/liquid biopsy coverage policies (LCDs/MolDx) that limit coverage to patients with advanced/recurrent/metastatic disease or other defined clinical criteria; prior authorization is common. Common denial reasons: lack of documented medical necessity (e.g., testing in early‑stage disease or screening), prior equivalent testing already performed on tissue without documented reason for repeat/plasma testing, inadequate specimen, or payer non‑coverage of PLA codes. Do not double‑bill specimen collection or routine chemistry charges that are bundled; check payer rules for separate billing of handling/transport. If the performing laboratory bills, ensure CLIA certification and complete CLIA number is on the claim when required.",
+  "documentation_requirements": "Medical record should include: specific clinical indication and staging (e.g., metastatic/recurrent disease), prior pathology/tissue testing results and reason for plasma testing (insufficient tissue or discordant results), relevant prior therapies (to justify testing for resistance), signed test requisition/ordering provider information, specimen type and collection date/time, CLIA/certification detail of performing lab when required, the laboratory report with variant details, allele fraction, aneuploidy findings, interpretive comments and recommended clinical actions, and documentation of how results will affect management. Retain communication of results to the treating clinician in the chart.",
+  "common_modifiers": [
+    "-91 (Repeat clinical diagnostic laboratory test) — when an identical lab test is repeated on the same patient on the same day and payer requires explicit modifier for repeats",
+    "-90 (Reference laboratory) — sometimes used if an outside reference lab performs the test and payer requires lab-of-record identification (payer‑specific use)",
+    "-26 (Professional component) — rarely applicable; only when a physician bills separately for interpretation and payer allows separate professional reporting",
+    "-59 (Distinct procedural service) — rarely used and only when billing rules require distinct service separation; use with caution and payer guidance"
+  ],
+  "frequency_limitations": "Frequency and medical necessity requirements are payer‑specific. Many Medicare contractors and commercial payers limit NGS/liquid biopsy testing to patients with advanced, relapsed, refractory, or metastatic solid tumors and may allow testing at diagnosis and/or again at progression or treatment change. Some payers limit testing to once per defined period (e.g., once at initial metastatic diagnosis and again at documented progression) and require prior authorization. Always verify the applicable LCD/NCD and individual payer medical policy before ordering.",
+  "typical_settings": [
+    "Independent / reference molecular diagnostic laboratory (commercial lab)",
+    "Hospital outpatient laboratory or hospital system molecular pathology lab",
+    "Oncology clinic (ordering provider; specimen collected in clinic and sent to reference lab)",
+    "Academic medical center molecular diagnostics laboratory"
+  ]
+}

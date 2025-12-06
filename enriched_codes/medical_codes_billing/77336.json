@@ -1,0 +1,39 @@
+{
+  "code": "77336",
+  "short_description": "Radiation physics consult",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77336 describes a continuing medical physics consultation provided during a course of radiation therapy. It covers the qualified medical physicist’s (QMP) ongoing review and oversight of treatment delivery, dosimetric calculations, quality assurance (QA) activities, and necessary plan modifications to ensure accurate and safe dose delivery throughout the patient’s radiation course.",
+  "clinical_context": "This service is performed to assure the accuracy, safety, and efficacy of a patient’s radiation treatment—particularly for complex treatment techniques (IMRT/VMAT/SBRT), adaptive re-planning, or when unexpected delivery/dosimetry issues arise. The QMP’s consultation supports the radiation oncologist by validating dose calculations, verifying machine performance and QA results, recommending plan changes, and documenting that physics oversight met professional standards during the treatment course.",
+  "common_use_cases": [
+    "Complex treatment techniques (IMRT/VMAT/SBRT) where ongoing physics oversight is needed to verify delivery vs. plan",
+    "Adaptive re-planning when anatomical changes (weight loss, tumor shrinkage, edema) require dosimetric reassessment",
+    "Troubleshooting delivery or dosimetry discrepancies discovered during routine QA or in vivo dosimetry",
+    "Initial physics review and ongoing oversight for stereotactic radiosurgery (SRS) or stereotactic body radiotherapy (SBRT) courses"
+  ],
+  "example_scenarios": [
+    "A 68-year-old with locally advanced prostate cancer undergoing IMRT. The QMP documents weekly chart reviews of MU calculations, machine QA checks, and recommends a minor plan modification after reviewing daily imaging that shows prostate motion.",
+    "A 55-year-old with a large lung tumor receiving VMAT. Mid-course CT shows tumor shrinkage and change in dose to a nearby heart structure; the QMP performs dosimetric re-evaluation and documents adaptive re-planning recommendations.",
+    "A patient undergoing SBRT for a solitary liver metastasis has unexpected differences between planned and measured portal dosimetry; the QMP investigates, documents the findings, performs recalculation and coordinates corrective actions with the physician and treatment team."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung",
+    "C61 — Malignant neoplasm of prostate",
+    "C71.9 — Malignant neoplasm of brain, unspecified",
+    "C50.911 — Malignant neoplasm of unspecified site of right female breast",
+    "C32.9 — Malignant neoplasm of larynx, unspecified (or other head & neck cancers)"
+  ],
+  "billing_considerations": "77336 is intended to represent continuing physics consultation for a radiation course and is typically billed by or on behalf of a qualified medical physicist. Payers often limit payment to one unit per course of radiation therapy unless additional, well-documented, and distinct consultations are performed (for example, separate adaptive re-planning events). Common denials arise from: billing per fraction instead of per course; lack of documentation showing distinct QMP activities; billing when physics services are already bundled into other technical radiation therapy global codes by that payer; or when the provider billing is not credentialed/recognized to perform the service. Verify payer-specific policies for bundling with technical components (simulation, machine QA) and separate physician vs. QMP billing rules.",
+  "documentation_requirements": "Medical record must clearly document: the reason for the physics consult; dates/times and who performed the service (name, credentials); specific activities performed (chart reviews, MU calculations, measurement/QA results, treatment delivery verification, plan comparisons and recalculations); any recommendations or plan changes and confirmation of communication with the radiation oncologist; and a signed report or entry by the QMP. If billing more than once per course, document the significant, new, and distinct clinical/technical reasons for each additional consult.",
+  "common_modifiers": [
+    "26 — Professional component: if the service is split and only the professional component is being billed (use only when payer accepts split billing for physics services)",
+    "TC — Technical component: if applicable when only the technical portion is billed (rare for 77336 but used per payer rules)",
+    "59 — Distinct procedural service: when multiple, separate physics services are provided on the same day and payer allows distinct reporting (use cautiously and with supporting documentation)"
+  ],
+  "frequency_limitations": "Most payers, including Medicare contractors, treat 77336 as a per-course service (one payment per radiation therapy course). Additional billing usually requires documentation of a separate, clinically significant event (e.g., adaptive re-plan or equipment failure) that necessitated an additional documented physics consultation. Always confirm local payer policies and LCD/NCD guidance for specific frequency or medical necessity rules.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology departments",
+    "Freestanding radiation oncology centers / cancer centers",
+    "Academic medical centers with radiation oncology residency programs",
+    "Proton therapy centers and specialized radiosurgery facilities"
+  ]
+}

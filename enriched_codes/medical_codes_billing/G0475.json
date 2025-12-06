@@ -1,0 +1,43 @@
+{
+  "code": "G0475",
+  "short_description": "HIV combination assay",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "G0475 is a Medicare HCPCS screening code used to report an HIV combination (antigen/antibody) immunoassay — a screening test that simultaneously detects HIV p24 antigen and HIV-1/2 antibodies (commonly referred to as a 4th‑generation HIV screen). It is used when the service is provided as a preventive/screening test (not for confirmatory or diagnostic testing) and may be subject to Medicare/payer preventive service rules.",
+  "clinical_context": "The HIV combination assay is performed to detect early HIV infection by identifying both p24 antigen and HIV antibodies, allowing earlier detection than antibody-only tests. It is used as part of routine preventive screening (e.g., CDC-recommended population screening and prenatal screening), screening after potential exposure, and as the first step in a diagnostic algorithm — positive screens require follow-up supplemental/confirmatory testing (HIV-1/HIV-2 differentiation assays and/or HIV RNA NAT) and linkage to care.",
+  "common_use_cases": [
+    "Routine population screening (e.g., adults/adolescents as part of preventive health visits)",
+    "Prenatal screening during initial obstetric visits (and repeat testing in pregnancy per local guidelines)",
+    "Screening after known or suspected exposure (occupational or non-occupational)",
+    "High-risk patients (annual or periodic screening for persons with ongoing risk behaviors)",
+    "Public health/community screening events (e.g., STI clinics, outreach programs)"
+  ],
+  "example_scenarios": [
+    "A 28-year-old woman at her first prenatal appointment receives routine prenatal laboratory screening including an HIV combination assay to rule out maternal HIV infection and allow prompt treatment if positive.",
+    "A 22-year-old college student requests routine STI/HIV screening after reporting multiple recent sexual partners; the clinician orders an HIV combination assay as part of the screening panel.",
+    "A 40-year-old nurse sustains a needlestick while drawing blood from a patient; baseline occupational exposure screening is ordered and an HIV combination assay is performed."
+  ],
+  "related_diagnoses": [
+    "Z11.4 - Encounter for screening for human immunodeficiency virus (HIV)",
+    "Z20.6 - Contact with and (suspected) exposure to human immunodeficiency virus [HIV]",
+    "Z21 - Asymptomatic human immunodeficiency virus [HIV] infection status",
+    "B20 - Human immunodeficiency virus [HIV] disease (used when HIV infection is established)",
+    "O98.7 - Human immunodeficiency virus [HIV] disease complicating pregnancy, childbirth and the puerperium (relevant to prenatal screening/testing context)"
+  ],
+  "billing_considerations": "G0475 is a screening-specific HCPCS code often recognized by Medicare for HIV screening; commercial payers may prefer or require laboratory CPT codes for the actual assay. Do not bill G0475 for diagnostic testing when signs/symptoms or confirmatory tests are being performed — use appropriate diagnostic CPT/HCPCS and ICD-10 codes instead. Common denials arise from: (1) incorrect use of the screening code for diagnostic tests or confirmatory assays, (2) missing or insufficient documentation of screening rationale (e.g., risk status or pregnancy), (3) attempting to bill duplicate screening tests within payer frequency limits, and (4) failure to append required modifiers or to bill the lab CPT when the performing lab bills separately. Check payer-specific rules for coverage, reimbursement, and whether confirmatory testing is bundled or must be billed separately.",
+  "documentation_requirements": "The medical record should contain: a clear order for the HIV screening test, indication (routine screening, pregnancy, exposure, high risk), informed consent if required by state law, documentation of risk assessment or prenatal status when relevant, date/time and specimen type, the test performed and methodology (if available), test result with interpretation, counseling provided (or referral) for positive/indeterminate results, plan for confirmatory testing and linkage-to-care if positive, and the identity of the ordering and performing provider/laboratory. Retain lab report and any confirmatory testing results in the chart.",
+  "common_modifiers": [
+    "26 - Professional component (when reporting the physician interpretation separate from the lab technical component)",
+    "TC - Technical component (when the laboratory or facility is billing for the technical portion)",
+    "QW - CLIA waived test (used when the test is CLIA-waived and payer requires the modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (used when the same test is repeated on the same day for documented medical reasons)",
+    "33 - Preventive service (some payers require or accept modifier 33 to indicate a preventive service; check payer guidance)"
+  ],
+  "frequency_limitations": "Payer policies vary. Common rules: routine screening is often covered at least once (or annually) for individuals at increased risk; pregnancy screening is typically covered once per pregnancy and sometimes again in the third trimester for high-risk patients. Medicare/public payers may limit frequency (e.g., once every 12 months for beneficiaries at increased risk); confirmatory testing is billed separately and requires medical necessity when beyond screening frequency. Always verify individual payer and state public health policies for exact limits.",
+  "typical_settings": [
+    "Physician office / primary care clinic",
+    "Obstetrics/prenatal clinics",
+    "Hospital outpatient departments and emergency departments (screening or exposure evaluation)",
+    "Public health clinics, STI clinics, and community screening events",
+    "Clinical laboratories (specimen collection in office with testing performed by a CLIA-certified lab)"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "76377",
+  "short_description": "3d rendering w/postprocess",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 76377 describes three-dimensional (3D) image rendering and postprocessing of volumetric imaging data (for example CT, MRI, ultrasound or PET) with professional interpretation and report. It represents advanced software-based reconstruction or manipulation that generates 3D visualizations beyond routine 2D/ multiplanar reconstructions produced as part of the primary imaging study.",
+  "clinical_context": "3D rendering is performed when conventional 2D or standard multiplanar images do not provide sufficient anatomic detail for diagnosis, procedural planning, or assessment of complex anatomy. It is commonly used for surgical planning (orthopedic, vascular, neurosurgical, ENT), vascular mapping (aneurysm/stenosis), complex trauma evaluation, and tumor resection planning where spatial relationships must be clearly defined to guide patient care.",
+  "common_use_cases": [
+    "Preoperative planning for complex fractures (pelvis, acetabulum, distal radius) to assist surgical approach and fixation strategy",
+    "Vascular mapping and aneurysm/stenosis assessment from CT angiography or MR angiography for endovascular or open vascular procedures",
+    "Neurosurgical planning for tumor resections or AVM/aneurysm interventions using 3D reconstructions of intracranial vasculature",
+    "Thoracic/abdominal tumor localization and resection planning (e.g., lung segmentectomy planning with 3D bronchovascular mapping)",
+    "Congenital heart disease evaluation or cardiac structural planning (e.g., pre-procedure planning for interventional cardiology)"
+  ],
+  "example_scenarios": [
+    "A 62-year-old male with an acetabular fracture after a motor vehicle collision undergoes CT pelvis with 3D reconstructions to plan open reduction internal fixation; the radiologist performs and documents 3D postprocessing and interpretation.",
+    "A 58-year-old female with an abdominal aortic aneurysm undergoes CT angiography and a 3D reconstruction is generated to measure neck morphology and plan endovascular aneurysm repair; the vascular radiologist interprets and reports the 3D images.",
+    "A 45-year-old patient with a newly discovered lung nodule scheduled for segmentectomy has CT with 3D bronchovascular mapping to delineate segmental arteries and bronchi for surgical planning."
+  ],
+  "related_diagnoses": [
+    "S32.401A - Unspecified fracture of pelvis, initial encounter for closed fracture (complex pelvic fracture)",
+    "I71.3 - Abdominal aortic aneurysm, ruptured (or I71.4 nonruptured Aortic aneurysm)",
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung (lung cancer pre-op planning)",
+    "S72.001A - Fracture of unspecified femur, initial encounter (orthopedic 3D planning)",
+    "Q20.1 - Congenital malformation of pulmonary valve (congenital heart mapping)"
+  ],
+  "billing_considerations": "76377 is a postprocessing/3D rendering service reported in addition to the primary imaging study when the rendering and interpretation are separate, medically necessary, and not routinely included in the primary code; payer policies vary. Many payers require clear documentation of medical necessity and saved images. Common denials arise when the 3D images are not retained in the PACS, when the service is considered bundled into the primary study by that payer, when timing/documentation is inadequate, or when facility vs professional billing conflicts occur. Check payer-specific edits (NCCI/LCDs) — some payers may restrict separate payment or require specific modifiers. Submit professional (26) and/or technical (TC) components appropriately; do not double-bill the technical component if the facility bills it.",
+  "documentation_requirements": "Medical record should include: clinical indication explaining why 3D rendering is medically necessary, identification of the primary imaging study (date, modality, accession), description of the postprocessing technique/software/hardware used, number and type of 3D images generated, who performed the postprocessing (technologist vs physician), the interpreting physician's findings and impression, comparison to prior imaging if applicable, and saved images in the PACS or archive accessible to reviewers.",
+  "common_modifiers": [
+    "26 - Professional component (when billing only the interpreting physician's professional service)",
+    "TC - Technical component (if billing only the facility/technical portion and payer allows separate billing)",
+    "59 or XU - Distinct procedural service (rarely used; only when payer requires demonstration that the 3D rendering is separate and distinct from the primary study)",
+    "RT/LT - Right/Left (use only if payer requires laterality for the associated primary study; 3D rendering itself usually does not carry laterality)"
+  ],
+  "frequency_limitations": "There is no universal CPT-specified frequency limit, but Medicare and commercial payers require medical necessity for repeat or routine use; multiple renderings for the same study may be denied if not justified. Local Coverage Determinations (LCDs) and payer policies may limit payment or require prior authorization for certain indications (for example, preoperative vascular mapping). Always document clinical need for each instance.",
+  "typical_settings": [
+    "Hospital outpatient imaging centers / radiology departments",
+    "Freestanding diagnostic imaging centers",
+    "Tertiary care centers and academic hospitals (preoperative planning/specialty services)",
+    "Some physician offices with advanced imaging workstations (if permitted by payer and facility arrangements)"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "78608",
+  "short_description": "Brain imaging (PET)",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78608 describes positron emission tomography (PET) imaging of the brain — a nuclear medicine study that images cerebral metabolic activity using a radiopharmaceutical (commonly FDG) and provides tomographic images for diagnostic interpretation. The code covers the PET brain imaging procedure (technical acquisition and image data) and, when billed globally, includes the interpretation unless components are split (TC/26).",
+  "clinical_context": "Brain PET imaging is used to evaluate regional cerebral metabolism and functional abnormalities not always visible on anatomic imaging (CT/MRI). It supports diagnosis and management of conditions such as dementia and neurodegenerative disease, localization of epileptic foci for surgical planning, differentiation of recurrent tumor from radiation necrosis, and certain movement disorders — providing information that affects treatment decisions when structural imaging is inconclusive.",
+  "common_use_cases": [
+    "Evaluation of suspected Alzheimer's disease or other causes of dementia when MRI/CT are non-diagnostic",
+    "Localization of epileptogenic focus in medically refractory epilepsy pre-surgical evaluation",
+    "Differentiation of recurrent brain tumor versus radiation necrosis on follow-up imaging",
+    "Assessment of atypical Parkinsonian syndromes or other neurodegenerative conditions when clinical diagnosis is uncertain"
+  ],
+  "example_scenarios": [
+    "A 68-year-old with progressive memory loss and equivocal MRI; FDG-PET brain is ordered to evaluate for hypometabolism pattern consistent with Alzheimer disease.",
+    "A 29-year-old with intractable focal seizures and nondiagnostic MRI; PET brain shows a focal area of hypometabolism correlating with EEG findings for surgical planning.",
+    "A 55-year-old previously treated for glioblastoma with new enhancing lesion on MRI; PET brain performed to help distinguish recurrent tumor from post-radiation change."
+  ],
+  "related_diagnoses": [
+    "G30.9 - Alzheimer disease, unspecified",
+    "G31.84 - Mild cognitive impairment, so stated",
+    "G40.909 - Epilepsy, unspecified, not intractable, without status epilepticus",
+    "C71.9 - Malignant neoplasm of brain, unspecified",
+    "G20 - Parkinson disease (for parkinsonian syndrome evaluation)"
+  ],
+  "billing_considerations": "Report 78608 per CPT when performing PET brain imaging; radiopharmaceutical supply and cost must be reported separately using the appropriate HCPCS/HCPCS A-code for the agent. Many payers require prior authorization and have specific medical-necessity criteria (for example, amyloid PET agents have strict coverage rules). When PET is performed as PET/CT, some payers bundle the low-dose attenuation CT into the PET payment and will deny separate CT charges unless the CT meets diagnostic quality and payer-specific criteria — verify local payer policy. Common denials arise from missing prior authorization, incorrect or insufficient ICD-10 for medical necessity, failure to bill the radiopharmaceutical, duplicate imaging within restricted frequency windows, and improper split-billing (TC/26) where not allowed.",
+  "documentation_requirements": "Medical record must include: clinical indication and signs/symptoms justifying PET brain, relevant prior imaging and why PET adds value, ordering provider signature, informed consent if required, radiopharmaceutical name, dose, lot number and time of injection, imaging acquisition parameters, time(s) of imaging, complete diagnostic report with findings and impression, and correlation with other studies and clinical information. If billed as separate technical (TC) and professional (26) components, documentation must support separate service delivery and interpretation.",
+  "common_modifiers": [
+    "26 — Professional component: used when billing only the physician interpretation/reading of the PET study",
+    "TC — Technical component: used when billing only the technical portion (scanner, technologist, radiopharmaceutical administration if payer allows separate reporting)",
+    "59 or X{E,S,T,U} — Distinct procedural service: occasionally used when another unrelated service is performed the same day (use with caution and payer rules)",
+    "52 — Reduced services: if study is limited or incomplete for documented reason (use sparingly with documentation)"
+  ],
+  "frequency_limitations": "Medicare and commercial carriers often require documentation of medical necessity and may limit repeat PET brain imaging frequency; many payers require prior authorization for PET studies and have specific criteria for indications (especially for newer amyloid PET agents). Repeated studies without clear change in clinical status or documented necessity are commonly denied. Always check the specific payer's local coverage determination (LCD) or medical policy for frequency and indication rules.",
+  "typical_settings": [
+    "Hospital outpatient imaging department (nuclear medicine/PET center)",
+    "Freestanding PET/CT imaging centers",
+    "Academic medical centers and tertiary care hospitals",
+    "Specialized epilepsy centers or multidisciplinary neuroimaging facilities"
+  ]
+}

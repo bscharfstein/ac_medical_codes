@@ -1,0 +1,53 @@
+{
+  "code": "A9609",
+  "short_description": "\"F18 fdg, 15 millicuries\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS code A9609 represents the radiopharmaceutical 18F-fluorodeoxyglucose (F-18 FDG) supplied in a 15 millicurie (mCi) increment. This code is used to report the drug/supply component of PET imaging when F-18 FDG is provided for diagnostic PET or PET/CT procedures and is billed separately from the imaging CPT codes.",
+  "clinical_context": "F-18 FDG is a glucose analog radiotracer taken up by metabolically active tissues and is used primarily for PET imaging in oncology (tumor detection, staging, restaging, surveillance), some neurologic evaluations (metabolic brain imaging), cardiac viability assessments, and evaluation of inflammatory/infectious processes. The radiopharmaceutical provides physiologic/metabolic information that complements anatomic imaging and helps guide diagnosis and management.",
+  "common_use_cases": [
+    "Oncologic whole-body PET/CT for initial cancer staging or detection of metastatic disease",
+    "Restaging or surveillance in patients with rising tumor markers or suspected recurrence",
+    "Characterization of an indeterminate pulmonary nodule or work-up of a suspected primary lung malignancy",
+    "Evaluation of suspected inflammatory or infectious disease (e.g., fever of unknown origin, osteomyelitis) when PET is indicated",
+    "Brain PET for focal cortical metabolic abnormalities or certain neurodegenerative evaluations (per payer coverage)"
+  ],
+  "example_scenarios": [
+    "A 62-year-old with newly diagnosed non-small cell lung cancer is scheduled for a staging PET/CT. The facility administers F-18 FDG (A9609 billed per 15 mCi unit) prior to performing CPT 78815.",
+    "A 58-year-old with colorectal cancer and rising CEA has imaging concern for recurrence; a restaging PET/CT is performed using F-18 FDG supplied and billed with A9609.",
+    "A 45-year-old with prolonged fever and negative conventional imaging undergoes FDG-PET to localize occult infection/inflammation; the radiopharmaceutical dose is documented and billed with A9609."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung",
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "R91.8 - Other nonspecific abnormal finding of lung field (e.g., solitary pulmonary nodule)",
+    "R50.9 - Fever, unspecified (evaluation of occult infection/inflammation)",
+    "G30.9 - Alzheimer's disease, unspecified (selected neurologic metabolic imaging where covered)"
+  ],
+  "billing_considerations": "A9609 is a supply/drug HCPCS code and represents the radiopharmaceutical component; it should generally be billed in addition to the imaging CPT (e.g., 78815). Key considerations: bill units correctly (one unit = 15 mCi; round up to the appropriate number of 15 mCi units supplied), document administered amount vs. supplied amount (use JW for discarded portions when applicable), and verify payer-specific bundling rules—some payers may bundle the radiopharmaceutical into a packaged PET/CT payment or deny if not separately payable. Common denials arise from lack of medical necessity documentation, missing prior authorization, incorrect units, or attempts to bill the radiopharmaceutical when it is contractually included in the technical component. Check Local Coverage Determinations (LCDs) and commercial payer policy for covered indications and any pre-authorization or frequency limits.",
+  "documentation_requirements": "Medical record must include: the clinical indication/diagnosis and documentation of medical necessity; signed order for the PET study and for the radiopharmaceutical; date/time of administration; exact activity administered (mCi) and units supplied; lot number, manufacturer, and expiration; route of administration; identity of the person administering the dose; imaging procedure performed and CPT code(s) (e.g., 78815), signed imaging report with findings and interpretation; any calculations for weight-based dosing and documentation of wasted/discarded drug (if applicable) including amount wasted and reason.",
+  "common_modifiers": [
+    {
+      "modifier": "JW",
+      "when_to_use": "Report on the drug line to indicate the amount discarded/wasted from a single-dose vial when applicable (Medicare/Part B drug wastage reporting)."
+    },
+    {
+      "modifier": "JZ",
+      "when_to_use": "Indicates that no drug was discarded. Use when the entire amount supplied was administered and payer requires explicit statement of no waste (applicable to some payers)."
+    },
+    {
+      "modifier": "TC / 26",
+      "when_to_use": "These modifiers apply to the imaging CPT lines (technical component 'TC' or professional component '26'), not to A9609 itself; include as appropriate on the CPT imaging service to distinguish professional vs. technical billing."
+    },
+    {
+      "modifier": "GA / GY",
+      "when_to_use": "Payer-specific—used on CPT lines where prior authorization has been obtained (GA) or services not covered by Medicare (GY); these are not typically applied to the A9609 line unless the payer requires it for the radiopharmaceutical."
+    }
+  ],
+  "frequency_limitations": "Coverage and frequency are payer-specific. Medicare and many commercial plans require medical necessity and may limit repeat PET imaging to intervals dictated by clinical scenario (e.g., significant change in clinical status, surveillance per oncology-specific LCDs). There is no universal national frequency limit encoded in A9609 itself—check the applicable LCD/NCD and commercial policy (some LCDs specify allowed indications and frequency for restaging or surveillance). Prior authorization may be required.",
+  "typical_settings": [
+    "Hospital outpatient imaging departments",
+    "Independent Diagnostic Testing Facilities (IDTFs) or outpatient imaging centers",
+    "Academic medical centers and cancer centers",
+    "Some large physician office-based PET services (where allowable and credentialed)"
+  ]
+}

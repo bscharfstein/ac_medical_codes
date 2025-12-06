@@ -1,0 +1,41 @@
+{
+  "code": "Q0235",
+  "short_description": "\"Inj, monoclon antibody, 1 mg\"",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "Q0235 is an HCPCS Level II temporary/Q-code that represents billing for a monoclonal antibody product on a per-milligram basis (Injection, monoclonal antibody, 1 mg). It is a supply/drug code used to report the actual drug product administered (reported in mg units) separate from the administration procedure; product-specific permanent J-codes or NDC reporting may replace Q-codes as manufacturers obtain permanent codes.",
+  "clinical_context": "Monoclonal antibodies provide passive immunization or targeted therapy for infectious diseases, immunoprophylaxis, or certain inflammatory/oncologic conditions. This code is used when a specific monoclonal antibody product is administered to prevent disease (for example, RSV prophylaxis in high-risk infants or pre-exposure prophylaxis in immunocompromised patients) or to treat an identified infection or condition; the clinical justification depends on the particular antibody and FDA/ payer-authorized indication.",
+  "common_use_cases": [
+    "Prophylactic monoclonal antibody dosing for high-risk infants (e.g., RSV prophylaxis during RSV season)",
+    "Pre-exposure prophylaxis in immunocompromised patients when indicated (product-dependent)",
+    "Outpatient monoclonal antibody therapy for treatment of an acute infectious disease when authorized (e.g., early outpatient therapy for viral infections under EUA/payer policy)",
+    "When product-specific permanent J-codes are not yet available and the payer requires a temporary Q-code billed per mg"
+  ],
+  "example_scenarios": [
+    "A 4-month-old former 28-week premature infant with chronic lung disease receives monthly RSV prophylaxis (palivizumab or equivalent). The clinic documents product, dose in mg, lot number, and administers injection — Q0235 billed in mg units plus the appropriate administration CPT code.",
+    "An adult solid-organ transplant recipient receives long-acting monoclonal antibody pre-exposure prophylaxis per current clinical guidance; the clinic documents medical necessity, prior authorization approval, and administers the injection — drug billed per mg with Q0235 if payer accepts the Q-code.",
+    "An outpatient with early symptomatic viral infection eligible for a monoclonal antibody under an EUA receives an IV infusion at an infusion center; the drug product is recorded in mg and billed (Q0235) while infusion administration codes are billed separately per payer rules."
+  ],
+  "related_diagnoses": [
+    "Z23 (Encounter for immunization) — when used for preventive prophylaxis documentation",
+    "J21.0 (Acute bronchiolitis due to respiratory syncytial virus) — RSV-related contexts",
+    "U07.1 (COVID-19) — when monoclonal antibodies are used for treatment under authorization",
+    "Z94.x (Organ transplant status) or D70.x (neutropenia/immunocompromised status) — common indications for prophylaxis in high-risk patients",
+    "Z20.828 (Contact with and (suspected) exposure to other viral communicable diseases) — exposure-related prophylaxis"
+  ],
+  "billing_considerations": "Q-codes are often temporary; confirm whether the specific monoclonal antibody has been assigned a permanent J-code or if the payer requires NDC-based billing. Bill the drug (Q0235 units = mg) separately from the administration service (CPT 96372 for injection or appropriate infusion codes for IV therapies). Medicare and other payers may bundle certain drugs into the outpatient prospective payment system (OPPS) APCs, may require reporting of NDC and units, and may deny if units billed do not match medical record or NDC. Common denial reasons: lack of medical necessity/prior authorization, missing NDC/lot number, billing mg units incorrectly (confusing mg vs vial), or using Q0235 when a permanent J-code is mandated. Check payer policy for coverage, billing pathway (HCPCS vs NDC), and whether an ABN or patient consent is required for non-covered uses.",
+  "documentation_requirements": "Medical record must contain: product name and manufacturer, NDC and lot number (if required by payer), exact amount ordered and amount actually administered (mg), date/time of administration, route and site, indication and medical necessity (diagnosis code and rationale), prescriber orders, consent/ABN if applicable, prior authorization documentation if required, and documentation of any discarded amount (to support use of JW or other discard modifiers). For infusion: start/stop times, infusion rate, and any adverse events.",
+  "common_modifiers": [
+    "JW — amount of drug discarded/not administered (when applicable and allowed by payer); document discarded amount and reason",
+    "25 — significant, separately identifiable E/M on the same day as the administration (when an E/M is performed and properly documented)",
+    "59 or XS — distinct procedural service (rarely used; only when required to indicate a separate service not normally billed together)",
+    "GA / GY / GZ — Advance Beneficiary Notice or payer-specific denial indicators when service may be non-covered (use per payer guidance)",
+    "KX — used when services meet specific payer coverage criteria for documentation-based policies (when payer requires attestation that criteria are met)"
+  ],
+  "frequency_limitations": "Frequency and quantity limits are product- and payer-specific. Examples: palivizumab is typically dosed monthly during the RSV season (up to 5 doses) for indicated infants; long-acting pre-exposure agents may have multi-month re-dosing intervals per product labeling (e.g., every 6 months for some products). Many payers require prior authorization and will limit frequency to FDA-labeled intervals or to policy-defined maximums. Always verify the current payer medical policy for required intervals, cumulative mg limits, and seasonal dosing windows.",
+  "typical_settings": [
+    "Physician office / clinic (vaccine or prophylactic injections)",
+    "Hospital outpatient infusion center",
+    "Ambulatory infusion centers / specialty infusion clinics",
+    "Emergency department (when monoclonal antibody therapy is given acutely and appropriate by protocol)"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "0174U",
+  "short_description": "Onc solid tumor 30 prtn trgt",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0174U represents a multiplex clinical laboratory assay that measures a panel of approximately 30 protein targets in solid tumor tissue to inform oncologic diagnosis, prognostication, and therapeutic selection. The code is used to report the performance and interpretation of this proprietary or specialty oncology proteomic panel performed on a patient’s tumor specimen.",
+  "clinical_context": "This assay is performed to characterize molecular and protein expression patterns in solid tumors (e.g., lung, breast, colorectal) when results may affect systemic therapy decisions, targeted therapy eligibility, prognosis, or clinical trial enrollment. It supplements histopathology and genomic testing by providing protein-level biomarker information that can guide personalized cancer management.",
+  "common_use_cases": [
+    "Profiling an advanced or metastatic solid tumor to identify actionable protein biomarkers for targeted therapy selection.",
+    "Clarifying tumor subtype or confirming biomarker overexpression when immunohistochemistry or single-marker testing is inconclusive.",
+    "Assessing resistance mechanisms or changes in protein expression at progression to inform next-line therapy.",
+    "Determining eligibility for an oncology clinical trial that requires a specific proteomic signature."
+  ],
+  "example_scenarios": [
+    "A 64-year-old with metastatic non–small cell lung cancer (NSCLC) whose single-marker tests were negative; oncologist orders the 30-protein panel to look for alternate targetable protein expressions to guide therapy selection.",
+    "A 52-year-old with recurrent triple-negative breast cancer undergoes proteomic panel testing on a biopsy specimen to identify potential overexpressed proteins that could qualify her for an antibody–drug conjugate clinical trial.",
+    "A 70-year-old with metastatic colorectal cancer demonstrates progression after standard chemotherapy; clinician orders the proteomic panel on a new biopsy to assess therapeutic resistance markers and potential targeted options."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung",
+    "C50.912 - Malignant neoplasm of unspecified site of right female breast",
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C25.9 - Malignant neoplasm of pancreas, unspecified",
+    "C43.9 - Malignant melanoma of skin, unspecified"
+  ],
+  "billing_considerations": "0174U is a clinical laboratory/proprietary multiplex test and may be subject to payer-specific coverage, prior authorization, and payment policies. Common denial reasons include lack of documented medical necessity, missing supporting diagnosis codes, use for screening rather than treatment decision-making, or billing when a payer considers the test investigational. Verify whether the performing laboratory bills globally or if the ordering provider should bill professional (26) and technical (TC) components separately. Avoid duplicate billing for substantially similar panels performed on the same specimen without clear medical necessity. Check for any local coverage determinations (LCDs) or national policies that address genomic/proteomic panels.",
+  "documentation_requirements": "Order or written request specifying clinical indication and suspected diagnosis, pathology/pathologist note and tumor site, specimen type and collection date, prior relevant biomarker/test results, indication of how results will impact patient management (e.g., treatment selection or trial eligibility), signed informed consent if required by the lab, and the laboratory report with interpretation and recommendations retained in the medical record.",
+  "common_modifiers": [
+    "26 — Professional component: when only the interpretation/physician oversight portion is billed separately by the interpreting pathologist/oncologist.",
+    "TC — Technical component: when only the performing laboratory bills for specimen processing, reagents, and instrumentation.",
+    "59 (or X{EPSU}) — Distinct procedural service: when this panel is billed in addition to another unrelated service on the same date and documentation supports distinctness.",
+    "91 — Repeat clinical diagnostic laboratory test: when the same test is repeated on the same day on the same patient for quality control or confirmation (use per payer rules)."
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer. Many payers require demonstration of medical necessity (e.g., new diagnostic question, disease progression, or change in treatment) and may limit repeat testing unless clinical change justifies it. Prior authorization is commonly required; some payers restrict testing to one panel per diagnosis or per line of therapy without documented new indication. Always check the specific payer LCD/NCD and laboratory coverage policies.",
+  "typical_settings": [
+    "Independent/reference clinical laboratories (send-out testing)",
+    "Hospital outpatient laboratory / pathology department",
+    "Academic medical center molecular diagnostics lab",
+    "Oncology specialty clinics that send specimens to a central lab"
+  ]
+}

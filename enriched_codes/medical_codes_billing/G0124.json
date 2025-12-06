@@ -1,0 +1,36 @@
+{
+  "code": "G0124",
+  "short_description": "Screen c/v thin layer by MD",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "G0124 is an HCPCS G-code for a screening cervical or vaginal cytology test (Pap smear) performed using a thin-layer (liquid-based) preparation method when the specimen is collected by a physician (MD/DO). It specifically describes the collection/office screening service; laboratory processing and microscopic interpretation are typically billed separately by the performing lab under appropriate cytology CPT codes.",
+  "clinical_context": "This service is performed as part of routine cervical cancer screening to detect precancerous cellular changes and early cervical neoplasia, most commonly related to HPV infection. It supports prevention and early detection strategies (screening asymptomatic women according to guideline-recommended intervals) and is part of comprehensive gynecologic preventive care; abnormal screening results prompt reflex HPV testing, additional cytology, colposcopy, or biopsy.",
+  "common_use_cases": [
+    "Routine screening Pap (liquid-based ThinPrep) collected by the physician during an asymptomatic woman's preventive gynecologic visit.",
+    "Follow-up surveillance screening in a patient with previous history of abnormal cytology (collected by the physician in office).",
+    "Screening in a patient receiving co-testing (Pap + HPV) where the Pap specimen is collected by the physician and sent for thin-layer processing."
+  ],
+  "example_scenarios": [
+    "A 32-year-old asymptomatic woman presents for her routine annual well-woman exam. The clinician collects a ThinPrep cervical specimen for Pap screening and bills G0124 for the screening collection service; the lab bills separately for processing and interpretation.",
+    "A 28-year-old woman with a history of prior abnormal Pap undergoes surveillance screening. The physician collects a liquid-based cervical cytology specimen (ThinPrep) in office and documents the reason as surveillance; G0124 is billed for the screening collection."
+  ],
+  "related_diagnoses": [
+    "Z12.4 (Encounter for screening for malignant neoplasm of cervix)",
+    "Z11.51 (Encounter for screening for human papillomavirus [HPV])",
+    "Z01.419 (Encounter for gynecological examination [general] without abnormal findings)",
+    "N87.9 (Dysplasia of cervix uteri, unspecified) -- when prior/known cervical dysplasia is present (used as supportive dx when applicable)"
+  ],
+  "billing_considerations": "G0124 is a screening collection code (physician-collected, thin-layer). The laboratory's technical and professional components for processing/interpretation are reported separately using appropriate cytology CPT codes — ensure you do not duplicate laboratory services. Do not bill G0124 when a non-physician (e.g., nurse or technician) collects the thin-layer specimen (use the payer-appropriate code, e.g., G0125 if applicable). Some commercial payers may prefer CPT cytology codes instead of G-codes; check payer policy. Common denials occur when: (1) the service exceeds payer frequency limits, (2) the claim lacks a screening diagnosis code (e.g., Z12.4 or Z01.419) or incorrectly uses an acute diagnostic code, (3) the collection was performed by staff not eligible for G0124 (use G0125 or CPT collection codes), or (4) the lab processing/interpretation is not billed separately. Be aware that preventive visit bundles may include pelvic/cervical screening for some payers—separate billing may be denied if bundled.",
+  "documentation_requirements": "Medical record must document: date of service; indication (screening vs diagnostic); identity and credential of the collector (physician name and signature if billed as G0124); method used (thin-layer/LBC, e.g., ThinPrep or SurePath); specimen site (cervical/vaginal); specimen adequacy; any co-testing orders (HPV) and whether pelvic exam performed; results and follow-up plan or counseling. For Medicare and many payers, documentation should support screening frequency and medical necessity (e.g., high-risk status if screening more frequently than standard intervals).",
+  "common_modifiers": [
+    "26 (Professional component) — when only the physician interpretation component is billed separately by a professional (rare for screening collection code; more often applies to lab CPT interpretation codes).",
+    "TC (Technical component) — applies to the lab’s technical component for processing/interpretation (again applies to lab CPT codes rather than G0124 itself).",
+    "59 or XS (Distinct procedural service) — rarely used; only when documentation supports a separate unrelated procedure on the same day (use with caution and payer policy review)."
+  ],
+  "frequency_limitations": "Medicare generally covers Pap smears and pelvic exams every 24 months for most women and annually for women at high risk for cervical cancer; high-risk criteria must be documented. Commercial payer frequency limits vary—many follow USPSTF/ACOG guidelines (every 3 years with cytology alone for ages 21–29; ages 30–65 either cytology every 3 years or co-testing every 5 years). Billing more frequently without documented high-risk indication risks denial.",
+  "typical_settings": [
+    "Physician office / outpatient clinic (OB/GYN, family practice, internal medicine)",
+    "Community health centers and public health clinics",
+    "Hospital outpatient departments / ambulatory clinics",
+    "Planned parenthood and reproductive health clinics"
+  ]
+}

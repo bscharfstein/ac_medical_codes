@@ -1,0 +1,41 @@
+{
+  "code": "77307",
+  "short_description": "Telethx isodose plan cplx",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77307 describes a complex teletherapy isodose plan – i.e., the dosimetric calculations and generation of isodose distributions for external beam radiation therapy when the planning requirements are complex. This code is used when advanced dose calculations, multiple noncoplanar fields, multiple energies/isocenters, heterogeneity corrections, custom blocking, or other features require a higher level of physics/dosimetric effort than simple or intermediate planning.",
+  "clinical_context": "This service is performed as part of external beam radiation therapy planning to design and document the three‑dimensional dose distribution (isodose lines) delivered to a target while respecting normal tissue constraints. It is used for cancers or other conditions where precise dose shaping and complex beam arrangements are necessary to achieve tumor control and minimize toxicity, and it supports safe, reproducible delivery of the prescribed radiation treatment.",
+  "common_use_cases": [
+    "Complex 3D conformal plans with multiple noncoplanar beams or multiple isocenters (e.g., craniospinal junctions or large composite fields).",
+    "Cases requiring heterogeneity corrections, electron/photon combinations, or complex compensators/bolus that materially affect dose calculations.",
+    "Plans involving irregularly shaped targets requiring custom blocking, multi‑segment shaping, or weighted field combinations to meet dose constraints.",
+    "Replanned courses when the original plan changes significantly (e.g., large anatomic change during treatment or addition of boost fields) requiring a new complex isodose computation."
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old male with locally advanced laryngeal carcinoma requiring a multi‑isocenter plan with noncoplanar photon beams and heterogeneity corrections around air cavities — a complex teletherapy isodose plan is created to assess target coverage and normal tissue dose distributions.",
+    "A 48‑year‑old female receiving craniospinal irradiation after medulloblastoma resection where complex matching of cranial and spinal fields with multiple isocenters and feathering is needed — complex isodose calculations and junction analysis are performed and billed with 77307.",
+    "A 70‑year‑old male with a large lung tumor abutting the mediastinum treated with mixed photon and electron fields and multiple wedges/compensators to achieve dose constraints — documentation supports billing 77307 for the complex isodose planning."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "C50.911 - Malignant neoplasm of unspecified site of right female breast",
+    "C61 - Malignant neoplasm of prostate",
+    "C71.9 - Malignant neoplasm of brain, unspecified",
+    "C32.9 - Malignant neoplasm of larynx, unspecified"
+  ],
+  "billing_considerations": "77307 is a planning/dosimetry code and is typically billed once per course of radiation therapy when complexity criteria are met; payers may require that it be distinct from simple/intermediate planning codes (e.g., avoid billing 77261/77262/77263 for the same planning work). Verify whether the payer recognizes separate professional (26) and technical (TC) components for this code—some facilities bill the technical component while others bill the professional. Common denials arise from inadequate documentation of complexity (payer downgrades to intermediate/simple), duplicate billing for multiple plans without clinical justification, or bundling with other physics services (review payer-specific bundling edits). Obtain prior authorization when required by the insurer for complex radiation planning services.",
+  "documentation_requirements": "The medical record should include: the treating radiation oncologist’s prescription (dose, fractionation, target volumes), CT simulation images and any immobilization instructions, description of beam arrangements and energies, isodose distribution prints/screenshots and dose‑volume metrics, identification of blocks/bolus/compensators, calculation methodology (algorithm, heterogeneity corrections), name/signature of the physicist/dosimetrist who performed and reviewed the plan, and a clear rationale supporting why the plan meets 'complex' criteria (e.g., multiple isocenters, noncoplanar beams, heterogeneity corrections). Date/time stamps and any revisions with justification should also be included.",
+  "common_modifiers": [
+    "26 - Professional component (use when only the physician/physicist professional portion is billed and payer recognizes PC/TC split).",
+    "TC - Technical component (use when facility bills only technical component for planning services).",
+    "RT - Right side (anatomic laterality modifiers such as RT/LT may be used where applicable for laterality reporting).",
+    "LT - Left side",
+    "59 - Distinct procedural service (rare; only when another unrelated service on same date qualifies as distinct and documentation supports it)"
+  ],
+  "frequency_limitations": "Typically billed once per course of radiation therapy. Rebilling 77307 may be appropriate when there is a significant change in clinical status or anatomy requiring a new complex plan (documented justification required). Many payers require prior authorization for complex planning and will audit for medical necessity; routine multiple billings without documented new clinical need are likely to be denied.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology center / cancer center",
+    "Academic medical center radiation oncology clinic",
+    "Large multispecialty ambulatory centers with radiation therapy services"
+  ]
+}

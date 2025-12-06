@@ -1,0 +1,40 @@
+{
+  "code": "A9566",
+  "short_description": "Tc99m fanolesomab",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9566 is the HCPCS Level II code for Technetium Tc-99m fanolesomab, a radiolabeled monoclonal antibody radiopharmaceutical that was used to image infection/inflammation by localizing to activated neutrophils. This code represents the radiopharmaceutical product (the drug/supply) itself and is billed in conjunction with the nuclear medicine imaging procedure that acquires and interprets the images. Note: fanolesomab (trade name NeutroSpec) was voluntarily withdrawn from the U.S. market in 2005 after reports of severe hypersensitivity reactions; it is not commercially available for routine clinical use.",
+  "clinical_context": "Fanolesomab was used to detect and localize sites of infection and acute inflammation by targeting neutrophil-associated antigens for planar or SPECT imaging. Clinically it was intended for evaluation of suspected appendicitis, occult sources of infection (fever of unknown origin), osteomyelitis or prosthetic joint infection when conventional imaging was indeterminate. Because of safety concerns and withdrawal, current clinical practice uses alternative radiopharmaceuticals (e.g., Tc-99m HMPAO- or In-111 labeled leukocytes) or other imaging modalities.",
+  "common_use_cases": [
+    "Localization of acute appendicitis when ultrasound/CT are inconclusive (historical use prior to withdrawal).",
+    "Detection/localization of osteomyelitis or infected orthopedic hardware when other imaging is nondiagnostic.",
+    "Workup of fever of unknown origin to identify occult inflammatory/infectious foci.",
+    "Evaluation of suspected focal infection (e.g., septic arthritis, soft tissue abscess) as an adjunct to anatomical imaging."
+  ],
+  "example_scenarios": [
+    "A 22-year-old with right lower quadrant pain and equivocal CT for appendicitis — a nuclear medicine infection scan using a neutrophil-targeted radiopharmaceutical would historically have been performed and the radiopharmaceutical supply billed with A9566.",
+    "A 68-year-old with a painful, swollen prosthetic knee and nondiagnostic MRI — leukocyte imaging using a radiolabeled monoclonal agent could be used to evaluate for prosthetic joint infection (historical example).",
+    "A hospitalized patient with persistent fever and negative blood cultures despite antibiotics — targeted infection imaging to search for occult abscess or infected device would be considered, and the radiopharmaceutical product would be billed separately from the imaging procedure."
+  ],
+  "related_diagnoses": [
+    "K35.80 - Acute appendicitis without perforation or abscess (when appendicitis is suspected)",
+    "M86.9 - Osteomyelitis, unspecified",
+    "T84.5XXA - Infection and inflammatory reaction due to internal joint prosthesis, initial encounter (prosthetic joint infection)",
+    "R50.9 - Fever, unspecified (fever of unknown origin workup)",
+    "M00.9 - Pyogenic arthritis, unspecified (suspected septic arthritis)"
+  ],
+  "billing_considerations": "A9566 is a radiopharmaceutical/drug code and is billed as the supply (not the imaging interpretation). It must be billed on the same claim as the associated nuclear medicine procedure CPT (the imaging code) and many payers require linkage between the radiopharmaceutical line item and the procedural line item. Administration of the radiopharmaceutical is typically considered part of the imaging procedure and is not separately billable. Because fanolesomab was withdrawn from the market, claims for A9566 are commonly denied as non-covered; providers should not bill A9566 for an unavailable product. Common denial reasons: product withdrawn/not on formulary, missing association with an imaging CPT, insufficient medical necessity documentation, or missing drug lot/NDC/dose information. If used under an investigational/compassionate-use protocol, prior authorization and explicit payer approval are typically required.",
+  "documentation_requirements": "Medical record must include: a written order with clinical indication and justification for infection imaging; signed informed consent (especially given safety history); documentation of dose administered, route, date/time, lot number and NDC (if applicable), and the person who prepared/administered the radiopharmaceutical; procedure note describing imaging technique and acquisition times; final imaging interpretation and correlation with clinical findings; any adverse reactions and management. If used investigationally, include IRB/compassionate use approvals and payer prior-authorization documentation.",
+  "common_modifiers": [
+    "JW - Used when a portion of a single-dose vial or single-use container is discarded (report discarded amount when payer requires JW).",
+    "Q0 - Investigational clinical service (use if the radiopharmaceutical is provided/used under an investigational/clinical trial context and the payer requires this modifier).",
+    "59 - Distinct procedural service (rarely used to indicate that the radiopharmaceutical/imaging is distinct from other services on the same day when payer edits flag bundling).",
+    "RT/LT - Laterality modifiers are occasionally used on the associated imaging CPT lines when applicable (radiopharmaceutical supply itself is not lateralized, but the image procedure may be)."
+  ],
+  "frequency_limitations": "There is no current routine Medicare coverage policy permitting use of fanolesomab because it was withdrawn; therefore frequency limits are moot for standard practice. For any off-label, investigational, or compassionate-use administration, payers will typically require strong medical necessity documentation and prior authorization, and may limit repeat studies. For replacement radiopharmaceuticals, follow payer-specific frequency rules (many payers limit leukocyte imaging to once per acute episode unless new clinical change).",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department",
+    "Inpatient hospital (radiology/nuclear medicine service)",
+    "Emergency department (when urgent infection localization is required and nuclear medicine is available)",
+    "Ambulatory imaging center or freestanding nuclear medicine facility (if licensed and stocked with appropriate radiopharmaceuticals)"
+  ]
+}

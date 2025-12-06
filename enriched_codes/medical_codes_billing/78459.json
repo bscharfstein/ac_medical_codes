@@ -1,0 +1,40 @@
+{
+  "code": "78459",
+  "short_description": "Myocrd img pet single study",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78459 describes myocardial metabolic imaging using positron emission tomography (PET) for a single study. It is typically used to evaluate myocardial metabolic activity (commonly with 18F-FDG) to assess viability, inflammation, or metabolic activity of the myocardium as a single PET study.",
+  "clinical_context": "This PET metabolic myocardial study is performed to determine myocardial viability (distinguishing scar from hibernating but viable myocardium), to assess inflammatory activity in conditions such as cardiac sarcoidosis or myocarditis, or to evaluate unexplained cardiomyopathy when metabolic information will influence management. Results help guide revascularization decisions, device therapy, or immunosuppressive treatment.",
+  "common_use_cases": [
+    "Assessment of myocardial viability in patients with ischemic cardiomyopathy and reduced left ventricular ejection fraction prior to consideration of revascularization (CABG or PCI).",
+    "Evaluation of suspected cardiac sarcoidosis or focal myocarditis to detect active inflammatory/metabolic activity.",
+    "Workup of unexplained nonischemic cardiomyopathy when metabolic imaging may change clinical management.",
+    "Follow-up metabolic assessment after initiation of therapy for inflammatory cardiac disease to document treatment response."
+  ],
+  "example_scenarios": [
+    "A 64-year-old man with prior anterior MI, LVEF 25% on echocardiography, and extensive coronary artery disease being evaluated for CABG. PET myocardial metabolic imaging is ordered to determine areas of viable myocardium that could recover after revascularization (CPT 78459 billed).",
+    "A 48-year-old woman with ventricular arrhythmias and patchy late gadolinium enhancement on cardiac MRI suspicious for cardiac sarcoidosis. An FDG-PET myocardial metabolic study is performed to detect active inflammatory uptake to guide immunosuppressive therapy (CPT 78459 billed).",
+    "A 72-year-old patient with progressive heart failure of uncertain etiology after inconclusive SPECT perfusion. PET metabolic imaging is performed to assess for hibernating myocardium versus scar to inform management decisions (CPT 78459 billed)."
+  ],
+  "related_diagnoses": [
+    "I25.10 (Atherosclerotic heart disease of native coronary artery without angina pectoris)",
+    "I21.A9 (Acute myocardial infarction type I, unspecified site) or I21.9 (Acute myocardial infarction, unspecified) — as appropriate to the clinical scenario",
+    "I50.22 (Chronic systolic (congestive) heart failure)",
+    "I42.0 (Dilated cardiomyopathy)",
+    "E88.0 / D86.85 / I51.89 (Use of codes for cardiac sarcoidosis or myocarditis as clinically appropriate, e.g., D86.85 Cardiac sarcoidosis or I40.x myocarditis)"
+  ],
+  "billing_considerations": "Verify payer policy and prior authorization — many payers require documentation of medical necessity (reduced LVEF, prior testing, or suspicion of inflammatory disease). Distinguish metabolic PET (78459) from PET myocardial perfusion or gated perfusion PET codes — do not inappropriately bill both without meeting reporting rules. Bill the professional component with modifier 26 and/or the technical component with TC if components are reported separately and the payer accepts component billing. Common denials occur for lack of documented indication, inappropriate frequency (repeat studies without change in clinical status), or confusion with other myocardial PET/perfusion codes. Radiopharmaceutical supply may require separate HCPCS billing per payer rules; ensure accurate reporting of tracer administration and dose. Some payers consider FDG-PET for certain indications investigational — check coverage policies for cardiac sarcoidosis and viability testing.",
+  "documentation_requirements": "Order with a clear clinical indication and the expected impact on management (e.g., decision for revascularization, immunosuppression). Document relevant prior testing (echocardiogram LVEF, SPECT, coronary angiography, cardiac MRI) and clinical findings. Include patient preparation details (dietary preparation and glucose control for FDG studies), tracer administered and dose, imaging protocols and acquisition times, interpretation with description of metabolic uptake pattern (focal vs diffuse vs absent), comparison to prior imaging, and a signed radiology/nuclear medicine report. If billing separate professional/technical components, document who performed and interpreted the study and technical site.",
+  "common_modifiers": [
+    "26 — Professional component (use when only the interpreting physician's service is billed)",
+    "TC — Technical component (use when only the facility/technical portion is billed)",
+    "59 or XE/XU/XS — Distinct procedural service (rare; only when another procedure on same date is distinct and meets modifier rules)",
+    "76/77 — Repeat procedure by same/another physician (if an exact repeat is performed on the same day or subsequent day and is appropriate to document)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require demonstration of medical necessity for each study; routine interval repeats are usually not covered without new clinical change. Prior authorization is commonly required. There is no universal time-based frequency for all payers, but expect payers to limit repeats (commonly one study per 6–12 months) unless new symptoms, change in status, or post-therapy reassessment is documented.",
+  "typical_settings": [
+    "Hospital outpatient imaging center (PET/CT or nuclear medicine)",
+    "Freestanding PET/CT imaging centers with cardiac PET capability",
+    "Academic medical centers or tertiary care hospitals",
+    "Cardiac imaging laboratories affiliated with cardiology or nuclear medicine services"
+  ]
+}

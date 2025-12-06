@@ -1,0 +1,40 @@
+{
+  "code": "A9564",
+  "short_description": "P32 chromic phosphate",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "A9564 is a HCPCS A‑code for the radiopharmaceutical phosphorus-32 (P-32) chromic phosphate and is reported per unit of activity (typically per millicurie). It represents the drug/supply component when P-32 chromic phosphate is supplied and administered for intracavitary radiotherapy (e.g., treatment of malignant effusions).",
+  "clinical_context": "P‑32 chromic phosphate is a beta‑emitting radiopharmaceutical used for intracavitary therapy to control malignant effusions (pleural or peritoneal) or localized synovial inflammation in selected situations. Its role is to deliver localized radiation to tumor-involved serosal surfaces to reduce fluid reaccumulation and palliate symptoms when systemic therapy or drainage alone is inadequate.",
+  "common_use_cases": [
+    "Intracavitary instillation for malignant pleural effusion to reduce fluid re-accumulation and dyspnea",
+    "Intracavitary instillation for malignant ascites (peritoneal cavity) to palliate recurrent ascites",
+    "Radiosynovectomy-type instillation in selected refractory synovial inflammatory conditions (rare/selected cases)",
+    "Administration as a single‑session localized radiotherapy when other local control measures have failed or are contraindicated"
+  ],
+  "example_scenarios": [
+    "An 68‑year‑old patient with metastatic lung adenocarcinoma and recurrent malignant pleural effusion despite repeated thoracostomy and pleurodesis; an order is placed for intrapleural P‑32 chromic phosphate, 5 mCi, to be instilled via chest tube to reduce recurrent effusion.",
+    "A 55‑year‑old patient with ovarian carcinoma and recurrent, symptomatic malignant ascites requiring frequent paracenteses; after discussion of options and consent, 10 mCi of P‑32 chromic phosphate is instilled into the peritoneal cavity during a paracentesis procedure.",
+    "A patient with refractory hemarthrosis from inflammatory arthropathy considered for radiosynovectomy; after multidisciplinary review, a small dose of P‑32 is injected intra‑articularly (rare, highly selected use) — note payer coverage and specialty protocols may vary."
+  ],
+  "related_diagnoses": [
+    "R09.1 — Pleural effusion",
+    "R18.0 — Malignant ascites",
+    "C34.90 — Malignant neoplasm of unspecified part of unspecified bronchus or lung (example cause of malignant pleural effusion)",
+    "C56.9 — Malignant neoplasm of ovary, unspecified (example cause of malignant ascites)",
+    "C78.7 — Secondary malignant neoplasm of liver and intrahepatic bile duct (example metastatic disease causing effusions/ascites)"
+  ],
+  "billing_considerations": "A9564 represents the radiopharmaceutical supply and is billed in addition to the procedure/administration CPT codes (the intracavitary procedure, drainage, and any catheter placement/insertion). Quantity should reflect units of activity per payer policy (commonly billed per millicurie); ensure the billed quantity matches documented administered activity. Check payer-specific policies for whether the radiopharmaceutical is separately payable in inpatient versus outpatient settings (some inpatient DRGs bundle drug costs). Common denials arise from missing documentation of activity (mCi), missing indication, lack of a linking procedure code, wrong place-of-service billing, or failure to follow payer prior authorization requirements. For Medicare, report waste with modifier JW (if applicable) and follow local coverage determinations for radionuclide therapies.",
+  "documentation_requirements": "Medical record must include: a signed physician order specifying drug (P‑32 chromic phosphate), total activity ordered (mCi) and activity administered, route (intrapleural, intraperitoneal, intra‑articular), date/time of administration, lot number and manufacturer (if available), consent documenting discussion of risks/benefits, indication and prior therapies tried, procedure note for instillation (technique, catheter/tube used, dwell time if applicable), and post‑procedure monitoring notes. For Medicare/payers, include justification of medical necessity and any prior authorization/ABN documentation if service is investigational or not routinely covered.",
+  "common_modifiers": [
+    "JW — Drug amount discarded/not administered (when part of the vial is discarded; include quantity discarded on claim)",
+    "JZ — No drug wastage (when entire drug prepared was administered; payer-specific acceptance varies)",
+    "GA — Waiver of liability statement on file (Medicare) when service may be non-covered and ABN was signed",
+    "GZ — Item/service expected to be denied as not reasonable and necessary (use if no ABN/waiver on file and applicable per payer rules)"
+  ],
+  "frequency_limitations": "Many payers consider P‑32 instillation a limited, often single or infrequent therapy — repeat administrations require clear documentation of medical necessity and clinical response. Medicare/local coverage determinations (LCDs) and commercial payer policies may require prior authorization and will define allowable frequency. Ensure documentation supports repeat dosing (e.g., recurrence of symptomatic effusion despite prior therapy).",
+  "typical_settings": [
+    "Hospital outpatient department (radiation oncology / nuclear medicine)",
+    "Specialty oncology clinic or nuclear medicine ambulatory infusion center",
+    "Inpatient setting (billing/payers may bundle drug costs under DRG — verify payer rules)",
+    "Interventional radiology or thoracic surgery suite when combined with catheter placement or drainage procedures"
+  ]
+}

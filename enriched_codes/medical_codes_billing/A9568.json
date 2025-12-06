@@ -1,0 +1,63 @@
+{
+  "code": "A9568",
+  "short_description": "Technetium tc99m arcitumomab",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS A9568 describes the radiopharmaceutical technetium Tc99m arcitumomab (an anti-CEA monoclonal antibody fragment) used as a diagnostic imaging agent for localization of CEA-expressing tumors. The code is reported for the radiopharmaceutical dose supplied for an imaging study (report the dose/unit per payer rules) and is used in conjunction with a nuclear medicine imaging procedure that acquires the diagnostic images.",
+  "clinical_context": "Technetium Tc99m arcitumomab (CEA-targeting radiolabeled antibody fragment) is used to image tumors that express carcinoembryonic antigen (CEA), most commonly colorectal carcinoma and other gastrointestinal malignancies that are CEA-positive. It supports detection/localization of recurrent or metastatic disease when conventional imaging and tumor markers (eg, rising CEA) are inconclusive, aiding staging, restaging and surgical planning.",
+  "common_use_cases": [
+    "Localization of recurrent colorectal cancer in a patient with rising serum CEA and equivocal CT/MRI findings",
+    "Assessment for metastatic CEA-positive disease when conventional imaging is nondiagnostic",
+    "Preoperative localization of a suspected recurrent pelvic mass in a patient with prior colorectal cancer resection",
+    "Adjunct imaging when serial tumor markers (CEA) rise but cross-sectional imaging is negative or indeterminate"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient status post sigmoid colectomy for colon adenocarcinoma now has progressively rising CEA over 3 months; CT abdomen/pelvis is inconclusive. Nuclear medicine imaging using Tc99m-arcitumomab is ordered to localize recurrent disease.",
+    "A 58-year-old patient with history of rectal cancer presents with a new pelvic pain and an elevated CEA; MRI shows a nonspecific soft tissue abnormality. The oncologist orders Tc99m-arcitumomab scintigraphy to help determine if the lesion represents recurrent CEA-positive tumor.",
+    "A 70-year-old patient with prior colon cancer has new focal liver lesion on ultrasound but CT characterization is uncertain; Tc99m-arcitumomab imaging is performed as part of attempts to determine if the lesion is metastatic CEA-expressing disease."
+  ],
+  "related_diagnoses": [
+    {
+      "code": "C18.9",
+      "description": "Malignant neoplasm of colon, unspecified"
+    },
+    {
+      "code": "C20",
+      "description": "Malignant neoplasm of rectum"
+    },
+    {
+      "code": "R97.2",
+      "description": "Elevated carcinoembryonic antigen (CEA) level"
+    },
+    {
+      "code": "C78.7",
+      "description": "Secondary malignant neoplasm of liver and intrahepatic bile duct"
+    },
+    {
+      "code": "Z85.038",
+      "description": "Personal history of other malignant neoplasm of large intestine"
+    }
+  ],
+  "billing_considerations": "A9568 is a HCPCS Level II code for the radiopharmaceutical and is billed in addition to the nuclear medicine procedure CPT/HCPCS code that documents image acquisition and interpretation. Verify payer-specific unitization (per study dose vs. per millicurie) and reimbursement policy — some payers require the A-code on the same claim line or as a separate line item and may bundle radiopharmaceuticals into APC/APG payments in hospital outpatient settings. Common denials arise when the radiopharmaceutical is billed without the corresponding imaging CPT, when medical necessity is not documented (eg, surveillance without clinical suspicion), missing ordering/administrating provider information, or when prior authorization was required but not obtained. Check for local coverage determinations (LCDs) and payer formularies, since availability and coverage can be limited; some payers may consider the agent experimental or not medically necessary except in defined situations.",
+  "documentation_requirements": "The medical record should include a written order specifying the radiopharmaceutical and clinical indication, relevant history (prior malignancy, rising CEA values), results of prior imaging that are inconclusive, informed consent if required, dose administered (amount, lot number, expiration), date/time of administration, route of administration, name and NPI of ordering and administering clinicians, image acquisition and formal nuclear medicine report with interpretation and impression, and any adverse reactions. Maintain documentation supporting medical necessity for the study (eg, rising tumor marker, new/worsening symptoms, equivocal CT/MRI findings).",
+  "common_modifiers": [
+    {
+      "modifier": "26/TC",
+      "use": "These modifiers apply to the professional (26) and technical (TC) components of the nuclear medicine imaging procedure (CPT) but not to the A-code itself; report when splitting professional/technical components."
+    },
+    {
+      "modifier": "59",
+      "use": "Used with the imaging CPT when reporting a distinct procedural service that would otherwise be bundled; use cautiously and ensure documentation supports a separate service."
+    },
+    {
+      "modifier": "XS/XU",
+      "use": "New technology or distinct service modifiers may be used per payer rules if distinct service criteria are met; follow payer guidance."
+    }
+  ],
+  "frequency_limitations": "There is no universally mandated global frequency rule for A9568, but Medicare and commercial payers commonly require medical necessity for repeat studies — routine surveillance without clinical change is often noncovered. Reimbursement and allowable frequency can vary by payer and may be limited to instances of suspected recurrence or inconclusive conventional imaging; prior authorization may be required for repeat or second studies. Always check the specific payer LCD/NCD or medical policy for frequency restrictions.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine / radiology departments",
+    "Freestanding outpatient imaging centers with nuclear medicine capability",
+    "Oncology centers with licensed nuclear medicine services",
+    "Physician offices with appropriate nuclear medicine infrastructure (less common)"
+  ]
+}

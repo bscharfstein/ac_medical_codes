@@ -1,0 +1,40 @@
+{
+  "code": "0379U",
+  "short_description": "Tgsap sl or neo dna523&rna55",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0379U designates a proprietary next‑generation sequencing (NGS) based targeted genomic profiling assay performed on tumor tissue (or other validated specimen) that interrogates a large DNA panel (523 DNA targets) plus an RNA panel (55 RNA targets) to detect somatic single nucleotide variants, indels, copy number alterations and gene fusions. The result is used to identify actionable genomic alterations and biomarkers to guide oncology treatment selection, prognosis, and clinical trial eligibility.",
+  "clinical_context": "This test is performed in the oncology setting for molecular characterization of solid tumors when comprehensive genomic profiling is needed to identify driver mutations, resistance mechanisms, or fusion events that impact targeted therapy choice or clinical trial matching. It is most useful for patients with advanced, recurrent, or metastatic cancers, tumors with atypical histology, or when prior limited testing was negative yet further actionable targets are suspected.",
+  "common_use_cases": [
+    "Comprehensive genomic profiling of an advanced/metastatic solid tumor to identify actionable mutations for targeted therapy or immunotherapy selection",
+    "Workup of a newly diagnosed cancer with ambiguous histology where molecular results aid diagnosis and treatment planning",
+    "Assessment of acquired resistance in a patient who progressed on targeted therapy to identify new resistance mutations or bypass fusions",
+    "Molecular profiling to determine eligibility for biomarker‑driven clinical trials"
+  ],
+  "example_scenarios": [
+    "A 64‑year‑old patient with stage IV non–small cell lung cancer (adenocarcinoma) whose initial limited panel was negative; clinician orders broad NGS (0379U) to search for rare EGFR mutations, ALK/ROS1/RET fusions, or MET exon 14 skipping events to guide targeted therapy selection.",
+    "A 52‑year‑old with metastatic cholangiocarcinoma not responding to first‑line chemotherapy; comprehensive DNA/RNA panel (0379U) is requested to identify FGFR2 fusion or IDH1 mutation for targeted therapy or trial enrollment.",
+    "A 45‑year‑old with recurrent high‑grade serous ovarian carcinoma where broader genomic profiling (0379U) is ordered to detect BRCA1/2 alterations, homologous recombination deficiency markers, or other actionable alterations to inform PARP inhibitor eligibility."
+  ],
+  "related_diagnoses": [
+    "C34.x – Malignant neoplasm of bronchus and lung (e.g., metastatic NSCLC)",
+    "C18.x – Malignant neoplasm of colon (e.g., metastatic colorectal cancer)",
+    "C22.0 – Hepatocellular carcinoma",
+    "C50.x – Malignant neoplasm of breast (e.g., metastatic breast cancer)",
+    "C24.0/C24.9 – Malignant neoplasm of extrahepatic bile ducts / cholangiocarcinoma"
+  ],
+  "billing_considerations": "0379U is a PLA (proprietary laboratory analysis) code and payers vary in coverage and reimbursement; many commercial carriers and Medicare contractors require evidence of medical necessity (advanced/metastatic disease, failed standard testing, or clinical trial consideration) and prior authorization. Common denials occur when documentation does not support the test’s medical necessity, when a payer considers testing investigational/experimental, or when the same service is billed under a different molecular code. Because PLA codes are proprietary, check payer policy and laboratory billing guidance for allowable billing practice, payment amount, and whether the code should be billed as a single global code or split into technical (TC) and professional (26) components. Avoid duplicate billing with single‑gene tests or smaller panels: verify bundling rules in payer medical policies.",
+  "documentation_requirements": "Medical record must include: pathology/cytology report confirming malignancy and specimen adequacy, clinical indication and reason for broad profiling (eg, advanced stage, progression after therapy, trial eligibility), previous molecular testing results (if any) and why broader panel is needed, informed consent if required by institution/payer for genomic testing, specimen type and chain‑of‑custody, and final laboratory report with methodology, genes tested, detected variants, clinical interpretation, and recommendations. Include prior authorization approval or payer-specific test justification in the chart when applicable.",
+  "common_modifiers": [
+    "TC — technical component (only when the laboratory/vendor instructs split billing and payer allows separate TC billing)",
+    "26 — professional component (only when pathologist/genomicist bills interpretation separately and payer allows split billing)",
+    "91 — repeat clinical diagnostic laboratory test (used cautiously when the exact same test is repeated on the same day for quality/control reasons and payer allows)",
+    "59 or XU — used rarely and only when supported by documentation to indicate a distinct procedural service; avoid inappropriate use because lab tests are typically not reported with 59"
+  ],
+  "frequency_limitations": "Coverage and frequency limits are payer‑specific. Many Medicare contractors and commercial payers limit broad NGS panels to once per course of disease or once per year unless there is a new primary tumor, documented disease progression, or new clinical circumstances. Prior authorization often required; medical necessity must be documented for repeat testing (for example, after progression or to assess resistance). Check local coverage determinations (LCDs) and individual commercial payer policies for explicit frequency and coverage criteria.",
+  "typical_settings": [
+    "Reference/central molecular diagnostic laboratories (commercial or academic)",
+    "Hospital outpatient laboratory / hospital molecular pathology",
+    "Specialty oncology clinics that send specimens out to reference labs",
+    "Integrated health system or cancer centers with in‑house NGS capabilities"
+  ]
+}

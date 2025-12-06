@@ -1,0 +1,39 @@
+{
+  "code": "0385U",
+  "short_description": "Neph ckd alg rsk dbtc kdn ds",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT PLA code 0385U describes a proprietary clinical laboratory assay that generates an algorithmic risk score for progressive diabetic kidney disease or chronic kidney disease (CKD) in patients with diabetes. The service combines laboratory measurements and/or clinical variables processed by a validated algorithm to stratify a patient’s risk of decline in kidney function or progression of diabetic kidney disease.",
+  "clinical_context": "This test is used to identify patients with diabetes who are at higher risk for progressive CKD or diabetic kidney disease so clinicians can intensify monitoring, modify therapy (for example consider SGLT2 inhibitors, optimize blood pressure and glycemic control), or refer earlier to nephrology. It is intended as a prognostic/risk-stratification tool to supplement standard measures (eGFR, urine albumin-creatinine ratio) rather than as a diagnostic test alone.",
+  "common_use_cases": [
+    "Risk stratification in adults with type 1 or type 2 diabetes and evidence of CKD or albuminuria to predict likelihood of progression over a defined time interval",
+    "Clarifying prognosis for a patient with borderline albuminuria or mildly reduced eGFR when deciding on referral to nephrology",
+    "Guiding treatment intensity (e.g., escalation to nephroprotective agents, frequency of follow-up, or enrollment in CKD disease management programs)",
+    "Baseline risk assessment prior to major medication changes that affect kidney outcomes (for example starting nephroprotective agents)"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with type 2 diabetes, eGFR 52 mL/min/1.73m2 (CKD stage 3a) and urine ACR 180 mg/g: clinician orders the algorithmic risk test to quantify risk of decline to eGFR <45 over the next 2–3 years to decide on more aggressive nephroprotective therapy and nephrology referral.",
+    "A 55-year-old patient with long-standing diabetes and intermittent microalbuminuria where prior eGFR has been stable: the provider orders the risk algorithm to determine whether the patient is low risk (continue routine care) or high risk (increase monitoring and consider earlier specialist involvement).",
+    "A 48-year-old patient with type 1 diabetes and newly identified albuminuria; the clinician uses the risk score to help counsel the patient about prognosis and to prioritize interventions and follow-up frequency."
+  ],
+  "related_diagnoses": [
+    "E11.21 - Type 2 diabetes mellitus with diabetic nephropathy",
+    "E10.21 - Type 1 diabetes mellitus with diabetic nephropathy",
+    "N18.3 - Chronic kidney disease, stage 3 (e.g., eGFR 30-59)",
+    "N18.4 - Chronic kidney disease, stage 4 (eGFR 15-29)",
+    "R80.9 / R79.9 (albuminuria/microalbuminuria) as supportive clinical findings (use E11/E10 with nephropathy when present)"
+  ],
+  "billing_considerations": "0385U is a Proprietary Laboratory Analysis (PLA) code and coverage/payment is payer-specific; verify local Medicare Administrative Contractor (MAC) and commercial payer policies before billing. Ensure the lab performing the test is CLIA-certified and that billing is done by the performing laboratory or authorized billing entity—many payers require the performing lab to bill using the PLA code. Common denials arise from lack of documented medical necessity (no diabetes or CKD in chart), billing by an entity not authorized to bill for the test, or use of an incorrect code (bundling into other lab panels). Check whether the payer requires prior authorization and whether the test is considered investigational or not covered.",
+  "documentation_requirements": "Medical record must document the clinical indication (diagnosis such as diabetes with suspected or established CKD, albuminuria, or clinical question being addressed), pertinent labs (eGFR, urine ACR) and how results will impact patient management. Include date of specimen collection, ordering provider NPI, signed lab requisition, report of test result with interpretation, and documentation in the clinician’s note describing how the result was used in care decisions. Retain lab certification (CLIA) details for audit.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: when the performing laboratory is different from the billing provider (use per payer rules; some payers restrict use)",
+    "91 - Repeat clinical diagnostic laboratory test: when an identical lab test is repeated on the same day for the same patient and payer allows",
+    "None/Not typical - 26/TC: professional/technical split modifiers are not commonly applied to single-performed proprietary lab tests but follow payer instructions if facility/physician split billing is required"
+  ],
+  "frequency_limitations": "There is no universal Medicare national frequency limit for this PLA code; frequency and medical necessity requirements are set by individual payers or MACs. Common payer policies limit use to once per defined period (e.g., annually or not repeated unless there is a significant change in clinical status). Prior authorization or documentation showing change in clinical condition for repeat testing may be required.",
+  "typical_settings": [
+    "Reference or specialty clinical laboratory (central lab processing proprietary assay)",
+    "Hospital outpatient laboratory (when contracted to perform the assay)",
+    "Nephrology or endocrinology clinics (specimen collection with referral to performing lab)",
+    "Large health-system labs or commercial genomic/proteomic testing laboratories"
+  ]
+}

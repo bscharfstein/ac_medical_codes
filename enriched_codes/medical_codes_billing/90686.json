@@ -1,0 +1,42 @@
+{
+  "code": "90686",
+  "short_description": "IIV4 vacc no prsv 0.5 ml im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 90686 describes the influenza virus vaccine, quadrivalent (IIV4), split virus, preservative-free, supplied as a 0.5 mL dose for intramuscular administration. It represents the vaccine product (the drug/vaccine itself) and not the administration service; the code is used to bill the specific quadrivalent preservative-free IM influenza vaccine vial or prefilled syringe provided to the patient.",
+  "clinical_context": "This vaccine is given to prevent seasonal influenza infection by inducing protective immunity against four influenza virus strains (two A and two B). It is administered as part of routine preventive care—typically once each influenza season—to reduce morbidity and mortality from influenza, especially in high-risk patients (older adults, pregnant persons, chronic medical conditions, immunocompromised individuals) and in those who work in healthcare or congregate settings.",
+  "common_use_cases": [
+    "Routine annual influenza vaccination for adults and eligible pediatric patients during the influenza season",
+    "Vaccination of pregnant patients during any trimester to protect mother and newborn from influenza",
+    "Vaccination of patients with chronic medical conditions (COPD, diabetes, heart disease) to reduce risk of influenza-related complications",
+    "Occupational vaccination for healthcare workers, first responders, and staff in long-term care facilities",
+    "Mass immunization or public health clinics providing seasonal flu shots"
+  ],
+  "example_scenarios": [
+    "A 45-year-old otherwise healthy outpatient presents in October for an annual preventive visit and receives a 0.5 mL preservative-free quadrivalent influenza vaccine intramuscularly; the clinic bills CPT 90686 for the vaccine and the appropriate administration code.",
+    "A 30-week pregnant patient presents to obstetrics clinic during flu season; after counseling, she receives the inactivated quadrivalent influenza vaccine (preservative-free 0.5 mL IM). The obstetrician documents informed consent and bills 90686 (vaccine) plus the applicable administration code.",
+    "A 72-year-old man with COPD visits his primary care clinic in November and receives the preservative-free quadrivalent influenza vaccine; the visit documents high-risk chronic disease and bills 90686 for the vaccine product."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization (primary preventive diagnosis for vaccine administration)",
+    "J44.9 - Chronic obstructive pulmonary disease, unspecified (example high-risk condition)",
+    "E11.9 - Type 2 diabetes mellitus without complications (example comorbidity indicating high risk)",
+    "I10 - Essential (primary) hypertension (common comorbidity seen in adults receiving vaccines)",
+    "Z34.90 - Encounter for supervision of normal pregnancy, unspecified trimester (used when vaccinating pregnant patients)"
+  ],
+  "billing_considerations": "90686 bills for the vaccine product only; administration is billed separately. For Medicare Part B, influenza vaccine administration is billed with G0008 (Influenza vaccine administration) rather than 90471/90474; private payers commonly expect 90471 (first vaccine administration, IM or SQ) and 90472 for additional vaccines given same visit. Always check payer policy for whether the vaccine product CPT is payable or whether the vaccine is covered under pharmacy benefit (Part D) — Medicare Part B covers influenza for beneficiaries, but Part D may apply in other circumstances or for other payers. Include NDC, manufacturer, lot number and charge amount as required by payers; missing NDC/lot or using the wrong administration code are common denial reasons. Some payers limit reimbursement to one influenza vaccine per season; additional doses may be denied without documented medical necessity (e.g., first-season two-dose series for young children or documented vaccine failure).",
+  "documentation_requirements": "Document patient name, date/time of vaccination, vaccine name and CPT (90686), manufacturer, lot number, NDC, expiration date, dose (0.5 mL), route (intramuscular), anatomical site (e.g., left deltoid), VIS (Vaccine Information Statement) given with date, informed consent or patient refusal if applicable, name/title of vaccinator, and any counseling provided. If billing as medical necessity (e.g., immunocompromised, high-risk), document the relevant diagnosis and rationale. If multiple services are provided the same day, document why the E/M is significant and separate from the vaccination to justify modifier 25 when used.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable evaluation and management service on the same day (use on E/M line when applicable)",
+    "59 or XS/XE/XU - Distinct procedural service modifiers when another procedure is performed the same day and payer requires distinction (used sparingly and only when documentation supports a distinct service)",
+    "RT / LT - Right or left side when payer requires laterality reporting for the administration site (rare for IM vaccines but accepted by some payers)",
+    "GA / GY - Medicare/other payer-specific modifiers to indicate Advance Beneficiary Notice (ABN) or statutory exclusion when applicable (use only if applicable and supported by policy)"
+  ],
+  "frequency_limitations": "Most payers cover one influenza vaccination per patient per influenza season (annual). Medicare Part B covers one influenza vaccine per season for beneficiaries. Pediatric patients receiving influenza vaccine for the first time (or certain age-based recommendations) may require a two-dose primary series spaced at least 4 weeks apart; check CDC/ACIP guidance and payer policy for age-specific dosing rules. Additional doses in a single season generally require strong clinical justification and payer preauthorization.",
+  "typical_settings": [
+    "Physician office / family medicine or internal medicine clinics",
+    "Obstetrics/gynecology clinics (pregnancy immunization)",
+    "Retail pharmacies and community immunization clinics",
+    "Public health clinics and mass vaccination sites",
+    "Long-term care facilities and hospital outpatient clinics"
+  ]
+}

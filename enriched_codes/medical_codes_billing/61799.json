@@ -1,0 +1,38 @@
+{
+  "code": "61799",
+  "short_description": "SRS cran les complex addl",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 61799 is an add-on code reported for an additional complex cranial lesion treated during stereotactic radiosurgery (SRS). It represents incremental work/resources required to plan and deliver SRS to an extra lesion judged to be complex (for example because of size, shape, proximity to critical structures or requirement for additional planning/dosimetric time) and is reported in conjunction with the primary cranial SRS procedure code.",
+  "clinical_context": "This code is used in the context of stereotactic radiosurgery for intracranial disease when multiple lesions are treated in the same session and one or more of those additional lesions requires significantly greater planning or delivery complexity. Indications include brain metastases, certain benign brain tumors (meningiomas, vestibular schwannomas), arteriovenous malformations (AVMs) and other focal intracranial targets where precision single-fraction high-dose radiation is indicated. The add-on code conveys the extra physician/physics/planning effort beyond the primary SRS service.",
+  "common_use_cases": [
+    "Treating two or more brain metastases in a single SRS session where the secondary lesion requires complex dosimetry or gating/avoidance planning",
+    "Primary lesion covered by the base SRS code plus an additional meningioma located adjacent to a cranial nerve that requires increased planning time and multiple isocenters",
+    "Additional complex lesion(s) requiring separate target delineation, inverse planning and additional physics QA beyond what is included in the primary SRS code"
+  ],
+  "example_scenarios": [
+    "Patient with lung cancer presents with two cerebellar metastases. The first lesion is small and straightforward; the second lesion abuts the brainstem and requires advanced dose shaping and lengthy dosimetric planning — the physician bills the primary SRS code for the session and reports 61799 for the additional complex lesion.",
+    "Patient with a symptomatic left temporal meningioma and a second small right frontal meningioma. The left temporal tumor is treated as the primary SRS lesion. The right frontal lesion is judged complex due to irregular shape and proximity to eloquent cortex, requiring extra planning and a separate isocenter; 61799 is appended for the extra complex lesion."
+  ],
+  "related_diagnoses": [
+    "C79.31 — Secondary malignant neoplasm of brain (brain metastasis)",
+    "C71.9 — Malignant neoplasm of brain, unspecified",
+    "D33.3 — Benign neoplasm of brain, unspecified (e.g., low-grade glioma)",
+    "D32.0 — Benign neoplasm of cerebral meninges (meningioma)",
+    "Arteriovenous malformation/vascular malformation of brain (e.g., cerebral AVM) — documented as the clinical indication"
+  ],
+  "billing_considerations": "61799 is an add-on code and must be billed in conjunction with the appropriate primary cranial SRS code; it is not reported alone. Payers differ on acceptance of this code — some require preauthorization and explicit documentation of additional complexity/lesion count and may limit the number of billable add-on units per session. Common denials arise when 61799 is submitted without the primary SRS code, when documentation fails to justify the lesion as \"complex,\" or when a payer bundles the add-on into the primary procedure. Verify whether the payer requires separate reporting of professional (26) and technical (TC) components and whether facility payment rules (APCs, packaged services) affect reimbursement. Local Medicare contractors and commercial carriers may have specific LCD/NCD guidance for radiosurgery.",
+  "documentation_requirements": "Medical record should clearly support use of the add-on code: indication for SRS; number, size and location of lesions; reason(s) lesion is considered \"complex\" (e.g., proximity to critical structures, irregular shape, need for multiple isocenters, re-treatment); planning records and dose constraints; imaging used for target delineation; treatment plan printouts showing separate target and dosimetry for the additional lesion; physics QA reports; consent and operative/radiation delivery note documenting delivery of the additional lesion treatment. Include time/date stamps and staff roles (physician, physicist, dosimetrist, therapist) to substantiate additional work.",
+  "common_modifiers": [
+    "26 — Professional component (when reporting physician work separate from facility/technical component)",
+    "TC — Technical component (if applicable and payer allows separation of professional/technical billing)",
+    "22 — Increased procedural services (rare; use when extra work is not captured by 61799 but additional documentation supports substantially greater work)",
+    "59 or X{EPSU} family modifiers — only if payer requires a modifier to indicate a distinct procedural service; use cautiously and in accordance with payer policy (do not use to bypass bundling rules)"
+  ],
+  "frequency_limitations": "Payers commonly require prior authorization for SRS when multiple lesions or add-on codes will be billed. Medicare/local coverage determinations may limit the number of lesions reimbursed per session or require clear medical necessity for treating multiple lesions in one visit. Some carriers cap the number of add-on units per day or per session. Always check the specific payer policy for limits on multiple SRS lesions and for rules about billing for repeat treatments or staged procedures.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology (radiation therapy center)",
+    "Freestanding radiosurgery centers (Gamma Knife, LINAC-based SRS centers)",
+    "Academic medical centers / tertiary care hospitals",
+    "Occasionally ambulatory surgery centers or outpatient surgery facilities equipped for SRS delivery (depending on center accreditation and payer rules)"
+  ]
+}

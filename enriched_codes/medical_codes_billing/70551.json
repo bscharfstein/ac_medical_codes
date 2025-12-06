@@ -1,0 +1,42 @@
+{
+  "code": "70551",
+  "short_description": "Mri brain w/o dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 70551 describes a magnetic resonance imaging (MRI) procedure of the brain performed without intravenous contrast material. The service includes acquisition of standard pulse sequences (e.g., T1, T2, FLAIR, diffusion-weighted imaging) as defined by CPT and interpretation by a qualified radiologist, unless separately reported as professional (26) and technical (TC) components.",
+  "clinical_context": "MRI brain without contrast is used to evaluate central nervous system pathology where non-contrast sequences provide adequate diagnostic information — for example, acute ischemia (via diffusion), demyelinating disease, hemorrhage or edema characterization, and structural abnormalities. It plays a central role in initial diagnosis, treatment planning, monitoring disease progression, and guiding need for further contrast-enhanced imaging or interventions.",
+  "common_use_cases": [
+    "New-onset seizure evaluation where non-contrast sequences (including DWI/FLAIR) are sufficient to detect structural lesions or cortical dysplasia",
+    "Evaluation of acute neurologic deficit when diffusion-weighted imaging is needed to detect ischemic stroke (often before or without contrast)",
+    "Follow-up imaging of known white matter disease (e.g., multiple sclerosis) when contrast is not indicated",
+    "Headache or chronic neurologic symptoms when initial non-contrast MRI is appropriate to exclude structural lesions",
+    "Contraindication to gadolinium (e.g., severe renal impairment or prior severe allergic reaction) so imaging is performed without contrast"
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient presents with sudden right-sided weakness. The ED requests an MRI brain without contrast with diffusion-weighted sequences to evaluate for acute ischemia prior to potential thrombolytic decision-making.",
+    "A 32-year-old with new-onset generalized tonic-clonic seizure undergoes MRI brain without contrast (including high-resolution sequences) to look for cortical malformations or space-occupying lesions as an initial study.",
+    "A 45-year-old patient with known multiple sclerosis returns for routine surveillance imaging where prior contrast-enhanced studies are recent and the clinician orders a non-contrast MRI to assess interval white matter lesion burden."
+  ],
+  "related_diagnoses": [
+    "R51 - Headache",
+    "G40.909 - Epilepsy, unspecified, not intractable, without status epilepticus",
+    "I63.9 - Cerebral infarction, unspecified",
+    "G35 - Multiple sclerosis",
+    "C71.9 - Malignant neoplasm of brain, unspecified"
+  ],
+  "billing_considerations": "70551 should be reported when MRI brain is performed without IV contrast. Do not report 70551 in addition to 70552 or 70553 for the same encounter when contrast is also administered — use 70553 for MRI brain with and without contrast (or 70552 for with contrast only). Common payer denials result from lack of documented medical necessity, failing to obtain prior authorization when required, or billing 70551 when contrast was in fact administered. Use separate professional (26) and technical (TC) components only if services are split between providers or facilities. There is no laterality modifier for brain MRI; adding RT/LT is inappropriate. Be cautious when billing additional MRI codes for adjacent regions (e.g., orbits or pituitary) — ensure distinct anatomic area and medical necessity and consider use of modifier 59 or X{EPSU} only when clinical documentation supports a separate and distinct procedure. Contrast agent charges (HCPCS J-codes) are billed separately when used.",
+  "documentation_requirements": "The medical record must include a signed order or request with a clear clinical indication/diagnosis, relevant history and physical findings that justify the MRI, prior imaging and comparison studies if available, documentation of informed consent when indicated, explicit note whether contrast was administered (and contrast agent details or contraindications if not used), the radiology technical report including sequences performed and any limitations, and the interpreting radiologist's signed report with impressions and recommendations. For split billing, documentation must state which entity provided technical vs professional components.",
+  "common_modifiers": [
+    "26 - Professional component (radiologist interpretation) when reported separately from the technical component",
+    "TC - Technical component when the facility or imaging center bills only the equipment/staffing portion",
+    "59 - Distinct procedural service, used sparingly when another separately identifiable procedure was performed on the same day and documentation supports it",
+    "52 - Reduced services if the study is incomplete and medically necessary to report reason for reduced service",
+    "GA/GZ/Q0/Q1 - Medicare/Medicaid or payer-specific modifiers related to advance beneficiary notice (ABN) or clinical trial/non-covered indications where applicable"
+  ],
+  "frequency_limitations": "There is no universal national Medicare frequency rule for 70551, but many commercial payers and some Medicare Administrative Contractors require prior authorization or that repeat MRIs be justified (e.g., interval change in clinical status). Repeat imaging within short intervals (eg, days to weeks) commonly triggers medical necessity review and may be denied without documentation supporting a new/worsening clinical indication. Screening MRIs without symptoms or appropriate indications are frequently non-covered.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding outpatient imaging center (independent diagnostic testing facility)",
+    "Emergency department (hospital-based MRI) for acute neurologic evaluation",
+    "Large physician-owned practices or clinics with MRI capability"
+  ]
+}

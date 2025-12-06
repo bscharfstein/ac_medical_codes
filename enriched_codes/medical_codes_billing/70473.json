@@ -1,0 +1,41 @@
+{
+  "code": "70473",
+  "short_description": "Ct cere prfu aly c+wo ct/cta",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 70473 describes a computed tomography (CT) perfusion study of the brain performed with contrast material and including non-contrast/CTA series as indicated. The procedure generates perfusion maps (for example, cerebral blood flow, cerebral blood volume, mean transit time, Tmax) to evaluate cerebral blood flow dynamics and tissue viability.",
+  "clinical_context": "CT brain perfusion is used primarily in the acute stroke setting to identify ischemic penumbra versus irreversibly infarcted tissue and to help determine eligibility for reperfusion therapies (thrombolysis, thrombectomy). It is also used in selected non-acute contexts such as tumor perfusion assessment, evaluation of vasospasm after subarachnoid hemorrhage, and other disorders where tissue perfusion information affects management.",
+  "common_use_cases": [
+    "Acute ischemic stroke evaluation to identify salvageable brain tissue (penumbra) and determine endovascular therapy candidacy",
+    "Pre-procedural assessment for mechanical thrombectomy (to supplement CT/CTA and non-contrast CT)",
+    "Perfusion assessment in brain tumor workup to help differentiate high-grade from low-grade lesions or monitor treatment response",
+    "Assessment of cerebral vasospasm or delayed cerebral ischemia following subarachnoid hemorrhage"
+  ],
+  "example_scenarios": [
+    "A 72-year-old with sudden right-sided weakness and aphasia within 6 hours of symptom onset: non-contrast head CT is negative for hemorrhage; CT perfusion (70473) is ordered to evaluate for ischemic penumbra prior to thrombectomy.",
+    "A 58-year-old with known glioma presents with progressive headaches and new focal deficits; CT perfusion is performed to assess tumor perfusion characteristics to guide biopsy and treatment planning.",
+    "A 45-year-old admitted after subarachnoid hemorrhage develops new neurologic decline on day 5; CT perfusion is performed to assess for cerebral vasospasm and ischemia."
+  ],
+  "related_diagnoses": [
+    "I63.9 - Cerebral infarction, unspecified",
+    "I63.30 - Cerebral infarction due to thrombosis of unspecified cerebral artery",
+    "G45.9 - Transient cerebral ischemic attack, unspecified",
+    "I61.9 - Intracerebral hemorrhage, unspecified (to document exclusion of hemorrhage prior to perfusion interpretation or for vasospasm evaluation)",
+    "C71.9 - Malignant neoplasm of brain, unspecified (tumor perfusion)"
+  ],
+  "billing_considerations": "70473 is an advanced CT perfusion service and may be billed in addition to non-contrast CT (70450) or CT angiography when medically necessary; however, payer policies vary and some payers may consider perfusion bundled with other head/CTA services or restrict separate payment. Common denials occur for lack of documented medical necessity (no focal neurologic deficit, no stroke workup documentation), incomplete technique documentation, or when a similar study was performed recently without interval clinical change. Verify each payer's policy on separate reimbursement for perfusion and on billing for contrast material (some payers include contrast in the procedure fee while others permit separate HCPCS if applicable).",
+  "documentation_requirements": "Medical record must support medical necessity: clear indication (eg, acute focal neurologic deficits, symptom onset time or last known well, NIH Stroke Scale level if available), ordering clinician rationale, consent for contrast (or documented allergy evaluation), IV access and contrast administration details (agent, volume, route, rate), technical details (scanner type, slice thickness, acquisition parameters), perfusion processing method and maps generated (CBF, CBV, MTT, Tmax), comparison studies if applicable, and a signed radiology report with interpretation and recommendation. For repeat or follow-up perfusion studies, document interval clinical change or reason for repetition.",
+  "common_modifiers": [
+    "26 - Professional component (use when billing interpreting physician's service only)",
+    "TC - Technical component (use when billing facility/imaging equipment only)",
+    "59 - Distinct procedural service (if perfusion is a separate, unrelated service from another procedure on the same day; use carefully and per payer rules)",
+    "76 - Repeat procedure by same physician (if exact procedure repeated during same episode and payer requires modifier)",
+    "77 - Repeat by another physician"
+  ],
+  "frequency_limitations": "No universally fixed CPT frequency, but many payers limit routine repeat CT perfusion within short intervals (eg, within 24–72 hours) unless there is clear documentation of clinical change or indication. For acute stroke, perfusion is typically performed once per acute evaluation; repeated studies require justification (deterioration, post-intervention assessment). Check payer-specific local coverage determinations (LCDs) and prior authorization requirements.",
+  "typical_settings": [
+    "Hospital emergency department / hospital-based radiology (acute stroke centers)",
+    "Inpatient radiology department",
+    "Outpatient imaging center affiliated with hospital or stroke program",
+    "Comprehensive stroke centers or tertiary care centers with interventional neuroradiology"
+  ]
+}

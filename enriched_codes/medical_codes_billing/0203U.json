@@ -1,0 +1,40 @@
+{
+  "code": "0203U",
+  "short_description": "Ai ibd mrna xprsn prfl 17",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0203U is a proprietary clinical laboratory test code that describes an mRNA expression profiling assay (17-gene signature) using an AI/algorithmic analysis to provide diagnostic, prognostic, or therapeutic-predictive information for inflammatory bowel disease (IBD). The code covers the performance, analysis, and reporting of the laboratory assay on an appropriate patient specimen (commonly blood or tissue) by a CLIA-certified laboratory.",
+  "clinical_context": "This assay is used in the evaluation and management of suspected or established IBD (e.g., Crohn disease, ulcerative colitis) when molecular expression profiling may help clarify diagnosis, stratify disease phenotype/severity, predict response to specific therapies, or support treatment decisions. It is an adjunctive laboratory tool — results are interpreted in conjunction with clinical assessment, endoscopy, imaging, and histopathology.",
+  "common_use_cases": [
+    "Differentiate inflammatory bowel disease (Crohn disease vs ulcerative colitis) or distinguish IBD from non-IBD colitis when standard testing is inconclusive.",
+    "Stratify disease severity or prognosis at diagnosis to guide intensity of therapy (e.g., early biologic therapy consideration).",
+    "Predict likelihood of response or nonresponse to specific IBD biologic or small-molecule therapies to inform therapeutic selection.",
+    "Assess molecular disease activity or risk of relapse in patients with established IBD to aid in monitoring management decisions."
+  ],
+  "example_scenarios": [
+    "A 28-year-old patient with chronic diarrhea and indeterminate colitis on biopsy — clinician orders the 17-gene AI mRNA profile to help distinguish Crohn disease from ulcerative colitis before selecting long-term therapy.",
+    "A 45-year-old patient recently diagnosed with moderate-to-severe ulcerative colitis where the clinician wants prognostic information regarding likely disease course and whether to initiate early biologic therapy; the lab test is ordered to inform risk stratification.",
+    "A patient with IBD who failed a TNF inhibitor and the clinician seeks predictive information on the probability of response to an alternative targeted therapy; the assay is ordered to aid therapeutic selection."
+  ],
+  "related_diagnoses": [
+    "K50.9 (Crohn disease, unspecified)",
+    "K51.9 (Ulcerative colitis, unspecified)",
+    "K52.9 (Noninfective gastroenteritis and colitis, unspecified)",
+    "R19.7 (Diarrhea, unspecified)",
+    "K52.8 (Other specified noninfective gastroenteritis and colitis)"
+  ],
+  "billing_considerations": "Confirm payer coverage and medical necessity before ordering; many commercial and government payers consider novel molecular/AI assays investigational without preauthorization. Use the exact PLA/CPT (0203U) when billing; do not substitute older molecular CPT codes. Ensure the ordering/referring physician and diagnosis codes are on the claim. Common denials: lack of documented medical necessity, test considered experimental/investigational, absence of an appropriate diagnostic code, or failure to follow payer-specific prior authorization processes. Check local Medicare MAC LCDs — some regions may explicitly not cover proprietary or LDT assays or require documentation. Labs should report CLIA number and perform testing in a CLIA-certified facility; verify correct facility NPI/TIN on claims. Avoid duplicate billing if the payer bundles multiple molecular assays performed on the same specimen under specific policies.",
+  "documentation_requirements": "Medical record should include: clinical indication and signs/symptoms prompting the test; relevant prior diagnostics (endoscopy, histology, imaging, labs) showing why the assay is needed; the specific order/requisition with specimen type and collection date; documentation of how results are expected to influence management (e.g., therapy selection); final laboratory report including methodology, genes measured, algorithm/AI interpretation, result and clinical interpretation, performing lab CLIA number, and signature of laboratory director or authorized professional. Retain preauthorization/authorization determinations if required by payer.",
+  "common_modifiers": [
+    "26 (Professional component) — when a physician/pathologist bills only the interpretive/professional component and the lab bills the technical component separately.",
+    "TC (Technical component) — when the laboratory/entity bills only the technical component (instrumentation, reagents, personnel) and another provider bills the professional interpretation.",
+    "QW — Not typically applicable (used for CLIA-waived tests); verify test CLIA complexity before use.",
+    "59 or XS — Rarely used; only to indicate a distinct procedural service if payer requires separation from other services on same date (use with caution and proper documentation)."
+  ],
+  "frequency_limitations": "No universal Medicare national frequency limit specific to this PLA code exists, but many payers limit molecular or advanced diagnostic tests to a single baseline test per diagnostic episode, or require repeat testing only for clear change in clinical status. Commercial plans often require prior authorization and may restrict testing frequency (e.g., once per lifetime, once per diagnosis episode, or only when it will change management). Always check specific payer policies and preauthorization requirements.",
+  "typical_settings": [
+    "Independent/reference clinical molecular laboratory (most common)",
+    "Hospital outpatient laboratory or academic medical center lab",
+    "Physician office/clinic (specimen collection with referral to specialized lab)",
+    "Specialty gastroenterology clinics or IBD centers where advanced diagnostics are used to guide therapy"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "A9546",
+  "short_description": "CO57/58",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS code A9546 designates a radiopharmaceutical supply of Cobalt-57/Cobalt-58 (CO57/58) used in nuclear medicine. It typically represents the physical radioactive source or radiolabel material (billed per unit or activity) used for diagnostic imaging, camera calibration, or in vitro diagnostic procedures rather than the imaging procedure itself.",
+  "clinical_context": "Cobalt-57/58 sources are used in nuclear medicine primarily for quality control (flood sources, energy-peaks) and for certain diagnostic assays that require a cobalt isotope tracer. The material supports accurate gamma camera calibration, ensures proper quantitation and uniformity of imaging systems, and may be used in specific tracer/labeled-compound diagnostic tests where cobalt isotopes are indicated. The radiopharmaceutical supports diagnostic accuracy and safety of nuclear imaging studies.",
+  "common_use_cases": [
+    "Gamma camera uniformity and energy calibration/flood-source quality control prior to clinical imaging sessions",
+    "Supply of cobalt-labeled tracer material for specific diagnostic assays or in vitro tests that require Co-57/Co-58",
+    "Provision of a calibration or reference source for thyroid uptake probe or dose calibrator checks",
+    "Replacement or replenishment of a small-quantity cobalt source used in routine nuclear medicine QC programs"
+  ],
+  "example_scenarios": [
+    "A nuclear medicine technologist performs daily uniformity and energy-peaking checks on a SPECT camera before patient studies and the department bills A9546 for the Co-57 flood/calibration source used that day.",
+    "A patient is scheduled for a diagnostic uptake assay that uses a Co-57-labeled tracer; the radiopharmacy dispenses the required activity and the facility bills A9546 for the cobalt radiopharmaceutical supplied.",
+    "During accreditation-related quality testing, a nuclear medicine department replaces a depleted Co-57 flood source and bills A9546 to report the cobalt isotope unit provided for the calibration procedure."
+  ],
+  "related_diagnoses": [
+    "Vitamin B12 absorption testing or suspected B12 deficiency (historical use of cobalt-labeled B12 for specific tests)",
+    "Quality control/failure or routine QC requirement for nuclear imaging equipment (no single ICD-10 code required — documented as part of imaging service)",
+    "Evaluation of suspected thyroid functional disorders when cobalt-labeled materials are used as part of an uptake/assay protocol",
+    "Pre-procedural or equipment calibration encounters associated with diagnostic nuclear medicine studies (e.g., SPECT/planar studies)"
+  ],
+  "billing_considerations": "A9546 is a supply/radiopharmaceutical code and is billed separately from the CPT imaging procedure. Confirm whether the payer requires billing by activity (mCi) or per item/unit and whether the radiopharmaceutical cost is eligible for separate reimbursement or is bundled into the imaging service. Common payer issues include lack of documentation of units/activity, absence of an associated diagnostic CPT/procedure claim, missing lot/expiration information, and failure to report wasted/unadministered amounts when required. Medicare and commercial payers may have specific rules on whether A-codes for isotopes are covered or require prior authorization; check local coverage determinations (LCDs) and payer policies. If the radiopharmaceutical is provided as part of a packaged service, billing A9546 separately can lead to denials.",
+  "documentation_requirements": "Medical record must document the clinical indication for the nuclear medicine study and the medical necessity for using the Co-57/Co-58 material; radiopharmacy records should include dose/activity dispensed (mCi), units billed, lot number, manufacturer, expiration date, date/time of dispensing and administration (or disposal), route, identity of the technologist/pharmacist, and any wasted amount. The imaging study report or QC log should reference the calibration/quality-control activity when the isotope was used for equipment checks. Retain shipping/receipt documentation if required by payer/audit policy.",
+  "common_modifiers": [
+    "JW — Drug amount discarded/not administered (use when billing per-unit activity and reporting wasted radioisotope portion)",
+    "TC — Technical component (applies to the imaging procedure CPT when separating professional and technical components; A9546 itself typically represents supply and is billed separately)",
+    "26 — Professional component (used on the reporting CPT imaging code when physician interpretation is billed separately from technical services)",
+    "59 or XU — Distinct procedural service (rarely applicable; use only when payer requires separation of services that would otherwise be bundled and documentation supports distinct service)"
+  ],
+  "frequency_limitations": "No universal CMS frequency limit specifically for A9546; reimbursement and allowed frequency depend on the clinical need and payer policies. Many payers require medical necessity documentation (e.g., routine daily QC is expected for departments but payer may not reimburse each daily flood source separately). Prior authorization may be required with some commercial payers for unusual or high-cost radiopharmaceuticals. Always confirm local coverage determinations and supplier/payer-specific guidance.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine or radiology department",
+    "Freestanding imaging center or independent diagnostic testing facility (IDTF)",
+    "Nuclear pharmacy/radiopharmacy associated with a hospital or clinic",
+    "Academic medical center or specialty nuclear medicine laboratory"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "0157U",
+  "short_description": "Apc mrna seq alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0157U designates an APC mRNA sequencing analysis — a laboratory molecular test that sequences and analyzes APC (adenomatous polyposis coli) gene transcripts (mRNA) to detect splice variants, expressed sequence variants, fusion transcripts, or abnormal transcript abundance. The assay is typically performed by a CLIA-certified molecular pathology laboratory and yields sequence-level and/or expression-level data to aid in diagnosis or characterization of colorectal neoplasia or suspected hereditary APC-related disorders.",
+  "clinical_context": "APC mRNA sequencing is performed when DNA-based testing is insufficient to explain a clinical phenotype (for example, when a pathogenic variant is suspected but not identified on genomic DNA testing) or when transcript-level effects (aberrant splicing, exon skipping, gene fusions, or altered mRNA expression) are suspected to drive disease. It is used in evaluation of suspected familial adenomatous polyposis (FAP) or in tumor profiling for colorectal cancer to clarify variant significance, confirm the functional impact of splice-site or intronic variants, or to identify actionable alterations relevant to diagnosis, prognosis, or management.",
+  "common_use_cases": [
+    "Evaluation of a patient with multiple colonic adenomas or a family history suspicious for familial adenomatous polyposis when prior germline DNA testing was negative or inconclusive",
+    "Characterization of a splice-site or intronic APC variant of uncertain significance detected on genomic DNA sequencing to determine if it causes abnormal splicing",
+    "Tumor molecular profiling in colorectal cancer when mRNA-level data are needed to detect fusions or aberrant transcript expression not captured by DNA testing",
+    "Confirmation of functional impact for a suspected pathogenic APC variant during genetic workup prior to management decisions (e.g., prophylactic surgery, surveillance planning)"
+  ],
+  "example_scenarios": [
+    "A 28-year-old patient with >100 adenomatous colonic polyps has negative or inconclusive germline APC DNA sequencing; clinician orders APC mRNA sequencing (0157U) to detect cryptic splicing defects or deep intronic variants causing abnormal transcripts.",
+    "A 62-year-old patient with newly diagnosed colorectal adenocarcinoma has a tumor panel showing an APC intronic variant of uncertain significance on DNA; APC mRNA sequencing is ordered to determine whether the variant results in exon skipping affecting protein function and to guide prognosis.",
+    "A patient with a strong family history of early-onset colorectal cancer and prior negative multigene panel testing undergoes APC transcript analysis to look for low-level aberrant transcripts or fusion events that could explain the hereditary phenotype."
+  ],
+  "related_diagnoses": [
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C20 - Malignant neoplasm of rectum",
+    "D12.6 - Benign neoplasm of colon (adenomatous polyps)",
+    "Z80.0 - Family history of malignant neoplasm of digestive organs (family history of colorectal cancer)",
+    "Z15.09 - Genetic susceptibility to other malignant neoplasm (when testing for hereditary cancer risk)"
+  ],
+  "billing_considerations": "0157U is a Proprietary Laboratory Analysis (PLA)/molecular pathology code and payers vary widely in coverage and payment policies. Verify payer medical policy and prior authorization requirements before performing the test; many payers require documentation that DNA-based testing was exhausted or unable to resolve the clinical question. PLA codes may not be recognized by all payers — some payers map PLA codes to local lab test codes or deny if a comparable CPT code is available. Ensure CLIA certification of the performing lab; Medicare payment may be limited or bundled under molecular panels depending on local coverage determinations. Common denials arise from lack of medical necessity (insufficient clinical indication), missing prior authorization, duplicate testing (same test recently performed), or wrong ordering provider specialty.",
+  "documentation_requirements": "Medical record must include: (1) clinical indication and reason for APC mRNA testing (e.g., phenotype, prior DNA findings, family history), (2) specific test ordered and specimen type (tumor vs blood), (3) prior relevant test results (germline or tumor DNA sequencing reports) if applicable, (4) informed consent for genetic testing when testing germline material, (5) laboratory report with method, results, interpretation, and clinical significance, and (6) ordering provider signature and date. For coverage, document why mRNA sequencing is expected to change management and why less complex testing is insufficient.",
+  "common_modifiers": [
+    "91 - Repeat clinical diagnostic laboratory test (use when the same test is legitimately repeated on the same day for medical reasons)",
+    "59 - Distinct procedural service (rare; use only when this assay is truly a separate service from other billed molecular tests and documentation supports distinctness)",
+    "None/limited use of TC/26 - Most molecular laboratory PLA codes represent a single lab service; the professional/technical split modifiers (26/TC) are generally not applicable unless the payer specifically requests them"
+  ],
+  "frequency_limitations": "Coverage and frequency are payer-dependent. Medicare and many commercial payers require documentation of medical necessity and may limit repeat testing to cases where new clinical information or prior inconclusive results justify re-testing. Prior authorization is commonly required. Re-testing without documented change in clinical scenario is frequently denied. For germline testing, confirm whether payer requires genetic counseling documentation before/after testing.",
+  "typical_settings": [
+    "Reference molecular diagnostic laboratories (outside commercial labs)",
+    "Hospital or health system molecular pathology laboratories (CAP/CLIA-certified)",
+    "Hospital outpatient clinics or specialty genetics clinics (specimen collection in clinic, testing performed off-site)",
+    "Academic medical centers with molecular diagnostics capability"
+  ]
+}

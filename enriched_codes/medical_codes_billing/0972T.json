@@ -1,0 +1,40 @@
+{
+  "code": "0972T",
+  "short_description": "Asstv alg clsfctn burn hlg",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 0972T is a Category III (temporary) code that describes the use of an algorithm-assisted imaging classification to evaluate burn wound healing or burn depth. The service typically involves acquisition/analysis of wound images (photography or other imaging) combined with a software algorithm that classifies healing status or tissue viability to support clinical decision-making.",
+  "clinical_context": "This service is performed to objectively assess burn depth and healing trajectory, guide decisions about conservative management versus surgical intervention (e.g., grafting), and to track response to topical or procedural wound treatments. It is used in acute burn triage, ongoing wound monitoring in burn centers or wound clinics, and sometimes as part of telemedicine consultations when in-person assessment is limited.",
+  "common_use_cases": [
+    "Objective classification of burn depth (partial- vs full-thickness) to determine need for early excision and grafting",
+    "Monitoring burn wound healing over serial visits to document progression or delayed healing",
+    "Remote triage/assessment of burns via transmitted images (telemedicine) to decide transfer to a burn center",
+    "Adjunctive assessment after debridement or application of biologic dressings to document tissue viability"
+  ],
+  "example_scenarios": [
+    "Adult with a thermal scald to the forearm seen on day 3: wound photographs are analyzed with the algorithm to classify depth as partial-thickness versus evolving full-thickness to determine whether grafting is indicated.",
+    "Child with mixed-depth flame burn to the torso evaluated via telemedicine: images sent from a community ED are algorithm-classified to support the decision to transfer to a regional burn center.",
+    "Patient with delayed wound healing after topical therapy: serial images analyzed by the algorithm demonstrate lack of progression, prompting surgical consultation and consideration of operative management."
+  ],
+  "related_diagnoses": [
+    "T20–T25 (Burns by site) – general category used for acute thermal, chemical or electrical burns",
+    "T30–T31 (Burns classified by total body surface area / extent) – used when documenting percent BSA involvement",
+    "T32 (Corrosions) or other corrosive injury codes where applicable",
+    "Non-healing burn wound / delayed healing (document clinical description; consider codes within the T or L chapters based on clinical scenario)"
+  ],
+  "billing_considerations": "0972T is a Category III tracking code; coverage and payment are payer-dependent. Many commercial payers and Medicare contractors do not separately reimburse Category III services or require prior authorization — confirm payer policy before billing. Do not unbundle/report this code in addition to imaging codes that describe the same technical imaging acquisition unless payer rules permit separate reporting. Common denials stem from lack of medical necessity, inadequate documentation of the algorithm output and clinical correlation, or payer policy excluding payment for investigational/experimental services. If the service includes a professional interpretation, check whether the payer requires reporting with modifier 26 (professional component) or expects the code to be billed as is.",
+  "documentation_requirements": "Medical record must include: physician or qualified practitioner order; date/time of imaging; site(s) of the burn and percent BSA or clear anatomic description; high-quality images used for analysis and a saved algorithm output/report; the interpreting clinician's documentation of results and how the algorithm findings were used to make clinical decisions; informed consent if required by institution/payer; correlation with physical exam and treatment plan (e.g., choice to graft, debride, observe). For telemedicine, include source of images and confirmation of image integrity.",
+  "common_modifiers": [
+    "26 — professional component: use when reporting only the physician interpretation/analysis component if payer accepts splitting",
+    "TC — technical component: use when reporting only the technical image acquisition/processing portion",
+    "59 / XE / XS / XP — distinct procedural service: when the algorithm assessment is separate and distinct from other services on the same day (use carefully and per payer guidance)",
+    "RT / LT — right/left: if coding is done per laterality (use only if the payer requires or if reporting is per-lesion and laterality matters)",
+    "76 / 77 — repeat procedure by same/another physician: if the service is legitimately repeated (document medical necessity)"
+  ],
+  "frequency_limitations": "There is no uniform national Medicare reimbursement policy for Category III codes; many payers treat them as investigational or non-covered. Frequency limits are payer-specific — typical clinical practice is to perform algorithm classification at initial assessment and selectively for clinically significant interval reassessments (e.g., change in appearance or treatment decision point). Obtain prior authorization when required and document medical necessity for repeat uses.",
+  "typical_settings": [
+    "Burn center or specialized burn clinic",
+    "Hospital outpatient clinic or emergency department (for triage)",
+    "Wound care center or outpatient specialty practice",
+    "Telemedicine/remote image assessment programs"
+  ]
+}

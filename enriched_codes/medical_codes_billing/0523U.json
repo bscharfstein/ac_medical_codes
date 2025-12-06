@@ -1,0 +1,40 @@
+{
+  "code": "0523U",
+  "short_description": "Onc soltum dna ngs snv 22gen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0523U describes a targeted next-generation sequencing (NGS) assay performed on tumor (somatic) DNA that detects single nucleotide variants (SNVs) across a defined 22-gene panel. The code represents a laboratory-developed or proprietary clinical laboratory test used to profile tumor genomic alterations to inform diagnosis, prognosis, or targeted therapy selection.",
+  "clinical_context": "This assay is ordered in the oncology setting to identify actionable or clinically relevant somatic SNVs in a patient’s tumor tissue (or sometimes plasma) that may guide targeted therapy, predict response or resistance, or help classify tumor subtype. It is typically performed when molecular profiling is needed at initial diagnosis of advanced or metastatic cancer, at progression after prior therapy, or when specific targeted agents require evidence of a qualifying genomic alteration.",
+  "common_use_cases": [
+    "Molecular profiling of a newly diagnosed advanced or metastatic solid tumor to identify actionable SNVs for therapy selection.",
+    "Testing tumor tissue after disease progression to identify resistance-associated SNVs that may change treatment.",
+    "When a focused 22-gene somatic panel is sufficient (rather than a broad comprehensive genomic profile) either for guideline-directed therapy selection or for payer coverage constraints.",
+    "Reflex testing from pathology for tumor classification where specific gene alterations have diagnostic or prognostic significance."
+  ],
+  "example_scenarios": [
+    "A 64-year-old patient with newly diagnosed metastatic colorectal cancer: the oncologist orders a tumor DNA NGS panel (0523U) to identify KRAS/NRAS and other actionable SNVs before initiating targeted therapy.",
+    "A 58-year-old patient with progressive non-small cell lung cancer (adenocarcinoma) after first-line therapy: the clinician orders a 22-gene somatic NGS panel to detect acquired SNVs that could indicate eligibility for a second-line targeted agent or clinical trial.",
+    "A 45-year-old patient with metastatic melanoma that is BRAF wild-type by single-gene testing; the clinician orders a focused 22-gene tumor panel to evaluate for other targetable SNVs or clinically relevant mutations."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of unspecified bronchus or lung (lung cancer)",
+    "C18.9 - Malignant neoplasm of colon, unspecified (colorectal cancer)",
+    "C50.919 - Malignant neoplasm of unspecified site of unspecified female breast (breast cancer)",
+    "C79.9 - Secondary malignant neoplasm of unspecified site (metastatic disease)",
+    "C43.9 - Malignant melanoma of skin, unspecified"
+  ],
+  "billing_considerations": "0523U is a PLA/Category III-style laboratory code for a proprietary/specialty NGS tumor assay and reimbursement/acceptance varies by payer. Verify payer policy for acceptance of PLA/unique molecular test codes; some payers require prior authorization or will deny if a broader or different molecular panel is expected/contracted. Ensure the lab billing the test is CLIA-certified; Medicare/Medicaid and many commercial plans may require local coverage determinations (LCDs) or specific documentation of medical necessity. Common denials occur for: lack of documented medical necessity (diagnosis or clinical rationale), testing of a tumor type not supported by evidence or payer policy, duplicate testing where the same genes were already assayed, or billing a PLA code when the payer expects a standard CPT molecular pathology code. Also check for bundling with other molecular assays—if overlapping gene coverage exists, payers may deny as duplicate or non-covered.",
+  "documentation_requirements": "Medical record must include: (1) specific clinical indication/diagnosis supporting the need for somatic tumor genomic testing; (2) pathology report confirming malignancy and specimen type/source; (3) specimen collection date and CLIA-certified performing lab identification; (4) test order with ordering provider and clinical history (prior therapies, stage, intended use of results); (5) laboratory report with method description (NGS), genes tested, detected SNVs and clinical interpretation/actionability; and (6) documentation of informed consent when required by payer or institutional policy.",
+  "common_modifiers": [
+    "TC (Technical component) — when the laboratory and billing arrangement separates the technical component from the professional interpretation (rare for most single-source lab panels).",
+    "26 (Professional component) — when a separate professional interpretation/reporting fee applies and must be billed separately by the pathologist/genomicist.",
+    "59 (Distinct procedural service) — rarely used; may be applied when billing a separate, unrelated molecular procedure on the same date but must meet strict criteria to indicate distinctness.",
+    "91 (Repeat clinical diagnostic test) — when a repeat test is performed on a separate specimen for clinical reasons; include justification in documentation."
+  ],
+  "frequency_limitations": "Frequency and medical necessity are payer-specific. Typical guidance: one baseline tumor molecular profile at diagnosis of advanced/metastatic disease, and repeat testing only for clinically justified events (e.g., progression, new therapy selection). Medicare and many commercial payers expect documentation for repeat testing showing disease progression or change in management; routine serial testing without documented clinical rationale is commonly denied.",
+  "typical_settings": [
+    "Reference or specialty molecular oncology laboratories (commercial or academic)",
+    "Hospital outpatient laboratory services",
+    "Oncology clinics/practices that send specimens to external CLIA-certified labs",
+    "Comprehensive cancer centers/pathology departments"
+  ]
+}

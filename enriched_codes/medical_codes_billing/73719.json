@@ -1,0 +1,41 @@
+{
+  "code": "73719",
+  "short_description": "Mri lower extremity w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 73719 describes a magnetic resonance imaging (MRI) examination of one or more lower extremity joints or related soft tissues performed with intravenous contrast material (gadolinium-based agents). The code reports the imaging study (technical and professional components when applicable) that includes contrast-enhanced sequences to better delineate intra-articular pathology, soft tissue, bone marrow, or vascularized lesions.",
+  "clinical_context": "Contrast-enhanced MRI of the lower extremity is performed when non-contrast MRI is insufficient to characterize lesions, to assess active inflammation, infection, neoplasm, post-surgical complications, or vascularized soft-tissue masses. The contrast increases conspicuity of synovitis, abscess, tumor enhancement, and active bone marrow processes, and it helps differentiate postoperative scar from recurrent tear or infection, thereby guiding diagnosis and management.",
+  "common_use_cases": [
+    "Evaluation of suspected infected joint, septic arthritis, or osteomyelitis when contrast helps identify abscess and enhancement patterns",
+    "Characterization of soft-tissue or bone tumors/masses in the thigh, calf, foot, or around a joint",
+    "Assessment of postoperative patients with persistent pain to differentiate scar tissue from recurrent tear or granulation (e.g., post-ACL repair)",
+    "Clarifying equivocal non-contrast MRI findings where contrast enhancement will help identify active synovitis or vascularized lesion"
+  ],
+  "example_scenarios": [
+    "A 45-year-old patient with a 2-week history of increasing knee pain, fever, and elevated inflammatory markers; plain radiographs are inconclusive. An MRI lower extremity with contrast (73719) is ordered to evaluate for septic arthritis and periarticular abscess.",
+    "A 60-year-old patient with a palpable mass in the calf adjacent to the gastrocnemius muscle; ultrasound is indeterminate. Contrast MRI (73719) is performed to assess lesion extent, enhancement pattern, and relationship to neurovascular structures for surgical planning.",
+    "A 28-year-old post-ACL reconstruction patient with recurrent knee pain and mechanical symptoms months after surgery; non-contrast MRI is equivocal. Contrast-enhanced MRI (73719) is requested to distinguish postoperative scarring from recurrent graft tear or synovial inflammation."
+  ],
+  "related_diagnoses": [
+    "S83.241A - Bucket-handle tear of medial meniscus, initial encounter",
+    "S83.511A - Tear of anterior cruciate ligament of right knee, initial encounter (or S83.512A for left)",
+    "M17.11 - Unilateral primary osteoarthritis, right knee (or M17.12 for left)",
+    "M25.561 - Pain in right knee (or M25.562 for left)",
+    "M00.- / M86.- (septic arthritis / osteomyelitis) — e.g., M00.86 - Other streptococcal arthritis"
+  ],
+  "billing_considerations": "Do not separately report non-contrast and contrast MRI codes when both sequences were performed; use the 'with and without contrast' code (e.g., 73721) if the study included both. Report 73719 when only contrast sequences are performed (or payer-specific guidance dictates). Distinguish professional (26) and technical (TC) components if the facility and interpreting physician bill separately. Obtain prior authorization when required by the payer — common denial reasons include lack of documented medical necessity, inappropriate use of both non-contrast and contrast CPTs, missing laterality modifiers (RT/LT) when required, and billing contrast agent separately when payer bundles it. Be cautious billing separate injection or IV administration CPTs — many payers consider contrast administration part of the imaging service and bundle it; some facilities may bill the drug under a HCPCS J-code depending on site of service and payer rules.",
+  "documentation_requirements": "Medical record must include the clinical indication and relevant history (symptoms, duration, prior imaging), targeted anatomic site and laterality, reason why contrast is indicated, informed consent for contrast administration (if required), documentation of renal function or GFR when required by facility/payer for gadolinium-based agents, IV access and contrast agent name/amount/lot if applicable, radiology technique (scanner, sequences, contrast use), and a detailed radiologist interpretation with comparison to prior studies and an impression that supports the diagnostic necessity.",
+  "common_modifiers": [
+    "26 - Professional component (when the radiologist bills separately for interpretation)",
+    "TC - Technical component (when the facility bills for the equipment/site of service only)",
+    "RT / LT - Right or left side (use when laterality is reportable or the study is limited to one side)",
+    "59 / XS - Distinct procedural service (rare; only when two truly separate services are performed and documented — use cautiously and per payer guidance)",
+    "52 - Reduced services (if a limited study was performed and is supported by documentation)"
+  ],
+  "frequency_limitations": "There is no single national frequency rule for 73719, but many Medicare Advantage and commercial payers have medical necessity/frequency policies (e.g., limits on repeat MRIs within a defined timeframe unless there is a documented change in clinical status). Prior authorization is commonly required. For contrast administration, facilities typically require recent renal function (eGFR) documentation for patients at risk of severe renal impairment; lack of such documentation can lead to denial or delay.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Independent or hospital-affiliated outpatient imaging center (ambulatory imaging center)",
+    "Urgent care/emergency department imaging (hospital-based) when inpatient workup is needed",
+    "Office-based imaging center owned by an orthopedic or sports medicine practice (if equipped and credentialed)"
+  ]
+}

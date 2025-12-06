@@ -1,0 +1,41 @@
+{
+  "code": "77762",
+  "short_description": "Apply intrcav radiat interm",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77762 describes the application of an intracavitary radiation source using an afterloading (remote) technique that is categorized as 'simple.' It covers the insertion and placement of the intracavitary applicator and delivery of brachytherapy sources (typically HDR or PDR) using remote afterloading, and includes imaging when performed for placement guidance.",
+  "clinical_context": "This service is performed as part of brachytherapy treatment when a radioactive source is positioned within a body cavity to deliver a high localized dose while sparing surrounding tissues. It is commonly used in gynecologic malignancies (cervical, vaginal, post‑hysterectomy vaginal cuff) and select intraluminal applications (esophagus, bronchus) as either a boost after external beam radiation or as definitive therapy. The procedure's role is to achieve high local control with precise dose distribution using an afterloading remote device.",
+  "common_use_cases": [
+    "High-dose-rate (HDR) intracavitary brachytherapy for cervical cancer (tandem or single-channel vaginal cylinder) after external beam radiation therapy.",
+    "Vaginal cylinder HDR brachytherapy for post‑hysterectomy endometrial cancer vaginal cuff boost.",
+    "Palliative intraluminal brachytherapy for esophageal tumor causing dysphagia using a simple single-channel applicator.",
+    "Endobronchial palliation for obstructing bronchial lesions with a single-channel intraluminal applicator (when considered intracavitary/intraluminal)."
+  ],
+  "example_scenarios": [
+    "A 54-year-old woman with stage IIIB cervical cancer completes pelvic external beam radiation and is scheduled for HDR intracavitary brachytherapy using a single-channel vaginal cylinder for three fractions; the radiation oncologist places the applicator and afterloading source is used — 77762 billed for the simple intracavitary application per insertion.",
+    "A 68-year-old woman with a vaginal cuff recurrence after hysterectomy is treated with a straightforward single-channel vaginal applicator and HDR afterloading; documentation shows single channel, standard geometry and routine planning — 77762 appropriate.",
+    "A 72-year-old man with focal esophageal tumor receives palliative single‑channel intraluminal brachytherapy with remote afterloading to relieve dysphagia; the simple applicator insertion and afterloading are reported with 77762."
+  ],
+  "related_diagnoses": [
+    "C53.9 - Malignant neoplasm of cervix uteri, unspecified",
+    "C54.1 - Malignant neoplasm of endometrium",
+    "C52 - Malignant neoplasm of vagina",
+    "C15.9 - Malignant neoplasm of esophagus, unspecified",
+    "C34.90 - Malignant neoplasm of unspecified bronchus or lung"
+  ],
+  "billing_considerations": "77762 is reported for a 'simple' intracavitary afterloading application; choose the correct level (simple/intermediate/complex) based on documented applicator configuration, number of channels, dwell positions and planning complexity. Bill per insertion/application — not per fraction — unless payer policy specifies otherwise. Imaging performed for placement is included in the code, so routine placement imaging may be bundled and denied if billed separately. Common denials arise from selecting the wrong level (e.g., billing simple when documentation supports intermediate/complex), missing physics QA or treatment plan documentation, or attempting to bill multiple application codes for the same insertion. Check payer policies for coverage of HDR vs LDR, physician vs facility billing rules, and whether the service is separated into professional (26) and technical (TC) components.",
+  "documentation_requirements": "Procedure/order indicating indication and consent; pre-procedure assessment and anesthesia record if used; description of applicator type (tandem, ovoids, vaginal cylinder, single-channel vs multi-channel), number of channels/dwell positions, and insertion details; imaging used for placement (fluoroscopy, radiographs, CT) and images stored; individualized or standard treatment plan with prescription dose and fractionation; physics dosimetry and source calibration / QA records; afterloading device logs; treatment start/stop times and verification that remote afterloading was performed; note of complications or modifications.",
+  "common_modifiers": [
+    "26 - Professional component (when physician bills only interpretation/planning and not technical facility/equipment)",
+    "TC - Technical component (when facility/department bills for equipment, applicator placement and technical services)",
+    "59 - Distinct procedural service (use cautiously to indicate a separate, distinct service on same day if appropriate)",
+    "76 - Repeat procedure by same physician (when a second identical application is performed later the same day)",
+    "58 - Staged or related procedure or service by same physician during recovery period (when subsequent insertion is part of planned staged treatment)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers expect 77762 to be billed once per applicator insertion; multiple fractions delivered through the same insertion are generally not separately billed with another 77762. Repeated insertions on different days are billed separately. Payers may require documentation of prior external beam therapy, dosing rationale and number of fractions for medical necessity review; preauthorization may be required for some indications or palliative settings.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology center/clinic",
+    "Ambulatory surgery center (ASC) when facility supports brachytherapy",
+    "Inpatient hospital (less common, for complex or inpatient-only cases)"
+  ]
+}

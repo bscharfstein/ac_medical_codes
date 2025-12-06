@@ -1,0 +1,40 @@
+{
+  "code": "0115U",
+  "short_description": "Respir iadna 18 viral&2 bact",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0115U describes a proprietary multiplex molecular diagnostic assay that detects and identifies a panel of 18 respiratory viruses and 2 respiratory bacteria from a patient respiratory specimen (eg, nasopharyngeal swab). The code represents the analytic and reporting service performed by a CLIA-certified laboratory using a specific manufacturer’s platform (a Category I/III proprietary code designated with a 'U' suffix).",
+  "clinical_context": "This multiplex respiratory pathogen panel is used to rapidly determine the etiologic agent(s) in patients with acute respiratory symptoms, to guide infection control and targeted clinical management (eg, antiviral vs antibacterial therapy), and to support cohorting and outbreak investigations. It is frequently used when distinguishing causes of community-acquired or hospital-acquired respiratory illness is important for treatment, isolation, or public health reporting.",
+  "common_use_cases": [
+    "Hospitalized patient with acute hypoxemic respiratory failure or pneumonia where identifying viral vs bacterial etiology will change management",
+    "Emergency department patient with fever, cough, and shortness of breath during respiratory virus season to triage cohorting and treatment",
+    "Immunocompromised patient (eg, transplant or oncology) with new respiratory symptoms where broad pathogen detection is needed",
+    "Long-term care facility outbreak investigation to identify circulating respiratory pathogens"
+  ],
+  "example_scenarios": [
+    "An adult admitted from the ED with fever, cough, dyspnea and chest x-ray consistent with pneumonia — clinician orders a multiplex respiratory panel to determine whether influenza, RSV, or another viral pathogen is present to guide antiviral therapy and isolation.",
+    "A stem-cell transplant recipient presents with low-grade fever and sore throat; the transplant team orders the panel to rapidly screen for common viral and bacterial respiratory pathogens given high risk for complications.",
+    "A nursing home reports several residents with acute cough and rhinorrhea; public health and facility clinicians submit specimens for multiplex testing to identify the outbreak agent(s) and implement targeted infection control."
+  ],
+  "related_diagnoses": [
+    "J06.9 - Acute upper respiratory infection, unspecified",
+    "J12.9 - Viral pneumonia, unspecified",
+    "J18.9 - Pneumonia, unspecified organism",
+    "J22 - Unspecified acute lower respiratory infection",
+    "U07.1 - COVID-19"
+  ],
+  "billing_considerations": "0115U is a proprietary (U-code) molecular laboratory test and payers vary in recognition and reimbursement; confirm payer-specific coverage and fee schedule. Labs must be CLIA-certified at the appropriate complexity level for the method. Multiplex panel codes are frequently considered inclusive of individual organism tests — billing both the panel and single-organism CPT codes for tests included in the panel is commonly denied as unbundled/duplicative. Many commercial payers and some Medicare contractors require documentation of medical necessity or prior authorization for broad panels; some payers will limit payment for broad panels when a single-organism test would be sufficient. In inpatient settings the test may be bundled into the inpatient prospective payment (DRG) and not separately payable. Common denials arise from lack of documented medical necessity, duplicate claims, incorrect place of service, or billing separate organism codes already represented by the panel.",
+  "documentation_requirements": "The medical record should include the clinician’s order with date/time, specific clinical indication and signs/symptoms (eg, fever, cough, hypoxia), specimen type and collection time, and the laboratory result report. For payers requiring medical necessity, documentation must justify why a multiplex panel (vs single-target tests) was indicated (eg, immunocompromised host, severe illness, outbreak). CLIA certificate number and performing lab identification should be available on the report. If prior authorization was obtained, include the approval reference in the chart.",
+  "common_modifiers": [
+    "-90 (Reference laboratory) — when a physician/practice bills and the test was performed by an outside/reference lab (payer-dependent; some payers discourage or do not honor -90)",
+    "-91 (Repeat clinical diagnostic laboratory test) — when an identical test is repeated on the same day or within a short interval and payer allows repeat testing codes",
+    "-QW (CLIA waived test) — only if the specific test is CLIA-waived (unlikely for multiplex molecular panels; verify if applicable)"
+  ],
+  "frequency_limitations": "There is no universal national frequency limit for 0115U — frequency and repeat testing rules are payer-specific. Many payers require medical necessity for repeat testing within the same illness episode and may deny repeated panels within 7–14 days unless new/worsening symptoms or a change in clinical status is documented. Medicare contractors and commercial payers may require documentation or prior authorization for initial and repeat testing; inpatient testing may be packaged into DRG payment and not separately reimbursed.",
+  "typical_settings": [
+    "Hospital outpatient laboratory / hospital outpatient department",
+    "Reference laboratory (commercial molecular lab)",
+    "Emergency department (specimen collected and sent to laboratory)",
+    "Physician office / clinic (specimen collected and sent to a CLIA-certified lab)",
+    "Long-term care facility (specimen collected and sent to lab for outbreak testing)"
+  ]
+}

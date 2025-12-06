@@ -1,0 +1,40 @@
+{
+  "code": "75571",
+  "short_description": "Ct hrt w/o dye w/ca test",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 75571 describes a non-contrast computed tomography (CT) scan of the heart performed specifically to obtain a quantitative coronary artery calcium (CAC) score (Agatston or equivalent). It covers gated, non-contrast CT acquisition and the post-processing/quantitative calculation of coronary calcium burden used for risk stratification of coronary atherosclerosis.",
+  "clinical_context": "Coronary artery calcium scoring is used to detect and quantify calcified coronary atherosclerosis and improve cardiovascular risk assessment beyond traditional risk factors. It is commonly used when pre-test risk is uncertain (e.g., intermediate 10-year ASCVD risk), to guide primary prevention decisions such as initiation or intensity of statin therapy, or occasionally to clarify risk in the setting of atypical chest pain when ischemic probability is low. The result influences medical management and long-term risk counseling rather than acute ischemia diagnosis.",
+  "common_use_cases": [
+    "Asymptomatic patient with intermediate 10-year ASCVD risk where CAC will guide decision to start statin therapy",
+    "Patient with family history of premature coronary artery disease seeking risk clarification",
+    "Low‑to‑intermediate risk patient with atypical chest pain where CAC helps refine pretest probability",
+    "Reassessment of known coronary artery disease burden at intervals when clinically indicated (per payer policy)"
+  ],
+  "example_scenarios": [
+    "55-year-old male, active smoker, LDL borderline, 10-year ASCVD risk 8% — clinician orders a CAC (75571) to decide whether to initiate statin therapy.",
+    "62-year-old female with strong family history of premature MI but no symptoms — CAC requested to quantify subclinical atherosclerosis and guide preventative therapy.",
+    "48-year-old patient with atypical, non-exertional chest discomfort and intermediate pretest probability — CAC ordered to help risk-stratify and avoid unnecessary downstream testing."
+  ],
+  "related_diagnoses": [
+    "Z13.6 (Encounter for screening for cardiovascular disorders)",
+    "E78.5 (Hyperlipidemia, unspecified)",
+    "R07.9 (Chest pain, unspecified) — when used for evaluation of chest pain",
+    "I25.10 (Atherosclerotic heart disease of native coronary artery without angina pectoris)",
+    "Z82.49 (Family history of ischemic heart disease and other heart disease)"
+  ],
+  "billing_considerations": "75571 has distinct professional (-26) and technical (-TC) components and can be billed with the appropriate modifier depending on who provides interpretation or equipment. Do not routinely bill 75571 in conjunction with contrast coronary CT angiography (CTA) for the same anatomic study without clear medical necessity and proper modifiers — many payers consider noncontrast calcium scoring and contrast coronary CTA overlapping and may bundle or deny one of the services. Medicare and some commercial payers view CAC testing as screening and may deny when documentation does not support medical necessity; confirm payer-specific coverage policies before billing. Common denials occur for lack of documented indication, performing calcium scoring on the same day as contrast coronary CTA without documentation of separate necessity, or missing professional vs technical component billing. If both non-contrast calcium scoring and contrast CTA are legitimately performed on the same day for separate clinical reasons, document the distinct indications, necessity, and that the services are separate and not duplicative; consider appropriate usage of modifiers (e.g., 59 or the X{EPSU} subset) per payer rules but be aware many payers scrutinize such cases.",
+  "documentation_requirements": "Medical record should include: a written order with specific indication and clinical rationale, pretest cardiovascular risk assessment or symptoms, documentation that non-contrast gated protocol was used, the quantitative calcium score (Agatston score and distribution), technique details (cardiac gating, slices, scanner type), comparing or stating prior CAC if applicable, final signed radiology/cardiology report, and evidence that results influenced management (e.g., notes indicating statin decision or change in prevention plan) when billing for screening-related indications.",
+  "common_modifiers": [
+    "26 — Professional component (interpretation) when billing only the physician interpretation",
+    "TC — Technical component when the facility bills only the equipment/technologist portion",
+    "59 — Distinct procedural service (use with caution; consider XE/XS/XU/XP per CMS guidance) when the service is separate and unrelated to another procedure billed same day",
+    "GT/RT/LT not typically applicable to 75571; do not append laterality modifiers"
+  ],
+  "frequency_limitations": "Coverage and frequency limits are payer-specific. Many payers either do not cover CAC as routine screening or limit repeat testing to multi-year intervals (commonly 3–5 years) unless there is a new clinical indication or a change in clinical status. Medicare typically does not allow routine screening CAC for asymptomatic beneficiaries; check local coverage determinations and commercial policies for allowable intervals and indications.",
+  "typical_settings": [
+    "Hospital outpatient radiology or cardiology imaging departments",
+    "Freestanding diagnostic imaging centers (cardiac CT suites)",
+    "Cardiology clinics with on-site CT capability",
+    "Academic medical centers with cardiac imaging services"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "code": "75574",
+  "short_description": "Ct angio hrt w/3d image",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 75574 describes a contrast-enhanced computed tomography (CT) angiography of the heart (coronary CT angiography) that includes image postprocessing and three-dimensional (3D) rendering when performed. The code represents the technical and professional components of a CT coronary angiographic study used to visualize coronary arteries, bypass grafts and related cardiac vascular anatomy.",
+  "clinical_context": "Coronary CT angiography is performed to noninvasively evaluate coronary artery anatomy and detect coronary artery stenosis, occlusion, graft patency, congenital coronary anomalies and coronary atherosclerotic disease. It is commonly used in the workup of chest pain (especially low-to-intermediate risk), evaluation of post-coronary artery bypass graft (CABG) patients, and pre-procedural planning where detailed 3D vascular maps improve clinical decision-making.",
+  "common_use_cases": [
+    "Evaluation of suspected coronary artery disease in a patient with chest pain and non-diagnostic ECG/troponins (low-to-intermediate pretest probability)",
+    "Assessment of coronary artery bypass graft patency and native coronary anatomy in a patient with recurrent angina after CABG",
+    "Noninvasive assessment of suspected congenital coronary artery anomalies",
+    "Pre-procedural planning where 3D coronary anatomy aids intervention or surgery (e.g., complex valve procedures that require coronary assessment)"
+  ],
+  "example_scenarios": [
+    "A 58-year-old male presents to the ED with atypical chest pain; ECG is non-diagnostic and serial troponins are negative. The cardiologist orders coronary CTA with 3D reconstruction (CPT 75574) to exclude obstructive coronary artery disease.",
+    "A 67-year-old female with prior CABG and new exertional angina undergoes CT coronary angiography with 3D postprocessing (CPT 75574) to evaluate graft patency and identify graft or native-vessel stenoses prior to invasive coronary angiography.",
+    "A 35-year-old with exertional syncope and a suspected anomalous origin of a coronary artery receives coronary CTA with 3D rendering (CPT 75574) to delineate coronary origins and course for surgical planning."
+  ],
+  "related_diagnoses": [
+    "I20.9 - Angina pectoris, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "R07.9 - Chest pain, unspecified",
+    "I21.9 - Acute myocardial infarction, unspecified (when used in acute evaluation context)"
+  ],
+  "billing_considerations": "CPT 75574 is a CTA-specific heart code that includes contrast administration imaging and image postprocessing/3D rendering; do not separately bill 76377 (3D rendering) or bill anatomic chest CT codes for the same service. Use -26 and -TC modifiers to split professional and technical components when the physician interpretation or facility technical work is billed separately. Common denials arise from lack of medical necessity (inappropriate clinical indication), missing prior authorization for advanced imaging, failure to document renal function/contrast clearance when contrast is used, and attempted unbundling of included postprocessing. Payers may have specific prior-authorization requirements and imaging appropriateness criteria (AUC/CDS) that must be met to avoid denial.",
+  "documentation_requirements": "Order with a clear clinical indication and relevant history (symptoms, pretest probability); documentation of prior noninvasive testing (ECG, troponin, stress testing) when applicable; documentation of informed consent for contrast administration and contrast allergy status; documented renal function (e.g., recent eGFR/serum creatinine) when iodinated contrast is used; scanner and protocol details, contrast volume and rate, image reconstruction parameters, 3D postprocessing description, radiologist interpretation including specific coronary findings (stenosis severity, graft patency), and comparison to prior imaging if available.",
+  "common_modifiers": [
+    "26 - Professional component (when physician interpretation billed separate from facility)",
+    "TC - Technical component (when facility bills for equipment/tech services separate from physician)",
+    "59 or XS - Rarely used; only when a distinctly separate CT procedure is legitimately performed on the same day and documentation supports distinct procedural service"
+  ],
+  "frequency_limitations": "No universal numeric frequency limit, but Medicare and many commercial payers require documentation of medical necessity for repeat coronary CTA within short intervals. Prior authorization or demonstration of changed clinical status is commonly required for repeat studies. Advanced imaging AUC/CDS requirements may apply — failure to consult an approved clinical decision support mechanism (where required by payer rules) can lead to denied payment.",
+  "typical_settings": [
+    "Hospital outpatient radiology department / emergency department CT suite",
+    "Freestanding outpatient imaging center (diagnostic radiology center)",
+    "Inpatient hospital (for admitted patients requiring coronary evaluation)",
+    "Ambulatory surgery center with CT capability (less common)"
+  ]
+}

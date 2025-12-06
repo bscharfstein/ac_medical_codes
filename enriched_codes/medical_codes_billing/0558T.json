@@ -1,0 +1,40 @@
+{
+  "code": "0558T",
+  "short_description": "Ct scan f/biomchn ct alys",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 0558T is a Category III (temporary) code that describes CT image acquisition performed specifically for quantitative biomarker CT analysis using dedicated post-processing algorithms/software. It represents the imaging component intended to generate image data that will be processed to produce one or more quantitative imaging biomarkers (for example tissue density metrics, volumetrics, or texture features), rather than a routine diagnostic CT interpretation alone.",
+  "clinical_context": "This service is used when clinicians need objective, quantitative imaging biomarkers derived from CT data to aid diagnosis, staging, prognosis, or treatment response assessment. Quantitative CT biomarkers can support management in oncology (tumor volumetrics/texture), pulmonary disease (emphysema or interstitial lung disease quantification), hepatic steatosis or iron quantification, and cardiovascular plaque/burden evaluation. Because 0558T is a Category III code, it is commonly associated with early-adoption, research, or proprietary software workflows and may be used when routine CT codes do not adequately describe the acquisition intended for downstream analytic processing.",
+  "common_use_cases": [
+    "Baseline and follow-up CT acquisition for quantitative tumor volumetry and texture analysis during oncologic treatment monitoring",
+    "CT acquisition for quantitative assessment of emphysema distribution or lung density in COPD/interstitial lung disease research or longitudinal care",
+    "CT acquisition intended for automated hepatic fat quantification or iron quantification using dedicated software prior to metabolic/liver disease management",
+    "CT data acquisition for automated coronary or vascular plaque quantification using specialized post-processing tools"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with stage IV non-small cell lung cancer undergoes a CT scan with acquisition parameters specified for proprietary software volumetric tumor measurement to quantify tumor burden before starting targeted therapy.",
+    "A 58-year-old patient with progressive dyspnea and suspected interstitial lung disease receives a thin-slice chest CT acquired expressly so vendor software can quantify lung fibrosis extent and lung density metrics to guide therapy.",
+    "A 50-year-old patient with elevated liver enzymes is imaged with a CT protocol intended for software-based hepatic fat quantification to assist in the diagnosis and monitoring of hepatic steatosis."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of unspecified bronchus or lung (lung cancer staging/monitoring)",
+    "J84.10 - Pulmonary fibrosis, unspecified (interstitial lung disease quantification)",
+    "K76.0 - Fatty (change of) liver, not elsewhere classified (hepatic steatosis quantification)",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris (coronary plaque/burden assessment)",
+    "J44.9 - Chronic obstructive pulmonary disease, unspecified (emphysema quantification)"
+  ],
+  "billing_considerations": "0558T is a Category III (temporary) CPT code and payer coverage is variable. Many commercial payers and Medicare contractors may consider Category III services investigational or may not separately reimburse them; check local coverage determinations (LCDs) and payer policies. Determine whether the acquisition is reportable separately or is considered part of another CT service (bundling) — if the acquisition is simply a routine diagnostic CT, billing of 0558T may be inappropriate. If post-processing software charges are billed separately (e.g., CPT 76377, 76376, or unlisted codes), ensure you follow payer rules for separate reporting; some payers bundle software analysis into the global CT/interpretation fee. Common denial reasons: lack of documented medical necessity for quantitative biomarker analysis, missing order specifying biomarker analysis, failure to identify the technical vs professional components correctly, or billing the T-code when routine CT codes would be appropriate.",
+  "documentation_requirements": "Documented physician order specifying the need for CT acquisition for biomarker/quantitative analysis, clinical indication and relevance to management, CT protocol details (anatomic region, slice thickness, contrast use, acquisition parameters) tailored for the biomarker analysis, name/version of the post-processing software when used, technologist and operator notes, images archived, and a written report that includes the quantitative biomarker values, methodology, comparison to prior studies (if applicable), and clinical interpretation. For payers that require prior authorization, include submitted authorization documentation in the record.",
+  "common_modifiers": [
+    "26 - Professional component: used when reporting only the interpreting physician's professional work separate from the technical acquisition",
+    "TC - Technical component: used when reporting only the technical acquisition (scanner, technologist) separate from professional interpretation",
+    "59 or XU/XP/XR - Distinct procedural service: when the CT acquisition for biomarker analysis is separate from another CT study performed the same day (use with caution and payer guidance)",
+    "RT / LT - Right or left side modifiers when applicable to laterality-specific acquisitions or analyses"
+  ],
+  "frequency_limitations": "There is no universal national Medicare frequency limit for Category III codes; coverage and accepted frequency depend on the payer and the clinical indication. Many payers consider such services experimental and may require strong documentation of medical necessity or enrollment in a trial/registry. Prior authorization and adherence to payer-specific clinical criteria are commonly required; document medically necessary intervals (e.g., baseline and clinically indicated follow-up rather than routine frequent repeat imaging).",
+  "typical_settings": [
+    "Hospital outpatient radiology/imaging departments",
+    "Dedicated outpatient imaging centers and radiology clinics",
+    "Academic medical centers and research institutions (especially for investigational or early-adoption biomarker workflows)",
+    "Ambulatory surgery centers or physician offices that have CT capability and approved workflows for quantitative CT acquisition"
+  ]
+}

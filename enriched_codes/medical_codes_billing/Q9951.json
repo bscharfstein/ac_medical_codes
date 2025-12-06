@@ -1,0 +1,39 @@
+{
+  "code": "Q9951",
+  "short_description": "\"LOCM>=400 mg/ml iodine,1ml\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS code Q9951 represents a billed supply item for non-ionic, low-osmolality iodinated contrast media (LOCM) with an iodine concentration greater than or equal to 400 mg iodine per mL, reported per 1 mL unit. It is a supply/drug HCPCS code (Q-code) used to identify the specific concentration and volume of iodinated contrast material supplied and administered for radiologic imaging or interventional procedures.",
+  "clinical_context": "This contrast agent is used to opacify vascular structures and organs for enhanced visualization during CT scans, CT angiography, fluoroscopic angiography and many image-guided interventional procedures. It improves lesion detection, vascular mapping, and characterization of pathologies (e.g., pulmonary embolism, aortic disease, oncologic staging) and is selected when higher iodine concentration is clinically indicated for better arterial enhancement or when protocol requirements call for >=400 mg/mL iodine.",
+  "common_use_cases": [
+    "CT angiography (e.g., pulmonary CTA for suspected pulmonary embolism) requiring high arterial enhancement",
+    "Contrast-enhanced CT of the chest, abdomen, or pelvis for oncologic staging where high iodine concentration improves lesion conspicuity",
+    "Digital subtraction angiography or fluoroscopic vascular studies and endovascular interventions needing concentrated iodinated contrast",
+    "Interventional radiology procedures (e.g., transarterial embolization, stent placement) where strong arterial opacification is required"
+  ],
+  "example_scenarios": [
+    "Emergency department patient with acute pleuritic chest pain and hypoxia undergoes CT pulmonary angiography; radiology uses LOCM >=400 mg/mL to achieve high-quality arterial enhancement — Q9951 billed per mL used.",
+    "Oncology patient requires triple-phase contrast-enhanced CT abdomen/pelvis for tumor staging; protocol specifies high-iodine-concentration LOCM for arterial phase imaging — facility documents volume administered and bills Q9951 accordingly.",
+    "Interventional radiology performs endovascular repair of an iliac artery pseudoaneurysm requiring multiple angiographic runs with concentrated iodinated contrast for clear visualization; each mL of LOCM >=400 mg/mL is reported with Q9951."
+  ],
+  "related_diagnoses": [
+    "I26.x — Suspected or confirmed pulmonary embolism (common indication for CT pulmonary angiography)",
+    "I71.x — Aortic aneurysm/dissection (indication for CT angiography of the aorta)",
+    "R10.x — Acute abdominal pain / nonspecific abdominal pain (indication for contrast-enhanced abdominal CT)",
+    "C77–C79 (secondary malignant neoplasms) / C80.x — Oncologic staging and surveillance where contrast-enhanced CT is performed",
+    "R07.x — Acute chest pain (may prompt contrast-enhanced chest CT/CTA)"
+  ],
+  "billing_considerations": "Q9951 is a per-mL HCPCS supply/drug code and must be billed with units that equal the exact mL administered (or according to payer rounding rules). Many payers bundle contrast material into the comprehensive technical fee for imaging studies — check payer-specific policies: some Medicare contractors and commercial payers allow separate payment for contrast when the facility purchases it and bills separately, while others consider it inclusive. Common denial reasons include lack of documentation of amount administered, bundling edits (contrast considered included with the radiology CPT), missing invoice/receipt or NDC/lot information when required, incorrect units (billing total mL administered vs. total vial volume), or absence of medical necessity. Prior authorization may be required by some payers for high-cost contrast agents or outpatient settings.",
+  "documentation_requirements": "Medical record must support use and amount: signed imaging order/indication, indication/diagnosis linked to the imaging procedure, documentation of informed consent when applicable, allergy history and contrast risk assessment, relevant renal function (serum creatinine/eGFR) per facility/payer policy, start and stop times, exact volume (mL) and concentration of LOCM used, route of administration (IV/intra-arterial), lot number/manufacturer and NDC if payer requires, name of administering clinician/technologist, any adverse reactions and post-procedure care, and the final imaging/procedure report correlating to the billed contrast use.",
+  "common_modifiers": [
+    "JW — Discarded drug; use only if payer allows reporting discarded portion of a single-use vial and payer specifically permits JW with Q-codes (check payer policy).",
+    "None typically required for professional (26) or technical component (TC) because Q9951 is a supply/drug code usually billed by the facility; modifier use is payer-dependent.",
+    "Modifier 59/XS — Not routinely used with contrast supply; only apply when there is a distinct, separate service that meets modifier criteria and payer guidelines."
+  ],
+  "frequency_limitations": "There is no universal national frequency edit specific to Q9951, but many payers impose limits based on the imaging procedure frequency or consider contrast included with certain CPT codes; repeated billing in short intervals may be denied without clear medical necessity. Medicare and commercial insurers may require documentation of medical necessity for repeat studies within a limited timeframe and may not pay separately if contrast is considered part of a bundled service. Always verify payer-specific rules and prior authorization requirements for high-cost agents or outpatient use.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding diagnostic imaging centers / ambulatory imaging centers",
+    "Emergency department (hospital-based) for emergent CT/CTA",
+    "Interventional radiology suites (hospital or ASC when applicable)"
+  ]
+}

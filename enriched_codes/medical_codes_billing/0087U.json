@@ -1,0 +1,39 @@
+{
+  "code": "0087U",
+  "short_description": "Crd hrt trnspl mrna 1283 gen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0087U is a PLA/temporary clinical laboratory code that describes an mRNA molecular assay intended to evaluate expression of a specific gene signature (short description: \"Crd hrt trnspl mrna 1283 gen\") used in the care of heart transplant patients. The test measures transcript(s) in a blood specimen to provide information about transplant status, e.g., surveillance or detection of rejection, and is reported by a clinical laboratory performing the proprietary/validated assay.",
+  "clinical_context": "This assay is used in the management of cardiac (heart) transplant recipients to help detect immunologic activity consistent with acute rejection or to provide noninvasive surveillance between endomyocardial biopsies. It is ordered when clinicians need adjunctive molecular information to assess graft health, to guide the need for invasive testing (biopsy), changes in immunosuppression, or closer clinical follow-up.",
+  "common_use_cases": [
+    "Routine surveillance of heart transplant recipients to detect early signs of rejection and potentially reduce the frequency of surveillance biopsies.",
+    "Evaluation of a transplant patient with nonspecific symptoms (fatigue, dyspnea) or borderline changes in cardiac markers/echocardiography when biopsy is being considered.",
+    "Post-treatment monitoring after an episode of rejection to document trends in molecular markers and response to therapy.",
+    "When an endomyocardial biopsy is contraindicated or postponed, providing noninvasive adjunct data to support clinical decision-making."
+  ],
+  "example_scenarios": [
+    "A 55-year-old man 6 months post-orthotopic heart transplant presents for routine follow-up; clinician orders the mRNA transplant surveillance assay instead of scheduled surveillance biopsy because prior biopsies were low-risk and the patient is clinically stable.",
+    "A 42-year-old woman with a heart transplant develops new exertional dyspnea and a drop in ejection fraction on echo; the transplant team orders the mRNA assay to help determine likelihood of rejection while arranging an expedited biopsy.",
+    "A 60-year-old transplant recipient recently treated for acute cellular rejection is undergoing follow-up testing; the mRNA assay is used to monitor for decreasing expression of rejection-associated transcripts as an objective response measure."
+  ],
+  "related_diagnoses": [
+    "Z94.1 (Heart transplant status)",
+    "T86.11 (Heart transplant rejection) — when clinically documented",
+    "I50.9 (Heart failure, unspecified) — when transplant dysfunction/presentation overlaps with heart failure symptoms",
+    "R07.9 (Chest pain, unspecified) or R06.02 (Shortness of breath) — symptomatic presentations prompting evaluation"
+  ],
+  "billing_considerations": "0087U is a laboratory PLA/temporary code and typically billed by the performing clinical laboratory. Confirm that the performing lab is CLIA-certified for high-complexity molecular testing. Payer coverage is variable; many payers treat such assays as specialty tests and require documentation of transplant status and medical necessity (e.g., surveillance vs. diagnostic need). Common denials arise from lack of documentation of heart transplant status, absence of a treating/transplant physician order, or payer policies that consider the assay investigational/experimental. Verify whether the payer requires a specific CPT/HCPCS crosswalk or bundles payment with other transplant monitoring services. Some payers require prior authorization for proprietary molecular assays.",
+  "documentation_requirements": "Order from the treating provider specifying the test and clinical indication; documentation of transplant status (operative history or problem list); recent clinical findings prompting test (symptoms, echocardiography, biomarkers); prior biopsy results if relevant; date/time and type of specimen collected; lab report with numeric/result interpretation and reference ranges; notes supporting medical necessity, including plan for management based on results.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — if an outside/reference lab performed the assay and payer accepts modifier 90 (verify payer rules)",
+    "91 (Repeat clinical diagnostic laboratory test) — when the same test is repeated on the same day for confirmation (use only when appropriate and accepted by payer)",
+    "59 (Distinct procedural service) — rarely used; only if necessary to indicate a separate, distinct lab service on the same date (use with caution and according to payer guidance)",
+    "GA (Waiver of liability statement on file) — when the provider has obtained a signed ABN/waiver for tests that the provider expects the payer may deny as not medically necessary"
+  ],
+  "frequency_limitations": "There is no single CMS national frequency policy for PLA codes — frequency and coverage are payer-specific. Many payers will limit surveillance testing to predefined intervals (e.g., more frequent testing in the early post-transplant period and less frequent thereafter) or require documentation that prior testing/biopsy results justify repeat testing. Prior authorization may be required for serial testing; repeated or routine use without documented medical necessity is a common trigger for denial.",
+  "typical_settings": [
+    "Hospital-based or independent clinical reference laboratory (test performance and billing entity)",
+    "Transplant center outpatient clinics (ordering and specimen collection)",
+    "Hospital outpatient (when specimen collected during clinic or post-transplant visit)",
+    "Ambulatory physician offices that collect and send specimens to the performing lab"
+  ]
+}

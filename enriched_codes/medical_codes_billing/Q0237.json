@@ -1,0 +1,40 @@
+{
+  "code": "Q0237",
+  "short_description": "\"Inj, tocilizumab-anoh, hospi\"",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "Q0237 is an HCPCS Level II temporary (Q-) code that represents the drug product tocilizumab when billed specifically for administration in a hospital outpatient setting. It is used to report the biologic medication (the drug supply) separately from the infusion/administration services and usually accompanies CPT/HCPCS infusion administration codes.",
+  "clinical_context": "Tocilizumab is an interleukin-6 (IL-6) receptor antagonist used to treat inflammatory and immune-mediated conditions (rheumatoid arthritis, juvenile idiopathic arthritis, giant cell arteritis) and for severe immune-related syndromes such as cytokine release syndrome (CRS); it was also used under certain emergency/expanded access protocols for severe COVID-19 with hyperinflammation. In inpatient/ambulatory infusion settings, the drug product is administered IV (or subcutaneously in other settings) and is part of disease-modifying therapy or acute management of life-threatening hyperinflammatory states.",
+  "common_use_cases": [
+    "IV tocilizumab administered in a hospital outpatient infusion center for refractory rheumatoid arthritis or systemic juvenile idiopathic arthritis when billed as the drug product for the encounter",
+    "Treatment of cytokine release syndrome (CRS) after CAR-T or other cellular therapies administered in a hospital outpatient/observation setting",
+    "Administration of tocilizumab for severe COVID-19 patients admitted or seen in the hospital outpatient/observation setting under applicable payer policies or emergency protocols",
+    "Infusion of tocilizumab for giant cell arteritis or other approved autoimmune indications when the hospital outpatient facility bills for the drug"
+  ],
+  "example_scenarios": [
+    "A 58-year-old patient with severe, active rheumatoid arthritis who has inadequate response to DMARDs comes to the hospital infusion suite for IV tocilizumab; the facility bills Q0237 for the drug product and reports the appropriate IV infusion CPT code for administration.",
+    "A 42-year-old patient receiving CAR-T therapy develops grade 3 cytokine release syndrome while under outpatient observation; the facility administers IV tocilizumab and bills Q0237 for the drug product in addition to the observation/infusion service codes.",
+    "A hospitalized patient with severe COVID-19 and elevated inflammatory markers receives a single dose of IV tocilizumab in the hospital outpatient infusion/observation area; the hospital bills Q0237 for the tocilizumab product (with required supporting documentation and any payer-specific authorization)."
+  ],
+  "related_diagnoses": [
+    "M06.9 - Rheumatoid arthritis, unspecified",
+    "M31.6 - Giant cell arteritis",
+    "M08.2 - Juvenile idiopathic arthritis, polyarticular",
+    "U07.1 - COVID-19 (when tocilizumab is used for COVID-related hyperinflammation)",
+    "D89.83 or D89.8x* - Cytokine release syndrome / other disorders involving immune mechanism (use payer-accepted CRS code where applicable)"
+  ],
+  "billing_considerations": "Q-codes are temporary HCPCS codes and payer acceptance varies; confirm whether the payer requires a J-code (for example J3262 for tocilizumab per 10 mg) instead of or in addition to the Q-code. Q0237 typically represents the drug product only — bill separately from infusion administration CPTs (e.g., 96413 or 96365/96366 series as appropriate) and observation/visit charges. Common denial reasons: missing prior authorization, lack of documented medical necessity or indication, failure to bill drug units consistent with dose and strength, missing NDC/lot documentation, or billing Q0237 concurrently with an equivalent J-code (duplicate billing). Check Medicare OPPS payment rules and whether the drug had temporary pass-through status historically; prospective payment systems and ASP pricing rules may affect reimbursement.",
+  "documentation_requirements": "Medical record must document the clinical indication, diagnosis, signed order (dose, route, frequency), patient weight and math showing how billed drug units were calculated, date/time of administration, lot number and NDC of the vial(s) used, amount administered and amount discarded (if any), infusion start/end times, pre-medications and any adverse reactions, informed consent when required, and prior authorization or payer approval when applicable. For off-label or emergency COVID-related use, document clinical criteria supporting medical necessity and any institutional protocol or EUA authorization.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/not administered (when part of the vial/discarded amount is billed separately by regulation)",
+    "JZ - No drug waste (used with some payers to indicate no discarded amount)",
+    "59 or X{E,P,S,T} - Distinct procedural service modifier when an unrelated service is performed on same day (use with caution and follow payer rules)",
+    "GA/GY/GF - Payer-specific modifiers: GA (ABN on file), GY (item or service statutorily excluded), GF (TRICARE/CHAMPVA) — used per payer policy"
+  ],
+  "frequency_limitations": "There is no universal per-patient frequency limit coded into Q0237 itself; frequency is driven by indication-specific dosing protocols (weight-based dosing for tocilizumab), clinical guidelines, and payer medical necessity policies. Many payers require prior authorization, step therapy documentation, or limits on repeat dosing (for example single-dose use for CRS or COVID depending on protocol). Medicare and commercial payers may have specific rules about pass-through status, medical necessity review, and documentation for repeated doses.",
+  "typical_settings": [
+    "Hospital outpatient infusion center (hospital outpatient department/OPPS)",
+    "Hospital observation unit",
+    "Specialty infusion centers affiliated with hospitals",
+    "Ambulatory specialty clinics or rheumatology infusion suites (when hospital outpatient billing applies)"
+  ]
+}

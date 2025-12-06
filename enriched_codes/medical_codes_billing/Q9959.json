@@ -1,0 +1,40 @@
+{
+  "code": "Q9959",
+  "short_description": "\"HOCM 150-199mg/ml iodine,1ml\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "Q9959 is an HCPCS Q-code that represents a unit of high-osmolar iodinated contrast media (HOCM) with an iodine concentration of 150–199 mg iodine per milliliter, reported per 1 mL. It is used to bill the specific contrast agent product supplied and administered during radiology and imaging procedures when that product's concentration falls within the 150–199 mg/mL range.",
+  "clinical_context": "This code is used when a HOCM contrast agent of the specified iodine concentration is administered to enhance radiographic or fluoroscopic visualization (for example, angiography, certain CT examinations, myelography, or contrast-enhanced fluoroscopy). Contrast media improve delineation of vascular structures, organs, and pathological processes; the choice of concentration and osmolarity depends on the diagnostic requirement, patient factors (age, renal function, allergy history), and procedural technique.",
+  "common_use_cases": [
+    "Contrast-enhanced diagnostic studies (angiography, fluoroscopic exams) where a HOCM product of 150–199 mg/mL iodine is specifically selected",
+    "Interventional radiology procedures that require an iodinated contrast agent with that iodine concentration for visualization of vessels or cavities",
+    "Specialty fluoroscopic procedures (e.g., certain myelograms or small-bowel follow-throughs) using a HOCM product in this concentration range",
+    "Situations where a facility’s formulary supplies a HOCM agent in the 150–199 mg/mL range and that exact product is administered"
+  ],
+  "example_scenarios": [
+    "An interventional radiologist performs a peripheral angiogram and uses 30 mL of a HOCM product that is labeled 160 mg iodine/mL to opacify distal vessels; Q9959 would be reported with units equal to the mL administered.",
+    "A fluoroscopic myelogram is performed in an outpatient imaging center using a HOCM 150 mg/mL product; the facility bills Q9959 using the total mL supplied/used for the procedure.",
+    "A patient undergoing repeat contrast-enhanced GI fluoroscopy receives 20 mL of a 175 mg/mL ionic iodinated HOCM from the facility stock; Q9959 would be used to bill the contrast agent portion of the encounter."
+  ],
+  "related_diagnoses": [
+    "I26.99 – Other pulmonary embolism (example: CT pulmonary angiography requiring contrast)",
+    "I63.- – Cerebral infarction (for CT/angiographic imaging in stroke workup)",
+    "R10.- – Abdominal and pelvic pain (for contrast-enhanced CT of the abdomen/pelvis)",
+    "I71.- – Aortic aneurysm and dissection (for aortic imaging/CTA)",
+    "N20.- – Calculus of kidney and ureter (for CT urograms/contrast studies)"
+  ],
+  "billing_considerations": "Q9959 is reported per milliliter; units billed should equal the actual mL of the product supplied/used. Many commercial and government payers may bundle contrast into the global payment for an imaging procedure and not separately reimburse contrast agents—verify payer policy before separate billing. Some payers require mapping to an NDC or require J-code alternatives; absence of correct product identification (NDC/lot) or lack of linkage to the primary imaging CPT/UB-04 line can cause denials. If a portion of the vial is discarded, payers that accept drug discard billing may require reporting an appropriate modifier (see modifiers). Common denials include missing procedure linkage, incorrect units (billing per vial instead of mL), missing NDC or lot information, and billing a HOCM when the payer prefers low-osmolality agents for reimbursement.",
+  "documentation_requirements": "Medical record must document the specific contrast agent name and concentration, total volume (mL) prepared and administered, lot number and manufacturer per facility policy, date/time of administration, route of administration, clinical indication tying the contrast to the billed imaging procedure, informed consent and allergy screening (including prior contrast reactions), relevant renal function (e.g., eGFR/serum creatinine) when indicated, and any prophylaxis or adverse reaction treatment provided. For discarded/drug waste billing, documentation of the amount administered versus amount discarded and institutional policy supporting discard billing is required.",
+  "common_modifiers": [
+    "JW — Used when reporting the amount of a drug that was discarded/not administered (if payer accepts discarded portion billing); must be supported by documentation of amount dispensed and amount administered.",
+    "JZ — May be used to indicate zero amount discarded when reporting injectable drugs where applicable (payer dependent).",
+    "TC or 26 — These modifiers apply to the imaging CPT procedure (technical component (TC) or professional component (26)) rather than the Q-code itself, but are commonly seen on the associated imaging claim lines.",
+    "59 or XE — Modifier to indicate a distinct procedural service for the associated imaging procedure when needed to unbundle services (use with caution and appropriate documentation)."
+  ],
+  "frequency_limitations": "There is no universal per-day frequency limit for contrast itself, but payer medical necessity rules may limit repeat studies or separate reimbursement for contrast on the same date of service. Medicare and many commercial payers require documentation of medical necessity for repeated contrast-enhanced studies and may require renal function data for patients at risk of contrast-induced nephropathy. Check payer formularies and local Coverage Determinations for any product-specific or frequency limits.",
+  "typical_settings": [
+    "Hospital outpatient radiology departments (CT/angiography suites)",
+    "Freestanding outpatient imaging centers and ambulatory imaging clinics",
+    "Interventional radiology suites in hospitals or ambulatory surgery centers (ASCs)",
+    "Physician offices that perform diagnostic fluoroscopy or office-based radiography requiring contrast"
+  ]
+}

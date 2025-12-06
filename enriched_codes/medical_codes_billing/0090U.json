@@ -1,0 +1,39 @@
+{
+  "code": "0090U",
+  "short_description": "Onc cutan mlnma mrna 23 gene",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0090U is a Proprietary Laboratory Analyses (PLA) code for a multi‑gene mRNA expression assay performed on cutaneous melanoma tissue that measures the expression of 23 genes to produce a prognostic risk score (eg, risk of metastasis or recurrence). The test is a laboratory molecular diagnostic service intended to provide additional prognostic information beyond standard histopathology and staging to inform risk stratification and clinical management decisions.",
+  "clinical_context": "This assay is used in the workup of patients with primary cutaneous melanoma to better stratify risk of regional or distant metastasis and guide decisions such as the need for sentinel lymph node biopsy, intensity/frequency of surveillance, or consideration of adjuvant therapy. It supplements standard pathology (Breslow depth, ulceration, mitotic rate) by providing tumor biology–based prognostic information, particularly in cases where traditional staging provides borderline or uncertain risk.",
+  "common_use_cases": [
+    "Risk stratification of a newly diagnosed primary cutaneous melanoma (borderline Breslow thickness or ambiguous risk) to decide on performing sentinel lymph node biopsy.",
+    "Post‑excision prognostic assessment in stage I–II melanoma to guide surveillance intensity and follow‑up interval decisions.",
+    "Assessment to inform adjuvant therapy discussions in patients with intermediate‑risk primary melanoma where pathology alone does not clearly indicate benefit.",
+    "Clinical decision support for patients with comorbidities where minimizing invasive procedures (eg, foregoing sentinel node biopsy) is being considered."
+  ],
+  "example_scenarios": [
+    "A 52‑year‑old patient with a 1.1 mm non‑ulcerated cutaneous melanoma where the surgical team is uncertain whether sentinel lymph node biopsy will change management — oncologic team orders the 23‑gene expression assay to further stratify metastatic risk.",
+    "A 68‑year‑old patient with a 2.0 mm melanoma after wide local excision who is otherwise high risk on pathology but has comorbidities — the treating oncologist orders the test to help decide about adjuvant immunotherapy versus observation.",
+    "A 40‑year‑old patient with a thin (0.9 mm) melanoma with atypical features (mitotic activity/partial regression) where the dermatologist and surgeon want additional prognostic information to determine surveillance frequency and need for referral to surgical oncology."
+  ],
+  "related_diagnoses": [
+    "C43.9 - Malignant melanoma of skin, unspecified",
+    "C43.5 - Malignant melanoma of trunk",
+    "C43.7 - Malignant melanoma of lower limb, including hip",
+    "Z85.820 - Personal history of malignant melanoma of skin",
+    "D03.9 - Melanoma in situ, unspecified (occasionally referenced but many payers limit use to invasive melanoma)"
+  ],
+  "billing_considerations": "0090U is a PLA (proprietary lab) molecular pathology/test code; coverage, reimbursement and coding rules vary by payer. Many commercial payers and Medicare contractors require documentation of medical necessity and may have LCD/NCD policies on molecular prognostic testing for melanoma; some payers classify such tests as investigational/experimental and deny. Do not bill duplicate genomic tests for the same tumor (payers often deny multiple prognostic assays for the same lesion). The performing clinical laboratory typically bills the full test; specimen collection (eg, CPT 36415 or 99000 for surgical pathology specimen handling) and surgical procedure codes are billed separately by the facility/physician who obtained the specimen. Common denials occur for lack of pathology confirming invasive melanoma, missing documentation that results would affect management, or if the payer specifically excludes prognostic molecular testing as investigational.",
+  "documentation_requirements": "Order must be physician‑signed and include clinical indication and how results will influence management. Include pathology report confirming melanoma and specimen source, date of biopsy/excision, Breslow thickness, ulceration status, mitotic rate, residual tumor adequacy, and block or slide identification. Lab accession and chain‑of‑custody documentation, the assay report with results and interpretation, and documentation in the medical record showing physician review and clinical decision making based on the result should be present to support medical necessity.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: used when the billing laboratory sends the specimen/test to another laboratory; check payer rules as some payers discourage or do not recognize modifier 90 for clinical lab claims.",
+    "91 - Repeat clinical diagnostic laboratory test: when a repeat test is performed on the same patient from the same specimen to confirm prior result (use sparingly and justify medical necessity).",
+    "None/Not typically used - 26/TC, RT/LT, 59: this PLA code generally represents a single analytic and reporting service provided by the performing lab; 26/TC split billing and laterality modifiers are not typically applicable."
+  ],
+  "frequency_limitations": "There is no universal Medicare national frequency limit for this PLA code; local coverage determinations (LCDs) and commercial payers may limit testing to once per primary tumor or only when results would change management (eg, initial post‑diagnosis risk stratification). Repeat testing is rarely covered without clear justification (eg, inadequate specimen, technical failure). Prior authorization may be required by payers that cover the assay.",
+  "typical_settings": [
+    "Reference/diagnostic molecular pathology laboratories (test performed and billed by the lab)",
+    "Hospital outpatient pathology/molecular lab (testing performed on surgical pathology specimen)",
+    "Dermatology or surgical oncology clinics (ordering providers who send specimens to the performing lab)",
+    "Academic cancer centers and specialized melanoma centers that utilize molecular prognostic assays"
+  ]
+}

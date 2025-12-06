@@ -1,0 +1,39 @@
+{
+  "code": "78215",
+  "short_description": "Liver and spleen imaging",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78215 designates radionuclide imaging of the liver and spleen (nuclear medicine liver/spleen scan), typically performed using a radiopharmaceutical (commonly 99mTc-sulfur colloid) to produce static and blood-pool images that evaluate the size, shape, location and reticuloendothelial function of the liver and spleen. The service includes acquisition of diagnostic images and physician interpretation and report (note: professional and technical components may be billed separately with modifiers 26/TC as applicable).",
+  "clinical_context": "This study is used to assess structural and functional abnormalities of the liver and spleen when other modalities are inconclusive or when functional information about reticuloendothelial activity is required. Typical indications include evaluation after trauma for splenic integrity, assessment of splenic function or ectopic splenic tissue (splenosis), evaluation of focal hepatic defects vs. space-occupying lesions, and investigation of hepatosplenic disorders (e.g., portal hypertension with altered reticuloendothelial uptake). It often complements ultrasound, CT or MRI by providing physiologic/functional data.",
+  "common_use_cases": [
+    "Evaluation for splenic rupture or laceration in blunt abdominal trauma when CT inconclusive or as adjunct to CT",
+    "Localization of ectopic splenic tissue (splenosis) after splenic injury or splenectomy",
+    "Assessment of splenic function in hematologic disorders (e.g., suspected hypersplenism or splenic sequestration)",
+    "Characterization/functional assessment of focal hepatic defects when characterization with conventional imaging is inconclusive"
+  ],
+  "example_scenarios": [
+    "A 28-year-old male with blunt abdominal trauma and equivocal CT findings: ordering a liver/spleen nuclear scan to evaluate for active splenic laceration or rupture and splenic tissue viability.",
+    "A 45-year-old woman with prior splenectomy presents with multiple nodules on abdominal CT; a liver/spleen scan is ordered to determine whether nodules represent splenosis (ectopic splenic tissue).",
+    "A patient with chronic hemolytic anemia and progressive splenomegaly: a spleen scan is performed to assess splenic sequestration and functional reticuloendothelial activity to guide management."
+  ],
+  "related_diagnoses": [
+    "S36.0x (Laceration of spleen — traumatic splenic injury; use appropriate 7th character for encounter)",
+    "R16.1 (Splenomegaly)",
+    "K76.6 (Portal hypertension) — when assessing hepatosplenic function/uptake patterns",
+    "D73.8 / D73.9 (Other/Unspecified diseases of spleen) — used when specific spleen disorder is documented"
+  ],
+  "billing_considerations": "Separate professional (26) and technical (TC) components may be billed if equipment/interpretation are provided separately; ensure modifiers are supported by documentation. Radiopharmaceuticals and supply HCPCS (when applicable) may be billed separately per payer rules. Common denials arise from lack of documented medical necessity, billing the wrong CPT for the radiopharmaceutical/procedure actually performed (e.g., using codes intended for heat-damaged RBC studies vs standard sulfur colloid liver/spleen), missing interpretation report, or incorrect global/component reporting. Check payer-specific bundling rules — some carriers bundle liver/spleen imaging with other nuclear studies or limit payment if multiple nuclear scans performed same day without clear distinct indications. Prior authorization may be required by some commercial payers.",
+  "documentation_requirements": "Documented clinical indication and relevant history (trauma, prior splenectomy, suspected splenosis, hematologic disorder), physical exam findings and prior imaging results that justify the study; exact radiopharmaceutical used and dose; date/time of injection and image acquisition protocol; images stored in PACS; physician interpretation and signed report including findings and comparison to prior studies; technologist and supervising physician identification. If billing 26/TC, document which component was performed by each entity.",
+  "common_modifiers": [
+    "26 — Professional component (interpretation) when only the physician's reading is billed",
+    "TC — Technical component when only equipment, technologist and radiopharmaceutical are billed",
+    "59 — Distinct procedural service when another unrelated procedure is performed same day and medical necessity supports separate billing (use cautiously and meet NCCI guidance)",
+    "76/77 — Repeat procedure by same or different physician when a repeat scan is medically necessary the same day"
+  ],
+  "frequency_limitations": "No universally fixed Medicare frequency rule for 78215, but coverage requires documented medical necessity for each exam; some payers may limit repeat scans (e.g., within 30–90 days) unless new/worsening symptoms or change in clinical status is documented. Prior authorization may be required by some commercial plans; repeated or routine surveillance scans without specific clinical indication are common causes of denial.",
+  "typical_settings": [
+    "Hospital outpatient imaging department / radiology-nuclear medicine",
+    "Hospital emergency department (for trauma evaluation)",
+    "Freestanding nuclear medicine or outpatient imaging center",
+    "Inpatient hospital (ordered by treating service when clinically indicated)"
+  ]
+}

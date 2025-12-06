@@ -1,0 +1,39 @@
+{
+  "code": "0599U",
+  "short_description": "Onc pncrtc ca mult ia serum",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0599U is a PLA/clinical laboratory service code that describes a multianalyte serum assay with algorithmic analysis intended to assist in the evaluation of pancreatic cancer. The test measures multiple serum biomarkers and applies a proprietary algorithm to generate a risk/score or classification that supplements clinical, radiologic, and pathologic assessment of pancreatic neoplasia.",
+  "clinical_context": "This multianalyte serum assay is used as an adjunctive diagnostic and/or monitoring tool in patients with suspected or known pancreatic neoplasia (for example pancreatic ductal adenocarcinoma). It can help risk-stratify indeterminate pancreatic lesions, support clinical decision-making when imaging and single biomarkers (e.g., CA 19-9) are inconclusive, and may be used in surveillance or assessment of treatment response where clinically appropriate. Use should be based on documented medical necessity and in conjunction with other diagnostic information.",
+  "common_use_cases": [
+    "Evaluation of a patient with an indeterminate pancreatic mass on CT/MRI to help distinguish malignant versus benign disease",
+    "Adjunctive testing when CA 19-9 is borderline or discordant with imaging/clinical picture",
+    "Risk stratification in symptomatic patients (weight loss, jaundice, abdominal pain) with suspicion for pancreatic cancer",
+    "Post-treatment surveillance or monitoring for recurrence in a patient with prior pancreatic adenocarcinoma (when supported by clinical context)"
+  ],
+  "example_scenarios": [
+    "62-year-old with new painless jaundice and a 2.5 cm pancreatic head mass on CT where CA 19-9 is mildly elevated but non-diagnostic — ordering 0599U to provide adjunctive biomarker-based risk assessment prior to biopsy or surgery.",
+    "55-year-old with chronic pancreatitis and a focal pancreatic lesion on MRI where it is unclear whether changes represent inflammation or malignancy — clinician orders the multianalyte serum assay to aid in distinguishing malignant transformation.",
+    "67-year-old status post pancreaticoduodenectomy for pancreatic adenocarcinoma with rising but equivocal tumor markers and nonspecific abdominal pain — 0599U is ordered as part of surveillance to help assess likelihood of recurrence."
+  ],
+  "related_diagnoses": [
+    "C25.9 - Malignant neoplasm of pancreas, unspecified",
+    "C25.4 - Malignant neoplasm of head of pancreas",
+    "K86.1 - Chronic pancreatitis",
+    "Z85.3 - Personal history of malignant neoplasm of digestive organs",
+    "R63.4 - Abnormal weight loss"
+  ],
+  "billing_considerations": "0599U is a proprietary/multianalyte laboratory code and payers often have individualized coverage policies; many commercial payers and Medicare contractors may consider such tests investigational or require prior authorization and specific documentation of medical necessity. Confirm whether the performing laboratory bills the global test (typical) or separates technical/professional components (less common); if separated, use TC (technical) and 26 (professional) appropriately per payer rules. Common denial reasons include: lack of documented medical necessity (no symptoms or supporting imaging), test considered experimental/investigational by the payer, incomplete or illegible orders, and billing the test when payer policy limits it to particular indications. Ensure the lab is CLIA-certified for high complexity testing and the ordering provider is eligible per payer rules.",
+  "documentation_requirements": "Medical record must include a dated, signed order specifying the test and clinical indication; contemporaneous clinical notes documenting symptoms, imaging findings or pathology that justify the test; prior relevant biomarker or imaging results if used to justify medical necessity; lab report with assay method, results, interpretation/algorithm score and the performing lab's CLIA accreditation. Retain documentation of any prior authorization or payer approval if required.",
+  "common_modifiers": [
+    "TC - technical component (if the performing and billing entities separate the tech component; verify payer allows split billing)",
+    "26 - professional component (rare for most PLA tests but used when a separate professional interpretation is billed)",
+    "59 - distinct procedural service (used cautiously when bundling edits might otherwise combine services; support with documentation)"
+  ],
+  "frequency_limitations": "There is no universal Medicare national coverage for many proprietary multianalyte assays; frequency and medical necessity limits are payer-specific. Many payers restrict testing to particular clinical scenarios (e.g., symptomatic patients, indeterminate imaging) and may limit repeat testing unless there is new clinical change or documented surveillance plan. Prior authorization is commonly required; repeated testing without new clinical justification is a frequent basis for denial.",
+  "typical_settings": [
+    "Reference/central clinical laboratory (send-out testing)",
+    "Hospital outpatient laboratory (when hospital partners with performing lab)",
+    "Academic medical center or specialty cancer center laboratories",
+    "Physician office/clinic as a send-out test (ordering provider sends specimen to performing lab)"
+  ]
+}

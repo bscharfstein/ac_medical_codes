@@ -1,0 +1,40 @@
+{
+  "code": "0402U",
+  "short_description": "Nfct agt sti mult amp prb tq",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0402U is a Proprietary Laboratory Analyses (PLA) / HCPCS Level II code that describes a laboratory-developed or commercial multiplex nucleic acid amplification test using probe-based amplification to detect multiple infectious agents associated with sexually transmitted infections (STIs). The code specifically represents a multianalyte amplified probe technique used to identify one or more STI pathogens from a clinical specimen (for example, urine, vaginal, endocervical, or urethral swab).",
+  "clinical_context": "This test is performed to detect and/or rule out sexually transmitted infectious agents in patients with symptoms of an STI (eg, discharge, dysuria, pelvic pain), in asymptomatic patients who require screening (pregnant patients or sexually active persons at increased risk), or for public health contact tracing. Multiplex amplified-probe assays allow simultaneous detection of several pathogens (for example Chlamydia trachomatis, Neisseria gonorrhoeae, Trichomonas vaginalis, Mycoplasma genitalium depending on the specific assay) and guide targeted antimicrobial therapy and infection control measures.",
+  "common_use_cases": [
+    "Diagnostic testing in symptomatic patients with urethral or vaginal discharge, pelvic pain, dysuria or genital sores",
+    "Screening of pregnant patients for STIs at the first prenatal visit (and rescreening per guideline/payer policy if high risk)",
+    "Screening of asymptomatic sexually active individuals at increased risk (eg, multiple partners, new partner)",
+    "Testing contacts of known STI-positive patients for multiple pathogens simultaneously",
+    "Public health outbreak investigations where rapid multiplex pathogen detection is needed"
+  ],
+  "example_scenarios": [
+    "A 24-year-old woman presents with purulent vaginal discharge and lower abdominal pain; the clinician orders a multiplex NAAT panel (0402U) to simultaneously detect Chlamydia trachomatis, Neisseria gonorrhoeae and Trichomonas vaginalis to guide treatment.",
+    "A 30-year-old pregnant patient is seen at her initial prenatal visit; per practice protocol she is screened for multiple STIs using a multiplex amplified-probe assay (0402U) to detect common treatable infections.",
+    "A 19-year-old male with urethral discharge after unprotected intercourse is tested using a multiplex amplified-probe technique (0402U) to detect the likely causative STI pathogens and expedite appropriate therapy."
+  ],
+  "related_diagnoses": [
+    "A54.x — Gonococcal infection (eg, A54.9 Gonococcal infection, unspecified site)",
+    "A56.x — Other sexually transmitted chlamydial diseases (eg, A56.1 Chlamydial infection of lower genitourinary tract)",
+    "A59.x — Trichomoniasis (eg, A59.0 Trichomoniasis, unspecified)",
+    "Z11.3 — Encounter for screening for infections with a predominantly sexual mode of transmission",
+    "Z20.2 — Contact with and (suspected) exposure to infections with a predominantly sexual mode of transmission"
+  ],
+  "billing_considerations": "0402U is a PLA/HCPCS code and payer recognition/coverage varies — verify that the payer recognizes the PLA code or requires use of an alternate CPT molecular code. Include the laboratory's CLIA number on claims when required. Distinguish screening vs diagnostic use: some payers have specific coverage criteria for STI screening (age, pregnancy status, risk factors) and may deny tests billed without medical necessity documentation. Avoid duplicate billing for the same analytes on the same specimen or billing multiple overlapping panels; payers may bundle similar molecular tests or deny as duplicate. Some payers require prior authorization for certain proprietary tests or limit payment frequency (eg, only once per pregnancy unless risk/indication documented). Common denials arise from missing CLIA number, lack of documented medical necessity, billing an unrecognized PLA code, or billing a reference lab test without correct modifier or payer rules.",
+  "documentation_requirements": "Medical record should include: clinician's written order for the test, specific clinical indication or symptoms (or screening rationale such as pregnancy or risk factors), specimen source and date/time collected, test performed (name/method — amplified probe multiplex), laboratory performing the test and CLIA certification, test result and interpretation, and any follow-up plan or treatment based on result. For repeat or screening tests, document risk factors or guideline-based reason when performed more frequently than routine intervals.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory (use when the performing lab is different from billing provider and payer requires modifier to indicate outside lab testing)",
+    "91 — Repeat clinical diagnostic laboratory test (use when a repeat test of the same analyte is medically necessary and payer requires this modifier)",
+    "59 — Distinct procedural service (rare; only if payer requires to indicate distinct service when bundling edits might apply; use cautiously and with documentation)"
+  ],
+  "frequency_limitations": "Frequency limitations are payer-specific. Many commercial and public payers cover STI screening annually for at-risk patients and at first prenatal visit for pregnant patients; repeat testing may be allowed later in pregnancy or with new risk exposure. Medicare coverage for STI testing is limited and typically requires medical necessity documentation; some Medicare Administrative Contractors may not recognize newer PLA codes. Prior authorization may be required by some payers for proprietary panels. Documented medical necessity is essential for more frequent testing or testing outside guideline-based screening.",
+  "typical_settings": [
+    "Hospital outpatient laboratory or molecular diagnostics lab",
+    "Reference commercial laboratories and public health labs",
+    "Physician office or clinic (specimen collection) with testing performed offsite",
+    "Sexually transmitted disease (STD) clinics and community health centers"
+  ]
+}

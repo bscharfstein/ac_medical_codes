@@ -1,0 +1,40 @@
+{
+  "code": "0082U",
+  "short_description": "Rx test def 90+ rx/sbsts ur",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0082U is a Proprietary Laboratory Analysis (PLA) code used to report a definitive, mass-spectrometry–based urine drug test that identifies and quantifies a very large panel (90 or more) of prescription drugs and other substances. The code represents an analytic laboratory service (definitive testing) performed on a urine specimen to confirm presence/absence and often levels of a broad array of drug analytes.",
+  "clinical_context": "This service is performed when definitive identification and/or quantification of many potential drug analytes is needed — for example, in high‑risk chronic pain management, medication adherence monitoring, suspected diversion, complex polypharmacy assessment, or evaluation after suspected overdose. Definitive testing (usually LC‑MS/MS or GC‑MS) provides higher specificity and sensitivity than presumptive immunoassays and is used to confirm screening results or when broad, definitive coverage of many drugs is required for clinical decision‑making.",
+  "common_use_cases": [
+    "Monitoring adherence and detecting undisclosed medications in chronic opioid therapy or other long‑term controlled substance regimens (high‑risk patients).",
+    "Confirmatory testing after a positive or unexpected point‑of‑care (immunoassay) urine drug screen result.",
+    "Baseline and periodic surveillance in substance use disorder treatment programs (e.g., buprenorphine or methadone treatment) when broad analyte coverage is required.",
+    "Evaluation in emergency or inpatient settings when multiple possible drugs/substances are suspected and definitive identification will alter acute management.",
+    "For complex medico‑legal or occupational health scenarios where a comprehensive definitive urine drug profile is needed (note: some forensic situations may require chain-of-custody testing rather than routine clinical testing)."
+  ],
+  "example_scenarios": [
+    "A 52‑year‑old patient on chronic opioid therapy for back pain has inconsistent refill requests and a urine immunoassay screen shows unexpected results; the clinician orders 0082U to definitively identify a broad range of opioids, benzodiazepines, stimulants and other prescription/nonprescription substances to guide management.",
+    "A patient enrolled in an opioid use disorder treatment program has intermittent symptoms suggestive of relapse; the clinic orders definitive 90+ analyte urine testing to comprehensively assess recent use of prescribed medications, illicit drugs, and uncommon adulterants.",
+    "A patient presents to the ED after an altered mental status event and initial screens are negative/inconclusive; the ED physician orders a comprehensive definitive urine drug panel (0082U) to detect less common prescription and illicit drugs that could explain the clinical picture."
+  ],
+  "related_diagnoses": [
+    "F11.20 - Opioid dependence, uncomplicated (opioid use disorder)",
+    "Z79.891 - Long term (current) use of opiate analgesic",
+    "F19.20 - Other psychoactive substance dependence, uncomplicated",
+    "R78.1 - Finding of drugs and poisons (drug test positive)",
+    "G89.4 - Chronic pain syndrome (or use appropriate chronic pain diagnosis such as M54.5 low back pain)"
+  ],
+  "billing_considerations": "0082U is a PLA lab code and is usually billed as a standalone definitive urine drug test. Common payer rules: many payers require a documented presumptive screen (immunoassay CPT codes 80305–80307) or clinical justification before covering an expanded definitive panel; some payers limit coverage to medically necessary circumstances or require prior authorization. Because this is a reference‑lab level test, use of modifier 90 (reference laboratory) may be required when submitted by a billing provider separate from the performing lab. Medicare/private payers may have local coverage determinations (LCDs) that restrict frequency, indications, or require specific documentation; denials commonly occur for lack of documented medical necessity, missing order/indication, or if the test is considered investigational/duplicative. Be careful not to bill both presumptive and definitive tests for the same analytes on the same date when payer policy disallows it, and confirm CLIA complexity requirements and correct lab billing (Part B vs Part A or contractor rules).",
+  "documentation_requirements": "Medical record must include a dated, written or electronic order for the test, indication/clinical rationale (e.g., pain management monitoring, suspected overdose, suspected diversion), list of current medications, relevant clinical history and prior drug testing results, specimen source and collection date/time, and result interpretation with clinical follow‑up notes. If testing is for forensic or employment purposes, chain‑of‑custody documentation and patient consent may be required. For send‑outs, documentation that the performing lab is CLIA‑certified for high complexity testing should be maintained.",
+  "common_modifiers": [
+    "90 - Reference laboratory (use when the performing laboratory's charges are billed by a different entity than the ordering provider)",
+    "91 - Repeat clinical diagnostic laboratory test (use when the same test is repeated on the same date of service for a valid clinical reason)",
+    "TC/26 - Technical/Professional components (rare for standalone PLA codes since most are billed as global; include only if payer requires separation and both components were performed and billed separately)"
+  ],
+  "frequency_limitations": "Frequency and medical necessity requirements vary by payer and LCD. Many payers require documentation of changing clinical status or presumptive screen results to justify repeat definitive testing and may limit routine definitive panels to once per month or per clinical episode unless higher frequency is justified. Medicare contractors and commercial insurers often deny repetitive broad panels without clear high‑risk indicators or documented change in clinical status.",
+  "typical_settings": [
+    "Independent/reference clinical laboratories (send‑out from physician offices or hospitals)",
+    "Hospital outpatient laboratories and emergency departments (as send‑outs or on‑site if capability exists)",
+    "Pain management clinics and specialty behavioral health/substance use disorder treatment programs",
+    "Physician offices that send specimens to high‑complexity labs"
+  ]
+}

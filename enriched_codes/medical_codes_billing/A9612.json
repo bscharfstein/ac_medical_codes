@@ -1,0 +1,40 @@
+{
+  "code": "A9612",
+  "short_description": "\"Inj, fluorescein, 1 mg\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS A9612 is the Level II supply code for injectable fluorescein, reported per 1 mg. It represents the billed supply of fluorescein dye used for diagnostic angiographic imaging (eg, fluorescein angiography) and is reported separately from the imaging procedure when the dye is supplied and billable by the provider or facility.",
+  "clinical_context": "Fluorescein injection is used to visualize retinal and choroidal circulation during fluorescein angiography to detect and characterize retinal vascular leakage, neovascularization, macular edema, vascular occlusion and other posterior segment pathology. It guides diagnosis and management in retinal disease (eg, diabetic retinopathy, age-related macular degeneration, retinal vascular occlusions) and helps plan treatments such as laser or intravitreal injections.",
+  "common_use_cases": [
+    "Diagnostic fluorescein angiography (CPT 92235) to evaluate diabetic retinopathy and macular edema",
+    "Fluorescein angiography for suspected choroidal neovascularization or wet age-related macular degeneration",
+    "Assessment of retinal vascular occlusion (central or branch retinal vein/artery occlusion)",
+    "Evaluation of unexplained macular edema or persistent retinal vascular leakage",
+    "Fluorescein-based bedside testing for corneal epithelial defects (topical fluorescein), when the injectable product is used for ophthalmic diagnostic imaging"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with long-standing type 2 diabetes presents with decreased central vision and OCT showing cystoid macular edema. The retina specialist performs a fluorescein angiogram (CPT 92235); the clinic bills A9612 for the fluorescein supplied and used during the procedure, documenting the total mg administered.",
+    "A 75-year-old with new metamorphopsia and subretinal hemorrhage suspicious for neovascular AMD undergoes fluorescein angiography to identify active leakage; the office documents and bills A9612 for the injectable fluorescein used.",
+    "A 58-year-old with sudden painless vision loss is evaluated for suspected central retinal vein occlusion; fluorescein angiography is performed to evaluate perfusion and ischemia and A9612 is billed for the dye"
+  ],
+  "related_diagnoses": [
+    "H36.0 - Diabetic retinopathy",
+    "H35.32 - Exudative (wet) age-related macular degeneration",
+    "H35.31 - Nonexudative (dry) age-related macular degeneration",
+    "H34.8 - Other retinal vascular occlusions",
+    "H35.81 - Retinal neovascularization"
+  ],
+  "billing_considerations": "A9612 is a supply/drug HCPCS code and may be billed separately when the fluorescein is not included in the global or packaged payment for the imaging service. Many payers bundle the cost of injectable supplies into the technical component of the imaging procedure (eg, CPT 92235) — check payer policy/LCDs. Common denials occur when the supply code is billed without a corresponding/appropriate imaging CPT, when the amount billed does not match documented mg administered, or when the payer considers the dye included in the facility's packaged rate. Verify whether the payer requires the dye to be billed by the physician/vendor or is included with the facility charge. Prior authorization may be required by some payers for repeat angiography.",
+  "documentation_requirements": "Include indication for the fluorescein angiography, informed consent, the exact product used and manufacturer/lot number when available, route of administration (IV), total dose administered in mg, time of injection, performing physician/clinician, contemporaneous procedure note describing images obtained and findings, any adverse reactions and management, and linkage to the associated CPT procedure (eg, 92235). If multiple vials/partial vials are used, document total mg used and disposition of remaining drug per facility policy.",
+  "common_modifiers": [
+    "GA - Waiver of liability statement on file (when Medicare ABN is applicable and patient liable)",
+    "GZ - Item/service expected to be denied as not reasonable and necessary (if used per payer guidance)",
+    "59 (or X{E,P,S,U} modifiers depending on payer) - Rarely used to indicate a distinct service if payer requires separation of supply from imaging procedure (use only if supported by documentation and payer policy)"
+  ],
+  "frequency_limitations": "There is no universal national frequency edit for A9612; frequency is typically governed by medical necessity and payer/LCD policy tied to the associated imaging CPT (eg, repeat fluorescein angiography only when clinically indicated). Medicare and some commercial payers may require documentation of changed clinical status or treatment response to justify repeat studies; check local coverage determinations and medical policy for restrictions.",
+  "typical_settings": [
+    "Ophthalmology/retina physician office or clinic",
+    "Hospital outpatient department (radiology/ophthalmology clinic)",
+    "Ambulatory surgical center or specialty clinic when diagnostic angiography is performed",
+    "Emergency department or inpatient setting when acute retinal vascular events are evaluated (less common)"
+  ]
+}

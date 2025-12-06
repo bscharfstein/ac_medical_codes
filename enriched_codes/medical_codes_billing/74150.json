@@ -1,0 +1,40 @@
+{
+  "code": "74150",
+  "short_description": "Ct abdomen w/o dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 74150 describes a computed tomography (CT) scan of the abdomen performed without the administration of intravenous (IV) contrast material. It covers acquisition of cross-sectional images for evaluation of abdominal structures using non-contrast CT technique and includes image reconstruction and basic post-processing required to produce diagnostic images.",
+  "clinical_context": "Non-contrast abdominal CT is commonly used when IV contrast is contraindicated (e.g., severe contrast allergy or renal failure) or when the clinical question is best answered without contrast (for example, detection of renal/ureteral calculi, acute hemorrhage or calcifications). It plays a role in rapid diagnosis in emergency settings (suspected kidney stone, evaluation of acute abdominal pain) and as part of staged imaging protocols where a non-contrast phase is required.",
+  "common_use_cases": [
+    "Evaluation of suspected nephrolithiasis/ureteral stone in patients with acute flank pain and hematuria",
+    "Initial non-contrast imaging to detect acute hemorrhage or calcifications in the abdomen",
+    "When IV contrast is contraindicated due to severe allergy or impaired renal function (e.g., eGFR below institution/payer threshold)",
+    "Follow-up of known calcified lesions where contrast adds no diagnostic benefit"
+  ],
+  "example_scenarios": [
+    "A 38-year-old patient presents to the ED with sudden onset right flank pain and gross hematuria; 74150 is ordered to evaluate for a ureteral stone and possible obstruction.",
+    "A 72-year-old patient with chronic kidney disease (eGFR 25) arrives with worsening abdominal pain; IV contrast is contraindicated, so a non-contrast CT abdomen (74150) is performed to look for causes such as bowel obstruction, free air, or hemorrhage.",
+    "A young patient with acute onset severe abdominal pain after minor trauma where clinical team wants to screen for intra-abdominal bleeding and calcified foreign bodies and elects a non-contrast CT as the initial study."
+  ],
+  "related_diagnoses": [
+    "R10.9 - Unspecified abdominal pain",
+    "N20.0 - Calculus of kidney",
+    "K35.80 - Acute appendicitis (presentation where contrast contraindicated)",
+    "K56.69 - Other intestinal obstruction (when non-contrast study is clinically appropriate)",
+    "R31.0 - Gross hematuria"
+  ],
+  "billing_considerations": "Do not bill 74150 together with the contrast-only code (74160) for the same study/session; when both non-contrast and contrast phases are performed during the same encounter the appropriate combined CPT code (per current CPT guidance) must be used rather than separate single-phase codes. Split professional (26) and technical (TC) components may apply depending on billing entity: radiology group typically bills the professional component (26) and the facility bills the technical component (TC) when applicable. Common denials occur for lack of documented medical necessity, billing both single-phase and combined codes for the same session, or when a payer requires prior authorization. Check payer-specific policies for combined abdomen/pelvis coding rules and preauthorization requirements.",
+  "documentation_requirements": "The record must include a signed/dated imaging order with clinical indication, relevant history and physical exam findings supporting medical necessity, documentation of contraindications to IV contrast if contrast was not used (e.g., eGFR, documented allergy), description of the CT technique (non-contrast), body region scanned, comparison studies if available, detailed radiologist interpretation with findings and impression, and date/time of exam. For inpatient studies, also document location of service and attending/provider requests as required by facility/payer.",
+  "common_modifiers": [
+    "26 - Professional component (use when billing radiologist interpretation separately)",
+    "TC - Technical component (use when facility bills for equipment/technologist services)",
+    "25 - Significant, separately identifiable E/M service on the same day (use when an E/M visit is reported in addition to the CT and documentation supports a separate service)",
+    "59 or -X[E]P[S][U] (e.g., XE, XS) - Distinct procedural service modifiers (use when billing separate, distinct imaging procedures the same day; use the appropriate modifier per payer/CPT guidance to indicate distinctness)"
+  ],
+  "frequency_limitations": "There is no universal national frequency limit for 74150, but many payers review repeat CTs for medical necessity and may require documentation of interval change, new symptoms, or other justification for repeat imaging. Some payers require prior authorization for non-emergent CTs or limit repeat CT imaging within a short time window unless strongly justified. Medicare Local Coverage Determinations (LCDs) and individual payer policies should be checked for specific frequency and medical necessity rules.",
+  "typical_settings": [
+    "Hospital emergency department / hospital outpatient imaging",
+    "Independent outpatient imaging centers / freestanding radiology facilities",
+    "Inpatient hospital (radiology department) when ordered by treating team",
+    "Occasionally in urgent care settings affiliated with advanced imaging centers (if CT available)"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "0486U",
+  "short_description": "Onc pan sol tum ngs cfctdna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0486U is a Proprietary Laboratory Analysis (PLA) code that describes a next‑generation sequencing (NGS) assay performed on circulating cell‑free tumor DNA (cfDNA) to detect somatic genomic alterations across a broad (“pan‑cancer”) set of genes. The test is used to identify clinically actionable mutations, copy number changes, and select fusions in plasma for molecular profiling, targeted therapy selection, and disease monitoring.",
+  "clinical_context": "This cfDNA NGS panel is performed when clinicians need a minimally invasive genomic profile of a patient’s tumor biology — typically in advanced/metastatic cancer or when tissue biopsy is unavailable, unsafe, or insufficient. The assay helps identify driver mutations, resistance alterations, and biomarkers that guide targeted therapy, immunotherapy decisions, enrollment in genotype‑directed clinical trials, or assessment of emerging resistance during treatment.",
+  "common_use_cases": [
+    "Patient with metastatic non‑small cell lung cancer (NSCLC) where tissue biopsy is inadequate or unobtainable and plasma testing is needed to identify EGFR, ALK, ROS1, BRAF and other actionable alterations.",
+    "Patient with progressive disease on targeted therapy where cfDNA NGS is ordered to detect acquired resistance mutations (e.g., EGFR T790M or C797S) to guide next treatment.",
+    "Advanced colorectal cancer patient to assess RAS/RAF status and other actionable alterations from plasma when tissue testing is not possible.",
+    "Patients considered for genotype‑matched clinical trials where comprehensive circulating tumor DNA profiling is required for eligibility screening.",
+    "Monitoring of tumor dynamics/response by serial cfDNA testing in select clinical scenarios (note: many payers consider routine serial monitoring experimental unless specified)."
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old never‑smoker with newly diagnosed metastatic adenocarcinoma of the lung has insufficient tissue from a CT‑guided biopsy. The oncologist orders 0486U to detect actionable driver mutations to guide first‑line therapy.",
+    "A 55‑year‑old with metastatic colorectal cancer previously responding to anti‑EGFR therapy develops clinical progression. The oncologist orders cfDNA NGS (0486U) to detect emergence of RAS mutations explaining resistance and informing a change in systemic therapy.",
+    "A 62‑year‑old with metastatic breast cancer on targeted therapy shows rising tumor markers and radiographic progression; 0486U is ordered to evaluate for ESR1 mutations and other mechanisms of resistance to plan next‑line therapy."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung, unspecified",
+    "C18.9 — Malignant neoplasm of colon, unspecified",
+    "C50.919 — Malignant neoplasm of unspecified site of breast, female",
+    "C61 — Malignant neoplasm of prostate",
+    "C78.7 — Secondary malignant neoplasm of liver and intrahepatic bile duct"
+  ],
+  "billing_considerations": "0486U is a PLA laboratory code and is billed as a single comprehensive molecular laboratory test. Coverage and reimbursement vary widely by payer — many commercial payers and Medicare contractors (MolDx) require documentation of advanced/metastatic disease, lack of feasible tissue testing, or that results will affect management; some payers consider broad cfDNA panels investigational in early‑stage disease or for routine surveillance. Common denial reasons include lack of medical necessity (eg, testing for screening or early stage disease without justification), missing link to treatment decision, no documentation of metastatic/advanced disease, or failure to follow payer‑specific prior authorization rules. Do not append 26/TC modifiers for standalone clinical lab tests billed under CLFS; use payer instructions for reference lab reporting (some payers accept modifier 90). Ensure correct lab NPI and CLIA certification on the claim. Avoid double‑billing the same molecular analysis under multiple procedure codes; the PLA code is intended to represent the entire proprietary assay.",
+  "documentation_requirements": "Medical record must include: (1) a clinical indication/diagnosis supporting testing (eg, metastatic cancer, progressive disease), (2) prior tissue testing results or documentation that tissue is unavailable/insufficient if applicable, (3) how the test result is expected to influence treatment decisions (treatment plan or trial eligibility), (4) signed test requisition and informed consent if required by the lab, (5) specimen type and collection date/time and chain‑of‑custody documentation, and (6) ordering provider information (name, NPI). For serial testing or monitoring, include clear rationale and documented plan tied to management changes to support medical necessity.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory; sometimes used by payers to indicate testing performed by an outside/reference lab (check payer policy)",
+    "91 — Repeat clinical diagnostic laboratory test (used if the test is legitimately repeated on the same day/episode for verification; use sparingly and per payer rules)",
+    "59 — Distinct procedural service; rarely appropriate for molecular lab PLA codes but may be used when reporting an additional unrelated procedure on the same date — verify payer rules before use"
+  ],
+  "frequency_limitations": "Many payers (including MolDx contractors) will allow one comprehensive cfDNA NGS test per line of therapy or per change in clinical status (eg, new metastatic diagnosis or progression); routine serial testing for surveillance or monitoring without documented impact on management is often considered experimental/investigational and denied. Prior authorization and documentation of medical necessity are commonly required. Specific frequency limits vary by payer and by coverage policy; always review the payer’s LCD/NCD or commercial policy for NGS/cfDNA testing.",
+  "typical_settings": [
+    "Reference/central molecular diagnostic laboratory (testing performed at offsite lab)",
+    "Hospital outpatient laboratory or health system molecular lab (specimen collection/dispatched)",
+    "Oncology clinic or physician office (specimen collection and test ordering)",
+    "Academic medical centers and cancer centers (ordering and specimen coordination)"
+  ]
+}

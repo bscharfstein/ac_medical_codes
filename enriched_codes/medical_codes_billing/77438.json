@@ -1,0 +1,42 @@
+{
+  "code": "77438",
+  "short_description": "Surf rad thr orthvlt>150-500",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77438 describes a single fraction of superficial radiation therapy (orthovoltage/low‑energy x‑ray) delivered to one or more treatment fields where the dose per fraction is greater than 150 centigray (cGy) up to 500 cGy. This is a per‑fraction treatment delivery code used to report the technical act of delivering orthovoltage/superficial radiation (including setup and beam delivery) for that specified dose range.",
+  "clinical_context": "Superficial/orthovoltage radiation is used to treat lesions primarily confined to the epidermis and superficial dermis (for example non‑melanoma skin cancers, cutaneous metastases, keloids or other benign superficial lesions) when depth of penetration of low‑energy x‑rays is appropriate. It provides a non‑surgical local therapy option, can be definitive or palliative, and is frequently used when cosmesis, patient comorbidity, or lesion location make surgery less desirable.",
+  "common_use_cases": [
+    "Definitive treatment of small basal cell carcinoma or squamous cell carcinoma of the skin when superficial therapy is appropriate",
+    "Post‑operative adjuvant treatment to a superficial tumor bed for close/positive margins when superficial depth of interest",
+    "Palliative treatment of painful or bleeding cutaneous metastases located superficially",
+    "Treatment of symptomatic keloids or hypertrophic scars with superficial radiation as an adjunct to surgery"
+  ],
+  "example_scenarios": [
+    "Elderly patient with a 1.2 cm basal cell carcinoma on the nasal ala not a good surgical candidate; radiation oncologist prescribes orthovoltage superficial RT, 300 cGy per fraction for x fractions — each treatment fraction billed with 77438.",
+    "Patient with recurrent cutaneous metastasis on the anterior chest causing bleeding; plan calls for superficial orthovoltage RT at 200 cGy per fraction for symptomatic control — each delivered fraction reported with 77438.",
+    "Post‑excision keloid on the earlobe treated with adjuvant superficial radiation, 350 cGy per fraction for several fractions starting within 24–72 hours post‑op — each treatment session billed with 77438."
+  ],
+  "related_diagnoses": [
+    "C44.3 - Malignant neoplasm of skin of face (representative site code for non‑melanoma skin cancer)",
+    "C79.2 - Secondary malignant neoplasm of skin (cutaneous metastasis)",
+    "L57.0 - Actinic keratosis (precancerous superficial lesion often treated when multiple or symptomatic)",
+    "L91.0 - Keloid (benign hypertrophic scar treated with adjuvant superficial RT)",
+    "D04.9 - Carcinoma in situ of skin, unspecified (in situ lesions sometimes managed with superficial RT)"
+  ],
+  "billing_considerations": "77438 is reported per treatment fraction for superficial/orthovoltage radiation within the specified dose band (>150–500 cGy). Do not duplicate-bill multiple treatment delivery codes for the same fraction; multiple fields delivered in the same session are typically included in one unit. Separate codes apply for simulation (CPT 77261‑77263), dosimetry/planning (CPT 77300‑77336), and weekly treatment management (CPT 77427) — ensure appropriate reporting and check payer edit logic for bundling. Common denials occur for lack of a signed radiation prescription, missing fractionation or dose documentation, incorrect use of fractionation band (billing the wrong 7743x code for the dose delivered), or attempting to bill more than one delivery code per fraction. Some payers have specific coverage rules for superficial therapy (e.g., restricting use for certain diagnoses or requiring prior authorization).",
+  "documentation_requirements": "Medical record must include: a signed radiation prescription specifying total dose, dose per fraction, number of fractions, beam energy (orthovoltage/kv), treatment site and number of fields; simulation/setup notes and immobilization details; daily treatment record documenting date, delivered dose per fraction, number of fields treated, any verification imaging or portal checks; physician visits and weekly on‑treatment/management notes documenting tolerance and medical necessity; informed consent specific to radiation therapy. For post‑op or palliative cases, operative and pathology reports and documentation of why radiation was selected should be retained.",
+  "common_modifiers": [
+    "RT / LT - Right or left laterality when applicable (use payer rules; many radiation codes accept RT/LT)",
+    "26 - Professional component (use when physician bills only the professional component and technical component billed separately by facility or center)",
+    "TC - Technical component (use when facility bills only the technical component and physician bills professional component)",
+    "59 or X{EPSU} - Distinct procedural service (rare; only when another unrelated procedure is performed and documentation supports separate service)",
+    "76 / 77 - Repeat procedure by same / different physician (use if a fraction had to be repeated on same day due to equipment issue or other valid reason)",
+    "52 / 53 - Reduced service / Discontinued procedure (when fraction is partially delivered or discontinued for medical reasons)"
+  ],
+  "frequency_limitations": "This code is billed once per delivered fraction within the >150–500 cGy dose band. Medicare and most payers expect one unit per actual treatment fraction; do not bill multiple units for the same fraction. Payers may require prior authorization for certain diagnoses or for non‑standard fractionation schemes; some payers have limits on coverage of superficial therapy for benign conditions. Weekly management code (77427) is reported separately by the supervising physician (typically once per week) and not duplicative of 77438.",
+  "typical_settings": [
+    "Freestanding radiation oncology centers / cancer centers (technical component)",
+    "Hospital outpatient radiation oncology departments",
+    "Physician office or clinic where orthovoltage equipment is available",
+    "Ambulatory care centers that house radiation therapy services (if equipment and credentialing permit)"
+  ]
+}

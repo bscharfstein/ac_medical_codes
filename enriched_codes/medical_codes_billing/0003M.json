@@ -1,0 +1,40 @@
+{
+  "code": "0003M",
+  "short_description": "Liver dis 10 assays w/nash",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0003M represents a proprietary multianalyte clinical laboratory test that measures a panel of 10 serum biomarkers and applies an algorithm to assess liver disease risk with specific emphasis on nonalcoholic steatohepatitis (NASH) and fibrosis. The result is an interpreted score or risk category intended to support noninvasive evaluation of liver injury, steatosis activity, and fibrosis stage as an alternative or adjunct to imaging and biopsy.",
+  "clinical_context": "This assay is used in the evaluation and risk stratification of patients with suspected or known nonalcoholic fatty liver disease (NAFLD) and NASH to help determine likelihood of active steatohepatitis and clinically significant fibrosis. It is typically used when clinicians want additional objective, serum-based information to guide need for further invasive testing (liver biopsy), specialist referral, treatment decisions, or monitoring of disease progression or response to therapy.",
+  "common_use_cases": [
+    "Work-up of abnormal liver tests (elevated ALT/AST) in a patient with metabolic risk factors to determine likelihood of NASH and fibrosis.",
+    "Noninvasive risk stratification in patients with imaging evidence of hepatic steatosis to decide whether hepatology referral or liver biopsy is needed.",
+    "Preoperative risk assessment (for example, before bariatric surgery) in patients with obesity and suspected NAFLD.",
+    "Monitoring response to lifestyle or pharmacologic therapy in a patient with diagnosed NAFLD/NASH when serial noninvasive testing is desired."
+  ],
+  "example_scenarios": [
+    "A 54-year-old male with type 2 diabetes and BMI 35 has persistently elevated ALT and ultrasound showing fatty liver; clinician orders the 10‑analyte NASH panel (0003M) to assess probability of active NASH and significant fibrosis prior to deciding on liver biopsy.",
+    "A 45-year-old female with metabolic syndrome and incidental steatosis on CT is referred to primary care for further evaluation; provider orders the multianalyte NASH assay to determine if hepatology referral is warranted.",
+    "A 60-year-old patient being evaluated pre-bariatric surgery has abnormal liver enzymes; surgeon requests the proprietary 10‑analyte panel to document fibrosis risk and guide perioperative planning."
+  ],
+  "related_diagnoses": [
+    "K75.81 — Nonalcoholic steatohepatitis (NASH)",
+    "K76.0 — Fatty (change of) liver, not elsewhere classified (NAFLD)",
+    "R74.0 — Nonspecific elevation of levels of transaminase and lactic acid dehydrogenase",
+    "E11.9 — Type 2 diabetes mellitus without complications (metabolic risk factor often associated)",
+    "K74.60 — Unspecified cirrhosis of liver (when assessing for advanced fibrosis/cirrhosis)"
+  ],
+  "billing_considerations": "0003M is a proprietary/PLA-style laboratory CPT code and many payers treat it differently than routine chemistry panels. Common issues: (1) Some commercial payers and Medicare may consider novel proprietary tests investigational or not reasonable/necessary without prior authorization or strong medical necessity documentation — denials are common. (2) Do not duplicate-bill standard liver panels (eg, 80076, 82043, 84443) for the same biomarkers — check payer bundling rules; some payers will deny as bundled or duplicate testing. (3) If a laboratory performs only the technical component and a physician provides professional interpretation, use appropriate TC/26 or carrier-specific rules; some labs require billing under their own CLIA ID (use modifier -90 or follow reference lab procedures). (4) Verify local payer coverage policies for PLA/unique assay codes and obtain prior authorization when required.",
+  "documentation_requirements": "Medical record should contain: (1) clear written order for the specific test with clinical indication, (2) signs/symptoms, laboratory abnormalities (eg, elevated AST/ALT), imaging findings (eg, hepatic steatosis on ultrasound/CT), or metabolic risk factors that justify testing, (3) documentation of how results will affect patient management (eg, decision on biopsy, referral, treatment), (4) specimen collection details (date/time, collector), and (5) final test report incorporated into the chart with clinician interpretation and follow-up plan. Retain prior authorization/coverage determination when applicable.",
+  "common_modifiers": [
+    "TC — technical component (if billing entity performed only technical portion)",
+    "26 — professional component (if billing entity reports only interpretation/consultative work)",
+    "90 — reference laboratory (use when ordering/practitioner bills but testing performed by outside lab; payer-specific use)",
+    "91 — repeat clinical diagnostic laboratory test (when exact same test is repeated on same day for verification; use per payer rules)"
+  ],
+  "frequency_limitations": "Coverage and frequency limitations are payer dependent. Many payers limit repeat proprietary NASH/fibrosis assays (eg, generally no more than once every 3–12 months) unless there is documented change in clinical status or treatment plan. Medicare and some commercial carriers may decline payment if test is considered experimental/investigational; prior authorization or documentation of medical necessity is often required.",
+  "typical_settings": [
+    "Outpatient physician offices (primary care, endocrinology, hepatology) with specimen sent to a reference laboratory",
+    "Commercial/reference clinical laboratories that offer proprietary multianalyte assays",
+    "Hospital outpatient laboratories (samples forwarded to the performing lab)",
+    "Preoperative assessment clinics (eg, bariatric surgery evaluation) where noninvasive liver risk stratification is required"
+  ]
+}

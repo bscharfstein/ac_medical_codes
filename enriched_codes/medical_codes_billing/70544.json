@@ -1,0 +1,41 @@
+{
+  "code": "70544",
+  "short_description": "Mr angiography head w/o dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 70544 is the code for magnetic resonance angiography (MRA) of the head performed without intravenous contrast material. It describes a noninvasive MR study (commonly time-of-flight or phase-contrast techniques) that images the intracranial arterial circulation to evaluate vessel patency, stenosis, aneurysm or other vascular abnormalities.",
+  "clinical_context": "MRA-head without contrast is used to visualize intracranial arteries when iodinated contrast CT angiography or gadolinium-enhanced MRA is not appropriate or not required. Typical clinical roles include initial vascular assessment in suspected stroke/TIA, screening or surveillance for intracranial aneurysm or arteriovenous malformation, and evaluation of intracranial stenosis or occlusion when contrast is contraindicated (for example, severe renal impairment or allergy concerns).",
+  "common_use_cases": [
+    "Evaluation of suspected intracranial large-vessel stenosis or occlusion in a patient with neurological deficits where gadolinium is contraindicated.",
+    "Non-contrast vascular imaging to screen or surveil known, unruptured cerebral aneurysm.",
+    "Assessment of vessels in transient ischemic attack (TIA) follow-up when CTA is contraindicated.",
+    "Preoperative vascular mapping when contrast exposure should be avoided."
+  ],
+  "example_scenarios": [
+    "Elderly patient with acute onset right-sided weakness; renal failure (eGFR <30) precludes contrast administration — MR angiography head without contrast (70544) ordered to evaluate for intracranial large-vessel occlusion.",
+    "45-year-old with new, severe thunderclap-type headache and family history of intracranial aneurysm; non-contrast MRA head performed to detect a possible aneurysm when CTA or contrast MRA is deferred.",
+    "Patient with known 6 mm unruptured anterior communicating artery aneurysm undergoing interval surveillance imaging; MRA head without contrast used due to prior gadolinium-related reaction."
+  ],
+  "related_diagnoses": [
+    "I63.9 - Cerebral infarction, unspecified",
+    "I65.21 - Occlusion and stenosis of right carotid artery (use appropriate side-specific code as indicated)",
+    "G45.9 - Transient ischemic attack, unspecified",
+    "I67.1 - Cerebral aneurysm, nonruptured",
+    "I66.9 - Occlusion and stenosis of cerebral arteries, unspecified"
+  ],
+  "billing_considerations": "70544 is an MRA head (no contrast); if contrast is administered, the correct code would be 70545 (with contrast) or 70546 (without and with). The service has distinct technical (TC) and professional (26) components; ensure appropriate billing by facility and interpreting physician. Payers vary on bundling of MRA with MRI brain studies — when both MRA (70544) and MRI brain (70551-70553) are performed, many payers will pay both only if documentation supports separate and distinct medical necessity for each; otherwise denials for unbundling occur. When both head and neck MRA are performed, bill the appropriate head (70544/70545/70546) and neck (70547/70548/70549) codes — some carriers may require modifier 59 or an X modifier to indicate distinct procedural services. Common denials: lack of medical necessity, missing documentation that contrast was not used (or was used incorrectly), duplicate billing for identical imaging performed elsewhere, and incorrect code selection when contrast was given.",
+  "documentation_requirements": "Record of clinical indication and presenting signs/symptoms supporting vascular imaging, pertinent history (e.g., renal function, contrast allergy), clear statement of technique used (time-of-flight, phase-contrast, sequences), statement that no contrast material was administered, body region imaged (head/intracranial), comparison studies if available, detailed findings and impression, name/signature of interpreting physician, and date/time of exam. If the service is performed for surveillance, include prior imaging date and rationale for interval imaging.",
+  "common_modifiers": [
+    "26 - Professional component (when physician bills interpretation separate from facility)",
+    "TC - Technical component (when facility bills only equipment/technologist portion)",
+    "59 (or XU/XS) - Distinct procedural service (when payer requires to report MRA head in addition to another imaging service done same day and documentation shows distinct service)",
+    "76/77 - Repeat procedure by same/different physician (when study is repeated the same day or later and repeat is medically necessary)",
+    "52/53 - Reduced/Discontinued service (when exam is partially completed or aborted for documented reason)"
+  ],
+  "frequency_limitations": "There is no single universal national frequency limit for 70544, but many Medicare LCDs and commercial payers require demonstration of medical necessity for repeat studies and may deny closely spaced repeats (commonly within 7–30 days) unless a documented clinical change or specific indication exists. Prior authorization is frequently required by some payers for elective surveillance imaging; for acute stroke settings emergent imaging is generally allowed but must be supported in the record.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding outpatient imaging center / independent diagnostic testing facility (IDTF)",
+    "Inpatient hospital (for acute stroke/neurologic inpatients)",
+    "Emergency department imaging suite"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "code": "A9587",
+  "short_description": "Gallium Ga-68",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9587 is an HCPCS Level II supply code that identifies Gallium Ga-68 radiopharmaceuticals billed on a per-study dose basis. It represents the radiotracer material (for example Ga-68 DOTATATE, DOTATOC, or Ga-68 PSMA) used for PET imaging and does not describe the imaging procedure itself.",
+  "clinical_context": "Ga-68 radiopharmaceuticals are used in PET/CT imaging to localize somatostatin receptor–positive neuroendocrine tumors or prostate cancer expressing PSMA, among other targeted indications. The radiotracer is administered intravenously and enables molecular imaging to stage disease, detect recurrence, guide management decisions, or select patients for targeted therapies.",
+  "common_use_cases": [
+    "Imaging for suspected or known neuroendocrine tumors using Ga-68 DOTATATE/DOTATOC (somatostatin receptor PET)",
+    "PSMA-targeted PET imaging for biochemical recurrence or staging of prostate cancer using Ga-68 PSMA agents",
+    "Staging or restaging of metastatic disease when somatostatin receptor or PSMA PET provides added diagnostic information over conventional imaging",
+    "Imaging to determine eligibility for peptide receptor radionuclide therapy (PRRT) in somatostatin receptor–positive NETs"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with rising PSA after prostatectomy (PSA 0.8 ng/mL). The clinician orders Ga-68 PSMA PET/CT to localize occult recurrent prostate cancer — bill A9587 for the Ga-68 radiopharmaceutical plus the appropriate PET/CT procedure codes.",
+    "A 48-year-old woman with a newly diagnosed small-bowel neuroendocrine tumor to assess extent of somatostatin receptor–positive disease prior to therapy; Ga-68 DOTATATE PET/CT is administered — A9587 is billed for the radiopharmaceutical.",
+    "A patient with known metastatic neuroendocrine tumor being evaluated for peptide receptor radionuclide therapy (PRRT); Ga-68 DOTATOC PET/CT is used to confirm receptor expression and disease burden — A9587 billed for the per-study dose."
+  ],
+  "related_diagnoses": [
+    "C61 — Malignant neoplasm of prostate (common indication for Ga-68 PSMA PET)",
+    "Neuroendocrine tumor (NET) — code to site-specific malignant neoplasm codes or C7A.- series as appropriate (commonly imaged with Ga-68 DOTATATE/DOTATOC)",
+    "C78.7 — Secondary malignant neoplasm of liver and intrahepatic bile ducts (metastatic NET liver lesions assessment)",
+    "C79.9 — Secondary malignant neoplasm of unspecified site (evaluation of metastatic disease)"
+  ],
+  "billing_considerations": "A9587 bills only the radiopharmaceutical (per study dose); the imaging procedure (PET/CT or PET) must be billed separately with the correct CPT code(s). Verify payer policies: some payers require prior authorization, have specific coverage criteria (e.g., LCDs for Ga-68 PSMA or DOTATATE), or may bundle radiopharmaceutical cost into the global payment for the study. Common denials arise from missing medical necessity documentation, absence of prior authorization, incorrect pairing of radiopharmaceutical and imaging CPT code, billing multiple full doses when only one was administered, or using the radiopharmaceutical code when a different tracer was used. Check whether the payer allows reporting of discarded drug amount (JW) or requires special reporting for single-use radiopharmaceutical vials.",
+  "documentation_requirements": "Must document a signed physician order with clinical indication and relevant history (e.g., rising tumor marker or staging need), informed consent if required, the exact radiopharmaceutical used (agent name, e.g., Ga-68 DOTATATE or Ga-68 PSMA), lot number and manufacturer, administered activity (mCi or MBq), date/time of administration, route of administration, patient weight (if applicable), any dose wastage (with amounts and disposal documentation), and the PET/CT study report with findings and correlation to the stated clinical indication. Retain prior authorization approvals and any supporting imaging or pathology reports used to establish medical necessity.",
+  "common_modifiers": [
+    "JW — Discarded drug amount (when payer permits reporting of unused portion of the radiopharmaceutical); follow payer-specific rules for JW with A-codes",
+    "59, XU, XE, XS — Distinct procedural service modifiers if another separately identifiable service or radiopharmaceutical is administered during the same encounter and payer requires modifier to indicate separateness",
+    "26 / TC — Not typically appended to the radiopharmaceutical HCPCS (A9587) itself; these modifiers apply to the PET/CT professional (26) and technical (TC) components of the imaging CPTs when services are split between providers"
+  ],
+  "frequency_limitations": "Frequency and coverage are payer-specific. Medicare and many commercial payers often require clinical criteria be met for initial and repeat Ga-68 PET scans (e.g., PSMA PET for biochemical recurrence or Ga-68 DOTATATE for NET staging/PRRT selection) and may limit repeat studies without documented change in clinical status. Prior authorization is commonly required; ensure justification for repeat imaging (progression, new symptoms, change in management) in the record.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine or PET/CT department",
+    "Freestanding PET/CT imaging centers accredited for nuclear medicine",
+    "Academic medical centers and comprehensive cancer centers",
+    "Outpatient imaging centers with PET/CT capability (per payer/site accreditation requirements)"
+  ]
+}

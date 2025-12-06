@@ -1,0 +1,37 @@
+{
+  "code": "C8004",
+  "short_description": "Sim ang w/prs cath rad emb",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "C8004 is a hospital/facility HCPCS C-code that describes simulation angiography performed as part of planning for a percutaneous catheter-based radiologic embolization procedure (for example, transarterial chemoembolization or radioembolization). The service typically includes angiographic mapping, catheter placement simulation and documentation of vascular anatomy and shunt assessment used to plan definitive embolic or radiotherapeutic delivery.",
+  "clinical_context": "This simulation angiography is performed to define vascular anatomy, identify feeding vessels, evaluate hepatopulmonary shunting (for radioembolization), and to plan catheter position and embolic/radionuclide dose delivery before definitive embolization. It is commonly used in interventional radiology for management of hepatic malignancies (TACE/TARE), uterine artery embolization planning for fibroids, and other vessel-targeted embolization procedures where pre-treatment mapping optimizes safety and efficacy.",
+  "common_use_cases": [
+    "Pre-procedural mapping angiography for yttrium-90 (Y90) transarterial radioembolization planning (including MAA shunt assessment).",
+    "Simulation angiography to delineate hepatic arterial anatomy prior to transarterial chemoembolization (TACE) for hepatocellular carcinoma or liver metastases.",
+    "Angiographic planning/simulation prior to uterine artery embolization (UAE) for symptomatic uterine fibroids.",
+    "Pre-embolization mapping for treatment of gastrointestinal or pelvic bleeding to identify culprit vessel(s) and safe embolization strategy."
+  ],
+  "example_scenarios": [
+    "A 64‑year‑old male with a solitary 4.5 cm hepatocellular carcinoma undergoes mapping angiography (C8004) with catheter simulation and technetium-99m MAA injection to assess hepatopulmonary shunting before a planned Y-90 radioembolization.",
+    "A 48‑year‑old female with symptomatic uterine fibroids is scheduled for uterine artery embolization; pre-procedural simulation angiography is performed to identify uterine artery anatomy and anatomic variants to guide embolization.",
+    "A 72‑year‑old female with colorectal cancer metastatic to the liver requires transarterial chemoembolization; simulation angiography is done to map tumor supply and plan definite catheter positions for drug/embolic delivery."
+  ],
+  "related_diagnoses": [
+    "C22.0 — Hepatocellular carcinoma",
+    "C78.7 — Secondary malignant neoplasm of liver and intrahepatic bile duct (hepatic metastasis)",
+    "D25.9 — Leiomyoma of uterus, unspecified (uterine fibroids requiring UAE)",
+    "K76.9 — Liver disease, unspecified (used when specific liver disease detail is present but unspecified in documentation)"
+  ],
+  "billing_considerations": "C8004 is a facility-level C-code used on hospital outpatient claims (OPPS). It may be packaged or paid under a specific APC depending on the facility's billing group and whether the definitive embolization is furnished the same day — many payers will bundle simulation into the global embolization payment if done on the same day or as part of a single course of treatment. Medicare contractors and commercial payers may require separate, clearly documented medical necessity for simulation angiography distinct from the therapeutic embolization; lack of distinct documentation (date/time, purpose, findings guiding treatment) is a common reason for denial. If a physician bills separately for professional services (CPT) when the facility bills a C-code, ensure no duplicate billing and correctly apply professional TC/26 logic on the physician claim. Verify payer-specific lists for bundled services and APC assignment.",
+  "documentation_requirements": "Medical record must include: pre-procedure order stating indication and planned embolization; informed consent specific to the mapping/simulation and intended subsequent embolization; procedural report with catheter access site, vessels catheterized, angiographic findings, measurements, shunt assessment (if radioembolization), contrast/MAA administration details, images stored in PACS, and explicit statement that the simulation intended to guide a subsequent embolization or radiotherapeutic delivery. Documentation should also link the simulation to the planned definitive procedure and note any anatomic variants or contraindications discovered.",
+  "common_modifiers": [
+    "59 or XU — To indicate a distinct procedural service when the simulation angiography is separately reportable from other services on the same day; use with caution and ensure documentation supports distinctness.",
+    "RT / LT — When laterality is relevant and the payer requires it (e.g., peripheral embolization procedures).",
+    "Modifier guidance note: C-codes are facility-level; TC/26 modifiers apply to professional CPT claims (e.g., physician interpretation vs technical component) and typically are not appended to C-codes. Coordinate facility and professional billing to avoid duplicate payment."
+  ],
+  "frequency_limitations": "Medicare and many commercial payers expect simulation/mapping angiography to be performed when medically necessary for a course of care; repeat simulations are scrutinized. For Y‑90 radioembolization, mapping angiography (including MAA shunt study) is typically allowed once per treatment planning episode and repeat mapping requires documented new clinical indication (e.g., interval change in anatomy). Local coverage determinations (LCDs) and payer policies may impose specific time windows (e.g., mapping within 30–90 days of therapy) — always check current payer LCD/NCDs for restrictions.",
+  "typical_settings": [
+    "Hospital outpatient department (interventional radiology suite)",
+    "Ambulatory surgical center (if equipped for interventional radiology procedures)",
+    "Freestanding outpatient interventional radiology or imaging centers with catheterization capability"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "code": "G0499",
+  "short_description": "HepB screen high risk indiv",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "G0499 is a HCPCS G-code used to report screening for hepatitis B infection in individuals identified as high risk. It represents a preventive screening service (not a diagnostic test for symptomatic disease) intended to identify hepatitis B virus infection or immunity status in asymptomatic patients with documented risk factors.",
+  "clinical_context": "Hepatitis B screening for high-risk individuals is performed to detect active infection (HBsAg) or evidence of immunity (anti-HBs) so that infected persons can be linked to care and counseled to reduce transmission. Screening is targeted to people with increased exposure risk (e.g., injection drug users, men who have sex with men, household contacts of infected persons, certain healthcare workers, persons on long-term dialysis), and it plays a key role in public health prevention, vaccination decisions, and early treatment when indicated.",
+  "common_use_cases": [
+    "Screening an asymptomatic patient who reports injection drug use or sharing needles.",
+    "Screening a new household contact of a known hepatitis B surface antigen (HBsAg)–positive person.",
+    "Annual screening of a dialysis patient or other repeatedly exposed population per payer policy.",
+    "Screening healthcare personnel after a recognized occupational exposure or as part of employment health surveillance (when asymptomatic and meeting screening criteria).",
+    "Screening sexually active persons with multiple partners or men who have sex with men as part of STD screening and prevention services."
+  ],
+  "example_scenarios": [
+    "A 28-year-old man presents to a community clinic requesting STI screening; he reports recent multiple new sexual partners and occasional condomless sex. The clinician documents high-risk sexual behavior and orders hepatitis B screening (G0499) in addition to other STD screening.",
+    "A 55-year-old patient on maintenance hemodialysis attends a routine visit. Per facility policy and payer coverage, the provider documents dialysis as a high-risk condition and orders hepatitis B screening (G0499) to check for infection or immunity.",
+    "A 22-year-old patient discloses active injection drug use during a primary care visit. The clinician documents the high-risk exposure and performs hepatitis B screening (G0499) and provides counseling and vaccination if nonimmune."
+  ],
+  "related_diagnoses": [
+    "Z11.59 - Encounter for screening for other viral diseases (commonly used when screening asymptomatic patients)",
+    "Z20.9 - Contact with and (suspected) exposure to communicable disease, unspecified (used to document exposure risk)",
+    "Z11.3 - Encounter for screening for infections with a predominantly sexual mode of transmission",
+    "Z77.21 - Contact with and (suspected) exposure to environmental tobacco smoke (example of contact/exposure family of codes) — use caution: replace with specific exposure codes per chart",
+    "B18.1 - Chronic viral hepatitis B (related condition but not a screening indication; if present, screening code is not appropriate)"
+  ],
+  "billing_considerations": "G0499 is a preventive screening code for high-risk individuals; check payer policies because some payers require specific documentation of risk factors and limit frequency. The actual laboratory tests (HBsAg, anti-HBs, anti-HBc) are typically billed separately with CPT/LOINC lab codes — do not double-bill the same service. Common denials occur when the chart lacks documentation of high-risk status, when the service is billed on the same day as a diagnostic workup without modifiers or clear distinction, or when a payer does not recognize G0499 and requires CPT lab codes only. Commercial payers vary: some do not cover G-codes or require use of specific CPT codes instead. For Medicare, confirm whether the screening is covered for the documented risk and observe any frequency rules. If the screening is performed because of symptoms or to evaluate known disease, use appropriate diagnostic CPT/ICD-10 codes rather than a screening G-code.",
+  "documentation_requirements": "Document the patient’s risk factors that qualify them as \"high risk\" (e.g., injection drug use, household contact of HBsAg-positive person, dialysis, occupational exposure), the date and clinical reason for screening, informed consent or counseling provided, the specific tests ordered, the laboratory performing the test, and the results with follow-up plan. If billing under a preventive screening benefit, include explicit language in the chart that this is a screening for hepatitis B in a high-risk individual. Maintain records of any counseling, vaccination offers, or linkage-to-care actions if the test is positive.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable E/M service on the same day (when an E/M visit is billed separately from the screening and documentation supports it).",
+    "59 (or XS, XE) - Distinct procedural service modifier when another service on the same day is unrelated and legitimately separate (use carefully per payer guidance).",
+    "GA - Waiver of liability statement on file (when service is statutorily excluded or when ABN is required and obtained).",
+    "GY - Item or service statutorily excluded or does not meet the definition of any Medicare benefit (used when Medicare will not pay and an ABN is not obtained).",
+    "TC / 26 - Generally not applicable to HCPCS screening G-codes for prevention; laboratory testing usually reported with specific CPT codes that have professional/technical components when appropriate."
+  ],
+  "frequency_limitations": "Coverage and allowed frequency vary by payer. Many payers allow periodic (often annual) hepatitis B screening for persons who remain in a high-risk category, but some require documentation of ongoing risk for each screening. Medicare coverage is limited to beneficiaries who meet defined high-risk criteria — verify local coverage determinations (LCDs) or payer policy for exact frequency limits. Screening performed for diagnostic purposes (symptoms or known exposure requiring immediate evaluation) should be billed with diagnostic lab CPT codes rather than a screening G-code.",
+  "typical_settings": [
+    "Primary care/physician offices",
+    "Community health centers and STD clinics",
+    "Dialysis centers (as part of routine surveillance)",
+    "Occupational health clinics and employer-based health services",
+    "Hospital outpatient departments and public health departments"
+  ]
+}

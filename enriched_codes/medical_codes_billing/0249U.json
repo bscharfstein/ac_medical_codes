@@ -1,0 +1,38 @@
+{
+  "code": "0249U",
+  "short_description": "Onc brst alys 32 phsprtn alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0249U is a proprietary laboratory (PLA) code for a multianalyte proteomic assay that analyzes the phosphorylation status of a 32-protein panel in breast tumor tissue and applies a proprietary algorithm to generate a prognostic or predictive score for breast cancer. The service covers the analytic testing and algorithmic interpretation report provided by the performing laboratory to support risk stratification and treatment decision-making in patients with breast cancer.",
+  "clinical_context": "This assay is used in the management of breast cancer to help estimate recurrence risk and/or predict benefit from systemic therapies (for example, adjuvant chemotherapy) for patients with early-stage, receptor-positive disease. It is intended to complement histopathology, receptor status (ER/PR/HER2), and clinical staging to refine individualized treatment planning and may be used when conventional factors leave uncertainty about the need for additional systemic therapy.",
+  "common_use_cases": [
+    "Treatment decision support for early-stage, hormone receptor–positive, HER2-negative breast cancer to determine need for adjuvant chemotherapy vs endocrine therapy alone",
+    "Risk stratification in node-negative or limited node-positive breast cancer when standard clinicopathologic features provide equivocal guidance",
+    "Prognostic assessment to inform enrollment or stratification in clinical trials of adjuvant therapies",
+    "Re-evaluation of recurrence risk following neoadjuvant therapy or where pathology is ambiguous and an additional objective assay is requested"
+  ],
+  "example_scenarios": [
+    "A 55-year-old woman with T1c, ER+/PR+, HER2- breast cancer, node-negative on sentinel lymph node biopsy; the oncologist orders the 32-phosphoprotein algorithm assay to help decide whether to recommend adjuvant chemotherapy in addition to endocrine therapy.",
+    "A 48-year-old woman with a 2.2 cm invasive ductal carcinoma, ER+/HER2-, micrometastasis in one sentinel node; the multidisciplinary team requests the proteomic algorithm test to further stratify recurrence risk and guide adjuvant systemic therapy planning.",
+    "A 67-year-old patient with early-stage ER+ breast cancer who has multiple comorbidities and wants to avoid chemotherapy if oncologic risk is low; the physician orders the test to provide objective recurrence risk information to support shared decision-making."
+  ],
+  "related_diagnoses": [
+    "C50.9 - Malignant neoplasm of breast, unspecified",
+    "C50.911 - Malignant neoplasm of unspecified site of right female breast",
+    "C50.912 - Malignant neoplasm of unspecified site of left female breast",
+    "D05.90 - Carcinoma in situ of breast, unspecified",
+    "Z85.3 - Personal history of malignant neoplasm of breast"
+  ],
+  "billing_considerations": "0249U is a proprietary/PLA lab code; payer coverage varies widely. Many commercial payers and Medicare contractors require documentation of medical necessity and may restrict payment to specific clinical indications (e.g., early-stage, ER+/HER2- disease). Common denials arise from lack of supporting pathology or staging info, testing in metastatic disease where the assay is not indicated, or absence of prior authorization when required. PLA/U-codes may not be recognized by all payers — some payers require billing under a cross-walked CPT molecular pathology or unlisted code if they do not accept the PLA code. The test is billed as a clinical laboratory service (generally NOT split into professional/technical components) and is subject to laboratory payment rules (CLFS or payer-specific pricing). Always verify payer-specific policies (LCDs, NCDs, commercial medical policy) and obtain preauthorization when required.",
+  "documentation_requirements": "Order must include ordering clinician, indication/clinical history, and signed physician order; pathology report confirming invasive breast carcinoma and tumor receptor (ER/PR/HER2) status; tumor staging (size, nodal status) and site of specimen (biopsy vs resection); specimen collection date/time and type (FFPE tissue block or unstained slides as required by the lab); documentation of how results will affect management (e.g., chemotherapy decision); patient identifiers and informed consent if required by the performing lab. Retain the laboratory report in the medical record with correlation to treatment plan.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (used when the performing laboratory is different from the billing entity)",
+    "91 - Repeat clinical diagnostic laboratory test (used when the same test is repeated for validity/confirmation on the same date of service)"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer; many payers limit the assay to a single baseline test per primary tumor diagnosis and will not cover routine repeat testing unless there is a new primary tumor or clinically justified change. Medicare/Medicare Advantage local coverage determinations may not cover novel or unproven proteomic assays; confirm medical necessity and preauthorization. Re-testing after definitive therapy or for metastatic disease is often considered not medically necessary unless specified in policy.",
+  "typical_settings": [
+    "Reference/central specialty molecular pathology laboratories (external lab performing and reporting the assay)",
+    "Hospital outpatient laboratories that send specimens out (billing as reference lab)",
+    "Oncology clinics or breast cancer centers that order and send FFPE tissue to a commercial lab",
+    "Academic medical centers with molecular diagnostics core facilities that run proprietary proteomic algorithms under contract"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "code": "0107U",
+  "short_description": "C diff tox ag detcj ia stool",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0107U is a laboratory test code for an immunoassay performed on stool to detect Clostridioides difficile (C. difficile) toxins or toxin antigen(s). The code represents a point-of-care or laboratory-based immunologic detection of C. difficile toxin A and/or B (or the toxin antigen) to help diagnose C. difficile infection (CDI).",
+  "clinical_context": "This test is ordered when a patient has signs or symptoms consistent with C. difficile infection (typically acute onset watery diarrhea, abdominal cramping, fever, or leukocytosis), especially after recent antibiotic exposure or in healthcare-associated diarrhea. Results guide clinical management (antibiotic therapy, infection control precautions) and public health measures in institutional settings.",
+  "common_use_cases": [
+    "Acute onset ≥3 watery stools per 24 hours in a patient with recent antibiotic use or hospitalization",
+    "Hospital-onset diarrhea where CDI is suspected to implement isolation and antibiotic treatment",
+    "Evaluation of recurrent diarrhea to distinguish relapse or reinfection with C. difficile",
+    "Outbreak investigation in a long-term care facility or ward to identify cases of CDI"
+  ],
+  "example_scenarios": [
+    "A 72-year-old nursing home resident develops three to four watery bowel movements over 24 hours after recent treatment with clindamycin. The clinician orders stool C. difficile toxin immunoassay (0107U) to confirm CDI before initiating therapy and isolation.",
+    "A 55-year-old inpatient on broad-spectrum antibiotics develops fever, leukocytosis, and watery diarrhea on hospital day 7. A stool specimen is sent for C. difficile toxin immunoassay (0107U) to guide immediate infection-control precautions and therapy.",
+    "A 40-year-old outpatient with a history of CDI 6 weeks ago has recurrent loose stools. The provider orders the stool toxin immunoassay (0107U) as part of assessment for relapse versus alternate cause."
+  ],
+  "related_diagnoses": [
+    "A04.7 - Enterocolitis due to Clostridium difficile",
+    "A04.71 - Enterocolitis due to Clostridium difficile, recurrent",
+    "R19.7 - Diarrhea, unspecified",
+    "A09 - Infectious gastroenteritis and colitis, unspecified"
+  ],
+  "billing_considerations": "0107U is a PLA/clinical laboratory test code and is typically billed by the performing laboratory under the laboratory fee schedule. Common payer considerations: many payers require testing only for symptomatic patients (medical necessity) and may deny testing for asymptomatic colonization or to document cure. Some payers require a testing algorithm (e.g., GDH + toxin EIA with reflex to NAAT) — billing for multiple tests on the same specimen may be bundled or denied if payers consider them redundant. Avoid duplicate billing if the test is performed in a hospital clinical lab and also billed by a reference lab; use appropriate reference-lab modifiers per payer. Common denials occur for lack of documented diarrhea/symptoms, repeat testing within a short interval without new clinical change, or when the service is performed outside of the payer’s approved testing algorithm.",
+  "documentation_requirements": "The medical record should include: reason for testing (signs/symptoms such as frequency/character of stool, fever, abdominal pain), pertinent clinical history (recent antibiotic use, hospitalization, prior CDI), date/time of stool collection, laboratory requisition/order, test performed with method (immunoassay), and result with interpretation. For repeat tests, document clinical justification for retesting (worsening/new symptoms). Maintain specimen handling logs (collection, transport) as required by CLIA and payer policies.",
+  "common_modifiers": [
+    "90 - Reference laboratory (when the service was performed by a lab other than the billing provider)",
+    "QW - CLIA waived test (used by some payers to identify waived POC testing; payer-specific)",
+    "91 - Repeat clinical diagnostic laboratory test (used when the same test is repeated to obtain a reliable result; payer-dependent)"
+  ],
+  "frequency_limitations": "Most payers and laboratory stewardship policies discourage repeat C. difficile testing during the same diarrheal episode; common clinical guidance is not to repeat testing within 7–14 days or to test to document cure. Medicare and many commercial payers may deny repeated testing without documentation of new/worsening symptoms. Institutional infection-control protocols may have additional restrictions on frequency.",
+  "typical_settings": [
+    "Hospital clinical laboratory (inpatient/hospital outpatient)",
+    "Independent reference laboratory",
+    "Physician office/point-of-care (CLIA-waived or moderate-complexity lab) and urgent care",
+    "Long-term care facility (samples collected onsite, testing performed on-site if CLIA-waived or sent out)"
+  ]
+}

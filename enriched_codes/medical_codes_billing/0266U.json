@@ -1,0 +1,40 @@
+{
+  "code": "0266U",
+  "short_description": "Unxpl cnst hrtbl do gn xprsn",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0266U is a PLA (proprietary laboratory analyte) code describing a gene‑expression test intended to evaluate patients with an unexplained cardiac disorder by measuring expression of a defined set of genes. The code represents the specific laboratory analytic and interpretive service (molecular/genomic assay) as described by the test developer, rather than a generic panel or procedure.",
+  "clinical_context": "This type of gene‑expression assay is ordered when standard diagnostic workup (history, physical exam, ECG, echocardiography, routine biomarkers and sometimes basic genetic testing) has not yielded a clear etiology for a cardiac disorder such as unexplained cardiomyopathy, conduction abnormality or recurrent unexplained syncope, and additional molecular information could change diagnosis, prognosis or management. Results may be used to identify molecular signatures associated with inherited cardiac disease, risk stratification, or to direct further genetic testing or specialist referral.",
+  "common_use_cases": [
+    "Workup of unexplained cardiomyopathy in an adult after initial noninvasive testing is inconclusive",
+    "Evaluation of unexplained conduction disturbance (e.g., high‑grade AV block or unexplained bundle branch block) in a young patient without structural heart disease",
+    "Assessment of recurrent unexplained syncope or near‑syncope when standard cardiac and neurologic evaluations are non‑diagnostic",
+    "When family history suggests inherited cardiac disease but standard targeted genetic testing panels are negative or inconclusive"
+  ],
+  "example_scenarios": [
+    "A 28‑year‑old athlete with progressive exertional dyspnea and EF 40% on echo, negative coronary evaluation and no definitive etiology after initial workup; clinician orders 0266U to look for a gene‑expression signature supportive of an underlying genetic cardiomyopathy.",
+    "A 45‑year‑old with recurrent unexplained syncope and intermittent high‑grade AV block on ambulatory monitor, normal structural studies and no identified reversible cause; provider orders the gene‑expression assay (0266U) to aid in determining a hereditary conduction disease etiology.",
+    "A 52‑year‑old with palpitations and non‑ischemic left ventricular dysfunction, family history of sudden cardiac death, prior targeted genetic testing negative—clinician requests 0266U to inform risk stratification and need for expanded genetic testing or referral to inherited heart disease clinic."
+  ],
+  "related_diagnoses": [
+    "I42.9 - Cardiomyopathy, unspecified",
+    "I45.9 - Conduction disorder, unspecified",
+    "I49.9 - Cardiac arrhythmia, unspecified",
+    "R55 - Syncope and collapse",
+    "R00.2 - Palpitations"
+  ],
+  "billing_considerations": "0266U is a PLA code and must be billed as the specific test code assigned by the test developer/lab. Verify whether the code represents a single bundled analytic+interpretive service (typical) or if payers require separate TC/26 reporting; many PLA codes are billed as a single global code. Common denial reasons include lack of documented medical necessity, ordering for a screening population, failure to obtain prior authorization when required, duplicate testing (same or overlapping molecular assays previously performed), and incomplete or improper specimen handling. Payers may have specific coverage policies or require step‑therapy (e.g., prior negative standard genetic testing) — always check medical policy and billing guidance from each payer. When billing Medicare, list the PLA code on claim line with appropriate place of service and diagnosis; some payers require submission of the manufacturer/test name and test report.",
+  "documentation_requirements": "Medical record must include: clear clinical indication and rationale for ordering the assay (symptoms, abnormal tests, and why additional testing is needed), prior testing and results (ECG, echo, prior genetic tests), the specific test ordered (name/manufacturer and PLA code), signed test requisition, specimen type and collection details, and the laboratory report with interpretation and how results affected clinical decision‑making. For audit and medical necessity review, documentation of failure of prior standard diagnostic steps or family history suggesting inherited disease is often required.",
+  "common_modifiers": [
+    "TC - technical component (only if payer requires separate TC/26 reporting; many PLA codes are global)",
+    "26 - professional component (only if payer requires separate TC/26 reporting)",
+    "90 - reference laboratory (used by some payers when testing performed by an outside/reference lab; payer acceptance varies)",
+    "91 - repeat clinical diagnostic test (if the exact same test is repeated and payer requires this modifier to identify repeats)"
+  ],
+  "frequency_limitations": "No universal Medicare national frequency limit for PLA codes; frequency and medical necessity determinations are payer‑specific. Many payers will limit molecular/genomic assays to once per diagnostic episode or require justification for repeat testing (e.g., change in clinical status or new technology with different analyte set). Prior authorization is commonly required for high‑cost molecular tests.",
+  "typical_settings": [
+    "Reference/central molecular diagnostic laboratory (test performed offsite)",
+    "Hospital outpatient laboratory (specimen collected in hospital outpatient setting, analyzed in a reference lab)",
+    "Cardiology clinic or specialty inherited heart disease clinic (ordering and specimen collection)",
+    "Physician office (specimen collection routed to performing laboratory)"
+  ]
+}

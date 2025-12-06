@@ -1,0 +1,43 @@
+{
+  "code": "74181",
+  "short_description": "Mri abdomen w/o dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 74181 is the code for magnetic resonance imaging (MRI) of the abdomen performed without intravenous contrast material. It describes a non-contrast MRI study of abdominal organs and soft tissues using MR sequences to evaluate anatomy and pathology without administration of gadolinium-based or other contrast agents.",
+  "clinical_context": "MRI abdomen without contrast is used to characterize abdominal anatomy and detect lesions or pathology when contrast is not required or is contraindicated (e.g., impaired renal function or prior contrast reaction). It plays a role in evaluation of abdominal pain, mass detection and characterization, biliary/pancreatic disease, renal/adrenal lesions, and follow-up of known abnormalities where non-contrast sequences provide clinically useful information.",
+  "common_use_cases": [
+    "Initial evaluation of abdominal pain or nonspecific abdominal mass when non-contrast sequences are sufficient",
+    "Characterization or surveillance of certain hepatic lesions (e.g., cysts, hemangiomas) when contrast is unnecessary",
+    "Imaging when gadolinium contrast is contraindicated due to renal insufficiency or prior severe contrast reaction",
+    "Follow-up imaging after prior MRI where comparison by non-contrast sequences is appropriate",
+    "Assessment of kidneys, adrenal glands, or soft-tissue masses where non-contrast MRI provides diagnostic information"
+  ],
+  "example_scenarios": [
+    "A 62-year-old with known simple hepatic cysts on ultrasound is referred for interval imaging; patient has an eGFR of 25 mL/min/1.73m2 making gadolinium contraindicated — MRI abdomen without contrast (74181) is ordered for surveillance.",
+    "A 45-year-old presents with right upper quadrant pain; ultrasound inconclusive and clinician requests MRI abdomen without contrast because the patient reports a prior severe allergic reaction to contrast agents.",
+    "A 55-year-old with incidental renal mass on CT where contrast cannot be given due to contrast allergy; MRI abdomen without contrast (74181) is used to further evaluate lesion morphology and relation to renal structures."
+  ],
+  "related_diagnoses": [
+    "R10.9 - Unspecified abdominal pain",
+    "K76.9 - Liver disease, unspecified (e.g., lesion evaluation/cyst follow-up)",
+    "K80.20 - Calculus of gallbladder without cholecystitis (when characterizing biliary disease)",
+    "N28.9 - Disorder of kidney and ureter, unspecified (renal mass or abnormality evaluation)",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct (staging/follow-up)"
+  ],
+  "billing_considerations": "Select 74181 only when no intravenous contrast is administered. Do NOT simultaneously bill 74181 with 74182 (with contrast) or 74183 (without and with) for the same encounter — use the single correct code that reflects whether contrast was used. The study may be split into professional (26) and technical (TC) components; ensure the correct component code is billed per provider or facility policy. Abdomen and pelvis are distinct anatomic studies (pelvis codes are 72195–72197); billing both regions in the same session may trigger NCCI edits — many payers require a modifier (e.g., 59 or the X{E,P,S,U} family) and clear documentation supporting separate/anatomic distinct services. Common denials occur for lack of documented medical necessity, failure to obtain/record contrast contraindications or eGFR when contrast was withheld for renal reasons, and billing the wrong code when contrast was actually given. Prior authorization requirements vary by payer and are commonly required for MRI studies.",
+  "documentation_requirements": "Written or electronic order with clinical indication and relevant history; documentation of clinical symptoms or reason for imaging to support medical necessity; statement about contrast use or contraindication (if contrast withheld, note reason such as eGFR or allergy); lab result (eGFR/creatinine) when relevant to contrast decisions; technical details (sequences performed, plane, magnets, whether sedation or monitoring used); complete radiology interpretation report with findings, impression, and radiologist signature; date/time of service and location. If billed with professional/technical components, documentation must support which component was provided by the billing entity.",
+  "common_modifiers": [
+    "26 - Professional component (when only the physician interpretation is billed)",
+    "TC - Technical component (when only the facility/equipment/technologist portion is billed)",
+    "59 (or XE/XS/XU/XR) - Distinct procedural service modifier when abdomen and pelvis or other distinct studies are performed same day and payer edits require separation",
+    "RT / LT - Right or left laterality when applicable for payer reporting or organizational tracking",
+    "76 / 77 - Repeat procedure by same/another provider (when a repeat MRI is performed for technical reasons or during the same encounter)"
+  ],
+  "frequency_limitations": "Payers often require demonstration of medical necessity for each MRI study and may restrict repeat imaging within short intervals without new/worsening clinical findings. Many commercial plans and Medicare contractors require prior authorization for MRI abdomen and may limit routine surveillance frequency (check specific payer LCD/NCD or policy). Repeating the identical MRI study within 30–90 days is commonly scrutinized unless there is clear documentation of a new clinical change or technical inadequacy of the prior study.",
+  "typical_settings": [
+    "Hospital outpatient radiology department (outpatient hospital)",
+    "Freestanding outpatient imaging center/diagnostic center",
+    "Ambulatory surgery center or specialty imaging center (where MRI equipment is available)",
+    "Inpatient hospital setting for admitted patients",
+    "Physician office/imaging suite (limited; where MR equipment is owned and operated by the physician practice)"
+  ]
+}

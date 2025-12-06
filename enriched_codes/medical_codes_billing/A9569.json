@@ -1,0 +1,41 @@
+{
+  "code": "A9569",
+  "short_description": "Technetium TC-99m auto WBC",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9569 is a HCPCS Level II supply code that identifies technetium Tc-99m labeled autologous white blood cells (WBC) used in nuclear medicine. It represents the radiopharmaceutical product (the ex vivo labeled patient WBC vial[s]) used to localize sites of infection or inflammation and is billed separately from the imaging procedure when not included in the procedure payment.",
+  "clinical_context": "Autologous Tc-99m WBC scanning is performed when localization of active infection or inflammatory foci is needed (for example, suspected osteomyelitis, prosthetic joint infection, occult abscess). The patient’s own white blood cells are drawn, labeled with Tc-99m ex vivo, reinjected, and imaged to detect focal WBC accumulation, supplementing or substituting for other imaging modalities when those are equivocal or contraindicated.",
+  "common_use_cases": [
+    "Evaluation for suspected osteomyelitis when MRI is contraindicated or inconclusive",
+    "Assessment of suspected prosthetic joint infection in a patient with a painful joint replacement",
+    "Localization of occult abdominal or pelvic abscess when CT/PET/US are nondiagnostic",
+    "Investigation of chronic or recurrent soft tissue infection or diabetic foot infection",
+    "Workup of fever of unknown origin to find a focus of infection"
+  ],
+  "example_scenarios": [
+    "An elderly patient with a painful, swollen prosthetic hip, persistently elevated ESR/CRP, and indeterminate MRI due to artifact; autologous Tc-99m WBC labeling and scintigraphy are ordered to detect prosthetic joint infection.",
+    "A diabetic patient with a chronic nonhealing plantar foot ulcer and equivocal MRI due to metallic hardware; ex vivo labeled WBC imaging is performed to evaluate for underlying osteomyelitis.",
+    "A hospitalized patient with persistent fevers and inconclusive CT scans; autologous Tc-99m WBC scan is used to localize a possible intra-abdominal or soft tissue abscess prior to surgical planning."
+  ],
+  "related_diagnoses": [
+    "M86.9 - Osteomyelitis, unspecified",
+    "T84.50XA - Infection and inflammatory reaction due to internal joint prosthesis, initial encounter",
+    "L03.90 - Cellulitis, unspecified",
+    "E11.621 - Type 2 diabetes mellitus with foot ulcer (common comorbidity when assessing for diabetic foot infection)",
+    "R50.9 - Fever, unspecified (fever of unknown origin workup)"
+  ],
+  "billing_considerations": "A9569 is a supply/radiopharmaceutical HCPCS code and typically represents the radiopharmaceutical only; it is often billed in addition to the nuclear medicine imaging CPT code when the radiopharmaceutical is separately payable. Payers differ: some facilities/suppliers bill the radiopharmaceutical separately, while others have the radiopharm packaged into the APC or global payment (especially under hospital outpatient/Part A). Common denials arise from lack of medical necessity documentation, failure to link the radiopharmaceutical to the imaging procedure/claim, incorrect billing provider (supplier vs facility), or missing preauthorization when required. If only part of a vial is used, verify payer policy for use of the JW modifier (discarded drug) — some payers do not accept JW on A-codes. Always check local Medicare Administrative Contractor (MAC) and commercial payer policies for packaging, separate payment, and prior authorization rules.",
+  "documentation_requirements": "Medical record should include: physician order with indication and relevant signs/labs; documentation of prior imaging and reason for WBC study; informed consent if required; detailed radiopharmacy record showing patient identifiers, blood draw date/time, labeling procedure, Tc-99m activity/dose, lot number and manufacturer, vial units used, time of reinjection, and disposal of unused product; technologist procedure notes; timing and protocol of imaging; interpreting physician’s report with findings and impression; correlation with clinical course and any subsequent procedures (e.g., surgery/culture results) if available.",
+  "common_modifiers": [
+    "JW - Drug or biological quantity discarded (use only if payer permits applied to HCPCS A-codes; verify payer policy)",
+    "GA - Waiver of liability statement on file (used when patient signed ABN and item not covered by Medicare)",
+    "KX - Requirements specified in the medical policy have been met (used with payers that require attestation of medical necessity)",
+    "59 or XS - Distinct procedural service modifier may be used on associated procedure CPT codes when multiple imaging procedures are performed the same day and are clinically distinct (not typically appended to the A9569 radiopharmaceutical code itself)"
+  ],
+  "frequency_limitations": "There is no universal national frequency limit for Tc-99m autologous WBC scans, but many payers and MACs require demonstration of changed clinical status or new indications for repeat studies and may limit repeat imaging within a short interval without clear justification. Prior authorization is commonly required by commercial payers; Medicare Part B/Part A payment and packaging rules vary by setting—confirm MAC and individual payer policies for allowable frequency and clinical criteria.",
+  "typical_settings": [
+    "Hospital outpatient radiology/nuclear medicine department",
+    "Inpatient hospital nuclear medicine (radiology) service",
+    "Freestanding outpatient imaging centers with nuclear medicine capability",
+    "Large physician practices or clinics that provide nuclear medicine services (if licensed and equipped to perform ex vivo WBC labeling)"
+  ]
+}

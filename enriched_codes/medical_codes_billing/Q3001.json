@@ -1,0 +1,39 @@
+{
+  "code": "Q3001",
+  "short_description": "Brachytherapy Radioelements",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "HCPCS code Q3001 denotes brachytherapy radioelements — the radioactive sources (isotopes) used for internal radiation therapy (brachytherapy). This code is used to report the supply of the radioelement(s) used in an implant or temporary source placement and typically must be accompanied in the medical record by the specific radionuclide, activity (e.g., mCi), lot number and date of use.",
+  "clinical_context": "Brachytherapy places radioactive sources directly into or next to a tumor to deliver high radiation doses to a localized area while sparing surrounding normal tissues. It is used as a definitive, adjuvant or palliative treatment for cancers such as prostate, gynecologic (cervical/uterine/vaginal), ocular melanoma and some head & neck or soft tissue tumors; the radioelement itself is the consumable radioactive material required to perform the procedure.",
+  "common_use_cases": [
+    "Permanent low-dose-rate (LDR) seed implantation for localized prostate cancer (e.g., I-125 or Pd-103 seeds billed per source or per activity unit).",
+    "High-dose-rate (HDR) temporary intracavitary brachytherapy using Ir-192 source for cervical or vaginal cancer (charge for the radioelement load used during the treatment course).",
+    "Plaque brachytherapy for ocular melanoma using an I-125 plaque (the radioactive seeds placed in the plaque are billed).",
+    "Interstitial brachytherapy for head & neck or soft-tissue sarcomas where discrete radioelements are used for temporary or permanent implantation."
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with clinical T2a prostate adenocarcinoma elects permanent LDR brachytherapy. The clinic documents use of 80 I-125 seeds with activity per seed; Q3001 is billed for the seeds (radioelements) with documentation of activity and lot numbers.",
+    "A 52-year-old woman with locally advanced cervical cancer receives external beam radiation followed by HDR intracavitary brachytherapy using an afterloader and Ir-192 sources. The facility bills Q3001 to report the Ir-192 radioelement(s) used during the HDR treatments, supported by the treatment plan and source activity log.",
+    "A 60-year-old patient with choroidal melanoma undergoes placement of an I-125 plaque. The ophthalmic oncology team documents plaque composition and seed activities; Q3001 is billed for the radioactive seeds contained in the plaque."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "C53.x - Malignant neoplasm of cervix uteri (e.g., C53.1 cervical canal)",
+    "C54.x - Malignant neoplasm of corpus uteri (selected cases)",
+    "C69.x - Malignant neoplasm of eye, including choroid (ocular melanoma)",
+    "C41.x/C49.x - Select soft tissue or bone tumors where brachytherapy is used for local control"
+  ],
+  "billing_considerations": "Q3001 generally represents the supply of the radioactive source and is billed separately from professional radiation oncology services and delivery codes (e.g., consultation, simulation, brachytherapy procedure/implant codes). Payer rules vary on unit definition (per source vs per millicurie), prior authorization, and whether the source is paid separately or bundled into a treatment episode. Common denials arise when documentation lacks radionuclide identity/activity/lot number, when units billed do not match documented quantity, when the source is billed along with a bundled supply or if the payer requires a different HCPCS/NDC format. Some payers require use of NDC or chemical name and may require separate reporting for wasted/discarded amounts (remote payers may accept modifier JW for wasted portion if applicable). Modifier use and pricing rules differ by payer—always check medical policy and fee schedule.",
+  "documentation_requirements": "Medical record should include: indication and diagnosis, written radiation oncology treatment plan (dose, fractionation, intent), specific radionuclide name and formulation, activity per source and total activity (e.g., mCi), number of sources or units used, lot numbers and receipt/disposition records, date/time of implantation or source use, signed physician order and radiation oncologist signature, informed consent for brachytherapy, and dosimetry/physics confirmation and source inventory reconciliation.",
+  "common_modifiers": [
+    "59/XS/XE/XU - When services or supplies are distinct and payer allows (use cautiously and only when documentation supports distinct procedural service).",
+    "JW - For discarded/wasted portion of drugs/supplies if payer accepts JW for radioelements (payer-specific; document amount discarded and reason).",
+    "GA/GY/GZ - Payer-specific modifiers related to advance beneficiary notice (ABN), prior authorization or denial-expectation situations when applicable."
+  ],
+  "frequency_limitations": "There is no universal per-calendar-period frequency limit for Q3001; it is typically billed per implant or per course of therapy. Medicare and commercial payers may require prior authorization for repeat implants or for certain radioisotopes and may require documentation of medical necessity for multiple courses. Payment policy (units allowed per date of service, per course) is payer-specific—confirm with the insurer’s radiation oncology or radiopharmaceutical policy.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology centers / clinics",
+    "Ambulatory surgery centers (ASCs) performing brachytherapy procedures",
+    "Ophthalmic oncology clinics (for plaque brachytherapy) and specialized cancer centers"
+  ]
+}

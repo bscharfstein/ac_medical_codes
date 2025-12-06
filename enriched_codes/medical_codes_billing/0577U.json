@@ -1,0 +1,40 @@
+{
+  "code": "0577U",
+  "short_description": "Onc ovr serum alys 39 gps",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0577U is a proprietary laboratory analytic (PLA) code used to report a serum-based oncology overview panel that analyzes a 39-gene/biomarker signature (39-gps) for cancer-related molecular or protein markers. The code represents the performance and reporting of that specific 39-marker serum assay (manufacture-specific test) used to characterize tumor biology, support diagnosis, prognosis, or therapy selection.",
+  "clinical_context": "This assay is performed to provide molecular/proteomic information from serum that can help in detecting malignancy, stratifying risk, monitoring disease status, or guiding targeted therapy when tissue testing is not available or as a complementary test. It is typically ordered in the context of suspected or known malignancy (initial evaluation, ambiguous imaging/pathology, or longitudinal monitoring) and is used to augment clinical, imaging, and pathologic data for patient management decisions.",
+  "common_use_cases": [
+    "Workup of a patient with suspicious imaging (e.g., indeterminate lung nodule) when tissue biopsy is risky or non-diagnostic",
+    "Molecular profiling for therapy selection or clinical trial eligibility in patients with metastatic cancer when tumor tissue is unavailable",
+    "Monitoring for biochemical signs of recurrence or progression in a patient with prior treated malignancy where serial serum markers are clinically indicated",
+    "Triage test to help decide whether invasive diagnostic procedures are required when conventional tests are inconclusive",
+    "Supplemental testing to clarify tumor origin in patients with cancer of unknown primary"
+  ],
+  "example_scenarios": [
+    "A 68-year-old smoker with a 1.8 cm pulmonary nodule on CT where biopsy was non-diagnostic: clinician orders the 39-marker serum oncology panel to help assess malignancy probability and next steps.",
+    "A 55-year-old woman with metastatic carcinoma on imaging but no accessible tissue: oncologist orders the 39-gene serum assay to look for actionable molecular signals to guide systemic therapy selection.",
+    "A 62-year-old post-treatment colorectal cancer patient in surveillance with rising CEA but negative CT scan: the serum 39-marker panel is ordered to help detect biochemical recurrence and guide further imaging or intervention."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified bronchus or lung",
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C50.911 - Malignant neoplasm of unspecified site of right female breast",
+    "C61 - Malignant neoplasm of prostate",
+    "R91.8 - Other nonspecific abnormal finding of lung field (indeterminate pulmonary nodule)"
+  ],
+  "billing_considerations": "0577U is a PLA/proprietary laboratory code and payers may treat it as an advanced diagnostic test. Coverage is frequently limited: many commercial payers and Medicare contractors require demonstration of medical necessity, pre-authorization, or consider the test investigational. Submit the manufacturer/test name and kit/test method with the claim when required. Common denial reasons include: test considered experimental/investigational, lack of documented medical necessity or appropriate ICD-10, missing CLIA certification or lab NPI, and use when tissue-based testing is clinically indicated without justification. Avoid bundling errors by checking payer policy: some payers will not pay for this panel if other comprehensive molecular tests were recently billed for the same clinical indication.",
+  "documentation_requirements": "Order and indication: written order with specific clinical indication and ICD-10 code; relevant history (symptoms, imaging findings). Medical necessity justification: why serum panel is needed (e.g., tissue unavailable, non-diagnostic biopsy, therapeutic decision-making). Prior and concurrent test results: imaging, pathology, prior molecular results. Signed test requisition and specimen details (collection date/time, serum source). Laboratory documentation: performing laboratory name, CLIA certificate/number, method description (e.g., NGS, proteomics) and report with interpretation. Records of communication of results to treating clinician and how results were used in clinical decision-making (for audit).",
+  "common_modifiers": [
+    "90 - Reference laboratory (use when the performing/reference lab differs from billing provider)",
+    "91 - Repeat clinical diagnostic laboratory test (when same test is repeated on the same day for verification)",
+    "59 - Distinct procedural service (rare; only when another billed service is distinct and payer requires separation)"
+  ],
+  "frequency_limitations": "Payers vary: no universal Medicare frequency limit is published for PLA codes — medical necessity must be documented for repeat testing. Many payers restrict repeat testing to meaningful clinical change (e.g., change in imaging, progression, or new therapy), and may deny routine serial testing without justification. Prior authorization is commonly required for initial or repeat testing. Always check the specific commercial/molecular policy and local Medicare Administrative Contractor (MAC) guidance.",
+  "typical_settings": [
+    "Independent/reference clinical laboratory (commercial molecular diagnostics labs)",
+    "Hospital outpatient laboratories that send testing to reference labs",
+    "Oncology clinics ordering send-out testing",
+    "Academic medical center molecular pathology labs (if they offer the proprietary test as a send-out or LDT)"
+  ]
+}

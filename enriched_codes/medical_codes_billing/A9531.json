@@ -1,0 +1,39 @@
+{
+  "code": "A9531",
+  "short_description": "I131 max 100uCi",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9531 is an HCPCS Level II code for the radiopharmaceutical Iodine-131 supplied/used in a diagnostic quantity (maximum 100 microcuries). It represents the dose of I-131 administered to the patient as a tracer (commonly oral) for thyroid uptake measurements or diagnostic nuclear medicine procedures rather than therapeutic milligram/millicurie treatments.",
+  "clinical_context": "I-131 in microcurie amounts is used as a radiotracer to determine thyroid radioactive iodine uptake (RAIU) and to help characterize thyroid function and anatomy. The test helps differentiate causes of thyrotoxicosis, guides therapy planning (including calculation of therapeutic I-131 doses), and can be used as a tracer for certain diagnostic whole-body scans in low-activity applications.",
+  "common_use_cases": [
+    "Radioactive iodine uptake (RAIU) test to evaluate suspected hyperthyroidism (Graves' disease vs toxic nodular disease vs thyroiditis).",
+    "Pre-therapy dosimetry or uptake calculation prior to deciding therapeutic I-131 dose for hyperthyroid patients.",
+    "Low-activity diagnostic thyroid scanning where I-131 tracer up to 100 µCi is selected (vs I-123 for imaging).",
+    "Thyroid function assessment when I-123 is unavailable or contraindicated and a low-activity I-131 tracer is chosen."
+  ],
+  "example_scenarios": [
+    "A 38-year-old female with palpitations, weight loss, and suppressed TSH is referred for a 24-hour radioactive iodine uptake; the nuclear medicine department administers oral I-131 tracer, billed with A9531 for the dose up to 100 µCi, and performs uptake measurements.",
+    "A 65-year-old male with multinodular goiter and hyperthyroidism requires pre-treatment uptake testing to calculate therapeutic activity. A diagnostic I-131 tracer dose (≤100 µCi) is given and the radiopharmaceutical component is billed as A9531.",
+    "An outpatient endocrinology clinic performs a thyroid uptake/scan when I-123 supply is unavailable; the facility administers an I-131 tracer amount within the 100 µCi limit and bills A9531 for the radiopharmaceutical."
+  ],
+  "related_diagnoses": [
+    "E05.00 (Thyrotoxicosis with diffuse goiter) and related hyperthyroidism codes (E05.x)",
+    "E04.1 (Nontoxic single thyroid nodule) or E04.2 (Nontoxic multinodular goiter)",
+    "E06.9 (Thyroiditis, unspecified) — for distinguishing destructive thyroiditis from hyperfunctioning states",
+    "C73 (Malignant neoplasm of thyroid) — when low-activity I-131 is used for diagnostic scanning/surveillance"
+  ],
+  "billing_considerations": "Radiopharmaceuticals are billed separately from the imaging/procedure CPT codes; verify payer-specific rules about reimbursement for A-codes. Common denials arise from billing the wrong isotope code (e.g., using A9531 when I-123 was used), incorrect units (microcurie vs millicurie), missing NDC/manufacturer/lot information, or lack of documented medical necessity. Some payers bundle radiopharmaceuticals into facility APC/APG payments for hospital outpatient services — check Medicare OPPS and carrier-specific policies. If only a portion of the dose is administered and the remainder discarded, apply applicable discarded drug modifiers per payer policy.",
+  "documentation_requirements": "Physician order and clinical indication, documentation of dose administered (exact µCi delivered), route (oral), date/time of administration, lot number/manufacturer/NDC of radiopharmaceutical, informed consent (if required locally), radiation safety records, imaging/uprake measurement results and official interpretation, name of administering technologist and supervising physician, and justification of medical necessity when used in lieu of I-123 or other isotopes.",
+  "common_modifiers": [
+    "JW — Discarded drug/biological (use when a portion of a single-dose vial is discarded; follow payer rules)",
+    "JZ — No drug/biological discarded (when applicable to indicate no waste)",
+    "26 / TC — Not applied to the A-code itself but commonly used on the associated imaging CPTs to separate professional (26) and technical (TC) components; radiopharmaceutical (A9531) is billed separately from the CPT evaluation/scan",
+    "59 / XU — Occasionally used on procedure codes to indicate distinct services when appropriate, but not typically applied to the A-code alone"
+  ],
+  "frequency_limitations": "No universal frequency limit coded on A9531; payers often require medical necessity for repeat uptake studies (e.g., changes in clinical status or therapy planning). Medicare/local coverage determinations may limit repeat diagnostic studies within short intervals — always document clinical justification. Some commercial carriers require prior authorization if used for surveillance or repeated testing.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department or radiology/imaging center",
+    "Dedicated nuclear medicine clinic or outpatient infusion/imaging facility",
+    "Endocrinology clinic with nuclear medicine capability or contracted radiopharmacy",
+    "Ambulatory surgical center only if nuclear medicine services are provided (less common)"
+  ]
+}

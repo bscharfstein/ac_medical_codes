@@ -1,0 +1,37 @@
+{
+  "code": "A9506",
+  "short_description": "Tc-99m graphite crucible",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS A9506 identifies a radiopharmacy supply item described as \"Tc-99m graphite crucible.\" It represents a component used in the preparation/processing of technetium-99m (Tc-99m) radiopharmaceuticals rather than the imaging procedure itself, and is billed as a radiopharmaceutical/supply line item by the radiopharmacy or supplier.",
+  "clinical_context": "Tc-99m is the most commonly used radionuclide in diagnostic nuclear medicine. The graphite crucible (A9506) is a supply/equipment item used in the radiopharmacy workflow to prepare or process Tc-99m doses that are administered for studies such as myocardial perfusion, bone scintigraphy, renal scans, and thyroid imaging. The item supports accurate, sterile, and safe preparation of the diagnostic radiopharmaceutical that enables these clinical studies.",
+  "common_use_cases": [
+    "Radiopharmacy preparation of Tc-99m MDP for a bone scan (skeletal scintigraphy)",
+    "Preparation of Tc-99m sestamibi or tetrofosmin for myocardial perfusion imaging (cardiac stress/rest study)",
+    "Preparation of Tc-99m pertechnetate for thyroid imaging or salivary gland studies",
+    "Preparation of Tc-99m MAG3 or DTPA for renal scintigraphy/renogram"
+  ],
+  "example_scenarios": [
+    "A 67-year-old patient with exertional chest pain receives a pharmacologic stress myocardial perfusion scan. The radiopharmacy uses Tc-99m preparations produced/processed using the graphite crucible; the supplier bills A9506 as the Tc-99m supply component used to prepare the dose.",
+    "A 52-year-old patient with unexplained persistent hip pain undergoes a Tc-99m MDP bone scan to evaluate for occult fracture or metastasis. The imaging center obtains the Tc-99m dose prepared in the radiopharmacy, and A9506 is billed by the supplying radiopharmacy for that preparation component."
+  ],
+  "related_diagnoses": [
+    "I20.9 (Angina pectoris, unspecified) — common for myocardial perfusion imaging",
+    "I25.10 (Atherosclerotic heart disease of native coronary artery without angina) — cardiac ischemia evaluation",
+    "M79.1 (Myalgia) or M25.50 (Pain in unspecified joint) — possible indications for bone scan",
+    "E04.1 (Nontoxic single thyroid nodule) or E05.90 (Thyrotoxicosis, unspecified) — indications for thyroid imaging"
+  ],
+  "billing_considerations": "A9506 is a supply/radiopharmaceutical HCPCS code and is typically billed separately from the CPT nuclear medicine procedure code that represents image acquisition and interpretation. Payers vary: some require the radiopharmacy or supplier to bill the A-code, while others expect the imaging facility to include radiopharmaceutical costs in a bundled APC or facility charge. Common denial reasons include lack of an associated, documented diagnostic procedure or medical necessity, missing dose/lot/NDC information, or billing the A-code in addition to a bundled payment where the radiopharmaceutical is included. Verify payer medical policies on radiopharmaceutical billing, APC packaging, and supplier vs facility billing rules.",
+  "documentation_requirements": "Medical record must document the ordering physician's order, clinical indication/medical necessity for the nuclear medicine study, radiopharmaceutical identity (Tc-99m compound), administered activity (millicuries), lot number, NDC (if applicable), date/time of preparation and administration, route of administration, prescribing physician, and the imaging procedure report. If supplier bills separately, keep chain-of-custody/transfer documentation showing supply dispensed to the performing facility. Include waste/discard documentation if any of the dose was wasted.",
+  "common_modifiers": [
+    "JW — Drug amount discarded/not administered (use if part of prepared dose is wasted and payer requires reporting of discarded controlled drug value)",
+    "59 — Distinct procedural service (rarely used with A-codes; may be applied to CPT imaging codes to indicate distinct service when multiple services on same day)",
+    "Note: A-codes for radiopharmaceuticals are not reported with 26/TC; those modifiers apply to CPT professional/technical components of imaging procedures, not to A-codes"
+  ],
+  "frequency_limitations": "There are no universal HCPCS-level frequency edits specific to A9506 beyond payer-specific medical necessity rules. Medicare and other payers require documentation supporting each administration as medically necessary; repeat studies require clear clinical justification per payer policies (for example, limits on repeat myocardial perfusion imaging within a defined time frame unless clinically justified). Check individual payer policy for specific frequency or interval limitations and documentation requirements.",
+  "typical_settings": [
+    "Hospital outpatient radiology/nuclear medicine departments",
+    "Freestanding nuclear medicine or imaging centers (outpatient diagnostic imaging)",
+    "Central radiopharmacies or hospital radiopharmacies that prepare doses for delivery",
+    "Physician office-based nuclear medicine practices (where permitted and licensed)"
+  ]
+}

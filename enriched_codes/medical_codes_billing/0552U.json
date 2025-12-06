@@ -1,0 +1,38 @@
+{
+  "code": "0552U",
+  "short_description": "Repr med pga gdo te bx locus",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0552U is a Proprietary Laboratory Analyses (PLA) code describing a targeted molecular/genetic laboratory assay used in reproductive medicine to evaluate a specific genetic locus from a biopsy specimen (for example an embryo biopsy or other reproductive tissue). The test is targeted (locus-specific) rather than whole-genome, and is reported by a CLIA-certified laboratory as a discrete clinical laboratory service.",
+  "clinical_context": "This assay is used in the context of assisted reproductive technology (ART) to detect or exclude a known familial pathogenic variant or to interrogate a specific locus relevant to embryo selection or diagnosis (for example part of preimplantation genetic testing for a single-gene disorder (PGT‑M) or other locus-specific reproductive genetic evaluations). Results inform embryo selection, risk assessment for implantation or pregnancy, and downstream reproductive decision-making; the service typically complements parental genetic testing and genetic counseling.",
+  "common_use_cases": [
+    "Preimplantation genetic testing for a known familial single-gene mutation (PGT‑M) on an embryo biopsy specimen targeted to the family’s pathogenic locus.",
+    "Targeted confirmatory testing of an embryo or gamete sample for a specific pathogenic or likely pathogenic variant identified in one or both parents.",
+    "Molecular testing of a small reproductive tissue biopsy to determine presence/absence of a locus implicated in recurrent pregnancy loss or infertility.",
+    "Follow-up targeted testing after a positive carrier screen in one or both parents to determine embryo status at that locus."
+  ],
+  "example_scenarios": [
+    "A couple undergoing IVF: the father is a known carrier of a pathogenic BRCA1 familial variant. Embryos are biopsied and this targeted PLA test (0552U) is ordered to determine whether each embryo carries the specific BRCA1 familial variant to guide selection for transfer.",
+    "A patient with a history of recurrent pregnancy loss where parental testing identified a familial single-gene mutation (e.g., a myotonic dystrophy variant). During the next IVF cycle, embryos are biopsied and the lab performs the targeted locus assay to identify embryos free of the familial mutation.",
+    "An IVF program needs to confirm a specific small indel at a locus in trophectoderm biopsy material because prior testing from parents indicated a private family mutation; the lab runs the locus-specific assay to provide a definitive result for embryo transfer decisions."
+  ],
+  "related_diagnoses": [
+    "N96 - Habitual aborter (recurrent pregnancy loss)",
+    "N97.x - Female infertility (e.g., N97.9 female infertility, unspecified)",
+    "Z31.8* / Z31.* - Encounter for procreative management or other fertility encounter (payer-specific choice; check exact code for IVF/ART encounters)",
+    "Z14.x (carrier status) or clinical description: parental carrier of single-gene disorder (use appropriate Z-code for genetic carrier/family history)"
+  ],
+  "billing_considerations": "0552U is a PLA (lab-specific) code and payer handling varies. Verify payer policies: some commercial carriers require prior authorization for preimplantation genetic testing or will not cover ART-related testing. Medicare typically does not cover infertility services; state Medicaid policies vary. Common denial reasons include lack of documented medical necessity (no parental mutation documented), absence of genetic counseling or informed consent, wrong specimen type, or missing chain-of-custody for embryo samples. Check whether the service is considered included in an IVF global/flat fee by the facility or clinic—some IVF programs bundle PGT into package charges and will not reimburse separately. Also confirm whether local payers accept PLA codes or require billing by an equivalent CPT molecular procedure code or an unlisted molecular pathology code (e.g., 88299/81479) if PLA not recognized.",
+  "documentation_requirements": "Medical record must include: (1) ordering provider’s signed test order with clinical indication; (2) documentation of parental genetic test results showing the familial variant(s) or rationale for locus testing; (3) informed consent for genetic testing and for embryo biopsy/handling; (4) specimen description (embryo/trophectoderm biopsy, gamete, tissue), date/time of collection, and chain-of-custody if applicable; (5) genetic counseling note summarizing discussion of implications and alternatives; (6) final laboratory report with method, locus tested, result interpretation, and limitations. For payer audit, include any prior authorization approval and clinic package billing documentation if relevant.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: when the performing lab is a separate entity from the billing provider (use per payer rules).",
+    "91 - Repeat clinical diagnostic laboratory test: for reporting repeated testing on the same patient when clinically justified (use per lab/payer rules).",
+    "59 or X{E,P,S,T} - Distinct procedural service: rarely used; only when reporting the test in conjunction with other services that might be bundled and the test is distinct and separately identifiable (use with caution and payer guidance)."
+  ],
+  "frequency_limitations": "Frequency and coverage are payer-specific. Many commercial payers require demonstration of medical necessity and limit testing to once per embryo or once per IVF cycle for a given indication; others limit coverage to situations with a documented familial pathogenic variant. Medicare generally excludes infertility-related services (verify local coverage determinations). Always obtain prior authorization when required and document the clinical indication; repeated testing without new clinical indication may be denied.",
+  "typical_settings": [
+    "Specialized reference molecular or genetic testing laboratories (CLIA-certified)",
+    "Fertility clinics and IVF laboratories (embryology labs) that coordinate sample collection and dispatch",
+    "Hospital outpatient laboratories with molecular genetics services",
+    "Independent commercial molecular diagnostic labs partnered with reproductive medicine practices"
+  ]
+}

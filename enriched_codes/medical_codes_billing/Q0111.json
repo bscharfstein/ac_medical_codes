@@ -1,0 +1,40 @@
+{
+  "code": "Q0111",
+  "short_description": "Wet mounts/ w preparations",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "Q0111 is an HCPCS (Q-code) used to report a wet mount (microscopic wet preparation) performed on clinical specimens (commonly vaginal secretions, urine sediment, stool, or skin/nail scrapings) to evaluate cells, organisms, or particulate matter using saline and/or KOH preparations. The code represents the technical laboratory procedure of preparing and examining a wet mount slide and recording microscopic findings rather than any therapeutic action.",
+  "clinical_context": "Wet mount preparations are performed to rapidly evaluate symptomatic patients for infectious or inflammatory causes of discharge or other complaints (for example, trichomonas, yeast/Hyphae with KOH, clue cells for bacterial vaginosis, urine sediment for pyuria/hematuria, or stool for motile protozoa). They provide immediate, point-of-care or lab-based diagnostic information that guides timely treatment decisions and further testing.",
+  "common_use_cases": [
+    "Evaluation of vaginal discharge in patients presenting to primary care, urgent care, or STI clinics to differentiate trichomoniasis, candidiasis, and bacterial vaginosis",
+    "Microscopic examination of urine sediment in patients with dysuria or suspected urinary tract infection (pyuria, hematuria, casts)",
+    "KOH prep of skin or nail scrapings when fungal infection (dermatophytes/candidiasis) is suspected",
+    "Immediate examination of stool for motile protozoa (e.g., Giardia) in symptomatic diarrheal illness"
+  ],
+  "example_scenarios": [
+    "A 24-year-old woman presents with malodorous vaginal discharge and pruritus. The clinician performs a pelvic exam and orders a saline wet mount (Q0111) which demonstrates motile trichomonads, guiding immediate metronidazole treatment.",
+    "A 67-year-old man presents with dysuria and cloudy urine. The clinic microscopist performs a urine wet mount (Q0111) showing pyuria and bacteria, prompting a urine culture and empiric antibiotics.",
+    "A 10-year-old child with an erythematous, scaly scalp lesion: clinician collects a skin scraping and performs a KOH wet mount (Q0111) revealing fungal hyphae consistent with tinea capitis, and initiates antifungal therapy."
+  ],
+  "related_diagnoses": [
+    "N76.0 - Acute vaginitis",
+    "N76.1 - Subacute and chronic vaginitis",
+    "B37.3 - Candidal vulvovaginitis",
+    "A59.01 - Trichomonas vaginalis infection (vulvovaginitis)",
+    "A07.9 - Protozoal intestinal disease, unspecified (stool wet mount)"
+  ],
+  "billing_considerations": "Q0111 is a laboratory procedure code; payers vary on reimbursement. Key considerations: ensure CLIA certification for the performing site (many wet mounts are CLIA-waived or moderately complex depending on technique); some payers consider wet mount part of an E/M visit and will not separately reimburse unless billed as a laboratory service with proper documentation and facility certification. Avoid duplicate billing if a laboratory panel includes microscopic examination components (check payer-specific bundling rules). Common denials arise from lack of medical necessity documentation, absence of CLIA certification on file, incorrect place-of-service reporting, or billing both an office visit and an in-office lab when the payer bundles the test into the visit.",
+  "documentation_requirements": "Record must include: ordering provider identity and signature, clinical indication(s)/symptoms prompting the test, specimen type and source (e.g., vaginal swab, midstream urine), date/time of collection and testing, method used (saline vs KOH, magnification, technician performing test), explicit test results with microscopic description (e.g., 'motile trichomonads present' or 'budding yeast and pseudohyphae'), any confirmatory tests ordered, and documentation of how results affected patient management. Maintain proof of CLIA certificate number and scope at the performing location.",
+  "common_modifiers": [
+    "QW - CLIA-waived test modifier when payer accepts (indicates test performed using a CLIA-waived method/device)",
+    "90 - Reference laboratory: use when testing was performed by an outside/reference lab (check payer rules)",
+    "91 - Repeat clinical diagnostic laboratory test: use for repeated testing on same specimen/patient for verification (when payer accepts)",
+    "59 or XS - Distinct procedural service: rarely used to indicate a separate, distinct lab service if payer requires separation from other billed services (use with caution and appropriate documentation)"
+  ],
+  "frequency_limitations": "No universal Medicare frequency limit specific to Q0111, but medical necessity must be documented for repeated tests. Some payers restrict repeated wet mounts within short intervals unless clinical change is documented. Repeats may require modifier 91 and documentation of why repeat testing was necessary. For screening in asymptomatic patients many payers may deny as not medically necessary.",
+  "typical_settings": [
+    "Physician office (in-office laboratory), urgent care clinics",
+    "Hospital outpatient laboratory",
+    "Sexually transmitted infection (STI) clinics and public health clinics",
+    "Emergency department and hospital inpatient laboratories (when performed as part of inpatient workup)"
+  ]
+}

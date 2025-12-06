@@ -1,0 +1,38 @@
+{
+  "code": "0118U",
+  "short_description": "Trnsplj don-drv cll-fr dna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0118U is a Proprietary Laboratory Analyses (PLA) code for a quantitative assay measuring donor-derived cell-free DNA (dd-cfDNA) in the recipient's plasma to detect and monitor injury to a transplanted organ. The test provides a percent or absolute measurement of graft-derived cfDNA in the recipient circulation and is used to identify possible acute rejection or graft injury noninvasively.",
+  "clinical_context": "Donor-derived cell-free DNA testing is performed in patients who have received a solid organ transplant (commonly kidney, heart, lung, or liver) to help detect allograft injury or rejection earlier than may be clinically apparent. It is used as an adjunct to other surveillance methods (labs, imaging, and biopsy) to guide decisions about the need for invasive biopsy, changes in immunosuppression, or further diagnostic evaluation.",
+  "common_use_cases": [
+    "Surveillance monitoring for subclinical graft injury in stable transplant recipients per program or payer surveillance protocols.",
+    "Evaluation of clinically suspected acute rejection when there is a rise in organ-specific biomarkers (e.g., rising creatinine in kidney transplant) or new symptoms.",
+    "Monitoring response after treatment for a proven or suspected rejection episode to document falling dd-cfDNA.",
+    "Triage test to decide whether to perform an invasive diagnostic biopsy when results are uncertain."
+  ],
+  "example_scenarios": [
+    "A 45-year-old kidney transplant recipient presents with a gradual rise in serum creatinine over 2 weeks. The transplant team orders dd-cfDNA (0118U) to assess the likelihood of active allograft injury before proceeding to biopsy.",
+    "A 60-year-old heart transplant recipient at routine 3-month follow-up has no symptoms but the center protocol calls for noninvasive surveillance; dd-cfDNA is ordered to screen for subclinical rejection.",
+    "A lung transplant patient treated empirically for possible rejection has clinical improvement; dd-cfDNA is ordered 2 weeks after therapy to document a reduction in graft-derived cfDNA as an objective measure of treatment response."
+  ],
+  "related_diagnoses": [
+    "Graft dysfunction/rejection after solid organ transplant (e.g., kidney, heart, lung, liver)",
+    "Surveillance status post solid organ transplant (post-transplant monitoring)",
+    "Unexplained rise in organ-specific laboratory markers (e.g., elevated creatinine post-kidney transplant)",
+    "T86.* series conditions (complications of transplanted organ) or Z94.* (status post transplant) — use organ-specific transplant codes in documentation"
+  ],
+  "billing_considerations": "0118U is a PLA (proprietary) laboratory code—coverage and payment vary by payer. Many commercial payers and Medicare contractors have specific policies or require medical necessity and prior authorization; local coverage determinations (LCDs) or molecular diagnostics policies may apply. Denials commonly occur for lack of documented transplant, missing medical necessity, testing outside published surveillance windows, or when the performing lab is not CLIA-certified for that assay. Because PLA codes identify a specific commercial test, ensure the billed test matches the laboratory performed. If the specimen is sent to a reference lab, use modifier 90 per payer guidance when appropriate. Do not separately bill routine venipuncture or laboratory panel components that are considered inclusive per payer policy; verify bundling rules and avoid duplicate billing when reflex or confirmatory tests are performed.",
+  "documentation_requirements": "Medical record should include: transplant history (organ type and transplant date), clinical indication for the dd-cfDNA test (surveillance vs. suspected rejection), relevant signs/symptoms and concurrent labs (e.g., creatinine, LFTs, FEV1), prior biopsy results if applicable, ordering clinician identity and specialty, specimen collection details (date/time, plasma), test result with interpretation in context, and any prior authorization or payer-specific documentation of medical necessity. For audit defense include the lab report, chain of custody, and CLIA certification of performing laboratory.",
+  "common_modifiers": [
+    "90 – Reference (outside) laboratory (use if payer requires lab testing modifier to indicate performed by an outside lab)",
+    "91 – Repeat clinical diagnostic laboratory test (use when the same test is repeated on the same day and payer requires this modifier)",
+    "None of the usual professional/technical modifiers (26/TC) apply to most standalone laboratory PLA codes; follow payer-specific guidance."
+  ],
+  "frequency_limitations": "Frequency limits are payer-dependent. Typical policies restrict routine dd-cfDNA surveillance to specified intervals (for example, more frequent testing in the immediate post-transplant period and less frequent thereafter) or permit testing only when clinical changes occur. Many payers require documentation of medical necessity for each claim and may deny repeated tests without new clinical indication. Prior authorization is often required for routine surveillance or repeated testing.",
+  "typical_settings": [
+    "Outpatient transplant clinic (samples collected at clinic and sent to reference lab)",
+    "Hospital outpatient laboratory or infusion/transplant center",
+    "Reference/central commercial molecular laboratory performing the assay (CLIA-certified)",
+    "Inpatient setting when assessing acute graft dysfunction or suspected rejection"
+  ]
+}

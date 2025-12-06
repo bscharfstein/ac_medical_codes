@@ -1,0 +1,38 @@
+{
+  "code": "0526U",
+  "short_description": "Nefro rnl trnspl quan cxcl10",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0526U is a Proprietary Laboratory Analyses (PLA) code for a quantitative laboratory test that measures CXCL10 (also called IP-10) in urine to assist in the assessment of kidney (renal) allograft status. The assay is intended for noninvasive monitoring to detect or assess risk of acute rejection or allograft inflammation in renal transplant recipients by providing a numerical CXCL10 concentration and interpretive guidance when available.",
+  "clinical_context": "Urinary CXCL10 is a chemokine that increases with renal allograft inflammation and cellular rejection. This test is used in the transplant setting as a noninvasive adjunct to clinical assessment (creatinine, urinalysis, donor-specific antibody testing) to triage patients for further evaluation (e.g., biopsy) or to monitor response to anti-rejection therapy. It is particularly helpful when clinicians need additional evidence of immune-mediated injury without immediately proceeding to invasive biopsy.",
+  "common_use_cases": [
+    "Evaluation of a renal transplant recipient with unexplained rise in serum creatinine to help determine likelihood of acute rejection.",
+    "Surveillance testing in high-immunologic-risk kidney transplant patients to detect early allograft inflammation before irreversible injury.",
+    "Triage tool to determine need for diagnostic renal biopsy in patients with equivocal clinical and laboratory findings.",
+    "Monitoring response to anti-rejection therapy by tracking changes in urinary CXCL10 over time."
+  ],
+  "example_scenarios": [
+    "A 45-year-old male, 6 months post-deceased-donor kidney transplant, presents with a 20% increase in serum creatinine. The nephrologist orders urinary CXCL10 (0526U) to help decide whether to proceed to biopsy for suspected acute cellular rejection.",
+    "A 32-year-old female with a living-donor kidney transplant and de novo donor-specific antibodies during routine follow-up: urinary CXCL10 is ordered as part of surveillance to assess subclinical inflammation and determine intensity of immunosuppression.",
+    "A 60-year-old transplant recipient with rising proteinuria and non-specific symptoms. The provider orders urinary CXCL10 to assist in distinguishing immune-mediated rejection from other causes of graft dysfunction (e.g., recurrent disease or medication toxicity)."
+  ],
+  "related_diagnoses": [
+    "T86.10 — Kidney transplant complication, unspecified",
+    "T86.11 — Kidney transplant rejection",
+    "Z94.0 — Kidney transplant status",
+    "N18.6 — End stage renal disease (ESRD) (if applicable)",
+    "N18.9 — Chronic kidney disease, unspecified (used when tracking graft function)"
+  ],
+  "billing_considerations": "0526U is a PLA code and payer coverage varies; verify payer acceptance of the PLA code before billing. Many commercial payers and Medicare contractors require documented medical necessity (e.g., suspicion of rejection, change in graft function) and may deny routine surveillance without supporting clinical rationale. Check for local coverage determinations (LCDs) or prior-authorization requirements; some payers may require use of an alternative molecular or biomarker test code if 0526U is not accepted. Avoid duplicate billing with other biomarker panels that purport to measure the same analyte; denials commonly occur when the clinical indication is absent, the specimen is improper, or frequency exceeds payer limits. If the test is performed by a reference lab, use modifier 90 where appropriate per payer rules.",
+  "documentation_requirements": "Medical record must include transplant status (type and date of transplant), clinical indication for testing (e.g., rise in creatinine, surveillance protocol, donor-specific antibodies), relevant signs/symptoms, prior and concurrent laboratory values (creatinine, urinalysis), specimen type (urine), date/time of collection, laboratory report with numeric CXCL10 value and reference range or interpretive comment, ordering provider signature, and any prior authorization documentation when required by the payer.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory (use when the performing laboratory is different from the billing provider, subject to payer rules)",
+    "91 — Repeat clinical diagnostic laboratory test (use when the exact same test is repeated on the same date for medically necessary reasons and payer accepts modifier 91)",
+    "59 — Distinct procedural service (rare for standalone lab tests; only use if payer-specific guidance requires distinguishing concurrent services)"
+  ],
+  "frequency_limitations": "Frequency and coverage are payer-specific. Medicare and many commercial payers may require evidence of medical necessity for each test instance and may limit routine surveillance testing frequency (for example, may only cover when prompted by clinical change or per transplant-center protocol). Prior authorization may be required for surveillance; repeated testing without documented clinical indication is a common denial reason. There is no universal national Medicare frequency policy for PLA codes — check local coverage determinations and individual payer policies.",
+  "typical_settings": [
+    "Independent/reference clinical laboratory performing specialized molecular/biomarker testing",
+    "Hospital outpatient laboratory (transplant center or academic medical center)",
+    "Nephrology clinic or transplant center (specimen collection with processing by a reference lab)"
+  ]
+}

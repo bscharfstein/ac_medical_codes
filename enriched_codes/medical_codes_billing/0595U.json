@@ -1,0 +1,40 @@
+{
+  "code": "0595U",
+  "short_description": "Nfct ds tfp vctrbrn&zoonotic",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0595U is a proprietary clinical laboratory (PLA/'U'-code) billing code for a multiplex molecular assay intended to detect and identify a panel of vector-borne and zoonotic infectious agents (for example, tick-, flea-, or rodent-associated bacteria, parasites, and viruses) from a patient specimen using nucleic-acid based methods (PCR, multiplex PCR, or next-generation sequencing). The code represents one defined laboratory test/assay (typically a single panel run) rather than individual organism targets and is reported when that specific commercial or laboratory-developed panel is performed.",
+  "clinical_context": "This test is ordered when a clinician suspects infection with pathogens transmitted by vectors or animals (e.g., Lyme disease, ehrlichiosis, babesiosis, rickettsial infections, hantavirus, tularemia) and needs molecular identification to guide treatment, tailor antimicrobial therapy, or support public health reporting. It is used in the diagnostic workup of febrile illness of unknown origin, acute systemic infection after known exposure (e.g., tick bite, rodent exposure, animal bite), or when routine single-agent testing is negative but a broader panel is indicated.",
+  "common_use_cases": [
+    "Patient with acute febrile illness and recent tick bite where multiple tick-borne agents (Borrelia, Babesia, Ehrlichia/Anaplasma, Rickettsia) are possible and a multiplex molecular panel would accelerate diagnosis.",
+    "Hospitalized patient with sepsis of unclear etiology and epidemiologic exposure to zoonotic sources (farm/occupational or travel history) prompting broad molecular testing.",
+    "Immunocompromised patient with systemic symptoms after travel or animal exposure where rapid identification of atypical zoonotic pathogens (e.g., Bartonella, Francisella, Hantavirus) will change management.",
+    "Public health investigation or outbreak evaluation where a comprehensive panel for vector-borne/zoonotic agents is needed for case confirmation and surveillance."
+  ],
+  "example_scenarios": [
+    "A 45-year-old outdoor worker presents with high fever, headache, and a recent tick attachment. Routine labs are non-diagnostic; the clinician orders the vector-borne/zoonotic multiplex molecular panel (0595U) to evaluate for Borrelia burgdorferi, Anaplasma, Ehrlichia, Babesia and spotted-fever group Rickettsia in a single test.",
+    "A 62-year-old splenectomized patient is admitted with fever, hemolytic anemia and history of travel to an area endemic for babesiosis. Provider orders the multiplex panel (0595U) to detect Babesia species plus other tick-borne pathogens that may co-infect and worsen disease.",
+    "An outbreak of febrile illness in a rural community with rodent exposure: public health orders a multiplex zoonotic pathogen panel (0595U) on several patients to screen for hantavirus, Yersinia pestis (plague), Francisella tularensis, and other regionally relevant agents."
+  ],
+  "related_diagnoses": [
+    "R50.9 — Fever, unspecified",
+    "A69.2 — Lyme disease",
+    "B60.0 — Babesiosis",
+    "A41.9 — Sepsis, unspecified organism",
+    "A21.9 — Tularemia, unspecified"
+  ],
+  "billing_considerations": "0595U is a PLA/'U' laboratory code representing a specific proprietary panel; billers must report the exact code for the assay performed rather than billing constituent organism CPT codes. Check payer policies and local LCDs for coverage and medical necessity criteria — some payers require documentation of exposure, symptoms, or failure of single-target testing before authorizing a panel. Common denial reasons include lack of documented clinical indication (medical necessity), incorrect specimen type or collection/handling errors, and attempt to bill component organism CPT codes in addition to the panel (possible bundling/duplicate testing edits). For Medicare and many commercial payers, tests performed by a reference laboratory may require appropriate ordering/provider identifiers; some payers deny payment if ordering documentation or CLIA status is missing. Prior authorization may be required by some commercial plans.",
+  "documentation_requirements": "Medical record must show: (1) clinical indication/supporting signs or symptoms (e.g., fever, rash, neurologic symptoms), (2) relevant exposure history (tick/animal/travel exposures) or epidemiologic reason for testing, (3) ordering clinician’s signed test order, (4) specimen type and collection time and handling notes, (5) test name and assay performed (matching 0595U), (6) laboratory result report including method (PCR/NGS), interpretation and organism(s) detected or not detected, and (7) follow-up plan showing how results impacted clinical care (treatment or public health reporting) when required for medical necessity.",
+  "common_modifiers": [
+    "90 — Reference laboratory; used when service is performed by another laboratory (verify payer guidance, Medicare generally prefers rendering provider info rather than 90).",
+    "91 — Repeat clinical diagnostic laboratory test; used when the identical test is repeated on the same day for quality control or clinical reasons (follow payer rules for repeat testing).",
+    "QW — CLIA-waived test (only applicable if the specific assay is CLIA-waived; most molecular panel assays are moderate/high complexity so QW rarely applies).",
+    "59 — Distinct procedural service; only rarely appropriate if two distinct, separately reportable laboratory services are performed the same day (use with caution — NCCI edits may apply)."
+  ],
+  "frequency_limitations": "No universal numeric frequency limit — coverage is payer dependent. Many payers require documentation of new symptoms or new exposure for repeat testing and may limit payment to one panel per illness episode unless clinical change justifies repetition. Medicare/Medicaid and commercial plans may have LCDs or medical policy statements that limit use to specific clinical scenarios; when testing is ordered for screening or without documentation of symptoms/exposure, denials are common. Prior authorization may be required for some commercial plans.",
+  "typical_settings": [
+    "Reference/central clinical laboratory (commercial molecular diagnostic lab)",
+    "Hospital inpatient laboratory (send-out testing to specialized lab)",
+    "Hospital outpatient laboratory or outpatient infusion/ER setting when rapid identification is needed",
+    "Public health laboratory settings for outbreak/investigation testing"
+  ]
+}

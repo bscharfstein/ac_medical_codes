@@ -1,0 +1,40 @@
+{
+  "code": "80061",
+  "short_description": "Lipid panel [only when billed with ICD-10-CM code Z13.6]",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 80061 is the CPT code for a lipid panel — a chemistry panel that typically includes total cholesterol, HDL cholesterol, triglycerides and a calculated LDL (when appropriate). It represents a bundled laboratory service for assessment of lipid status and cardiovascular risk rather than individual single analyte tests.",
+  "clinical_context": "A lipid panel is performed to screen for dyslipidemia, to evaluate cardiovascular risk, to monitor response to lipid-lowering therapy (for example statins), and to guide primary prevention strategies for atherosclerotic cardiovascular disease. It is used in preventive care visits and in diagnostic workups for patients with risk factors such as hypertension, diabetes, obesity, smoking, or a family history of premature coronary disease.",
+  "common_use_cases": [
+    "Routine cardiovascular risk screening in an asymptomatic adult (often billed with a screening diagnosis such as Z13.6 when payer allows)",
+    "Baseline lipid assessment before initiating statin or other lipid-lowering therapy",
+    "Monitoring lipid values to assess effectiveness and safety of lipid-lowering medications",
+    "Evaluation of hyperlipidemia or when patient presents with physical/clinical findings suggesting dyslipidemia"
+  ],
+  "example_scenarios": [
+    "A 52-year-old patient comes for an annual preventive visit. Provider orders a lipid panel to assess cardiovascular risk and documents 'screening for cardiovascular disease'; provider lists ICD-10 Z13.6 in addition to any preventive visit codes.",
+    "A 60-year-old patient with newly diagnosed type 2 diabetes is started on a statin. The clinician orders a lipid panel to obtain baseline LDL, HDL, and triglycerides prior to statin initiation and documents medical necessity for medication management.",
+    "A 45-year-old patient on simvastatin returns for follow-up; provider documents medication adherence and requests a lipid panel to monitor response and guide dose adjustment."
+  ],
+  "related_diagnoses": [
+    "Z13.6 - Encounter for screening for cardiovascular disorders (screening context)",
+    "E78.0 - Pure hypercholesterolemia",
+    "E78.2 - Mixed hyperlipidemia",
+    "E78.5 - Hyperlipidemia, unspecified",
+    "I10 - Essential (primary) hypertension (frequently associated comorbidity)"
+  ],
+  "billing_considerations": "80061 is a bundled panel code; do not separately bill component chemistry codes for analytes contained in the panel (doing so risks denials or duplicate payment). Payers differ on whether a screening diagnosis (e.g., Z13.6) or a diagnostic lipid diagnosis is required — check individual payer guidelines. Common denials occur for lack of medical necessity (no appropriate diagnosis), billed too frequently per payer limits, or when documentation does not support fasting status if the payer requires it. If the specimen is sent to an external/reference lab, the performing lab typically bills the full test; some situations may require modifier 90 (reference lab) depending on payer rules. Be careful not to bill both a preventive-screening panel and a metabolic panel that includes overlapping analytes on the same encounter without documentation of medical necessity and separation of services.",
+  "documentation_requirements": "Order or physician note with indication for the test (screening vs diagnostic), relevant diagnosis code(s), date/time of specimen collection, specimen source and handling, patient fasting status if required by payer or lab protocol, prior lipid results if relevant (for monitoring), medication list (especially lipid-lowering drugs) if monitoring therapy, lab result values with reference ranges, and provider signature/authorized order. If testing is for screening (Z13.6), documentation must support that this is a screening encounter per payer policy.",
+  "common_modifiers": [
+    "90 - Reference laboratory (use when the service was performed by a reference lab and payer requires modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (used when same test is repeated on same day for validity/verification)",
+    "QW - CLIA waived test (used only if the specific test meets CLIA waived criteria and payer requires this modifier)",
+    "26/TC - Generally not applicable for routine chemistry panels, but may be used only if professional and technical components are legitimately split by different billing entities (rare)"
+  ],
+  "frequency_limitations": "Frequency and coverage rules vary by payer. Many commercial plans allow annual screening or more frequently if medically necessary; some payers require specific intervals for screening tests. Medicare coverage for lipid testing generally requires an appropriate diagnosis supporting medical necessity for symptomatic/management testing; for screening use, follow Medicare and local MAC guidance. Always verify payer-specific preventive benefit rules and any time limits (e.g., once per year or once per screening period) prior to billing.",
+  "typical_settings": [
+    "Physician office/clinic with phlebotomy",
+    "Independent or hospital outpatient laboratory",
+    "Hospital outpatient department",
+    "Point-of-care in some clinics (if CLIA-waived testing performed and payer allows)"
+  ]
+}

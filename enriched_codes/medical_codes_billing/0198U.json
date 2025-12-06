@@ -1,0 +1,39 @@
+{
+  "code": "0198U",
+  "short_description": "Rhd&rhce gntyp rhd1-10&rhce5",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0198U is a Proprietary Laboratory Analysis (PLA) code that reports an Rh blood group genotyping assay for RHD (variants 1–10) and RHCE (variant 5). The code is used for molecular/genetic testing (DNA-based) to determine RHD and RHCE genotypes when serologic typing is indeterminate or when genotype information is required for clinical decision-making.",
+  "clinical_context": "RhD and RHCE genotyping is performed in transfusion medicine and obstetrics to clarify Rh antigen status (including weak/partial D variants and RHCE variants) when serologic results are discrepant or inconclusive, to guide transfusion compatibility, and to manage pregnancy when there is potential alloimmunization. Results can determine need for Rh immune globulin (RhIG), direct transfusion selection of Rh-negative or antigen-negative units, and assessment of hemolytic disease risk in the fetus/newborn.",
+  "common_use_cases": [
+    "Pregnant patient with discrepant or weak D serologic typing where genotype will determine need for RhIG prophylaxis",
+    "Patient with a positive antibody screen and complex serology requiring genotyping to identify donor-compatible red blood cell units",
+    "Multitransfused or chronically transfused patient (e.g., sickle cell disease) for extended antigen matching and prevention of alloimmunization",
+    "Neonatal/fetal workup when maternal antibodies and fetal/newborn serology are discordant and genotype will clarify fetal antigen status"
+  ],
+  "example_scenarios": [
+    "A 28-year-old pregnant woman with a weak/partial D result by serology and no prior records: provider orders RhD/RHCE genotyping (0198U) to decide whether RhIG prophylaxis is required.",
+    "A 35-year-old sickle cell patient with multiple transfusions and an antibody to an Rh variant: molecular RHD/RHCE genotyping (0198U) is ordered to select antigen-negative donor units and avoid hemolytic transfusion reactions.",
+    "A newborn with suspected hemolytic disease where maternal antibody specificity is unclear: RHD/RHCE genotyping (0198U) is used to clarify fetal/neonatal antigen genotype and guide treatment."
+  ],
+  "related_diagnoses": [
+    "O36.0 - Maternal care for isoimmunization (maternal alloimmunization/antibody in pregnancy)",
+    "P55.1 - Hemolytic disease of fetus and newborn due to Rh isoimmunization",
+    "Z34.90 - Encounter for supervision of normal pregnancy, unspecified (pregnancy surveillance with abnormal serology)",
+    "Z51.89 - Other specified aftercare (use if test is part of transfusion management/follow-up)",
+    "D59.9 - Hemolytic anemia, unspecified (investigation of hemolytic processes related to alloimmunization)"
+  ],
+  "billing_considerations": "0198U is a PLA code (proprietary laboratory test) and should be billed by the performing laboratory under the lab's CLIA certification. Payers vary in coverage: many require medical necessity (documented discrepant serology, pregnancy with isoimmunization risk, or transfusion management need) and some require prior authorization. Review payer policies for PLA codes; some payers may deny as investigational without supporting clinical documentation. Do not duplicate-bill with other Rh genotyping PLA codes or with unrelated serologic Rh typing (serology is reported separately with standard CPT codes). If both technical and professional components are split and billed separately, use appropriate TC/26 modifiers per payer rules. Common denial reasons: lack of documented indication, billing provider not a reference lab, missing prior authorization, or trying to bill when standard serologic typing suffices.",
+  "documentation_requirements": "Medical record must include: (1) clinical indication for test (e.g., discrepant/weak D serology, maternal antibody identified, transfusion planning), (2) relevant prior serologic results or transfusion history, (3) ordering provider signature and date, (4) specimen type and collection date/time, (5) copy of the laboratory report with methodology, genotype result, interpretive comment and implications for transfusion/pregnancy management, and (6) any prior authorization or pre-approval documentation when required by the payer. If genetic testing consent is required by state law or institutional policy, documentation of informed consent should be present.",
+  "common_modifiers": [
+    "TC - Technical component (if the laboratory splits billing and another entity bills the professional component)",
+    "26 - Professional component (applicable when professional interpretation/reporting is billed separately from the performing lab)",
+    "91 - Repeat clinical diagnostic laboratory test (use when same test is repeated for verification as allowed by payer policies)"
+  ],
+  "frequency_limitations": "Payers often consider Rh genotyping medically necessary once per clinical episode (e.g., once during pregnancy or once for transfusion workup) unless there is a new clinical indication (new discrepant serology, new antibody, or repeat verification). Medicare and many commercial payers may require medical necessity documentation and may deny routine screening genotyping without a relevant indication. Check individual payer policies for prior authorization and frequency limits.",
+  "typical_settings": [
+    "Reference molecular diagnostic laboratories / transfusion medicine reference labs",
+    "Hospital blood bank / transfusion service (when in-house molecular testing is available)",
+    "Specialty prenatal clinics or maternal-fetal medicine centers that order reference lab testing",
+    "Commercial diagnostic laboratory serving obstetrics and hematology/transfusion practices"
+  ]
+}

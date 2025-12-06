@@ -1,0 +1,41 @@
+{
+  "code": "93797",
+  "short_description": "Cardiac rehab",
+  "category": "Physical/Occupational Therapy & Speech-Language Pathology",
+  "detailed_description": "CPT 93797 describes physician or other qualified health care professional services for outpatient cardiac rehabilitation that include continuous electrocardiographic (ECG) monitoring during exercise sessions. It is reported per supervised cardiac rehabilitation session in which real-time ECG telemetry is used to monitor the patient throughout the exercise period.",
+  "clinical_context": "Cardiac rehabilitation with continuous ECG monitoring is performed to improve cardiovascular fitness, functional capacity, and secondary prevention after acute cardiac events or procedures while continuously monitoring cardiac rhythm and ischemia during exercise. It is used for patients recovering from myocardial infarction, percutaneous coronary intervention (PCI), coronary artery bypass grafting (CABG), certain post‑operative cardiac procedures, and for select patients with symptomatic ischemia or heart failure to reduce risk during supervised exercise and detect arrhythmias or ischemia promptly.",
+  "common_use_cases": [
+    "Supervised outpatient exercise sessions for a patient recovering from an acute myocardial infarction where continuous ECG monitoring is required",
+    "Post‑PCI or post‑CABG outpatient cardiac rehabilitation sessions with telemetry monitoring for ischemia/arrhythmia detection",
+    "Exercise training for patients with reduced ejection fraction or symptomatic ischemia who require continuous cardiac rhythm monitoring during exertion",
+    "Initial or higher‑risk sessions where provider requires continuous cardiac monitoring (e.g., recent unstable angina stabilized but still high risk)"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old male, 2 weeks after ST‑elevation MI treated with PCI, is enrolled in Phase II cardiac rehab. Each exercise session is supervised and continuous 3‑lead telemetry is used throughout the session to monitor for ischemia and arrhythmias. 93797 is billed for each monitored session.",
+    "A 58‑year‑old female, 10 days after CABG, participates in an outpatient supervised exercise program. Due to recent surgery and intermittent post‑op arrhythmias, continuous ECG monitoring is used during sessions; 93797 is reported per session.",
+    "A 70‑year‑old male with ischemic cardiomyopathy (EF 30%) enrolled in monitored exercise rehabilitation; because of low EF and high arrhythmic risk, continuous ECG telemetry is used for safety during exercise and 93797 is billed per monitored session."
+  ],
+  "related_diagnoses": [
+    "I21.3 - ST elevation (STEMI) myocardial infarction of inferior wall (example acute MI codes)",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I50.9 - Heart failure, unspecified (used when HFrEF indicated and meets coverage criteria)",
+    "Z95.1 - Presence of aortocoronary bypass graft (status post CABG)",
+    "Z98.61 - Coronary angioplasty status (status post PCI)"
+  ],
+  "billing_considerations": "93797 is reported per supervised session and is distinct from 93798 (same service without continuous ECG monitoring) — do not report both for the same session. Payers differ on coverage criteria: Medicare requires documentation of qualifying cardiac event/procedure and a physician referral/order and has session limits (see frequency_limitations). Common denials occur for lack of a physician order, missing documentation of medical necessity/qualifying diagnosis, failure to document continuous ECG monitoring traces or telemetry, and billing 93797 when only intermittent monitoring was performed. Facilities may bill a technical component while physicians bill the professional component; ensure correct use of -26 (professional) and -TC (technical) if splitting components. Check local carrier policies regarding remote/home cardiac rehab and telemonitoring reimbursement — some payers require specific modifiers or separate telehealth/remote monitoring codes.",
+  "documentation_requirements": "Must include a written physician order or referral specifying cardiac rehab and the diagnosis, start date, and number of sessions; evidence of continuous ECG/telemetry monitoring during the session (logs, printed strips, or electronic recordings), session start/end times and duration, type and intensity of exercise, vital signs before/during/after exercise, patient symptoms and responses, progress notes addressing tolerability and goals, attendance record, and periodic physician reevaluation as required by payer policy. For Medicare and many commercial payers, document that patient met qualifying clinical criteria (e.g., post‑MI, post‑CABG, post‑PCI, stable angina, certain heart failure) and medical necessity for monitored sessions.",
+  "common_modifiers": [
+    "26 - Professional component (when provider bills the professional interpretation/supervision separate from facility charges)",
+    "TC - Technical component (when facility bills equipment, telemetry monitoring costs separate from professional service)",
+    "25 - Significant, separately identifiable E/M service on the same day (when an E/M visit is performed in addition to the rehab session and is well documented)",
+    "59 or XS - Distinct procedural service (rare; only when another distinct service on same day is supported and documentation justifies separate reporting)",
+    "GP - Physical therapy modifier (used with some payers for therapy program reporting when required — verify payer-specific guidance)"
+  ],
+  "frequency_limitations": "Medicare and many commercial plans require documentation of qualifying cardiac event and typically limit outpatient Phase II cardiac rehab sessions (commonly up to 36 sessions within a specified timeframe; some payers allow additional sessions if continued medical necessity is documented). Requirements and allowed number of sessions vary by payer — always verify payer policy for session limits, reauthorization criteria, and whether heart failure (HFrEF) criteria are met. Reimbursement may require periodic physician re-certification or progress notes to justify additional sessions beyond initial benefit.",
+  "typical_settings": [
+    "Hospital outpatient cardiac rehabilitation program (cardiac rehab center)",
+    "Physician office‑based or clinic cardiac rehab programs (if equipped for telemetry)",
+    "Outpatient rehabilitation facility (hospital‑based or independent outpatient rehab centers)",
+    "Home or remote cardiac rehab with approved telemonitoring platforms (only if payer permits and continuous ECG telemetry criteria are met)"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "0018M",
+  "short_description": "Trnsplj rnl meas cd154+cll",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0018M is a clinical laboratory test code for an assay that measures CD154-positive (CD154+) T‑cell responses in the context of renal transplantation. The test quantifies donor-reactive or activated T cells (CD154/CD40L expression) — typically by flow cytometry or other immunologic assay — to help assess cellular alloimmune activation related to kidney transplant status or suspected rejection.",
+  "clinical_context": "This assay is used in the management of kidney transplant patients to detect or monitor T‑cell–mediated alloimmune activation. It can be ordered when there is clinical suspicion of acute or chronic rejection, when adjusting immunosuppression, or as part of immunologic risk stratification pre‑ or post‑transplant. Results are interpreted alongside creatinine trends, donor-specific antibody testing, and biopsy findings to guide clinical decisions.",
+  "common_use_cases": [
+    "Evaluation of a rising serum creatinine in a kidney transplant recipient to help determine likelihood of T‑cell–mediated rejection.",
+    "Monitoring immune activation during tapering of immunosuppression to detect subclinical donor-reactive T‑cell responses.",
+    "Pre‑transplant immunologic risk assessment in sensitized candidates to estimate cellular reactivity to a potential donor.",
+    "Surveillance in high‑risk transplant recipients (recurrent rejection history or nonadherence) to inform early intervention."
+  ],
+  "example_scenarios": [
+    "A 45‑year‑old kidney transplant recipient presents 3 months post‑transplant with a gradual creatinine rise from baseline 1.2 to 1.8 mg/dL. The clinician orders a CD154+ T‑cell assay (0018M) to assess for T‑cell activation while arranging biopsy to confirm rejection.",
+    "A 60‑year‑old recipient undergoing planned reduction of immunosuppression has a baseline and on‑taper CD154+ assay performed to detect emerging donor‑reactive T‑cell responses and guide whether the taper can continue safely.",
+    "A sensitized transplant candidate being considered for a specific donor is tested with a CD154+ assay to estimate cellular alloimmune risk in addition to donor‑specific antibody testing prior to transplant decision-making."
+  ],
+  "related_diagnoses": [
+    "Z94.0 — Kidney transplant status",
+    "T86.10 — Complication of kidney transplant, unspecified (includes rejection)",
+    "T86.11 — Kidney transplant rejection (specific subcodes as applicable)",
+    "N18.9 — Chronic kidney disease, unspecified (for pre/post‑transplant CKD context)",
+    "Z48.21 — Encounter for aftercare following kidney transplant"
+  ],
+  "billing_considerations": "This is a specialized immunologic laboratory assay; many payers treat novel or proprietary immunologic assays as limited‑coverage or investigational—prior authorization may be required. Verify whether the payer recognizes 0018M (some payers require a PLA/unique molecular test code or may request an unlisted lab code). The test must be performed in a CLIA‑certified laboratory; separate professional (interpretation) and technical components may exist and should be billed accordingly (if applicable). Common denials occur for lack of documented medical necessity, missing physician order, or if payer deems the assay experimental. Avoid billing this test bundled into other panel codes if the lab has a unique test code; conversely, ensure you are not duplicating billing if a payer requires a different code mapping.",
+  "documentation_requirements": "Medical record must include a dated physician order or electronic standing order specifying the test and clinical indication, documentation of transplant status and current signs/symptoms (e.g., rise in creatinine, biopsy results, DSA status), relevant prior test results (creatinine trend, DSA, prior CD154 results if used for comparison), CLIA certificate for performing lab (or copy available on request), specimen collection date/time and handling, the laboratory report with method (e.g., flow cytometry), numeric result and interpretation, and any clinical correlation or planned management changes based on the result.",
+  "common_modifiers": [
+    "26 — Professional component (use if billing interpretation separate from technical lab component)",
+    "TC — Technical component (use if billing only the lab processing/assay component)",
+    "91 — Repeat clinical diagnostic test (use when the exact same test is repeated on the same day for verification)",
+    "59 or X{EPSU} — Distinct procedural service (rare; only if another unrelated lab or procedure on same date requires separation and payer allows)"
+  ],
+  "frequency_limitations": "There is no universal national Medicare frequency rule for this specific assay; frequency is determined by medical necessity and payer policy. Many payers will limit serial testing to situations with new clinical change (e.g., change in creatinine, immunosuppression adjustment) and may deny routine surveillance without documented indication. Prior authorization or review of local coverage determinations (LCDs) is recommended for repeat or preemptive testing.",
+  "typical_settings": [
+    "Hospital outpatient laboratory (transplant center)",
+    "Reference/specialty immunology laboratories",
+    "Inpatient hospital laboratory (for hospitalized transplant patients)",
+    "Ambulatory transplant clinic with send‑out to a CLIA‑certified reference lab"
+  ]
+}

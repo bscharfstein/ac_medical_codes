@@ -1,0 +1,39 @@
+{
+  "code": "0258U",
+  "short_description": "Ai psor mrna 50-100 gen alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0258U is a Proprietary Laboratory Analyses (PLA) code for a multigene mRNA expression algorithm (approximately 50–100 genes) developed to evaluate psoriasis-related biology. The test analyzes a defined panel of mRNA transcripts and applies an algorithmic score to aid in diagnosis, prognosis, or prediction of therapeutic response for patients with suspected or established psoriasis.",
+  "clinical_context": "This test is used in dermatology and rheumatology to characterize molecular signatures of psoriatic disease — for example to support a diagnosis when clinical presentation is ambiguous, to stratify disease severity, or to predict likelihood of response to specific systemic or biologic therapies. Results are intended to inform clinical decision-making (choice of therapy, need for escalation) rather than replace histopathology or clinical assessment.",
+  "common_use_cases": [
+    "Evaluation of a patient with an atypical scaly rash where psoriasis vs eczematous/psoriasiform dermatitis is uncertain",
+    "Baseline molecular profiling prior to initiation of biologic therapy to help predict likelihood of response",
+    "Assessment in patients with moderate-to-severe psoriasis who have failed topical/phototherapy to guide systemic therapy selection",
+    "Enrollment or stratification biomarker for clinical trials of psoriasis therapies"
+  ],
+  "example_scenarios": [
+    "A 42-year-old with chronic, scaly plaques on extensor surfaces and an equivocal biopsy: clinician orders the 50–100 gene mRNA algorithm to support the diagnosis of plaque psoriasis and help justify systemic therapy.",
+    "A 55-year-old with long-standing plaque psoriasis who failed two TNF inhibitors: the dermatologist orders the mRNA algorithm to evaluate molecular markers predictive of response to an IL-17 vs IL-23 inhibitor to guide next-line biologic selection.",
+    "A 30-year-old with a diffuse erythematous scaly eruption after medication exposure where the differentiation between drug eruption and psoriasis is unclear; the multigene test is ordered to provide additional molecular evidence supporting psoriasis."
+  ],
+  "related_diagnoses": [
+    "L40.0 — Psoriasis vulgaris",
+    "L40.9 — Psoriasis, unspecified",
+    "L40.8 — Other psoriasis (e.g., guttate, pustular when used clinically)",
+    "M07.0 — Distal interphalangeal psoriatic arthropathy (psoriatic arthritis subtypes)",
+    "L41.9 — Psoriasiform dermatitis, unspecified"
+  ],
+  "billing_considerations": "0258U is a PLA code and should be billed as a laboratory test code; coverage, reimbursement, and coding acceptance vary by payer. Many commercial and government payers treat new PLA/LDT tests as requiring prior authorization or explicit medical necessity documentation and may deny as experimental/investigational if evidence is insufficient. Ensure the performing laboratory is CLIA-certified and that the lab’s CPT/PLA code and NPI are used correctly on claims. Common denials arise from missing/insufficient documentation of why the test was needed, billing with an incompatible specimen or POS, or using an incorrect diagnosis code. Check payer-specific policies for bundling rules — some payers may bundle specialty molecular tests with other pathology services or deny if submitted with certain panel codes. If the test is sent to a reference lab, use the appropriate reference-lab billing modifier or billing pathway per payer rules.",
+  "documentation_requirements": "Signed physician order with clinical indication; relevant history and physical exam findings supporting suspicion of psoriasis or rationale for predictive testing (e.g., prior therapy failures); documentation of prior treatments and why results will affect management; specimen type, collection date/time, and chain-of-custody as required by the performing lab; copy of test result and interpretation in the medical record; informed consent or genetic counseling note if payer requires for molecular/biomarker testing.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory: when the testing laboratory is an independent outside/reference lab and payer requires reporting of this modifier",
+    "91 — Repeat clinical diagnostic laboratory test: when an identical test is repeated on the same day for validation or confirmation per payer rules (use sparingly and with documentation)",
+    "59 — Distinct procedural service: rarely used for lab tests but may be applied when payer requires evidence that services are separate and distinct (use with caution and justification)"
+  ],
+  "frequency_limitations": "Frequency limits are payer-specific; many payers only cover molecular/proprietary tests once per clinical episode or once every 6–12 months unless there is new clinical information showing the test will change management. Medicare and some commercial payers may require demonstration that test results will alter patient care (medical necessity). Prior authorization is commonly required; multiple identical tests without clear justification are likely to be denied.",
+  "typical_settings": [
+    "Reference clinical molecular laboratories (outside pathology labs)",
+    "Hospital outpatient laboratories with a molecular diagnostics service",
+    "Specialty dermatology or rheumatology clinics (specimen collected in clinic and sent out)",
+    "Academic medical centers involved in psoriasis research or specialized care"
+  ]
+}

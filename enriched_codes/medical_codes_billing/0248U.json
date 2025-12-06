@@ -1,0 +1,39 @@
+{
+  "code": "0248U",
+  "short_description": "Onc sphrd cell cul 12 rx pnl",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0248U is a Proprietary Laboratory Analysis (PLA) code used to report an in vitro tumor cell spheroid culture drug response panel that assesses sensitivity/resistance of a patient’s tumor cells to up to 12 chemotherapeutic or targeted agents. The assay grows patient-derived tumor cells as 3‑D spheroids and measures viability or response metrics after exposure to each agent to generate a ranked panel intended to inform systemic therapy selection.",
+  "clinical_context": "This service is performed in the precision oncology context to provide functional chemosensitivity data complementary to genomic profiling when selecting systemic therapies for patients with solid tumors—particularly recurrent, metastatic, or refractory disease. It can help oncologists prioritize cytotoxic, targeted, or combination regimens when standard options are limited or when genomic results do not clearly predict drug response.",
+  "common_use_cases": [
+    "Patient with metastatic solid tumor and multiple prior lines of therapy where standard options are exhausted and individualized drug sensitivity data may guide next-line therapy.",
+    "Recurrent ovarian or platinum-resistant gynecologic malignancy where selection among several chemotherapy options is uncertain.",
+    "Patient with a tumor lacking actionable genomic targets, where a functional assay may help choose among standard chemotherapies or off‑label agents."
+  ],
+  "example_scenarios": [
+    "A 62-year-old woman with high-grade serous ovarian carcinoma that progressed after platinum-based chemotherapy. The clinician orders the spheroid 12-drug panel to evaluate sensitivity to alternative agents before choosing salvage chemotherapy.",
+    "A 58-year-old man with metastatic colorectal adenocarcinoma who progressed on FOLFOX and irinotecan; tumor tissue is submitted for spheroid culture testing to compare activity of several cytotoxic and targeted agents to help select next-line therapy.",
+    "A 47-year-old woman with recurrent triple‑negative breast cancer with limited standard options; an oncology team requests the 12‑agent spheroid panel to inform off-label chemotherapy selection and clinical-trial consideration."
+  ],
+  "related_diagnoses": [
+    "C18.9 - Malignant neoplasm of colon, unspecified (metastatic colorectal cancer)",
+    "C50.912 - Malignant neoplasm of right female breast, lobular, unspecified (breast cancer)",
+    "C34.90 - Malignant neoplasm of unspecified part of unspecified bronchus or lung (non-small cell lung cancer)",
+    "C56.9 - Malignant neoplasm of ovary, unspecified (ovarian cancer)",
+    "C71.9 - Malignant neoplasm of brain, unspecified (selected solid tumor testing when indicated)"
+  ],
+  "billing_considerations": "0248U is a PLA (proprietary laboratory) code; payer recognition and coverage vary widely. Many commercial payers and Medicare contractors may consider functional chemosensitivity assays investigational and may deny as not medically necessary—obtain prior authorization where possible. Do not unbundle this panel by billing multiple single‑agent laboratory codes; ensure correct PLA code is used. Confirm whether the payer requires submission with a specific ICD‑10 that supports medical necessity (e.g., metastatic/refractory malignancy). Common denial reasons include lack of documented prior therapies, absence of clinical indication of refractory disease, or classification of the test as investigational. Verify whether the performing lab bills as the technical component only or as a single global laboratory service—some payers require modifier 90 if a reference lab performs the test.",
+  "documentation_requirements": "Order with clinical indication (diagnosis, site of primary tumor, stage, and reason for testing), detailed treatment history including prior systemic therapies and responses, specimen source and collection date, pathology report confirming tumor tissue or viable tumor cells, documentation of informed consent if required by institution/payer, CLIA/CAP certification of performing laboratory, and the laboratory report with methods, results for each agent tested, interpretation, and recommended clinical implications.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory; use if the performing laboratory differs from billing entity",
+    "91 - Repeat clinical diagnostic laboratory test; use when a repeat assay is performed for the same patient within a defined interval",
+    "TC / 26 - Technical component / professional component; rarely used for PLA codes but apply if payer requires split billing between performing lab (TC) and physician interpretation (26)",
+    "59 - Distinct procedural service; rarely applicable but used when a distinct, separate lab procedure is performed on the same date that is not normally bundled"
+  ],
+  "frequency_limitations": "There is no universal Medicare frequency limitation specific to 0248U, but many payers restrict use to once per episode of care or only when there is disease progression or change in therapeutic strategy. Coverage is often conditional on documented prior therapies and clinical indication; repeat testing typically requires evidence of new progression or new lesion and justification of medical necessity. Always check individual payer policy for prior authorization and frequency rules.",
+  "typical_settings": [
+    "Reference/central specialty molecular oncology laboratories",
+    "Academic medical center pathology or translational medicine laboratories",
+    "Hospital outpatient laboratory/oncology infusion centers (specimen collection)",
+    "Commercial diagnostic laboratories offering proprietary functional oncology assays"
+  ]
+}

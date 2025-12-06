@@ -1,0 +1,53 @@
+{
+  "code": "72146",
+  "short_description": "Mri chest spine w/o dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 72146 describes a magnetic resonance imaging (MRI) study of the thoracic spine performed without intravenous contrast (non-contrast MRI). The code represents a full MRI exam of the thoracic spinal region using MR sequences to evaluate vertebrae, intervertebral discs, spinal canal, spinal cord and paraspinal soft tissues without administration of gadolinium-based contrast agents.",
+  "clinical_context": "A non-contrast thoracic spine MRI is performed to evaluate causes of thoracic back pain, radicular symptoms, neurologic deficits, suspected spinal cord pathology (compression, demyelination), infection, or metastatic disease. It plays a key role in diagnosis, surgical planning, and monitoring progression or response to treatment when cross-sectional soft-tissue detail or spinal cord assessment is required and contrast is not indicated or necessary.",
+  "common_use_cases": [
+    "Evaluation of thoracic back pain or thoracic radiculopathy when plain radiographs are non-diagnostic",
+    "Assessment of suspected spinal cord compression, myelopathy, or demyelinating disease (e.g., multiple sclerosis) where non-contrast sequences can demonstrate cord lesions",
+    "Workup of new or progressive neurologic deficits (sensory changes, weakness, gait disturbance) localized to the thoracic spine",
+    "Surveillance or staging in cancer patients with new mid‑back pain to evaluate for vertebral metastasis when contrast is not required or contraindicated",
+    "Follow-up of known degenerative disease (disc herniation, stenosis) where prior imaging establishes baseline and contrast is not needed"
+  ],
+  "example_scenarios": [
+    "A 52-year-old patient presents with 6 weeks of progressive mid‑back pain radiating around the chest and new numbness in the legs. Plain x‑rays are unremarkable — MRI thoracic spine without contrast (72146) is ordered to evaluate for disc herniation or cord compression.",
+    "A 68-year-old with history of lung cancer develops new focal mid‑thoracic pain; the oncologist orders a non-contrast thoracic spine MRI to screen for vertebral metastasis (contrast withheld due to renal insufficiency).",
+    "A 29-year-old with new gait instability and suspected demyelinating disease undergoes MRI thoracic spine without contrast to look for intramedullary plaques consistent with multiple sclerosis."
+  ],
+  "related_diagnoses": [
+    "Thoracic back pain / dorsalgia (eg, thoracic dorsalgia)",
+    "Thoracic radiculopathy / radiculopathy of thoracic region",
+    "Intervertebral disc disorder of thoracic region (degenerative or herniated disc)",
+    "Spinal cord compression / myelopathy",
+    "Suspected vertebral metastasis or spinal infection (osteomyelitis/discitis)"
+  ],
+  "billing_considerations": "Verify payer policy and prior authorization requirements before scheduling—MRI is commonly subject to prior auth. If both non-contrast and contrast-enhanced imaging are performed, billers must report the appropriate code(s) per CPT and payer rules; some payers require a single code for 'with and without contrast' studies or will bundle the non-contrast into the combined study. Use of professional (26) and technical (TC) component modifiers is appropriate when interpretation and technical components are billed separately. Common denials stem from insufficient documentation of medical necessity, missing prior authorization, inappropriate use when a lower-cost modality (x‑ray/CT) is indicated, or billing non-contrast and contrast studies in a manner that payers consider unbundled. Check for local coverage determinations (LCDs) or national coverage articles that may limit frequency or require conservative therapy trials for certain indications.",
+  "documentation_requirements": "The medical record should contain: a written imaging order with date, specific clinical indication and relevant symptoms/signs; focused history and physical exam findings that justify MRI (neurologic deficits, focal pain, trauma details); prior imaging reports if applicable and rationale for MRI rather than other modalities; documentation of contraindications to contrast if contrast is not used; and final radiology report with technique, sequences performed, comparison studies, findings, and interpretation signed by the interpreting physician. For services requiring prior authorization, keep authorization number and supporting documentation in the record.",
+  "common_modifiers": [
+    {
+      "modifier": "26",
+      "when_to_use": "Professional component — use when billing only the physician interpretation of the MRI."
+    },
+    {
+      "modifier": "TC",
+      "when_to_use": "Technical component — use when billing only the technical portion (equipment, technologist) of the MRI."
+    },
+    {
+      "modifier": "59",
+      "when_to_use": "Distinct procedural service — may be used if two separately identifiable and distinct procedures are performed the same day (use cautiously and only when documentation supports separate, distinct services). Consider payer-preferred RT/LT or X0–XE–XS–XP modifiers per guidance."
+    },
+    {
+      "modifier": "76/77",
+      "when_to_use": "Repeat procedure by same physician (76) or different physician (77) during the same day/session when clinically appropriate and documented."
+    }
+  ],
+  "frequency_limitations": "Medicare and many commercial payers may require prior authorization and may limit repeat MRI studies within certain timeframes unless there is new or worsening clinical information. Some LCDs require documentation of failed conservative therapy for non‑urgent low back conditions before advanced imaging; analogous payer rules may apply for thoracic spine imaging — always review payer-specific LCD/NCD and prior authorization policies. Repeating an MRI without documented change in clinical status is a common reason for denial.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding outpatient imaging center / MRI center",
+    "Ambulatory care centers with MRI capability",
+    "Large multispecialty physician offices that maintain in‑house MRI equipment"
+  ]
+}

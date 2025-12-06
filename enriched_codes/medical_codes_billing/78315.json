@@ -1,0 +1,41 @@
+{
+  "code": "78315",
+  "short_description": "Bone imaging 3 phase",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78315 describes a three‑phase radionuclide bone imaging study (nuclear medicine bone scan) that includes dynamic flow (perfusion), immediate blood‑pool (soft tissue) images, and delayed (bone) static images. The procedure uses an injected radiopharmaceutical (commonly 99mTc‑labeled phosphate/phosphonate compounds) and provides physiologic information about bone perfusion and osteoblastic activity to localize infection, occult fracture, inflammation, or other bone pathology.",
+  "clinical_context": "Three‑phase bone imaging is performed when physiologic assessment of bone blood flow and bone turnover is needed in addition to anatomic imaging. It is commonly used to evaluate suspected osteomyelitis, occult or stress fractures not seen on radiographs, painful or loosening joint prostheses (to help differentiate infection from aseptic loosening), and regional inflammatory conditions such as complex regional pain syndrome (CRPS). It complements x‑ray, CT, or MRI by providing functional information that can change management (e.g., guide biopsy, direct surgical planning, or support diagnosis of infection).",
+  "common_use_cases": [
+    "Evaluation for osteomyelitis (especially in diabetic foot or when MRI is contraindicated or equivocal)",
+    "Investigation of suspected occult fracture or stress fracture when radiographs are negative",
+    "Assessment of painful or potentially infected orthopedic prosthesis to help differentiate infection vs aseptic loosening",
+    "Localization of site(s) of increased bone turnover in multifocal bone pain or metabolic bone disease",
+    "Workup of regional pain syndromes (e.g., suspected CRPS) when clinical exam and other imaging are inconclusive"
+  ],
+  "example_scenarios": [
+    "Diabetic patient with a nonhealing plantar ulcer and deep soft tissue infection suspected — three‑phase bone scan is ordered to evaluate for underlying osteomyelitis when plain x‑rays are inconclusive.",
+    "Young athlete with persistent localized ankle pain after inversion injury; radiographs are normal — three‑phase bone imaging is used to detect a stress fracture with increased perfusion and early bone turnover.",
+    "Patient months after total hip arthroplasty with increasing pain and elevated inflammatory markers — three‑phase bone scan performed to help distinguish prosthetic infection (increased blood‑pool uptake) from simple aseptic loosening."
+  ],
+  "related_diagnoses": [
+    "Osteomyelitis (ICD‑10: M86.*) or suspected bone infection",
+    "Occult or stress fracture (site‑specific S‑codes or M84.* as applicable)",
+    "Prosthetic joint complications/loosening or infection (T84.*)",
+    "Complex regional pain syndrome / reflex sympathetic dystrophy (CRPS) (G90.5x)",
+    "Unexplained localized bone pain or inflammatory bone disorders (e.g., sacroiliitis, degenerative disease)"
+  ],
+  "billing_considerations": "CPT 78315 is a nuclear medicine procedure; charges often are separated into professional (interpretation) and technical (facility, radiopharmaceutical, camera) components — use modifier 26 for professional component and TC for technical component when required by payer. Radiopharmaceuticals and their supplies may be billed separately using appropriate HCPCS A‑codes (payer dependent) or may be bundled; verify payer policy. SPECT or SPECT/CT performed in addition to planar three‑phase imaging is billed with their specific SPECT/SPECT‑CT CPT codes (not 78315) and may require modifiers or documentation to show separate and distinct services. Common denials arise from missing documentation of the three phases (flow, blood‑pool, delayed), lack of medical necessity, duplicate imaging, or failure to use correct component modifiers. Prior authorization may be required by some payers for infection/osteomyelitis workups or repeat studies.",
+  "documentation_requirements": "Medical record should include a signed order with clinical indication and relevant history, signed nuclear medicine report with interpretation and conclusion, documentation of radiopharmaceutical name and dose administered, injection and image acquisition times, confirmation that all three phases were obtained (flow/perfusion, blood‑pool, delayed/static), images retained in PACS, comparison studies if available, and any correlation with other imaging. For repeat or multiple studies, clinical justification for repeat imaging must be documented.",
+  "common_modifiers": [
+    "26 — Professional component (interpretation) when billed separately",
+    "TC — Technical component (equipment, radiopharmaceutical, technologist) when billed separately",
+    "59 (or X{E|P|S} modifiers per payer) — Distinct procedural service when a separate imaging procedure is performed the same day (use sparingly and only with clear documentation)",
+    "RT / LT — Right / Left laterality when a payer requires laterality reporting (many bone scans are whole‑body or site‑specific; apply only when appropriate)"
+  ],
+  "frequency_limitations": "No single national frequency rule for 78315, but Medicare LCDs and commercial payers may require demonstration of medical necessity for repeat studies and may restrict routine repeat scans (commonly require new/worsening signs, change in clinical status, or interval treatment to justify repeat imaging). Some payers require prior authorization for infection workups or for SPECT/SPECT‑CT add‑ons. Check local payer policies for specific time limits (e.g., a new study within 30–90 days often requires justification).",
+  "typical_settings": [
+    "Hospital outpatient radiology / nuclear medicine department",
+    "Freestanding imaging center with nuclear medicine capabilities",
+    "Inpatient hospital (nuclear medicine consults for infection or fracture workup)",
+    "Large physician practices or orthopedic clinics that maintain nuclear medicine services"
+  ]
+}

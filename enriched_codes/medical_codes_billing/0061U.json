@@ -1,0 +1,39 @@
+{
+  "code": "0061U",
+  "short_description": "Tc meas 5 bmrk sfdi m-s alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0061U is a proprietary clinical laboratory (PLA) code for an assay that measures a panel of five specified biomarkers using SFDI (spatial‑frequency domain imaging) with multi‑spectral analysis to generate a quantitative result or composite metric. The code describes the laboratory measurement/analysis method rather than a generic chemistry or pathology test and represents a specific manufacturer/laboratory test with its own intended use and algorithm.",
+  "clinical_context": "This assay is used when clinicians need a quantitative multi‑biomarker assessment derived from SFDI multi‑spectral analysis to aid diagnosis, prognosis, or monitoring of disease processes where tissue optical/biochemical properties or defined molecular biomarkers are informative (for example wound perfusion/healing, tumor margin assessment, or treatment response monitoring). Its role is as an adjunctive laboratory/imaging biomarker test that supports clinical decision making; clinical utility and medical necessity must be documented per payer policy.",
+  "common_use_cases": [
+    "Objective assessment of tissue perfusion and viability in chronic non‑healing wounds (e.g., diabetic foot ulcer) to guide debridement or revascularization decisions",
+    "Pre‑operative or intra‑operative assessment of tumor margins or skin lesion characterization where multi‑spectral biomarker patterns inform resection extent",
+    "Monitoring response to vascular or anti‑angiogenic therapies by quantifying changes in perfusion/biomarker signature over time",
+    "Adjunctive diagnostic evaluation when standard imaging or single biomarker tests are inconclusive and a multi‑parameter SFDI analysis is indicated"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old patient with diabetes and a 3‑month non‑healing plantar foot ulcer is evaluated for revascularization; the clinician orders the 5‑biomarker SFDI panel to quantify tissue oxygenation and perfusion to determine likelihood of healing and to prioritize vascular intervention.",
+    "A 55‑year‑old patient with a suspicious pigmented skin lesion on the forearm undergoes preoperative evaluation; the provider orders the SFDI 5‑biomarker panel to better delineate lesion characteristics and assist surgical planning for margin width.",
+    "A 68‑year‑old patient with a diagnosed solid tumor receiving anti‑angiogenic therapy is followed with serial SFDI multi‑spectral biomarker testing to document biological response and help decide on continuing or changing systemic therapy."
+  ],
+  "related_diagnoses": [
+    "L97.4 (Non‑pressure chronic ulcer of other part of foot with unspecified severity)",
+    "E11.621 (Type 2 diabetes mellitus with foot ulcer)",
+    "C44.9 (Other and unspecified malignant neoplasm of skin)",
+    "I70.213 (Atherosclerosis of native arteries of the extremities with intermittent claudication, bilateral legs)",
+    "R93.5 (Abnormal findings on diagnostic imaging of other specified body structures) - when used as an imaging biomarker adjunct"
+  ],
+  "billing_considerations": "0061U is a PLA/proprietary lab code—payors may treat it as experimental/investigational unless there is positive coverage policy or published clinical utility. Confirm that the performing laboratory is CLIA‑certified for the complexity of the test. Verify payer-specific coverage and prior‑authorization requirements before testing. PLA codes may be denied if the medical record lacks clear medical necessity, if an alternative covered test already exists, or if the test is considered investigational. Do not bill laboratory CPT codes with professional (26) or technical (TC) modifiers inappropriately—most clinical diagnostic lab tests are billed by the performing lab as a single line item. Be aware of potential bundling with other lab/imaging services per NCCI edits or local coverage determinations (LCDs).",
+  "documentation_requirements": "Medical record should include: (1) the specific test name and CPT code 0061U ordered, (2) clear clinical indication and rationale demonstrating medical necessity (symptoms, prior tests, and treatment decision to be influenced by result), (3) specimen type, collection date/time and handling, (4) result report with numeric values and interpretive comment, (5) ordering provider signature and date, and (6) documentation of any prior conservative management or prior tests if required by payer policy. If testing is for research or investigational purposes, document consent and trial identifiers as applicable.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory: when the specimen is sent to an outside laboratory that performs the test (use per payer rules)",
+    "91 — Repeat clinical diagnostic laboratory test: when an identical test is repeated on the same day to confirm a result or after an intervention (use per payer time limits)",
+    "QW — CLIA waived test: only applicable if the specific test has a CLIA waived designation (unlikely for complex SFDI assays; include only if applicable)"
+  ],
+  "frequency_limitations": "Coverage and allowable frequency vary by payer. Medicare and many commercial payers require documented medical necessity for repeats; some payers limit repeats to cases where management will be altered. There may be no national Medicare LCD specifically covering this PLA—local MACs may adjudicate by local policy. Prior authorization is commonly required when the test is high cost or labeled investigational. Repeats without new clinical indication are frequent denial reasons.",
+  "typical_settings": [
+    "Independent clinical reference laboratory (performed and billed by the lab)",
+    "Hospital outpatient laboratory or imaging‑lab hybrid (hospital outpatient department billing)",
+    "Specialty clinics (e.g., wound care center or dermatology clinic) that send specimens to a reference lab",
+    "Academic medical centers for specialized diagnostic or intra‑operative use"
+  ]
+}

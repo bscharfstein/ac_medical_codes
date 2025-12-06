@@ -1,0 +1,41 @@
+{
+  "code": "0050U",
+  "short_description": "Trgt gen seq dna 194 genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0050U is a proprietary/temporary laboratory code that describes targeted genomic sequencing of a panel of 194 genes. It represents a next‑generation sequencing (NGS) multi‑gene panel that interrogates a defined set of genes for sequence variants (single nucleotide variants and small indels) and may include reporting of clinically actionable mutations for hereditary cancer predisposition or tumor profiling depending on the test design.",
+  "clinical_context": "This multi‑gene targeted sequencing panel is used to identify pathogenic or likely pathogenic variants that influence diagnosis, prognosis, therapeutic selection, or genetic risk assessment. Clinically it is applied in oncology for tumor profiling to match patients with targeted therapies or clinical trials and in germline testing when evaluation for hereditary cancer syndromes or other genetic conditions is indicated. Results are typically integrated with pathology, clinical findings, and genetic counseling to guide patient management.",
+  "common_use_cases": [
+    "Hereditary cancer risk assessment in a patient with strong personal or family history of cancer (multi‑gene germline panel).",
+    "Somatic tumor profiling of a solid tumor to identify actionable mutations for targeted therapies or trial eligibility.",
+    "Cases of advanced, recurrent, or metastatic cancer where broad genomic profiling is needed to guide systemic therapy choices.",
+    "Patients with atypical cancer presentations or multiple primary tumors where comprehensive sequencing can clarify etiology.",
+    "When prior single‑gene testing was negative and a broader panel is indicated to find less common variants."
+  ],
+  "example_scenarios": [
+    "A 42‑year‑old woman with triple‑negative breast cancer and a family history of ovarian cancer — the oncologist orders a 194‑gene panel to evaluate for hereditary cancer predisposition and potential somatic targets for therapy.",
+    "A 65‑year‑old man with metastatic colorectal cancer that progressed on standard therapy — tumor tissue is sent for the 194‑gene NGS panel to identify actionable somatic mutations (e.g., KRAS/NRAS, BRAF, HER2) for targeted treatment or trial enrollment.",
+    "A 30‑year‑old patient with multiple early‑onset primary tumors (melanoma and colorectal) where a comprehensive germline panel is ordered to evaluate for an underlying hereditary cancer syndrome."
+  ],
+  "related_diagnoses": [
+    "Z15.01 (Genetic susceptibility to malignant neoplasm of breast)",
+    "Z80.3 (Family history of breast cancer)",
+    "C50.919 (Malignant neoplasm of unspecified site of right breast)",
+    "C18.9 (Malignant neoplasm of colon, unspecified)",
+    "C34.90 (Malignant neoplasm of unspecified part of unspecified bronchus or lung)"
+  ],
+  "billing_considerations": "0050U is a proprietary/temporary (U‑code) laboratory code and payer acceptance varies; many payers require prior authorization or have specific molecular testing policies. Some payers do not recognize U‑codes and may require billing under established molecular pathology CPT codes (81400–81408, 81432–81445, 81470–81479, or 81479 unlisted molecular pathology) or a lab‑specific PLA code — check payer policy. Common denial reasons include lack of documented medical necessity (insufficient family/personal history), absence of prior authorization, testing ordered for routine screening without indication, or duplicate testing when an equivalent panel was recently performed. Also confirm whether the test is billed by the performing laboratory (technical component) or split billed and whether the payer requires pre‑test genetic counseling documented.",
+  "documentation_requirements": "Medical record must include a clear clinical indication and medical necessity (history of personal and/or family cancer, staging or treatment rationale), the specific test ordered (name of the 194‑gene panel or manufacturer), informed consent for genetic testing when required, documentation of pre‑ or post‑test genetic counseling if required by payer, specimen type and collection date, and the final laboratory report with interpretation. If the test is for somatic tumor profiling, include pathology report and tumor content assessment. Retain documentation of prior authorizations and any communications with the payer.",
+  "common_modifiers": [
+    "TC — technical component (if the ordering facility bills only the technical component and payer allows splitting)",
+    "26 — professional component (if a separate professional component is billed for interpretations or consults)",
+    "90 — reference (outside) laboratory (used by some payers/providers to indicate test performed by an outside lab)",
+    "91 — repeat clinical diagnostic laboratory test (when a repeat run of the same test on the same date is justified)"
+  ],
+  "frequency_limitations": "Frequency and coverage are payer‑specific. Many commercial and Medicare policies cover broad NGS panels when medically necessary and may limit repeat testing (commonly no repeat within 12 months unless new clinical indication or tumor evolution). Some payers restrict hereditary panels to once per lifetime or require that panels be used only after single‑gene testing is non‑diagnostic. Always obtain prior authorization when required and document medical necessity to avoid denials.",
+  "typical_settings": [
+    "Hospital outpatient laboratory or pathology department",
+    "Reference clinical laboratory / commercial molecular diagnostics lab",
+    "Oncology clinic or cancer center (ordering and coordination)",
+    "Genetic counseling clinic or specialized hereditary cancer program"
+  ]
+}

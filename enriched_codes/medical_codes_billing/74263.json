@@ -1,0 +1,40 @@
+{
+  "code": "74263",
+  "short_description": "Ct colonography screening",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 74263 represents a screening computed tomographic (CT) colonography—also called a virtual colonoscopy—performed to evaluate the colon for polyps and colorectal cancer in asymptomatic patients. The code denotes the imaging procedure including image acquisition, post-processing (including 2D/3D reconstructions) and diagnostic interpretation/report when performed for screening purposes.",
+  "clinical_context": "CT colonography is performed as a noninvasive alternative to optical colonoscopy for colorectal cancer screening or when optical colonoscopy is incomplete or contraindicated. It can detect polyps and masses within the colon and is used in preventive care pathways to identify patients who need follow-up diagnostic colonoscopy and possible polypectomy. Its role is primarily screening in average- or selected increased-risk patients who cannot or will not undergo conventional colonoscopy.",
+  "common_use_cases": [
+    "Average-risk asymptomatic adult undergoing colorectal cancer screening who prefers a noninvasive test",
+    "Patient with incomplete or failed optical colonoscopy where visualization of the entire colon is required",
+    "Patients with contraindications to sedation or invasive colonoscopy (cardiopulmonary risk, severe comorbidity)",
+    "Patients who decline conventional colonoscopy but accept CT colonography as a screening option",
+    "Surveillance in patients with prior polyps when CT colonography is an accepted alternative per local payer/guideline policy"
+  ],
+  "example_scenarios": [
+    "A 58-year-old asymptomatic patient with average risk for colorectal cancer requests noninvasive screening; the provider orders CT colonography after counseling on risks and follow-up needs.",
+    "A 67-year-old patient had an incomplete optical colonoscopy due to a tortuous sigmoid colon; CT colonography (74263) is ordered to evaluate the remainder of the colon.",
+    "A 72-year-old with severe COPD and high anesthesia risk declines sedated colonoscopy; CT colonography is performed for colorectal cancer screening and reported under 74263."
+  ],
+  "related_diagnoses": [
+    "Z12.11 - Encounter for screening for malignant neoplasm of colon",
+    "Z86.010 - Personal history of colonic polyps (surveillance use or alternate screening modality consideration)",
+    "Z80.0 - Family history of malignant neoplasm of digestive organs (used when screening earlier or more frequently)",
+    "K63.5 / clinical descriptor: Polyp of colon (when a prior polyp warrants surveillance or alternative imaging)"
+  ],
+  "billing_considerations": "74263 is a radiology/imaging code and payers treat screening CT colonography variably; many commercial plans allow it under specific indications while Medicare coverage policies may restrict or not cover screening CTC — prior authorization is common. Billing must distinguish screening versus diagnostic indication because payer coverage and patient cost-share may differ; some payers require use of a diagnostic code if symptoms or positive stool tests are present. The service may be split-billed (professional component vs technical component) using modifiers 26 and TC. Common denials occur for lack of documented medical necessity (e.g., using it in symptomatic patients without appropriate diagnostic code), missing prior authorization, or performing CTC when a payer explicitly excludes screening CTC. If a polyp is detected, subsequent colonoscopy with removal is a separate, billable procedure; CTC is not a substitute for therapeutic colonoscopy.",
+  "documentation_requirements": "Document the indication (screening vs diagnostic), patient risk assessment and counseling on screening options, informed consent and discussion of potential need for follow-up optical colonoscopy if findings are positive, details of bowel preparation, imaging technique (oral contrast, IV contrast if used, breath-hold instructions), use of any computer-aided detection (CAD), complete radiologist interpretation and comparison to prior studies, and radiation dose. If used as an alternative because colonoscopy was incomplete or contraindicated, document the specific reason (e.g., incomplete colonoscopy, anesthesia risk, patient refusal).",
+  "common_modifiers": [
+    "26 - Professional component (used when physician bills interpretation only)",
+    "TC - Technical component (used when facility/diagnostic imaging center bills equipment, technologist, contrast)",
+    "59 - Distinct procedural service (rare; only if a separate, unrelated procedure is performed and supported by documentation)",
+    "76/77 - Repeat procedure by same/other physician (if a repeat CT colonography is performed same day or within a short interval and is separately reportable)"
+  ],
+  "frequency_limitations": "Clinical guidelines and some payers recommend CT colonography screening intervals of approximately every 5 years when used for routine screening, but payer policies vary. Many payers require medical necessity documentation (e.g., inability to undergo optical colonoscopy or incomplete colonoscopy) for coverage outside routine screening intervals. Prior authorization or specific eligibility criteria (age ranges, risk status) are commonly required—verify individual payer policies.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding imaging center / outpatient imaging clinic",
+    "Ambulatory surgical center imaging (less common)",
+    "Large multi-specialty clinics with radiology services"
+  ]
+}

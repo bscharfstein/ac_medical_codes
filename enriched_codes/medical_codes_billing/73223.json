@@ -1,0 +1,42 @@
+{
+  "code": "73223",
+  "short_description": "Mri joint upr extr w/o&w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 73223 describes a magnetic resonance imaging (MRI) examination of an upper extremity joint (e.g., shoulder, elbow, wrist) performed both without and with intravenous contrast material (i.e., pre- and post-contrast sequences in the same session). It includes acquisition of multiple sequences before contrast administration and repeated sequences after intravenous gadolinium-based contrast to evaluate enhancement characteristics of intra-articular structures, soft tissues, bone marrow and adjacent anatomy.",
+  "clinical_context": "This service is performed when non-contrast MRI alone may be insufficient to characterize pathology — for example to assess active inflammation, infection, tumor, postoperative changes, or to better delineate labral/rotator cuff tears and subtle synovial or marrow enhancement. The addition of IV contrast improves detection of synovitis, abscess, neoplasm, and post-surgical scar versus recurrent tear, and therefore can change management (surgery, antibiotics, biopsy).",
+  "common_use_cases": [
+    "Suspected shoulder labral/SLAP tear where contrast enhancement helps delineate intra-articular pathology.",
+    "Evaluation of suspected septic arthritis or osteomyelitis of an upper extremity joint (to detect synovial enhancement/abscess).",
+    "Assessment of post-operative shoulder or wrist pain to differentiate scar tissue from recurrent tear (contrast highlights active granulation or recurrent tear).",
+    "Characterization of a soft tissue mass or bone lesion adjacent to an upper extremity joint (to assess enhancement pattern).",
+    "Unclear findings on non-contrast MRI or radiographs requiring both pre- and post-contrast sequences for definitive diagnosis."
+  ],
+  "example_scenarios": [
+    "A 28-year-old baseball pitcher with persistent anterior shoulder pain and positive O'Brien's test; prior non-contrast MRI was inconclusive — provider orders MRI of the shoulder without and with IV contrast to evaluate for labral tear and associated synovitis.",
+    "A 62-year-old diabetic patient with increasing swelling, fever, and shoulder pain; to evaluate for septic arthritis vs bursitis, an MRI shoulder without and with contrast is ordered to look for synovial enhancement and abscess.",
+    "A 55-year-old patient with prior rotator cuff repair who has recurrent pain — MRI of the shoulder with and without contrast is performed to distinguish postoperative scar (non-enhancing fibrous tissue) from recurrent tendon tear or infection."
+  ],
+  "related_diagnoses": [
+    "M75.1 - Rotator cuff syndrome / rotator cuff tear (tendinopathy)",
+    "S43.431A - Superior glenoid labrum lesion of right shoulder, initial encounter (labral tear)",
+    "M75.50 / M75.51 - Bursitis of shoulder / bursitis right shoulder (inflammatory pathology)",
+    "M00.9 - Pyogenic arthritis, unspecified (suspected septic joint)",
+    "M19.011 / M19.012 - Primary osteoarthritis of right/left shoulder (degenerative changes prompting evaluation)"
+  ],
+  "billing_considerations": "73223 represents a single MRI service that includes both pre-contrast and post-contrast sequences; do NOT separately bill CPT 73221 (without contrast) and CPT 73222 (with contrast) for the same encounter. Report the professional (26) and technical (TC) components appropriately or billing entity codes depending on who performs interpretation and supplies equipment. Payers vary on billing for contrast agent — some allow separate HCPCS/J-code reporting for the gadolinium agent and/or discarded drug (JW) while many consider contrast included in the technical component; verify payer policy. If an intra-articular arthrogram injection is performed, additional injection and image-guidance codes may be reportable when supported by documentation, but be cautious of bundling rules and use appropriate modifiers (e.g., 59/XS) only when services are distinct and documented. Common denial reasons include lack of documented medical necessity, missing renal function testing for contrast risk, trying to bill both non-contrast and combined contrast codes, incorrect component billing, or missing preauthorization for contrast-enhanced MRI per payer rules.",
+  "documentation_requirements": "Required elements: clinical indication and relevant history supporting medical necessity (e.g., symptoms, prior imaging results); specific joint imaged and laterality (right/left); informed consent for contrast and documentation of allergy history; renal function assessment if indicated (e.g., eGFR within timeframe per facility/payer policy) or documentation of why contrast risk was acceptable; type and amount of contrast administered and time(s) of administration; tech log of sequences obtained (pre- and post-contrast), images retained; final radiology interpretation with comparison to prior studies when available and clear impression. If intra-articular injection/arthrography is performed, document consent, agents, technique, and image guidance details.",
+  "common_modifiers": [
+    "26 - Professional component (used when billing only the physician interpretation)",
+    "TC - Technical component (used when billing only the facility/imaging equipment and technical staff)",
+    "RT / LT - Right or Left (report laterality; preferred over modifier 50 in many payers for radiology services)",
+    "59 or X{EPSU} - Distinct procedural service (use cautiously when injection/arthrography is separately reportable and fully documented as distinct)",
+    "JW - Discarded drug/biological (occasionally used for discarded portion of contrast agent where allowed by payer)"
+  ],
+  "frequency_limitations": "No universal numeric frequency limit, but most payers — including Medicare via local coverage determinations — require documentation of medical necessity for each MRI and may require prior authorization for contrast-enhanced MRI or repeat exams within short intervals. Repeat MRI of the same joint without clear new clinical indication is commonly denied. For patients with significant renal impairment, contrast use may be contraindicated and must be justified; check facility policy and local payer rules.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Independent diagnostic imaging center / outpatient imaging center",
+    "Ambulatory surgery center (if MRI available) or large orthopedic clinics with on-site MRI",
+    "Inpatient hospital (for hospitalized patients needing MRI with contrast)"
+  ]
+}

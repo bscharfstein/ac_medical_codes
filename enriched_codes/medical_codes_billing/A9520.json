@@ -1,0 +1,39 @@
+{
+  "code": "A9520",
+  "short_description": "Tc99 Tilmanocept diag 0.5mci",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9520 is an HCPCS level II code for the radiopharmaceutical technetium-99m tilmanocept (commonly Lymphoseek) used diagnostically; the code is reported per 0.5 millicurie (mCi) of administered activity. It represents the drug/supply component for radiolabeled tilmanocept used in lymphatic mapping and sentinel lymph node localization procedures and is billed in addition to the imaging and/or surgical procedure codes.",
+  "clinical_context": "Tc-99m tilmanocept is used for lymphoscintigraphy and sentinel lymph node mapping to identify the first (sentinel) lymph node(s) draining a primary tumor site (most commonly breast cancer and cutaneous melanoma, also certain head and neck malignancies). Identification of sentinel nodes guides targeted surgical biopsy rather than more extensive lymph node dissection, reducing morbidity while staging disease.",
+  "common_use_cases": [
+    "Preoperative lymphoscintigraphy and intraoperative sentinel lymph node mapping for early-stage breast cancer",
+    "Sentinel lymph node localization for cutaneous melanoma to determine regional nodal staging",
+    "Mapping of sentinel nodes in head and neck cancers (e.g., oral cavity or cutaneous lesions on scalp/face) prior to resection and nodal sampling",
+    "Situations where targeted node biopsy is preferred to full nodal dissection to minimize surgical morbidity"
+  ],
+  "example_scenarios": [
+    "A 58-year-old woman with a newly diagnosed 1.2 cm invasive ductal carcinoma of the right breast scheduled for lumpectomy: nuclear medicine injects Tc-99m tilmanocept preoperatively for lymphoscintigraphy to locate sentinel axillary nodes for targeted biopsy.",
+    "A 45-year-old man with a 0.9 cm superficial melanoma on the left forearm: Tc-99m tilmanocept is injected around the primary lesion on the day of surgery to identify draining sentinel lymph nodes for removal and pathologic staging.",
+    "A 67-year-old patient with a suspicious cutaneous squamous cell carcinoma on the cheek where the surgeon requests preoperative lymphatic mapping using Tc-99m tilmanocept to guide selective nodal biopsy in the parotid/preauricular region."
+  ],
+  "related_diagnoses": [
+    "C50.x — Malignant neoplasm of breast (e.g., C50.912: malignant neoplasm of unspecified site of left female breast)",
+    "C43.x — Malignant melanoma of skin (e.g., C43.9: malignant melanoma, unspecified)",
+    "C44.x — Other malignant neoplasms of skin (e.g., C44.311: basal cell carcinoma of right upper eyelid) — used for high-risk cutaneous lesions",
+    "C00-C14 — Malignant neoplasms of lip, oral cavity and pharynx (head and neck cancers that may require nodal mapping)"
+  ],
+  "billing_considerations": "A9520 is a drug/radiopharmaceutical line item and is typically billed in addition to the nuclear medicine imaging (diagnostic) or operating room (intraoperative localization) CPT codes. Units are reported per 0.5 mCi — ensure units reflect total administered activity (e.g., 1.0 mCi = 2 units). Common payer issues include: missing linkage to an appropriate imaging or surgical CPT, incorrect unit calculation, absence of medical necessity/authorization when required, and failure to document discarded amounts (which may require modifier JW). Confirm payer policy on separate payment for radiopharmaceuticals versus bundled payment in facility claims; some payers consider radiopharmaceuticals separately payable while others bundle them into global procedure payments.",
+  "documentation_requirements": "Medical record must include: indication/clinical reason for lymphatic mapping, dose administered in mCi and number of units billed, drug name (Tc-99m tilmanocept), lot number and NDC when required by payer, route and site of injection, date/time of administration, time of imaging and description of imaging findings (images/reports), name of ordering and performing providers, any discarded amount documented (if reporting JW), and correlation with operative/surgical report if mapping is used to guide intraoperative sentinel node biopsy.",
+  "common_modifiers": [
+    "JW — Drug amount discarded/not administered. Use when portion of prepared radiopharmaceutical is discarded and payer requires reporting of discarded drug.",
+    "59 — Distinct procedural service. Use cautiously if injection/service is separately identifiable from other services on same date (follow payer guidance).",
+    "LT / RT — Left or right. May be used if payer requires laterality reporting for associated procedural codes (not always applicable to the HCPCS drug line itself).",
+    "KX — Used when payer requires attestation of medical necessity or criteria met (apply only per payer rules and local policy)"
+  ],
+  "frequency_limitations": "Most payers authorize tilmanocept for a single sentinel node mapping episode tied to a specific surgical procedure; repeat dosing for the same clinical episode is uncommon and often requires documentation of clinical justification. Prior authorization may be required by some payers; Medicare/local coverage determinations may restrict coverage to appropriate indications (e.g., breast cancer, melanoma). Verify specific payer frequency and medical necessity policies before billing.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department",
+    "Ambulatory surgery center (ASC) when intraoperative mapping performed same day",
+    "Hospital inpatient when mapping is performed prior to planned surgery",
+    "Office-based procedures or physician offices with nuclear medicine capabilities (less common; depends on state/local regulations)"
+  ]
+}

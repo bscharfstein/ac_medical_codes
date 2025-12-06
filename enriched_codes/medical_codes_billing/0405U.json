@@ -1,0 +1,38 @@
+{
+  "code": "0405U",
+  "short_description": "Onc pncrtc 59 mthltn blk mrk",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0405U is a PLA/Proprietary Laboratory Analysis code describing an oncologic pancreatic methylation biomarker assay (short descriptor: \"Onc pncrtc 59 mthltn blk mrk\"). The code is used to report a laboratory test that detects a specific methylation marker or methylation-block panel associated with pancreatic neoplasia, typically performed on tumor tissue or plasma cell‑free DNA to aid diagnosis, prognosis, or disease monitoring.",
+  "clinical_context": "This test is used in the workup of suspected or confirmed pancreatic neoplasms to provide molecular/methylation information that may help distinguish malignant from benign lesions, refine prognosis, guide therapeutic decisions (when linked to actionable biology), or detect minimal residual disease/recurrence. It is an adjunct to imaging, serum tumor markers (e.g., CA 19-9), and histopathology rather than a standalone diagnostic modality.",
+  "common_use_cases": [
+    "Evaluation of an indeterminate pancreatic mass or cyst to help differentiate malignant versus benign pathology when standard imaging/biopsy is inconclusive.",
+    "Molecular profiling of confirmed pancreatic adenocarcinoma to refine prognosis or support therapy selection when methylation markers are part of a validated companion or prognostic panel.",
+    "Monitoring for minimal residual disease or early recurrence using plasma cell‑free DNA methylation patterns after surgical resection or systemic therapy.",
+    "Supplemental testing when pathology indicates atypical/neoplastic changes and additional molecular evidence is required to reach a treatment decision."
+  ],
+  "example_scenarios": [
+    "A 64-year-old with a 2.5 cm pancreatic head lesion on CT and nondiagnostic EUS-FNA cytology; clinician orders the pancreatic methylation block marker assay on the biopsy specimen to help determine malignant potential and inform need for surgical resection.",
+    "A 58-year-old with resected pancreatic adenocarcinoma undergoing surveillance; rising CA 19-9 but negative imaging prompts ordering the plasma methylation assay to evaluate for early molecular recurrence.",
+    "A 70-year-old with multiple pancreatic cysts and indeterminate imaging features; methylation panel on cyst fluid is ordered to provide additional data to guide decisions between surveillance and surgical intervention."
+  ],
+  "related_diagnoses": [
+    "C25.9 - Malignant neoplasm of pancreas, unspecified",
+    "C25.1 - Malignant neoplasm of head of pancreas",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct (common metastatic site from pancreas)",
+    "D37.7 - Neoplasm of uncertain behavior of pancreas"
+  ],
+  "billing_considerations": "0405U is a PLA/proprietary lab test code—coverage, reimbursement, and reporting practice vary by payer. Many payers treat PLA codes as investigational or require explicit medical necessity and prior authorization; Medicare contractors use Local Coverage Determinations (LCDs) for molecular tests—confirm the test-specific LCD/NCD. Common denials occur for: (1) lack of documented medical necessity, (2) use for screening rather than diagnostic/monitoring indication, (3) incorrect specimen type/handling, and (4) billing without required confirmatory pathology or imaging. Check for payer-specific bundling rules with other molecular panels; some payers restrict payment if similar molecular testing was recently performed. If the performing laboratory bills as a reference lab, include the appropriate reference-lab modifier as required by the payer.",
+  "documentation_requirements": "Medical record should include: (1) clear clinical indication for the test (symptoms, imaging findings, or pathology results prompting the test), (2) prior diagnostic tests and why this test is necessary, (3) specimen type and collection/handling details (e.g., tissue block, FFPE, cyst fluid, plasma cfDNA), (4) test order with date and ordering clinician, and (5) final laboratory report with method, result interpretation, and limitations. For payer audit defense, retain pathology/imaging reports and clinician notes linking the test to clinical decision-making.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: used when the performing lab is different from the billing provider (payer-specific acceptance required).",
+    "91 - Repeat clinical diagnostic laboratory test: when repeating the same test on the same patient within a short interval for validation/monitoring (use only if clinically justified and supported by documentation).",
+    "26 / TC - Professional (26) or Technical (TC) component: applicable only if the test's professional and technical components are billed separately by different entities—confirm payer allows split billing for this PLA test."
+  ],
+  "frequency_limitations": "There is no universal Medicare frequency policy for PLA codes; frequency limits are payer- and test-specific. Many payers require documentation demonstrating medical necessity for repeat testing and may limit coverage to one baseline diagnostic test per diagnostic episode or to intervals tied to clinical events (e.g., post-resection surveillance vs. initial diagnosis). Always check the local coverage determination (LCD) or individual payer policy and obtain prior authorization when required.",
+  "typical_settings": [
+    "Independent clinical molecular/reference laboratory",
+    "Hospital outpatient/pathology laboratory (sent-out or performed in-house)",
+    "Academic medical center molecular diagnostics lab",
+    "Specialty clinics (e.g., oncology, gastroenterology) that send specimens to a reference lab"
+  ]
+}

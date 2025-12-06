@@ -1,0 +1,42 @@
+{
+  "code": "70552",
+  "short_description": "Mri brain w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 70552 describes magnetic resonance imaging (MRI) of the brain performed both without and with intravenous contrast material (gadolinium-based agents) in the same encounter, including all required sequences and post-contrast imaging. The code covers the technical acquisition and the professional interpretation of the before-and-after contrast study when billed as a single comprehensive MRI brain service.",
+  "clinical_context": "An MRI brain with and without contrast is used to evaluate intracranial pathology where both non-contrast and contrast-enhanced sequences improve diagnostic accuracy — for example to detect or characterize tumors, infection/abscess, inflammatory/demyelinating disease, breakdown of the blood-brain barrier, and vascular lesions. The combined study helps differentiate lesions seen on non-contrast sequences by assessing enhancement patterns and is an important tool for diagnosis, treatment planning, and follow-up.",
+  "common_use_cases": [
+    "Evaluation and characterization of an intracranial mass or suspected primary brain tumor/metastasis",
+    "Workup of new focal neurologic deficits or seizures where contrast helps identify enhancing lesions (tumor, abscess, encephalitis)",
+    "Surveillance imaging after brain tumor resection or radiation to assess residual tumor vs post-treatment change",
+    "Assessment of suspected inflammatory or demyelinating disease (e.g., multiple sclerosis) when contrast is needed to identify active plaques",
+    "Investigation of unexplained headaches with focal findings or red flags where enhanced imaging is indicated"
+  ],
+  "example_scenarios": [
+    "A 58-year-old patient with progressive focal weakness and an MRI non-contrast sequence showing a suspicious mass. The physician orders MRI brain with and without contrast (70552) to characterize enhancement pattern and aid surgical planning.",
+    "A 34-year-old with new-onset seizures and prior non-diagnostic CT. The neurologist orders MRI brain without and with contrast to evaluate for cortical dysplasia, tumor, or an enhancing lesion that may explain seizures.",
+    "A 45-year-old with known metastatic lung cancer presents for surveillance imaging; MRI brain with and without contrast is ordered to evaluate for new or enlarging enhancing metastatic lesions."
+  ],
+  "related_diagnoses": [
+    "C71.9 (Malignant neoplasm of brain, unspecified)",
+    "G35 (Multiple sclerosis)",
+    "G40.909 (Epilepsy, unspecified, not intractable, without status epilepticus)",
+    "I63.9 (Cerebral infarction, unspecified)",
+    "G06.0 (Intracranial abscess and granuloma) or B99.9/B00-B99 group for CNS infection (as appropriate)"
+  ],
+  "billing_considerations": "70552 is the correct single code when both non-contrast and contrast MRI brain sequences are performed during the same encounter; do not separately bill 70551 (without contrast) and 70553 (with contrast only) for the same anatomic study. Separate reporting may be appropriate only if distinct, separate studies are performed with separate clinical indications and documentation supporting medically necessary separate procedures. The technical and professional components may be split using modifiers -TC and -26 when appropriately reported; many facilities bill the TC and the interpreting physician bills the 26. Prior authorization is commonly required by commercial payers and some Medicare Advantage plans—failure to obtain authorization is a frequent cause of denials. Common denials also occur for lack of documented medical necessity (e.g., routine uncomplicated headache without red flags), missing documentation of contrast contraindications/renal function when required, or incorrect use of contrast-agent supply codes when payer policy prohibits separate contrast billing. When MR angiography or venography is performed, use the appropriate MRA/MRV codes (70544-70549) rather than adding 70552.",
+  "documentation_requirements": "Must include a written order with clinical indication and relevant history, documentation of informed consent for contrast and IV access, pre-procedure screening for contraindications (allergy history, renal function/eGFR if required by policy), the type and dose of contrast agent administered, exact sequences acquired (with and without contrast), comparison studies if available, a dated and signed radiology report with impression and interpretation by the reading physician, and time/date of service. If billing professional and technical components separately, include documentation of the interpreting physician's service and the facility's technical performance.",
+  "common_modifiers": [
+    "26 (Professional component) - used by the interpreting physician when facility bills the technical component separately",
+    "TC (Technical component) - used by the facility or imaging center when billing for equipment/technical portion only",
+    "76 (Repeat procedure by same physician) / 77 (Repeat procedure by another physician) - when an identical procedure is repeated on the same day for technical reasons or complications",
+    "59 (Distinct procedural service) - rarely appropriate; only when two distinct separate imaging procedures were performed that are not normally reported together (use with caution and payer guidance)",
+    "52 (Reduced services) / 53 (Discontinued procedure) - if the study was partially completed or discontinued for documented reasons"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers do not specify a fixed global interval but require medical necessity for each study; routine imaging without new or changing clinical indications is often denied. Prior authorization is commonly required for surveillance or recurrent imaging, and payers may limit frequency (for example, denying repeat MRIs within short intervals unless new/worsening symptoms or treatment change are documented). Payers also scrutinize contrast use in patients with impaired renal function—document eGFR and rationale for contrast if eGFR is low.",
+  "typical_settings": [
+    "Hospital outpatient radiology department (outpatient imaging center)",
+    "Freestanding MRI/imaging centers",
+    "Inpatient hospital radiology for admitted patients",
+    "Ambulatory surgical centers or specialty clinics that own MRI equipment (less common)"
+  ]
+}

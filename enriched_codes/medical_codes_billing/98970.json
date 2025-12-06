@@ -1,0 +1,40 @@
+{
+  "code": "98970",
+  "short_description": "Nqhp ol dig assmt&mgmt 5-10",
+  "category": "Physical/Occupational Therapy & Speech-Language Pathology",
+  "detailed_description": "CPT/HCPCS code 98970 describes an online digital assessment and management service furnished by a qualified nonphysician health care professional (NQHP) for an established patient, representing cumulative evaluation/management activity of 5–10 minutes over a 7‑day period. The code is intended for asynchronous patient-initiated or provider‑initiated secure digital communications (e.g., patient portal messages, secure asynchronous telehealth platforms) that require clinical assessment, decision making, and an actionable plan but do not meet requirements for a synchronous telehealth visit or an in‑person E/M.",
+  "clinical_context": "This service is used to triage, monitor, or manage established patients between face‑to‑face visits when problems can be handled through short, asynchronous communications rather than an office visit. Typical uses include symptom triage, medication or therapy adjustments, wound checks with image review, and follow‑up on therapy progression. It supports continuity of care, reduces unnecessary office visits, and documents clinician decision making and patient instructions without conversion to a full E/M visit.",
+  "common_use_cases": [
+    "Nurse practitioner reviews two short secure messages and photos of a healing wound and provides dressing changes and medication instructions (cumulative 6 minutes).",
+    "Physical therapist evaluates a patient’s progress via portal messages and video clips of exercise form and recommends a modification to the home exercise program (5–10 minutes cumulative).",
+    "Clinical pharmacist or nurse reviews a patient’s reported side effects to a new medication and recommends dose adjustment or triage to the prescriber (cumulative 5–10 minutes).",
+    "Speech‑language pathologist reviews submitted swallowing videos and provides targeted behavioral adjustments and follow‑up recommendations."
+  ],
+  "example_scenarios": [
+    "A 56‑year‑old with low back pain (established patient) sends a secure message with a short video showing exercise technique. The physical therapist reviews the video, documents 7 minutes of review/assessment, adjusts the exercise prescription, and messages instructions and red‑flag warning signs — bill 98970 for the 7 minutes of cumulative digital E/M.",
+    "A 72‑year‑old postoperative patient sends photos of an incision and a question about mild drainage. A nurse practitioner reviews the images, assesses that the drainage is serous, recommends local care and documents instructions — total digital assessment time 6 minutes; bill 98970."
+  ],
+  "related_diagnoses": [
+    "M54.5 (Low back pain)",
+    "J06.9 (Acute upper respiratory infection, unspecified)",
+    "I10 (Essential (primary) hypertension) — for remote medication adjustments or follow up",
+    "E11.9 (Type 2 diabetes mellitus without complications) — for medication/therapy management and follow up",
+    "L08.9 (Local infection of the skin and subcutaneous tissue, unspecified) — e.g., wound checks"
+  ],
+  "billing_considerations": "Payer acceptance and reimbursement for 98970 vary widely — verify each payer’s policy before billing. These codes are reported per patient per 7‑day period (cumulative time), and only one of 98970–98972 may be billed for a given 7‑day period. Do not bill for purely administrative contacts (scheduling, billing questions, or general information). Avoid duplicate billing: if the digital interaction results in or is incorporated into an in‑person or synchronous E/M for the same problem during the same 7‑day window, bundling or denial may occur. Many payers (including Medicare fee‑for‑service historically) have limited or different coverage for asynchronous digital E/M codes — some Medicare contractors do not pay these codes and others require payment under different CPT/HCPCS or telehealth rules. Be cautious with 'incident‑to' billing — if billing under a physician using incident‑to rules, ensure strict compliance with those regulations (direct physician supervision, established plan of care, and state scope of practice) because improper use is a common denial reason.",
+  "documentation_requirements": "Document the date/time and cumulative minutes spent on digital assessment during the 7‑day period; identity and credentials (NPI, practitioner type) of the NQHP who performed the service; platform used (secure portal, asynchronous telemedicine), clinical content reviewed (messages, images, videos), clinical assessment/medical decision making, specific recommendations or changes to therapy/medication, patient consent for electronic communication if required by payer or state law, and follow‑up plan (including escalation to in‑person visit if needed). If billing under incident‑to or under a supervising physician, document the supervising physician’s role, prior plan of care, and that supervision requirements were met.",
+  "common_modifiers": [
+    "-25 (Significant, separately identifiable E/M on the same day) — use only if an in‑person/synchronous E/M also meets criteria for separate reporting and payer allows combination.",
+    "-24 (Unrelated E/M during global surgical period) — when digital service is unrelated to the surgical global episode.",
+    "-59 (Distinct procedural service) or appropriate X‑{EPSU} modifier — rarely used but may apply if payer requires distinction from other billed services.",
+    "Provider‑type modifiers/identifiers as required by payer (examples: some payers request modifiers to identify services furnished by PAs or NPs) — check payer rules before use."
+  ],
+  "frequency_limitations": "By CPT descriptor, 98970–98972 are time‑based and intended to be billed once per patient per 7‑day period (choose the code matching cumulative time during that 7‑day span). Payers may impose additional frequency limits, prior‑authorization requirements, or deny payment if the service is considered bundled with another paid service. Medical necessity must be clear in the chart; repeat or daily billing without documented clinical need is a common denial trigger.",
+  "typical_settings": [
+    "Outpatient clinic / ambulatory care practice (NQHP offices)",
+    "Outpatient therapy clinics (physical therapy, occupational therapy, speech‑language pathology)",
+    "Health system patient portal / virtual care platform",
+    "Home‑based care / home health coordination (when scope of practice permits)",
+    "Skilled nursing facility (as allowed by payer and scope of practice)"
+  ]
+}

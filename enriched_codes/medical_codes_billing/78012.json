@@ -1,0 +1,40 @@
+{
+  "code": "78012",
+  "short_description": "Thyroid uptake measurement",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78012 describes a nuclear medicine thyroid uptake measurement — a quantitative test that measures the percent uptake of a radiopharmaceutical (commonly I‑123 or Tc‑99m pertechnetate) by the thyroid gland at a specified time point(s) after tracer administration. The procedure provides a numeric uptake value used to assess thyroid function and can be reported with separate technical (TC) and professional (26) components when applicable.",
+  "clinical_context": "Thyroid uptake measurements are performed to evaluate thyroid function, distinguish causes of thyrotoxicosis (e.g., Graves disease vs subacute or silent thyroiditis), quantify gland activity prior to radioactive iodine (RAI) therapy, and help guide management decisions. It complements thyroid uptake-and-scan studies and laboratory tests (TSH, free T4/T3) by providing objective percent uptake values that influence diagnosis and therapeutic planning.",
+  "common_use_cases": [
+    "Pre-therapeutic assessment prior to radioactive iodine ablation to calculate required RAI dose",
+    "Differentiation of hyperthyroidism etiologies (high uptake in Graves or toxic nodular disease vs low uptake in thyroiditis)",
+    "Workup of suppressed TSH with elevated thyroid hormones to determine functional activity of the gland",
+    "Baseline or follow-up quantitative assessment when monitoring response to antithyroid therapy"
+  ],
+  "example_scenarios": [
+    "A 45-year-old woman presents with palpitations, weight loss, and suppressed TSH. The endocrinologist orders a thyroid uptake to confirm increased gland uptake consistent with Graves disease prior to planning RAI therapy.",
+    "A 32-year-old postpartum patient has transient thyrotoxicosis with neck pain and fever; a low thyroid uptake measurement supports a diagnosis of subacute (de Quervain) thyroiditis rather than hyperfunctioning thyroid disease.",
+    "A 60-year-old man with a toxic multinodular goiter requires quantification of uptake to assist nuclear medicine in calculating the therapeutic I‑131 dose."
+  ],
+  "related_diagnoses": [
+    "E05.00 — Thyrotoxicosis with diffuse goiter (Graves disease)",
+    "E05.90 — Thyrotoxicosis, unspecified",
+    "E06.9 — Thyroiditis, unspecified (including subacute or postpartum thyroiditis)",
+    "E04.1 — Nontoxic single thyroid nodule / E04.2 — Nontoxic multinodular goiter (as appropriate)",
+    "R94.5 — Abnormal results of thyroid function studies"
+  ],
+  "billing_considerations": "78012 is a nuclear medicine service and payers commonly recognize separate technical (TC) and professional (26) components — bill accordingly if the facility performs the imaging and a physician interprets. Radiopharmaceuticals and supplies may be billed separately per payer rules; confirm whether the radiopharmaceutical HCPCS is payable separately by your carrier. When a thyroid uptake is performed in conjunction with an imaging study (thyroid scan), ensure correct use of codes (do not duplicate services) and apply modifiers if required to indicate distinct services. Common denials occur for lack of medical necessity (no supporting labs or clinical indication), missing documentation of tracer dose/timing, or duplicate billing when the uptake is considered part of a bundled service. Always check payer-specific coverage policies and local coverage determinations (LCDs) for additional restrictions.",
+  "documentation_requirements": "The medical record should include the clinical indication and relevant history, ordering provider's request, pretest laboratory results (TSH, Free T4/T3 when available), name of radiopharmaceutical and administered activity (dose, unit, lot number), exact time of administration and time(s) of uptake measurement, technique/measurement method, numeric uptake result(s) with normal reference range, interpreter's signed report with impression and comparison to prior studies, and any correspondence or treatment planning (e.g., intent to guide RAI dosing). For billing TC/26 separation, document which entity performed the technical portion and which physician provided interpretation.",
+  "common_modifiers": [
+    "26 — Professional component (use when billing only the physician interpretation)",
+    "TC — Technical component (use when billing only the facility technical portion)",
+    "LT/RT — Left or right site modifiers generally not applicable for diffuse organ studies but may be used if payer requires laterality reporting in a particular context",
+    "59 — Distinct procedural service (rare; may be used if uptake measurement is truly separate and meets criteria when performed with another distinct procedure)"
+  ],
+  "frequency_limitations": "There is no universal CPT frequency limit for 78012, but Medicare and other payers require medical necessity documentation for repeated studies; repeat uptake measurements within a short interval (days to weeks) are frequently denied unless clearly justified (e.g., poor initial study quality, change in clinical status, pre/post therapy assessment). Local coverage determinations and payers may impose specific time frames or preauthorization requirements for RAI planning studies.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department",
+    "Freestanding diagnostic imaging / nuclear medicine center",
+    "Academic medical center radiology/nuclear medicine service",
+    "Some endocrinology clinics or offices with on‑site nuclear medicine capability"
+  ]
+}

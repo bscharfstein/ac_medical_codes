@@ -1,0 +1,38 @@
+{
+  "code": "C1719",
+  "short_description": "\"Brachytx, NS, Non-HDRIr-192\"",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "C1719 is an outpatient HCPCS code used to report brachytherapy delivered with an Iridium-192 source using a non–high-dose-rate technique (the code descriptor reads something like 'Brachytx, NS, Non-HDRIr-192'). It represents the hospital/facility charge for the radiation source/device and associated technical elements of a non‑HDR Ir-192 brachytherapy procedure when billed on an institutional (UB-04) claim.",
+  "clinical_context": "This code is used in radiation oncology when an Ir-192 radioactive source is used for brachytherapy delivery in a non–high-dose-rate modality (for example pulsed-dose-rate or other non‑HDR applications) to deliver localized radiation to a tumor or tumor bed. Brachytherapy allows high radiation dose to the target with rapid dose falloff to spare adjacent normal tissues and is commonly used as primary, boost, adjuvant, or palliative therapy for a variety of cancers.",
+  "common_use_cases": [
+    "Intracavitary or interstitial brachytherapy for gynecologic malignancies (e.g., cervical cancer) when Ir-192 is used in a non-HDR delivery mode.",
+    "Palliative brachytherapy for superficial or accessible tumors (e.g., select head/neck or skin lesions) using Ir-192 source in non‑HDR technique.",
+    "Interstitial or intraluminal brachytherapy as part of a multidisciplinary cancer treatment plan where Ir-192 non‑HDR source is chosen for dose rate or logistic reasons.",
+    "Brachytherapy boost following external beam radiation for certain localized cancers when facility bills the Ir-192 source/technical component separately."
+  ],
+  "example_scenarios": [
+    "A 58-year-old woman with stage IB1 cervical cancer undergoes intracavitary brachytherapy using an Ir-192 pulsed-dose-rate afterloader; the hospital bills C1719 on the outpatient claim to report the non‑HDR Ir-192 source/technical supply charges while the physician bills separately for the professional brachytherapy procedure.",
+    "A 72-year-old man with a recurrent superficial oral cavity tumor receives interstitial brachytherapy using Ir-192 wires in a non‑HDR configuration for focal palliation; the radiation oncology department includes C1719 on the institutional claim for the hospital’s brachytherapy source and technical service."
+  ],
+  "related_diagnoses": [
+    "C53.9 - Malignant neoplasm of cervix uteri, unspecified",
+    "C61 - Malignant neoplasm of prostate",
+    "C50.919 - Malignant neoplasm of breast of unspecified site, female",
+    "C44.9 - Malignant neoplasm of skin, unspecified"
+  ],
+  "billing_considerations": "C1719 is an institutional HCPCS code (used on UB-04) to capture the facility/device portion of non‑HDR Ir-192 brachytherapy. Common considerations: - It is frequently packaged into OPPS/APC determinations; check Medicare OPPS status and APC assignment before expecting separate payment. - Ensure you are using the correct C‑code for HDR vs non‑HDR Ir‑192; incorrect HDR/non‑HDR selection is a frequent denial reason. - Do not double-bill the same supply/device: the hospital bills C1719 while the physician bills CPT procedure codes for professional services. - Many payers require prior authorization for brachytherapy. - Bundling: some supplies, applicator insertion, treatment planning, and imaging may be considered included with related CPT brachytherapy or radiation delivery codes depending on payer rules, so review payer-specific bundling guidance.",
+  "documentation_requirements": "Medical record must support medical necessity and the technical/component details: - Order and indication for brachytherapy (diagnosis, intent: curative vs palliative). - Pre-treatment treatment plan and dosimetry calculations (target volumes, prescription dose, dwell times if applicable). - Physician procedure note documenting applicator placement, source used (Ir-192), activity/strength, lot identifiers, dwell times and dwell positions or source configuration, treatment times, and number of fractions/episodes. - Imaging used for planning and verification (CT/MRI/X‑ray) and treatment verification records. - Consent for radiation therapy and documentation of QA checks and source inventory/return if applicable. - Billing documentation linking the facility C‑code to the date(s) of service and technical services performed.",
+  "common_modifiers": [
+    "26 - Professional component: used when the physician bills the professional component of a radiation service in addition to the facility billing",
+    "TC - Technical component: generally NOT appended to C1719 (facility code represents technical component), but note payer-specific requirements",
+    "59 or X{EPSU} - Distinct procedural service: used selectively when another service on same day is separate and not bundled (use with caution and payer rules)",
+    "LT/RT - Left/Right modifiers: used where laterality reporting is required by payer (anatomic site-dependent)"
+  ],
+  "frequency_limitations": "There are no universal CMS frequency limits coded to C1719 beyond standard cancer treatment course norms; coverage and frequency are payer-dependent. Medicare/other payers may limit payment to one course or package brachytherapy supplies into an APC for a single treatment episode. Prior authorization is commonly required for non‑routine brachytherapy approaches. Repeated courses for new primary cancers or documented recurrence may be covered when medically necessary and documented.",
+  "typical_settings": [
+    "Hospital outpatient department (radiation oncology) — most common for C‑code reporting",
+    "Freestanding radiation oncology centers that bill institutional services",
+    "Comprehensive cancer centers and academic radiation oncology departments",
+    "Ambulatory surgery centers (when brachytherapy services are performed and facility bills for supplies/sources)"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "G0416",
+  "short_description": "\"Prostate biopsy, any mthd\"",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "G0416 is an HCPCS G‑code used to report a prostate tissue biopsy performed by any method to obtain samples for histopathologic evaluation. The code represents the procedure of obtaining prostate cores or tissue (transrectal, transperineal, MRI‑fusion, or other approaches) that are submitted for laboratory/pathology analysis.",
+  "clinical_context": "Prostate biopsy is performed when there is clinical suspicion of prostate cancer (for example, elevated PSA, abnormal digital rectal exam, or suspicious lesion on prostate MRI) or to evaluate other clinically significant prostate disease. The biopsy provides tissue diagnosis, grading (Gleason/Grade Group), and guidance for staging and treatment planning, and is a key step in confirming or excluding malignancy.",
+  "common_use_cases": [
+    "Initial diagnostic workup for suspected prostate cancer after elevated PSA and/or abnormal DRE",
+    "Targeted biopsy of MRI‑identified prostate lesion (MRI‑US fusion or cognitive targeting)",
+    "Repeat biopsy after prior negative biopsy with persistent or rising PSA or other ongoing suspicion",
+    "Biopsy for histologic confirmation prior to definitive therapy (surgery, radiation, systemic therapy)"
+  ],
+  "example_scenarios": [
+    "A 65‑year‑old man with a PSA of 10 ng/mL and an abnormal digital rectal exam undergoes a 12‑core transrectal ultrasound‑guided prostate biopsy to obtain tissue for pathology (G0416 billed to report the biopsy procedure).",
+    "A 72‑year‑old man with a PIRADS 4 lesion on prostate MRI has an MRI‑fusion targeted transperineal prostate biopsy of the suspicious lesion to confirm malignancy and obtain Gleason grading.",
+    "A 68‑year‑old man with a prior negative biopsy but persistently rising PSA undergoes a repeat extended core biopsy (transrectal or transperineal) to reassess for occult prostate cancer."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "R97.2 - Elevated prostate specific antigen [PSA]",
+    "N40 - Benign prostatic hyperplasia",
+    "N41.9 - Prostatitis, unspecified",
+    "R94.5 - Abnormal results of prostate specific antigen [PSA] (or use as applicable per payer)"
+  ],
+  "billing_considerations": "Treat G0416 as a procedure code for the biopsy itself; many payers separate reporting for the biopsy procedure, imaging guidance, pathology interpretation (CPT 883xx family), and facility/technical components. Check payer rules for bundling of ultrasound guidance (CPT 76872 or bundled into CPT 55700 for some payers), and whether professional (26) and technical (TC) components apply. Common denial reasons include lack of medical necessity documentation (e.g., absent PSA/DRE/MRI findings), failure to submit pathology reports or specimen tracking, incorrect use of G‑code vs CPT (some payers prefer CPT 55700), missing or incorrect modifiers, and incomplete consent or documentation of technique/number of cores. Verify local Medicare or commercial payer guidance — some contractors may not recognize G0416 and may require CPT coding instead.",
+  "documentation_requirements": "The medical record should include: indication for biopsy (PSA, DRE, MRI findings), informed consent, date/time of procedure, proceduralist and assistants, approach and technique (transrectal, transperineal, fusion targeting), number of cores obtained and anatomical locations, use of image guidance and type, specimen labeling and destination laboratory, any immediate complications and management, and final pathology report once available. If separate billing for professional vs technical components is submitted, document the distinct services rendered.",
+  "common_modifiers": [
+    "26 - Professional component (when reporting the interpreting physician's portion separated from technical component)",
+    "TC - Technical component (facility or lab technical portion of the service)",
+    "59 (or X{E,F,S,T}) - Distinct procedural service when the biopsy is separate and distinct from other procedures performed same day (use per payer guidance)",
+    "52 - Reduced services (if procedure was partially reduced)",
+    "53 - Discontinued procedure (if biopsy started but not completed for documented reason)"
+  ],
+  "frequency_limitations": "There is no universal national frequency limit, but repeat biopsies are frequently reviewed for medical necessity; payers commonly require documentation of rising PSA, new/imaging‑targeted findings, or other clinical rationale for repeat procedures. Some commercial plans may require prior authorization for repeat or targeted biopsy approaches. Medicare Local Coverage Determinations (LCDs) may have specific guidance — always check the contractor's policy.",
+  "typical_settings": [
+    "Urology clinic / physician office",
+    "Hospital outpatient department",
+    "Ambulatory surgery center (ASC)",
+    "Interventional radiology suite (for image‑guided or transperineal approaches)"
+  ]
+}

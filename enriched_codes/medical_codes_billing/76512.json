@@ -1,0 +1,41 @@
+{
+  "code": "76512",
+  "short_description": "Ophth us b w/non-quant a",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 76512 describes ophthalmic ultrasound consisting of a B-scan combined with a non-quantitative A-scan. This service documents the use of diagnostic ultrasound to visualize intraocular and orbital structures (B-scan) with a complementary non-measurement A-scan waveform interpretation performed during the same session.",
+  "clinical_context": "76512 is performed when visualization of the posterior segment is limited (for example by dense cataract, corneal opacity, or vitreous hemorrhage) or when additional acoustic information is needed to evaluate retinal detachment, intraocular masses, trauma, or other posterior segment pathology. The B-scan provides 2D structural imaging; the non-quantitative A-scan provides waveform/echo characteristics but is not used for biometric measurements such as IOL power calculations.",
+  "common_use_cases": [
+    "Evaluation of suspected retinal detachment when the fundus view is obscured (e.g., dense vitreous hemorrhage)",
+    "Assessment for intraocular mass (melanoma) or posterior segment tumor characterization when ophthalmoscopic exam is limited",
+    "Trauma with suspected posterior segment injury or intraocular foreign body when media opacity prevents direct visualization",
+    "Preoperative assessment of posterior segment when clinical exam is not possible due to corneal or lens opacity (non-biometry purposes)"
+  ],
+  "example_scenarios": [
+    "A 65-year-old presents with sudden vision loss and dense vitreous hemorrhage precluding fundus exam. The ophthalmologist orders an ocular ultrasound to evaluate for retinal detachment; B-scan with a non-quantitative A-scan is performed and billed as 76512.",
+    "A patient with blunt ocular trauma has significant corneal edema and hyphema obscuring view of posterior segment. Ultrasound B-scan with non-quantitative A-scan is performed to assess for globe rupture, retinal detachment, and intraocular foreign body — billed as 76512.",
+    "An elderly patient with advanced dense cataract and suspected choroidal mass (visualized as a shadow on limited exam) undergoes B-scan with non-quantitative A-scan to further characterize the lesion; service reported with 76512."
+  ],
+  "related_diagnoses": [
+    "H43.1 (Vitreous hemorrhage)",
+    "H33.0/H33.4 (Retinal detachment - rhegmatogenous/other retinal detachments)",
+    "S05.1- / T15.- (Eye trauma / foreign body of eye) — use appropriate external cause codes as needed",
+    "H35.7 / H35.8 (Other retinal disorders / unspecified retinal disorders) when screening posterior pathology",
+    "C69.- (Malignant neoplasm of eye) or D48.7 (Neoplasm of uncertain behavior of eye) when evaluating intraocular masses"
+  ],
+  "billing_considerations": "Do not report 76514 (B-scan only) or 76513 (quantitative A-scan/biometry) in addition to 76512 for the same eye and same encounter — 76512 already includes the non-quantitative A-scan. If a quantitative A-scan (biometry for IOL calculation) is medically necessary, report 76513 instead (or per payer guidance, report both only when services are distinct and separately documented). Report professional (26) and technical (TC) components appropriately; many payers require RT/LT modifiers for laterality rather than modifier 50. Common denials arise from lack of documented medical necessity (eg, routine cataract without obstructed view), missing or incomplete ultrasound report, or incorrect use of 76512 when quantitative measurements were performed. If an E/M visit is billed same day for a related problem, apply modifier 25 per payer policy and ensure documentation supports a separately identifiable E/M service.",
+  "documentation_requirements": "Indication for the study (reason exam cannot be performed by direct visualization), ordering provider and date/time, eye laterality (right/left), description of technique (B-scan and non-quantitative A-scan), findings with interpretation (eg, retinal detachment, vitreous hemorrhage, mass), comparison to prior studies if applicable, name/credentials of performer/interpreter, and that images/clips were saved or archived. If a separate quantitative A-scan was NOT performed, documentation should reflect that only a non-quantitative A-scan was obtained to justify 76512.",
+  "common_modifiers": [
+    "26 (professional component) — when only physician interpretation is billed",
+    "TC (technical component) — when only equipment/tech component is billed",
+    "RT / LT — to indicate right or left eye (preferred over modifier 50 for many payers)",
+    "25 — when a significant, separately identifiable E/M is provided on the same date (must be well-documented)",
+    "59 or XU — rarely used; only when another procedure on the same day is truly distinct and documentation supports modifier use (follow payer rules)"
+  ],
+  "frequency_limitations": "There is no universal numeric limit, but Medicare and many commercial payers require documentation of medical necessity for each repetition; routine or screening use without indication may be denied. Preoperative biometric needs (IOL calculations) generally require quantitative A-scan (76513) — using 76512 for routine cataract biometry can lead to denials. Repeats in short intervals (eg, same day without distinct clinical change) are frequently reviewed and may be denied.",
+  "typical_settings": [
+    "Ophthalmology clinic / private practice",
+    "Hospital outpatient department (eye clinic)",
+    "Emergency department (for ocular trauma)",
+    "Ambulatory surgery center (preoperative assessment when indicated)"
+  ]
+}

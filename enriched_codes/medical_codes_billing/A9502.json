@@ -1,0 +1,40 @@
+{
+  "code": "A9502",
+  "short_description": "Tc99m tetrofosmin",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9502 is an HCPCS Level II code for the radiopharmaceutical technetium-99m tetrofosmin (Tc-99m tetrofosmin), reported per unit (commonly per 1 millicurie). It represents the drug/agent used to perform myocardial perfusion imaging (SPECT) studies and is billed in addition to the nuclear medicine imaging procedure when the agent is administered to the patient.",
+  "clinical_context": "Tc-99m tetrofosmin is used as a myocardial perfusion imaging agent for detection and localization of myocardial ischemia and infarction and for evaluation of myocardial perfusion at rest and/or stress (exercise or pharmacologic). It supports diagnosis and management of patients with suspected or known coronary artery disease, risk stratification, and assessment of myocardial viability prior to revascularization.",
+  "common_use_cases": [
+    "Rest/stress myocardial perfusion SPECT to evaluate exertional chest pain or new onset angina.",
+    "Pharmacologic stress myocardial perfusion imaging in patients unable to exercise (e.g., due to orthopedic or pulmonary limitations).",
+    "Assessment of myocardial ischemia or infarct size after acute coronary syndrome or for follow-up of known CAD.",
+    "Preoperative cardiac risk assessment in patients with intermediate cardiac risk undergoing non-cardiac surgery.",
+    "Assessment of myocardial viability before consideration of revascularization (post-MI)."
+  ],
+  "example_scenarios": [
+    "62-year-old male with exertional chest tightness and equivocal EKG changes referred for rest and stress myocardial perfusion SPECT; Tc-99m tetrofosmin is administered for the study.",
+    "58-year-old female with COPD who cannot exercise undergoes pharmacologic (adenosine/regadenoson) stress myocardial perfusion imaging to evaluate suspected ischemia; tetrofosmin is used as the radiopharmaceutical.",
+    "70-year-old patient with prior anterior MI being evaluated for viable myocardium prior to CABG; a rest-stress perfusion SPECT with Tc-99m tetrofosmin is ordered to assess perfusion and viability."
+  ],
+  "related_diagnoses": [
+    "I20.9 - Angina pectoris, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "R07.9 - Chest pain, unspecified",
+    "I21.9 - Acute myocardial infarction, unspecified",
+    "I50.9 - Heart failure, unspecified"
+  ],
+  "billing_considerations": "A9502 is billed for the radiopharmaceutical itself and is typically reported in units that correspond to the amount (commonly per 1 mCi) administered or dispensed; verify the payer's unit definition. Bill the appropriate nuclear medicine/CPT procedure(s) for the imaging study separately — those procedure codes may carry TC (technical) and 26 (professional) components as applicable. Common denial reasons include mismatch between documented administered dose and units billed, missing NDC/lot number/dose documentation, billing the radiopharmaceutical when it is included in a bundled payment (facility-specific bundling rules), and failure to obtain preauthorization when required. Payer policies vary on whether wastage can be billed (some accept modifier JW; others do not) and on separate payment for radiopharmaceuticals versus packaged payments under outpatient prospective payment systems — always check the individual payer/NCD/LCD.",
+  "documentation_requirements": "The medical record must include: the clinical indication/diagnosis that supports medical necessity, the order for the radiopharmaceutical, the specific agent name (Tc‑99m tetrofosmin), the exact activity administered (mCi) and time/date of administration, route of administration, lot number and manufacturer (and NDC if payer requires), name or initials of the person who prepared/administered the dose, imaging protocol (rest/stress and type of stress), test results/report, and any required radiation safety/waste documentation. For repeated studies, documentation must justify medical necessity for the repeat exam.",
+  "common_modifiers": [
+    "No standard CPT modifiers are required for A9502 itself in most cases; report the number of units to reflect the administered mCi.",
+    "For associated imaging CPTs use 26 (professional component) and TC (technical component) as appropriate, and RT/LT for laterality when applicable to the procedure (not to the A‑code).",
+    "Modifier JW (drug amount discarded/not administered) may be accepted by some payers to indicate wasted portion of a single‑use vial — verify payer policy before use."
+  ],
+  "frequency_limitations": "Frequency is determined by medical necessity and payer-specific policy; many payers (including Medicare LCDs) require justification for repeat myocardial perfusion imaging within short intervals and may require prior authorization for repeat testing. There is no universal per‑patient limit tied to A9502 units, but imaging protocols (rest/stress dual injections) dictate typical dosing and expected units billed. Always consult local payer LCD/NCD and commercial payer policy for explicit frequency and preauthorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient radiology/nuclear medicine departments",
+    "Freestanding outpatient imaging centers and nuclear cardiology laboratories",
+    "Cardiology outpatient clinics with SPECT capability",
+    "Emergency department/observation units performing inpatient/outpatient myocardial perfusion imaging (per facility policy)"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "code": "G0563",
+  "short_description": "Sbrt w/positron emission del",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "G0563 is a Medicare HCPCS G-code used to report stereotactic body radiation therapy (SBRT) delivery when positron emission tomography (PET) is used to assist target localization/delineation or image guidance. It represents the radiation treatment delivery component of PET-guided SBRT and is intended to capture the technical delivery (and/or distinct service) of SBRT that specifically relied on PET imaging for planning or delivery.",
+  "clinical_context": "SBRT is a high-precision, high-dose-per-fraction radiation technique used to ablate small, well-defined tumors or metastases. PET guidance (PET/CT or PET fusion) can be used to better delineate metabolic tumor extent, improve target definition, and spare normal tissues; this service is performed when PET imaging materially changes planning or delivery. SBRT with PET guidance is commonly used for medically inoperable early-stage lung cancer, oligometastatic lesions (liver, adrenal, lung), and certain spinal or paraspinal lesions where accurate metabolic delineation improves targeting and reduces normal tissue exposure.",
+  "common_use_cases": [
+    "Medically inoperable early-stage non-small cell lung cancer (SBRT to a PET-positive peripheral lung nodule)",
+    "Oligometastatic liver or adrenal metastasis where PET/CT defines active tumor margins for SBRT",
+    "Solitary spinal or paraspinal metastasis with PET uptake used to refine target volumes prior to SBRT",
+    "Recurrent or residual tumor after prior therapy where PET identifies active disease for focal SBRT"
+  ],
+  "example_scenarios": [
+    "72-year-old with Stage I NSCLC (single 2.5 cm PET-avid right upper lobe nodule) who is a poor surgical candidate — PET/CT fusion used to delineate GTV and GTV-based SBRT delivered; G0563 billed for PET-guided SBRT delivery.",
+    "58-year-old with single PET-avid liver metastasis from colorectal cancer; SBRT planned using PET/CT to define metabolic target and delivered in 3 fractions — PET-guided SBRT delivery reported with G0563.",
+    "65-year-old with painful solitary PET-positive T7 vertebral metastasis previously treated with conventional RT; PET used to localize residual active disease and SBRT delivered for durable local control and pain relief — G0563 reported for the PET-guided SBRT delivery."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung (primary lung cancer)",
+    "C78.7 — Secondary malignant neoplasm of liver and intrahepatic bile duct (liver metastasis)",
+    "C79.51 — Secondary malignant neoplasm of bone (osseous metastasis, e.g., spine)",
+    "C61 — Malignant neoplasm of prostate (prostate SBRT candidates)",
+    "C71.9 — Malignant neoplasm of brain, unspecified (for stereotactic radiosurgery/SBRT-like intracranial uses when applicable)"
+  ],
+  "billing_considerations": "Verify payer-specific guidance: some payers (including Medicare contractors) treat G0563 as a distinct reportable code only when PET materially contributed to target delineation or delivery; do not report if PET was performed but did not change planning. Avoid duplicate billing: do not report G0563 in addition to other SBRT delivery codes that represent the same service (e.g., certain CPT SBRT delivery codes) unless payer allows both; check local coverage determinations (LCDs) and national policies. Distinguish technical (TC) and professional (26) components per payer rules; if the service is bundled with simulation, physics, or planning codes per payer policy, separate billing may be denied. Common denial reasons: insufficient documentation that PET changed target volumes, lack of clear treatment plan or QA records, missing prior authorization if required, or billing frequency/fractionation inconsistent with SBRT norms. Some payers require prior authorization for SBRT and may have limits on number of fractions billed as SBRT vs conventional RT.",
+  "documentation_requirements": "Documentation must demonstrate medical necessity and PET-specific contribution: consult note/referral documenting indication and discussion of alternatives; informed consent for SBRT; PET/CT images and report and documentation of PET/CT fusion or use in contouring; simulation records (immobilization, setup), detailed treatment plan with GTV/CTV/PTV definitions showing PET-informed contours, dose per fraction and total dose, fractionation schedule, verification imaging logs (IGRT), physics QA and chart checks, daily treatment records showing delivered fractions, and multidisciplinary tumor board notes when applicable. If separating professional/technical components, include professional interpretation notes or technical service logs as appropriate.",
+  "common_modifiers": [
+    "26 — Professional component (use when billing professional interpretation or oversight separately if permitted)",
+    "TC — Technical component (use when billing technical delivery only, per payer rules)",
+    "RT / LT — Right/Left laterality (if applicable to the treatment site and payer requires laterality modifiers)",
+    "59 — Distinct procedural service (use cautiously if billing multiple distinct services on same day; must meet distinct procedural criteria)",
+    "25 — Significant, separately identifiable E/M on the same day of procedure (use when a separate evaluation was performed and properly documented)",
+    "GA — Waiver of liability statement on file (ABN) when Medicare coverage may be denied but ABN obtained"
+  ],
+  "frequency_limitations": "SBRT is generally delivered in a small number of high-dose fractions (commonly 1–5), and payers commonly expect documentation consistent with that pattern; billing beyond typical fractionation without clear documentation of rationale may be denied. Medicare and many commercial payers may require prior authorization for SBRT; local coverage determinations (LCDs) or payer policy may limit billing to one course per lesion and require documentation that SBRT is medically necessary. Confirm specific frequency and course limits with the patient’s payer and obtain prior authorization when required.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology center / outpatient cancer center",
+    "Academic medical center / tertiary care cancer center",
+    "Occasionally in specialized ambulatory treatment facilities with required radiation safety and physics infrastructure"
+  ]
+}

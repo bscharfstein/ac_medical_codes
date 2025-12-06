@@ -1,0 +1,39 @@
+{
+  "code": "0001U",
+  "short_description": "Rbc dna hea 35 ag 11 bld grp",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0001U is a molecular diagnostic laboratory test code for red blood cell (RBC) antigen genotyping by DNA analysis, covering a panel of approximately 35 RBC antigens across 11 blood group systems. The service typically uses targeted molecular methods to determine RBC antigen genotype when serologic typing is inconclusive, impossible (e.g., recent transfusion), or when extended antigen information is required for transfusion planning.",
+  "clinical_context": "RBC antigen genotyping is performed to guide safe transfusion support, to identify clinically significant alloantibodies, and to assist management of patients at high risk for alloimmunization (for example, chronically transfused patients and pregnant women with alloantibodies). It provides durable antigen information that can be used when serologic phenotyping is unreliable (post-transfusion, hemolytic disease, or when red cell reagents are unavailable).",
+  "common_use_cases": [
+    "Patients with a history of multiple alloantibodies or complex antibody panels requiring extended antigen-matched blood (e.g., sickle cell disease patients receiving chronic transfusions).",
+    "Serologic typing is indeterminate or cannot be performed because the patient was recently transfused; molecular genotyping is used to determine the patient’s underlying antigen profile.",
+    "Pregnant patients with known red cell alloantibodies where paternal/fetal risk assessment and fetal monitoring are required.",
+    "Pre-transplant or complex transfusion planning when extended antigen matching is requested by transfusion service or specialty team."
+  ],
+  "example_scenarios": [
+    "A 25-year-old woman with sickle cell disease and a history of multiple alloantibodies requires chronic transfusion. Serologic phenotype is unreliable due to recent transfusion; RBC DNA genotype panel (0001U) is ordered to identify which antigens the patient lacks to obtain antigen-negative units.",
+    "A 32-year-old pregnant woman has a newly identified anti-c antibody on antibody screen. To assess fetal risk and determine need for paternal/fetal testing, the laboratory performs RBC antigen genotyping for an extended panel including c antigen using code 0001U.",
+    "A trauma patient received multiple donor units at an outside hospital; the in‑house blood bank cannot rely on serologic typing. The blood bank orders RBC genotyping (0001U) to establish the patient's native antigen profile for future transfusions."
+  ],
+  "related_diagnoses": [
+    "D57.0 — Sickle-cell anemia without crisis (commonly associated with chronic transfusion and alloimmunization risk)",
+    "D57.1 — Sickle-cell disease with crisis (patients often require extended antigen matching)",
+    "O36.0 — Maternal care for isoimmunization of fetus and newborn (alloimmunization in pregnancy)",
+    "D56.9 — Thalassemia, unspecified (patients who may receive repeated transfusions and need genotyping)"
+  ],
+  "billing_considerations": "0001U is a specific molecular/genotyping laboratory test code; payer coverage and claim submission requirements vary widely. Many payers require demonstration of medical necessity (e.g., failed/indeterminate serologic typing, history of alloimmunization, chronic transfusion) and may request prior authorization or clinical documentation. Common denials occur when the claim lacks supporting serologic results, transfusion history, or an indication that serologic typing was not possible or adequate. Do not double-bill molecular genotyping and an overlapping serologic phenotyping test for the same service unless both are separately documented and allowed by payer policy. Some payers require the performing lab's name/test identifier or FDA/assay manufacturer information on the claim; follow payer-specific submission rules for U-codes or proprietary tests.",
+  "documentation_requirements": "Physician order specifying test and clinical indication; prior serologic testing results (antibody screen, identification, and phenotype) showing indeterminate or conflicting results when applicable; transfusion history (dates and number of units) if recent transfusion affects serologic typing; specimen type, date/time of collection, and proper labeling; laboratory report including method (DNA-based assay), list of antigens/genotypes reported, interpretation, and clinical significance; documentation of how results will affect transfusion management or patient care (e.g., need for antigen-negative units).",
+  "common_modifiers": [
+    "90 — Reference laboratory: used when the test is performed by an outside/reference laboratory but billed by the ordering/provider facility.",
+    "26 — Professional component: used if billing only the physician interpretation/reporting portion and the technical component is billed separately.",
+    "TC — Technical component: used if billing only the laboratory technical component (most labs bill the TC or global service).",
+    "91 — Repeat clinical diagnostic laboratory test: used in rare cases when the exact test is repeated on the same day for an unrelated clinical reason (use per payer rules)."
+  ],
+  "frequency_limitations": "There is no uniform national Medicare frequency limit specific to CPT 0001U; frequency and coverage are payer-dependent. Typical medical necessity criteria justify testing when serologic typing is unreliable (e.g., within ~3 months after transfusion) or when new alloantibodies are identified. Some payers may limit repeat genotyping unless there is a documented change in clinical status or new transfusion/antibody data.",
+  "typical_settings": [
+    "Hospital transfusion service / blood bank laboratory",
+    "Reference molecular diagnostic laboratory",
+    "Hospital outpatient laboratory",
+    "Specialty clinics managing chronic transfusion patients (sample collected in office, testing performed at reference lab)"
+  ]
+}

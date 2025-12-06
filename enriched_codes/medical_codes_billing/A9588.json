@@ -1,0 +1,38 @@
+{
+  "code": "A9588",
+  "short_description": "Fluciclovine f-18",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9588 is the HCPCS Level II code for the radiopharmaceutical fluciclovine F-18 (Axumin), reported per study dose and used as the PET radiotracer for molecular imaging. It represents the supply/administration of the diagnostic radiopharmaceutical (typical study dose up to ~370 MBq/10 mCi) used in PET imaging procedures to localize recurrent prostate cancer or metastatic disease.",
+  "clinical_context": "Fluciclovine F-18 PET is performed primarily to detect sites of prostate cancer recurrence in patients with rising PSA after primary therapy (prostatectomy or radiotherapy) and to localize lesions that are occult or equivocal on conventional imaging. The study helps guide management decisions such as salvage radiation, targeted biopsy, metastasis-directed therapy, or systemic treatment by improving anatomic localization of recurrent or metastatic disease.",
+  "common_use_cases": [
+    "Patient with biochemical recurrence of prostate cancer (rising PSA) after radical prostatectomy to localize recurrence prior to salvage therapy planning",
+    "Evaluation of rising PSA after definitive radiation to determine intra-prostatic vs. extra-prostatic disease",
+    "Characterization/localization of lesions suspicious for metastatic disease on CT or bone scan when conventional imaging is inconclusive",
+    "Pre-procedural localization to guide targeted biopsy or metastasis-directed therapy (e.g., stereotactic body radiation)"
+  ],
+  "example_scenarios": [
+    "A 68-year-old man s/p radical prostatectomy with a postoperative PSA that has risen from undetectable to 0.6 ng/mL on two consecutive measurements; ordering physician requests fluciclovine F-18 PET/CT to localize recurrent disease prior to consideration of salvage radiation therapy.",
+    "A 72-year-old man treated with external beam radiation for prostate cancer now has a rising PSA and an indeterminate pelvic lymph node on CT; fluciclovine F-18 PET/CT is ordered to better define nodal involvement and plan targeted therapy.",
+    "A 65-year-old patient with prior prostate cancer and new focal bone pain with equivocal bone scan results; fluciclovine PET is considered to help determine whether findings represent metastatic disease."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "R97.2 - Elevated prostate specific antigen [PSA]",
+    "Z85.46 - Personal history of malignant neoplasm of prostate",
+    "C79.51 - Secondary malignant neoplasm of bone",
+    "C79.11 - Secondary malignant neoplasm of lung"
+  ],
+  "billing_considerations": "A9588 is billed for the radiopharmaceutical supply and is typically reported in addition to the PET imaging procedure CPT codes (nuclear medicine/PET/CT) which report the imaging acquisition and interpretation. Verify payer policies for bundling — some payers reimburse the radiopharmaceutical separately while others may bundle it with the imaging fee; always check local Medicare LCDs or private payer drug/imaging policies. Common denial reasons include lack of documented medical necessity (e.g., no rising PSA or missing PSA trend), missing prior authorization when required, incorrect units/quantity billed, billing the radiopharmaceutical to the wrong payor type (supplier vs facility), or failure to match the ICD-10 diagnosis to the payer’s coverage criteria. Reconciliation of dose administered and proper NDC/lot documentation may be required by some payers.",
+  "documentation_requirements": "Medical record must include: clinical indication and reason for study (e.g., rising PSA with values and trend), prior prostate cancer treatments and dates (surgery, radiation, ADT), relevant prior imaging results and why additional PET is needed, signed order for the fluciclovine PET, documentation of informed consent if required by facility, radiopharmacy record showing dose supplied (MBq/mCi), lot number and expiration, date/time and amount administered, imaging acquisition report with findings and impression, and physician interpretation and recommendation. For Medicare/private payers, include documentation showing the study meets local coverage/medical necessity criteria (e.g., documented biochemical recurrence).",
+  "common_modifiers": [
+    "TC / 26 - Applied to the imaging CPT when separating technical and professional components; note these modifiers apply to the PET procedure code rather than the A9588 drug code itself",
+    "JW - Drug amount discarded (when a portion of a single-use dose is discarded) if applicable per payer rules",
+    "JZ - No drug amount discarded (when the entire single-use dose is administered) where accepted"
+  ],
+  "frequency_limitations": "Coverage is often limited to situations meeting medical necessity criteria (commonly for biochemical recurrence after primary therapy). Many payers require documentation of rising PSA levels or prior negative/indeterminate conventional imaging before approving repeat studies. Frequency limits vary by payer (some limit to one study per recurrence episode or require justification for repeat imaging); prior authorization is commonly required. Consult the applicable Medicare LCD and commercial payer policy for specific frequency and coverage rules.",
+  "typical_settings": [
+    "Hospital outpatient radiology / nuclear medicine departments",
+    "Freestanding PET/CT imaging centers and outpatient imaging facilities",
+    "Academic medical centers and cancer centers with nuclear medicine capabilities"
+  ]
+}

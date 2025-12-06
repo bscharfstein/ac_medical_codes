@@ -1,0 +1,39 @@
+{
+  "code": "0502U",
+  "short_description": "Hpv e6/e7 mrk hirsk typ crv",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0502U is a Proprietary Laboratory Analyses (PLA) CPT code describing a molecular laboratory assay that detects E6/E7 messenger RNA (mRNA) from high‑risk human papillomavirus (HPV) types in a cervical specimen. The test identifies transcriptionally active (oncogenic) HPV infection by targeting viral E6/E7 oncogene expression rather than HPV DNA alone, which can help stratify risk for cervical precancer or cancer.",
+  "clinical_context": "This assay is used in cervical cancer screening and diagnostic triage to determine whether a high‑risk HPV infection is transcriptionally active and therefore more likely associated with progression to high‑grade cervical intraepithelial neoplasia (CIN) or invasive cancer. It is performed as a primary screening, co‑test with cytology, or reflex/triage test after abnormal cervical cytology (for example, ASC‑US) to guide need for colposcopy or intensified surveillance.",
+  "common_use_cases": [
+    "Reflex testing after an abnormal cervical cytology result (e.g., ASC‑US) to determine need for colposcopy",
+    "Triage of women with persistent low‑grade cytologic abnormalities to assess risk of high‑grade disease",
+    "As part of HPV primary screening or co‑testing algorithms in women 25–65 years (per test’s FDA labeling and payer policy)",
+    "Follow‑up testing after a prior positive high‑risk HPV DNA result to determine transcriptional activity"
+  ],
+  "example_scenarios": [
+    "A 34‑year‑old woman has a Pap result of ASC‑US; the provider orders an HPV E6/E7 mRNA assay (0502U) on the cervical specimen to decide whether to refer for colposcopy.",
+    "A 42‑year‑old woman had prior positive high‑risk HPV DNA but negative cytology; the clinician orders an E6/E7 mRNA test to evaluate for transcriptionally active infection and determine surveillance interval.",
+    "A 30‑year‑old woman undergoing HPV primary screening has a positive high‑risk HPV DNA result; the lab performs the E6/E7 mRNA test to risk‑stratify before scheduling invasive diagnostic procedures."
+  ],
+  "related_diagnoses": [
+    "R87.610 - Atypical squamous cells of undetermined significance (ASC‑US) of cervix",
+    "N87.0 - Mild cervical dysplasia (CIN 1)",
+    "N87.1 - Moderate cervical dysplasia (CIN 2)",
+    "Z12.4 - Encounter for screening for malignant neoplasm of cervix",
+    "C53.9 - Malignant neoplasm of cervix, unspecified (when evaluating known/suspected malignancy)"
+  ],
+  "billing_considerations": "0502U is a PLA (proprietary) molecular lab code; payer coverage and reimbursement vary. Verify payer medical‑policy for HPV mRNA testing (some payers limit coverage to specific indications such as reflex after ASC‑US or age ranges). Do not bill duplicate HPV tests (DNA vs mRNA) for the same encounter unless medically justified and documented — many payers will deny as duplicate testing. Labs must bill under the correct performing entity (reference lab vs ordering provider) and include the proper specimen source. Some payers require submission of the manufacturer/test name or a miscellaneous code crosswalk; PLA codes occasionally face claims edits or require prior authorization. Common denials arise from missing medical necessity (e.g., routine screening outside guideline ages/intervals), incorrect use when DNA testing is expected, or improper reporting of specimen source.",
+  "documentation_requirements": "Medical record must include the clinical indication (e.g., abnormal Pap result, screening with reflex algorithm, prior positive HPV DNA), ordering provider signature, specimen type/source (cervical/vaginal), date of collection, and relevant prior test results (previous cytology or HPV tests) to support medical necessity. Lab documentation should include CLIA certificate, assay name/manufacturer, method, and results interpretation. Retain correspondence of guideline‑based rationale if test is outside routine intervals.",
+  "common_modifiers": [
+    "90 - Reference laboratory (use when another entity bills the test performed by a reference lab)",
+    "91 - Repeat clinical diagnostic laboratory test (used if repeat testing is performed on same day for quality control or verification; ensure payer allows)",
+    "None/Not typically used - 26/TC are generally not applicable for standalone lab tests; do not append split professional/technical modifiers unless payer instructs"
+  ],
+  "frequency_limitations": "Coverage and allowable frequency depend on payer policy and clinical guidelines (USPSTF/ASCCP). Commonly: HPV‑based primary screening or co‑testing every 5 years for ages 30–65 (or as recommended by the assay’s FDA label); reflex/triage testing after ASC‑US is generally covered as clinically indicated and may be done outside routine screening intervals. Payers may deny repetitive testing without documentation of changed clinical status or guideline‑based indication. Prior authorization may be required by some commercial payers.",
+  "typical_settings": [
+    "Reference and specialty molecular diagnostic laboratories (central lab)",
+    "Hospital outpatient laboratory or pathology department",
+    "Obstetrics/gynecology clinics and women's health centers (specimen collection with send‑out testing)",
+    "Community health clinics or commercial laboratory draw sites sending specimens to a performing lab"
+  ]
+}

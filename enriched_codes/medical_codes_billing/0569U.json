@@ -1,0 +1,52 @@
+{
+  "code": "0569U",
+  "short_description": "Onc sol tum ngs tmm>20000dmr",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0569U is a Proprietary Laboratory Analysis (PLA) code used to report a specific next-generation sequencing (NGS)–based assay performed on solid tumor tissue that quantifies tumor genomic alterations and reports tumor mutational burden (TMB) or a related mutation metric. The code corresponds to a manufacturer-specific laboratory test (NGS panel) used to provide genomic profiling information to guide oncology treatment selection and clinical decision-making.",
+  "clinical_context": "This NGS-based solid tumor assay is ordered when clinicians need a comprehensive molecular profile of a patient's tumor to assess eligibility for targeted therapies, immunotherapies (based on TMB or other biomarkers), or clinical trials. It is commonly used in the workup of advanced/metastatic solid tumors to identify actionable mutations, assess genomic instability/hypermutation status, and help predict response to immune checkpoint inhibitors.",
+  "common_use_cases": [
+    "Assessment of tumor mutational burden (TMB) in an advanced/metastatic solid tumor to inform potential use of immune checkpoint inhibitor therapy or trial eligibility.",
+    "Comprehensive genomic profiling when initial single-gene testing is negative or when multiple actionable alterations are suspected (e.g., refractory non–small cell lung cancer).",
+    "Baseline molecular profiling of metastatic disease to identify targetable alterations and guide first- or later-line therapy selection.",
+    "Re-evaluation of tumor genomic status at progression to detect acquired resistance mutations or changes in mutation burden."
+  ],
+  "example_scenarios": [
+    "A 67-year-old patient with stage IV non–small cell lung cancer (adenocarcinoma) who progressed on platinum-based chemotherapy; the oncologist orders NGS-based tumor profiling including TMB to evaluate suitability for PD‑1/PD‑L1 inhibitor therapy and possible targeted agents.",
+    "A 58-year-old patient with metastatic urothelial carcinoma being considered for immunotherapy; the pathology report shows adequate tumor cellularity and the oncologist orders an NGS panel that reports TMB to support treatment selection and clinical trial eligibility.",
+    "A 72-year-old patient with metastatic melanoma with prior targeted therapy resistance; comprehensive NGS testing including TMB is ordered to look for additional actionable alterations and to reassess genomic drivers."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung (NSCLC)",
+    "C43.9 — Malignant melanoma of skin, unspecified",
+    "C67.9 — Malignant neoplasm of bladder, unspecified",
+    "C50.912 — Malignant neoplasm of unspecified site of right female breast",
+    "C18.9 — Malignant neoplasm of colon, unspecified"
+  ],
+  "billing_considerations": "0569U is a PLA/test-specific code; many payers accept the PLA code but coverage and reimbursement vary by payer and local coverage determinations (LCDs). Common issues: lack of prior authorization when required, billing both an NGS panel PLA code and separate single-gene CPTs for the same analyte (potential duplication), and submitting the code without required clinical indications. Some payers may consider TMB testing investigational or limit coverage to certain tumor types or clinical scenarios; in those cases claims may be denied or require appeal with supporting documentation. If a payer does not recognize the PLA code, billing may be redirected to CPT molecular pathology codes (81400–81408, 81405–81408) or unlisted molecular pathology (81479), which increases risk of denial. Ensure the performing laboratory is CLIA-certified and include manufacturer/test name on claim if required by payer.",
+  "documentation_requirements": "Documentation should include: the clinical indication and rationale for testing (e.g., advanced/metastatic disease, consideration of immunotherapy), pathology report confirming tumor type and specimen adequacy (tumor cellularity and percent tumor nuclei), prior treatment history, signed order from the ordering provider, test requisition indicating specific test requested (manufacturer/test name), and the final laboratory report with results and interpretation. For coverage, include documentation showing how results will impact patient management (e.g., eligibility for a particular therapy or trial). Retain pathology slides/blocks and chain-of-custody documentation as required.",
+  "common_modifiers": [
+    {
+      "modifier": "26",
+      "when_to_use": "Professional component — use only if the physician bills separately for the professional (interpretive) portion and payer allows separate billing; many labs bill globally so 26 is infrequently used for PLA tests."
+    },
+    {
+      "modifier": "TC",
+      "when_to_use": "Technical component — use if billing only the technical portion and payer allows separate billing from the professional component."
+    },
+    {
+      "modifier": "90",
+      "when_to_use": "Reference laboratory — may be used when a provider sends the specimen to a separate, independent reference lab and billing rules require identification of reference lab services."
+    },
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic laboratory test — use when the same test is repeated on the same date for validation/confirmation and payer policy permits; check payer rules before using."
+    }
+  ],
+  "frequency_limitations": "Frequency and medical necessity rules vary by payer. Many Medicare contractors and commercial payers restrict repeat comprehensive genomic profiling or TMB testing unless there is a clinically relevant change (e.g., disease progression, new primary tumor, new clinical trial eligibility). Some LCDs require documentation that results will impact clinical management; others limit testing to advanced/metastatic cancers or after exhaustion of standard therapies. Prior authorization is commonly required — check payer-specific LCDs and policy bulletins for allowable intervals and indications.",
+  "typical_settings": [
+    "Independent reference clinical laboratory (commercial molecular diagnostics lab)",
+    "Hospital or health system outpatient molecular pathology laboratory",
+    "Academic medical center molecular diagnostics lab",
+    "Oncology clinics that send specimens to reference labs"
+  ]
+}

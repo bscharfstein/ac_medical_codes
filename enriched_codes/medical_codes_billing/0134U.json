@@ -1,0 +1,38 @@
+{
+  "code": "0134U",
+  "short_description": "Hered pan ca mrna pnl 18 gen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0134U is a proprietary/PLA molecular laboratory test code for an 18-gene mRNA panel designed to evaluate hereditary pancreatic cancer risk by analyzing RNA transcripts to detect sequence-level changes and splice-altering variants in genes associated with inherited pancreatic neoplasia. The service typically uses targeted RNA sequencing (or other transcript-based methods) to clarify variant pathogenicity, detect aberrant splicing, and supplement DNA-based germline testing when hereditary predisposition is suspected.",
+  "clinical_context": "This test is performed when there is clinical concern for a hereditary pancreatic cancer syndrome (personal history of pancreatic cancer at a young age, multiple affected first-degree relatives, or suspicious family cancer patterns) or when prior germline DNA testing identified variants of uncertain significance that require transcript-level assessment. Results can change management by confirming pathogenic variants that warrant increased surveillance, cascade testing of relatives, or impact therapeutic decisions and clinical trial eligibility.",
+  "common_use_cases": [
+    "Patient with early-onset pancreatic cancer (<50 years) to evaluate for hereditary predisposition",
+    "Clarification of a germline DNA variant of uncertain significance suspected to impact splicing",
+    "Strong family history of pancreatic and related cancers (e.g., breast, ovarian) where multigene hereditary evaluation is indicated",
+    "Pre-test or reflex test ordered after an abnormal DNA-based hereditary cancer panel to assess transcript impact"
+  ],
+  "example_scenarios": [
+    "A 42-year-old patient diagnosed with pancreatic adenocarcinoma and two first-degree relatives with pancreatic cancer: clinician orders the 18-gene mRNA panel to evaluate for an inherited predisposition and guide screening recommendations for relatives.",
+    "A patient had a germline BRCA2 variant reported as VUS on a DNA panel; clinician orders the mRNA panel to determine whether the variant causes abnormal splicing and should be reclassified as pathogenic.",
+    "A patient with a personal history of pancreatic and early-onset breast cancer and negative/ambiguous DNA testing: clinician orders the transcript-based 18-gene panel to look for splice defects or expression abnormalities that DNA testing may have missed."
+  ],
+  "related_diagnoses": [
+    "C25.9 - Malignant neoplasm of pancreas, unspecified",
+    "Z80.3 - Family history of malignant neoplasm of digestive organs",
+    "Z15.09 - Genetic susceptibility to other malignant neoplasm",
+    "Z84.81 - Family history of genetic diseases"
+  ],
+  "billing_considerations": "0134U is a PLA/temporary molecular test code and payer coverage varies widely. Prior authorization is commonly required; many payers consider transcript-based tests medically necessary only when there is documented personal/family history or to resolve a specific DNA VUS. Common denial reasons include lack of documented medical necessity, absence of relevant family/personal history, or failure to demonstrate that DNA testing was inadequate/indeterminate. Ensure the test is not billed in duplicate with other hereditary panel codes; some payers bundle molecular pathology services or limit reimbursement when multiple overlapping panels are performed. Claims from reference labs may historically use modifier 90 (reference lab) but payer policies differ — verify payer-specific guidance.",
+  "documentation_requirements": "Medical record must include: indication for testing (personal/family history, age at diagnosis), relevant family history pedigree or summary, prior DNA/genetic testing results if applicable (to justify transcript testing), informed consent for genetic testing, ordering provider credentials/clinical rationale, specimen type and collection date, and the laboratory report with interpretation and recommended follow-up. For cascade testing or management changes, documentation of genetic counseling and plan of care is recommended.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: used by some payers when testing is performed by an outside lab (verify payer policy)",
+    "91 - Repeat clinical diagnostic laboratory test: used when an identical test is repeated on the same date of service for confirmation (use sparingly and per payer rules)",
+    "59 - Distinct procedural service: rarely applicable; may be used if another unrelated service is billed the same day and documentation supports distinctness (use with caution and clear documentation)"
+  ],
+  "frequency_limitations": "Many payers restrict hereditary/transcript testing to once per lifetime or require evidence of changed clinical status or new family information to justify repeat testing. Medicare and commercial payers often require prior authorization and specific documentation of medical necessity (e.g., personal/family history, prior inconclusive DNA testing). Check individual payer policies for coverage criteria and frequency limits.",
+  "typical_settings": [
+    "Hospital outpatient molecular diagnostics laboratory / reference laboratory",
+    "Oncology clinic or cancer center with genetic counseling services",
+    "Clinical genetics/genetic counseling office",
+    "Integrated health system outpatient laboratory"
+  ]
+}

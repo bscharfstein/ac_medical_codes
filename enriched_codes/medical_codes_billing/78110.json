@@ -1,0 +1,40 @@
+{
+  "code": "78110",
+  "short_description": "Plasma volume single",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 78110 describes a single determination of plasma volume, typically performed by administering a radiolabeled tracer (for example, radioiodinated albumin) and measuring tracer dilution in timed blood samples to calculate circulating plasma volume. The code represents the technical and analytic measurement of plasma volume as a discrete laboratory/nuclear medicine procedure rather than a multi-sample or serial study.",
+  "clinical_context": "Plasma volume measurement is used to quantify intravascular plasma volume to help differentiate relative from absolute changes in red cell mass (e.g., apparent polycythemia vs true polycythemia), to evaluate fluid status in unexplained edema or suspected hypovolemia, and to assess blood-volume abnormalities in hematologic disorders. It is an adjunctive test when standard clinical evaluation and routine labs do not explain the patient's volume-related signs or when precise volume measurement is needed to guide management.",
+  "common_use_cases": [
+    "Evaluation of suspected relative polycythemia (to distinguish decreased plasma volume from true increased red cell mass).",
+    "Investigation of unexplained edema or anasarca when differentiating intravascular volume expansion versus other causes.",
+    "Assessment of intravascular volume status after significant hemorrhage or in patients with chronic anemia to guide transfusion or fluid management.",
+    "Preoperative or transplant evaluation when precise blood-volume assessment is required."
+  ],
+  "example_scenarios": [
+    "A 55-year-old man with elevated hemoglobin on routine labs: clinician suspects relative polycythemia due to low plasma volume. A single plasma-volume study (CPT 78110) is ordered to measure plasma volume and confirm whether red cell mass is truly increased.",
+    "A 70-year-old woman with chronic heart failure presents with worsening peripheral edema despite diuretics. Baseline plasma volume measurement is obtained to quantify intravascular volume and distinguish intravascular overload from third-spacing.",
+    "A 40-year-old female with recent major gastrointestinal bleeding and persistent symptoms of orthostatic hypotension; plasma volume measurement is performed to quantify residual plasma volume and guide fluid resuscitation/transfusion decisions."
+  ],
+  "related_diagnoses": [
+    "D62 - Acute posthemorrhagic anemia",
+    "D50.9 - Iron deficiency anemia, unspecified",
+    "D64.9 - Anemia, unspecified",
+    "D45 - Polycythemia vera (or other polycythemias when distinguishing relative vs absolute)",
+    "R60.0 - Localized edema"
+  ],
+  "billing_considerations": "CPT 78110 is a clinical laboratory/nuclear medicine procedure; payers may treat the test as a laboratory service or as a nuclear medicine procedure depending on setting. Verify whether the radiopharmaceutical charge must be billed separately (specific HCPCS codes exist for some radiopharmaceuticals) or is included in the procedure payment; payer rules vary. Distinguish this code from other blood-volume codes (e.g., multi-draw or red cell mass studies) to avoid incorrect coding. Common denials stem from lack of documented medical necessity, missing procedural details (radiopharmaceutical used, sampling times), or attempt to bill for repeats without justification. If professional interpretation and technical components are billed separately, ensure correct use of 26/TC modifiers per payer policy.",
+  "documentation_requirements": "Documented physician order with clinical indication and medical necessity, description of radiopharmaceutical used (including dosage), time of injection and exact blood sampling times, laboratory or nuclear medicine methodology and calculations used to derive plasma volume, numeric result with reference range and interpretation, and the reporting clinician’s signature. For repeat studies, document the reason for repeat testing and the interval since prior test.",
+  "common_modifiers": [
+    "26 - Professional component (use when billing the interpreting physician's professional service separate from the facility/technical component).",
+    "TC - Technical component (use when billing only the facility/technical portion of the study).",
+    "76 - Repeat procedure by same physician (when the same test is repeated during the same episode and payer requires modifier for repeats).",
+    "91 - Repeat clinical diagnostic laboratory test (used by some payers when repeating the identical test on the same day for verification; follow payer rules)."
+  ],
+  "frequency_limitations": "No single national Medicare frequency limit is designated specifically for 78110, but many payers and Medicare Administrative Contractors may require strong documentation of medical necessity for repeat tests and may edit repeat claims if performed too frequently (for example, within 24–30 days) without justification. Prior authorization may be required for radiopharmaceutical use or for repeated/planned serial plasma volume studies.",
+  "typical_settings": [
+    "Hospital inpatient (nuclear medicine or clinical laboratory)",
+    "Hospital outpatient imaging/nuclear medicine department",
+    "Specialty outpatient nuclear medicine or hematology clinic",
+    "Large reference laboratory with nuclear medicine capabilities"
+  ]
+}

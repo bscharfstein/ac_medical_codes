@@ -1,0 +1,39 @@
+{
+  "code": "A9594",
+  "short_description": "\"Gallium ga-68 psma-11, ucla\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS A9594 identifies the radiopharmaceutical Gallium Ga-68 PSMA-11 (UCLA formulation) supplied for administration to a patient for PET imaging. This code represents only the drug/supply (the radiolabeled PSMA-targeting tracer) and does not include the PET/CT or PET-only imaging procedure or interpretation, which are reported separately with appropriate CPT codes.",
+  "clinical_context": "Ga-68 PSMA-11 is a PSMA-targeted PET radiotracer used to detect prostate-specific membrane antigen–expressing lesions, most commonly in patients with known or suspected prostate cancer. It is performed to localize primary tumors, detect locoregional recurrence or distant metastatic disease (including at low PSA levels), and to guide treatment planning and selection for targeted and systemic therapies (including PSMA-directed theranostics).",
+  "common_use_cases": [
+    "Restaging/biochemical recurrence workup in a patient with rising PSA after radical prostatectomy or radiation",
+    "Initial staging in high-risk newly diagnosed prostate cancer to assess for nodal or distant metastases",
+    "Assessment of metastatic castration-resistant prostate cancer to guide eligibility for PSMA-targeted therapies",
+    "Localization of occult disease when conventional imaging (CT, MRI, bone scan) is inconclusive"
+  ],
+  "example_scenarios": [
+    "A 68-year-old man status-post radical prostatectomy with a PSA rebound to 0.6 ng/mL undergoes Ga-68 PSMA-11 PET to localize occult recurrent disease prior to salvage radiation.",
+    "A 62-year-old man with newly diagnosed Gleason 9 prostate adenocarcinoma and PSA 45 ng/mL undergoes PSMA PET to evaluate for pelvic nodal involvement and distant metastases to guide systemic therapy decisions.",
+    "A 74-year-old man with metastatic castration-resistant prostate cancer being considered for lutetium-177 PSMA therapy receives Ga-68 PSMA-11 PET to document PSMA-avid disease sites and assess candidacy."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "R97.2 - Elevated prostate specific antigen [PSA]",
+    "C79.51 - Secondary malignant neoplasm of bone",
+    "C77.0 - Secondary and unspecified malignant neoplasm of lymph nodes of head, face and neck (or C77.9/C77.x as appropriate for nodal sites)",
+    "C79.89 - Secondary malignant neoplasm of other specified sites (used for atypical metastatic sites)"
+  ],
+  "billing_considerations": "A9594 bills for the radiopharmaceutical only and must be submitted in addition to the PET imaging CPT codes and interpretation; do not duplicate payment by also billing the tracer under an imaging code. Medicare and commercial payers may have specific coverage and payment rules for PSMA agents—check local coverage determinations, prior authorization requirements, and whether the product has pass-through status or is reimbursed as a separately payable drug. Common denials occur for lack of documented medical necessity (e.g., no recent PSA trend or inappropriate clinical indication), billing the radiopharmaceutical under the imaging CPT instead of as an A-code, incorrect units/quantity, or failure to obtain prior authorization. If the tracer is prepared on-site under an institutional IND or local radiopharmacy arrangement (compounded), ensure correct supplier/provider billing relationships and documentation to avoid payer denials.",
+  "documentation_requirements": "Medical record should include: indication and clinical history (e.g., PSA values and trend, prior treatments, symptoms), ordering provider documentation of medical necessity, informed consent if required, radiopharmaceutical name (Ga-68 PSMA-11), dose administered (activity in MBq or mCi), lot number and expiration, route and time/date of administration, name of administering clinician/technologist, PET acquisition protocol and imaging site, and a signed imaging report with interpretation and anatomic localization of findings. Retain pharmacy/radiopharmacy preparation records and shipping invoices when applicable.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/not administered (use if a portion of prepared dose was discarded and payer requires reporting)",
+    "None specifically required for the A-code itself in place of 26/TC — imaging procedure CPTs will commonly use TC (technical component) and 26 (professional component) where appropriate",
+    "SC or SA modifiers may be used per payer guidance for supplier/provider distinctions (check payer rules) when the radiopharmaceutical is supplied by an entity different from the imaging provider"
+  ],
+  "frequency_limitations": "Coverage/frequency limits vary by payer. Medicare and many commercial plans require documentation of medical necessity for each study (e.g., change in PSA or clinical status) and may limit repeat studies within a defined time period unless new indication is documented. Prior authorization is commonly required; repeat scans without clear clinical change are at high risk for denial. Providers should consult local coverage determinations and payer policy for specific interval limits.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine/PET imaging departments",
+    "Academic medical centers and tertiary referral centers with on-site radiopharmacies",
+    "Freestanding PET/CT imaging centers and nuclear medicine clinics",
+    "Medical centers providing theranostic programs (PSMA-targeted therapy planning)"
+  ]
+}

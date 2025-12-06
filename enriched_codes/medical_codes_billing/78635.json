@@ -1,0 +1,56 @@
+{
+  "code": "78635",
+  "short_description": "CSF ventriculography",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78635 describes imaging of the cerebrospinal fluid (CSF) pathways (ventriculography/cisternography) following intrathecal administration of contrast material or radiopharmaceutical to visualize ventricular anatomy and CSF flow. The service includes image acquisition and interpretation to assess ventricular size, CSF circulation, shunt patency, or sites of CSF leak as clinically indicated.",
+  "clinical_context": "This study is performed when detailed evaluation of the ventricular system or CSF flow dynamics is needed — for example, in suspected hydrocephalus, evaluation of cerebrospinal shunt function, localization of CSF leak, or assessment of intraventricular obstruction. It can guide neurosurgical planning and determine the need for shunt revision or other interventions.",
+  "common_use_cases": [
+    "Evaluation of suspected normal-pressure or communicating hydrocephalus when noninvasive imaging (CT/MRI) is inconclusive",
+    "Assessment of ventricular shunt patency and CSF flow in a patient with shunt malfunction symptoms",
+    "Localization of CSF leak or determination of CSF flow dynamics prior to surgical repair",
+    "Preoperative planning when intraventricular pathology or CSF flow obstruction is suspected"
+  ],
+  "example_scenarios": [
+    "An elderly patient with progressive gait instability, urinary incontinence and cognitive decline where MRI shows ventriculomegaly but the cause is unclear — CSF ventriculography is ordered to evaluate CSF flow consistent with normal-pressure hydrocephalus.",
+    "A pediatric patient with a history of ventriculoperitoneal shunt presents with headache and decreased responsiveness; CT is equivocal for increased ventricular size — CSF ventriculography is performed to assess shunt patency and flow through the ventricular system.",
+    "A patient with clear rhinorrhea after head trauma undergoes radionuclide cisternography/ventriculography to localize a suspected skull base CSF leak prior to surgical repair."
+  ],
+  "related_diagnoses": [
+    "Hydrocephalus (e.g., normal-pressure hydrocephalus, communicating or obstructive hydrocephalus)",
+    "Ventriculoperitoneal shunt malfunction or obstruction (shunt failure)",
+    "Spontaneous or traumatic CSF leak / rhinorrhea / otorrhea",
+    "Intraventricular obstruction or cyst (e.g., colloid cyst) affecting CSF flow",
+    "Evaluation after intraventricular hemorrhage with concern for impaired CSF circulation"
+  ],
+  "billing_considerations": "Confirm payer policy for this specific study — some payers distinguish between radiographic myelography, CT myelography, and radionuclide cisternography/ventriculography and have different CPT/HCPCS expectations. Contrast/radiopharmaceuticals, supply charges, and image guidance may be billed separately. Common denials stem from lack of documented medical necessity, use of incorrect or overlapping codes (e.g., billing both a myelogram and a ventriculography for the same injection), or missing interpretation documentation. If both technical and professional components are provided by different entities, bill with TC (technical component) and 26 (professional component) as appropriate. Prior authorization may be required by some commercial plans.",
+  "documentation_requirements": "Record must include: clinical indication and relevant symptoms; prior imaging and reason why ventriculography is necessary; informed consent for intrathecal injection when required; description of technique (site of injection — lumbar or ventricular, agent used, volume/dose, image acquisition details and number/type of images), any image guidance used, immediate complications and management, and the final interpreted report with findings and impression. For shunt evaluation, document device identifiers and findings specifically addressing shunt patency.",
+  "common_modifiers": [
+    {
+      "modifier": "26",
+      "when_to_apply": "Use for the professional component (interpretation) when billed separately from the technical component."
+    },
+    {
+      "modifier": "TC",
+      "when_to_apply": "Use for the technical component (equipment, technologist, supplies) when billed separately from the professional component."
+    },
+    {
+      "modifier": "59",
+      "when_to_apply": "Use to indicate a distinct procedural service when another procedure on the same day would normally be bundled; use with caution and only when documentation supports a separate service."
+    },
+    {
+      "modifier": "76 / 77",
+      "when_to_apply": "Use 76 for repeat procedure by same physician and 77 when repeat procedure is performed by a different physician the same day (e.g., repeat imaging due to inadequate initial study)."
+    },
+    {
+      "modifier": "52 / 53",
+      "when_to_apply": "Use 52 for reduced services and 53 for discontinued procedures when the study was started but not completed; document reason."
+    }
+  ],
+  "frequency_limitations": "No universally defined CPT frequency limit, but payers often require documentation of medical necessity for repeats; Medicare and many commercial payers may require prior authorization for repeat or elective studies. Repeated studies in a short interval without clear clinical justification are likely to be denied as not medically necessary.",
+  "typical_settings": [
+    "Hospital radiology department (inpatient and outpatient)",
+    "Tertiary care/neurosurgery centers",
+    "Outpatient imaging centers that provide specialized neuroradiology services",
+    "Interventional radiology suites when image guidance or intrathecal injection is required"
+  ]
+}

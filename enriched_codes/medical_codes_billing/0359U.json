@@ -1,0 +1,41 @@
+{
+  "code": "0359U",
+  "short_description": "Onc prst8 ca alys all psa",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0359U is a temporary (Category III/U) clinical laboratory code for a proprietary prostate cancer molecular/biomarker assay marketed for oncologic assessment related to prostate-specific antigen (PSA) and prostate cancer. It represents a laboratory-performed molecular diagnostic test intended to provide information about tumor biology or PSA-related biomarkers to aid in risk stratification or therapeutic decision-making for patients with suspected or known prostate cancer.",
+  "clinical_context": "This assay is used in the context of prostate cancer evaluation — for risk stratification after biopsy, to help determine suitability for active surveillance versus definitive therapy, or to add prognostic information when PSA is abnormal or rising. It is an adjunct to standard diagnostic tools (PSA measurement, digital rectal exam, imaging, and histopathology) and is intended to inform clinical management decisions rather than to establish the initial diagnosis alone.",
+  "common_use_cases": [
+    "Risk stratification after a prostate needle biopsy that shows low- or intermediate-grade prostate cancer, to help decide between active surveillance and definitive therapy.",
+    "Assessment of patients with rising or equivocal PSA values after prior negative or indeterminate diagnostic testing to provide additional molecular information.",
+    "Supplemental prognostic information in patients with localized prostate cancer when choosing surgical versus radiation therapy or considering adjuvant treatments.",
+    "Evaluation of recurrence risk or tumor aggressiveness in a patient with previously treated prostate cancer and concern for biochemical recurrence."
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with PSA 7.8 ng/mL and a core needle biopsy showing Gleason score 3+3 prostate adenocarcinoma asks about active surveillance. The clinician orders the molecular prostate assay (0359U) to better estimate tumor aggressiveness to guide management.",
+    "A 68-year-old man previously treated with radiotherapy has a slowly rising PSA; cross-sectional imaging is nondiagnostic. The physician orders this molecular test on a repeat biopsy specimen to help determine whether recurrent aggressive disease is likely and whether salvage therapy is warranted.",
+    "A 59-year-old man with an elevated PSA and ambiguous MRI-targeted biopsy results where pathology shows limited cancer foci. The provider orders the assay to obtain additional prognostic information before recommending radical prostatectomy."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "R97.2 - Elevated prostate-specific antigen [PSA]",
+    "Z12.5 - Encounter for screening for malignant neoplasm of prostate",
+    "Z85.46 - Personal history of malignant neoplasm of prostate",
+    "N40.0 - Enlarged prostate with lower urinary tract symptoms (BPH) (when distinguishing benign vs malignant processes)"
+  ],
+  "billing_considerations": "0359U is a temporary/proprietary laboratory code and coverage/payment is payer-specific; many commercial payers and Medicare contractors issue local coverage determinations (LCDs) or policies that define clinical criteria and prior-authorization requirements. Common denials arise from lack of documented medical necessity (e.g., no prior biopsy/histology when required), missing prior authorization, or billing by an inappropriate provider (tests typically paid to the performing CLIA-certified laboratory). Ensure appropriate use of place-of-service rules and avoid unbundling with other molecular pathology services unless payer allows separate payment.",
+  "documentation_requirements": "Medical record must include: clinical indication and pertinent history (PSA values, DRE findings, imaging), relevant pathology report (biopsy specimen showing prostate cancer or reason for testing), explicit test order with signed clinician signature, rationale for how results will influence management, specimen source and collection details, and any prior authorizations or clinical notes supporting medical necessity. For germline/genetic implications, patient consent and genetic counseling documentation may be required by some payers.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (use when a treating provider bills but the test was performed by an outside lab)",
+    "26 - Professional component (use only if a separate physician interpretation/professional component is being billed distinct from the performing lab; uncommon for centralized proprietary tests)",
+    "TC - Technical component (if the practice is billing only the technical component when applicable)",
+    "59 - Distinct procedural service (rare; use only when another service on the same day is clearly separate and meets payer rules)",
+    "91 - Repeat clinical diagnostic laboratory test (use when repeat testing within a short timeframe is clinically indicated and permitted)"
+  ],
+  "frequency_limitations": "Payers often impose frequency or clinical-criteria limitations (for example, limiting testing to one time for initial management stratification, or requiring escalation criteria for repeat testing). Medicare and many commercial policies require documented biopsy-proven cancer or specific PSA thresholds and may deny tests ordered more frequently than clinical guidelines justify. Always check current payer LCD/NCD and commercial policy before ordering.",
+  "typical_settings": [
+    "Reference or specialty molecular diagnostics laboratories (send-out)",
+    "Hospital outpatient laboratory (when the hospital contracts with the performing lab)",
+    "Urology clinic or physician office (ordering clinician sends specimen to a CLIA-certified lab)",
+    "Cancer centers/academic medical centers (as part of prostate cancer workup)"
+  ]
+}

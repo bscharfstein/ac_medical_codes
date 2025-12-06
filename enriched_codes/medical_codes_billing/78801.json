@@ -1,0 +1,40 @@
+{
+  "code": "78801",
+  "short_description": "Rp loclzj tum 2+area 1+d img",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78801 is a nuclear medicine procedure for radiopharmaceutical localization of tumor using planar imaging when two or more discrete areas are imaged during a single session (single-day imaging protocol). The service includes acquisition of the planar images and the physician interpretation and report; technical and professional components may be billed separately when appropriate (TC/26).",
+  "clinical_context": "This study is used to localize tumors or tumor-related lesions by administering a tumor-seeking radiopharmaceutical and obtaining planar gamma camera images of multiple anatomic regions. It is performed to detect primary lesions, evaluate extent of disease or metastatic spread, guide biopsy or surgery, or assess response to therapy when a tumor-specific radiotracer is appropriate (for example octreotide scans, certain labeled antibodies or peptides, or other tumor-directed radiopharmaceuticals).",
+  "common_use_cases": [
+    "Planar whole-body or multi-region imaging with a tumor-directed radiotracer to localize neuroendocrine tumors (e.g., In-111 pentetreotide) involving chest and abdomen.",
+    "Localization of metastatic disease when multiple discrete anatomic regions require planar imaging for comparison or staging.",
+    "Preoperative localization of tumor sites in two or more distinct regions to plan surgical approach or targeted biopsy.",
+    "Follow-up planar imaging of known tumor sites in multiple regions to assess treatment response or detect recurrence."
+  ],
+  "example_scenarios": [
+    "A 58-year-old patient with biochemical suspicion of a neuroendocrine tumor undergoes In-111 pentetreotide planar imaging of the chest and abdomen to localize primary and metastatic lesions prior to therapy planning.",
+    "A 65-year-old patient with history of colorectal cancer and rising CEA has planar radiopharmaceutical imaging of the liver and pelvis to evaluate for recurrent or metastatic tumor in two separate regions.",
+    "A 45-year-old with suspected metastatic melanoma undergoes planar tumor localization images of extremities and torso after administration of a tumor-specific radiotracer to identify multiple suspect sites for targeted biopsy."
+  ],
+  "related_diagnoses": [
+    "C7A.0 - Malignant neuroendocrine tumor of stomach (example diagnosis within neuroendocrine tumor spectrum)",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct (common site evaluated with tumor localization)",
+    "C79.9 - Secondary malignant neoplasm of unspecified site",
+    "D49.1 - Neoplasm of uncertain behavior of thymus or mediastinum (used when lesion status uncertain)",
+    "R94.5 - Abnormal tumor marker study (reason to perform tumor localization imaging)"
+  ],
+  "billing_considerations": "Verify whether the payer requires that the radiopharmaceutical itself be billed separately (often with a J- or A- HCPCS code) or is bundled; many nuclear medicine tumor localization services have separate technical (TC) and professional (26) components — bill appropriately. Distinguish planar imaging (78801) from SPECT (different CPT codes) or SPECT/CT (separate SPECT/CT codes); do not report planar and SPECT components for the same injected study unless both were legitimately performed and documented. Common denials occur for lack of medical necessity, missing documentation of radiopharmaceutical dose/identity, billing wrong code for SPECT vs planar, or duplicate billing when multiple areas are billed separately without modifier justification. Check payer LCDs for tumor imaging — some payers restrict use to specific agents or indications.",
+  "documentation_requirements": "Medical record must include clinical indication and relevant history, specific radiopharmaceutical name, dose, route, lot number and time of administration, areas imaged and imaging protocol (views, planar acquisition details, single-day timing), quality images retained in record, detailed physician interpretation with findings and impression, comparison studies if available, and the clinical justification for imaging multiple areas. For split billing, documentation must support separate professional and technical component charges.",
+  "common_modifiers": [
+    "26 - Professional component: when billing only the interpreting physician's service",
+    "TC - Technical component: when billing only the technical portion (camera, technologist, radiopharmaceutical costs if allowed)",
+    "59 or XU - Distinct procedural service: if another procedure on the same day is distinct and not bundled (use per payer rules and with documentation)",
+    "RT / LT - Right/Left: when laterality is applicable and payer requires RT/LT reporting"
+  ],
+  "frequency_limitations": "No universal frequency rule for 78801; Medicare and commercial payers require medical necessity for repeat studies — repeated imaging should be supported by change in clinical status, treatment response assessment, or new/worsening symptoms. Some payers have LCDs that limit use of specific radiopharmaceutical tumor localization studies to defined indications or to particular intervals; verify local payer policies before scheduling repeat exams.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department",
+    "Independent outpatient imaging center or freestanding nuclear medicine facility",
+    "Large physician practice or academic medical center with nuclear medicine capabilities",
+    "Occasionally in select physician offices with appropriate gamma camera and credentialed staff (less common)"
+  ]
+}

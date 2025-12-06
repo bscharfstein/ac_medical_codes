@@ -1,0 +1,52 @@
+{
+  "code": "0212U",
+  "short_description": "Rare ds gen dna alys proband",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0212U is a proprietary (PLA/’U’ series) clinical laboratory code that describes genomic DNA analysis for evaluation of rare genetic diseases in the proband. The assay generally refers to a multi-gene or exome-level DNA test performed by a clinical laboratory to identify pathogenic or likely pathogenic sequence variants and copy‑number changes relevant to a rare disease presentation.",
+  "clinical_context": "This service is ordered when a clinician suspects a genetic etiology for an unexplained clinical presentation (for example, syndromic congenital anomalies, neurodevelopmental disorders, progressive neuromuscular disease, or other rare inherited conditions). Results can establish a molecular diagnosis, guide prognosis, influence medical management (surveillance, treatment options), and inform family counseling and recurrence risk assessment.",
+  "common_use_cases": [
+    "Child with global developmental delay and dysmorphic features where prior targeted testing was unrevealing",
+    "Adult with progressive neuromuscular weakness and family history suggesting an inherited disorder",
+    "Patient with multiple congenital anomalies without a clear clinical diagnosis after standard workup",
+    "Suspected metabolic or mitochondrial disorder in which broad DNA analysis may identify causative variants"
+  ],
+  "example_scenarios": [
+    "An 18-month-old toddler with profound developmental delay, hypotonia, seizures, and multiple dysmorphic features after negative chromosomal microarray and fragile X testing; clinician orders a comprehensive rare-disease genomic DNA test to look for single-gene disorders or small copy-number changes.",
+    "A 32-year-old patient with slowly progressive limb-girdle weakness and an affected sibling; prior myopathy panels were inconclusive, so the specialist orders this rare-disease genomic DNA analysis to detect pathogenic variants across relevant genes.",
+    "A newborn with multiple congenital anomalies (cardiac defect, cleft palate, limb abnormalities) and no diagnosis on initial metabolic and chromosome testing; the neonatologist requests comprehensive genomic DNA testing to attempt a unifying genetic diagnosis."
+  ],
+  "related_diagnoses": [
+    "Unexplained neurodevelopmental delay / developmental regression",
+    "Multiple congenital anomalies / syndromic presentation",
+    "Suspected inherited metabolic or mitochondrial disorder",
+    "Progressive neuromuscular disorder or myopathy",
+    "Family history of a genetic disorder or known pathogenic variant (proband testing)"
+  ],
+  "billing_considerations": "0212U is a PLA/’U’ laboratory code and is typically billed by the performing clinical laboratory under the lab CLIA number; many payers treat these assays as high‑complexity molecular tests and require prior authorization and detailed justification. Common denial reasons include lack of documented medical necessity (insufficient phenotype/family history), failure to obtain prior authorization, or payer determination that the test is investigational/experimental. Verify whether the payer allows reporting of this PLA code in conjunction with other genetic tests—duplicate testing and overlapping gene panels often are denied or bundled. Payers may require clearance that sequencing and deletion/duplication analyses included in the assay were not previously performed elsewhere.",
+  "documentation_requirements": "The medical record should include: (1) detailed clinical history and physical exam findings supporting a genetic etiology (phenotype), (2) pertinent family history (pedigree) and relationship to proband, (3) prior genetic/test results and rationale for ordering a broader DNA analysis, (4) signed informed consent for genetic testing when required by state/payer, (5) the laboratory requisition and test name/code, and (6) the laboratory report with interpretation and recommendations. Documentation of prior authorization or payer communication should be kept with the chart when applicable.",
+  "common_modifiers": [
+    {
+      "modifier": "None frequently required",
+      "when_to_apply": "Most PLA laboratory tests are billed by the performing lab as a single global service; therefore 26/TC typically do not apply unless the performing entity separately bills professional and technical components."
+    },
+    {
+      "modifier": "26 (Professional component)",
+      "when_to_apply": "If the laboratory splits professional interpretation from the technical component and payer allows separate billing for the professional component."
+    },
+    {
+      "modifier": "TC (Technical component)",
+      "when_to_apply": "If the technical component is billed separately by the performing laboratory or facility."
+    },
+    {
+      "modifier": "91 (Repeat clinical diagnostic laboratory test)",
+      "when_to_apply": "When an identical test is repeated on the same specimen or patient on the same day and payer requires indication for repeat testing."
+    }
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer; many commercial and Medicare contractors require demonstration of medical necessity and will limit broad genomic assays to once per diagnostic episode or once per lifetime for stable phenotypes. Prior authorization is commonly required and payers may require that more limited tests (single-gene or small panel) were tried or that broader testing is clinically indicated. Check payer LCDs and local policies for explicit frequency/coverage rules.",
+  "typical_settings": [
+    "Reference / specialty molecular diagnostic laboratories",
+    "Hospital outpatient laboratory / molecular pathology department",
+    "Genetics clinics (ordering provider) with send-out to commercial lab",
+    "Tertiary care centers and academic medical centers"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "76642",
+  "short_description": "Ultrasound breast limited",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 76642 describes a limited diagnostic ultrasound examination of the breast (real-time with image documentation) directed at a specific area or focal finding rather than a complete bilateral survey. It is used when the sonographer/physician performs a targeted study to evaluate a discrete abnormality (for example, to characterize a palpable lump or a focal abnormality seen on mammography) and documents images and an interpretation.",
+  "clinical_context": "A limited breast ultrasound is performed to further evaluate focal breast symptoms or imaging findings (palpable masses, focal pain, focal mammographic or MRI abnormality) to distinguish cystic from solid lesions, assess lesion size and location, and help triage management (follow-up imaging, biopsy, aspiration). It complements mammography, is often the first-line modality for younger patients with dense breasts, and informs decisions about image-guided procedures.",
+  "common_use_cases": [
+    "Targeted evaluation of a palpable breast lump to determine cyst vs solid mass",
+    "Focused ultrasound of an area of concern identified on screening or diagnostic mammography (e.g., focal asymmetry or density)",
+    "Assessment of a localized area of focal breast pain or localized skin/soft tissue abnormality",
+    "Short-interval targeted follow-up of a previously documented focal finding to evaluate change"
+  ],
+  "example_scenarios": [
+    "A 42-year-old woman presents with a 1.5 cm palpable lump in the upper outer quadrant of the right breast; a targeted ultrasound of the right breast (limited) is performed to characterize the lesion (solid vs cystic) and measure its dimensions (use 76642).",
+    "A screening mammogram demonstrates a focal asymmetry in the left breast; a focused diagnostic ultrasound of the left breast is performed to further evaluate the finding and look for a correlate (76642).",
+    "A patient with a known benign-appearing cyst returns with new focal pain at the same site; a limited ultrasound is performed to assess interval change and guide possible aspiration (76642) — note that ultrasound guidance for aspiration/biopsy is coded separately."
+  ],
+  "related_diagnoses": [
+    "N63 - Unspecified lump in breast",
+    "R92.1 - Nonspecific abnormal results of breast imaging",
+    "R92.8 - Other abnormal and inconclusive findings on diagnostic imaging of breast",
+    "N64.89 - Other specified disorders of breast (e.g., focal breast pain)",
+    "C50.919 - Malignant neoplasm of unspecified site of unspecified female breast (known or suspected malignancy)"
+  ],
+  "billing_considerations": "Document that the study was targeted/limited; do not bill 76642 when a complete breast ultrasound (CPT 76641) was performed — using the wrong code is a common denial reason. Ultrasound guidance for needle placement (CPT 76942) is billed separately when performed; note payers may bundle diagnostic ultrasound with other imaging depending on timing and overlap. Use professional component (26) and technical component (TC) modifiers appropriately when reporting interpretation vs equipment/facility charges. Many payers, including Medicare, consider screening breast ultrasound (routine asymptomatic screening) not covered; medical necessity must be demonstrated for diagnostic exams. Always check payer-specific rules on laterality reporting: many payers prefer RT/LT modifiers with targeted breast ultrasound or the code billed once per side when both breasts are separately imaged. Common denials arise from inadequate documentation of focality/medical necessity, billing both limited and complete study for the same encounter, or billing 76642 inappropriately with procedures where guidance code should be used instead.",
+  "documentation_requirements": "Medical record should include: clinical indication and symptom/location (e.g., palpable lump in right upper outer quadrant), prior imaging for comparison if available, description that study was 'limited' and the specific targeted area, number and type of images saved (including measurements and orientation), real-time interpretation and diagnostic impression, correlation with other imaging when applicable, and provider signature/date. If the ultrasound leads to a procedure, document whether separate image-guidance codes were used and rationale.",
+  "common_modifiers": [
+    "26 - Professional component (physician interpretation) when facility bills technical component",
+    "TC - Technical component when facility bills only equipment/staffing",
+    "RT - Right side (use when reporting laterality)",
+    "LT - Left side (use when reporting laterality)",
+    "59 - Distinct procedural service (rarely used; only when documentation supports separate, distinct service unrelated to the targeted study)"
+  ],
+  "frequency_limitations": "There is no universal CPT frequency limit for 76642, but payers (including Medicare Administrative Contractors) require clear medical necessity for repeats; routine screening ultrasound in average-risk, asymptomatic women is generally not covered. Repeating the same limited exam within a short interval (eg, days to weeks) without documentation of new or worsening symptoms, new findings, or treatment change commonly triggers denials or audits. Check individual payer policies for interval/follow-up imaging guidance and prior authorization requirements.",
+  "typical_settings": [
+    "Outpatient radiology or breast imaging center",
+    "Physician office (breast clinic) with ultrasound capability",
+    "Hospital outpatient imaging department",
+    "Ambulatory surgery center (for pre-procedure targeted imaging or localization)"
+  ]
+}

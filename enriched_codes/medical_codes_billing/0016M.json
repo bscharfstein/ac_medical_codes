@@ -1,0 +1,49 @@
+{
+  "code": "0016M",
+  "short_description": "Onc bladder mrna 219 gen alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0016M denotes a proprietary molecular diagnostic assay that evaluates the expression of 219 mRNA transcripts and applies a validated algorithm to generate a risk score or classification relevant to bladder cancer detection, surveillance, or prognostication. The report typically provides an algorithmic result (e.g., probability of presence, recurrence risk, or risk category) derived from nucleic acid extracted from a patient bladder specimen (commonly urine or tissue).",
+  "clinical_context": "This test is used in the workup and longitudinal management of patients at risk for or with known bladder cancer. Clinicians may order it to help detect occult disease in patients with hematuria, to supplement urine cytology when noninvasive evaluation is desired, or to stratify recurrence/progression risk in patients under surveillance after prior bladder cancer treatment. Results can influence decisions about need for cystoscopy, imaging, therapeutic intensity, or surveillance interval.",
+  "common_use_cases": [
+    "Evaluation of patients with unexplained gross or microscopic hematuria when noninvasive adjunctive testing is desired",
+    "Noninvasive surveillance in patients with prior non‑muscle invasive bladder cancer to assess recurrence risk and potentially reduce cystoscopy frequency",
+    "Adjunct to urine cytology when cytology is inconclusive but clinical suspicion for bladder cancer remains",
+    "Risk stratification to guide decisions about proceeding to diagnostic cystoscopy or more invasive diagnostic procedures",
+    "When tissue biopsy is unavailable or impractical and a urine‑based molecular test is requested"
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old male with new painless gross hematuria and a negative ultrasound. The clinician orders the 219‑gene mRNA algorithm on a urine specimen to help determine the likelihood of underlying bladder malignancy prior to scheduling cystoscopy.",
+    "A 72‑year‑old female with history of non‑muscle invasive bladder cancer (Ta, low grade) undergoing surveillance. Her most recent cystoscopy was negative; the clinician orders the 219‑gene mRNA test on a voided urine sample to supplement surveillance and potentially extend the interval between cystoscopies if the molecular result is low risk.",
+    "A 60‑year‑old patient with equivocal urine cytology (atypical cells) and persistent LUTS. The provider orders the 219‑gene mRNA assay to clarify malignancy risk and guide whether to proceed with diagnostic cystoscopy and biopsy."
+  ],
+  "related_diagnoses": [
+    "C67.9 — Malignant neoplasm of bladder, unspecified",
+    "D09.0 — Carcinoma in situ of bladder",
+    "R31.9 — Hematuria, unspecified",
+    "Z85.51 — Personal history of malignant neoplasm of bladder",
+    "R39.15 — Urinary urgency (often used when lower urinary tract symptoms prompt testing)"
+  ],
+  "billing_considerations": "0016M is a proprietary molecular/PLA lab code and is billed as a single molecular laboratory test. Payers often treat such tests under specific molecular test policies (e.g., MolDx) or as investigational/experimental until local coverage decisions are in place; prior authorization may be required. Common denials arise for lack of demonstrated medical necessity (eg, screening without symptoms or prior history), absence of an appropriate ICD‑10 code on the claim, or when the specimen is unacceptable. Do not bundle this code with other molecular assays that analyze the identical gene set; however, check payer policy for bundling rules and reimbursement when multiple genomic tests are ordered. Laboratories should confirm payer policies for PLA codes and report with the correct NPI and CLIA identifiers.",
+  "documentation_requirements": "Medical record must include: (1) signed order for the specific test, (2) clinical indication and relevant history (e.g., hematuria, prior bladder cancer, surveillance plan), (3) documentation of specimen type, date/time of collection and handling, and consent when required, (4) clear linkage of the test result to clinical interpretation and plan of care (how the result will affect management), and (5) pathology/cytology results if used in conjunction with the molecular assay. Retain the laboratory report with algorithm score and methodologic description in the chart.",
+  "common_modifiers": [
+    {
+      "modifier": "90",
+      "when_to_use": "Reference laboratory—used when the performing laboratory is different from the billing provider (some payers require modifier 90 for outside lab tests)."
+    },
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic laboratory test—when the exact same test is repeated on the same patient within a short period for validation or troubleshooting; use per payer rules to avoid denials."
+    },
+    {
+      "modifier": "52",
+      "when_to_use": "Reduced services—rarely used, only if a reduced/split component of the test is performed and payer specifically accepts this modifier."
+    }
+  ],
+  "frequency_limitations": "Coverage and frequency depend on payer medical policies. Many payers restrict use to patients with symptoms (eg, hematuria) or prior bladder cancer surveillance and will not cover routine population screening; some limit testing frequency (for example, not more often than every 3–12 months) unless there is a change in clinical status. Medicare/local coverage determinations (LCDs) and private payer molecular test policies should be reviewed for documented medical necessity requirements and permitted frequency.",
+  "typical_settings": [
+    "Independent diagnostic/reference laboratory (performing assay and issuing report)",
+    "Hospital outpatient laboratory (specimen collected onsite or sent out)",
+    "Physician office (specimen collection) with testing performed by a reference lab",
+    "Outpatient urology clinic (collection and ordering as part of surveillance)"
+  ]
+}

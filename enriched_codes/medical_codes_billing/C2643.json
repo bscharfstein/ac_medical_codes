@@ -1,0 +1,39 @@
+{
+  "code": "C2643",
+  "short_description": "\"Brachytx, non-stranded,C-131\"",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "C2643 is an institutional HCPCS \"C\" code that describes non‑stranded (individual, loose) brachytherapy sources using the isotope Cesium‑131 (Cs‑131) for permanent low‑dose‑rate (LDR) seed implants. It represents the supply/implantable radioisotope product (the Cs‑131 seeds) provided for a brachytherapy procedure rather than the professional procedure code for placing the seeds.",
+  "clinical_context": "Permanent LDR brachytherapy with Cs‑131 seeds is performed to deliver a concentrated radiation dose directly to a tumor or surgical cavity while minimizing dose to surrounding normal tissues. Typical clinical indications include localized prostate cancer and selected solid tumors (head/neck, brain cavity implants, selected soft tissue or recurrent tumors) where a seed implant either as primary therapy or at time of resection provides local control. The code documents the radioactive source material component of the overall brachytherapy treatment in the hospital outpatient environment.",
+  "common_use_cases": [
+    "Permanent prostate seed implant for clinically localized prostate adenocarcinoma using Cs‑131 loose (non‑stranded) seeds.",
+    "Intraoperative implantation of Cs‑131 loose seeds into a resection cavity for a recurrent head and neck or skull base tumor.",
+    "Placement of Cs‑131 non‑stranded seeds into a brain metastasis resection cavity to provide localized adjuvant radiation."
+  ],
+  "example_scenarios": [
+    "A 65‑year‑old man with low‑risk prostate adenocarcinoma undergoes permanent seed implantation. The hospital bills C2643 to report the supply of non‑stranded Cs‑131 seeds implanted during the outpatient procedure, in addition to the facility's procedural charge for the implant.",
+    "A 58‑year‑old woman with a recurrent lateral skull base tumor has surgical excision with placement of loose Cs‑131 seeds into the surgical bed. The hospital submits C2643 on the institutional claim to capture the cost of the Cs‑131 seeds used.",
+    "A 72‑year‑old patient undergoes craniotomy for resection of a solitary brain metastasis with intraoperative placement of non‑stranded Cs‑131 seeds in the resection cavity. The outpatient hospital day case includes billing C2643 for the radioactive seed supply."
+  ],
+  "related_diagnoses": [
+    "C61 — Malignant neoplasm of prostate",
+    "C71.9 — Malignant neoplasm of brain, unspecified",
+    "C32.9 — Malignant neoplasm of larynx, unspecified (example head/neck sites)",
+    "C79.31 — Secondary malignant neoplasm of brain and cerebral meninges (metastatic disease treated with cavity implant)",
+    "C78.00 — Secondary malignant neoplasm of lung, unspecified (example of oligometastatic disease where local implant might be considered)"
+  ],
+  "billing_considerations": "C2643 is an institutional HCPCS (C‑code) reported on institutional claims (UB‑04/837I) to capture the cost of the Cs‑131 non‑stranded sources; it is not a CPT code for the physician procedure. Payers vary on payment — some pay C‑codes separately under OPPS APC rules while others may package the supply into the facility's procedure/APC payment. Common denials occur when C‑codes are submitted on professional claims (CMS 1500/837P), when the isotope/seed count or activity is not documented, or when the supply is billed in conflict with payer packaging/bundling rules. Prior authorization may be required by some commercial payers. Confirm payer policies on whether the hospital must report units as number of seeds, milligrams/mCi, or per kit, and whether associated procedure CPT/HCPCS must be present on the claim.",
+  "documentation_requirements": "Medical record must document indication and medical necessity for brachytherapy, informed consent, the isotope used (Cesium‑131/Cs‑131), quantity of seeds implanted and activity per seed (mCi or Bq), lot numbers/manufacturer, seed inventory reconciliation (count in/out), source handling logs, detailed operative/procedure note describing implantation technique, radiation oncology treatment plan and dosimetry report, physics verification and dose calculations, post‑implant imaging and post‑procedure report, and billing linkage to the corresponding brachytherapy procedure. If any unused or discarded seeds exist, documentation of discarded quantity and disposition is required for JW reporting if applicable.",
+  "common_modifiers": [
+    "No professional 26/TC split — C‑codes are for institutional claims; 26 and TC are not applicable for reporting C2643.",
+    "Modifier 59 (Distinct procedural service) — rarely used on related CPT procedure codes if the brachytherapy supply is being distinguished from other services on the professional side; institutional use of 59 is payer‑dependent and uncommon.",
+    "Modifier JW (Drug/biological amount discarded/not administered) — may be used if payer requires reporting of discarded isotopes/portion of multi‑dose kits (check payer policy for applicability to radioactive seeds).",
+    "Note: Many standard CPT modifiers (e.g., RT/LT) are not typically applied to C‑codes; verify payer rules for any institution‑specific modifier requirements."
+  ],
+  "frequency_limitations": "There is no universal Medicare frequency limit specific to C2643, but payment is generally limited to the actual number of seeds/supplies used per implant event. Medicare and commercial payers may consider subsequent implants for the same diagnosis as not medically necessary unless clear clinical justification exists (e.g., new recurrence) and prior authorization is often required. Check payer medical necessity policies and local coverage determinations (LCDs) for brachytherapy and radiopharmaceuticals.",
+  "typical_settings": [
+    "Hospital outpatient departments (OPD) — most common institutional setting for billing C‑codes",
+    "Ambulatory surgery centers (if payer allows institutional C‑code reporting for ASP)",
+    "Radiation oncology centers affiliated with hospitals (charged on the institutional claim)",
+    "Operating room/inpatient OR during surgical procedures where seeds are implanted"
+  ]
+}

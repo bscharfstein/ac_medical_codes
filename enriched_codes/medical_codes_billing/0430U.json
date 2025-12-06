@@ -1,0 +1,40 @@
+{
+  "code": "0430U",
+  "short_description": "Gi malabs aat calpro pncrtc",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0430U is a Proprietary Laboratory Analyses (PLA) code that describes a stool-based gastrointestinal malabsorption panel measuring fecal alpha-1 antitrypsin (AAT), fecal calprotectin, and a pancreatic marker (eg, fecal pancreatic elastase) as a combined assay. The code represents a composite laboratory test used to evaluate inflammatory versus malabsorptive/ exocrine pancreatic causes of chronic diarrhea and related GI symptoms.",
+  "clinical_context": "This panel is used when clinicians need to differentiate inflammatory bowel disease or intestinal inflammation (calprotectin) from protein-losing enteropathy (fecal AAT) or exocrine pancreatic insufficiency (pancreatic elastase) in patients with chronic diarrhea, steatorrhea, weight loss, or suspected malabsorption. It helps guide further diagnostic steps (imaging, endoscopy, pancreatic function testing) and management (enzyme replacement, anti-inflammatory therapy).",
+  "common_use_cases": [
+    "Evaluation of chronic unexplained diarrhea or steatorrhea to distinguish inflammatory vs malabsorptive causes",
+    "Assessment of suspected exocrine pancreatic insufficiency in patients with greasy stools and weight loss",
+    "Workup of hypoalbuminemia or suspected protein-losing enteropathy using fecal alpha-1 antitrypsin",
+    "Distinguishing inflammatory bowel disease flare from functional diarrhea (using fecal calprotectin) prior to endoscopy"
+  ],
+  "example_scenarios": [
+    "A 48-year-old with 6 months of bulky, foul-smelling stools and 15 lb weight loss — stool panel shows low fecal pancreatic elastase consistent with exocrine pancreatic insufficiency, prompting pancreatic imaging and initiation of pancreatic enzyme replacement therapy.",
+    "A 16-year-old with persistent watery diarrhea and intermittent abdominal pain — markedly elevated fecal calprotectin with normal pancreatic elastase and elevated fecal AAT, suggesting intestinal inflammation and possible protein-losing enteropathy; gastroenterology referral and colonoscopy scheduled.",
+    "A 62-year-old with new-onset chronic diarrhea on no recent travel or medications — normal calprotectin, normal AAT, and normal pancreatic marker, supporting noninflammatory/functional causes and avoiding immediate invasive testing."
+  ],
+  "related_diagnoses": [
+    "K86.0 - Chronic pancreatitis",
+    "K90.0 - Celiac disease",
+    "K52.9 - Noninfective gastroenteritis and colitis, unspecified",
+    "R19.7 - Diarrhea, unspecified",
+    "K90.89 - Other intestinal malabsorption (eg, exocrine pancreatic insufficiency)"
+  ],
+  "billing_considerations": "0430U is a PLA (proprietary lab) code and should be submitted exactly as specified by the performing laboratory. Reimbursement and coverage vary widely by payer; many commercial plans and Medicare contractors review medical necessity for panels of multiple analytes. Common denial reasons include lack of a documented clinical indication, wrong specimen type, frequency/duplicate testing, or bundling when components are billed separately. Do not double-bill component tests if the performing lab bills the panel under 0430U; if a lab bills individual component CPT codes instead, ensure payers are not billed twice for the same analyte. Ensure the performing laboratory's CLIA certification, NPI, and any manufacturer-specific PLA identifier are included on the claim if required by the payer.",
+  "documentation_requirements": "The medical record must include a dated, signed order from an authorized provider, the clinical indication or symptoms (eg, chronic diarrhea, steatorrhea, weight loss, hypoalbuminemia), relevant history/exam findings, specimen type and collection date/time, and laboratory report with results and interpretation. If the panel result triggers further treatment (eg, pancreatic enzyme therapy) or procedures (eg, endoscopy), document the clinical decision-making that relied on the test. For payer audits, retain documentation that testing frequency is medically necessary.",
+  "common_modifiers": [
+    "TC - Technical component (used when splitting technical and professional components if applicable and allowed by payer)",
+    "26 - Professional component (used if a separate professional interpretation/report is billed by a physician/lab that performs interpretive services)",
+    "90 - Reference laboratory (used when the test was performed by a reference lab other than the billing provider)",
+    "59 - Distinct procedural service (rarely used; only if a separate, distinct service is performed on same date and payer rules allow)"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer; many payers require medical necessity for repeat testing and may limit repeat panels to intervals such as 30–90 days unless there is a clear change in clinical status. Medicare contractors may deny routine repeat testing without documented medical justification. Prior authorization may be required by some commercial plans.",
+  "typical_settings": [
+    "Reference/central laboratories (testing performed off-site)",
+    "Hospital outpatient laboratory (specimen collected in clinic, testing often performed by reference lab)",
+    "Gastroenterology clinics (stool collected in office and sent to lab)",
+    "Primary care or pediatric offices (for initial evaluation, specimens sent to external lab)"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "78102",
+  "short_description": "Bone marrow imaging ltd",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78102 is a nuclear medicine code that describes limited bone marrow imaging — a focused planar nuclear medicine study of the distribution and activity of bone marrow in one or a few contiguous skeletal regions. The exam is performed after administration of an appropriate radiopharmaceutical (commonly Tc-99m sulfur colloid or similar marrow-seeking agent) and provides functional imaging to evaluate marrow activity and distribution rather than skeletal osseous structure.",
+  "clinical_context": "Bone marrow imaging is performed to evaluate disorders of marrow distribution or function, to detect focal marrow replacement (for example by metastatic disease, lymphoma, or granulomatous disease), to help differentiate causes of abnormal bone scans or suspected osteomyelitis, and to localize functioning marrow before procedures (e.g., radiation therapy planning or bone marrow biopsy site selection). It complements other imaging modalities (radiographs, CT, MRI, bone scintigraphy) by providing physiologic information about hematopoietic marrow.",
+  "common_use_cases": [
+    "Localization of focal bone marrow replacement when a limited anatomic region is suspected (e.g., focal pelvic lesions suspicious for marrow metastasis).",
+    "Differentiation between osteomyelitis and bone marrow involvement when planar bone scan findings are equivocal (often used in conjunction with labeled white cell scans).",
+    "Assessment of marrow distribution prior to therapeutic radiation or targeted biopsy to select an area of active marrow.",
+    "Evaluation of suspected marrow infiltration in patients with known malignancy (limited area imaging when symptoms or prior imaging localize concern)."
+  ],
+  "example_scenarios": [
+    "A 62-year-old woman with known breast carcinoma presents with new focal pain in the right hip and an indeterminate focal uptake on a prior Tc-99m bone scan localized to the acetabular region — a limited bone marrow scan is ordered to assess for marrow replacement by metastasis.",
+    "A 45-year-old man with sickle cell disease has localized bone pain and an equivocal radiograph/CT of the distal femur; a limited marrow scan is performed to detect focal marrow infarction versus osteomyelitis.",
+    "A 70-year-old patient with lymphoma has a new focal pelvic lesion on PET/CT; a limited marrow imaging study is performed to help determine if the lesion represents marrow involvement requiring a targeted biopsy site."
+  ],
+  "related_diagnoses": [
+    "C79.51 - Secondary malignant neoplasm of bone (bone metastasis) or other ICD-10 codes for metastatic bone disease",
+    "C90.00 - Multiple myeloma, unspecified (or other plasma cell dyscrasias with marrow involvement)",
+    "D46.9 - Myelodysplastic syndrome, unspecified (evaluation of marrow distribution/abnormality)",
+    "M86.9 - Osteomyelitis, unspecified (when differentiation between osteomyelitis and marrow process is needed)",
+    "D61.9 - Aplastic anemia, unspecified (assessment of marrow activity/distribution)"
+  ],
+  "billing_considerations": "78102 is a nuclear medicine service and may be billed with separate technical (TC) and professional (26) components if the payer permits; verify whether your practice bills global vs component billing. Radiopharmaceuticals and related supplies are billed separately using the appropriate HCPCS A-codes. Ensure the study is billed as 'limited' (78102) only when the study covers a limited region as defined in CPT; otherwise bill the appropriate complete/whole-body marrow code. Common denials occur for insufficient medical necessity, lack of an order or documented indication, missing radiopharmaceutical administration record, or incorrect use when a different marrow or bone study code is appropriate. Some payers bundle nuclear medicine bone marrow imaging with other nuclear procedures when performed for the same indication — check local payer/NCD/LCD rules. When performed the same day as a bone scan, document distinct clinical indications to support separate billing.",
+  "documentation_requirements": "Medical record must include: an order with clinical indication and relevant history; prior imaging and reason marrow imaging is necessary; radiopharmaceutical used with dose, route, lot number, and administration time; complete imaging acquisition details (region imaged, views, time post-injection); final signed/dated radiology/nuclear medicine report with findings and impression explicitly answering the clinical question; identity of interpreting physician; and image retention. If billing 26/TC, documentation must support which component was furnished by whom (physician interpretation vs facility technical component).",
+  "common_modifiers": [
+    "26 - Professional component (when only the physician interpretation is billed)",
+    "TC - Technical component (when only the facility or imaging center bills the technical portion)",
+    "59 or XS/XE/XU - Distinct procedural service modifiers when another procedure is performed on the same date but is truly separate and not bundled (use with caution and payer-specific rules)",
+    "76/77 - Repeat procedure by same/different provider (if study is legitimately repeated same day or later for clinical reasons)"
+  ],
+  "frequency_limitations": "There is no uniform CPT-based numeric frequency limit, but Medicare and commercial payers require medical necessity for repeat studies. Re-imaging is generally supported only when there is a new clinical change or to assess response when clearly documented. Some payers have LCD/NCD policies that restrict indications for marrow imaging (e.g., require documentation of symptoms, tumor markers, or equivocal prior imaging); check payer-specific policies and local coverage determinations before performing or billing repeat studies.",
+  "typical_settings": [
+    "Hospital outpatient radiology/nuclear medicine department",
+    "Freestanding outpatient imaging center with nuclear medicine capability",
+    "Inpatient hospital (when ordered by the treating team)",
+    "Physician office-based nuclear medicine facility (if appropriately equipped and credentialed)"
+  ]
+}

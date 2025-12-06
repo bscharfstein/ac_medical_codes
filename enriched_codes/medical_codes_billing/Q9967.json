@@ -1,0 +1,39 @@
+{
+  "code": "Q9967",
+  "short_description": "\"LOCM 300-399mg/ml iodine,1ml\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "Q9967 is a HCPCS Q-code that describes 1 mL of low‑osmolar iodinated contrast media (LOCM) with iodine concentration between 300–399 mg I/mL. It is a supply-level billing code used to report the volume (per mL) of IV/IA iodinated contrast material administered for radiology and interventional imaging procedures such as CT, CTA, fluoroscopy and catheter-based angiography.",
+  "clinical_context": "Iodinated LOCM is administered to enhance vascular and organ contrast on CT and fluoroscopic studies, improving detection and characterization of pathology (e.g., pulmonary embolus, vascular stenosis, tumors, active bleeding). Accurate reporting of contrast amount documents resource use and supports medical necessity for contrast-enhanced imaging; it is often used in emergency, diagnostic and interventional settings where vascular opacification is required.",
+  "common_use_cases": [
+    "CT pulmonary angiography (suspected pulmonary embolism) — billing for total mL of IV LOCM used",
+    "Contrast-enhanced CT abdomen/pelvis for suspected appendicitis, abscess, malignancy or suspected vascular injury",
+    "CT angiography of the head/neck or chest/abdomen for evaluation of stroke, aneurysm or aortic pathology",
+    "Fluoroscopic vascular/interventional procedures (angiography, embolization, stent placement) requiring intra-arterial contrast"
+  ],
+  "example_scenarios": [
+    "ED patient with sudden onset dyspnea and pleuritic chest pain: CTA chest ordered; 120 mL of 350 mg I/mL LOCM administered — report Q9967 with 120 units.",
+    "Adult with acute right lower quadrant pain and fever: CT abdomen/pelvis with IV contrast performed using 100 mL of 320 mg I/mL LOCM — document concentration and total mL and bill Q9967 for 100 units.",
+    "Outpatient with claudication undergoing CTA abdominal/pelvic run to evaluate iliac disease: intra-arterial/IV LOCM 150 mL of 300–370 mg I/mL used — report appropriate units of Q9967."
+  ],
+  "related_diagnoses": [
+    "I26.9 — Pulmonary embolism, unspecified (CTA chest)",
+    "R10.9 — Abdominal pain, unspecified (CT abdomen/pelvis with contrast)",
+    "I63.9 — Cerebral infarction, unspecified (CTA head/neck for stroke workup)",
+    "I71.3 — Abdominal aortic aneurysm without rupture (CTA abdomen)"
+  ],
+  "billing_considerations": "Q9967 is a supply-only HCPCS code reported per mL of LOCM administered. Payer policies vary: some payers reimburse contrast separately when submitted with Q9967, others consider contrast included (bundled) in the imaging/technical fee and will deny separate contrast charges—check contract and local payer rules. Bill exact mL administered (follow payer rounding rules) and include NDC/lot number if required. Contrast provided during inpatient stays is generally bundled into the DRG and not separately billable. Common denials arise from lack of documentation of amount administered, billing packaged services separately, missing NDC/lot information when required, or using Q9967 for non-iodinated or out-of-range concentrations.",
+  "documentation_requirements": "Medical record must document indication for contrast-enhanced imaging, name/brand and concentration of contrast (confirm 300–399 mg I/mL), exact volume administered in mL (and units billed), route of administration (IV or IA), date/time, lot number/NDC if payer requires, pre-contrast renal function (serum creatinine/eGFR) or documentation of risk/consent if not available, any premedication for contrast allergy, and monitoring/any adverse reactions. For multi-vial use, document vials opened and amount wasted (if billing JW modifier).",
+  "common_modifiers": [
+    "26 — Professional component (use when separate professional interpretation is billed by physician)",
+    "TC — Technical component (use when facility bills the technical portion of the imaging study)",
+    "59 — Distinct procedural service (rarely used with contrast; use only when contrast administration is a separately identifiable procedure that meets 59 criteria)",
+    "JW — Drug amount discarded (use when a single‑use vial was partially used and portion discarded; follow payer policies before billing discarded portion)"
+  ],
+  "frequency_limitations": "There is no universal numeric frequency limit for Q9967 but payers require medical necessity on each occasion. Medicare/private payers may require recent renal function testing for repeat contrast exposures (common thresholds: serum creatinine/eGFR within 7–30 days for high‑risk patients). Preauthorization may be required for certain advanced CTA/angiography studies by some payers; inpatient stay typically bundles contrast into the DRG and disallows separate billing.",
+  "typical_settings": [
+    "Hospital emergency department / hospital outpatient imaging department",
+    "Independent outpatient radiology or CT imaging center",
+    "Interventional radiology suite (hospital or outpatient) for angiography/embolization",
+    "Physician office or outpatient clinic performing portable fluoroscopy/contrast procedures (where applicable)"
+  ]
+}

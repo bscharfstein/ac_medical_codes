@@ -1,0 +1,40 @@
+{
+  "code": "A9595",
+  "short_description": "\"Piflu f-18, dia 1 millicurie\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS A9595 describes the radiopharmaceutical piflufolastat F-18 supplied for diagnostic PET imaging and is reported per 1 millicurie (mCi). It represents the dose unit of the PSMA-targeting F-18 PET tracer used to localize prostate cancer lesions during PET/CT or PET imaging procedures and is billed in addition to the imaging procedure when the tracer is supplied by the imaging provider or facility.",
+  "clinical_context": "Piflufolastat F-18 is a prostate-specific membrane antigen (PSMA)–targeting PET radiopharmaceutical used to detect and localize prostate cancer lesions for initial staging or restaging (including biochemical recurrence) and for detection of metastatic disease. It plays a role in treatment planning (local therapies, metastasis-directed therapy, systemic therapy selection) by improving sensitivity and specificity for small nodal and distant metastases compared with conventional imaging.",
+  "common_use_cases": [
+    "Localization of recurrent prostate cancer in a patient with rising PSA after radical prostatectomy or radiation (biochemical recurrence)",
+    "Staging of newly diagnosed high-risk prostate cancer to evaluate for nodal or distant metastatic disease",
+    "Assessment of suspected oligometastatic disease to guide metastasis-directed therapy (e.g., SBRT to limited metastatic sites)",
+    "Pre-procedural localization prior to targeted biopsy or surgical planning when conventional imaging is inconclusive"
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with prior radical prostatectomy now has a rising PSA from undetectable to 0.8 ng/mL; ordering physician requests PSMA PET/CT to localize a site of recurrence — A9595 billed for the tracer dose supplied.",
+    "A 62-year-old man newly diagnosed with Gleason 9 prostate cancer and clinically elevated risk for metastasis — PSMA PET/CT ordered for staging to evaluate nodal/distant spread; the imaging facility bills A9595 for the piflufolastat F-18 used.",
+    "A 70-year-old man with prior definitive radiation and intermittent rising PSA where conventional bone scan and CT are negative; PSMA PET is performed to detect small nodal lesions to guide salvage therapy — A9595 is reported per mCi administered."
+  ],
+  "related_diagnoses": [
+    "C61 — Malignant neoplasm of prostate",
+    "R97.20 — Elevated prostate specific antigen [PSA], unspecified",
+    "Z85.46 — Personal history of malignant neoplasm of prostate",
+    "C79.51 — Secondary malignant neoplasm of bone and bone marrow (used when metastasis suspected/confirmed)",
+    "C79.11 or C77.9 — Secondary malignant neoplasm of regional lymph nodes or unspecified secondary malignant neoplasm of lymph nodes"
+  ],
+  "billing_considerations": "A9595 is a supply-level HCPCS code for the radiopharmaceutical and is typically billed in addition to the PET imaging CPT code(s). Payers vary on whether the radiopharmaceutical payment is separate, bundled, or subject to a pass-through/ASP methodology — always verify payer-specific policy. Preauthorization is commonly required; common denials arise from lack of documented medical necessity (e.g., absent PSA trend or supporting indication), incorrect units (mCi) billed, missing linkage to the imaging CPT, or billing the tracer when the imaging site did not actually supply it. Some payers require evidence of patient eligibility for PSMA PET (e.g., specific PSA thresholds or line of therapy) and may have separate coverage criteria for initial staging versus recurrence. Verify whether the payer requires billing the total mCi administered or the vial amount supplied and whether discarded/drug waste reporting is required.",
+  "documentation_requirements": "Medical record should include: the ordering physician’s indication and clinical history (PSA values, prior treatments, staging concern), the specific radiopharmaceutical ordered (piflufolastat F-18), lot number and expiration, exact dose prepared and administered (mCi), date/time of administration, injection site and route, staff administering, patient consent for radiopharmaceutical, the contemporaneous imaging study report with interpretation, and correlation to how imaging will change management. If preauthorization was obtained, include the approval information and any payer-specific required documentation.",
+  "common_modifiers": [
+    "26 — Professional component (apply to the interpreting physician's CPT imaging code when splitting pro/tech components)",
+    "TC — Technical component (apply to the facility/technical portion of the imaging CPT when splitting services)",
+    "59 — Distinct procedural service (used rarely to indicate separate service on same day when payer requires it; use with caution and only if supported by documentation)",
+    "JW — Discarded drug/biological amount (some payers accept JW to report unused portion; check payer rules for application to HCPCS A-codes)"
+  ],
+  "frequency_limitations": "Coverage and allowable frequency vary by payer. Many payers require medical necessity documentation for repeat PSMA PET imaging and may restrict repeat studies to situations where results would change management; some payers require minimum PSA thresholds or demonstrable PSA rise for use in biochemical recurrence. Medicare and commercial policies differ — prior authorization and adherence to payer-specific intervals/criteria are commonly required to avoid denials.",
+  "typical_settings": [
+    "Hospital outpatient radiology/nuclear medicine department",
+    "Independent outpatient imaging center with PET capability",
+    "Academic medical center or cancer center",
+    "Specialized nuclear medicine clinics performing PET/CT studies"
+  ]
+}

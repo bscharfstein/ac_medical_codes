@@ -1,0 +1,40 @@
+{
+  "code": "91111",
+  "short_description": "Esophageal capsule endoscopy",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 91111 describes esophageal capsule endoscopy — the ingestion and remote image capture of the esophagus using an ingestible wireless video capsule with physician interpretation and formal report of the recorded images. This code is used when the capsule is used specifically to evaluate the esophagus (for example, PillCam ESO) and includes the interpretation component unless the payer requires separate reporting of technical and professional components.",
+  "clinical_context": "Esophageal capsule endoscopy is performed to visualize the esophageal mucosa when conventional esophagogastroduodenoscopy (EGD) is not feasible, is incomplete, or when a less invasive diagnostic alternative is desired. It can help detect mucosal disease such as erosive reflux esophagitis, Barrett's esophagus, esophageal strictures, esophagitis, and varices, and may be used to evaluate unexplained dysphagia or upper GI symptoms. Its role in patient care is primarily diagnostic/visualization — it does not allow for biopsy or therapeutic intervention, so positive findings often require follow-up with conventional endoscopy for tissue sampling or treatment.",
+  "common_use_cases": [
+    "Patient with suspected Barrett's esophagus or reflux-related mucosal disease who cannot tolerate or has contraindications to sedated EGD (e.g., severe cardiopulmonary comorbidity, anesthesia risk).",
+    "Evaluation of unexplained dysphagia or odynophagia when initial imaging (barium swallow) or symptom assessment has not established the cause and endoscopy is high risk or refused.",
+    "Surveillance or assessment for esophageal varices or mucosal lesions in patients with portal hypertension when standard endoscopy is contraindicated or deferred.",
+    "When a noninvasive visualization is required to triage the need for diagnostic EGD (to determine if biopsy/therapy is needed)."
+  ],
+  "example_scenarios": [
+    "A 72-year-old with severe COPD and cardiac disease presents with new progressive dysphagia. The patient is at high anesthetic risk for sedated EGD; the gastroenterologist orders esophageal capsule endoscopy (91111) to visualize the esophagus prior to deciding on invasive endoscopy.",
+    "A 55-year-old with long-standing GERD and endoscopic intolerance (panic disorder and prior incomplete EGD) undergoes esophageal capsule endoscopy to evaluate for Barrett's esophagus; capsule images are interpreted and reported (91111).",
+    "A patient with cirrhosis and thrombocytopenia who is at increased bleeding risk has suspected variceal disease but the team wants a less invasive initial assessment before electing therapeutic endoscopy; esophageal capsule endoscopy is performed and billed with 91111."
+  ],
+  "related_diagnoses": [
+    "K21.9 - Gastro-esophageal reflux disease (GERD) without esophagitis",
+    "K22.7 - Barrett esophagus",
+    "R13.10 - Dysphagia, unspecified",
+    "I85.00 / I85.01 - Esophageal varices without / with bleeding",
+    "K22.8 - Other specified diseases of esophagus (e.g., esophagitis)"
+  ],
+  "billing_considerations": "Verify payer policy before billing: some payers consider esophageal capsule endoscopy investigational or limit coverage to cases where EGD is contraindicated or incomplete and may require prior authorization. Determine whether the payer expects separate reporting of technical and professional components (TC/26) or accepts 91111 as global; apply modifiers accordingly. Common denials occur for lack of documented medical necessity (e.g., no contraindication to EGD, inappropriate screening indication), incorrect or unsupported ICD-10 linkage, or when the payer bundles capsule endoscopy with other endoscopic services performed the same day. If an EGD is performed on the same day, check local/NCCI edits and payer rules — many carriers may deny duplicate diagnostic visualization unless there is clear medical necessity for both. Document prior authorization and any device rental/supply charges (some carriers require separate HCPCS for the capsule if billed).",
+  "documentation_requirements": "The medical record should include: clear clinical indication and symptoms prompting the test; reason why conventional EGD is contraindicated, incomplete, or deferred (if applicable); informed consent for capsule ingestion; date/time of capsule ingestion and device identifier/serial number if available; description of the device used (manufacturer/model); complete physician interpretation and written report of findings with relevant images referenced; plan for follow-up (e.g., need for diagnostic EGD/biopsy if abnormal); prior authorization documentation when required. For billing only the professional component, documentation must support that the technical component was provided by another entity if using modifier -26 or -TC.",
+  "common_modifiers": [
+    "26 - Professional component: when only the physician interpretation/report is billed separately and the technical component was performed/billed by another entity.",
+    "TC - Technical component: when billing only the equipment, data collection, and technical processing portion (if payer allows split billing).",
+    "59 / XS / XE - Distinct procedural service: may be used in select cases to indicate separate and distinct services from other procedures on the same day (use cautiously and per payer/NCCI guidance).",
+    "76 / 77 - Repeat procedure by same or different physician the same day: if a repeat capsule or duplicate study is medically necessary within the same day."
+  ],
+  "frequency_limitations": "Coverage and allowed frequency vary by payer. Many Medicare contractors and commercial payers require documentation of medical necessity and may limit use to cases where EGD is contraindicated or non-diagnostic; routine screening (for example, population-based Barrett's screening) is often not covered by capsule alone. Some payers may limit repeat studies to intervals (e.g., only when new symptoms or change in clinical status) — obtain prior authorization for repeat or surveillance procedures as required.",
+  "typical_settings": [
+    "Outpatient endoscopy center or procedure clinic",
+    "Physician office or ambulatory gastroenterology clinic",
+    "Hospital outpatient department",
+    "Ambulatory surgery center (less common — if monitoring/recording equipment is required)"
+  ]
+}

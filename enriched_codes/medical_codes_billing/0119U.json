@@ -1,0 +1,38 @@
+{
+  "code": "0119U",
+  "short_description": "Crd ceramides liq chrom plsm",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0119U is a Proprietary Laboratory Analyses (PLA) code describing a plasma assay that quantifies specific ceramide species using liquid chromatography (typically LC-MS/MS) for cardiovascular risk stratification. The test measures defined ceramide lipid biomarkers in plasma and reports a risk score or individual ceramide values that inform atherosclerotic cardiovascular disease (ASCVD) risk assessment.",
+  "clinical_context": "Ceramide species in plasma have been associated with atherosclerosis, major adverse cardiovascular events, and overall cardiovascular risk beyond traditional lipids. This assay is used as an adjunctive biomarker to refine risk assessment in patients where treatment decisions (e.g., initiation/intensification of lipid-lowering therapy) or further diagnostic evaluation are being considered. Its role is primarily prognostic/risk-stratification rather than diagnostic of an acute event.",
+  "common_use_cases": [
+    "Refining long-term ASCVD risk in intermediate-risk primary prevention patients when traditional risk calculators are inconclusive",
+    "Post-acute coronary syndrome or post-MI risk stratification to guide secondary prevention intensity",
+    "Risk assessment in patients with diabetes, metabolic syndrome, or persistent residual risk despite statin therapy",
+    "As a clinician-ordered adjunctive test when family history or other non-traditional risk factors leave uncertainty about need for more aggressive therapy"
+  ],
+  "example_scenarios": [
+    "A 58-year-old man with borderline LDL on statin therapy and a 10-year ASCVD risk of 7% — clinician orders the ceramide panel to decide whether to escalate therapy.",
+    "A 65-year-old woman with recent non-ST elevation MI whose cardiologist requests ceramide testing to better quantify her risk of recurrent events and tailor secondary prevention.",
+    "A 52-year-old patient with type 2 diabetes and normal LDL but persistent family history of premature coronary disease — test ordered to evaluate additional lipid-based risk markers."
+  ],
+  "related_diagnoses": [
+    "I25.10 (Atherosclerotic heart disease of native coronary artery)",
+    "I21.9 (Acute myocardial infarction, unspecified)",
+    "E11.9 (Type 2 diabetes mellitus without complications)",
+    "E78.5 (Hyperlipidemia, unspecified)",
+    "I10 (Essential (primary) hypertension)"
+  ],
+  "billing_considerations": "0119U is a PLA/laboratory-specific code and payer coverage is highly variable; many commercial payers and Medicare contractors may consider it investigational or require specific medical necessity documentation and prior authorization. Claims are typically submitted as a clinical laboratory test; if the test is performed by a reference laboratory, include the appropriate reference-lab modifier per payer rules (see modifiers). Common denials arise for lack of documented medical necessity (missing indication or relevant risk assessment), incorrect specimen type/handling, or when the performing lab is not CLIA-certified for high-complexity testing. Always verify payer policy/LCD/NCD as some payers bundle novel biomarkers into global risk panels or exclude coverage for experimental tests.",
+  "documentation_requirements": "Order requisition with clinical indication and relevant ICD-10 code, patient demographics, specimen type (plasma), collection date/time, tube type and handling instructions (e.g., EDTA, chilled, centrifuged within specified hours), result report with numeric values and interpretive comment or risk score, documenting how results were used in clinical decision-making (e.g., change in therapy), and evidence that testing was performed in a CLIA-certified lab. Retain communication or pre-authorization when required by payer.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — when test performed by an independent/reference lab and payer requires indication",
+    "91 (Repeat clinical diagnostic laboratory test) — when the exact same test is repeated on the same day and payer allows",
+    "26 / TC — generally not used for standalone clinical lab tests, but may apply if separate professional/technical components exist and payer requires separate reporting"
+  ],
+  "frequency_limitations": "There is no universally accepted frequency rule; many payers require demonstrated medical necessity (e.g., change in clinical status or interval therapy decisions) and may limit repeat testing to intervals such as annually or only when results would change management. Medicare and some commercial payers have considered certain novel biomarker PLAs investigational — confirm local coverage determinations and prior authorization requirements before billing.",
+  "typical_settings": [
+    "Independent/reference clinical laboratory (most common)",
+    "Hospital outpatient laboratory",
+    "Large physician practice or health system lab that sends out to a reference lab"
+  ]
+}

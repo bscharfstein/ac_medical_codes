@@ -1,0 +1,39 @@
+{
+  "code": "0194U",
+  "short_description": "Kel gnotyp kel exon 8",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0194U represents a proprietary molecular laboratory test that performs genotyping of the KEL (Kell) gene specifically targeting exon 8 to determine Kell blood group alleles (for example K/K1/K2 [K/k] antigens). The assay detects sequence variants in exon 8 that are predictive of Kell antigen expression and is used as a molecular alternative or adjunct to serologic Kell (K) typing.",
+  "clinical_context": "KEL exon 8 genotyping is used in transfusion medicine and obstetrics to determine a patient’s Kell antigen genotype when serologic testing is ambiguous, when the patient is recently transfused, or when maternal/fetal risk for alloimmunization and hemolytic disease of the fetus/newborn (HDFN) must be assessed. Determining KEL genotype guides blood product selection, prenatal management (surveillance and interventions for alloimmunized pregnancies), and investigation of hemolytic anemia or antibody identification problems.",
+  "common_use_cases": [
+    "Prenatal evaluation of a pregnant woman with anti-K (anti-Kell) antibodies to assess fetal risk for HDFN (when paternal genotype is unavailable or inconclusive).",
+    "Patients who have recently received transfusions or have auto/alloantibodies where serologic Kell typing is unreliable, and molecular typing is needed for accurate antigen status.",
+    "Neonates or infants with suspected hemolytic disease where determination of Kell genotype in mother, father, or newborn assists diagnosis and management.",
+    "Pre-transfusion testing for alloimmunized patients where identification of compatible Kell-negative blood is required and serology is equivocal."
+  ],
+  "example_scenarios": [
+    "A 28-year-old pregnant woman screens positive for anti-K antibodies on prenatal antibody screening. The father’s Kell serology is unavailable; fetal risk is uncertain. A provider orders KEL exon 8 genotyping (0194U) on paternal DNA or maternal plasma/historical samples to determine fetal antigen status and guide surveillance.",
+    "A 65-year-old patient with a history of multiple transfusions has a discrepant Kell serology after recent transfusion. The transfusion service orders molecular KEL exon 8 genotyping (0194U) to establish the patient’s true Kell genotype for selection of antigen-negative blood.",
+    "A newborn presents with jaundice and positive direct antiglobulin test; maternal anti-K is known. Genotyping of the infant (and/or parents) using KEL exon 8 assay (0194U) is ordered to confirm antigen status and clarify cause/severity of hemolysis."
+  ],
+  "related_diagnoses": [
+    "Alloimmunization to red blood cell antigens (e.g., maternal anti-K) - relevant clinical condition",
+    "Hemolytic disease of fetus and newborn (suspected or confirmed) - clinical condition",
+    "Transfusion support/compatibility testing in multiply transfused patients or patients with discrepant serologic results - clinical condition",
+    "Unexplained hemolytic anemia where RBC antigen genotype may clarify etiology - clinical condition"
+  ],
+  "billing_considerations": "0194U is a Proprietary Laboratory Analysis (PLA) code: many payers require documentation of medical necessity (e.g., positive antibody screen, discrepant serology, pregnancy with maternal alloimmunization) before payment. Payers may have specific coverage policies or require prior authorization; some treat PLA codes as experimental/ investigational if not listed on their covered tests. Do not bundle this molecular genotyping with routine serologic blood bank tests (CBC, DAT, antibody screen) unless local payer rules specify bundling. Common denials: lack of medical necessity documentation, missing linkage to an appropriate diagnosis code, or when a payer considers the specific PLA assay unproven. If testing is performed by an outside reference lab, check payer rules for use of modifier 90 or billing through the performing lab.",
+  "documentation_requirements": "Order/indication explaining medical necessity (e.g., positive anti-K, incompatible transfusion, prenatal antibody screen result), relevant clinical history (pregnancy status, transfusion history, prior serology), specimen type and collection date/time, provider signature/identity on order, laboratory test report including method (e.g., targeted sequencing, PCR-based genotyping), results with interpretation (genotype -> predicted phenotype), and any communication of results to treating clinicians. For prenatal testing, documentation of counseling/consent per institutional policy may be required by some payers.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — when the test is performed by a different laboratory than the billing provider and payer requires this modifier.",
+    "91 (Repeat clinical diagnostic test) — when an identical test is repeated on the same day for verification or quality reasons; use per payer policy to avoid denials.",
+    "26 (Professional component) / TC (Technical component) — rarely used for PLA codes (most are billed as a single global lab service), but apply when separate professional/technical billing is permitted by the payer.",
+    "59 (Distinct procedural service) — only when another unrelated procedure on the same day must be reported separately and documentary support shows distinct services; use cautiously per payer rules."
+  ],
+  "frequency_limitations": "Coverage and frequency vary by payer. Medicare and many commercial payers require demonstration of medical necessity (e.g., positive antibody screen, incompatible crossmatch, or prenatal alloimmunization) and may limit repeat testing unless clinical circumstances change (new antibody, new pregnancy, changed transfusion history). Prior authorization may be required. Check individual payer LCDs/NCDs or policy bulletins for specific frequency limits.",
+  "typical_settings": [
+    "Hospital transfusion service / hospital clinical laboratory (blood bank)",
+    "Independent or regional reference molecular laboratories",
+    "Prenatal clinics or maternal-fetal medicine centers (samples sent to reference lab)",
+    "Specialty hematology/transfusion centers"
+  ]
+}

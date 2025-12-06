@@ -1,0 +1,38 @@
+{
+  "code": "0288U",
+  "short_description": "Onc lung mrna quan pcr 11&3",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0288U is a Proprietary Laboratory Analyses (PLA) code for a quantitative reverse-transcription PCR (RT-qPCR) multigene assay for lung cancer that measures the expression of 11 target (cancer‑related) genes and 3 reference (housekeeping) genes in tumor tissue to generate a prognostic/recurrence risk score. The test is performed on formalin‑fixed, paraffin‑embedded (FFPE) tumor specimens and provides a numeric output intended to inform prognosis and adjuvant treatment decisions in non–small cell lung cancer (NSCLC).",
+  "clinical_context": "This assay is used in the management of early‑stage (especially surgically resected, node‑negative or limited node‑positive) NSCLC to estimate risk of recurrence and help guide adjuvant chemotherapy decisions; it complements traditional pathologic staging and clinicopathologic risk factors. It is typically ordered by thoracic surgeons, medical oncologists, or pathology services when molecular prognostic information will impact post‑operative therapy planning.",
+  "common_use_cases": [
+    "Prognostication after surgical resection of early‑stage (I–II) NSCLC to help decide on adjuvant chemotherapy",
+    "Risk stratification for a node‑negative lung adenocarcinoma with intermediate clinicopathologic features (e.g., size near threshold, visceral pleural invasion)",
+    "Providing objective molecular risk data when multidisciplinary tumor board is considering observation vs adjuvant systemic therapy",
+    "When pathology confirms NSCLC histology and a validated molecular prognostic assay is requested by the treating oncologist"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old patient with a 3.5 cm, resected, node‑negative lung adenocarcinoma (stage IB) with borderline high‑risk features; oncologist orders the multigene RT‑qPCR assay (0288U) to guide whether adjuvant chemotherapy should be recommended.",
+    "A 68‑year‑old patient with resected stage IA NSCLC that shows microscopic vascular invasion on pathology; clinician orders the 11‑target/3‑reference gene assay to obtain a molecular recurrence score to support treatment planning.",
+    "A 59‑year‑old patient with resected lung adenocarcinoma and limited single N1 positivity after mediastinal staging; the multidisciplinary team orders the test to refine recurrence risk and adjuvant therapy selection."
+  ],
+  "related_diagnoses": [
+    "C34.x — Malignant neoplasm of bronchus and lung (use the specific C34 subcategory: e.g., C34.11, C34.12, C34.90 as applicable)",
+    "C34.11 — Malignant neoplasm of upper lobe, right bronchus or lung (example subcode)",
+    "C34.12 — Malignant neoplasm of upper lobe, left bronchus or lung (example subcode)",
+    "Z85.118 or other 'personal history of malignant neoplasm' codes when documenting history and surveillance considerations (if applicable)"
+  ],
+  "billing_considerations": "0288U is a PLA code submitted by the performing laboratory; ensure the claim includes the laboratory NPI and CLIA number. Many commercial payers and Medicare contractors (via MolDx or local LCDs) treat multigene prognostic assays as either non‑covered or require prior authorization and specific medical necessity documentation—check payer policy before testing. Do not bill other single‑analyte CPT codes for the same assay (avoid unbundling). Common denials arise from lack of documented medical necessity, inappropriate diagnosis codes (e.g., using screening rather than confirmed cancer), missing preauthorization, or use in settings not supported by payer policy. If the test is performed by a reference lab, the lab generally bills the PLA code; sending provider bills only specimen collection/handling if separate. PLA codes are time‑limited and may change—verify current code status and crosswalks before billing.",
+  "documentation_requirements": "Medical record should contain: (1) pathology report confirming NSCLC histology and specimen type (FFPE block/slide), (2) operative report and staging (tumor size, nodal status), (3) clinical rationale linking how the result may affect adjuvant therapy decisions, (4) test requisition and informed consent (if required by lab), (5) date of specimen collection and pathology accession number, and (6) the laboratory result/report with interpretation and signature. Retain evidence of prior authorization/coverage determination when required.",
+  "common_modifiers": [
+    "No routine use of 26/TC for centralized laboratory PLA testing — the performing lab typically bills the full service (no professional/technical split).",
+    "Modifier 91 — Repeat clinical diagnostic laboratory test (when a medically necessary repeat assay is performed within a timeframe defined by payer policy).",
+    "Modifier 59 (or X{EPSU}) — Rarely used; may be applicable if reporting this assay with another distinct procedure on the same date but only if payer accepts modifier to indicate distinct service—use with caution and supporting documentation."
+  ],
+  "frequency_limitations": "Many payers limit coverage of multigene prognostic assays to once per primary tumor or once per lifetime per patient unless there is a new primary or clear clinical justification for repeat testing; prior authorization is commonly required. Medicare and some commercial plans consider these assays investigational or non‑covered for many indications—verify the local coverage determination (LCD/MolDx policy) and document medical necessity per payer criteria.",
+  "typical_settings": [
+    "Independent/reference molecular diagnostic laboratories (central labs)",
+    "Hospital outpatient laboratory or pathology department sending specimen out",
+    "Academic medical center molecular diagnostics laboratory",
+    "Specimen collection ordered from physician office or clinic with send‑out to performing lab"
+  ]
+}

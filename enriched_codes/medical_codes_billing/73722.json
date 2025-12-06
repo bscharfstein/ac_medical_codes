@@ -1,0 +1,42 @@
+{
+  "code": "73722",
+  "short_description": "Mri joint of lwr extr w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 73722 describes a magnetic resonance imaging (MRI) study of any single joint of the lower extremity (for example, hip, knee, ankle) performed with intravenous contrast material (gadolinium-based). It represents the imaging procedure with contrast-enhanced sequences and includes image acquisition and interpretation (unless the professional and technical components are billed separately).",
+  "clinical_context": "Contrast-enhanced MRI of a lower-extremity joint is used when improved soft-tissue and synovial enhancement detail is required — for example to evaluate suspected infection/osteomyelitis, synovitis, occult tumor, postoperative complications, or to better characterize complex intra-articular pathology. It complements clinical exam and other imaging (X-ray, ultrasound, non-contrast MRI) to guide diagnosis, management, surgical planning, or aspiration/biopsy.",
+  "common_use_cases": [
+    "Evaluation for septic/inflammatory arthritis or prosthetic joint infection when contrast helps delineate synovial enhancement and abscess.",
+    "Characterization of suspected soft-tissue mass or bone tumor involving a lower-extremity joint.",
+    "Assessment of complex postoperative changes or suspected occult graft/implant complication where contrast highlights active pathology.",
+    "Further evaluation of intra-articular cartilage, synovium, or subtle ligamentous/meniscal lesions when prior non-contrast MRI is nondiagnostic.",
+    "When both pre- and post-contrast imaging is performed for comparison (note: specific code reporting rules apply)."
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with a knee prosthesis presents with fever, elevated inflammatory markers, and a warm, swollen knee; the clinician orders MRI of the knee with contrast to assess synovial enhancement and possible abscess before aspiration or surgery.",
+    "A 28-year-old athlete has persistent knee pain after a twisting injury; prior non-contrast MRI was inconclusive for a suspected intra-articular mass; MRI with contrast is ordered to differentiate scar/organized hematoma from neoplasm.",
+    "A 45-year-old with chronic ankle pain and history of prior surgery presents with new swelling and localized pain; contrast MRI is obtained to evaluate for postoperative infection or occult osteomyelitis."
+  ],
+  "related_diagnoses": [
+    "S83.2 - Tear of meniscus, current (acute traumatic meniscal tear)",
+    "M23.2 - Derangement of meniscus (chronic meniscal pathology/locking)",
+    "M17 - Osteoarthritis of knee (degenerative joint disease often requiring imaging)",
+    "M00.9 - Pyogenic arthritis, unspecified (septic arthritis/infection)",
+    "M25.5 - Pain in joint (indication for advanced imaging when cause unclear)"
+  ],
+  "billing_considerations": "Use 73722 only when MRI contrast material is used. If the study is performed without and then with contrast in the same session, report 73723 (without and with contrast) instead of 73721 or 73722 alone. MRI procedure codes may be billed globally or split into professional component (26) and technical component (TC) if the facility and interpreting physician bill separately. Facilities must separately report supply/contrast agent charges using the appropriate HCPCS/J-code per payer rules. Common denials occur for lack of documented medical necessity, missing prior authorization when required, incorrect use of 73722 when non-contrast MRI (73721) would suffice, or when 73723 should have been reported. When multiple joints are scanned, report a code for each joint examined and append appropriate RT/LT modifiers; check payer policies about same-day multiple MRI allowances and bundling rules.",
+  "documentation_requirements": "Medical record should include: clinical indication and relevant history, targeted joint and laterality, prior imaging comparisons (if applicable), justification for contrast administration, informed consent discussion (if required by facility or payer), allergy/renal function assessment (e.g., recent eGFR for gadolinium safety per facility/payer policy), imaging protocol and sequences performed, contrast agent name and dose, radiologist interpretation with findings and impression, and date/time of procedure.",
+  "common_modifiers": [
+    "26 - Professional component (use when physician interprets and bills separately)",
+    "TC - Technical component (use when facility bills for equipment/technologist only)",
+    "RT/LT - Right or left side (append for single-joint exams to indicate laterality)",
+    "59 or XU/XS/XE (per payer guidance) - Distinct procedural service when multiple unrelated imaging procedures are performed same day (use per payer rules)",
+    "76/77 - Repeat procedure by same/different physician (when an identical study is repeated)"
+  ],
+  "frequency_limitations": "Payers often require documentation of new or changed symptoms or clinical justification for repeat imaging of the same joint within a specified time frame; many Medicare LCDs and commercial plans require prior authorization for MRI of a joint and will deny repeated MRIs without evidence of new clinical findings. Contrast use may be scrutinized; document why contrast was necessary. Check local MAC LCDs and individual payer policies for explicit frequency and prior authorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding outpatient imaging center / MRI center",
+    "Ambulatory surgical center with MRI capability (less common)",
+    "Large physician practice or multispecialty clinic with onsite MRI"
+  ]
+}

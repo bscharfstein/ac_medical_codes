@@ -1,0 +1,38 @@
+{
+  "code": "0169U",
+  "short_description": "Nudt15&tpmt gene com vrnt",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0169U is a PLA (proprietary laboratory) molecular diagnostic code that describes combined genotyping of NUDT15 and TPMT gene variants. The test detects clinically relevant sequence variants in the NUDT15 and TPMT genes that affect thiopurine metabolism to guide dosing and reduce risk of myelosuppression and other toxicities.",
+  "clinical_context": "This test is performed to assess a patient’s genetic predisposition to thiopurine (azathioprine, 6-mercaptopurine, 6-thioguanine) toxicity and to inform initial dosing or dose adjustments. Variants in TPMT and NUDT15 are associated with decreased enzyme activity and increased risk of severe leukopenia and other adverse effects; combined testing is used in oncology (e.g., ALL) and in inflammatory/autoimmune diseases (e.g., IBD, rheumatologic and dermatologic conditions) where thiopurines are prescribed.",
+  "common_use_cases": [
+    "Pre-therapy genotyping prior to initiating azathioprine or 6-mercaptopurine to determine safe starting dose.",
+    "Baseline pharmacogenetic assessment for pediatric acute lymphoblastic leukemia (ALL) patients prior to maintenance thiopurine therapy.",
+    "Evaluation of patients with prior unexplained severe myelosuppression while on thiopurines to determine genetic cause and guide future therapy.",
+    "Pharmacogenetic testing when switching between thiopurine agents or when therapeutic intolerance is suspected."
+  ],
+  "example_scenarios": [
+    "A 9-year-old child with newly diagnosed acute lymphoblastic leukemia requires maintenance therapy with 6-mercaptopurine. The oncologist orders combined NUDT15/TPMT genotyping to determine whether dose reduction is necessary to avoid life-threatening myelosuppression.",
+    "A 34-year-old patient with newly diagnosed Crohn’s disease is planned for azathioprine therapy. Prior to starting treatment, the gastroenterologist orders 0169U to identify TPMT and NUDT15 variants that would necessitate an altered dosing strategy or alternative therapy.",
+    "A 45-year-old patient experienced severe neutropenia after a low dose of azathioprine. The treating physician orders combined NUDT15/TPMT testing to confirm a genetic etiology and to inform future immunosuppressive treatment choices."
+  ],
+  "related_diagnoses": [
+    "K50.90 (Crohn’s disease, unspecified)",
+    "K51.90 (Ulcerative colitis, unspecified)",
+    "C91.0 (Acute lymphoblastic leukemia)",
+    "M06.9 (Rheumatoid arthritis, unspecified)",
+    "L40.0 (Psoriasis vulgaris)"
+  ],
+  "billing_considerations": "0169U is a proprietary PLA molecular test; payers vary in coverage and many require documentation of medical necessity or prior authorization. Ensure the performing laboratory is CLIA-certified and that the claim is submitted by the performing (or billing) laboratory—incorrect provider billing can cause denials. Common denial reasons: lack of documented clinical indication, duplicate testing (same gene already tested within payer-specified interval), missing or incorrect diagnosis codes, or payer policy exclusions for the specific PLA code. Some payers may request method documentation or a crosswalk to standard molecular pathology CPT codes; check local LCDs/NCDs and commercial payer policies for specific coverage and reimbursement rules.",
+  "documentation_requirements": "Order with clinical indication and relevant diagnosis code; documentation in the chart that test results will affect management (e.g., planned thiopurine therapy or prior adverse reaction). Lab accession and final lab report including method, genes/variants tested, detected variants with zygosity, interpretive summary and recommended dosing implications, specimen type and collection date, performing lab CLIA number, and contact information. For genetic testing, include evidence of informed consent or genetic counseling if required by local policy or payer.",
+  "common_modifiers": [
+    "TC — technical component; use if billing only the laboratory technical portion when professional component is billed separately by another entity.",
+    "26 — professional component; use if a qualified professional bills separately for interpretation and reporting.",
+    "90 — reference (outside) laboratory; sometimes used when specimen is referred to an outside lab (payer-specific usage)."
+  ],
+  "frequency_limitations": "Coverage and frequency depend on payer policy. Many payers allow genotyping once prior to initiating thiopurines and consider repeat testing medically unnecessary unless there is a new clinical development (e.g., different agent, re-testing after bone marrow transplant, or if initial test failed/was indeterminate). Medicare and commercial LCDs may require medical necessity documentation and may not cover routine repeat testing; prior authorization is common.",
+  "typical_settings": [
+    "Independent/central commercial clinical molecular laboratories (reference lab send-out)",
+    "Hospital outpatient laboratory / molecular pathology lab",
+    "Specialty clinics (gastroenterology, oncology, rheumatology) as a send-out from physician office"
+  ]
+}

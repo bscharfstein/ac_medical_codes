@@ -1,0 +1,37 @@
+{
+  "code": "0375U",
+  "short_description": "Onc ovrn bchm asy 7 prtn alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0375U is a proprietary laboratory (PLA) code that describes a quantitative biochemical/proteomic assay that measures seven specified proteins from a patient specimen and applies a vendor-specific algorithm to generate a numeric score or classification intended to inform oncologic prognosis or therapy selection. The code represents the analytic measurement plus the algorithmic interpretation/reporting provided by the performing laboratory (typically a single commercial reference lab).",
+  "clinical_context": "This multi-analyte proteomic assay is performed in the oncology setting when clinicians need additional prognostic or predictive information beyond standard histopathology and staging to help guide adjuvant therapy, treatment selection, or surveillance strategies. It is used for cancers where a validated protein-based algorithm has evidence to stratify recurrence risk or likelihood of benefit from systemic therapy, and its output is intended to influence clinical management decisions.",
+  "common_use_cases": [
+    "Assessing recurrence risk or prognosis following surgical resection of an early-stage solid tumor when conventional clinicopathologic factors are equivocal",
+    "Providing additional information to decide whether to recommend adjuvant systemic therapy (e.g., chemotherapy) in patients with intermediate-risk features",
+    "Stratifying patients into risk categories to inform frequency/intensity of surveillance or eligibility for clinical trials",
+    "When tissue-based genomic tests are inconclusive or unavailable and a proteomic algorithm is an accepted alternative"
+  ],
+  "example_scenarios": [
+    "A 58-year-old woman with stage IIA, ER-positive/HER2-negative breast cancer with intermediate histologic features — ordering the 7-protein algorithmic assay to help decide whether adjuvant chemotherapy should be added to endocrine therapy.",
+    "A 63-year-old man after resection of a stage II non‑small cell lung cancer with borderline high-risk features — clinician orders the 7-protein assay to refine recurrence risk and determine need for adjuvant systemic therapy."
+  ],
+  "related_diagnoses": [
+    "C50.9 - Malignant neoplasm of breast, unspecified",
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung, unspecified",
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C79.9 - Secondary malignant neoplasm of unspecified site",
+    "Z85.3 - Personal history of malignant neoplasm of breast (when used to document prior treated disease)"
+  ],
+  "billing_considerations": "0375U is a PLA (proprietary laboratory) code and many payers require submission of the specific test name and performing lab information. Verify payer coverage policies and any local coverage determinations (LCDs) or prior authorization requirements—some payers consider multi‑analyte proteomic tests experimental/ investigational unless specific criteria are met. Common denials occur for lack of documented medical necessity, duplicate testing (same algorithm previously performed), missing or incorrect ICD pointers, or when a payer requires a different CPT/PLA code or considers the test unproven. Do not bundle the algorithm/reporting component with analytics billed under separate quantitative protein CPT codes unless payer instructions permit; check whether the lab bills globally. For Medicare and many commercial plans, payment and required documentation vary by payer; verify whether the payer requires use of modifier 90 (reference laboratory) or other payer-specific modifiers when another lab performs the actual testing.",
+  "documentation_requirements": "Medical record must contain the ordering provider’s rationale and clinical indication for the test, relevant pathology and staging information, specimen type and collection date, test name and performing laboratory, signed test order, and how the result will inform patient management (e.g., decision regarding adjuvant therapy). The report from the performing lab showing analytic results, algorithm score/classification, interpretation, and disclaimers should be filed. For payer appeals, include supporting literature or guidelines if coverage is contingent on evidence of clinical utility.",
+  "common_modifiers": [
+    "90 - Reference laboratory (use when specimen is sent to an outside/reference lab and payer requires this modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (use when an accepted repeat test is performed on the same day for verification)",
+    "None for professional component (26) or technical component (TC) in typical use — these modifiers generally do not apply to PLA codes unless payer instructions specify"
+  ],
+  "frequency_limitations": "Many payers restrict multi‑analyte algorithm testing to a single test per primary diagnosis or once during initial treatment decision-making; routine repeat testing is often non‑covered unless there is a clear change in clinical status or new disease process. Medicare/local coverage policies and commercial payers may require documentation of medical necessity, and prior authorization may be required. Always check current payer-specific LCDs, policies, and test-specific coverage statements.",
+  "typical_settings": [
+    "Independent reference/commercial specialty laboratory",
+    "Hospital outpatient laboratory (reference lab testing ordered by hospital clinicians)",
+    "Cancer center or specialty oncology clinic ordering testing sent to a commercial laboratory"
+  ]
+}

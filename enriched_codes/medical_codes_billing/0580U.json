@@ -1,0 +1,40 @@
+{
+  "code": "0580U",
+  "short_description": "Bbrgdrferi antb detc 24rprtn",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0580U is a Proprietary Laboratory Analyses (PLA) code that describes a multiplex immunoassay for detection and characterization of antibodies to Borrelia burgdorferi using a panel of approximately 24 discrete B. burgdorferi proteins (peptides/antigens). The assay reports qualitative and/or semi-quantitative IgM and IgG antibody reactivity profiles across the 24‑antigen repertoire to aid serologic diagnosis of Lyme disease and to improve specificity compared with single‑antigen tests.",
+  "clinical_context": "This test is used in the diagnostic evaluation for suspected Lyme disease (Borrelia burgdorferi infection), particularly when more detailed serologic profiling is desired (e.g., to increase specificity, resolve indeterminate results, or in later/atypical presentations). It supplements clinical assessment for patients with erythema migrans, neurologic or cardiac manifestations, migratory arthritis, or systemic symptoms following potential tick exposure. Results are interpreted together with clinical signs/symptoms and timing of illness because antibody responses vary by disease stage.",
+  "common_use_cases": [
+    "Evaluation of a patient with clinical signs consistent with Lyme disease (erythema migrans, facial palsy, migrating arthritis) when serologic testing is indicated",
+    "Confirmatory/clarifying testing after an indeterminate or discordant initial Lyme screening (e.g., ELISA/equivalent result) to improve diagnostic specificity",
+    "Assessment of patients with suspected disseminated Lyme disease (neurologic, cardiac, or arthritic manifestations) where expanded antigen panels can help detect stage-specific antibodies",
+    "Testing when standard two‑tier testing is inconclusive or when the clinician orders a multiplex panel that reports reactivity to multiple Borrelia proteins"
+  ],
+  "example_scenarios": [
+    "A 34‑year‑old hiker presents with a migrating erythematous rash and recent tick exposure 4 weeks earlier; clinician orders the 24‑antigen B. burgdorferi antibody panel to characterize IgM/IgG reactivity and support a diagnosis of Lyme disease.",
+    "A 52‑year‑old with new-onset unilateral facial palsy and history of outdoor work; initial screening ELISA is borderline—physician orders the 24‑antigen multiplex assay to clarify serologic status and guide treatment decisions.",
+    "A 27‑year‑old with recurrent large‑joint swelling (knee) and remote history of tick bite; provider orders the multiplex antibody panel to look for IgG patterns consistent with prior or disseminated B. burgdorferi infection."
+  ],
+  "related_diagnoses": [
+    "A69.20 - Lyme disease, unspecified",
+    "A69.21 - Meningitis due to Lyme disease",
+    "A69.23 - Arthritis due to Lyme disease",
+    "A69.22 - Other neurologic disorders in Lyme disease",
+    "Z20.820 - Contact with and (suspected) exposure to Lyme disease (when used for exposure evaluation)"
+  ],
+  "billing_considerations": "0580U is a PLA (U‑code) intended to identify a specific proprietary laboratory test. Payers vary in coverage: many require clear medical necessity (documented signs/symptoms consistent with Lyme disease) and may deny testing for screening or without supporting ICD‑10 codes. Some payers will require that the performing laboratory be CLIA‑certified and that the test be either FDA-cleared/approved or meet local payer LDT policies. Common denials arise from missing or nonspecific diagnosis codes, use for asymptomatic screening, or lack of documentation that standard testing was insufficient. Do not bill 86617 (Lyme total or separate EIA) in place of this PLA code; use the test‑specific PLA code per the lab's billing guidance. If a lab and ordering provider split charges, apply appropriate TC/26 split‑billing rules per payer policy.",
+  "documentation_requirements": "Medical record must include: (1) clinical indication and presenting signs/symptoms (e.g., erythema migrans, neurologic signs, arthritis, documented tick exposure), (2) date of onset and chronology relevant to testing, (3) the specific test ordered (name/manufacturer or lab test code preferred when available), (4) specimen type and collection date/time, (5) result with interpretation and how it influenced patient care/treatment, and (6) CLIA certificate number and performing laboratory details if required by payer. If used after an initial screening test, documentation should state why further/multiplex testing was clinically indicated.",
+  "common_modifiers": [
+    "TC — Technical component (when only the lab/technical component is billed separately by the performing lab)",
+    "26 — Professional component (if a physician bills only the interpretive/professional component separately; uncommon for routine lab PLA codes)",
+    "91 — Repeat clinical diagnostic laboratory test (use when the exact same test is repeated on the same day and payer permits)",
+    "90 — Reference laboratory (use according to payer guidance when reference lab billing needs identification)"
+  ],
+  "frequency_limitations": "There is no universal national Medicare frequency limitation specifically attached to 0580U, but many payers restrict Lyme serologic testing to one diagnostic evaluation per clinical episode unless there is a change in clinical status or a specific reason for repeat testing. Medical necessity must be documented for repeat or serial testing; screening of asymptomatic individuals is often non‑covered. Check payer‑specific LCDs/NCDs and individual plan policies for limits or prior‑authorization requirements.",
+  "typical_settings": [
+    "Reference laboratory / commercial molecular & serology laboratories",
+    "Hospital outpatient laboratory",
+    "Independent diagnostic testing facilities (IDTFs)",
+    "Physician office or hospital outreach laboratory when the specific multiplex test is available"
+  ]
+}

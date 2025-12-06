@@ -1,0 +1,41 @@
+{
+  "code": "78431",
+  "short_description": "Myocrd img pet rst&strs ct",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78431 represents myocardial perfusion imaging using positron emission tomography (PET) performed both at rest and during stress. The code typically describes a combined rest-and-stress PET study of the heart, often performed with CT-based attenuation correction when available, to assess myocardial perfusion and ischemia.",
+  "clinical_context": "This PET myocardial perfusion study is performed to evaluate suspected or known coronary artery disease, determine the presence, extent and severity of ischemia, and help guide revascularization or medical management. PET perfusion is used when higher spatial/temporal resolution, better attenuation correction, or quantitative myocardial blood flow assessment is needed (for example in patients with obesity, equivocal SPECT results, multivessel disease, or prior equivocal noninvasive testing).",
+  "common_use_cases": [
+    "Evaluation of new or worsening chest pain in a patient with intermediate pretest probability of CAD where noninvasive perfusion assessment is indicated",
+    "Assessment of ischemia burden and viability prior to coronary revascularization in a patient with prior infarction or reduced ejection fraction",
+    "Problem-solving / equivocal results after SPECT myocardial perfusion imaging (technical limitations, attenuation artifacts)",
+    "Patients with obesity or large body habitus where PET offers superior image quality and attenuation correction",
+    "Quantitative myocardial blood flow assessment when microvascular disease or balanced ischemia is suspected"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with exertional chest pain and an intermediate pretest probability of CAD has an inconclusive SPECT study due to attenuation artifact; the cardiologist orders PET myocardial perfusion imaging (rest and pharmacologic stress with CT attenuation correction) to clarify ischemia.",
+    "A 70-year-old woman with prior inferior MI and reduced LVEF is being evaluated for possible CABG; PET rest and stress perfusion with viability assessment and attenuation correction is ordered to determine viable myocardium and extent of reversible ischemia.",
+    "A 55-year-old obese patient with atypical chest pain and nondiagnostic exercise ECG undergoes pharmacologic stress PET myocardial perfusion (rest and stress with CT attenuation correction) to assess for obstructive CAD."
+  ],
+  "related_diagnoses": [
+    "I20.0 - Unstable angina (or other angina codes such as I20.9)",
+    "I21._ - Acute myocardial infarction (for post-MI viability imaging assessments)",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina",
+    "I50.9 - Heart failure, unspecified (when evaluating ischemic contribution to LV dysfunction)",
+    "R07.9 - Chest pain, unspecified"
+  ],
+  "billing_considerations": "• Radiopharmaceuticals may be billed separately per payer policy; confirm allowable HCPCS/J-codes and local coverage. • Modifier usage: report the technical (TC) and professional (26) components per who furnished/owns equipment when required by payer. • Verify whether the PET study includes CT attenuation correction as part of the imaging code or if the CT is billed separately (some payers consider low-dose attenuation CT bundled). • Preauthorization is commonly required—many payers restrict PET myocardial perfusion to specific indications and tracers (e.g., rubidium-82 or N-13 ammonia). • Common denials occur for lack of documented medical necessity, failure to document the stress protocol or inadequate documentation of radiopharmaceutical used, and when PET is performed without meeting payer-specific criteria. • Check for local coverage determinations (LCDs) — Medicare contractors differ in coverage and documentation expectations.",
+  "documentation_requirements": "Essential elements in the medical record to support 78431: reason for study/indication and relevant signs/symptoms; prior cardiac testing and comparison when available; type and dose of radiopharmaceutical used (e.g., Rb-82, N-13 ammonia) and lot numbers per facility policy; detailed stress protocol (type of stress: exercise vs pharmacologic agent, dosing, hemodynamics, blood pressure/heart rate response, and whether the target heart rate attained); timing of rest and stress image acquisitions; CT attenuation correction details (if performed); quality assessment of images and any technical limitations; a signed diagnostic report that documents interpretation, summary of findings (ischemia, infarct, perfusion defect extent), and impression with clinical recommendations; attribution of professional vs technical components if billed separately.",
+  "common_modifiers": [
+    "26 - Professional component: use when only the physician interpretation/report is billed separately from the technical component",
+    "TC - Technical component: use when only the facility/equipment/radionuclide and image acquisition are billed",
+    "59 or XS - Distinct procedural service: when PET perfusion is performed on a separate anatomic site or distinct session from another procedure (use cautiously and per payer rules)",
+    "52 - Reduced services: if a partial or limited study is performed (document reason and extent of limitation)"
+  ],
+  "frequency_limitations": "Many payers, including Medicare MACs, require clear medical necessity and may limit repeat PET myocardial perfusion studies unless there is a significant change in clinical status, new or worsening symptoms, or interval revascularization. Preauthorization is frequently required. Some payers will only cover PET perfusion for specific indications or tracers and may require documentation that alternative testing (e.g., SPECT) is unsuitable.",
+  "typical_settings": [
+    "Hospital outpatient department / outpatient imaging center with PET capability",
+    "Dedicated cardiac PET center or nuclear medicine department",
+    "Academic medical center (cardiac imaging labs)",
+    "Large ambulatory imaging centers affiliated with hospitals (when accredited and equipped for PET cardiac studies)"
+  ]
+}

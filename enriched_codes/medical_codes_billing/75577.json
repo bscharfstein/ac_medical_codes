@@ -1,0 +1,41 @@
+{
+  "code": "75577",
+  "short_description": "Quan&char c athrosclrtc plaq",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 75577 describes a non-contrast, ECG-gated computed tomography (CT) examination of the heart performed specifically for quantitative assessment of coronary atherosclerotic plaque (coronary artery calcium [CAC] scoring). The service includes image acquisition and interpretation that provides a quantitative Agatston score (and often volume/mass and per-vessel lesion data) to characterize extent and distribution of coronary calcified plaque.",
+  "clinical_context": "This study is used to evaluate and quantify coronary artery calcification as an objective marker of atherosclerotic burden and cardiovascular risk. It is commonly used for risk stratification in patients with intermediate cardiovascular risk, to guide preventive therapy decisions (e.g., lipid-lowering therapy), and occasionally for monitoring progression or response to therapy. It does not evaluate lumen stenosis and is distinct from contrast coronary CT angiography.",
+  "common_use_cases": [
+    "Risk stratification in an asymptomatic patient with intermediate 10-year ASCVD risk to guide statin therapy decisions",
+    "Evaluation of patients with atypical chest pain when functional testing and pre-test probability require further risk assessment",
+    "Baseline quantification of coronary calcified plaque prior to initiation of intensive lipid-lowering therapy or for longitudinal monitoring",
+    "Pre-operative cardiovascular risk assessment in select patients undergoing non-cardiac surgery"
+  ],
+  "example_scenarios": [
+    "A 55-year-old man with borderline LDL and a calculated 10-year ASCVD risk of 8%: clinician orders CAC score (CPT 75577) to decide whether to start statin therapy.",
+    "A 62-year-old woman with atypical chest pain and equivocal exercise test: non-contrast ECG-gated CT for calcium scoring is ordered to help refine coronary disease probability before further testing.",
+    "A 68-year-old man with established coronary artery disease on new intensive lipid-lowering therapy: baseline CAC scoring documented before therapy and compared to future studies if clinically indicated."
+  ],
+  "related_diagnoses": [
+    "Z13.6 - Encounter for screening for cardiovascular disorders (when used for screening/risk stratification)",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "R07.9 - Chest pain, unspecified (when used in evaluation of chest pain)",
+    "E78.5 - Hyperlipidemia, unspecified (risk factor prompting testing)",
+    "I20.9 - Angina pectoris, unspecified (if used adjunctively in symptomatic assessment)"
+  ],
+  "billing_considerations": "Coverage and payment are payer-dependent. Many commercial payers may cover CAC scoring in intermediate-risk or guideline-supported scenarios; others may consider it screening and deny. Medicare policy historically treats some forms of CAC screening as non-covered when billed as screening; local coverage decisions vary. Do not bill CPT 75577 in place of contrast coronary CT angiography (CCTA) — CTA (contrast) is a different service and may be considered mutually exclusive/bundled depending on payer if both are performed same day. Use separate professional (26) and technical (TC) component billing when interpretation and image acquisition are furnished by different entities. Common denial reasons: lack of documented medical necessity or risk factors, billing as screening without payer coverage, incorrect use when contrast-enhanced CTA was performed (use CTA code instead), and missing order/indication. If a payer requires Advance Beneficiary Notice (ABN) for non-covered screening, modifier GA (or GZ if no ABN) may be required for Medicare.",
+  "documentation_requirements": "Medical record should include: specific clinical indication or risk factors (e.g., ASCVD risk estimate, symptoms), signed order for the study, technique description confirming non-contrast and ECG-gating, acquisition parameters if required by payer, explicit reporting of Agatston score (total and, if performed, per-vessel), volume/mass scores if measured, comparison to prior studies when available, interpretation and clinical impression linking results to patient management, and documentation of who performed/interpreted the study for split-billing scenarios. If testing is performed despite likely non-coverage (e.g., screening), document shared decision-making and any ABN/consent per payer rules.",
+  "common_modifiers": [
+    "26 - Professional component (use when billing only the interpreting physician's service)",
+    "TC - Technical component (use when billing only the facility/equipment component)",
+    "59 - Distinct procedural service (rare; use only when another separate, unrelated service was performed same day and meets criteria)",
+    "GA - Waiver of liability statement on file (Medicare ABN; use when non-covered service is ordered and ABN obtained)",
+    "GZ - Item or service expected to be denied as not reasonable and necessary (no ABN on file)"
+  ],
+  "frequency_limitations": "No single national frequency limit universally applies; coverage and allowed intervals are payer-specific. Many payers consider repeated CAC testing unnecessary on a short interval and may allow repetition every few years or when there is a meaningful clinical change. Medicare/local coverage determinations may deny for routine periodic screening; obtain payer policy prior to repeat studies and document medical necessity for repeat imaging.",
+  "typical_settings": [
+    "Hospital outpatient radiology/cardiac CT lab",
+    "Freestanding outpatient imaging centers/ambulatory imaging centers",
+    "Cardiology clinics with dedicated cardiac CT capability",
+    "Academic medical centers and specialty cardiovascular imaging centers"
+  ]
+}

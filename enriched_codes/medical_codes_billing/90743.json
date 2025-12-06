@@ -1,0 +1,39 @@
+{
+  "code": "90743",
+  "short_description": "Hepb vacc 2 dose adolesc im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 90743 describes the Hepatitis B vaccine product, adolescent or pediatric dosage, supplied for a 2-dose schedule and intended for intramuscular (IM) administration. This code represents the vaccine product itself (not the administration) and is used when billing for the vaccine vial/dose given to an adolescent or pediatric patient as part of a 2-dose Hep B series.",
+  "clinical_context": "Hepatitis B vaccination prevents infection with hepatitis B virus (HBV), which can cause acute hepatitis, chronic liver disease, cirrhosis and hepatocellular carcinoma. A 2-dose adolescent/pediatric formulation/product is used when the manufacturer’s dosing schedule and patient age meet the 2-dose regimen criteria (per ACIP/manufacturer guidance). It is used for routine adolescent immunization, catch-up vaccination for those not previously immunized, or in specific exposure/high-risk situations when the 2-dose product/schedule is appropriate.",
+  "common_use_cases": [
+    "Routine adolescent immunization when a 2-dose Hep B vaccine product approved for the adolescent age group is chosen (per ACIP/manufacturer).",
+    "Catch-up vaccination for an adolescent who never completed the Hep B series and for whom a 2-dose product is appropriate.",
+    "Post-exposure or outbreak management where a 2-dose adolescent product is indicated by public health guidance or manufacturer labeling.",
+    "School-entry or sports physicals where the adolescent is due for Hep B immunization and provider selects the 2-dose adolescent formulation."
+  ],
+  "example_scenarios": [
+    "A 12-year-old presents for an annual well-child visit and has no documented prior Hep B vaccination; the clinician administers the first dose of a licensed 2-dose adolescent Hep B vaccine (bill vaccine product with 90743 and the appropriate administration code).",
+    "A 15-year-old with incomplete immunization history is started on a Hep B vaccine series using a 2-dose adolescent formulation per the vaccine’s approved schedule; each vaccine dose is billed with 90743 at time of product use.",
+    "During a local hepatitis B exposure investigation, a 14-year-old contact who is not immune receives the 2-dose adolescent Hep B vaccine per public health recommendation; the clinic bills 90743 for the vaccine dose."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization",
+    "Z00.129 - Encounter for routine child health examination without abnormal findings",
+    "Z20.2 - Contact with and (suspected) exposure to infections with a predominantly sexual mode of transmission (used when relevant exposures exist)",
+    "B18.1 - Chronic viral hepatitis B without delta-agent (context: vaccination of susceptible household/sexual contacts may be indicated)"
+  ],
+  "billing_considerations": "90743 is a vaccine product code (vaccine supply) — administration must be billed separately per payer rules. Common administration codes used are CPT 90460/90461 for patients under 19 (per CPT guidance for vaccine administration including counseling) or 90471–90474 for adult administration depending on payer policy; check each payer’s preferred administration code set. Report the appropriate NDC/CVX, manufacturer, lot number, and unit when required by payers and state immunization programs. Verify payer coverage — some payers (including VFC program, Medicaid and commercial plans) have specific billing rules or supply coverage: VFC-supplied vaccines are not billed to Medicaid/commercial but documented. Common denials occur for missing administration code, incorrect patient age for the product, lack of NDC or manufacturer info on the claim, billing vaccine product when product was supplied by VFC/other program, or duplicate billing on the same date of service. Always check payer medical policy for age restrictions and whether the 2-dose product is covered for the patient’s age/indication.",
+  "documentation_requirements": "Medical record must document informed consent, clinical indication (e.g., routine immunization, catch-up, exposure), vaccine name/manufacturer, lot number, expiration date, NDC (if required), date and time of administration, dose/volume, route (IM), anatomical site (e.g., left deltoid), name and title of person who administered the vaccine, any counseling provided and screening for contraindications/allergies, and follow-up plan or scheduling for the second dose if applicable.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable E/M service on the same day the vaccine is administered (use on the E/M code, not the vaccine code, per payer guidance).",
+    "59 (or X{EPSU} modifiers) - Occasionally used when another distinct service is performed the same day and payer requires proof of distinct procedural service; use sparingly and per payer rules.",
+    "LT/RT - Rarely used on injection procedure codes; check payer guidance if laterality reporting is required, but typically not required for routine IM vaccine administration."
+  ],
+  "frequency_limitations": "Follow the vaccine manufacturer schedule and ACIP recommendations for dose intervals; payers will deny repeat doses given outside recommended intervals or duplicate claims. Many payers require that vaccine product and administration be billed only once per dose and may limit payment if the vaccine was provided under VFC or another program. Verify state VFC rules for children ≤18 — VFC-supplied vaccines should not be billed to the patient’s insurer. Medicare coverage for Hep B vaccine is limited (generally for high-risk beneficiaries or as otherwise specified) — check Medicare Part B vs Part D and payer-specific medical necessity rules.",
+  "typical_settings": [
+    "Physician office (pediatrics, family medicine)",
+    "Public health / county health clinic",
+    "School-based health clinics",
+    "Urgent care and community vaccination clinics",
+    "Hospital outpatient clinics"
+  ]
+}

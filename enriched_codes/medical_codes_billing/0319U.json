@@ -1,0 +1,40 @@
+{
+  "code": "0319U",
+  "short_description": "Neph rna pretrnspl perph bld",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0319U is a proprietary clinical laboratory (U-code) that describes a peripheral blood RNA-based molecular assay performed as part of pre–kidney-transplant evaluation. The test measures a defined gene-expression/RNA signature from a peripheral blood specimen to provide prognostic or risk-stratification information relevant to kidney transplant planning or management.",
+  "clinical_context": "This assay is used in the transplant medicine context to help assess immunologic risk, likelihood of post-transplant complications (for example, acute rejection or graft dysfunction), or to inform immunosuppression planning before kidney transplantation. It supplements clinical evaluation (history, serology, HLA testing, biopsy results) by providing molecular-level information from peripheral blood that may influence decision-making about candidacy, timing, or perioperative immunosuppression strategies.",
+  "common_use_cases": [
+    "Pre-transplant risk stratification in a patient with end-stage renal disease (ESRD) being evaluated for kidney transplantation",
+    "Assessment of immunologic risk in a potential living donor/recipient pair as part of pretransplant workup",
+    "Adjunctive test when standard clinical and serologic assessments are inconclusive about transplant risk",
+    "Pretransplant molecular evaluation when planning intensity of induction/maintenance immunosuppression"
+  ],
+  "example_scenarios": [
+    "A 52-year-old patient with ESRD (on hemodialysis) is undergoing evaluation for a deceased-donor kidney transplant. The transplant team orders the peripheral blood RNA assay to further stratify risk of early acute rejection and guide induction immunosuppression choice.",
+    "A 38-year-old living-donor transplant candidate with prior sensitizing events (multiple transfusions and pregnancies) has borderline serologic results; the transplant program orders the RNA expression test on peripheral blood to add prognostic information before making a final decision on proceeding with transplantation.",
+    "A 60-year-old patient with CKD stage 5 who was previously transplanted and now being considered for re-transplantation undergoes the peripheral blood RNA assay to evaluate current immunologic activity and inform planning for perioperative management."
+  ],
+  "related_diagnoses": [
+    "N18.5 — Chronic kidney disease, stage 5",
+    "N18.6 — End stage renal disease",
+    "Z94.0 — Kidney transplant status (used when applicable for post-transplant monitoring or historical transplant status)",
+    "Z48.21 / Z48.22 — Encounter for aftercare following kidney transplant / other care in transplant patients (when used in post-transplant contexts)",
+    "Z76.82 — Encounter for preprocedural examination (used when documenting pretransplant evaluation)"
+  ],
+  "billing_considerations": "0319U is a proprietary molecular pathology/lab CPT (U-code) and is billed as a discrete laboratory service. Coverage and payment are payer-dependent: many commercial payers and Medicare contractors evaluate clinical validity/utility and may require prior authorization or a local coverage determination (LCD). Common denial reasons: test considered experimental/investigational, lack of documentation that patient is a transplant candidate or medically necessary indication, incorrect or missing ICD-10 diagnosis, or billing the test under an inappropriate CPT/HCPCS code. Do not bundle this code with routine blood draws — specimen collection (e.g., CPT 36415) may be separately billed by the collector if payer allows; check payer rules for reimbursement of collection vs. laboratory analytic service. When a reference laboratory performs the test, follow payer requirements for reference-lab reporting and billing. Ensure correct ordering provider and facility NPIs; some payers require the ordering transplant program/specialist to support medical necessity.",
+  "documentation_requirements": "Medical record must include: clear clinical indication (pretransplant evaluation, transplant candidate status), relevant history (CKD stage, ESRD, prior transplants, sensitization events), ordering clinician signature and credentials, date/time of peripheral blood specimen collection, laboratory accession number, copy of test report with methods and interpretation, and how results were used in clinical decision-making (e.g., informed choice of induction immunosuppression). If payer requires prior authorization, keep authorization reference and approval documentation in the chart. For genomic testing, documentation of patient consent for genetic/molecular testing may be required by some payers or institutions.",
+  "common_modifiers": [
+    "26 — Professional component (use if laboratory separates professional interpretation from technical component and payer accepts split billing)",
+    "TC — Technical component (use if billing only the lab technical portion when professional component billed separately)",
+    "91 — Repeat clinical diagnostic laboratory test (use if an identical test is repeated within a short timeframe and payer requires this modifier)",
+    "90 — Reference laboratory (occasionally used when a different laboratory performs the analysis; check payer policy)"
+  ],
+  "frequency_limitations": "Frequency and medical necessity determinations are payer-specific. Commonly the test is expected once during pretransplant evaluation; repeat testing shortly before transplant or for new clinical indications may require justification and prior authorization. Medicare and many commercial insurers may consider the assay investigational for some indications — check applicable LCDs, NCDs, or payer policy before billing. Document necessity for repeat tests to avoid denials.",
+  "typical_settings": [
+    "Transplant center or hospital-based transplant program (ordering and clinical decision-making)",
+    "Reference/central molecular diagnostics laboratory (analytic performance)",
+    "Hospital outpatient laboratory / outpatient clinic (specimen collection)",
+    "Nephrology or transplant program physician office (ordering and specimen collection)"
+  ]
+}

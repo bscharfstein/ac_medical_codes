@@ -1,0 +1,40 @@
+{
+  "code": "A9577",
+  "short_description": "Inj multihance",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9577 is a HCPCS Level II code that identifies the injectable MRI contrast agent Multihance (gadobenate dimeglumine) when supplied and billed separately from the MRI procedure. It represents the supply and/or drug cost of the gadolinium-based contrast agent used to enhance MR imaging and is reported in addition to the MRI CPT procedure code when the contrast is provided by the billing entity.",
+  "clinical_context": "Gadobenate dimeglumine (Multihance) is administered IV to improve visualization and characterization of anatomy and pathology on magnetic resonance imaging (MRI), including intracranial lesions, hepatic lesions, vascular abnormalities and inflammatory or neoplastic processes. Contrast-enhanced MRI increases sensitivity and specificity for detecting tumors, active demyelination, infection, and vascular pathology and therefore plays an important role in diagnosis, staging, and treatment planning.",
+  "common_use_cases": [
+    "Contrast-enhanced brain MRI to evaluate new or enlarging intracranial mass or metastasis.",
+    "Liver MRI with contrast for characterization of an indeterminate hepatic lesion found on ultrasound or CT.",
+    "MR angiography or MRI for evaluation of suspected vascular abnormalities (e.g., AVM, vessel stenosis) where contrast improves vessel delineation.",
+    "Spine or musculoskeletal MRI to assess infection, tumor, or postoperative changes where contrast distinguishes scar from recurrent tumor."
+  ],
+  "example_scenarios": [
+    "A 62-year-old with history of lung cancer presents with new headaches and an MRI brain is ordered; Multihance is administered to improve detection of intracranial metastases prior to reporting the MRI (A9577 billed in addition to MRI CPT).",
+    "A 48-year-old with an incidental 2.5 cm liver lesion on ultrasound undergoes contrast-enhanced liver MRI with gadobenate dimeglumine to characterize the lesion as benign or malignant (A9577 billed to report the supplied Multihance).",
+    "A 35-year-old with progressive neurologic deficits and suspected multiple sclerosis has a contrast-enhanced brain and spine MRI to detect active demyelinating plaques; Multihance is used to identify enhancing lesions."
+  ],
+  "related_diagnoses": [
+    "C71.9 (Malignant neoplasm of brain, unspecified)",
+    "C79.31 (Secondary malignant neoplasm of brain)",
+    "I63.9 (Cerebral infarction, unspecified)",
+    "G35 (Multiple sclerosis)",
+    "K76.89 (Other specified diseases of liver) / R16.2 (Hepatomegaly) for hepatic lesion evaluation"
+  ],
+  "billing_considerations": "A9577 is billed separately from the MRI CPT code; however, payer policies vary — some payers/hospitals bundle contrast agent cost into the outpatient procedure/APC payment and will deny separate A-code charges. Proper coding requires matching the billed agent to the documentation (agent name, dose, and units). Common denials occur for lack of medical necessity, missing drug details (dose/units/NDC/lot), billing the wrong HCPCS for the specific gadolinium agent, or billing contrast when facility policy bundles it. Some commercial payers require prior authorization for contrast-enhanced MRI or for repeated studies in short intervals. Verify payer-specific reimbursement rules and whether the facility or physician is responsible for supplying and billing the contrast.",
+  "documentation_requirements": "The medical record should include the MRI order specifying contrast-enhanced study, clinical indication/diagnosis that supports medical necessity, informed consent discussion or notation of contrast risks (including renal risk), the exact drug name/manufacturer (Multihance or gadobenate dimeglumine), dose administered (mL or mg), number of vials, lot number and NDC if required, route of administration, time/date of administration, name and credentials of the administering clinician, and any pertinent pre-procedure renal function (serum creatinine/eGFR) or contraindications addressed. If a portion of a vial is discarded, documentation of amount wasted and reason should be included if reporting discarded drug modifiers.",
+  "common_modifiers": [
+    "JW (Drug amount discarded) — used when a portion of a single‑use vial is discarded and payer accepts JW on A‑codes.",
+    "JZ (No drug was discarded) — indicates entire vial used when applicable and accepted by payer.",
+    "GA (Waiver of liability statement on file) — when a signed Advance Beneficiary Notice (ABN) or equivalent is required for non-covered services or anticipated denial (Medicare-specific situations)."
+  ],
+  "frequency_limitations": "No universal HCPCS frequency limit exists for A9577, but payers may restrict reimbursement for repeat contrast-enhanced MRIs within short timeframes and may require documentation of new or changed clinical indications. For patients with renal impairment, many institutions require recent eGFR (commonly within 30 days, sometimes 7 days) to document safety; some payers require justification for use of gadolinium in severe renal failure due to NSF risk. Prior authorization may be required by some commercial plans for repeat or off‑label uses.",
+  "typical_settings": [
+    "Hospital outpatient radiology / imaging center",
+    "Freestanding outpatient MRI center",
+    "Hospital inpatient (contrast supplied by hospital pharmacy and billed by hospital)",
+    "Physician office or clinic that provides MRI services (less common)",
+    "Ambulatory surgery center (if MRI with contrast performed there)"
+  ]
+}

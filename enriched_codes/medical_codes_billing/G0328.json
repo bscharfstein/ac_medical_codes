@@ -1,0 +1,41 @@
+{
+  "code": "G0328",
+  "short_description": "Fecal blood scrn immunoassay",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "G0328 is an HCPCS G-code that represents a colorectal cancer screening test using a fecal immunochemical test (FIT) or fecal immunoassay (fecal occult blood immunoassay) performed for screening purposes. It indicates a preventive, asymptomatic screening single-sample fecal immunoassay for occult blood rather than a diagnostic test for symptomatic GI bleeding.",
+  "clinical_context": "This service is performed to screen asymptomatic, average-risk adults for colorectal cancer by detecting occult blood in stool using an immunoassay method (FIT). FIT is used as a noninvasive annual screening option to identify patients who need further evaluation (usually colonoscopy) if the test is positive; it complements other screening modalities (colonoscopy, sigmoidoscopy, stool DNA testing) and helps reduce colorectal cancer mortality when used appropriately.",
+  "common_use_cases": [
+    "Annual colorectal cancer screening for average-risk adults (typically age-based screening) who are asymptomatic and decline or defer colonoscopy",
+    "Primary care or preventive annual wellness visit where a FIT kit is ordered or provided for home sample collection",
+    "Screening offered to patients who prefer a noninvasive test or as part of a population screening/outreach program",
+    "Follow-up annual screening for patients with previous negative FIT results (routine yearly testing)",
+    "Screening in an outpatient clinic or ordered by a physician with laboratory analysis performed by a clinical lab"
+  ],
+  "example_scenarios": [
+    "A 62-year-old asymptomatic man presents for an Annual Wellness Visit. He is average risk for colorectal cancer and declines colonoscopy; the clinician orders a FIT kit, which is processed and billed as G0328.",
+    "A 57-year-old woman with no GI symptoms is given a FIT kit during a preventive care visit. She collects the stool sample at home and returns it to the clinic for immunoassay analysis; the clinic/lab bills G0328 for the screening FIT.",
+    "As part of a population health outreach program, an average-risk 70-year-old patient returns a mailed FIT sample that is processed by the laboratory and billed using G0328 as the screening test."
+  ],
+  "related_diagnoses": [
+    "Z12.11 - Encounter for screening for malignant neoplasm of colon",
+    "Z12.12 - Encounter for screening for malignant neoplasm of rectum",
+    "Z80.0 - Family history of malignant neoplasm of digestive organs (when family history is documented and relevant to screening plan)",
+    "Z85.038 - Personal history of malignant neoplasm of large intestine (may affect screening strategy)",
+    "R19.5 - Other fecal abnormalities (example of a diagnostic/symptomatic code that would NOT support a screening G0328 billing)"
+  ],
+  "billing_considerations": "Key considerations: G0328 is a screening code and should be used only for asymptomatic/preventive FITs. If the test is ordered for symptoms (rectal bleeding, melena, change in bowel habits), bill diagnostic laboratory codes (e.g., CPT 82270/82274 or others per payer) with an appropriate symptomatic diagnosis — not G0328. Medicare typically covers one stool-based occult blood screening per year; many payers follow similar frequency rules. If a screening FIT is positive and leads to a diagnostic colonoscopy, the colonoscopy may be billed as diagnostic (and patient cost-sharing may apply). Common denials arise from: using a screening code when symptoms are present, submitting the wrong CPT/HCPCS for the payer (some private payers prefer CPT lab codes over G-codes), missing or incorrect diagnosis code (must reflect screening), absence of documentation showing preventive intent, billing more frequently than policy allows, and submitting claims from entities without appropriate CLIA certification. Verify payer-specific billing (Medicare vs commercial) and whether the lab or the ordering provider should bill for the test.",
+  "documentation_requirements": "Records must clearly document: the indication for testing (screening/preventive vs diagnostic), patient age and risk status (average-risk vs high-risk), the ordering provider and date of order, specimen collection date, test type (FIT/fecal immunoassay) and method, laboratory performing the test (including CLIA certificate number if required by payer), test result and interpretation, and any counseling or follow-up plan (e.g., referral for colonoscopy if positive). Maintain documentation that the patient was asymptomatic at time of order to justify screening code use.",
+  "common_modifiers": [
+    "26 - Professional component (if the service is split into professional and technical components and payer requires separate reporting)",
+    "TC - Technical component (if the lab bills only the technical component and the professional is billed separately)",
+    "59 - Distinct procedural service (rare; only when another separate, unrelated procedure is billed the same day and documentation supports distinct service)",
+    "GA/GZ - Medicare Advance Beneficiary Notice (ABN) related modifiers when a service is expected to be denied or when beneficiary liability is applicable per Medicare rules (use per payer/Medicare guidance)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers limit stool-based colorectal cancer screening tests (FIT) to one test per 12 months for average-risk beneficiaries; verify each payer policy for age limits and frequency. Some payers restrict use to specific age ranges (commonly starting at age 45–50 and up to a specified upper age) or have different coverage rules for patients at increased risk. If the patient is symptomatic or the test is being used diagnostically, frequency limitations for screening do not apply but diagnostic rules and patient cost-sharing will.",
+  "typical_settings": [
+    "Physician office / primary care clinic (ordering and sometimes processing outreach kits)",
+    "Clinical laboratory (processing the FIT specimen and submitting the claim)",
+    "Hospital outpatient department (when screening programs are run through outpatient services)",
+    "Home collection programs with specimen return to an accredited lab (laboratory bills the test)"
+  ]
+}

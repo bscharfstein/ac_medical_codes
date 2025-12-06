@@ -1,0 +1,40 @@
+{
+  "code": "0305U",
+  "short_description": "Hem rbc fnclty&dfrm shr strs",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0305U is a Proprietary Laboratory Analysis (PLA) healthcare common procedure coding system (HCPCS/CPT) 'U' code that describes a specialized laboratory assay measuring red blood cell (RBC) functional properties — specifically RBC deformability and response to shear stress. The test quantifies how RBCs deform under physiologic shear forces (and sometimes osmotic or mechanical stress), providing objective data to support diagnosis or monitoring of disorders that affect RBC membrane or cytoskeleton integrity.",
+  "clinical_context": "This assay is used in the evaluation of hemolytic anemias and inherited RBC membrane/cytoskeletal disorders (for example hereditary spherocytosis, elliptocytosis, stomatocytosis) and in some cases to help characterize sickle cell disease or other acquired conditions that alter RBC mechanical properties. Results can clarify the etiology of unexplained hemolysis, guide genetic testing or splenectomy decisions, and help monitor response to disease-modifying therapies or transfusion strategies.",
+  "common_use_cases": [
+    "Diagnostic workup of unexplained hemolytic anemia when routine testing (CBC, peripheral smear, reticulocyte count, direct antiglobulin test) is inconclusive",
+    "Confirmatory testing for suspected hereditary RBC membrane disorders (eg, hereditary spherocytosis or elliptocytosis) prior to genetic counseling or splenectomy",
+    "Assessment of RBC mechanical properties in patients with sickle cell disease or other hemoglobinopathies to inform management or clinical trial enrollment",
+    "Monitoring changes in RBC deformability after treatment (eg, disease-modifying therapy, splenectomy, or after transfusion) when clinical management depends on objective functional data"
+  ],
+  "example_scenarios": [
+    "A 12-year-old child with chronic jaundice, reticulocytosis, intermittent gallstones, and an equivocal peripheral smear: the hematologist orders the RBC deformability/shear stress assay (0305U) to evaluate for hereditary spherocytosis prior to recommending splenectomy.",
+    "A 28-year-old patient with transfusion-dependent hemolytic anemia and negative DAT; standard membrane protein testing is inconclusive. The clinician orders the RBC functional deformability test to characterize membrane stability and help decide next diagnostic/genetic testing steps.",
+    "A 35-year-old with sickle cell disease enrolled in a clinical trial of a novel therapy that targets RBC rheology — the study protocol specifies baseline and interval RBC deformability testing (0305U) to quantify response."
+  ],
+  "related_diagnoses": [
+    "D58.* - Hereditary hemolytic anemias (eg, hereditary spherocytosis, elliptocytosis)",
+    "D57.* - Sickle cell disease and related disorders",
+    "D56.* - Thalassemia syndromes",
+    "D59.* - Acquired hemolytic anemias (eg, autoimmune or drug-induced hemolysis)",
+    "R71.0 - Abnormality of red blood cells (used when descriptive abnormal RBC indices prompt further testing)"
+  ],
+  "billing_considerations": "0305U is a PLA (proprietary) laboratory code and many payers treat PLA codes case-by-case; check payer policy and medical necessity criteria. Labs must bill the performing laboratory; if professional and technical components are reported separately, confirm whether the payer accepts modifiers (26/TC) for this PLA. Common denials arise because payers consider the assay investigational or experimental, or because documentation does not demonstrate medical necessity. Some commercial payers may require prior authorization or prepayment review. Ensure correct ordering provider and place of service codes; when the specimen is sent to a reference lab, modifier 90 (reference lab) may be required by some payers.",
+  "documentation_requirements": "The record should include: the specific clinical indication for the RBC deformability assay, relevant history and findings (CBC, reticulocyte count, bilirubin/LDH/haptoglobin, peripheral smear, DAT), prior test results that are being further evaluated, the ordering provider's signature and date, specimen collection details (date/time, handling), and how results will affect patient management. For repeat testing, document the clinical change or rationale (eg, therapy monitoring or change in symptoms). Keep copies of lab reports and any communication about special handling or testing methodology.",
+  "common_modifiers": [
+    "26 - Professional component (if payer and performing lab separate professional interpretation from technical test components; verify payer acceptance for PLA codes)",
+    "TC - Technical component (if the facility or lab bills only the technical portion and payer allows splitting for this test)",
+    "90 - Reference laboratory (used when specimen is shipped to an outside/reference lab and the billing payer requires this modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (used when the exact same test is repeated on the same day for the same patient when clinically justified; document rationale)"
+  ],
+  "frequency_limitations": "There is no universal national Medicare frequency limitation specifically for 0305U; coverage and allowable frequency are payer-specific. Many payers require documentation demonstrating medical necessity for initial and repeat testing, and may limit repeat testing to circumstances where results will alter management (eg, changes in clinical status or therapy). Prior authorization may be required for initial or repeat tests, especially if considered experimental by the payer.",
+  "typical_settings": [
+    "Reference or specialty clinical chemistry/hematology laboratories (often in academic centers or commercial specialty labs)",
+    "Hospital outpatient laboratory or hospital-based hematology service",
+    "Specialty hematology clinics (samples collected in clinic and sent to a reference lab)",
+    "Clinical trial/research laboratories (when test used as a study biomarker; ensure appropriate billing/contracting for research vs clinical care)"
+  ]
+}

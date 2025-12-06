@@ -1,0 +1,40 @@
+{
+  "code": "76978",
+  "short_description": "Us trgt dyn mbubb 1st les",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 76978 is billed for ultrasound guidance for needle placement (imaging supervision and interpretation) for the first lesion. It represents the real-time use of ultrasound to direct percutaneous needle procedures (biopsy, aspiration, injection, localization) and includes the imaging supervision and interpretive component for that first targeted lesion.",
+  "clinical_context": "This service is performed whenever a clinician needs real-time ultrasound visualization to safely and accurately place a needle into a target (mass, fluid collection, nodule, joint space, etc.). It reduces risk to adjacent structures, improves diagnostic yield for biopsies/fine-needle aspirations, and increases accuracy for therapeutic injections or drainages. It commonly complements interventional procedures across specialties (radiology, surgery, oncology, ENT, orthopedics).",
+  "common_use_cases": [
+    "Ultrasound-guided core needle biopsy or fine-needle aspiration of a suspicious breast mass",
+    "Ultrasound-guided fine-needle aspiration or biopsy of a thyroid nodule",
+    "Ultrasound-guided drainage/aspiration of an abscess or fluid collection",
+    "Ultrasound guidance for intra-articular or periarticular therapeutic injection (e.g., shoulder, knee)"
+  ],
+  "example_scenarios": [
+    "A 52-year-old female with an abnormal screening mammogram and a palpable breast lump undergoes an ultrasound-guided core needle biopsy; the sonographer/physician uses real-time ultrasound to localize the lesion and direct the biopsy needle (report 76978 + appropriate biopsy code).",
+    "A 45-year-old male with a 1.5 cm thyroid nodule on ultrasound undergoes ultrasound-guided fine-needle aspiration; real-time sonographic guidance is used to direct the needle into the nodule (report 76978 for the first lesion).",
+    "A 30-year-old patient with a painful fluctuant abdominal wall collection requires percutaneous drainage; the physician performs ultrasound-guided needle aspiration and catheter placement using real-time imaging (report 76978 along with the drainage/aspiration procedure code)."
+  ],
+  "related_diagnoses": [
+    "R92.8 - Other abnormal and inconclusive findings on diagnostic imaging of breast (suspicious breast lesion)",
+    "E04.1 - Nontoxic single thyroid nodule (thyroid nodule/FNA indication)",
+    "L02.9 - Cutaneous abscess, unspecified (abscess drainage/aspiration)",
+    "M25.50 / M25.511 - Joint pain/shoulder pain (indication for intra-articular injection)",
+    "C50.x or R92.0 - Suspicious or malignant breast lesion (biopsy indication)"
+  ],
+  "billing_considerations": "76978 is billed in addition to the primary invasive procedure (biopsy, aspiration, injection). CPT provides 76979 for each additional lesion (add-on) — do not report 76979 without 76978. Many payers require modifier 26/TC separation when splitting professional vs technical components; verify whether your payer reimburses the ultrasound guidance separately or bundles it into the primary procedure (some commercial payers or global surgical packages may bundle). Common denials occur when documentation does not show real-time guidance, when the guidance is routine for the billed primary procedure and considered bundled, or when 76978 is billed for diagnostic ultrasound rather than guidance for needle placement. Verify whether the facility should bill the technical component (TC) while the physician bills the professional component (26).",
+  "documentation_requirements": "The medical record must document the medical necessity and indication for image-guided needle placement, the target lesion location and number of lesions, real-time ultrasound images or saved clips, description of the guidance technique (transducer used, needle visualization), who performed the imaging and the needle placement, informed consent, the procedure performed (type of biopsy/aspiration/injection), and the interpretation/findings and any immediate complications. If multiple lesions are targeted, document each lesion and that 76979 was used for additional lesions.",
+  "common_modifiers": [
+    "26 - Professional component (when billing only the interpreting physician portion)",
+    "TC - Technical component (when facility bills for equipment/sonographer)",
+    "59 or XS - Distinct procedural service when required to indicate separate and distinct ultrasound guidance from another service performed same session (use payer guidance cautiously)",
+    "RT / LT - Right or left laterality when applicable"
+  ],
+  "frequency_limitations": "Report 76978 once per session for the first lesion; report 76979 for each additional lesion at the same session. Payers may have medical necessity criteria (e.g., documentation of why image guidance was necessary) and some payers may deny or bundle the code into the primary procedure if they consider guidance inherent. There is no universal Medicare numeric frequency limit, but local coverage determinations (LCDs) and commercial policies may limit payment—check payer-specific guidelines.",
+  "typical_settings": [
+    "Hospital outpatient radiology/interventional suites",
+    "Physician office-based procedural suites (e.g., breast clinic, endocrinology, orthopedics)",
+    "Ambulatory surgery centers (ASCs) for outpatient procedures",
+    "Emergency department or inpatient bedside (for ultrasound-guided bedside aspirations/drainage)"
+  ]
+}

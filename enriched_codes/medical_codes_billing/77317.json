@@ -1,0 +1,41 @@
+{
+  "code": "77317",
+  "short_description": "Brachytx isodose intermed",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77317 describes an intermediate-complexity brachytherapy isodose planning service — the medical physics/radiation oncology work to create a dose distribution (isodose) plan for brachytherapy implants or intracavitary/intraluminal applications using imaging and calculations to prescribe and optimize radiation dose to the target while limiting dose to organs at risk. This code is used when planning requires more than simple point-dose calculations but does not meet criteria for a complex plan (CPT 77318).",
+  "clinical_context": "Brachytherapy isodose planning is performed as part of definitive or adjuvant local-regional cancer treatment when radioactive sources are placed within or next to a tumor (temporary or permanent implants). The plan specifies source positions, dwell times or seed strengths, and produces isodose lines/volumes to ensure adequate tumor coverage and acceptable doses to adjacent normal tissues (e.g., bladder, rectum, skin). It is a critical step between imaging/simulation and actual source delivery/application.",
+  "common_use_cases": [
+    "CT- or ultrasound-based planning for interstitial brachytherapy with multiple catheters (more complex than single-channel but not highly complex 3D reconstruction)",
+    "Intracavitary gynecologic HDR planning where 3D imaging and dose optimization across several dwell positions are required without extensive custom reconstruction",
+    "Interstitial partial-breast brachytherapy planning with multiple catheters requiring dose optimization and OAR (organ-at-risk) constraints",
+    "Replanning for a brachytherapy implant when moderate anatomical changes or catheter adjustments require recalculation of isodose distributions"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with localized prostate cancer undergoes temporary high-dose-rate brachytherapy requiring CT-based planning of multiple interstitial catheters; the physicist/RO produces an intermediate-complexity isodose plan with dwell-time optimization to meet prostate coverage and rectal/bladder constraints.",
+    "A 48-year-old woman with early-stage endocervical carcinoma requires intracavitary HDR brachytherapy; CT images show applicator placement with several dwell positions; the team performs 3D dose optimization (intermediate complexity) to cover the target and limit bladder/rectum dose.",
+    "A 70-year-old woman receives interstitial multi-catheter partial-breast brachytherapy after lumpectomy; planning includes reconstruction of multiple catheters on CT and dose optimization to achieve conformity while sparing skin and chest wall."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "C53.9 - Malignant neoplasm of cervix uteri, unspecified",
+    "C50.911 - Malignant neoplasm of unspecified site of right female breast (example for breast brachytherapy)",
+    "C64.9 - Malignant neoplasm of kidney, unspecified (occasionally for retroperitoneal brachytherapy)",
+    "C44.309 - Squamous cell carcinoma of skin of unspecified part of face (examples of superficial/skin brachytherapy)"
+  ],
+  "billing_considerations": "77317 is a radiation treatment planning code and is billed when intermediate-complexity isodose planning is performed and documented. It is distinct from simulation codes (e.g., portal/simulation CPTs) and from brachytherapy delivery/application codes; do not double-bill planning and delivery for the same service unless the payer allows separate reporting. Common denials arise from billing a higher-complexity planning code without documentation supporting complexity, billing multiple plan codes for the same plan event (e.g., 77316 and 77317 for the same course), or failing to demonstrate why re-planning was medically necessary. Payers differ on whether PC/TC modifiers are required — verify local Medicare and commercial payer guidance for professional vs technical components and bundling with facility charges (some facilities include technical planning in global brachytherapy packages).",
+  "documentation_requirements": "Medical record must include indication for brachytherapy, description of implant/applicator type and number/location of sources/catheters, imaging used (CT/MR/US) with dates, target volume/ prescription dose and fractionation, dose constraints and OAR doses, details of calculations (dwell times, source strengths, isodose distributions), plan evaluation and approval by the radiation oncologist (signature/date), and any changes/replanning rationale if code billed for re-planning.",
+  "common_modifiers": [
+    "26 - Professional component (use when only the physician/professional work is billed and technical component provided by facility is billed separately)",
+    "TC - Technical component (use when billing only the facility/technical component of planning, if allowed by payer)",
+    "59 - Distinct procedural service (use cautiously when a separate, unrelated procedure/service is performed on same day; documentation must support separate service)",
+    "25 - Significant, separately identifiable E/M (use when a same-day E/M meets criteria and is distinct from the planning service)",
+    "52 - Reduced services (if a reduced or partial planning service was provided)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers expect one comprehensive plan per course of therapy; additional 77317 billing is typically allowed only when a new plan is medically necessary (e.g., major catheter repositioning, significant anatomical change, subsequent implant session requiring a new plan). Check payer policy for specific limits and preauthorization requirements for brachytherapy planning/replanning.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Free-standing radiation oncology center / multidisciplinary cancer center",
+    "Ambulatory surgical center or procedure suite (when brachytherapy performed as outpatient procedure)",
+    "Academic medical center with radiation oncology and medical physics services"
+  ]
+}

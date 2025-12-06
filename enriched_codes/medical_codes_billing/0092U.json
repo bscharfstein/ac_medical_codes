@@ -1,0 +1,39 @@
+{
+  "code": "0092U",
+  "short_description": "Onc lng 3 prtn bmrk plsm alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0092U is a proprietary laboratory (PLA) code describing an algorithmic plasma protein assay that measures three specific protein biomarkers associated with lung cancer and combines them into a reported score or risk category. The result is intended to aid clinicians in diagnostic assessment, prognostic stratification, or monitoring of patients with suspected or known lung malignancy when used in conjunction with clinical and imaging findings.",
+  "clinical_context": "This test is performed to provide additional biologic information about the presence, recurrence risk, or disease behavior of lung cancer (commonly non–small cell lung cancer) when tissue biopsy is inconclusive, unavailable, or when additional prognostic/monitoring information is desired. It is used as an adjunct to imaging, histopathology, and molecular testing to support clinical decision-making such as the need for biopsy, intensity of surveillance, or consideration of systemic therapy.",
+  "common_use_cases": [
+    "Evaluation of a patient with an indeterminate pulmonary nodule on imaging when tissue diagnosis is not feasible or is nondiagnostic",
+    "Adjunct prognostic assessment in newly diagnosed non–small cell lung cancer to help guide risk stratification and follow-up frequency",
+    "Monitoring for biochemical evidence of recurrence or progression in a patient with prior definitive therapy for lung cancer",
+    "Triage tool to help determine need for more invasive diagnostic procedures (e.g., biopsy) in patients with comorbidities or high procedural risk"
+  ],
+  "example_scenarios": [
+    "A 68-year-old smoker with a 1.8 cm solitary pulmonary nodule on CT, where percutaneous biopsy is high-risk due to emphysema; the clinician orders the 3‑protein plasma algorithm to help estimate malignancy risk and guide whether to proceed with biopsy versus surveillance.",
+    "A 62-year-old patient treated 2 years ago for stage IA NSCLC presents with new nonspecific chest symptoms and an equivocal PET/CT; the oncologist orders the plasma 3‑protein algorithm to help assess likelihood of recurrence and decide on next diagnostic steps.",
+    "A 74-year-old patient with advanced NSCLC undergoing systemic therapy has indeterminate changes on follow-up CT; the treating physician orders the assay to provide supplementary biomarker information to support continuation versus change of therapy."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "C34.11 - Malignant neoplasm of upper lobe, right bronchus or lung",
+    "R91.1 - Solitary pulmonary nodule",
+    "R91.8 - Other nonspecific abnormal finding of lung field",
+    "Z85.118 - Personal history of other malignant neoplasm of bronchus and lung"
+  ],
+  "billing_considerations": "0092U is a Proprietary Laboratory Analyses (PLA) code and is billed by the performing laboratory. Coverage and reimbursement are highly payer-specific; some payers consider these assays investigational or experimental and will deny unless local coverage determination (LCD) or prior authorization supports medical necessity. Ensure the performing lab is CLIA-certified and check the payer's molecular/genetic testing policy for bundling rules—this code is typically billed as a single standalone lab test (not reportable with separate CPT molecular pathology codes for the same analytes). Common denial reasons include lack of documented medical necessity, absence of supporting clinical information, or if the payer’s policy excludes proprietary algorithmic tests. Obtain prior authorization when required and include relevant clinical documentation with the claim if the payer requests manual review.",
+  "documentation_requirements": "Key elements to support billing: a signed physician order stating the clinical indication, relevant history (e.g., imaging findings such as nodule size/location or prior cancer history), previous diagnostic/therapeutic interventions, date of specimen collection, linkage between the test and the patient's current management plan, and the laboratory report with assay method, result interpretation, and laboratory CLIA certification information. If used for monitoring, include prior baseline results and rationale for repeat testing. Maintain documentation of any prior authorization and payer correspondence.",
+  "common_modifiers": [
+    "No modifier (most PLA codes are reported as a single, all-inclusive code)",
+    "91 - Repeat clinical diagnostic laboratory test (use when the test is legitimately repeated within a short timeframe and payer allows repeat billing)",
+    "90 - Reference (outside) laboratory (used by some payers to indicate the test was sent out to an external laboratory); check payer guidance before use"
+  ],
+  "frequency_limitations": "There is no universal Medicare national coverage policy for many PLA tests; frequency limits and medical necessity criteria vary by payer. Many payers will limit use to one test per diagnostic episode or when there is a clear change in clinical status; repeat testing generally requires documented clinical justification. Prior authorization is commonly required for coverage, and tests may be denied as investigational without supportive LCD or peer-reviewed evidence accepted by the payer.",
+  "typical_settings": [
+    "Reference/central clinical laboratories (commercial molecular diagnostics labs)",
+    "Hospital outpatient laboratories (when sent out to a reference lab)",
+    "Academic medical center molecular pathology laboratories",
+    "Physician offices or ambulatory clinics when specimens are collected and sent to the performing lab"
+  ]
+}

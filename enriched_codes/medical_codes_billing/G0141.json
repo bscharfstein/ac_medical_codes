@@ -1,0 +1,39 @@
+{
+  "code": "G0141",
+  "short_description": "\"Scr c/v cyto,autosys and md\"",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "G0141 is a Medicare HCPCS code for screening cytopathology of cervical or vaginal specimens performed using an automated (machine‑assisted) screening system with subsequent physician (pathologist/cytotechnologist) review and interpretation. It specifically represents a screening Pap test performed by an automated prescreening/imaging system with manual review of flagged slides or images by a qualified professional.",
+  "clinical_context": "This service is part of routine cervical cancer prevention and early detection — used to identify abnormal epithelial cells that could represent cervical intraepithelial neoplasia or malignancy. It is typically performed during well-woman visits or when screening for HPV‑related disease; the automated system increases throughput and helps triage slides for human review while the physician review provides the diagnostic interpretation necessary for patient management.",
+  "common_use_cases": [
+    "Routine cervical cancer screening (as a Pap test) during an annual or periodic women’s health exam when specimen is processed with an automated screening system.",
+    "Screening in a primary care or OB/GYN clinic where liquid‑based cytology is processed by an automated imaging/prescreening platform before cytologist review.",
+    "Large outpatient lab or reference lab workflow where automated prescreening (e.g., ThinPrep imaging or similar) reduces manual slide review burden and flags abnormal fields for physician review.",
+    "Public health or family planning clinics that use automated systems to improve screening capacity and then send flagged slides for pathologist interpretation."
+  ],
+  "example_scenarios": [
+    "A 28‑year‑old woman presents for her routine well‑woman exam. A liquid‑based cervical specimen is collected for Pap screening. The laboratory processes the specimen using an automated imaging/prescreening system and the pathologist reviews flagged fields and issues the cytology report — G0141 is billed for the automated screening with physician review.",
+    "A 42‑year‑old woman has co‑testing for HPV and cervical cytology during a preventive visit. The cytology is run via an automated screening platform; the automated system prescreens and the cytotechnologist/pathologist performs manual review and interpretation — the lab reports the cytology under G0141 (with a separate code billed for HPV molecular testing).",
+    "A community health clinic sends liquid‑based Pap preparations to a reference lab that uses an automated slide imager. The reference lab’s pathologist reviews the images flagged by the machine and issues an interpretive report. The reference lab bills G0141 for the screening cytology service."
+  ],
+  "related_diagnoses": [
+    "Z12.4 (Encounter for screening for malignant neoplasm of cervix)",
+    "Z11.51 (Encounter for screening for human papillomavirus [HPV])",
+    "N87.0 (Mild cervical dysplasia) — often a follow‑up/monitoring diagnosis after abnormal screening",
+    "N87.9 (Dysplasia of cervix uteri, unspecified) — used in follow‑up/diagnostic contexts",
+    "N72 (Inflammation of cervix and endocervix) — sometimes coded when inflammatory changes are the reason for testing"
+  ],
+  "billing_considerations": "G0141 is a screening cytology lab code and is payer‑specific (commonly used for Medicare billing). Do not bill G0141 when the service performed is diagnostic/therapeutic cytology or an HPV molecular test — those services require different codes. Common denials occur when: the claim lacks a screening diagnosis (e.g., Z12.4), the patient’s age or frequency exceeds payer limits, the specimen type is incorrect for the code billed, or the lab/performing provider is not CLIA‑certified or not eligible to bill. If a reference (outside) lab performed the test, the ordering/provider and billing relationships must be clearly documented; modifier 90 (reference lab) may be required by some payers. Also ensure you are not duplicate‑billing the same cytology under another laboratory code. Verify local Medicare Administrative Contractor (MAC) or commercial payer guidance because some payers require CPT-based cytology codes instead of HCPCS G‑codes.",
+  "documentation_requirements": "Medical record must document: patient identification and date of service; indication for test (screening versus diagnostic) with appropriate diagnosis code; source and type of specimen (e.g., cervix, liquid‑based Pap); wording that an automated prescreening system was used and that a physician/pathologist reviewed the flagged fields/images and provided the interpretive report; the final cytology result and any recommendations; ordering provider name and signature; CLIA certification or lab accreditation information when applicable. If billing for an annual (high‑risk) screen, document the clinical rationale that establishes 'high risk' status to justify frequency if outside routine intervals.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory: when a referring laboratory or provider bills for a test performed by another laboratory (payer rules vary).",
+    "91 — Repeat clinical diagnostic laboratory test: when the same test is repeated on the same day and payer allows separate reporting (use only if payer accepts).",
+    "GC — Service performed by resident under direction of teaching physician (used when applicable and accepted by payer)."
+  ],
+  "frequency_limitations": "Medicare and many payers limit routine screening Pap tests to specified intervals; historically Medicare routine screening Pap tests are covered every 24 months (and annually for women at high risk) — check current MAC local coverage determinations because frequency and high‑risk definitions can vary. Commercial payers may follow USPSTF guidance (Pap every 3 years for ages 21–65, or co‑testing intervals) or have their own policies. Billing a screening code more frequently than allowed without documentation of medical necessity or 'high‑risk' status is a common cause of denial.",
+  "typical_settings": [
+    "Physician office (OB/GYN, family practice, internal medicine) collection with processing in a clinical or reference laboratory",
+    "Independent/outpatient clinical laboratory or reference lab",
+    "Hospital outpatient laboratory",
+    "Community health/family planning clinics and Federally Qualified Health Centers (FQHCs)"
+  ]
+}

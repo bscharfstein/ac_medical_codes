@@ -1,0 +1,39 @@
+{
+  "code": "A9554",
+  "short_description": "\"I125 iothalamate, dx\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9554 is an HCPCS Level II supply/drug code that identifies diagnostic I-125–labeled iothalamate, a radiopharmaceutical agent used for measured renal clearance studies. It is reported for the actual radiopharmaceutical dose (per unit/dose) supplied and administered as part of a nuclear medicine procedure to quantify glomerular filtration rate (GFR) or renal plasma/urine clearance.",
+  "clinical_context": "I-125 iothalamate renal clearance testing is performed when precise measurement of kidney function is required and creatinine-based estimates (eGFR/CrCl) may be unreliable or insufficient for clinical decision making. Typical indications include evaluation prior to nephrotoxic chemotherapy dosing, living kidney donor assessment, pediatric or extreme body habitus where serum creatinine is misleading, and serial monitoring when exact GFR values are needed for management or research.",
+  "common_use_cases": [
+    "Measured GFR for living kidney donor evaluation when exact split and total renal function are required",
+    "Accurate renal function assessment to guide dosing of nephrotoxic or narrow therapeutic index drugs (e.g., certain chemotherapies, aminoglycosides) when eGFR is uncertain",
+    "Pediatric patients or adults with extremes of muscle mass, amputations, or abnormal creatinine production where serum creatinine–based estimates are unreliable",
+    "Baseline and follow-up precise GFR measurement in patients with complex renal disease or pre-/post-nephrectomy functional assessment"
+  ],
+  "example_scenarios": [
+    "A 45-year-old potential living kidney donor undergoes split and total GFR measurement with I-125 iothalamate because creatinine-based estimates conflict with radionuclide renal scans and transplant protocol requires an absolute measured GFR.",
+    "A 70-year-old cachectic cancer patient requires dosing adjustment for a nephrotoxic chemotherapy agent; clinicians order an I-125 iothalamate clearance study because serum creatinine underestimates true renal impairment.",
+    "A 6-year-old child with congenital abnormality of the urinary tract needs an exact GFR measurement for staging and surgical planning, so a measured iothalamate clearance study is performed."
+  ],
+  "related_diagnoses": [
+    "N18.3 - Chronic kidney disease, stage 3 (common indication when GFR staging is required)",
+    "N18.9 - Chronic kidney disease, unspecified (general renal dysfunction evaluation)",
+    "Z94.0 - Kidney transplant status (pre- or post-transplant functional assessment)",
+    "R80 - Proteinuria (investigation of renal disease contributing to abnormal renal function)"
+  ],
+  "billing_considerations": "A9554 is billed as a radiopharmaceutical/drug HCPCS code and typically reported in addition to the nuclear medicine procedure code for the renal clearance study; payers often require separate line-item reporting for the drug (dose/units) and the imaging/interpretation components. Verify payer rules about whether the radiopharmaceutical is bundled into the technical component for facility claims; some payers require NDC, amount administered (mCi), lot number, manufacturer, and the time of administration. Common denials arise from missing medical necessity documentation, absent radiopharmacy details, incorrect units (billing per vial instead of per mCi or per dose as required), and failure to append a JW modifier for discarded portion when applicable. Check payer-specific policies for coverage, reimbursement basis (per dose vs per mCi), and whether authorization or pre-certification is needed (e.g., living donor evaluation protocols).",
+  "documentation_requirements": "The medical record should contain: the clinical indication/medical necessity for measured GFR; the signed order for the radiopharmaceutical and procedure; radiopharmacy dispensing record (drug name, NDC, lot number, manufacturer, activity/dose in mCi, date/time dispensed); administration record (dose administered, route, time, injector); patient consent for radiopharmaceutical if required; the nuclear medicine procedural report with methodology and calculated GFR values (including formulas used and time points/urine collections if applicable); interpreting physician signature and correlation with relevant labs (serum creatinine) and prior studies.",
+  "common_modifiers": [
+    "26 - Professional component (use when reporting only the physician interpretation component of the study)",
+    "TC - Technical component (use when reporting only the facility/technical portion of the imaging study)",
+    "JW - Drug amount discarded/not administered from single-use vial (when applicable and supported by documentation)",
+    "59 (or X{EPS}) - Distinct procedural service modifier if another service on same day is separately reportable (use per payer rules)"
+  ],
+  "frequency_limitations": "There is no universal HCPCS frequency limit for A9554; coverage is driven by medical necessity. Payers (including Medicare contractors) generally expect testing only as clinically indicated — frequent repeat testing without documentation of necessity may be denied. Some payers or institutional protocols limit repeat measured GFRs within short intervals (e.g., several weeks) unless clear clinical justification is provided. For transplant/donor evaluations or chemotherapy dosing, explicit documentation of rationale for timing and repeat testing is recommended.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine or radiology departments",
+    "Freestanding nuclear medicine/imaging centers",
+    "Academic medical centers (transplant and pediatric centers) where measured GFR protocols are performed",
+    "Specialty clinics (nephrology) that coordinate radiopharmaceutical clearance studies"
+  ]
+}

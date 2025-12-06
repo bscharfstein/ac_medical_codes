@@ -1,0 +1,39 @@
+{
+  "code": "0004M",
+  "short_description": "Scoliosis dna alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0004M is a molecular pathology/clinical laboratory code that represents a DNA-based test used to analyze genetic markers associated with scoliosis risk or progression (commonly ordered for adolescent idiopathic scoliosis prognostication). The code is used to bill for the laboratory analytic service that interrogates specific SNPs/variants or a defined genomic signature to inform risk stratification rather than routine radiographic diagnosis.",
+  "clinical_context": "This test is performed to help predict the likelihood that a patient with a newly identified or mild scoliosis curve will progress (for example, to a magnitude that would require bracing or surgery). It supplements clinical assessment (age, sex, Cobb angle, Risser stage) by providing genetic information that may alter surveillance frequency or treatment decisions; its role is prognostic/risk stratification rather than establishing the initial diagnosis.",
+  "common_use_cases": [
+    "Adolescent with newly diagnosed mild idiopathic scoliosis where clinician needs additional prognostic information to decide observation versus bracing",
+    "Patient with borderline Cobb angle and equivocal clinical risk where genomic risk score would influence timing/intensity of follow-up",
+    "Family with history of progressive scoliosis requesting risk assessment for an affected child",
+    "Orthopedic surgeon considering early intervention and wanting objective prognostic data to support decision-making"
+  ],
+  "example_scenarios": [
+    "A 13-year-old female presents with a 14° thoracic curve (Cobb angle) and open triradiate cartilage. The pediatric orthopedist orders the DNA scoliosis test to estimate risk of progression and to decide whether to initiate brace treatment now or continue observation.",
+    "An 11-year-old male with a positive family history of progressive scoliosis and a 10° curve undergoes the genomic scoliosis assay to determine if increased monitoring is needed during his growth spurt.",
+    "A 15-year-old with a 20° curve and rapid growth; the clinician orders the genetic prognostic test to assess probability of reaching surgical threshold within remaining growth period, to inform frequency of radiographic follow-up and brace candidacy."
+  ],
+  "related_diagnoses": [
+    "Adolescent idiopathic scoliosis (AIS)",
+    "Idiopathic scoliosis, unspecified",
+    "Progressive scoliosis/follow-up surveillance for scoliosis",
+    "Family history of scoliosis / genetic susceptibility to scoliosis"
+  ],
+  "billing_considerations": "Payer policies vary widely; many payers classify such prognostic genomic tests as investigational/experimental and deny coverage unless local medical policy explicitly covers the assay. Preauthorization is commonly required. Ensure you bill the single proprietary/molecular code (0004M) rather than trying to 'stack' multiple molecular pathology component codes unless the lab's billing guidance differs. Common denials arise from lack of documented medical necessity (e.g., no Cobb angle, age, growth status, or explanation of how results will affect management), testing for conditions outside the test's intended use, or submitting the test under an incorrect code. If the test is performed by a reference lab, use modifier 90 (reference lab) as required by the payer; if splitting professional/technical components, use 26/TC per payer rules.",
+  "documentation_requirements": "Order requisition and clinician note documenting: diagnosis and specific indication for testing; age and skeletal maturity (e.g., Risser stage) or growth status; Cobb angle and curve location; how test results could reasonably affect management (observation vs bracing vs increased surveillance); informed consent for genetic testing if required by state or institutional policy; lab report with method, variants tested, assay limitations, and interpretive guidance; billing entity and CLIA accreditation for performing lab.",
+  "common_modifiers": [
+    "26 (professional component) — if the physician bills only the interpretive/professional portion and payer allows splitting",
+    "TC (technical component) — when the performing lab bills only the technical component and payer allows splitting",
+    "90 (reference laboratory) — when the service is performed by a reference laboratory and the ordering provider bills the service",
+    "91 (repeat clinical diagnostic lab test) — when a repeat test is medically necessary within a short timeframe (use per payer rules)"
+  ],
+  "frequency_limitations": "Coverage and allowable frequency are payer-dependent. Many payers, if they cover the test at all, limit it to a single test per patient (often lifetime) unless there is a new clinical indication (e.g., new phenotype or different management question). Medicare and some commercial plans may deny as experimental; prior authorization and demonstration of medical necessity (documented effect on management) are often required.",
+  "typical_settings": [
+    "Outpatient pediatric or adult orthopedic clinics (ordering)",
+    "Specialty pediatric spine clinics",
+    "Clinical molecular/genetics laboratories or reference labs (performing and billing)",
+    "Hospital outpatient laboratory or academic medical center molecular diagnostics lab"
+  ]
+}

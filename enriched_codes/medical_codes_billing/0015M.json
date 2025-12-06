@@ -1,0 +1,40 @@
+{
+  "code": "0015M",
+  "short_description": "Adrnl cortcl tum bchm asy 25",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0015M is a Proprietary Laboratory Analytical (PLA) code that describes a specialized biochemical assay panel for adrenal cortical tumor evaluation comprised of 25 measured steroid-related analytes. The test is typically performed by reference/clinical laboratories using methodologies such as mass spectrometry to quantify multiple adrenal steroid hormones/metabolites to aid in diagnosis and characterization of adrenal cortical pathology.",
+  "clinical_context": "This panel is used when clinicians suspect disorders of adrenal cortical steroidogenesis (for example Cushing syndrome, primary hyperaldosteronism, adrenal adenoma or carcinoma, or congenital adrenal hyperplasia) and need a comprehensive steroid profile to distinguish sources and patterns of hormone excess. It supports differential diagnosis, localization (adrenal versus extra-adrenal), and sometimes monitoring of treatment or recurrence after surgery.",
+  "common_use_cases": [
+    "Workup of suspected endogenous Cushing syndrome when initial screening tests are equivocal and a broad steroid profile is needed",
+    "Evaluation of adrenal incidentaloma with biochemical testing to rule out steroid-producing adrenal tumor",
+    "Characterization of biochemical phenotype in patients with suspected primary aldosteronism or apparent mineralocorticoid excess",
+    "Differential diagnosis in virilization or ambiguous genitalia where multi-steroid profiling helps determine adrenal origin",
+    "Monitoring biochemical remission or recurrence after adrenalectomy for cortical tumor"
+  ],
+  "example_scenarios": [
+    "A 48-year-old woman with progressive central obesity, hypertension, and new-onset glucose intolerance with inconclusive overnight dexamethasone suppression test — clinician orders the 25-analyte adrenal steroid panel to look for patterns consistent with endogenous Cushing syndrome and to evaluate for ectopic versus adrenal source.",
+    "A 55-year-old man with an incidentally discovered 3.5 cm adrenal mass on CT and borderline biochemical screening tests; the clinician requests the adrenal cortical tumor biochemical assay (25 analytes) to assess steroid production profile and help determine need for adrenalectomy versus surveillance.",
+    "A 17-year-old patient with severe hypertension and hypokalemia; standard aldosterone/renin tests are borderline and the clinician orders the 25-analyte steroid profiling panel to detect unusual steroid excess (e.g., 11-deoxycorticosterone or hybrid steroids) suggestive of an adrenal cortical neoplasm."
+  ],
+  "related_diagnoses": [
+    "E24.9 - Cushing syndrome, unspecified",
+    "E26.0 - Primary hyperaldosteronism",
+    "E25.0 - Congenital adrenal hyperplasia due to 21-hydroxylase deficiency (and other CAH codes as applicable)",
+    "D44.4 - Neoplasm of uncertain behavior of adrenal gland (when lesion indeterminate)",
+    "R94.5 - Abnormal results of endocrine function studies (when used to report abnormal/unspecified endocrine test findings)"
+  ],
+  "billing_considerations": "0015M is a PLA/proprietary laboratory code — payers vary in recognition and coverage. Many commercial insurers require documented medical necessity and prior authorization; some Medicare contractors may not recognize PLA codes and will require billing under an alternative code or an unlisted miscellaneous code unless a Local Coverage Determination (LCD) exists. Common denial reasons: lack of documented indication, use for screening without symptoms, missing ordering provider or CLIA-certified performing lab information, or billing when payer considers it experimental. Check each payer's laboratory test coverage policy; ensure the performing lab's NPI and CLIA number are included where required. The test is typically billed by the performing laboratory; do not separately bill for component analytes if payer considers the panel bundled.",
+  "documentation_requirements": "Medical record must include: clear clinical indication/diagnosis justifying the panel (symptoms, physical findings, and prior test results), ordering provider signature, specimen type and collection date/time, performing laboratory name and CLIA number, laboratory report with quantitative results and interpretive comments, and correlation with imaging or other endocrine testing as applicable. For audit defense, include prior screening tests (e.g., dexamethasone suppression, late-night salivary cortisol, plasma renin/aldosterone), imaging results (CT/MRI), and clinical rationale for ordering the comprehensive panel.",
+  "common_modifiers": [
+    "90 - Reference laboratory (used when another lab performed the test on behalf of the billing entity)",
+    "91 - Repeat clinical diagnostic laboratory test (used for repeat measurements performed within a short time frame when clinically indicated)",
+    "59 - Distinct procedural service (rare; only when two distinct lab procedures would otherwise be considered bundled and documentation supports distinct services)"
+  ],
+  "frequency_limitations": "No universally applied CPT frequency limit exists for PLA panels; frequency is determined by medical necessity and payer policy. Many payers restrict repeat comprehensive steroid profiling to clinically necessary intervals (for example, not for routine screening or within an arbitrary short interval) and may require justification for repeats (e.g., change in clinical status or post-operative surveillance). Check commercial payer and Medicare LCD policies for specific limits or prior authorization requirements.",
+  "typical_settings": [
+    "Reference clinical laboratories or specialty endocrine testing laboratories",
+    "Hospital outpatient laboratories (particularly academic medical centers)",
+    "Large commercial laboratory networks that perform LC-MS/MS steroid panels",
+    "Tertiary care endocrinology clinics that send specimens to specialized labs"
+  ]
+}

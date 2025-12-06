@@ -1,0 +1,41 @@
+{
+  "code": "0251U",
+  "short_description": "Hepcidin-25 elisa serum/plsm",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0251U represents a proprietary laboratory analyte code for a quantitative immunoassay (ELISA) that measures hepcidin-25 concentration in serum or plasma. The code is used to bill for the laboratory analytic test that specifically detects the 25–amino-acid bioactive form of hepcidin, an iron-regulatory peptide, reported as a numeric value with units (eg, ng/mL or ng/L).",
+  "clinical_context": "Hepcidin-25 testing is performed to help evaluate iron homeostasis because hepcidin is the central regulator of systemic iron absorption and distribution. It is used clinically to help differentiate iron deficiency from anemia of chronic inflammation, to assess suspected iron-loading conditions, and to guide iron-replacement or chelation strategies in settings such as chronic kidney disease, inflammatory disorders, and certain hematologic disorders.",
+  "common_use_cases": [
+    "Differentiate iron deficiency anemia (low hepcidin) from anemia of chronic disease/inflammation (high or inappropriately normal hepcidin) when ferritin and TSAT are inconclusive.",
+    "Evaluate suspected iron overload or hereditary disorders of iron metabolism as part of a workup with ferritin, transferrin saturation, and genetic testing.",
+    "Assess iron management in patients with chronic kidney disease (CKD) or on dialysis to guide IV or oral iron therapy and erythropoiesis-stimulating agent use.",
+    "Monitor response to iron therapy or to agents that alter iron metabolism (eg, iron chelation, novel hepcidin-targeted therapies) in research or specialty care settings."
+  ],
+  "example_scenarios": [
+    "A 68-year-old male with rheumatoid arthritis, chronic fatigue, and normocytic anemia where ferritin is 150 ng/mL and TSAT is borderline; hepcidin-25 is ordered to distinguish anemia of chronic disease (expected elevated hepcidin) from concurrent iron deficiency.",
+    "A 45-year-old woman with persistently elevated ferritin and nonspecific liver enzyme abnormalities; hepcidin-25 is ordered as part of a workup for suspected iron-loading disorder prior to genetic testing for hereditary hemochromatosis.",
+    "A 60-year-old patient on maintenance hemodialysis with ongoing erythropoietin therapy and inconsistent hemoglobin response; hepcidin-25 measurement is used to decide whether additional IV iron is likely to be effective."
+  ],
+  "related_diagnoses": [
+    "D50.0 Iron deficiency anemia secondary to blood loss (chronic)",
+    "D50.9 Iron deficiency anemia, unspecified",
+    "D63.8 Anemia in other chronic diseases classified elsewhere (eg, anemia of chronic disease/inflammation)",
+    "E83.19 Other disorders of iron metabolism",
+    "N18.9 Chronic kidney disease, unspecified"
+  ],
+  "billing_considerations": "0251U is a proprietary/PLA-style laboratory analyte code and payer coverage is highly variable; many commercial payers and Medicare contractors consider hepcidin testing investigational or experimental without supporting LCD policy. Common denial reasons include lack of documented medical necessity, failure to demonstrate prior/concurrent iron studies (CBC, ferritin, transferrin saturation), or billing without appropriate CLIA-certified performing lab information. Venipuncture (CPT 36415) and specimen handling may be billed separately if payer allows; if the performing lab is a reference laboratory, modifier 90 or the billing arrangements required by the payer may be needed. Always verify payer-specific coding, billing, and preauthorization requirements — particularly for Medicare Advantage and commercial plans.",
+  "documentation_requirements": "Order with clinical indication and signs/symptoms, relevant prior lab results (CBC, ferritin, transferrin saturation/TSAT, CRP if assessing inflammation), date/time of specimen collection and specimen type (serum or plasma), assay method (ELISA) and result with units, ordering provider name and NPI, laboratory CLIA certificate number and performing lab identity, and any notes showing how results will alter patient management (eg, change in iron therapy, referral for genetic testing). Retain report showing reference range and interpretation comments if provided.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — when the test is performed by an outside/reference lab and payer requires this modifier",
+    "91 (Repeat clinical diagnostic laboratory test) — when a repeat test is performed on the same day for validation or serial monitoring (use per payer rules)",
+    "TC (Technical component) — in arrangements where professional and technical components are reported separately (rare for most lab billing but possible in specific contracts)",
+    "26 (Professional component) — when a separate professional interpretation or consultation is billed by the provider (uncommon for quantitative lab analytes)",
+    "QW (CLIA waived) — generally not applicable for hepcidin ELISA (included here to caution against improper use)"
+  ],
+  "frequency_limitations": "There is no universally accepted frequency limit, but payers often require medical necessity documentation for repeat testing and may deny routine or surveillance testing. Many payers will cover a single diagnostic test per diagnostic episode and require documentation to justify serial monitoring (eg, changes in therapy). Prior authorization may be required by some commercial plans; Medicare coverage varies by MAC and may treat the assay as non-covered or request supporting evidence/LCD guidance.",
+  "typical_settings": [
+    "Independent reference laboratories (specialty labs)",
+    "Hospital outpatient clinical laboratories (laboratory medicine/chemistry)",
+    "Academic medical centers and tertiary-care centers (hematology, hepatology, nephrology clinics)",
+    "CLIA-certified physician office laboratories or point-of-care settings only if the lab is appropriately certified and performs the ELISA"
+  ]
+}

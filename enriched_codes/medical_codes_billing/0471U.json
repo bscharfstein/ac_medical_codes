@@ -1,0 +1,40 @@
+{
+  "code": "0471U",
+  "short_description": "Onc clrc ca 35 vrn kras&nras",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0471U is a Proprietary Laboratory Analyses (PLA)/temporary CPT 'U' code that describes a targeted molecular laboratory test for colorectal cancer that detects up to 35 specified variants in the KRAS and NRAS genes. The test uses DNA sequencing (often next‑generation sequencing or other validated molecular methods) on tumor tissue or circulating tumor DNA to identify somatic KRAS/NRAS alterations that inform prognosis and selection of targeted therapy.",
+  "clinical_context": "KRAS and NRAS somatic mutations in colorectal cancer predict lack of response to anti‑EGFR monoclonal antibodies (e.g., cetuximab, panitumumab) and are therefore required to guide first‑line and subsequent targeted therapy decisions in metastatic colorectal cancer. The assay is also used in cases of disease progression or recurrence to detect emergent resistance mutations and sometimes for minimal residual disease (MRD)/ctDNA monitoring when validated for that purpose.",
+  "common_use_cases": [
+    "Initial molecular testing in newly diagnosed metastatic colorectal adenocarcinoma to determine eligibility for anti‑EGFR therapy",
+    "Re‑testing at progression to identify acquired KRAS/NRAS resistance mutations that may explain loss of response to targeted agents",
+    "Testing tumor tissue or plasma (ctDNA) when tissue is unavailable or insufficient for standard panel testing",
+    "Targeted reflex testing when a broader NGS panel is not indicated or not available but KRAS/NRAS status is specifically required for therapeutic decisions",
+    "Therapy selection in patients with recurrent colorectal cancer where identification of RAS mutations will change management"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old with newly diagnosed metastatic adenocarcinoma of the colon (liver metastases) — oncologist orders KRAS/NRAS 35‑variant testing on resection biopsy to decide whether to include anti‑EGFR therapy in the treatment plan.",
+    "A 55‑year‑old previously treated with anti‑EGFR therapy for metastatic rectal cancer shows radiographic progression — plasma ctDNA testing with this 35‑variant KRAS/NRAS assay is ordered to look for acquired RAS mutations as a mechanism of resistance.",
+    "A 70‑year‑old with limited archival tissue sample after biopsy — laboratory performs this focused KRAS/NRAS panel on plasma (liquid biopsy) because tissue is insufficient for a larger multi‑gene panel, to guide immediate therapy decisions."
+  ],
+  "related_diagnoses": [
+    "C18.9 — Malignant neoplasm of colon, unspecified",
+    "C20 — Malignant neoplasm of rectum",
+    "C78.7 — Secondary malignant neoplasm of liver and intrahepatic bile duct",
+    "C79.81 — Secondary malignant neoplasm of bone (when evaluating metastatic spread or systemic therapy decisions)",
+    "Z85.038 — Personal history of malignant neoplasm of large intestine (for surveillance/recurrence testing)"
+  ],
+  "billing_considerations": "0471U is a PLA/’U’ molecular test code and payer coverage is highly variable — many commercial payers require prior authorization and Medicare/Medicaid local coverage determinations (LCDs) may not recognize the PLA code specifically. Key considerations: ensure the test is not billed in addition to an overlapping larger NGS panel (avoid duplicate testing and potential bundling conflicts), attach an appropriate diagnosis that supports medical necessity, and confirm whether the payer requires use of a CPT molecular/NGS panel code instead. Common denial reasons include lack of documented medical necessity, absence of prior authorization when required, submitting the test with an inappropriate or non‑covered diagnosis code, and billing the PLA code concurrently with a gene panel that already includes KRAS/NRAS testing. Submit the performing laboratory’s CLIA number and any payer‑requested test identifiers if required.",
+  "documentation_requirements": "Medical record must include: a signed test order or requisition with clear indication/diagnosis and clinical question; relevant clinical history (metastatic status, prior therapies, reason for testing); specimen type and date/time collected; documentation that tissue was inadequate if liquid biopsy is used because of insufficient tissue; copy of the lab report with methodology, genes/variants tested, analytic sensitivity/limit of detection, and results; documentation of informed consent if germline findings are possible or if local rules require; prior authorization approval when required by payer.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory: used when an independent reference lab performs the test and the billing provider is not the performing lab (check payer rules)",
+    "91 — Repeat clinical diagnostic laboratory test: used when an identical test is repeated on the same day for the same patient (use only if payer allows)",
+    "RT/LT/TC/26 — Generally not applicable for molecular laboratory PLA tests (professional/technical components are usually bundled in the single laboratory service), but verify payer-specific requirements; do not append 26/TC unless payer specifically requests separation of professional and technical components"
+  ],
+  "frequency_limitations": "There is no universally established national frequency limit for this PLA test; frequency is determined by clinical need and payer policy. Many payers and LCDs will limit repeat testing to when results will influence management (e.g., at diagnosis, at progression, or when considering a change in systemic therapy). Prior authorization policies frequently specify clinical scenarios (diagnosis of metastatic CRC, change in therapy) required to demonstrate medical necessity.",
+  "typical_settings": [
+    "Independent/reference clinical molecular laboratory (testing performed offsite)",
+    "Hospital outpatient laboratory (specimen collection or send‑out testing)",
+    "Oncology clinic or physician office (specimen collection and ordering provider)",
+    "Academic medical center molecular diagnostics lab"
+  ]
+}

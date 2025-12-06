@@ -1,0 +1,40 @@
+{
+  "code": "78140",
+  "short_description": "Red cell sequestration",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78140 describes a nuclear medicine study performed to evaluate red blood cell sequestration using radiolabeled (tagged) autologous red blood cells. The procedure involves labeling the patient’s RBCs with a radiopharmaceutical (commonly 99mTc) and acquiring planar (and sometimes tomographic/SPECT) images to localize sequestration of erythrocytes, typically in splenic tissue or ectopic splenic implants.",
+  "clinical_context": "This study is performed when there is clinical concern that red blood cells are being sequestered (removed) from the circulation — for example in acute splenic sequestration in sickle cell disease, suspected accessory spleen or splenosis after trauma or splenectomy, or when hypersplenism is suspected as the cause of cytopenias. The scan helps confirm localization of sequestering tissue and guides medical or surgical management (e.g., splenectomy or accessory spleen removal).",
+  "common_use_cases": [
+    "Evaluation of suspected acute splenic sequestration in a patient with sickle cell disease presenting with sudden anemia and splenomegaly",
+    "Localization of accessory spleen or splenosis in a patient with recurrent thrombocytopenia following prior splenectomy",
+    "Workup of unexplained hypersplenism or persistent cytopenias thought to be secondary to splenic sequestration",
+    "Preoperative localization of ectopic splenic tissue prior to surgical removal"
+  ],
+  "example_scenarios": [
+    "Pediatric patient with sickle cell disease presents with acute flank/abdominal pain, rapidly falling hemoglobin and exam showing an enlarged spleen — 78140 billed to localize splenic sequestration.",
+    "Adult with prior splenectomy after trauma now has recurrent immune thrombocytopenia and a new pelvic mass on CT suspicious for splenosis — ordered 78140 to confirm functioning ectopic splenic tissue before planning resection.",
+    "Patient with chronic unexplained thrombocytopenia and imaging showing an enlarged spleen; 78140 used to demonstrate active red cell pooling in the spleen to support diagnosis of hypersplenism."
+  ],
+  "related_diagnoses": [
+    "Sickle cell disease with acute splenic sequestration (clinical condition)",
+    "Immune thrombocytopenic purpura (ITP) or persistent thrombocytopenia (clinical condition)",
+    "Splenosis or accessory spleen following splenic trauma/splenectomy (clinical condition)",
+    "Hypersplenism / splenomegaly as cause of cytopenias (clinical condition)"
+  ],
+  "billing_considerations": "Confirm payer policy for coverage and any preauthorization requirements; many plans require documentation of medical necessity (e.g., acute hemoglobin drop, prior splenectomy with recurrent cytopenia, or suspicious mass). The technical component (TC) and professional interpretation (26) may be billed separately if the provider and facility are distinct; use modifier TC for the facility technical portion and 26 for the physician interpretation. Radiopharmaceutical costs or billing may be handled separately—check payer rules (some radiopharmaceuticals have separate HCPCS/J-codes or are included in the global charge). Watch for NCCI edits or bundling conflicts with other nuclear medicine procedures—do not unbundle studies improperly. Common denials occur for lack of documented indication, missing signed report, or billing duplicate studies without justification. If both planar and SPECT/CT techniques were used, document and bill according to payer guidance (some payers require specific CPT codes for SPECT/CT additions or consider them bundled).",
+  "documentation_requirements": "A signed physician order stating the indication and clinical question, documented history and physical supporting the medical necessity, prior imaging reports (if any) for comparison, details of the radiopharmaceutical used (agent, activity/dose, lot), method of RBC labeling (in vivo vs in vitro) if applicable, imaging protocol (views, times, SPECT vs planar), retained images, an interpretive report with findings and impression tied to the clinical question, and the interpreting physician’s signature and date. For pediatrics or acute events, documentation of vitals/labs (e.g., hemoglobin trend) supporting urgency is helpful.",
+  "common_modifiers": [
+    "26 — professional component: use when billing only the physician interpretation",
+    "TC — technical component: use when billing only the facility/technical portion",
+    "59 — distinct procedural service: use with caution to indicate a separate and distinct nuclear medicine study when appropriate and supported by documentation",
+    "76 / 77 — repeat procedure by same or different physician: use when the study is repeated the same day or on a different date for the same indication",
+    "52 — reduced services: use when a study is partially performed or limited vs standard protocol"
+  ],
+  "frequency_limitations": "There is no single national frequency limit for 78140, but Medicare and commercial payers often require medical necessity for repeat studies. Repeats without clear clinical justification (e.g., no change in clinical status or interval events) are commonly denied. Local Coverage Determinations (LCDs) and payer policies may require prior authorization for non-emergent indications or limit coverage to specific indications (e.g., demonstrated cytopenia with suspected splenic sequestration).",
+  "typical_settings": [
+    "Hospital inpatient or hospital outpatient nuclear medicine department",
+    "Freestanding outpatient imaging center / nuclear medicine clinic",
+    "Academic medical center or specialty pediatric hospital with nuclear medicine capabilities",
+    "Preoperative evaluation clinics when accessory spleen localization is needed"
+  ]
+}

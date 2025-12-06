@@ -1,0 +1,39 @@
+{
+  "code": "0048U",
+  "short_description": "Onc sld org neo dna 468 gene",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0048U is a proprietary laboratory analytic (PLA) code representing a comprehensive next‑generation sequencing (NGS) assay that sequences DNA from solid organ neoplasms across a 468‑gene panel to detect somatic genomic alterations (e.g., SNVs, indels, copy number changes, selected rearrangements). The reported service covers lab processing, targeted DNA sequencing, bioinformatic analysis and clinical reporting of somatic variants relevant for diagnosis, prognosis, therapy selection, or clinical trial enrollment.",
+  "clinical_context": "This large tumor‑profiling DNA panel is performed to characterize the molecular landscape of solid tumors when identification of actionable somatic alterations may guide targeted therapy, immunotherapy decisions, prognosis, or eligibility for genomically matched clinical trials. It is commonly used in patients with advanced, recurrent, metastatic, or treatment‑refractory malignancies or when initial single‑gene testing is insufficient. Results can change management by identifying FDA‑approved targeted therapies, mechanisms of resistance, or biomarkers for clinical trial entry.",
+  "common_use_cases": [
+    "Comprehensive molecular profiling of advanced or metastatic solid tumors to identify actionable targets for targeted therapy or clinical trials",
+    "At progression after standard therapy to identify acquired resistance mutations and guide subsequent treatment",
+    "Initial workup of cancers with heterogeneous drivers (e.g., non‑small cell lung cancer, colorectal cancer, biliary tract, sarcomas) when single gene panels are inadequate",
+    "Tumor profiling when tissue is limited and multiplex NGS gives more clinically useful information than sequential single‑gene tests"
+  ],
+  "example_scenarios": [
+    "A 64‑year‑old with metastatic colorectal adenocarcinoma that progressed on first‑line therapy; oncologist orders the 468‑gene DNA panel to assess RAS/BRAF status and other potential targeted alterations to determine eligibility for second‑line targeted agents or clinical trials.",
+    "A 58‑year‑old never‑smoker with stage IV adenocarcinoma of the lung where initial limited testing for EGFR/ALK is negative; a broad 468‑gene DNA NGS panel is ordered to search for less common actionable drivers (e.g., RET, MET, ROS1, BRAF).",
+    "A 45‑year‑old with recurrent cholangiocarcinoma being considered for targeted therapy or trial enrollment; comprehensive DNA profiling is requested to identify FGFR2 fusions (if DNA fusion capture included), IDH1/2, or other alterations."
+  ],
+  "related_diagnoses": [
+    "C34.90 – Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "C18.9 – Malignant neoplasm of colon, unspecified",
+    "C50.912 – Malignant neoplasm of unspecified site of right female breast",
+    "C61 – Malignant neoplasm of prostate (for metastatic prostate with actionable alterations)",
+    "C71.9 – Malignant neoplasm of brain, unspecified"
+  ],
+  "billing_considerations": "0048U is a PLA/proprietary code for a specific commercially available tumor profiling test; payers may treat it differently than generic molecular CPT codes. Verify payer coverage and prior authorization requirements before testing — many commercial plans and Medicare contractors limit coverage to specific clinical scenarios (advanced/metastatic disease, influence on therapy selection) and require documentation of medical necessity. Common denial reasons: test considered investigational/experimental, insufficient supporting diagnosis or clinical rationale, repeat testing without clear new clinical indication, and lack of prior authorization. Do not bill this PLA code alongside other overlapping comprehensive NGS panel codes for the same specimen unless payer guidance allows multiple panels; duplicate or overlapping panels are frequently denied. For Medicare, check local coverage determinations (LCDs) and MolDx policies which often define covered indications, documentation, and frequency limits. Ensure claims use the performing laboratory's NPI and indicate reference lab modifier if applicable.",
+  "documentation_requirements": "Order form and clinical indication (diagnosis and rationale for large panel testing); pathology/cytology report specifying tumor type, grade and biopsy/surgical specimen source; prior testing results when relevant (e.g., prior single‑gene negative results that justify broader testing); documentation of how results will impact management (therapy selection, trial eligibility); specimen accession and chain of custody information; informed consent when germline implications are possible or if the lab reports germline findings; report of the laboratory results including methods, genes analyzed, variant classification, and clinical interpretation.",
+  "common_modifiers": [
+    "90 (Reference laboratory) – when the service is performed by a reference lab and the ordering/ billing provider needs to indicate reference lab testing",
+    "91 (Repeat clinical diagnostic laboratory test) – when an identical test is repeated on the same patient and payer requires a repeat‑test modifier (use cautiously and document medical necessity for repeat testing)",
+    "59 (Distinct procedural service) – rarely used; only if a separate unrelated procedure/service on the same date must be indicated and payer accepts modifier 59 for lab services (verify payer guidance)"
+  ],
+  "frequency_limitations": "Frequency limits are payer‑specific. Many commercial payers and Medicare LCDs allow broad NGS panels once per diagnosis or upon disease progression/change in therapy and may deny routine repeat testing without new clinical indication. Prior authorization often requires demonstration that results will impact management. Check the payer’s molecular testing policy (e.g., MolDx LCDs, local Medicare contractor determinations) for explicit limits and documentation requirements.",
+  "typical_settings": [
+    "Independent/reference molecular pathology laboratories (commercial specialty labs)",
+    "Hospital or health‑system molecular pathology/oncology laboratories",
+    "Hospital outpatient oncology clinics that collect and send tumor specimens",
+    "Academic medical centers where tumor profiling is used for clinical care and trial matching"
+  ]
+}

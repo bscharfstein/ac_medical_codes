@@ -1,0 +1,41 @@
+{
+  "code": "0341U",
+  "short_description": "Ftl aneup dna seq cmpr alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "A sequencing-based noninvasive prenatal test that analyzes cell-free fetal (placental) DNA in maternal plasma to detect and compare chromosomal copy number (aneuploidy) across targeted chromosomes. The service performs next-generation sequencing and comparative bioinformatic analysis to screen for common fetal aneuploidies (for example trisomies 21, 18, 13) and potentially other chromosomal abnormalities depending on the assay design.",
+  "clinical_context": "This test is used in prenatal care as a screening tool to assess the risk that a fetus has a chromosomal abnormality by evaluating fetal-derived cell-free DNA in the pregnant patient's blood. It is typically performed when there is an increased risk for aneuploidy (advanced maternal age, abnormal serum screen, abnormal ultrasound findings, prior child with chromosomal abnormality, or parental chromosomal rearrangement) and helps guide counseling and decisions about whether to pursue diagnostic testing (CVS or amniocentesis). The result is screening, not diagnostic, and positive results require confirmatory invasive testing.",
+  "common_use_cases": [
+    "Pregnant patient age ≥35 requesting noninvasive aneuploidy screening instead of or in addition to first-trimester screening",
+    "Follow-up screening after abnormal maternal serum biochemical screen (elevated risk for trisomy)",
+    "Evaluation after abnormal ultrasound (e.g., increased nuchal translucency or structural anomaly raising suspicion for chromosomal abnormality)",
+    "Screening in a pregnancy with prior child or family history of aneuploidy or parental balanced translocation",
+    "Patient counseling and risk assessment prior to offering invasive diagnostic testing"
+  ],
+  "example_scenarios": [
+    "32-year-old pregnant patient at 12 weeks gestation had first-trimester combined screen that returned a high-risk result for trisomy 21; provider orders sequencing-based cfDNA comparative analysis to refine risk prior to counseling about diagnostic testing.",
+    "38-year-old pregnant patient at 11 weeks gestation requests noninvasive prenatal screening because of advanced maternal age; clinician orders fetal aneuploidy DNA sequencing comparative analysis.",
+    "29-year-old with fetal ultrasound showing markedly increased nuchal translucency at 13 weeks; clinician orders cfDNA sequencing comparative analysis as part of risk assessment while planning diagnostic testing options."
+  ],
+  "related_diagnoses": [
+    "O35.0 - Maternal care for (suspected) chromosomal abnormality in fetus",
+    "Z36 - Encounter for antenatal screening of mother",
+    "Z31.5 - Encounter for genetic counseling",
+    "Z13.79 - Encounter for screening for other genetic and chromosomal anomalies",
+    "Z84.82 - Family history of chromosomal abnormality (used when family history is the indication)"
+  ],
+  "billing_considerations": "This is a laboratory-based screening assay; payer coverage and coding rules vary widely. Many payers require documentation of medical necessity (high-risk indication) — routine coverage for low-risk pregnancies is inconsistent. Preauthorization may be required. Positive screening results should be followed by diagnostic testing (CVS/amniocentesis); lack of documentation that the test was intended as screening versus diagnostic may cause denials. Ensure the correct laboratory-specific (PLA/temporary) code is used per the lab's instructions; some payers may re-price or map to an alternate molecular CPT/PLA code. Common denials arise from missing gestational age, undocumented medical indication, or performing the test outside payer-allowed gestational window. If multiple genetic tests are performed same day, check for bundling rules and whether multiple codes are allowed or mutually exclusive by payer.",
+  "documentation_requirements": "Order with clear indication/medical necessity (reason for testing), maternal demographic information (DOB), gestational age (weeks + days), signed informed consent if required by lab/payer, date and time of maternal blood draw, specimen ID and chain-of-custody if applicable, copy of laboratory report in the medical record, counseling note discussing possible results and follow-up (including plan for diagnostic confirmation if positive), and any preauthorization/authorization documentation required by the payer.",
+  "common_modifiers": [
+    "TC — technical component (if the payer requires separation of technical component when lab and professional components are billed separately)",
+    "26 — professional component (rare for most lab-based sequencing assays but used if a reporting physician charges separately for interpretation)",
+    "59 — distinct procedural service (used cautiously if billing multiple unrelated services the same day; verify payer policy)",
+    "GA/GR/GQ — (payer-specific) modifiers used to indicate waiver of liability, assent, or telehealth/remote services where applicable (use per payer rules)"
+  ],
+  "frequency_limitations": "Many payers limit noninvasive prenatal cfDNA screening to one test per pregnancy unless there is a new, documented medical indication; private payers vary on coverage for low-risk vs high-risk pregnancies. Gestational age limits commonly apply (many labs perform testing from ~9–10 weeks gestation onward; some payer policies specify testing after 10 weeks). Medicare typically does not cover routine NIPT for screening; check commercial payer policies for eligibility, medical necessity criteria, and frequency limits. Prior authorization and documented counseling may be required to establish medical necessity.",
+  "typical_settings": [
+    "Outpatient obstetrics/gynecology clinic (physician office) with specimen shipped to a reference lab",
+    "Hospital outpatient laboratory draw sites and clinic collection centers",
+    "Specialty maternal-fetal medicine (MFM) clinics",
+    "Independent clinical reference laboratories performing NGS-based prenatal testing"
+  ]
+}

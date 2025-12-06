@@ -1,0 +1,43 @@
+{
+  "code": "0180U",
+  "short_description": "Abo gnotyp abo 7 exons",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0180U is a Proprietary Laboratory Analyses (PLA) molecular pathology code that describes ABO genotyping by targeted sequencing or molecular analysis of the ABO gene (analysis of exons commonly involved in ABO blood group determination, e.g., the seven coding exons). The test predicts an individual’s ABO blood group based on DNA sequence variants rather than serologic testing and provides allele-level information useful when serology is ambiguous or cannot be performed.",
+  "clinical_context": "ABO genotyping is performed when standard serologic blood typing is inconclusive, unreliable, or impossible (for example, after recent transfusion, strong autoantibodies, or in neonates). It is used in transfusion medicine, prenatal care and fetal anemia assessment, discrepant donor/recipient typing for transplantation, and in forensic or family relationship questions when serologic methods are inadequate. The result can guide transfusion selection, management of hemolytic disease of the fetus/newborn, and donor/recipient compatibility decisions.",
+  "common_use_cases": [
+    "Discrepant or indeterminate ABO serologic typing (e.g., mixed-field agglutination, recent transfusion confounding serology)",
+    "Investigation of suspected hemolytic disease of the fetus/newborn or prenatal assessment when maternal antibodies complicate serology",
+    "Pre-transplant donor/recipient compatibility testing when high-resolution ABO typing is required",
+    "Confirmatory testing of blood type in patients with autoimmune hemolytic anemia or strong autoantibodies that mask serologic results",
+    "Legal/forensic or family relationship situations where DNA-based ABO assignment is requested"
+  ],
+  "example_scenarios": [
+    "A newborn presents with jaundice and positive direct antiglobulin test; maternal and neonatal serologic ABO typing are discrepant after transfusion. The blood bank orders 0180U to determine the infant's ABO genotype to confirm cause of hemolysis and guide transfusion decisions.",
+    "A patient awaiting liver transplantation has mixed-field ABO serology after prior transfusions and recent blood product exposure. The transplant team orders ABO genotyping (0180U) to resolve donor/recipient compatibility and avoid an incompatible organ match.",
+    "An adult with chronic autoimmune hemolytic anemia has autoantibodies that obscure forward typing. The clinician orders 0180U to establish the patient's genotype and guide safe transfusion planning."
+  ],
+  "related_diagnoses": [
+    "P55.0 - Hemolytic disease of fetus and newborn due to ABO incompatibility (example clinical scenario)",
+    "D59.1 - Autoimmune hemolytic anemia (antibody-mediated hemolysis causing serologic interference)",
+    "Z34.90 / O09.* - Prenatal care / high-risk pregnancy with suspected isoimmunization (situations where fetal/newborn blood group determination may be needed)",
+    "R79.89 - Abnormal findings of blood chemistry/serology (used when serologic results are discrepant or abnormal)",
+    "Z51.89 or other transfusion/transplant evaluation codes when used for pre-transplant compatibility assessment"
+  ],
+  "billing_considerations": "0180U is a PLA (unique test) molecular pathology/laboratory code and payers vary in coverage; check payer-specific LCDs and the laboratory's contractual coverage. Common issues: payers may deny when serologic blood typing (CPT 86850/86870) would suffice, when medical necessity is not documented, or when the test is ordered for routine typing rather than for discrepant/complex cases. Ensure the performing laboratory is CLIA-certified for high complexity testing. If reporting a separate professional interpretation and technical component, use appropriate modifiers (see below) only when allowed; many labs bill a single global charge. Some payers require pre-authorization or documentation that serologic methods were inadequate. Common denials: lack of medical necessity, missing/insufficient clinical indication, or bundling/redundant testing.",
+  "documentation_requirements": "Medical record must include: a clear, dated test order with clinical indication explaining why genotyping is needed; prior serologic test results and description of discrepancy or reason serology is inadequate (e.g., recent transfusion, strong autoantibodies); specimen source and collection date/time; name and CLIA certification of performing laboratory; final laboratory report with method, specific alleles/variants detected, interpreted genotype, resulting predicted ABO phenotype, and how the result impacts patient management (e.g., transfusion or transplant decision). Keep copies of any preauthorization/coverage documentation if obtained.",
+  "common_modifiers": [
+    "TC - Technical component (if the performing laboratory bills only the technical portion and the professional interpretation is billed separately by a physician/pathologist)",
+    "26 - Professional component (used by the interpreting physician/pathologist when billing separately for interpretation)",
+    "90 - Reference lab (when specimens are sent to an outside laboratory and local billing rules require identification)",
+    "91 - Repeat clinical diagnostic laboratory test (used when a repeat test is medically necessary on the same day to obtain a subsequent result; use per payer rules)",
+    "59 - Distinct procedural service (rare; only if another distinct, separately reportable procedure is performed and documentation supports separate service)"
+  ],
+  "frequency_limitations": "There are no universally applicable frequency rules; coverage is payer-specific. Medicare and many commercial payers expect genotyping only when serologic methods are inconclusive or clinically necessary (one baseline genotyping per relevant clinical episode is typical). Repeated testing without clear justification is commonly denied. For prenatal/fetal assessment or transplant workups, documentation of ongoing clinical need should be provided. Consult local LCD/NCD and commercial payer policies for specific limits and prior authorization requirements.",
+  "typical_settings": [
+    "Hospital blood bank / transfusion service",
+    "Reference molecular pathology / clinical genetics laboratories",
+    "Hospital outpatient laboratory or clinic when specimen is sent to a reference lab",
+    "Transplant centers and pre-transplant evaluation clinics",
+    "Perinatal centers / maternal-fetal medicine clinics for fetal/newborn evaluation"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "0583U",
+  "short_description": "Rare ds rpd whlgen cmptr dna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0583U is a temporary CPT Category III code that describes rapid whole-genome sequencing (rWGS) with computer-assisted bioinformatic analysis and clinical interpretation intended to detect genetic variants associated with rare diseases. The service includes high-throughput sequencing of the whole genome, downstream computational/variant calling and prioritization, and a clinical report of results used to guide diagnostic and therapeutic decisions.",
+  "clinical_context": "Rapid whole-genome sequencing is performed when a timely genetic diagnosis is critical to patient management — most commonly for critically ill neonates, infants, or children with unexplained multi-system disease, congenital anomalies, metabolic crisis or refractory seizures. It plays a diagnostic role when first-line testing (chromosomal microarray, targeted panels) is non-diagnostic or when a broad, hypothesis-free approach is needed urgently to affect acute care decisions.",
+  "common_use_cases": [
+    "Critically ill neonate/infant in the NICU/PICU with multi-system organ dysfunction and suspected genetic disorder where rapid diagnosis may change management",
+    "Pediatric patient with unexplained, early-onset refractory epilepsy or metabolic decompensation after standard testing is non-diagnostic",
+    "Child with multiple congenital anomalies and negative targeted tests (microarray, single-gene or panel testing) requiring comprehensive genomic analysis",
+    "Cases where rapid turnaround (days rather than weeks) is necessary to guide surgery, medical therapy, or end-of-life decisions"
+  ],
+  "example_scenarios": [
+    "A full-term newborn in the NICU develops unexplained apnea, hypotonia, poor feeding and progressive metabolic acidosis; urgent rWGS is ordered to identify a potential inborn error of metabolism that would change acute treatment.",
+    "A 4-month-old infant presents with new onset, drug-resistant seizures and developmental regression. Prior epilepsy gene panels were non-diagnostic; rWGS is requested to look for rare monogenic causes that could direct targeted therapy.",
+    "A 2-week-old with multiple congenital anomalies (cardiac defect, limb abnormalities, dysmorphic features) and negative chromosomal microarray; rWGS is pursued to identify a causative genetic syndrome."
+  ],
+  "related_diagnoses": [
+    "Q99.9 - Chromosomal abnormality, unspecified (representing suspected chromosomal disorders)",
+    "Q89.9 - Congenital malformation, unspecified (used for undiagnosed congenital anomalies)",
+    "G40.9 - Epilepsy, unspecified (used for early-onset, refractory seizures prompting genomic testing)",
+    "E88.9 - Metabolic disorder, unspecified (used when an inborn error of metabolism is suspected)",
+    "R62.0 - Delayed milestone (developmental delay/concern prompting diagnostic genomic testing)"
+  ],
+  "billing_considerations": "0583U is a Category III (temporary) CPT code intended for tracking and may not be covered or reimbursed uniformly by all payers; many commercial and government payers require prior authorization and have specific medical necessity criteria. Labs must determine whether to bill as global (single entity) or split TC/PC (technical vs professional) if applicable; some payers require separate reporting of interpretation/MD sign-out. Common denial reasons include lack of documented medical necessity, absence of prior attempted/failed targeted testing (when payer policy requires it), billing the code together with overlapping genomic tests (possible bundling or duplication), and missing preauthorization. Because Category III codes can change or be replaced, verify current payer policy and local coverage determinations before billing.",
+  "documentation_requirements": "Medical record should include: a clear clinical indication and acuity (e.g., NICU admission, organ dysfunction), focused clinical summary and differential diagnosis, prior genetic/test results if performed (microarray, panels), related consult notes (genetics, neurology), the laboratory test requisition and informed consent for genomic testing (if required), the laboratory report with methodology, bioinformatic pipeline description, variant classification/interpretation, and the ordering clinician’s documentation of how results impacted or are expected to impact management. For rapid testing, documentation must justify the expedited turnaround time.",
+  "common_modifiers": [
+    "TC - Technical component (if the laboratory bills only the technical portion and payer accepts split billing)",
+    "26 - Professional component (if a separate billing provider is billing the interpretation/reporting component)",
+    "59 or X{EPSU} - Distinct procedural service (rarely used; only when another unrelated procedure is billed on same day and distinctness must be indicated — use per payer guidance)"
+  ],
+  "frequency_limitations": "Many payers restrict rWGS to one test per diagnostic episode or hospitalization and/or limit to specific patient populations (e.g., critically ill newborns/infants). Prior authorization is commonly required, and payers may require documentation that less comprehensive or less costly tests (microarray, targeted panels) were considered or completed unless clinical urgency justifies immediate rWGS. Check payer-specific LCDs/MCDs and commercial policy for precise frequency/coverage rules.",
+  "typical_settings": [
+    "Hospital inpatient — NICU/PICU (most common for rapid rWGS)",
+    "Hospital outpatient (when expedited sequencing is clinically indicated)",
+    "Reference/clinical molecular laboratories performing high-throughput genomic testing",
+    "Academic medical centers and tertiary pediatric hospitals with genetics services"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "code": "0513U",
+  "short_description": "Onc prst8 alg alys msi&hrd",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0513U is a PLA/HCPCS-style laboratory code assigned for a proprietary oncologic algorithmic assay performed on prostate tumor (or plasma) specimens that analyzes microsatellite instability (MSI) status and homologous recombination deficiency (HRD) features to inform prognosis and targeted-therapy decisions. The code represents a combined algorithmic genomic analysis (bioinformatic interpretation plus underlying NGS or other molecular measurements) rather than a single gene test.",
+  "clinical_context": "This assay is ordered for patients with known or suspected prostate cancer—particularly advanced, recurrent, or metastatic disease—to detect MSI-high tumors (which may predict response to immune checkpoint inhibitors) and HRD (which can indicate eligibility for PARP inhibitors and has implications for prognosis). Results are used by oncologists to guide systemic therapy selection, clinical-trial eligibility, and sometimes germline testing referrals when HRD-associated alterations are found.",
+  "common_use_cases": [
+    "Evaluation of metastatic or castration‑resistant prostate cancer (mCRPC) to determine eligibility for PARP inhibitors (HRD) or immunotherapy (MSI‑H).",
+    "Reflex testing on prostate tumor specimens when initial pathology shows high‑grade or rapidly progressive disease to inform targeted therapy choices.",
+    "Comprehensive molecular profiling for patients being considered for clinical trials that require MSI or HRD status."
+  ],
+  "example_scenarios": [
+    "A 69‑year‑old man with metastatic castration‑resistant prostate cancer progressing after AR‑targeted therapy: clinician orders a combined MSI/HRD algorithmic assay to determine PARP inhibitor or pembrolizumab eligibility.",
+    "A 62‑year‑old man with high‑grade primary prostate adenocarcinoma and rapid PSA doubling time after surgery: tumor tissue is sent for an MSI/HRD algorithm to guide adjuvant systemic therapy decisions and trial enrollment.",
+    "A patient with insufficient tumor tissue from biopsy; a plasma ctDNA sample is analyzed using the algorithmic MSI/HRD panel to assess actionable genomic instability features prior to second‑line therapy."
+  ],
+  "related_diagnoses": [
+    "C61 — Malignant neoplasm of prostate",
+    "C79.51 — Secondary malignant neoplasm of bone (common site of prostate metastasis)",
+    "Z85.46 — Personal history of malignant neoplasm of prostate",
+    "Metastatic castration‑resistant prostate cancer (clinical condition)",
+    "High‑risk or rapidly progressive prostate adenocarcinoma (clinical condition)"
+  ],
+  "billing_considerations": "0513U is a PLA/algorithmic molecular test code billed by the performing laboratory. Coverage and reimbursement are highly payer‑specific; many payers require demonstration of medical necessity (e.g., metastatic disease or progression) and may consider novel PLA tests investigational without a local coverage determination. Common denials arise from lack of documented indication, use for screening/risk assessment rather than therapy selection, or when another overlapping molecular assay already billed would be considered duplicative. When other molecular tests (e.g., separate single‑gene or panel tests) are billed for the same specimen/timeframe, expect scrutiny for duplicate testing; do not unbundle components that the laboratory reports as a single composite algorithm. Check payer policies for PLA codes and for any requirement to precertify or submit pre‑authorization and for molecular diagnostic coverage rules (e.g., Medicare LCDs).",
+  "documentation_requirements": "Medical record should include: a physician order that specifies the test and clinical indication; relevant pathology report with specimen type and adequacy; history of prior treatments and reason for testing (e.g., progression, therapy selection, clinical trial eligibility); informed consent if germline implications are possible; final lab report with methodology, MSI and HRD results, and interpretation; and clinician plan demonstrating how results will affect management. For Medicare/payer audit defense, include documentation that the test result was used in treatment planning.",
+  "common_modifiers": [
+    "No modifier (laboratory usually bills global PLA code) — the performing lab typically bills without 26/TC.",
+    "90 — Reference laboratory (used by some payers to indicate testing performed by an outside/reference lab; payer dependent).",
+    "91 — Repeat clinical diagnostic laboratory test (used when a repeat test on the same patient is clinically necessary and allowed by payer rules)."
+  ],
+  "frequency_limitations": "There is no universal frequency limit; frequency and clinical necessity are payer‑specific. Medicare and many commercial payers require documentation of changed clinical circumstance (progression, new metastasis, change in treatment plan or trial eligibility) to justify repeat testing. Many payers will deny repeated routine surveillance testing or repeat testing within a short interval unless clinically justified.",
+  "typical_settings": [
+    "Independent / reference molecular oncology laboratories",
+    "Hospital or health‑system molecular pathology labs (hospital outpatient or inpatient specimens)",
+    "Outpatient oncology clinics (specimen collection) with testing performed by external lab",
+    "Specialty diagnostic companies offering send‑out testing"
+  ]
+}

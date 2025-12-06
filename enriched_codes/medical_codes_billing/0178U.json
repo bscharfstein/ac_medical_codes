@@ -1,0 +1,39 @@
+{
+  "code": "0178U",
+  "short_description": "Peanut allg asmt epi clin rx",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0178U is a temporary HCPCS/assay-specific laboratory code that represents a regulated diagnostic laboratory test for assessing peanut allergy risk or clinical reactivity using a specific biomarker/assay. The result is intended to assist clinicians in determining likelihood of IgE-mediated peanut allergy, guide prescribing of emergency epinephrine and/or decisions about immunotherapy or oral food challenge, and may be used for baseline or monitoring purposes.",
+  "clinical_context": "This test is used in the evaluation and management of patients with suspected or known peanut allergy. It helps differentiate mere sensitization from likely clinical reactivity, stratifies risk for systemic reactions (including anaphylaxis), informs decisions about prescribing an epinephrine autoinjector, and can be used to monitor response to therapeutic interventions such as oral immunotherapy. It is performed in the context of allergy workups (history, skin testing, serum sIgE) and where results will change management.",
+  "common_use_cases": [
+    "Child with a positive skin-prick test but unclear clinical history — to determine probability of true peanut allergy and need for epinephrine prescription",
+    "Adult with remote childhood peanut sensitization and ambiguous symptoms — to guide whether an oral food challenge is appropriate",
+    "Baseline and periodic monitoring for patients undergoing peanut oral immunotherapy to document biologic response",
+    "Risk stratification after a non-severe reaction to determine counseling and emergency preparedness (e.g., epinephrine prescription)"
+  ],
+  "example_scenarios": [
+    "A 4-year-old with a history of hives after peanut exposure years ago and a current positive serum peanut-specific IgE; clinician orders this assay to better estimate risk before deciding on an oral food challenge or epinephrine autoinjector.",
+    "A 28-year-old with equivocal skin tests and intermittent oropharyngeal itching after accidental peanut exposure; the clinician orders the assay to distinguish sensitization from likely clinical allergy and to document the need for an epinephrine autoinjector.",
+    "A 10-year-old enrolled in peanut oral immunotherapy program where the test is ordered at baseline and at planned intervals to document immunologic changes and support continuation or modification of therapy."
+  ],
+  "related_diagnoses": [
+    "T78.01 - Anaphylactic reaction due to peanuts (acute presentation of severe allergy)",
+    "IgE-mediated peanut allergy (clinical diagnosis based on history and testing)",
+    "Suspected food allergy / peanut sensitization (evaluation of positive skin or sIgE with unclear clinical correlation)",
+    "Monitoring during peanut oral immunotherapy or desensitization"
+  ],
+  "billing_considerations": "0178U is a temporary/assay-specific laboratory code and reimbursement varies by payer. Many commercial plans and Medicare contractors treat U-codes as not yet widely established and may require prior authorization or deny as investigational unless local coverage determinations (LCDs) or medical policy cover it. The test must be performed in a CLIA-certified laboratory if billed to Medicare/Medicaid. Typical denials arise from lack of documented medical necessity, missing signed order, performance in a non-CLIA setting, or billing without appropriate test-specific code when payer requires a different coding convention. Check payer policies for bundling rules (some payers may bundle this result with other allergy testing panels) and for whether the test can be billed in addition to standard peanut-specific IgE or component-resolved testing. When the technical and professional components are split, billers must use appropriate modifiers and facility/provider assignments per payer rules.",
+  "documentation_requirements": "An order signed by an authorized ordering clinician; clear clinical indication and history (symptoms, timing, prior exposures); prior test results if applicable (skin-prick, serum sIgE, prior challenge); explanation of how the result will affect management (e.g., decision to prescribe epinephrine, perform oral food challenge, start/adjust immunotherapy); specimen documentation (collection date/time, specimen source, CLIA/certification of performing lab); final report with interpretation and any recommended follow-up. For tests used to support therapy decisions, document informed consent and treatment plan changes based on results.",
+  "common_modifiers": [
+    "26 - Professional component (when physician reviews/interprets and bills separately)",
+    "TC - Technical component (when the lab bills only the technical portion)",
+    "90 - Reference laboratory (used when the testing is sent to an outside reference laboratory; payer-specific acceptance varies)",
+    "91 - Repeat clinical diagnostic test (used when repeat test is performed within a short interval and payer allows repeat testing; use per payer rules)"
+  ],
+  "frequency_limitations": "Frequency and coverage are payer-dependent. Many payers require medical necessity documentation for repeat testing (for example, baseline testing prior to therapy, then periodic monitoring only as clinically indicated). Some payers may deny repeat testing within a short timeframe unless there is a clinical change. Medicare/local coverage determinations may consider the test investigational until clinical utility is established; obtain prior authorization when available and document rationale for repeats (e.g., change in clinical status or monitoring during therapy).",
+  "typical_settings": [
+    "Allergy/immunology outpatient clinics (sent to or performed by a reference/diagnostic laboratory)",
+    "Hospital outpatient laboratory or clinical pathology departments",
+    "Commercial/reference laboratories (performing specialized assays)",
+    "Academic medical centers conducting diagnostic allergy evaluation and desensitization programs"
+  ]
+}

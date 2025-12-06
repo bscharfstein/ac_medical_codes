@@ -1,0 +1,41 @@
+{
+  "code": "73702",
+  "short_description": "Ct lwr extremity w/o&w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 73702 describes a computed tomography (CT) scan of the lower extremity performed both without and with intravenous contrast (i.e., non-contrast and contrast-enhanced phases). The service includes acquisition of images for evaluation of bones, joints, soft tissues and vasculature of the lower extremity and interpretation by the radiologist.",
+  "clinical_context": "This study is used when both non-contrast and contrast-enhanced imaging information is necessary to answer the clinical question — for example to characterize osseous lesions, evaluate extent of infection/abscess and marrow changes, assess tumor extent, or evaluate vascular structures in conjunction with soft-tissue/bone assessment. It helps distinguish hemorrhage or calcification from enhancing soft-tissue/vascular structures and can guide management decisions such as surgery, biopsy, or vascular intervention.",
+  "common_use_cases": [
+    "Evaluation and staging of a suspected bone or soft-tissue tumor of the lower extremity where both baseline and contrast enhancement characteristics are needed",
+    "Assessment of suspected osteomyelitis or deep soft-tissue abscess in the foot/ankle when contrast is needed to define abscess cavity and non-contrast to evaluate sequestra or gas",
+    "Preoperative anatomic mapping when both bone detail and vascular/soft-tissue contrast enhancement are required (e.g., complex trauma or tumor resection planning)",
+    "Complex or occult fracture evaluation where contrast also helps evaluate associated soft-tissue/vascular injury or hematoma"
+  ],
+  "example_scenarios": [
+    "A 45-year-old with progressive enlarging thigh mass and abnormal radiographs — non-contrast images to detect calcification/hemorrhage and contrast images to assess tumor vascularity and determine extent for surgical planning.",
+    "A 67-year-old diabetic with a non-healing plantar ulcer and suspected osteomyelitis — non-contrast phase to evaluate cortical destruction and sequestra, contrast phase to identify enhancing soft-tissue abscesses and marrow enhancement.",
+    "A 72-year-old with prior peripheral bypass and new worsening ischemic rest pain — combined non-contrast and contrast study to evaluate both vessel patency/runoff (contrast) and preexisting hardware or calcification (non-contrast) before intervention."
+  ],
+  "related_diagnoses": [
+    "S82.201A — Fracture of tibia (example: acute tibial shaft fracture)",
+    "M86.171 — Osteomyelitis of right lower leg (example: suspected bone infection)",
+    "M79.60 — Pain in lower limb (unspecified) or M25.56 Pain in knee (example: persistent limb pain of unclear etiology)",
+    "C41.2 — Malignant neoplasm of bones of lower limb, including hip (example: primary bone tumor)",
+    "I70.213 — Atherosclerosis of native arteries of right leg with rest pain (example: peripheral arterial disease requiring vascular imaging)"
+  ],
+  "billing_considerations": "Confirm that the selected CPT accurately reflects the performed study (non-contrast only vs contrast only vs both). Some payers have separate CTA or vascular-specific codes or payer-specific edits for CT angiography — verify whether a CTA code is required when arterial runoff studies are performed. Radiology global vs component billing: append 26 for professional component or TC for technical component when billing separately. Common denials arise from lack of documented medical necessity, absence of documented justification for both phases, missing pre-contrast images documentation, or failure to pre-authorize when required. Also watch for payer edits that bundle additional imaging of the same region or limit payment when multiple imaging modalities are billed for the same encounter.",
+  "documentation_requirements": "Order/indication with specific clinical question and justification for both non-contrast and contrast phases; signed order and informed consent for IV contrast when required; patient allergy history and renal function (serum creatinine and/or eGFR) if contrast is used; technique details (contrast agent, dose, route, timing/phases); comparison studies (if available); complete radiology report with findings and impression signed by the interpreting physician; site of service and whether professional (26) or technical (TC) component billed.",
+  "common_modifiers": [
+    "26 — Professional component (use when billing only the radiologist's interpretation)",
+    "TC — Technical component (use when billing only the facility/equipment portion)",
+    "59 or X{EPSU} (e.g., XE, XS) — Distinct procedural service (when an additional unrelated imaging procedure is performed the same day and payer requires a distinct modifier)",
+    "76/77 — Repeat procedure by same/different physician (use if the study is repeated during the same encounter)",
+    "52 — Reduced services (if study performed but with limited technique or incomplete)"
+  ],
+  "frequency_limitations": "There is no uniform national frequency limit for CPT 73702, but Medicare and commercial payers require medical necessity for repeat studies and may deny closely-timed repeat imaging without new clinical indication. Some insurers require prior authorization for repeat CTs or for CT angiography of the lower extremity; check local payer policies for time-based restrictions and preauthorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient imaging/radiology departments",
+    "Emergency department/trauma centers",
+    "Freestanding outpatient imaging centers (ASC/radiology centers)",
+    "Inpatient hospital radiology for acute evaluations"
+  ]
+}

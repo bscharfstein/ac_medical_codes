@@ -1,0 +1,38 @@
+{
+  "code": "0140U",
+  "short_description": "Nfct ds fungi dna 15 trgt",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0140U is a Category III (temporary) code for a molecular infectious disease test that uses nucleic acid detection (typically next‑generation sequencing or multiplex PCR-based methods) to detect and identify fungal DNA from a clinical specimen across a panel of up to 15 fungal targets. It represents a laboratory service that reports presence/absence and often relative abundance of multiple fungal pathogens to aid rapid diagnosis of fungal infection.",
+  "clinical_context": "This test is performed when clinicians suspect invasive or difficult-to-diagnose fungal infection—especially in immunocompromised or critically ill patients—where conventional culture and microscopy may be slow or insensitive. It supports pathogen identification, guides targeted antifungal therapy, and helps differentiate fungal etiologies in pulmonary, bloodstream, or deep-seated infections.",
+  "common_use_cases": [
+    "Neutropenic or transplant patient with fever and pulmonary infiltrates where rapid identification of fungal pathogens is needed to guide empiric antifungal therapy.",
+    "Critically ill patient with sepsis and negative blood cultures but ongoing concern for invasive fungal infection (e.g., candidemia, invasive mold infection).",
+    "Bronchoalveolar lavage (BAL) or tissue specimen from a patient with progressive pulmonary disease unresponsive to antibiotics to distinguish fungal causes (e.g., Aspergillus, Candida, endemic mycoses).",
+    "Evaluation of culture-negative or partially treated fungal infections where molecular detection can improve sensitivity or detect nonviable organisms after antimicrobials."
+  ],
+  "example_scenarios": [
+    "A 56-year-old allogeneic stem cell transplant recipient develops fever, hypoxia and new nodular lung lesions on CT. BAL is sent for 0140U to rapidly evaluate for Aspergillus, Mucorales and other mold DNA in addition to routine cultures and galactomannan.",
+    "A 68-year-old ICU patient on broad-spectrum antibiotics remains febrile with negative blood cultures. A plasma-based fungal 15-target NGS test (0140U) is ordered to evaluate for candidemia or other occult systemic fungal infections that might not be growing in culture."
+  ],
+  "related_diagnoses": [
+    "B37.7 — Candidal sepsis",
+    "B44.9 — Aspergillosis, unspecified",
+    "B42.9 — Coccidioidomycosis, unspecified",
+    "B38.9 — Blastomycosis, unspecified",
+    "B48.9 — Other mycoses, unspecified"
+  ],
+  "billing_considerations": "0140U is a Category III (temporary) code; many payers treat Category III codes as experimental or require specific coverage policies—verify payer acceptance before billing. Some commercial payers and Medicare contractors may deny as investigational or require prior authorization and documentation of medical necessity. Do not assume bundling rules are uniform—this test may be billed separately from routine cultures and antigen/antibody assays, but local payer rules vary. Frequent denials arise from missing clinical indication, improper specimen type, or use when an accepted alternative test exists. When sent to a reference laboratory, modifier reporting (e.g., -90) and correct rendering vs. billing lab identification are important for routing and reimbursement.",
+  "documentation_requirements": "Medical record must include: clinical indication and relevant signs/symptoms (e.g., fever, immunocompromised status), source/specimen type and collection date/time, prior diagnostic test results (cultures, antigen tests, imaging) if available, name of ordering clinician and signature, and interpretive report including method (NGS or specified molecular method), targets tested, and results with clinical interpretation. If payer requires, include statement of why conventional testing was insufficient and how results will affect management.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory: used when the performing lab is different from the billing provider (verify payer acceptance).",
+    "91 — Repeat clinical diagnostic laboratory test: used when repeat testing is performed on the same day for reliability/verification (use per payer rules).",
+    "59 — Distinct procedural service: rarely applicable; may be used when a separate, distinct non-overlapping diagnostic procedure is performed on a different specimen or anatomical site (use cautiously and document distinctness)."
+  ],
+  "frequency_limitations": "There is no universal national Medicare frequency limit for 0140U; frequency and repeat testing are payer-specific and typically allowed only when clearly medically necessary (e.g., change in clinical status, therapy monitoring, or to evaluate persistence vs. clearance). Many payers require documentation that prior standard diagnostic methods were non-diagnostic or that the result will change management. Check local coverage determinations and individual payer policies before repeat billing.",
+  "typical_settings": [
+    "Reference or commercial molecular diagnostic laboratories",
+    "Hospital clinical microbiology/molecular labs (inpatient and hospital outpatient departments)",
+    "Academic medical centers and transplant centers with advanced diagnostic services",
+    "Specimen collected in physician offices or outpatient clinics and sent to a reference lab"
+  ]
+}

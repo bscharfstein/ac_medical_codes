@@ -1,0 +1,40 @@
+{
+  "code": "0333U",
+  "short_description": "Onc lvr surveilanc hcc cfdna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0333U is a proprietary molecular diagnostic laboratory test code that describes a cell-free DNA (cfDNA)–based assay intended for oncologic surveillance of hepatocellular carcinoma (HCC) in at-risk patients. The test analyzes circulating tumor DNA signatures in a plasma specimen to aid detection of recurrent or residual HCC or to supplement imaging/serologic surveillance.",
+  "clinical_context": "This cfDNA assay is used as an adjunctive surveillance tool for patients at elevated risk for HCC (for example, patients with cirrhosis, chronic hepatitis B or C, or a prior history of HCC) to detect molecular evidence of active or recurrent disease. It is not intended as population screening for average-risk individuals; its role is to complement imaging (ultrasound, CT, MRI) and AFP testing, especially when imaging is inconclusive or when earlier detection of recurrence is clinically valuable.",
+  "common_use_cases": [
+    "Surveillance for recurrence following surgical resection, ablation, or liver transplantation for HCC",
+    "Adjunctive testing when surveillance imaging (US/CT/MRI) is indeterminate but clinical suspicion for HCC remains",
+    "Routine surveillance in high-risk patients (cirrhosis or chronic hepatitis B/C) when ordered per local payer-approved intervals",
+    "Evaluation of rising AFP levels with non-diagnostic imaging to help identify occult HCC"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with hepatitis C–related cirrhosis undergoing routine 6-month surveillance has a borderline ultrasound and slightly elevated AFP; clinician orders the cfDNA HCC surveillance assay (0333U) to assist in decision-making about additional imaging.",
+    "A 58-year-old woman 9 months after radiofrequency ablation for a 3-cm HCC presents for post-treatment surveillance. MRI is equivocal for recurrence; the oncology team orders 0333U to help determine if molecular evidence of recurrent tumor is present.",
+    "A 67-year-old liver transplant recipient with prior HCC has routine follow-up and a new rise in tumor markers despite negative cross-sectional imaging; the transplant hepatologist orders cfDNA testing (0333U) to evaluate for occult recurrence."
+  ],
+  "related_diagnoses": [
+    "C22.0 (Primary hepatocellular carcinoma)",
+    "K74.60 (Unspecified cirrhosis of liver)",
+    "B18.2 (Chronic hepatitis C)",
+    "B18.1 (Chronic hepatitis B)",
+    "Z85.05 (Personal history of malignant neoplasm of liver and intrahepatic bile ducts)"
+  ],
+  "billing_considerations": "0333U is a proprietary molecular laboratory test code; payers vary widely in coverage. Common issues: (1) payers may deny as experimental/investigational or non-covered for screening without high-risk ICD-10s or documentation of prior HCC; (2) prior authorization is frequently required — submit clinical notes showing risk factors, prior treatments, or equivocal imaging; (3) do not concurrently bill duplicative cfDNA or broad-panel genomic tests without clear medical necessity; (4) identify whether the performing lab has ADLT/PLA recognition or specific Medicare pricing instructions; (5) CPT modifiers 26/TC typically do not apply to lab-only tests, but use modifier 90 (reference laboratory) when appropriate and 91 for repeat tests if clinically justified. Common denials arise from wrong/insufficient diagnosis coding, lack of documented medical necessity, missing prior auth, or bundling/duplicate testing.",
+  "documentation_requirements": "Medical record must include: (1) signed provider order specifying test and clinical reason; (2) concise clinical indication demonstrating risk or suspicion (e.g., cirrhosis, prior HCC, rising AFP, equivocal imaging); (3) relevant past oncologic/treatment history (resection, ablation, transplant); (4) date and type of specimen (plasma), collection/handling notes if required by lab; (5) lab report with method, analytic validity statements (sensitivity/specificity or intended use per manufacturer) and result interpretation; (6) any prior authorization documentation and payer correspondence if required.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — use when the service is performed by a lab other than the billing provider",
+    "91 (Repeat clinical diagnostic laboratory test) — use when a repeat run of the same test is medically necessary within a short interval (document reason)",
+    "59/XS (Distinct procedural service or separate structure) — rarely used for labs but may apply when a separate unrelated service is billed on the same date; use with caution and supporting documentation",
+    "26/TC — typically NOT applicable for standalone clinical laboratory tests; include only if billing professional (26) vs technical (TC) components separate for an associated physician service"
+  ],
+  "frequency_limitations": "No universal Medicare national frequency limit for proprietary cfDNA tests — frequency/coverage is payer-dependent. Many payers will limit use to defined intervals (commonly every 3–6 months during active surveillance or more frequently only with clear clinical justification). Tests billed for routine screening in average-risk patients are commonly denied. Always check payer-specific LCDs, local coverage policies, and prior authorization rules.",
+  "typical_settings": [
+    "Reference/central clinical molecular laboratory",
+    "Hospital outpatient laboratory (molecular pathology lab)",
+    "Oncology clinic or cancer center (ordering provider; specimen sent out)",
+    "Specialty diagnostic laboratory performing cfDNA assays"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "code": "70548",
+  "short_description": "Mr angiography neck w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 70548 represents a contrast-enhanced magnetic resonance angiography (MRA) study of the neck vessels (extracranial carotid/vertebral circulation) performed with intravenous gadolinium-based contrast to visualize vessel lumen, flow characteristics, stenoses, occlusions or dissections. The service includes the acquisition of MRA sequences after contrast injection and interpretation by a qualified provider.",
+  "clinical_context": "Contrast-enhanced neck MRA is performed to evaluate vascular causes of cerebral ischemia, suspected carotid or vertebral artery stenosis or dissection, vascular trauma, planning for revascularization (endarterectomy/stenting) or preoperative mapping. It is a noninvasive alternative to CTA and catheter angiography when iodinated contrast or ionizing radiation is undesirable or when high-resolution soft-tissue detail and flow information are needed.",
+  "common_use_cases": [
+    "Evaluation of suspected carotid artery stenosis after TIA or ischemic stroke",
+    "Assessment for carotid or vertebral artery dissection after neck trauma or sudden neck pain",
+    "Preoperative vascular mapping prior to carotid endarterectomy or stent placement",
+    "Investigation of recurrent neurological transient ischemic attacks with negative or equivocal duplex ultrasound",
+    "Investigation of pulsatile tinnitus or suspected vascular malformation involving extracranial arteries"
+  ],
+  "example_scenarios": [
+    "A 68-year-old with transient right-sided weakness and carotid bruit: duplex ultrasound suggests high-grade left carotid stenosis; 70548 is ordered for contrast-enhanced MRA neck to confirm level and length of stenosis for surgical planning.",
+    "A 45-year-old after a motor vehicle collision develops focal neck pain and Horner's syndrome; 70548 is obtained to evaluate for carotid artery dissection.",
+    "A 72-year-old with renal impairment and anaphylaxis history to iodinated contrast where CTA is contraindicated; contrast-enhanced MRA neck (using a gadolinium agent appropriate for renal function) is used to evaluate suspected extracranial vascular disease prior to intervention."
+  ],
+  "related_diagnoses": [
+    "G45.x – Transient cerebral ischemic attack (TIA)",
+    "I63.x – Cerebral infarction (ischemic stroke)",
+    "I65.x – Occlusion and stenosis of precerebral arteries (carotid/vertebral)",
+    "I77.71 / I77.72 (or equivalent) – Carotid or vertebral artery dissection (site-specific dissection codes may vary)",
+    "R47.81 / R29.6 – Neurologic deficits or signs prompting vascular imaging (e.g., aphasia, weakness, dizziness)"
+  ],
+  "billing_considerations": "Report 70548 when a contrast-enhanced MRA of the neck is performed; verify whether the payer expects a separate code for head vs neck MRA if both territories are imaged. Imaging is often divided into technical (TC) and professional (26) components — bill the appropriate component or global code per provider/facility role. Check local LCD/NCDs and payer policies: some payers require carotid duplex ultrasound first or preauthorization for MRA/CTA and may deny repeat imaging within a short interval without new clinical justification. Common denials stem from lack of documented medical necessity, missing prior authorization, failure to document contraindication to CTA (when required), or duplicate imaging too soon after prior study. Gadolinium contrast agents generally are not billed separately with a J-code for outpatient imaging (check payer rules); documentation of contrast dose and lot may be required.",
+  "documentation_requirements": "Indication/relevant history (TIA, stroke, neck trauma, bruit, pre-op planning), specific anatomic territory requested (neck, side if relevant), prior imaging results (duplex/CTA) if available, informed consent or documentation of contrast discussion (allergy, renal risk), type and dose of contrast agent administered, procedural details (sequences acquired, magnet strength if relevant), radiologist’s findings with comparison to prior studies, and radiology impression that ties findings to clinical management.",
+  "common_modifiers": [
+    "26 — Professional component (use when only the interpreting physician’s service is billed)",
+    "TC — Technical component (use when the imaging facility bills only the technical portion)",
+    "59 (or X{E,G,S,T}) — Distinct procedural service (rare; use when a separately identifiable service is performed in addition to another)",
+    "76 — Repeat procedure by same physician (when the identical procedure is repeated same patient same day)",
+    "77 — Repeat procedure by another physician (if repeated by another provider)"
+  ],
+  "frequency_limitations": "Medicare and many payers require medical necessity for repeat MRA studies; there is no universal CPT frequency limit but expect payers to question repeat imaging within days-weeks without new symptoms. Some Medicare LCDs for vascular imaging require noninvasive duplex first or limit indications for contrast MRA; preauthorization is often required for outpatient contrast-enhanced vascular MRI. For patients with eGFR below established thresholds, documentation that contrast risk was considered (and use of a safer gadolinium agent or alternative imaging) is required.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Independent outpatient imaging center / freestanding MRI clinic",
+    "Ambulatory surgery center with imaging capability (less common)",
+    "Inpatient hospital (ordered by treating team for hospitalized patients)",
+    "Large physician-owned imaging suites (if state and payer regulations permit)"
+  ]
+}

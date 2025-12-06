@@ -1,0 +1,40 @@
+{
+  "code": "0170U",
+  "short_description": "Neuro asd rna next gen seq",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0170U is a proprietary laboratory test code that describes a next‑generation sequencing (NGS) based RNA assay intended to evaluate neurodevelopmental/autism spectrum disorder (ASD)‑related transcriptomic signatures or RNA variants. The code represents a combined laboratory service including specimen processing, RNA sequencing, bioinformatic analysis, and a clinical report interpreting RNA findings relevant to neurodevelopmental or ASD evaluation.",
+  "clinical_context": "This RNA NGS assay is performed as part of the molecular evaluation for patients with suspected autism spectrum disorder or other neurodevelopmental disorders when DNA testing alone is insufficient (for example to detect aberrant splicing, expression changes, or RNA‑level events). It can help clarify the molecular basis of developmental delay, guide further genetic testing or management, and provide information for genetic counseling.",
+  "common_use_cases": [
+    "Child with global developmental delay and suspected ASD after initial DNA-based genetic testing (microarray, targeted gene panels) was non-diagnostic.",
+    "Patient with a variant of uncertain significance (VUS) in a gene linked to neurodevelopmental disorder requiring RNA analysis to determine impact on splicing or expression.",
+    "Differential diagnostic workup of regression or unexplained loss of skills where RNA expression or splicing abnormalities may be contributory.",
+    "Cases where prior DNA testing (exome/genome) suggested possible RNA-level abnormality (e.g., intronic variants) and RNA NGS is needed to confirm pathogenic effect."
+  ],
+  "example_scenarios": [
+    "A 3‑year‑old boy with delayed speech, social communication deficits, and concern for ASD: chromosomal microarray and Fragile X testing are negative. The clinician orders 0170U to evaluate RNA-level defects or aberrant splicing in ASD-related genes to try to identify a molecular diagnosis.",
+    "A 7‑year‑old girl with developmental delay and a de novo intronic variant in a known ASD gene identified on exome sequencing. The laboratory performs the RNA NGS assay (0170U) to determine whether the intronic change disrupts normal splicing, providing evidence to reclassify the variant.",
+    "A teenager with progressive loss of acquired skills and neurodevelopmental features where prior genetic panels were inconclusive; RNA NGS is used to assess expression profiles and potential RNA biomarkers that may explain the clinical course."
+  ],
+  "related_diagnoses": [
+    "F84.0 - Autistic disorder",
+    "F84.5 - Asperger syndrome",
+    "F80.9 - Developmental speech or language disorder, unspecified",
+    "R62.0 - Delayed milestone in childhood",
+    "F82 - Specific developmental disorder of motor function"
+  ],
+  "billing_considerations": "0170U is a PLA/U‑code describing an entire laboratory service; payers vary in coverage and payment policy for U‑codes. Common issues: lack of payer coverage or denial as experimental/ investigational if clinical utility not documented; missing or insufficient supporting diagnosis; duplicate testing if DNA and RNA tests overlap in scope; some payers may require prior authorization or require testing to be performed at a CLIA‑certified lab with demonstrated analytical validity. Ensure not to unbundle tests incorrectly — many labs expect the single U‑code to represent the complete service rather than billing separate molecular CPT codes in addition. Medicare/Medicaid coverage is payer‑specific and may be governed by LCDs for genetic/molecular testing.",
+  "documentation_requirements": "Documented medical necessity in the chart (reason for testing, signs/symptoms, prior testing and results), test order with specific clinical indication, informed consent for genetic testing if required by state/payer, specimen type and collection details, CLIA laboratory performing the test, and the laboratory report containing methodology (NGS/RNA), genes/transcripts analyzed, bioinformatics pipeline description, detected variants or expression findings, variant classification with evidence and clinical interpretation, and a clinician’s plan for management or counseling based on results.",
+  "common_modifiers": [
+    "26 - Professional component (use only if the performing lab or provider bills only the interpretive/professional portion and payer allows split billing)",
+    "TC - Technical component (use if billing only the laboratory technical portion and payer allows split billing)",
+    "90 - Reference laboratory (use when another laboratory performed the test on behalf of the billing provider)",
+    "59 - Distinct procedural service (rarely applicable; use only if another separate, distinct service was performed on same day and clinical documentation supports it)"
+  ],
+  "frequency_limitations": "Coverage and medically necessary frequency are payer dependent. Generally billed once per diagnostic evaluation; repeat testing may be considered only when warranted by new clinical findings, additional variants to evaluate, or improved methodology. Many payers require prior authorization and will deny repeat tests as not medically necessary without new indications. Medicare local coverage determinations (LCDs) or individual MAC policies may impose specific criteria.",
+  "typical_settings": [
+    "Reference or specialty molecular diagnostic laboratories",
+    "Academic medical center genetic testing labs",
+    "Hospital outpatient laboratories with molecular pathology services",
+    "Pediatric neurology/genetics clinics ordering testing sent to external labs"
+  ]
+}

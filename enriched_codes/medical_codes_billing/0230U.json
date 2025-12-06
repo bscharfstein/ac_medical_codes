@@ -1,0 +1,39 @@
+{
+  "code": "0230U",
+  "short_description": "Ar full sequence analysis",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0230U is a Proprietary Laboratory Analysis (PLA) code describing full sequence analysis of the androgen receptor (AR) gene. The service covers sequencing of the AR coding region (and typically exon–intron boundaries) to detect point mutations, small insertions/deletions, and other sequence-level variants in the AR gene for diagnostic or management purposes.",
+  "clinical_context": "AR full sequence analysis is performed when there is clinical suspicion of androgen receptor–related disorders such as complete or partial androgen insensitivity syndrome (AIS), unexplained male infertility, certain disorders of sex development (DSD), or when evaluating mechanisms of resistance in prostate cancer under androgen-deprivation therapy. Results inform diagnosis, guide endocrine/urologic management, family counseling, and targeted therapy decisions in oncology contexts.",
+  "common_use_cases": [
+    "Evaluation of a patient with 46,XY karyotype and undervirilized external genitalia or suspected androgen insensitivity syndrome",
+    "Investigation of male factor infertility (severe oligozoospermia or nonobstructive azoospermia) when AR abnormalities are suspected",
+    "Assessment of progressive prostate cancer that is refractory to androgen-deprivation therapy to evaluate for AR mutations that confer drug resistance",
+    "Workup of gynecomastia or atypical pubertal development when an AR mutation is a possible etiology"
+  ],
+  "example_scenarios": [
+    "An adolescent phenotypic female with primary amenorrhea and a 46,XY karyotype; clinician orders AR full sequence analysis to confirm androgen insensitivity syndrome and inform gonadectomy/timing and counseling.",
+    "A 32-year-old man with severe oligozoospermia and no obvious obstructive cause; fertility specialist orders AR gene sequencing to look for pathogenic variants that could explain spermatogenic failure and guide reproductive counseling.",
+    "A 68-year-old man with metastatic prostate cancer progressing while on enzalutamide; oncologist orders AR full sequencing on tumor or circulating tumor DNA to identify resistance-associated AR point mutations or splice variants to guide subsequent therapy."
+  ],
+  "related_diagnoses": [
+    "N46 — Male infertility",
+    "N91.0 — Primary amenorrhea",
+    "N62 — Hypertrophy of breast (gynecomastia)",
+    "C61 — Malignant neoplasm of prostate (prostate cancer with progression on therapy)"
+  ],
+  "billing_considerations": "0230U is a PLA (U-code) and must be billed as reported by the performing laboratory; payers vary on acceptance and reimbursement of PLA codes. Common payer issues: (1) denials as experimental/investigational if medical necessity or clinical utility is not documented, (2) bundling denials when a full-gene test and a multi-gene panel that includes AR are both billed — many payers expect only the panel or one test to be paid, (3) duplicate testing denials if a previously reported AR sequence result exists in the record. Verify payer coverage policies for single-gene AR testing vs panel testing; preauthorization is commonly required. Ensure CLIA-certified lab NPI/CLIA number is on claims where required. When services are split between professional/technical components, use appropriate modifiers (see below) per payer rules.",
+  "documentation_requirements": "Order with a clear clinical indication and relevant history (e.g., ambiguous genitalia, karyotype result, infertility details, cancer progression), signed informed consent for genetic testing if required by institution/payer, documentation of prior relevant testing (karyotype, hormone studies, prior AR testing), specimen type and collection date, CLIA-certified performing laboratory name and report, full laboratory report with variant classification (pathogenic/likely pathogenic/variant of uncertain significance) and interpretation, and documentation of genetic counseling when germline implications exist.",
+  "common_modifiers": [
+    "TC — Technical component (when billing only the laboratory technical portion and payer accepts component billing)",
+    "26 — Professional component (if a separate professional interpretation/report component is billed by a physician/lab director)",
+    "59 — Distinct procedural service (rare; used carefully if payer requires to indicate separate tests/services that are not bundled)",
+    "91 — Repeat clinical diagnostic test (used when repeating the exact same test for an acute change per payer rules; check payer policy before use)"
+  ],
+  "frequency_limitations": "Coverage and frequency vary by payer. Many payers authorize single-gene AR testing once per lifetime for germline indications unless there is a new clinical event (e.g., disease progression in cancer) or new phenotype that justifies repeat testing. Prior-authorization is commonly required and medical necessity documentation must support timing (e.g., onset of new symptoms or change in management). For somatic testing in oncology, payers may allow repeat testing at progression or when treatment decisions will change.",
+  "typical_settings": [
+    "Reference/central molecular diagnostic laboratory (clinical genetics laboratory)",
+    "Hospital outpatient laboratory (molecular pathology)",
+    "Specialty clinics for endocrinology, urology, reproductive medicine/fertility centers (sample collection and ordering)",
+    "Oncology clinics for somatic testing (tumor or circulating tumor DNA sent to a specialized lab)"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "72127",
+  "short_description": "Ct neck spine w/o & w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 72127 describes a computed tomography (CT) scan of the cervical spine performed with both non-contrast and contrast-enhanced sequences during the same session. The code reports acquisition of images before and after intravenous contrast material to evaluate osseous, soft tissue and vascular/contrast-enhancing pathology of the cervical spine.",
+  "clinical_context": "This study is performed when diagnostic information from both noncontrast and contrast-enhanced CT sequences is needed — for example to detect fractures, better characterize masses or infection, or evaluate epidural/soft-tissue enhancement that may not be visible on noncontrast imaging alone. It complements clinical exam, x-rays and MRI and is commonly used in trauma assessment, oncologic staging or when MRI is contraindicated or non-diagnostic.",
+  "common_use_cases": [
+    "Acute trauma with suspected cervical spine fracture or dislocation where both bone detail (noncontrast) and soft-tissue/vascular assessment (contrast) are helpful",
+    "Evaluation of a suspected infectious process (discitis/epidural abscess) where contrast is needed to show enhancement",
+    "Characterization of a pre-existing or newly suspected neoplasm/metastasis in cervical spine requiring contrast enhancement",
+    "Persistent or progressive neurologic symptoms (radiculopathy/myelopathy) when MRI is contraindicated or additional CT detail is required for surgical planning"
+  ],
+  "example_scenarios": [
+    "A 45-year-old involved in a motor vehicle collision presents with severe neck pain and focal neurologic deficit. CT cervical spine without and then with IV contrast is performed to assess for fracture and to evaluate surrounding soft tissue or hematoma.",
+    "A 68-year-old with known lung cancer develops new severe neck pain and radiculopathy. CT cervical spine without and with contrast is ordered to evaluate for metastatic lesion and to assess enhancement patterns.",
+    "A 50-year-old with fever, localized cervical spine tenderness and elevated inflammatory markers; CT cervical spine without and with contrast is used to evaluate for vertebral osteomyelitis or epidural abscess when MRI is not feasible."
+  ],
+  "related_diagnoses": [
+    "S12.000A - Fracture of cervical vertebra, initial encounter (trauma)",
+    "M54.2 - Cervicalgia (neck pain)",
+    "M50.10 - Cervical disc disorder with radiculopathy, unspecified cervical region",
+    "M46.2 - Osteomyelitis of vertebra (spondylitis/discitis)",
+    "C79.51 - Secondary malignant neoplasm of bone and bone marrow (spinal metastasis)"
+  ],
+  "billing_considerations": "72127 is specifically for CT cervical spine with both noncontrast and contrast sequences; do not separately bill the code for a noncontrast-only exam (e.g., 72125) when 72127 was performed. Separate CT studies of different anatomic regions (head, chest, abdomen) may be reported separately if correctly documented as distinct studies. Use TC/26 modifiers to separate technical and professional components when billed separately. Common denials arise from lack of documented medical necessity for contrast, missing order or history, failure to document renal function when IV iodinated contrast is used, and attempts to unbundle or duplicate-report noncontrast-only and combined studies. Some payers require prior authorization for contrast-enhanced imaging or for multiple studies in a short interval.",
+  "documentation_requirements": "Order with clinical indication and relevant history, signed request/physician order, indication why both noncontrast and contrast sequences are necessary, documentation of contrast type/volume and IV access, informed consent or allergy assessment for iodinated contrast, recent renal function (eGFR/creatinine) when required by payer/institution, description of technique (noncontrast and post-contrast phases), comparison studies if available, complete radiologist interpretation and impression, and time/date of procedure.",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when the physician component is billed separately",
+    "TC - Technical component (equipment, technologist) when billed separately",
+    "59 - Distinct procedural service (rarely used; only when another separate, unrelated procedure is performed on the same day and documentation supports distinct service)",
+    "76/77 - Repeat procedure by same/another physician when an identical study is repeated due to clinical reasons (document reason for repeat)"
+  ],
+  "frequency_limitations": "There is no universal numeric frequency limit, but payers require medical necessity for repeat CTs and for use of IV contrast. Medicare/local contractors and many commercial payers may require prior authorization for repeat imaging or for contrast-enhanced studies in certain clinical scenarios. Repeated imaging without clear clinical justification is a common cause for denial.",
+  "typical_settings": [
+    "Hospital emergency department / hospital outpatient radiology",
+    "Inpatient hospital radiology",
+    "Freestanding outpatient imaging center",
+    "Ambulatory surgery center or specialty clinic with CT capability (less common)"
+  ]
+}

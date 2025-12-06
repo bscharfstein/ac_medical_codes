@@ -1,0 +1,40 @@
+{
+  "code": "98984",
+  "short_description": "Rtm dev sply resp sys 2-15 d",
+  "category": "Physical/Occupational Therapy & Speech-Language Pathology",
+  "detailed_description": "CPT 98984 describes remote therapeutic monitoring (RTM) device supply for the respiratory system when device-collected physiologic or therapy adherence data are transmitted for 2–15 days within a 30-day period. It is billed when a clinician or supplier provides an RTM device (or supplies access to the device/data service) and data are transmitted to the clinician for remote therapeutic monitoring of respiratory parameters.",
+  "clinical_context": "RTM for the respiratory system is used to monitor patients' respiratory function and therapy adherence outside the clinic (for example, home spirometry, inhaler use sensors, or other respiratory device sensors) to inform therapeutic decisions and ongoing management. This service supports disease control (COPD, asthma, restrictive lung disease), medication adherence monitoring (inhaler use), and early detection of deterioration that can prompt interventions to avoid exacerbations or hospitalization.",
+  "common_use_cases": [
+    "Home spirometer supplied to a COPD patient with 7–14 days of transmitted spirometry data used to titrate inhaled therapy.",
+    "Sensor attached to a controller/inhaler in an asthma patient transmitting 2–15 days of adherence and peak flow/usage data to guide medication adjustments.",
+    "Short course remote monitoring after an acute respiratory exacerbation (e.g., 10 days of monitoring post-ED discharge to check recovery trajectory)."
+  ],
+  "example_scenarios": [
+    "A 68-year-old with moderate COPD is discharged after an exacerbation and is provided a handheld home spirometer that uploads FEV1 and FVC readings over the next 10 days; the clinician bills 98984 for the device supply and transmitted data used to adjust inhaler regimen.",
+    "A 35-year-old with poorly controlled asthma is given an inhaler sensor that records 12 days of rescue inhaler use and transmits data; the clinician uses those data to identify overuse and modify controller therapy and bills 98984.",
+    "An adult with neuromuscular disease beginning pulmonary rehabilitation is provided a respiratory rate and cough-monitoring device that transmits 2 weeks of data to monitor response to therapy and airway clearance; 98984 is billed for the device supply and data transmission period."
+  ],
+  "related_diagnoses": [
+    "J44.9 - Chronic obstructive pulmonary disease, unspecified",
+    "J45.909 - Unspecified asthma, uncomplicated",
+    "J96.00 - Acute respiratory failure, unspecified whether with hypoxia or hypercapnia",
+    "J84.10 - Pulmonary fibrosis, unspecified",
+    "E84.9 - Cystic fibrosis, unspecified"
+  ],
+  "billing_considerations": "RTM codes are distinct from Remote Physiologic Monitoring (RPM) codes — do not bill RTM and RPM codes for the same device/data set. Many payers treat 98984 as a per-30-day service representing device supply and data transmission for the specified days; bundling rules vary by payer. Common denials occur for lack of documented device-supplied days, insufficient clinical rationale/medical necessity, missing patient consent for monitoring, or attempting to bill RTM when a payer considers the device DME (billed by DME supplier) rather than a monitored service. Some payers may separate technical (device/data) and professional (interpretation/management) components; verify whether -TC/-26 are required by the payer. Check each payer’s policy for coverage, required prior authorization, and whether the service must be reported together with the one-time setup code (e.g., 98975) and with the treatment management codes (time-based) in the same 30-day period.",
+  "documentation_requirements": "Medical record must document: indication/medical necessity for respiratory RTM; specific device supplied (make/model or software service), dates the device/data were supplied and the number of days with recorded/transmitted data (2–15 days for 98984); patient consent for remote monitoring (when required by payer); instructions/education (initial setup if 98975 billed); clinician review and interpretation of transmitted data and any therapeutic decision or plan resulting from the data; date(s) of any patient-clinician interactive communication related to monitoring.",
+  "common_modifiers": [
+    "26 - Professional component (if payer requires separating professional interpretation from technical device/data supply and the clinician bills only interpretation/management)",
+    "TC - Technical component (if payer separates the technical/device component and the supplier bills the device/data component separately)",
+    "25 - Significant, separately identifiable E/M on the same day (if a separate E/M encounter meets documentation requirements)",
+    "59 or X{EPSU} - Distinct procedural service (if needed to indicate a distinct service per payer policy when modifier required)"
+  ],
+  "frequency_limitations": "Typically billed once per 30-day period for the specified number of days of data (2–15 days) in that period; medical necessity must support ongoing monitoring. Payer policies vary: some require minimum number of days of data, prior authorization, or limit the number of months covered. Medicare Advantage and commercial plans differ in RTM coverage — verify individual payer guidelines.",
+  "typical_settings": [
+    "Physician office / outpatient clinic (pulmonology, primary care)",
+    "Telehealth/remote patient monitoring service providers",
+    "Home health programs with clinical oversight",
+    "DME suppliers or vendors (if payer allows supplier to bill for the technical component)",
+    "Hospital outpatient clinics (for post-discharge monitoring programs)"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "0491U",
+  "short_description": "Onc sol tum ctc slct er prtn",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0491U is a Proprietary Laboratory Analyses (PLA) code for a laboratory test that selects/enriches circulating tumor cells (CTCs) from a patient specimen (typically peripheral blood) and performs protein-level analysis for estrogen receptor (ER) expression on those CTCs. The service covers the laboratory processes required for CTC isolation/enrichment and subsequent immunoassay or immunocytochemistry-based detection and reporting of ER protein status on the captured tumor cells.",
+  "clinical_context": "This assay is used in oncology to assess tumor biology noninvasively by evaluating ER protein expression on circulating tumor cells, commonly in patients with known or suspected breast cancer. It can help characterize receptor status when tissue is unavailable or to evaluate changes in receptor expression over time (e.g., emergence of ER-negative clones during therapy), informing systemic treatment decisions and monitoring therapeutic response or resistance.",
+  "common_use_cases": [
+    "Determining ER status in a patient with metastatic breast cancer when a recent tissue biopsy is not possible or available",
+    "Monitoring ER expression over time in patients on endocrine therapy to detect loss/gain of receptor expression that could alter treatment",
+    "Evaluating suspected progression or treatment resistance in a patient with known ER-positive breast cancer",
+    "Supplemental characterization of tumor biology in patients enrolled in clinical trials or for correlative biomarker studies"
+  ],
+  "example_scenarios": [
+    "A 62-year-old woman with a prior ER-positive primary breast cancer presents with new liver lesions; tissue biopsy is high risk. The oncologist orders a CTC ER protein test to assess current receptor status to guide selection between endocrine therapy versus chemotherapy.",
+    "A 49-year-old woman with metastatic breast cancer on aromatase inhibitor therapy has rising tumor markers and clinical progression. The clinician orders CTC enrichment with ER protein testing to determine whether the tumor has lost ER expression, which would support switching to non–endocrine systemic therapy.",
+    "A patient enrolled in a clinical trial of a novel ER-targeted agent has serial blood draws; the lab performs CTC isolation and ER protein measurement to correlate changes in receptor expression with clinical response."
+  ],
+  "related_diagnoses": [
+    "C50.911 - Malignant neoplasm of unspecified site of right female breast (example for breast cancer)",
+    "C50.912 - Malignant neoplasm of unspecified site of left female breast",
+    "C79.81 - Secondary malignant neoplasm of liver and intrahepatic bile duct (common metastatic site prompting liquid biopsy)",
+    "Z85.3 - Personal history of malignant neoplasm of breast (context for surveillance/monitoring)",
+    "C50.919 - Malignant neoplasm of unspecified site of unspecified female breast"
+  ],
+  "billing_considerations": "0491U is a PLA code (lab-specific/proprietary) and payers may have variable coverage policies. Many commercial payers and Medicare contractors require medical necessity documentation and prior authorization; some payers may deny PLA codes as investigational if they consider the assay experimental. Avoid billing duplicate molecular/cellular assays for the same event without clear medical necessity; providers should check payer-specific bundling rules (some insurers bundle associated specimen processing or reflex tests). Common denials arise from lack of documentation of medical necessity, missing test-specific prior authorization, or submission to payers that do not recognize the PLA code. Labs should ensure the correct CPT/HCPCS mapping and payer-specific billing guidance before claim submission.",
+  "documentation_requirements": "Order form with clinical indication and relevant history (e.g., known breast cancer, prior ER status, change in clinical status), specimen source and collection date/time, laboratory chain-of-custody and processing logs, CLIA certification and test validation records (maintained by the performing lab), final laboratory report detailing method (CTC capture/enrichment platform and ER assay), quantitative or qualitative results, interpretation, and the ordering clinician's documentation in the medical record showing how the result affected diagnosis or treatment planning to support medical necessity.",
+  "common_modifiers": [
+    "90 - Reference laboratory: Use when the service was performed by a separate laboratory and the billing provider is simply submitting charges for performance by another entity",
+    "91 - Repeat clinical diagnostic laboratory test: Use when the exact same laboratory test is repeated on the same day on the same patient (when payer allows repeats)",
+    "QW - CLIA waived test (rarely applicable): Only if the specific assay is CLIA-waived (most CTC/ER assays are complex and this modifier will not apply)",
+    "RT/LT - (Not typical): Not applicable to laboratory tests but occasionally seen when paired anatomical site reporting is inadvertently attempted (generally do not use)"
+  ],
+  "frequency_limitations": "There is no universal Medicare national frequency limit specifically for 0491U; frequency and coverage are payer-dependent. Many payers will require documentation of clinical change or a defined interval between serial tests and may limit repeat testing to events that change management (e.g., new metastasis, change in therapy). Prior authorization or clinical trial coverage rules may apply. Labs should verify commercial and Medicare Administrative Contractor (MAC) policies for PLA code acceptance and frequency rules.",
+  "typical_settings": [
+    "Reference or specialty molecular oncology laboratories",
+    "Hospital outpatient laboratory or pathology department (when equipped for CTC assays)",
+    "Comprehensive cancer centers and academic medical centers",
+    "Oncology clinic or infusion center (blood draw performed onsite with testing sent to a reference lab)"
+  ]
+}

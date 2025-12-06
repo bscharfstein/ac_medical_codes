@@ -1,0 +1,42 @@
+{
+  "code": "82950",
+  "short_description": "Glucose test [only when billed with ICD-10-CM code Z13.1]",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 82950 describes a point-of-care capillary blood glucose test performed with a reagent strip (fingerstick glucometer) to obtain a quick glucose value. It is a single, qualitative/quantitative spot glucose measurement typically performed in office, clinic, ED, or nursing settings and is distinct from laboratory-based quantitative glucose assays or metabolic panels.",
+  "clinical_context": "This service is used to screen for abnormal blood glucose (including diabetes), to quickly evaluate symptomatic hyperglycemia or hypoglycemia, and to monitor glycemic status during an office visit or while managing chronic diabetes. It supports immediate clinical decision-making (eg, insulin dosing, confirmation of hypoglycemia, indication for further laboratory testing) but does not replace formal laboratory testing when diagnostic confirmation or comprehensive metabolic assessment is required.",
+  "common_use_cases": [
+    "Routine diabetes screening during an annual physical or preventive visit (often billed with screening diagnosis Z13.1 when payer requires a screening diagnosis)",
+    "Point-of-care glucose check for a symptomatic patient (dizziness, sweating, altered mental status) to triage hypoglycemia vs other causes",
+    "Office monitoring of a known diabetic patient to guide immediate therapy adjustments (insulin/medication dosing or urgent referral)",
+    "Capillary glucose checks in long-term care or home health visits for ongoing glucose management",
+    "Pre‑procedure or pre‑treatment bedside check when rapid glucose information is needed"
+  ],
+  "example_scenarios": [
+    "A 52-year-old asymptomatic patient presents for an annual wellness exam. A fingerstick glucose is performed as a screening test; provider documents screening intent and result. CPT 82950 billed with diagnosis Z13.1 (screening for diabetes).",
+    "A 68-year-old with type 2 diabetes reports lightheadedness in clinic. The clinician performs a fingerstick glucose with a reagent strip showing 48 mg/dL; treatment is given and the result is documented. CPT 82950 billed with an appropriate diabetes-related diagnosis (E11.65).",
+    "A nursing-home resident with altered behavior is evaluated by a visiting clinician. A capillary glucose is performed at bedside with immediate result documented to support urgent management. CPT 82950 billed with an acute symptomatic diagnosis (eg, R41.0 or hypoglycemia code if confirmed)."
+  ],
+  "related_diagnoses": [
+    "Z13.1 - Encounter for screening for diabetes mellitus",
+    "E11.9 - Type 2 diabetes mellitus without complications",
+    "E10.9 - Type 1 diabetes mellitus without complications",
+    "R73.9 - Abnormal glucose (eg, hyperglycemia) unspecified",
+    "R68.83 / E16.2 - Hypoglycemia (use appropriate specific code when applicable)"
+  ],
+  "billing_considerations": "Payers vary on coverage and payment. Common considerations: many payers consider POC glucose as bundled into an E/M visit and will not separately reimburse unless payer policy specifically allows separate laboratory payment or the service meets payer criteria for separate billing (eg, screening with Z13.1 when required). Glucose results included in a metabolic panel or chemistry panel are not separately billable (bundling). Ensure CLIA certification requirements are met for waived tests; lack of CLIA certificate can lead to denials. Common denials: missing or inappropriate diagnosis (eg. using a screening-only code when medical necessity for diagnostic testing is required), duplicate billing when included in other lab services, missing documentation of screening intent, and failure to meet payer-specific frequency limits. If the lab/provider split exists, use TC/26 as appropriate for technical/professional components when payer requires separation.",
+  "documentation_requirements": "Record date/time of test, method (reagent strip/glucometer brand), result (numeric value), who performed the test, ordering clinician, clinical reason or screening intent (eg, Z13.1 for screening), any immediate actions taken based on the result (eg, glucose given, medication adjusted), and CLIA certificate number/location for the performing site if required by payer. If billed on the same day as an E/M, document a separate, significant, and identifiable E/M service when claiming separate payment.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable evaluation and management service on same day (use when an E/M is billed the same day and documentation supports a separate service)",
+    "91 - Repeat clinical diagnostic laboratory test (use when the test is repeated and payer requires this modifier)",
+    "TC / 26 - Technical component / Professional component (use when the laboratory service is split between entities and payer requires component billing)",
+    "59 - Distinct procedural service (rare; use cautiously and only when service truly distinct from other billed services to avoid incorrect use)"
+  ],
+  "frequency_limitations": "Payer policies vary: screening glucose tests may be limited to once per year for asymptomatic screening (check specific payer policy). Medicare/other payers may have specific rules about diabetes screening frequency and whether separate payment is permitted; many payers will deny separate payment if the POC glucose is considered part of an E/M or included in other lab panels. Repeated testing may require documentation of medical necessity.",
+  "typical_settings": [
+    "Physician office / primary care clinic (point-of-care)",
+    "Hospital emergency department / observation (rapid bedside check)",
+    "Long-term care facility / home health visits",
+    "Outpatient clinics and specialty clinics (endocrinology, wound care)",
+    "Hospital inpatient (POC testing documented in nursing record; billing often through facility laboratory systems)"
+  ]
+}

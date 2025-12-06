@@ -1,0 +1,40 @@
+{
+  "code": "78709",
+  "short_description": "K flow/funct image multiple",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78709 describes a nuclear medicine vascular flow and blood-pool (functional) imaging study performed on multiple regions or multiple anatomic sites. It covers acquisition of dynamic flow (perfusion) images and subsequent blood-pool/static images to assess regional blood flow and soft-tissue/vascular filling characteristics using a radiopharmaceutical tracer.",
+  "clinical_context": "This study is performed to evaluate regional blood flow and blood-pool distribution for suspected vascular disorders (for example, deep venous thrombosis vs. soft-tissue perfusion defects, vascular malformations, or post-traumatic circulation issues). It provides physiologic information complementary to anatomic studies (ultrasound, CT angiography) and can guide diagnosis, treatment planning, and monitoring of vascular disease or injuries.",
+  "common_use_cases": [
+    "Evaluation of suspected deep venous thrombosis (DVT) in extremities when ultrasound is inconclusive or not feasible",
+    "Assessment of perfusion and blood-pool in extremities for suspected vascular malformations or varicosities",
+    "Post-traumatic assessment of blood flow to an extremity (e.g., suspected compromised perfusion after crush injury)",
+    "Evaluation of unexplained extremity swelling or chronic venous insufficiency when physiologic flow information is needed"
+  ],
+  "example_scenarios": [
+    "A 62-year-old inpatient with unilateral calf swelling and contraindication to contrast-enhanced CT has an equivocal venous duplex; nuclear flow and blood-pool imaging (78709) is ordered to assess for DVT.",
+    "A 28-year-old patient with a congenital vascular malformation of the thigh undergoes nuclear flow and blood-pool imaging to delineate arterial vs venous components and guide interventional planning.",
+    "A trauma patient with persistent coolness and delayed capillary refill in the foot after an ankle fracture is referred for flow/blood-pool imaging to evaluate distal perfusion prior to surgical reconstruction."
+  ],
+  "related_diagnoses": [
+    "I82.401 — Acute embolism and thrombosis of unspecified deep veins of right lower extremity",
+    "I82.402 — Acute embolism and thrombosis of unspecified deep veins of left lower extremity",
+    "I87.2 — Venous insufficiency (chronic) (peripheral)",
+    "M79.604 — Pain in right leg (used when presenting symptom is limb pain prompting vascular evaluation)",
+    "Q27.3 — Arteriovenous malformation of limb (congenital vascular malformation)"
+  ],
+  "billing_considerations": "CPT 78709 is a nuclear medicine procedure and may be billed with separate technical (TC) and professional (26) components when appropriate. Radiopharmaceuticals used are often billed separately (HCPCS A-codes); however, some payers bundle radiopharmaceutical charges with the procedure — check payer policy. Ensure correct code selection: many vascular evaluations are instead billed as duplex ultrasound (CPT 93970/93971) or CT/MR angiography; payers may deny 78709 if ultrasound or another modality is the standard of care for the indication. When multiple distinct anatomical sites are studied, document site specificity and use appropriate modifiers per payer rules; do not duplicate-report studies that are included in another service. Common denials arise from lack of medical necessity documentation, missing radiopharmaceutical charge or incorrect bundling, and using 78709 when anatomic imaging is required by guidelines.",
+  "documentation_requirements": "The medical record must include the referring clinician's order and clinical indication, relevant signs/symptoms (e.g., unilateral swelling, pain), contraindications to alternate studies if applicable, date/time and dose of radiopharmaceutical administered, injection site, images obtained and parameters, comparison studies if available, a written interpretation/diagnostic report with findings and impression, and documentation of patient consent when required. For multiple-site studies, document each site examined and rationale for imaging multiple regions.",
+  "common_modifiers": [
+    "26 — Professional component: use when reporting only the physician interpretation of the nuclear study",
+    "TC — Technical component: use when reporting only the facility/technical portion of the study",
+    "RT / LT — Right/Left: use to indicate laterality when applicable and required by payer",
+    "59 / XE / XS — Distinct procedural service (use cautiously and only when two separate and distinct services are performed on the same date that are not typically bundled; support with clear documentation)"
+  ],
+  "frequency_limitations": "There is no single national frequency rule for 78709; medical necessity must be clearly documented for repeat studies. Many payers limit repeat studies to clinically reasonable intervals (for example, only repeat if change in symptoms, post-treatment monitoring, or lack of prior definitive result). Check local Medicare Administrative Contractor (MAC) and commercial payer policies for any specific limitations or prior authorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient imaging / nuclear medicine department",
+    "Inpatient hospital (nuclear medicine) for acute evaluations",
+    "Ambulatory imaging centers with nuclear medicine capability",
+    "Specialized physician offices or clinics that provide nuclear medicine studies"
+  ]
+}

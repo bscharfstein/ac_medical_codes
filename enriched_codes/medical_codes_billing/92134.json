@@ -1,0 +1,52 @@
+{
+  "code": "92134",
+  "short_description": "Cptrz oph dx img pst sgm rta",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 92134 is a scanning computerized ophthalmic diagnostic imaging service of the posterior segment that specifically covers imaging of the optic nerve (for example, retinal nerve fiber layer thickness measurements) with interpretation and a written report. The code includes the imaging acquisition, interpretation of results, and documentation of findings and conclusions.",
+  "clinical_context": "This test is used to evaluate and monitor optic nerve structure — particularly the retinal nerve fiber layer (RNFL) and nerve head — to help diagnose and follow conditions that affect the optic nerve. It plays a key role in the detection and longitudinal management of glaucoma, glaucoma suspects/ocular hypertension, optic neuropathies (including optic neuritis and ischemic optic neuropathy), and in assessment of optic disc edema or atrophy.",
+  "common_use_cases": [
+    "Baseline and follow-up structural assessment in patients with primary open-angle glaucoma or glaucoma suspect (monitor RNFL and optic nerve head changes).",
+    "Evaluation of unexplained visual field defects to assess corresponding structural optic nerve changes.",
+    "Assessment and monitoring of optic neuritis, ischemic optic neuropathy, or optic disc edema/papilledema.",
+    "Documentation of optic nerve atrophy or progression in neuro-ophthalmic disease (e.g., multiple sclerosis with prior optic neuritis)."
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with elevated intraocular pressure and suspicious optic disc cupping: OCT of the optic nerve is performed to measure RNFL thickness and establish a baseline for glaucoma management.",
+    "A 35-year-old patient presents with acute unilateral vision loss and pain with eye movement. OCT of the optic nerve is performed to document structural changes suggesting optic neuritis and to compare with subsequent follow-up scans.",
+    "A patient with known idiopathic intracranial hypertension and papilledema undergoes optic nerve OCT to quantify disc edema and monitor response to medical therapy."
+  ],
+  "related_diagnoses": [
+    "Primary open-angle glaucoma (glaucoma spectrum / glaucoma suspect)",
+    "Ocular hypertension (glaucoma suspect)",
+    "Optic neuritis / inflammatory optic neuropathy",
+    "Ischemic optic neuropathy / optic atrophy",
+    "Papilledema / optic disc edema"
+  ],
+  "billing_considerations": "92134 includes interpretation and report (global) — many payers will accept professional (26) and technical (TC) modifiers if only one component is performed, but payer policies vary; verify carrier rules. CPT describes the code as unilateral or bilateral; do not routinely append bilateral modifiers unless the payer requires RT/LT or modifier 50 for adjudication. Common denials arise from lack of medical necessity, missing interpretation/report or signature, insufficient documentation tying imaging to the diagnosis, and attempts to bill both 92133 (macula/retina) and 92134 without clear rationale — if both regions are imaged, document distinct medical necessity for each. Check NCCI edits and local LCDs for frequency limits, documentation requirements, and whether the technical component is covered when performed in a non-covered setting.",
+  "documentation_requirements": "Medical record should document the indication/medical necessity for the OCT (symptoms, diagnosis, or reason for monitoring), which eye(s) imaged, the device used and technical details as appropriate, quantitative measurements (e.g., RNFL thickness values), comparison to prior studies (if available) and interpretation of findings, the signed report with date/time, and the identity of the interpreting clinician. If only the technical or professional component is performed, document which component was performed and by whom.",
+  "common_modifiers": [
+    {
+      "modifier": "26",
+      "when_to_use": "Professional component only (interpretation/report) — use only when payer recognizes separate PC billing."
+    },
+    {
+      "modifier": "TC",
+      "when_to_use": "Technical component only (imaging acquisition) — use only when payer allows separate TC billing."
+    },
+    {
+      "modifier": "RT / LT",
+      "when_to_use": "Right/Left eye specificity — some payers require RT/LT even though CPT states 'unilateral or bilateral'; follow payer policy."
+    },
+    {
+      "modifier": "50",
+      "when_to_use": "Bilateral procedure — use only if payer requires a bilateral modifier; CPT descriptor already allows bilateral reporting without modifier for many payers."
+    }
+  ],
+  "frequency_limitations": "Frequency limits vary by payer and specific diagnosis. Medicare and many commercial payers require documentation of medical necessity for repeat scans; commonly accepted practice is repeat scans for glaucoma monitoring every 3–12 months depending on disease severity and progression risk, but always follow local coverage determinations (LCDs) and commercial policy. Reimbursement may be denied if scans are repeated without documented clinical justification or if performed too frequently per payer rules.",
+  "typical_settings": [
+    "Ophthalmology clinic / office-based outpatient",
+    "Optometry office (if scope of practice and payer allow)",
+    "Hospital outpatient clinic",
+    "Multispecialty eye centers or ambulatory surgical centers (for pre- or post-operative assessments when clinically indicated)"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "code": "98981",
+  "short_description": "Rtm tx mgmt ea addl 20 min",
+  "category": "Physical/Occupational Therapy & Speech-Language Pathology",
+  "detailed_description": "CPT 98981 is the add-on code for remote therapeutic monitoring (RTM) treatment management services representing each additional 20 minutes of physician or other qualified health care professional (QHP) time in a calendar month after the initial 20 minutes (CPT 98980). It is used to report additional time spent reviewing RTM data, managing treatment, and performing at least one interactive communication with the patient or caregiver during the calendar month.",
+  "clinical_context": "RTM treatment management services support remote monitoring of therapy-related parameters (for example musculoskeletal function, therapeutic exercise adherence, respiratory metrics, pain/function scores) and ongoing adjustment of a therapy plan based on remotely collected data. These services are performed to support rehabilitation, chronic musculoskeletal conditions, respiratory therapy, or other therapy programs where clinicians use device or app-derived data to assess progress, adjust exercises or interventions, and engage the patient via synchronous communication at least once monthly.",
+  "common_use_cases": [
+    "Management of a home-based physical therapy exercise program using an app that captures ROM/adherence data, with clinician review and adjustment of the plan.",
+    "Monitoring and titration of respiratory therapy using remote spirometry data in a patient with COPD or post-acute respiratory decline.",
+    "Follow-up and progression of occupational therapy for shoulder rehabilitation using wearable sensor data and a monthly video call.",
+    "Remote management of speech-language therapy progress (e.g., voice therapy) when objective/subjective therapy outcomes are tracked with remote tools and an interactive visit occurs monthly."
+  ],
+  "example_scenarios": [
+    "A 55-year-old with chronic low back pain uses a home exercise app that transmits adherence and pain scores. The physician spends 40 minutes that month reviewing transmitted data, adjusts exercises, documents the changes, and holds a 10-minute video check-in with the patient. Billing: 98980 (first 20 minutes) + 98981 x1 (additional 20 minutes).",
+    "A 68-year-old COPD patient uses a home spirometer that uploads daily FEV1 values. The QHP reviews readings totaling 60 minutes of management time during the month, conducts an interactive phone call after noticing decline, and modifies the therapy plan. Billing: 98980 + 98981 x2 (two additional 20-minute increments)."
+  ],
+  "related_diagnoses": [
+    "M54.5 - Low back pain",
+    "M17.9 - Osteoarthritis of knee, unspecified",
+    "J44.9 - Chronic obstructive pulmonary disease, unspecified",
+    "M25.50 - Pain in unspecified joint",
+    "R47.02 - Dysphasia and aphasia (speech-language therapy contexts)"
+  ],
+  "billing_considerations": "98981 is an add-on time-based code and should never be billed alone; it must accompany 98980 for the same calendar month. The codes require at least one interactive (synchronous) communication with the patient/caregiver in the month. Time reported must be physician or QHP time and must not be double-counted with CCM (chronic care management), RPM, or other time-based services; check payer rules for aggregation rules. Coverage and payment for RTM codes vary by payer—some commercial plans cover broadly, while others or some Medicare Administrative Contractors may have specific requirements or exclude RTM. Common denials occur when: (a) 98981 is billed without 98980, (b) no documentation of the required interactive communication, (c) time is attributed to non-billing staff when payer requires physician/QHP time, or (d) insufficient documentation tying service to medical necessity or device data. Device-supply/setup codes (e.g., 98975) may be billed in addition when applicable; verify payer bundling rules.",
+  "documentation_requirements": "Document the calendar month dates, total cumulative time spent by the physician/QHP, and the quantity of 20-minute increments billed. Record the date/time/duration and medium of at least one interactive communication (video, phone), clinical review of the remote device/data reviewed, clinical assessment, specific treatment plan changes or clinical decisions made based on the data, device/app used (make/model or software), patient consent for RTM services, and the identity and credentials of the person performing the service. Keep contemporaneous notes showing how the service relates to the billed diagnosis and medical necessity.",
+  "common_modifiers": [
+    "Modifier 25 — when a significant, separately identifiable E/M is furnished on the same day as another service (use per payer guidance; document why E/M is separate).",
+    "Modifier 95 or GT — some payers require a telehealth modifier for synchronous interactive communications (payer-specific; Medicare/non-Medicare rules differ).",
+    "Modifier 59 (or X{E,P,S,U} series) — rarely used to indicate a distinct procedural service if a payer requests it to separate services billed the same day (use with caution and appropriate documentation)."
+  ],
+  "frequency_limitations": "CPT describes the service as time spent in a calendar month; at least one interactive communication must occur each month billed. There is no single national Medicare frequency cap published for units, but payers may limit the number of 98981 units allowed per month — verify with each payer. Ensure medical necessity is documented if multiple units are billed in a month; do not double-count time also billed under CCM, RPM or other time-based codes.",
+  "typical_settings": [
+    "Outpatient physician clinics (PM&R, family medicine, orthopedics)",
+    "Outpatient therapy clinics for physical, occupational, or speech-language pathology",
+    "Hospital outpatient departments",
+    "Home-based/remote care programs coordinated from ambulatory practices"
+  ]
+}

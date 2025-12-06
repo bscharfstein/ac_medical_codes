@@ -1,0 +1,41 @@
+{
+  "code": "92132",
+  "short_description": "Cptrzd oph dx img ant sgm",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 92132 describes scanning computerized ophthalmic diagnostic imaging of the posterior segment (commonly optical coherence tomography — OCT) with interpretation and a written report provided by the clinician. The code covers acquisition of cross-sectional retinal/optic nerve images of the posterior segment and the physician's interpretation and documented report of those images.",
+  "clinical_context": "This service is performed to evaluate retinal and optic nerve structural anatomy at high resolution to diagnose, stage, and monitor diseases such as age-related macular degeneration, diabetic macular edema/retinopathy, macular hole, epiretinal membrane, retinal detachment, and glaucomatous retinal nerve fiber layer changes. OCT provides objective, quantitative and qualitative information that guides treatment decisions (e.g., intravitreal injections, laser, surgery) and longitudinal follow-up.",
+  "common_use_cases": [
+    "Assessment and monitoring of macular edema in patients with diabetic retinopathy",
+    "Evaluation of suspected or known age-related macular degeneration (wet or dry AMD) for fluid, pigment epithelial detachments or neovascularization",
+    "Pre- and post-treatment imaging to document response to intravitreal anti-VEGF or steroid injections",
+    "Evaluation of optic nerve head and peripapillary retinal nerve fiber layer thickness in glaucoma or glaucoma suspect patients",
+    "Workup of decreased central vision, metamorphopsia, or suspected macular pathology (e.g., macular hole or epiretinal membrane)"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with type 2 diabetes presents with blurred central vision; clinician orders posterior segment OCT to assess for diabetic macular edema and documents quantitative central subfield thickness to support treatment planning.",
+    "A 75-year-old with new-onset metamorphopsia and pigmentary changes on exam: OCT of the macula is performed and interpreted to identify a small subretinal fluid pocket consistent with exudative AMD, guiding prompt referral for anti-VEGF therapy.",
+    "A glaucoma suspect with progressive visual field loss undergoes OCT imaging of the retinal nerve fiber layer and optic nerve head to detect and document structural thinning compared with prior studies."
+  ],
+  "related_diagnoses": [
+    "H35.31 — Nonexudative age-related macular degeneration",
+    "H35.32 — Exudative (wet) age-related macular degeneration",
+    "E11.351 / E11.352 / E11.353 — Type 2 diabetes mellitus with diabetic macular edema (right/left/bilateral)",
+    "H40.11x (primary open-angle glaucoma family) — glaucoma/glaucoma suspect conditions",
+    "H33.00 / H33.01 (retinal detachment codes) — suspected or confirmed retinal detachment"
+  ],
+  "billing_considerations": "92132 includes the professional interpretation and report; billers must not duplicate the professional component when the same clinician performs and interprets the test. If the technical-only or professional-only component is billed by separate entities, use -TC (technical component) and -26 (professional component) modifiers appropriately. Common denials occur for lack of documented medical necessity (e.g., screening without symptoms/history), failure to document a face-to-face encounter or order, or missing comparison to prior studies when applicable. Payers vary on bundling rules — some may bundle OCT with other retinal imaging (e.g., wide-field imaging, fundus photography 92250) or restrict payment if similar imaging was performed in an unreasonably short interval. Verify individual payer policies for frequency limits and LCD/NCD requirements; some Medicare Administrative Contractors have LCDs that specify indications for OCT and documentation requirements.",
+  "documentation_requirements": "Medical record must include a dated order or documented indication/medical necessity, brief history and symptoms relevant to the posterior segment complaint, performing technician/clinic notes confirming image acquisition, saved image files, the interpreting physician's written interpretation and signed report, comparisons to prior imaging when available (or statement if none available), and supporting exam findings that justify the test. If billing TC and 26 separately, document who performed acquisition and who performed interpretation.",
+  "common_modifiers": [
+    "26 — Professional component (when only the physician interpretation/report is billed separately)",
+    "TC — Technical component (when only image acquisition/equipment/facility charge is billed)",
+    "RT / LT — Right or left side designations when payer requires laterality modifiers (use as directed by payer)",
+    "59 / XE / XS (distinct procedural service) — rarely used; only when an otherwise bundled service is truly distinct and supported by documentation (use caution and check payer rules)"
+  ],
+  "frequency_limitations": "Frequency limits vary by payer. Medicare and many commercial payers require medical necessity for repeat OCTs and may restrict routine screening frequency; repeated imaging is typically allowable when there is a change in clinical status, treatment monitoring (e.g., monthly during active anti-VEGF therapy), or documented progression. Always check payer-specific Local Coverage Determinations (LCDs) and commercial policies — some insurers require prior authorization for repeat imaging or limit imaging to specified intervals unless clinically justified.",
+  "typical_settings": [
+    "Ophthalmology or retina specialty clinic (office-based)",
+    "Hospital outpatient department",
+    "Ambulatory surgical center (diagnostic service in associated clinic)",
+    "Optometry practice with credentialed interpreting physician agreement"
+  ]
+}

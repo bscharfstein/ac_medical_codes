@@ -1,0 +1,39 @@
+{
+  "code": "77316",
+  "short_description": "Brachytx isodose plan simple",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77316 describes a physician or dosimetrist service to create a brachytherapy isodose plan when the planning complexity is considered simple. It covers calculations and documentation of dose distribution (isodose lines) for a brachytherapy implant or applicator and the generation of a treatment plan that specifies source positions, dwell times (for HDR), or seed distribution (for LDR) for a straightforward geometry.",
+  "clinical_context": "This service is performed as part of brachytherapy (internal radiation) treatment workflows to ensure the prescribed dose adequately covers the target while respecting normal tissue constraints. It is used for cancers or conditions treated with implanted sources or intracavitary applicators (for example prostate seed implants, vaginal cylinders, or uncomplicated intracavitary cervical HDR applications). Accurate isodose planning is essential to deliver the intended therapeutic dose and minimize toxicity.",
+  "common_use_cases": [
+    "Permanent low‑dose‑rate (LDR) prostate seed implant with uncomplicated seed distribution",
+    "High‑dose‑rate (HDR) vaginal cylinder treatment with simple geometry and no complex dwell time optimization",
+    "Intracavitary cervical HDR brachytherapy using a standard tandem-and-ovoids applicator with straightforward source placement"
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with clinically localized prostate cancer undergoes a permanent seed implant; the dosimetrist produces a simple isodose plan documenting seed coordinates and isodose lines to verify prostate coverage and urethral/bladder constraints.",
+    "A 55-year-old woman receiving adjuvant vaginal cuff HDR brachytherapy after hysterectomy; the applicator geometry is standard and the planner performs a simple isodose plan to prescribe dose to the vaginal mucosa with documentation of dwell positions and dose to nearby organs at risk.",
+    "A 45-year-old woman with early-stage cervical cancer treated with HDR intracavitary tandem and ovoids where the anatomy is straightforward and no complex optimization is required — a simple isodose plan is generated and signed by the radiation oncologist."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "C53.9 - Malignant neoplasm of cervix uteri, unspecified",
+    "C54.1 - Malignant neoplasm of endometrium",
+    "C69.3 - Malignant neoplasm of choroid (ocular melanoma) — when plaque brachytherapy planning is simple",
+    "C52 - Malignant neoplasm of vagina"
+  ],
+  "billing_considerations": "77316 is a planning code specific to brachytherapy isodose planning and is distinct from treatment delivery and simulation codes. Many payers require the complexity level (simple vs intermediate vs complex) to be supported in the record; incorrect selection of simple when the plan meets intermediate/complex criteria is a common cause of denial. Some payers bundle planning with the global brachytherapy procedure or with certain facility claims — verify payer policy for separate reimbursement and whether professional (26) or technical (TC) components must be reported. Duplicate billing (billing multiple planning codes for the same implant without re‑planning for a new implant or clinically justified change) and lack of physician signature are frequent denial reasons.",
+  "documentation_requirements": "The medical record should include indication for brachytherapy, description of applicator or implant type, imaging used for planning (CT/MRI/fluoroscopy) with dates, target and organs‑at‑risk delineation, description of source positions/dwell times or seed coordinates, dose prescription and isodose lines, dose‑volume metrics or constraints used, name/credentials of the planner (dosimetrist/physicist), and physician review and signature. Documentation must specifically justify that the planning meets criteria for 'simple' complexity (e.g., single channel/applicator or straightforward geometry without optimization).",
+  "common_modifiers": [
+    "26 - Professional component (when billing the physician portion separately)",
+    "TC - Technical component (when billing the technical component separately)",
+    "59 - Distinct procedural service (rare; only if a separate unrelated service is performed and documented on the same date)",
+    "RT/LT - Right/Left (uncommonly used; only when payer requires laterality reporting for specific anatomic sites)"
+  ],
+  "frequency_limitations": "Payment and frequency are payer‑specific. Medicare and many commercial plans expect one isodose plan per implant or applicator insertion/course; if re‑planning is clinically required (anatomic change, repositioning, new implant), additional planning may be justified but must be clearly documented. Routine re‑billing without clinical indication commonly results in denials.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology centers/clinics",
+    "Academic medical centers",
+    "Operating room or ambulatory surgical center when brachytherapy implants are placed intraoperatively"
+  ]
+}

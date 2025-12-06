@@ -1,0 +1,40 @@
+{
+  "code": "0022U",
+  "short_description": "Tgsap nsm lung neo dna&rna23",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0022U is a proprietary molecular laboratory test code that describes a targeted genomic sequencing panel for non–small cell lung neoplasms that analyzes both DNA and RNA targets across a 23-gene panel. The assay is used to detect single-nucleotide variants, insertions/deletions, copy number alterations and gene fusions or rearrangements relevant to diagnosis, prognosis and targeted therapy selection in lung cancer.",
+  "clinical_context": "This test is performed to molecularly profile non–small cell lung cancer (NSCLC) tumors to identify actionable driver alterations (for example EGFR, ALK, ROS1, BRAF, MET, RET, NTRK, KRAS and other relevant genes) or resistance mechanisms. Results guide selection of FDA‑approved targeted therapies, enrollment in targeted clinical trials, and decisions regarding systemic therapy or repeat biopsy. Including both DNA and RNA analysis increases sensitivity for detecting point mutations, small indels and clinically important gene fusions.",
+  "common_use_cases": [
+    "Initial molecular profiling of newly diagnosed advanced or metastatic NSCLC to identify actionable genetic alterations that guide targeted therapy.",
+    "Evaluation of tumor tissue or cytology specimen after clinical progression on targeted therapy to identify acquired resistance mutations (for example EGFR T790M or MET amplification).",
+    "Comprehensive reflex testing when single‑gene tests are inconclusive or when tissue is limited and a combined DNA/RNA panel is more efficient than multiple sequential single‑gene assays.",
+    "Pre‑screening of patients for enrollment in clinical trials that require testing for specific gene alterations or fusions detected by a DNA/RNA panel."
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old patient with newly diagnosed stage IV lung adenocarcinoma has a core needle biopsy submitted for tumor genotyping to identify actionable driver mutations (EGFR, ALK, ROS1, BRAF, MET, etc.). The oncologist orders the targeted 23‑gene DNA/RNA panel (0022U) to obtain both mutation and fusion data in a single test.",
+    "A 57‑year‑old patient on an EGFR tyrosine kinase inhibitor develops progressive disease. A repeat biopsy is sent for molecular evaluation to detect secondary resistance mutations (e.g., T790M) and other alterations; 0022U is ordered to assess DNA and RNA changes that could explain resistance and guide second‑line therapy.",
+    "A small cytology cell block from a lung lesion is insufficient for multiple single‑gene assays. The pathologist orders the 23‑gene DNA/RNA panel (0022U) as a comprehensive approach to maximize diagnostic yield from limited tissue."
+  ],
+  "related_diagnoses": [
+    "C34.90 – Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "C34.11 – Malignant neoplasm of upper lobe, right bronchus or lung",
+    "C34.12 – Malignant neoplasm of middle lobe, right bronchus or lung",
+    "C34.31 – Malignant neoplasm of upper lobe, left bronchus or lung",
+    "Z85.118 – Personal history of malignant neoplasm of bronchus and lung (for surveillance/recurrence workup)"
+  ],
+  "billing_considerations": "0022U is a proprietary/temporary CPT molecular test code (a 'U' code). Payers vary widely in coverage and reimbursement — many use MolDx/LCD policies or private medical policies to define medical necessity. Common issues: denials for lack of documented medical necessity, duplicate testing when another panel/tests already covered the same genes, and bundling denials if payers consider results overlapping with previously billed molecular tests. Check NCCI edits and payer LCDs for rules on single‑gene vs panel testing and whether separate professional (26) and technical (TC) components are allowed. Prior authorization may be required by private payers. When a pathologist separately bills for interpretation, use modifier 26; if the laboratory bills only the technical component, use TC as appropriate per payer rules.",
+  "documentation_requirements": "Required documentation should include: a signed test order specifying the test and clinical indication; pathology/cytology diagnosis and specimen type (biopsy, cell block, cytology smear, FFPE block); clinical history (stage, prior therapies, progression status); prior molecular testing results if applicable; specimen adequacy/quantity and chain‑of‑custody/requisition details; the final laboratory report with methods, genes tested, results, interpretation and clinical significance; and evidence of prior authorization if the payer requires it. For research/clinical trial testing, include trial identifiers and consent documentation if applicable.",
+  "common_modifiers": [
+    "26 — professional component (use when a physician/pathologist separately bills for interpretation/reporting and payer accepts split billing)",
+    "TC — technical component (use when the performing laboratory bills only the technical component and payer accepts split billing)",
+    "90 — reference laboratory (used by some payers to indicate the service was performed by another laboratory; payer‑specific — verify payer rules)",
+    "91 — repeat clinical diagnostic test (used when identical test is repeated on the same date of service for documented clinical reasons; payer acceptance varies)"
+  ],
+  "frequency_limitations": "Many payers limit comprehensive molecular panels to once per primary diagnosis or once per metastatic event unless there is a clear change in clinical status (e.g., progression or treatment resistance) or a new specimen. Local Coverage Determinations (LCDs) and private payer policies often specify indications and frequency (for example, at diagnosis of advanced NSCLC and/or at acquired resistance). Prior authorization and documentation of medical necessity are common requirements for reimbursement.",
+  "typical_settings": [
+    "Reference molecular diagnostic laboratories and commercial genomic testing companies",
+    "Hospital outpatient laboratories and academic medical center molecular pathology labs",
+    "Oncology clinics that send specimens to external labs for NGS testing",
+    "Integrated health system labs and specialized cancer centers"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "86960",
+  "short_description": "Vol reduction of blood/prod",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 86960 describes volume reduction of blood, blood components, or blood products — a laboratory/blood bank procedure performed to remove excess plasma or reduce the overall fluid volume of a unit while preserving the desired cellular elements. The code is reported per unit of blood/product processed and covers the physical manipulation (manual or automated) required to reduce volume so the component can be safely/appropriately transfused.",
+  "clinical_context": "Volume reduction is performed when a transfusion recipient requires a smaller infusion volume (for example neonates or patients with cardiac/renal volume sensitivity), or to reduce plasma-associated risks (e.g., allergic reactions from donor plasma). It is part of transfusion support and blood bank processing to tailor blood components to patient-specific needs prior to transfusion.",
+  "common_use_cases": [
+    "Preparation of a red blood cell unit for a neonate or very small pediatric patient to limit transfused volume.",
+    "Reducing the plasma volume of a platelet or PRBC unit for a patient with congestive heart failure or renal failure (volume-restricted patient).",
+    "Preparing platelet or other cellular components to reduce plasma content in a patient with prior severe allergic transfusion reactions or plasma-sensitive conditions.",
+    "Concentrating cellular components when only a portion of the unit is to be transfused (e.g., splitting units for multiple small-volume transfusions)."
+  ],
+  "example_scenarios": [
+    "A 28-week premature infant (weight 1.1 kg) requires a PRBC transfusion. The hospital blood bank performs volume reduction on a PRBC unit so the transfused volume is appropriate for the infant; CPT 86960 is billed once for the unit processed.",
+    "An 82-year-old patient with symptomatic anemia and congestive heart failure requires platelet support but cannot tolerate a full unit volume. The transfusion service reduces the volume of a platelet concentrate to minimize circulatory overload and documents the medical necessity and unit identifiers.",
+    "A patient with a history of severe allergic reactions to donor plasma is scheduled for transfusion of platelets; the blood bank removes excess plasma from the platelet unit (volume reduction) prior to release for transfusion."
+  ],
+  "related_diagnoses": [
+    "P61.9 (Neonatal erythrocytosis/anaemia – neonatal anemia) — e.g., premature infant requiring small-volume transfusion",
+    "D62 (Acute posthemorrhagic anemia)",
+    "D64.9 (Anemia, unspecified)",
+    "I50.9 (Heart failure, unspecified) — volume-restricted patients",
+    "D69.5 (Secondary thrombocytopenia) — platelet transfusion indications"
+  ],
+  "billing_considerations": "86960 is a laboratory/blood-bank procedure and is typically billed per unit processed. Payers vary: some consider volume reduction part of the bundled charge for blood products or transfusion services and will not reimburse separately, while others reimburse when clear medical necessity and unit-level processing are documented. Common denials occur when documentation lacks the specific clinical indication, unit identifiers (bag numbers), or when the payer considers the service included in the product charge or transfusion administration fee. Verify payer edits for bundling with other blood processing codes (e.g., washing, irradiation) and whether the blood supplier or submitting facility performed the processing (only the performing entity should bill).",
+  "documentation_requirements": "Medical record must support medical necessity (reason for volume reduction, e.g., neonatal patient, CHF, prior allergic reactions), identify the specific blood unit/bag number(s) processed, note the date/time and method (manual or automated) of volume reduction, amount/volume removed, personnel performing the procedure, any pre/post vital signs or reactions, and linkage to the transfusion order/recipient. Include physician/authorized clinician order for processing when required by facility/payer policy.",
+  "common_modifiers": [
+    "59 — Distinct procedural service: when another unrelated procedure/service is performed the same day and payer requires explicit separation (use cautiously and only when appropriate).",
+    "76 — Repeat procedure by same provider: if the same procedure is repeated on a different unit during the same encounter and payer requires differentiation.",
+    "77 — Repeat procedure by another physician/provider: if another provider repeats processing on a different unit and payer requires distinction.",
+    "91 — Repeat clinical lab test (used by some payers when the procedure is repeated for verification or repeat processing on separate units; verify payer policy).",
+    "52 — Reduced services: if only partial processing was performed and payer accepts reduced-service reporting (rare for blood processing)."
+  ],
+  "frequency_limitations": "There is no universal CPT-level national frequency limit, but most payers only allow one 86960 billing per physical unit processed; multiple units require separate reporting only when each unit is individually processed and documented. Medicare and many commercial payers require documentation of medical necessity for each processed unit; some payers will not reimburse volume reduction when it is performed routinely by the manufacturer/supplier and is included in the product charge.",
+  "typical_settings": [
+    "Hospital blood bank / transfusion service (inpatient and hospital outpatient)",
+    "Hospital-based clinical laboratory",
+    "Regional blood center / blood supplier (if they perform the processing and bill separately)",
+    "Ambulatory surgical center or outpatient infusion center with on-site blood bank capabilities (less common)"
+  ]
+}

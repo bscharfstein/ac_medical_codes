@@ -1,0 +1,39 @@
+{
+  "code": "0173U",
+  "short_description": "Psyc gen alys panel 14 genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0173U is a Proprietary Laboratory Analysis (PLA) code for a psychotropic pharmacogenomic panel that analyzes variants in a set of genes (14-gene panel) associated with psychotropic drug metabolism, efficacy, and tolerability. The code represents a laboratory service that generates a genomic report to help guide selection and dosing of psychiatric medications by identifying clinically relevant genetic variants.",
+  "clinical_context": "This pharmacogenomic panel is ordered when clinicians seek genetic information that may predict patient response or adverse reactions to psychotropic medications (antidepressants, antipsychotics, mood stabilizers, stimulants). It is used in the management of mood disorders, anxiety disorders, and other psychiatric conditions to support medication selection or dose adjustment, particularly when patients have had prior treatment failures, adverse reactions, or polypharmacy concerns.",
+  "common_use_cases": [
+    "A patient with major depressive disorder who has failed two or more adequate medication trials and the clinician wants genetic guidance for next-line antidepressant selection.",
+    "A patient with a history of severe adverse reactions (e.g., poor tolerability) to multiple psychotropic agents where testing may identify metabolizer status or pharmacodynamic variants.",
+    "Before initiating a psychotropic with known pharmacogenomic implications (e.g., strong CYP2D6/CYP2C19 metabolism) in a patient on multiple medications to assess drug–drug and gene–drug interaction risk.",
+    "In patients with treatment-resistant schizophrenia or bipolar disorder to guide antipsychotic or mood stabilizer selection when clinical response has been suboptimal."
+  ],
+  "example_scenarios": [
+    "A 38-year-old female with recurrent major depressive disorder (F33.1) has tried two SSRIs and one SNRI with minimal response and intolerable side effects; the psychiatrist orders the 14-gene psychotropic panel to inform selection of a medication with a favorable pharmacogenomic profile.",
+    "A 55-year-old male with generalized anxiety disorder (F41.1) experienced severe adverse reactions and prolonged sedation on multiple agents. The clinician orders the panel to evaluate CYP2D6/CYP2C19 metabolizer status and other pharmacodynamic variants to reduce risk of further ADRs.",
+    "A 22-year-old male with ADHD (F90.0) and complex medication regimen where stimulant choice and dosing are complicated by co-prescribed psychotropics; testing is ordered to assess potential interactions and metabolizer phenotype."
+  ],
+  "related_diagnoses": [
+    "F33.1 - Major depressive disorder, recurrent, moderate",
+    "F32.9 - Major depressive disorder, single episode, unspecified",
+    "F41.1 - Generalized anxiety disorder",
+    "F90.0 - Attention-deficit hyperactivity disorder, predominantly inattentive type",
+    "F31.9 - Bipolar disorder, unspecified"
+  ],
+  "billing_considerations": "0173U is a PLA (proprietary) laboratory code and reimbursement policies vary widely by payer. Many commercial payers and Medicare contractors consider broad pharmacogenomic panels experimental or investigational unless specific coverage criteria are met; prior authorization is commonly required. Be mindful of CCI edits and potential bundling with other molecular tests performed on the same specimen; payers may allow only one panel payment or may require single-gene testing first. Common denial reasons include lack of documented medical necessity, missing supporting ICD-10, testing for screening or research purposes, and billing without required prior authorization. Labs should bill under the performing laboratory's CLIA number and may need to submit the test-specific PLA code rather than unlisted or generic molecular codes.",
+  "documentation_requirements": "The medical record should include: (1) a clear clinical indication and diagnosis supporting pharmacogenomic testing (e.g., treatment-resistant depression, adverse drug reaction history); (2) documentation of prior medication trials and responses/intolerance; (3) a written order for the specific test; (4) informed consent discussion if required by state or payer policy; (5) the laboratory result report and interpretation; and (6) documentation of how the test results were used to change or guide therapy (treatment plan, medication changes). Include prior authorization approval and any pre- or post-test genetic counseling notes if provided.",
+  "common_modifiers": [
+    "91 – Repeat clinical diagnostic laboratory test (to indicate repeat testing performed on the same day or within a short interval) when applicable",
+    "KG (Laboratory) or other payer-specific lab modifiers – some payers require laboratory-specific modifiers; check payer policies",
+    "59 – Historically used to indicate distinct procedural service in rare situations where multiple unrelated services are performed (use cautiously; check CCI guidance)"
+  ],
+  "frequency_limitations": "Frequency limits are payer-specific. Many payers limit pharmacogenomic panel testing to once per lifetime or once per defined period (e.g., 12 months) unless there is a new clinical indication; Medicare contractors often do not have broad coverage for multi-gene psychotropic panels and may deny as not medically necessary. Prior authorization and documentation of prior medication failures are commonly required to establish medical necessity.",
+  "typical_settings": [
+    "Outpatient psychiatry clinic / behavioral health specialty clinic",
+    "Physician office (primary care or psychiatry) with specimen sent to a reference laboratory",
+    "Hospital outpatient laboratory / outpatient infusion center when ordered by inpatient or outpatient providers",
+    "Community mental health centers or integrated behavioral health programs"
+  ]
+}

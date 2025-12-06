@@ -1,0 +1,40 @@
+{
+  "code": "0530U",
+  "short_description": "Onc pan-sol tum ctdna 77 gen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0530U is a proprietary laboratory analysis (PLA) code for a circulating tumor DNA (ctDNA) next-generation sequencing (NGS) panel that interrogates 77 cancer-associated genes from a plasma specimen to detect single nucleotide variants, indels, copy number alterations and select structural variants in patients with solid tumors. The code represents the entire analytic service (technical and analytic) performed by the reporting laboratory to generate a clinically actionable genomic profile from a liquid biopsy sample.",
+  "clinical_context": "This ctDNA NGS panel is used for genomic profiling of patients with suspected or known solid malignancies — particularly advanced or metastatic disease — to identify actionable driver mutations, resistance mechanisms, and biomarkers that may guide targeted therapy selection or clinical trial enrollment. It is commonly used when tissue biopsy is infeasible or insufficient, or when a less invasive approach is preferred for detecting tumor-derived alterations and monitoring molecular changes over time.",
+  "common_use_cases": [
+    "Initial molecular profiling for a patient with metastatic solid tumor when tissue biopsy is unavailable or insufficient.",
+    "Evaluation of acquired resistance mutations after progression on targeted therapy to guide next-line treatment.",
+    "Comprehensive hotspot/NGS testing to identify actionable mutations for targeted therapy selection or clinical trial eligibility.",
+    "Noninvasive testing to complement prior tumor tissue results when discordant or incomplete genomic data are suspected."
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient with newly diagnosed metastatic non–small cell lung cancer and inadequate tissue for NGS; clinician orders a 77-gene ctDNA panel to identify EGFR, ALK, ROS1, BRAF or other actionable alterations to inform first-line therapy.",
+    "A 55-year-old patient with metastatic colorectal cancer progressing after anti-EGFR therapy; a liquid biopsy using the 77-gene ctDNA panel is ordered to detect emergent RAS or BRAF mutations that would explain resistance and guide subsequent treatment.",
+    "A 62-year-old patient with recurrent metastatic breast cancer where prior tissue testing was limited; a clinician orders the 77-gene ctDNA assay to search for PIK3CA, ESR1 or other targets to consider targeted agents or trial options."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C50.919 - Malignant neoplasm of unspecified site of unspecified female breast",
+    "C79.9 - Secondary malignant neoplasm of unspecified site",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct"
+  ],
+  "billing_considerations": "0530U is a PLA/proprietary CPT code and normally must be billed by the performing laboratory. Coverage and payment are payer-specific: many Medicare contractors and commercial plans follow local coverage determinations (LCDs) or MolDx policies for NGS/ctDNA testing and may require documentation of metastatic or advanced disease and that results will impact management. Prior authorization is commonly required. Common denials arise from lack of documented medical necessity (e.g., testing in early-stage disease without justification), duplicate testing where recent equivalent tissue or ctDNA testing exists, incorrect billing by an ordering provider instead of the performing lab, or use of an unlisted/incorrect code. Some payers limit coverage to FDA-approved/cleared tests or tests with ADLT status; verify whether the specific assay corresponding to 0530U has required regulatory/ADLT designations for Medicare payment.",
+  "documentation_requirements": "Order must include a specific clinical indication (diagnosis) and rationale for testing; documentation should show disease stage (e.g., metastatic/advanced), prior tissue testing results and why ctDNA is indicated (insufficient tissue, monitoring resistance), specimen source and collection date, signed physician order, and documentation of how results will influence management (treatment selection or trial enrollment). The laboratory report with variant interpretations and recommended actionability should be filed in the medical record. Retain consent and chain-of-custody/specimen documentation per lab policy.",
+  "common_modifiers": [
+    "TC - Technical component (rarely used; most PLA codes are billed as a single global lab service by performing lab)",
+    "26 - Professional component (use only if lab splits billing and physician interprets the report separately; uncommon)",
+    "59 - Distinct procedural service (rare; only if an unrelated, separately identifiable service on same date requires separation)",
+    "91 - Repeat clinical diagnostic laboratory test (used when a repeat test performed on same day to verify result; payer-dependent)"
+  ],
+  "frequency_limitations": "Frequency limits vary by payer. Many Medicare local coverage policies and commercial plans limit broad ctDNA/NGS panels to once per course of disease or once per defined clinical episode (often 12 months) unless there is documented disease progression or a change in therapeutic strategy that justifies repeat testing. Prior authorization and documentation of medical necessity (e.g., progression or new therapeutic decision) are commonly required for repeat testing.",
+  "typical_settings": [
+    "Reference/central molecular diagnostics laboratory (test performed and billed by lab)",
+    "Hospital outpatient laboratory or cancer center clinical lab",
+    "Oncology clinic/ambulatory infusion center (specimen collected and sent out)",
+    "Academic medical center molecular pathology lab"
+  ]
+}

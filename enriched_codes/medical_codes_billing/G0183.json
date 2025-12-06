@@ -1,0 +1,39 @@
+{
+  "code": "G0183",
+  "short_description": "Software meas of cardiac vol",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS code G0183 describes a software-based measurement service for cardiac volumes — a post-processing quantitative analysis performed on acquired cardiac imaging (DICOM) data to calculate ventricular volumes and derived indices such as ejection fraction. It is used when a dedicated software tool is run to segment chambers and produce quantitative volume/time measurements separate from the primary image acquisition.",
+  "clinical_context": "Quantitative cardiac volume measurement is performed to objectively assess ventricular size and systolic function for diagnosis, management, and follow-up of cardiac disease. Common indications include evaluation and monitoring of heart failure and cardiomyopathy, assessment of myocardial damage after infarction, pre- and post-operative/device planning (e.g., valve interventions, CRT), and to document response to therapy when exact volumetric changes are required beyond a qualitative interpretation.",
+  "common_use_cases": [
+    "Measurement of left ventricular end-diastolic and end-systolic volumes and calculation of ejection fraction from cardiac MRI, CT or echo datasets when automated/semi-automated post-processing software is used",
+    "Quantitative analysis for a patient with newly diagnosed cardiomyopathy to obtain baseline volumes and EF for treatment planning",
+    "Serial volumetric measurements to document response to heart failure therapy or reverse remodeling after device implantation",
+    "Pre-procedural volumetric assessment for transcatheter valve planning or implantable device candidacy"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with dyspnea undergoes cardiac MRI. The imaging department uses dedicated post-processing software to segment the left ventricle and compute EDV, ESV and LVEF; G0183 is reported to reflect the software measurement service.",
+    "A 48-year-old woman with nonischemic cardiomyopathy has a transthoracic echo with DICOM images exported and analyzed by an advanced vendor software to calculate 3D LV volumes and EF to guide CRT candidacy; the facility bills G0183 for the software measurement.",
+    "A 70-year-old post-MI patient undergoes cardiac CT for viability and LV assessment; post-processing with quantification software yields ventricular volumes and EF for longitudinal comparison and is billed as a separate software measurement service."
+  ],
+  "related_diagnoses": [
+    "I50.22 Chronic systolic (congestive) heart failure",
+    "I42.9 Cardiomyopathy, unspecified",
+    "I21.3 ST elevation (STEMI) myocardial infarction of unspecified site",
+    "I25.10 Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "R06.00 Dyspnea, unspecified (as a presenting symptom prompting evaluation)"
+  ],
+  "billing_considerations": "Payers vary on recognition and reimbursement of G0183. Common issues: (1) Many imaging CPT codes (echo, cardiac MRI, CT) include quantitative measurements in the interpretation and payers may deny separate payment if they consider the measurement part of the global service; (2) Documentation must demonstrate the software measurement was a distinct, billable post-processing service (separate task, software name/version, output); (3) Some payers require linking G0183 to the primary imaging procedure and will deny if no primary imaging CPT/Hospital account is present; (4) Check local coverage determinations (LCDs) and contract language — commercial payers may not recognize HCPCS G-codes or may require use of CPT post-processing codes (e.g., 76376/76377) instead; (5) Common denials arise from lack of medical necessity, absence of a separate report, or when the measurement is considered included in the interpretation fee.",
+  "documentation_requirements": "Medical record should include: (1) the clinical indication/medical necessity for quantitative measurement; (2) the order/request for post-processing; (3) identification of the imaging study and encounter (date, accession number); (4) name and version of the software used and whether the analysis was automated or manual/semiautomated; (5) images and the generated quantitative outputs (EDV, ESV, EF, other indices) saved to the record; (6) a signed report describing the method, findings, and how results were used in management; (7) identity of the individual performing the post-processing and the interpreting physician; (8) comparison to prior studies when applicable.",
+  "common_modifiers": [
+    "26 — Professional component: apply when only the physician interpretation/professional component of the post-processing/measurement is billed separately (verify payer acceptance)",
+    "TC — Technical component: apply when the facility/technical part (software, technologist time, computing) is billed separately",
+    "59 or XS — Distinct procedural service: may be used when the software measurement is truly a separate service from other billed imaging services (use with caution and supportive documentation)"
+  ],
+  "frequency_limitations": "There is no universal numeric frequency rule; most payers expect a single measurement per imaging study/encounter and will require justification for repeats. Medicare and commercial plans rely on medical necessity — repeat quantification is generally allowed when there is a documented change in clinical status, a new therapy monitoring requirement, or significant time-lapse that warrants reassessment. Always check payer-specific LCDs and policy edits.",
+  "typical_settings": [
+    "Hospital outpatient radiology/cardiac MRI or CT departments",
+    "Freestanding imaging centers and ambulatory imaging facilities",
+    "Cardiology clinics performing advanced echocardiography with vendor post-processing",
+    "Academic medical centers and tertiary care hospitals where advanced post-processing is available"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "0356U",
+  "short_description": "Onc orop/anal 17 dna ddpcr",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT code 0356U is a Proprietary Laboratory Analyses (PLA) code describing a droplet digital PCR (ddPCR) assay for detection and quantification of oncogenic human papillomavirus (HPV) DNA from oropharyngeal or anal specimens targeting 17 HPV genotypes. The code represents a high-complexity molecular diagnostic test performed in a CLIA-certified laboratory that reports analytic results and an interpretive comment related to HPV-associated oncologic disease.",
+  "clinical_context": "This molecular test is used to detect presence and quantity of oncogenic HPV DNA in samples from the oropharynx or anus. It assists in diagnosing HPV-related squamous cell carcinomas (especially HPV-driven oropharyngeal cancer), evaluating suspected high-grade anal intraepithelial neoplasia or anal cancer, and can be used in some surveillance strategies to detect residual or recurrent HPV-driven disease after treatment. Results may influence staging, prognosis and treatment planning when HPV status is clinically relevant.",
+  "common_use_cases": [
+    "Initial molecular confirmation of oncogenic HPV infection in a patient with biopsy-proven or suspected oropharyngeal squamous cell carcinoma.",
+    "Molecular testing of an anal lesion or high-resolution anoscopy biopsy to identify high-risk HPV types associated with anal intraepithelial neoplasia or anal cancer.",
+    "Surveillance testing for persistent or recurrent HPV DNA after definitive treatment of HPV-positive oropharyngeal carcinoma (when supported by institutional/payer policy).",
+    "Characterization of HPV genotype burden in immunocompromised patients with recurrent anogenital lesions to guide follow-up."
+  ],
+  "example_scenarios": [
+    "A 58-year-old man with a tonsillar mass; biopsy shows squamous cell carcinoma and p16 immunohistochemistry is positive. The clinician orders 0356U (ddPCR for oncogenic HPV DNA) on an oropharyngeal swab/tissue to confirm presence and quantify HPV DNA to support HPV-driven cancer diagnosis and prognosis.",
+    "A 45-year-old HIV-positive patient presents with a suspicious anal lesion. After anoscopic biopsy shows high-grade squamous intraepithelial lesion, 0356U is ordered on the tissue to identify oncogenic HPV genotypes that may affect management and surveillance intensity.",
+    "A 62-year-old patient treated with chemoradiation for HPV-positive oropharyngeal carcinoma undergoes periodic molecular surveillance. The clinician orders ddPCR HPV testing (0356U) on a follow-up oropharyngeal swab to evaluate for persistent or recurrent disease per the treating center’s protocol and payer coverage rules."
+  ],
+  "related_diagnoses": [
+    "C10.9 - Malignant neoplasm of oropharynx, unspecified",
+    "C21.9 - Malignant neoplasm of anus and anal canal, unspecified",
+    "D07.9 / D01.9 (Carcinoma in situ codes if applicable depending on site) - site-specific carcinoma in situ of head and neck or anus (use correct anatomic code)",
+    "B97.7 - Papillomavirus as the cause of diseases classified elsewhere (use in conjunction with carcinoma codes where applicable)",
+    "Z11.51 - Encounter for screening for human papillomavirus (HPV) (when used for screening/surveillance contexts where payer allows)"
+  ],
+  "billing_considerations": "0356U is a PLA molecular laboratory code; payers set coverage and reimbursement individually. Common issues: (1) Many payers may consider novel PLA tests investigational/experimental without local coverage policy or peer-reviewed evidence, leading to denials; (2) Ensure not to bill duplicate HPV nucleic acid tests for the same specimen period (e.g., 87624/87625 or other HPV genotype assays) as payers may bundle or deny overlapping testing; (3) Tests must be performed in a CLIA-certified high-complexity lab—non-CLIA labs or point-of-care billing can lead to denials; (4) Medicare may not have a national LCD covering PLA codes — check local MAC policy and submit clinical rationale when required; (5) If the test is performed by a reference lab, modifier 90 (reference lab) may be required by some payers and the ordering/performing lab relationship must be documented; (6) Pricing and allowable amounts vary — PLA codes often require submission of test descriptors and clinical evidence to payers for direct assignment of reimbursement.",
+  "documentation_requirements": "Medical record must include: (1) signed physician order with clinical indication and specific anatomic specimen source (oropharyngeal swab, tissue, anal swab/biopsy); (2) pertinent clinical history explaining medical necessity (e.g., biopsy-proven squamous cell carcinoma, p16 result, symptoms, prior treatment and surveillance plan); (3) specimen collection details (date/time, collector, specimen type, preservation); (4) laboratory report with method (ddPCR), analytic result (qualitative/quantitative), interpretive comment and CLIA certificate number of performing lab; (5) any prior HPV testing results for comparison if used to justify repeat testing; (6) documentation of informed consent if required by institutional policy for molecular testing.",
+  "common_modifiers": [
+    "90 - Reference laboratory (use if submitting payer requires identification of outside performing lab)",
+    "91 - Repeat clinical diagnostic laboratory test (use when a repeat test is performed on the same day for reliability/confirmation per payer rules)",
+    "QW - CLIA waived test (NOT applicable for ddPCR; included only to note that PLA tests are usually NOT waived)",
+    "59 - Distinct procedural service (rarely used for molecular lab tests; use only when payer accepts 59 to indicate a distinct service and documentation supports it)"
+  ],
+  "frequency_limitations": "There is no universal Medicare national frequency limit for PLA codes; frequency and medical necessity must be justified in the chart. Many payers impose limits for surveillance testing (e.g., only when clinical findings suggest recurrence) or restrict repeat testing within a set interval unless there is a clinical change. Because PLA codes are often considered investigational by some payers, pre-authorization or submission of supporting clinical evidence may be required to avoid denial.",
+  "typical_settings": [
+    "Reference commercial molecular diagnostic laboratories (primary setting)",
+    "Hospital/health system central laboratories (molecular pathology labs)",
+    "Academic medical centers with specialized molecular oncology labs",
+    "Outpatient specialty clinics (ENT/head & neck surgery, oncology, colorectal surgery) using a reference lab for testing"
+  ]
+}

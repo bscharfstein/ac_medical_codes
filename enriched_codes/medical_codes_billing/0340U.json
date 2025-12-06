@@ -1,0 +1,41 @@
+{
+  "code": "0340U",
+  "short_description": "Onc pan ca alys mrd plasma",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0340U is a Category III (temporary) code that describes a plasma-based, pan-cancer next-generation sequencing (NGS) assay designed to detect and quantify circulating tumor DNA (ctDNA) for assessment of minimal residual disease (MRD). The test is a laboratory molecular diagnostic performed on patient plasma to look for tumor-derived mutations/signatures after treatment or during surveillance to help detect residual disease or early recurrence.",
+  "clinical_context": "This assay is used in oncology to detect very low levels of tumor-derived DNA circulating in blood after curative-intent therapy (surgery, chemoradiation) or during systemic therapy to monitor response and early recurrence. It is used across multiple solid tumor types (pan-cancer) when sensitive detection of MRD may alter adjuvant therapy decisions, trigger additional imaging/diagnostic work-up, or guide enrollment in clinical trials. In practice it supplements, but does not replace, imaging and tissue pathology.",
+  "common_use_cases": [
+    "Postoperative surveillance after curative-intent resection to detect molecular residual disease and assess recurrence risk",
+    "Monitoring response to neoadjuvant or adjuvant systemic therapy by tracking ctDNA dynamics",
+    "Early detection of recurrence in high-risk solid tumor patients when imaging is equivocal",
+    "Eligibility assessment or monitoring within clinical trials of adjuvant therapies targeting MRD-positive patients",
+    "Assessment after definitive therapy (e.g., chemoradiation) in cancers where ctDNA has prognostic value"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with stage II colon cancer undergoes colectomy. The oncologist orders a plasma-based pan-cancer MRD assay several weeks post-op to determine presence of residual disease and to aid the decision about adjuvant chemotherapy.",
+    "A 55-year-old patient with stage IIA non–small cell lung cancer has complete resection; baseline tumor sequencing was performed. The provider orders a plasma MRD assay at 4 weeks and again at 3 months to monitor for early molecular recurrence.",
+    "A 48-year-old woman with triple-negative breast cancer who completed neoadjuvant chemotherapy and surgery is tested with a plasma ctDNA MRD assay to help risk-stratify need for additional systemic therapy and close surveillance."
+  ],
+  "related_diagnoses": [
+    "C18.9 — Malignant neoplasm of colon, unspecified (colorectal cancer surveillance/MRD)",
+    "C34.90 — Malignant neoplasm of unspecified part of unspecified bronchus or lung (lung cancer surveillance/MRD)",
+    "C50.919 — Malignant neoplasm of unspecified site of unspecified female breast (breast cancer surveillance/MRD)",
+    "C61 — Malignant neoplasm of prostate (prostate cancer monitoring where ctDNA MRD is applicable)",
+    "Z85.3 — Personal history of malignant neoplasm of breast (surveillance following prior cancer)"
+  ],
+  "billing_considerations": "0340U is a Category III (temporary) CPT code; payer coverage is variable and many commercial and Medicare contractors consider MRD assays investigational/experimental absent specific policies. Prior authorization is commonly required. Ensure the testing laboratory has appropriate CLIA certification and that the lab-specific billing instructions are followed (some labs bill under their own provider numbers). Common denial reasons: lack of documented cancer diagnosis/indication, lack of prior tumor profiling when a tumor-informed assay is required, testing too soon after surgery/therapy, or absence of documented medical necessity (e.g., screening asymptomatic general population). Check payer-specific policies for bundling/allowable frequency (some payers bundle with other NGS panels or limit to specific clinical scenarios).",
+  "documentation_requirements": "Medical record must include: documented cancer diagnosis and staging; reason for MRD testing (surveillance, post-op decision-making, therapy monitoring); dates of surgery/therapy; prior tumor tissue genomic profile if a tumor-informed assay is required; informed consent or discussion of test purpose/limitations; specimen collection details (blood draw date/time, phlebotomy note); ordering provider name and clinical interpretation/plan based on results. Include CLIA lab report and any communications of results to the treating team.",
+  "common_modifiers": [
+    "TC — Technical component (use if billing only the laboratory/technical portion separately from professional interpretation, if payer accepts)",
+    "26 — Professional component (use if billing only the interpretation/analysis by a physician/molecular pathologist separate from the lab)",
+    "59 — Distinct procedural service (rarely used; only if another distinct diagnostic service on same date meets criteria for separate reporting)",
+    "91 — Repeat clinical diagnostic laboratory test (use when the same test is repeated on the same day and payer accepts modifier 91)"
+  ],
+  "frequency_limitations": "Frequency and medical necessity requirements vary by payer. Many insurers require a defined clinical context (e.g., post-operative baseline followed by periodic monitoring) and may limit testing frequency (typical clinical practice: baseline post-op then periodic testing every 1–3 months early, then less frequently; however specific payer limits should be checked). Medicare coverage is inconsistent; local coverage determinations (LCDs) or national policies may restrict routine surveillance testing absent evidence of benefit. Repeated testing without changing management or without documentation of clinical necessity is a common cause of denial.",
+  "typical_settings": [
+    "Reference or commercial molecular diagnostics laboratory (analysis and reporting)",
+    "Hospital outpatient laboratory or molecular pathology lab",
+    "Oncology clinic/ambulatory infusion center (ordering and specimen collection)",
+    "Academic medical center or clinical trial sites (where MRD-directed trial enrollment occurs)"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "63621",
+  "short_description": "SRS spinal lesion addl",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "This code represents an add-on billing code used to report stereotactic radiosurgery (SRS) treatment delivered to an additional spinal target/lesion during the same SRS treatment session or course. It is reported in conjunction with the primary SRS spinal lesion code to capture treatment of each extra discrete target (additional vertebral level or separate spinal lesion) beyond the first.",
+  "clinical_context": "SRS to the spine is a highly conformal, high-dose radiation technique used to treat metastatic or selected primary spinal tumors with the goal of rapid local control and pain relief while minimizing dose to the spinal cord and surrounding tissues. The add-on code is used when multiple discrete spinal lesions are treated in the same planning/treatment episode so payers can adjudicate resource use, planning time, and delivery complexity associated with each additional target.",
+  "common_use_cases": [
+    "Patient with a single-course SRS plan treating two discrete metastatic lesions in adjacent vertebral levels (first lesion billed with primary SRS code, second billed with this add-on code).",
+    "Treatment of noncontiguous spinal metastases (e.g., one thoracic lesion and one lumbar lesion) during the same SRS session/course where each lesion requires separate target delineation and dosimetry.",
+    "Multiple metastatic foci within the same vertebral body that are documented as distinct targets and planned as separate isocenters/volumes.",
+    "When an initial plan is expanded to include an additional discrete spinal lesion discovered on pre-treatment imaging, and that lesion is treated in the same course."
+  ],
+  "example_scenarios": [
+    "A 68-year-old with metastatic lung cancer has severe mid-thoracic pain. Imaging shows two separate metastatic lesions at T6 and T8. The radiation oncologist plans SRS to both lesions in a single course. Bill the primary SRS spinal lesion code for the first target and use the add-on code for the second target.",
+    "A 55-year-old with renal cell carcinoma has a solitary lumbar metastasis treated with SRS. During pre-treatment review an additional small metastatic lesion at L2 is identified and included in the same SRS plan. The clinic bills the primary SRS code + the add-on spinal lesion code for the second target.",
+    "A patient previously treated to a thoracic vertebral lesion now presents with a new separate cervical metastatic lesion. The radiation oncology team treats both lesions in one stereotactic session; the primary code covers the first lesion and the add-on code captures the additional spinal target."
+  ],
+  "related_diagnoses": [
+    "C79.51 — Secondary malignant neoplasm of bone (spinal metastasis)",
+    "C41.2 — Malignant neoplasm of vertebral column (primary vertebral tumor)",
+    "M54.16 / M54.17 — Radiculopathy, thoracic or lumbar (symptom codes that may accompany spinal lesions; use underlying neoplasm code for primary indication)",
+    "G95.20 — Nontraumatic compression of spinal cord (when SRS is used for tumor causing cord compression, document oncologic indication and multidisciplinary justification)"
+  ],
+  "billing_considerations": "This add-on code must be reported only in conjunction with the primary SRS spinal lesion CPT code (many payers require the primary SRS code on the same claim). Add-on codes are typically not allowed as standalone services. Verify payer-specific rules: some payers limit the number of lesions payable per course, require explicit separation of targets (noncontiguous or distinct volumes), or require prior authorization. Common denial reasons include billing the add-on without the primary code, inadequate documentation that lesions are discrete targets, treating lesions on separate dates without appropriate repeat-procedure modifiers, or lacking prior authorization when required. Check whether the payer treats multiple lesions as bundled into a single global fee or allows per-lesion billing.",
+  "documentation_requirements": "Medical record must include: indication for SRS (diagnosis and symptoms), imaging demonstrating each discrete spinal target (CT/MRI with lesion-level annotation), simulation and treatment planning records showing separate target volumes/isocenters and dose constraints, dosimetry and fractionation details for each lesion, physician treatment plan approval and signed daily treatment record, informed consent discussing risks/benefits of multi-target SRS, and any prior authorization/medical necessity documentation. Clearly identify which lesion is the primary and which are additional targets on the plan and in the treatment note.",
+  "common_modifiers": [
+    "26 — Professional component: when separating physician interpretation/planning (use per payer rules)",
+    "TC — Technical component: if facility bills technical portion separately from the physician",
+    "59 — Distinct procedural service: rarely used; may be applied if payer requires separation of procedures delivered at distinct anatomic sites in same session (use with caution and strict documentation)",
+    "76 / 77 — Repeat procedure by same/different physician: if an identical procedure is repeated on a different date (not typically used for planned multiple targets in same session)",
+    "RT / LT — Right/Left: only applicable if payer requires laterality reporting for site-specific lesion coding (many spinal lesion codes are not lateralized)"
+  ],
+  "frequency_limitations": "Many Medicare and commercial payers require prior authorization and will review medical necessity for each additional lesion; some payers limit the number of SRS-treated spinal lesions per course (policies vary widely: some allow 1–3 without additional justification, others review >1 on case-by-case basis). Repeat SRS to the same lesion is subject to stricter scrutiny; document interval, progression, and rationale. Check local payer policies for per-lesion payment limits and bundling rules.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department (mainly for complex SRS delivery and image-guidance systems)",
+    "Freestanding radiation oncology centers/clinics equipped for stereotactic body radiotherapy (SBRT)/SRS",
+    "Academic medical centers or tertiary cancer centers with multidisciplinary spine tumor boards"
+  ]
+}

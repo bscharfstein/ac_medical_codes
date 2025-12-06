@@ -1,0 +1,47 @@
+{
+  "code": "0017U",
+  "short_description": "Onc hmtlmf neo jak2 mut dna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0017U is a Proprietary Laboratory Analyses (PLA) molecular diagnostic code that represents a DNA-based test to detect JAK2 (Janus kinase 2) mutations associated with myeloid/hematologic neoplasms. The test is used to identify pathogenic JAK2 variants (for example V617F and other activating mutations) in a patient specimen (typically peripheral blood or bone marrow) using a specified high-sensitivity molecular method.",
+  "clinical_context": "JAK2 mutation testing is performed when a myeloproliferative neoplasm (MPN) such as polycythemia vera, essential thrombocythemia, or primary myelofibrosis is suspected; the result helps establish diagnosis, guide risk stratification, and inform management decisions (including targeted therapy and prognosis). It is also used to monitor clonal disease burden in some clinical situations and to help distinguish reactive blood count abnormalities from clonal MPNs.",
+  "common_use_cases": [
+    "Initial molecular workup of suspected myeloproliferative neoplasm (e.g., unexplained erythrocytosis, thrombocytosis, leukocytosis with splenomegaly).",
+    "Confirming diagnosis for patients meeting clinical and laboratory criteria for polycythemia vera, essential thrombocythemia, or primary myelofibrosis.",
+    "Assessing for JAK2 mutation as part of a targeted therapeutic decision (e.g., consideration of JAK2 inhibitor therapy) or for prognostic information.",
+    "Re-evaluation or monitoring of known JAK2-positive disease when there is clinical progression, relapse, or before a change in therapy (medical justification required)."
+  ],
+  "example_scenarios": [
+    "A 58-year-old patient presents with persistent elevated hemoglobin (Hgb 19.2 g/dL) and low serum EPO; clinician orders JAK2 mutation testing to evaluate for polycythemia vera.",
+    "A 47-year-old with sustained platelet count >1,000,000/µL and bone marrow biopsy showing megakaryocytic proliferation: JAK2 testing ordered to differentiate essential thrombocythemia from reactive thrombocytosis.",
+    "A 65-year-old with progressive splenomegaly and new constitutional symptoms after prior MPN diagnosis; repeat JAK2 quantitative testing ordered to assess clonal burden and guide therapy change."
+  ],
+  "related_diagnoses": [
+    "D45 - Polycythemia vera",
+    "D47.3 - Essential (primary) thrombocythemia",
+    "D47.4 - Osteomyelofibrosis (primary myelofibrosis)",
+    "D47.1 - Chronic myeloproliferative disease"
+  ],
+  "billing_considerations": "0017U is a PLA/molecular lab code: bill the PLA code as reported by the performing laboratory and follow payer-specific instructions. Tests performed by an outside/reference lab should be billed by the performing lab (or the ordering lab with modifier 90 per payer rules) and the performing lab must be CLIA-certified. Common denials arise from lack of documented medical necessity, incorrect or absent ICD-10 linkage, billing a JAK2 test twice (ordering and performing labs both billing), or billing this PLA code when the payer expects a different CPT molecular code or considers the assay experimental/investigational. Verify local coverage determinations (LCDs) and payer policies for JAK2 testing; some payers require specific diagnostic criteria be documented prior to payment and may limit routine repeat testing without clinical justification. Be cautious about bundling: if multiple mutation analyses were performed as part of a named panel/assay, the panel code (or single PLA code) may be appropriate rather than billing multiple individual mutation codes.",
+  "documentation_requirements": "Documentation should include: clinical indication and signs/symptoms prompting the test (e.g., unexplained erythrocytosis, thrombocytosis, splenomegaly), pertinent laboratory results (CBC, EPO level if relevant), prior hematology/oncology notes or bone marrow findings if available, ordering provider’s identity and signature, specimen type and collection date/time, method/assay name and result with interpretation, and any clinical rationale for repeat testing or downstream management implications. For payer audit, include documentation that testing meets the payer’s medical necessity criteria (referenced LCD or policy).",
+  "common_modifiers": [
+    {
+      "modifier": "90",
+      "when_to_use": "Reference (outside) laboratory - used when another laboratory performed the test and billing rules permit; check payer rules for appropriate use."
+    },
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic laboratory test - when an exact repeat is performed to confirm a result per lab/payer rules; use only when supported by documentation and payer policy."
+    },
+    {
+      "modifier": "TC/26",
+      "when_to_use": "Typically not applicable for centralized CLIA lab tests billed by the performing lab; if split billing is required (rare for PLA tests), use TC for technical component and -26 for professional interpretation only when payer allows split billing and the lab/provider split occurs."
+    }
+  ],
+  "frequency_limitations": "Payers commonly cover JAK2 mutation testing at initial diagnostic workup once unless there is clear clinical justification for repeat testing (progression, treatment change, relapse). Medicare and commercial payers may have LCDs or molecular testing policies that require specific clinical criteria (e.g., abnormal CBC with clinician assessment) for coverage; repeat testing without new clinical indication is a common reason for denial. Always check the specific payer LCD/local policy for limits and required documentation.",
+  "typical_settings": [
+    "Independent/commercial molecular diagnostic laboratories (reference labs)",
+    "Hospital outpatient laboratories (CLIA-certified)",
+    "Academic medical center molecular pathology labs",
+    "Outpatient hematology/oncology clinics (specimen collected in office, testing sent to reference lab)"
+  ]
+}

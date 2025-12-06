@@ -1,0 +1,41 @@
+{
+  "code": "72156",
+  "short_description": "Mri neck spine w/o & w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 72156 describes a magnetic resonance imaging (MRI) study of the cervical spine (neck) performed both without and then with intravenous contrast material (gadolinium-based agent). The code represents the global imaging service (image acquisition and interpretation) for a combined non-contrast and contrast-enhanced cervical spine MRI study.",
+  "clinical_context": "This study is used to evaluate cervical spinal cord, nerve roots, intervertebral discs, vertebral bodies, ligaments and soft tissues when additional tissue characterization is required beyond non-contrast MRI — for example to detect or better characterize infection, neoplasm, active inflammation or to distinguish scar from recurrent disk or epidural disease. It supports diagnosis, surgical planning, post-operative assessment and monitoring of disease progression.",
+  "common_use_cases": [
+    "New or progressive cervical radiculopathy or myelopathy when detailed anatomic definition is required",
+    "Suspected spinal infection (discitis/osteomyelitis/epidural abscess) where contrast improves detection",
+    "Evaluation of known or suspected spinal neoplasm or metastatic disease to the cervical spine",
+    "Postoperative assessment when contrast is needed to differentiate scar tissue from recurrent disc/epidural pathology",
+    "Unexplained neurologic deficit localized to the cervical spinal cord or roots after inconclusive prior imaging"
+  ],
+  "example_scenarios": [
+    "A 55-year-old patient presents with progressive hand clumsiness, gait instability and hyperreflexia. The clinician orders an MRI cervical spine without and with contrast to evaluate for cervical spondylotic myelopathy and to exclude an enhancing intramedullary lesion.",
+    "A 62-year-old cancer patient develops new severe neck pain and arm weakness. The oncologist requests MRI cervical spine with and without contrast to assess for metastatic epidural disease and cord compression.",
+    "A 40-year-old post–anterior cervical discectomy and fusion patient has recurrent radicular pain months after surgery. The spine surgeon requests MRI cervical w/o and w/ contrast to distinguish post-surgical scar from recurrent disk herniation."
+  ],
+  "related_diagnoses": [
+    "Cervical radiculopathy / myelopathy (e.g., M54.12 or M50.x related codes)",
+    "Cervicalgia / neck pain (M54.2)",
+    "Cervical degenerative disc disease / herniated nucleus pulposus (M50.x)",
+    "Cervical spondylosis / degenerative changes (M47.x)",
+    "Suspected spinal infection or neoplasm (e.g., M46.x for discitis/osteomyelitis; C79.x for metastatic disease)"
+  ],
+  "billing_considerations": "72156 is a single code that describes MRI of the cervical spine performed without and with contrast — do not separately report the non-contrast MRI code(s) (e.g., the non-contrast-only code) in addition to 72156. Report the professional (26) and technical (TC) components separately if only one component was provided; do not duplicate imaging codes for the same anatomic region and session. Prior authorization is commonly required by commercial payers and Medicare Advantage plans; lack of prior auth is a frequent cause of denial. Common denials also arise from insufficient documentation of medical necessity, inappropriate use when non-contrast MRI would suffice, or billing both cervical and adjacent spinal region studies without appropriate modifiers/supporting documentation. If multiple spinal regions are imaged the payer may require modifier 59 or an appropriate X{EPSU} modifier and clear documentation of separate clinical indications.",
+  "documentation_requirements": "Medical record should include: clear clinical indication and relevant symptoms/exam findings, duration and progression of symptoms, prior imaging and comparison studies, justification for contrast administration (e.g., suspected infection, tumor, post-op differentiation), informed consent for contrast (if required by facility/payer), documented contrast agent name and dose, exact imaging technique/sequences performed (including both pre- and post-contrast sequences), image interpretation with findings and impression, and the name/signature of the interpreting radiologist. For payer audits include ordering clinician notes that support medical necessity and any prior authorization approval information.",
+  "common_modifiers": [
+    "26 — professional component (interpretation) when only the physician interpretation is billed",
+    "TC — technical component when only the technical portion (equipment and technologist) is billed",
+    "59 (or appropriate X{EPSU} modifier) — to indicate a distinct procedural service when multiple imaging procedures/sessions to different anatomic regions are performed the same day (use only with documentation to support separate/anatomic distinct studies)",
+    "76/77 — repeat procedure by same/another physician when a repeat MRI of the cervical spine is medically necessary during the same encounter or date (document reason for repeat)"
+  ],
+  "frequency_limitations": "There is no single national Medicare frequency limit for CPT 72156, but many commercial payers and Medicare Advantage plans require prior authorization and may restrict repeat studies within a specified timeframe unless new/worsening signs or documented change in clinical status exist. Re-imaging shortly after a prior MRI is often denied if documentation does not demonstrate medical necessity for repeat imaging. Follow local coverage determinations (LCDs) and payer-specific policies for intervals and indications.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding imaging centers / diagnostic imaging facilities",
+    "Ambulatory surgery centers (if MRI available)",
+    "Large multispecialty clinics or physician offices with on-site MRI capability"
+  ]
+}

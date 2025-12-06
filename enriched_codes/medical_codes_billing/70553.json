@@ -1,0 +1,41 @@
+{
+  "code": "70553",
+  "short_description": "Mri brain w/o & w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 70553 represents a magnetic resonance imaging (MRI) scan of the brain performed with and without intravenous contrast (gadolinium-based agent) during the same session. The service includes acquisition of non-contrast sequences, administration of contrast, post-contrast sequences, and interpretation of the combined examination.",
+  "clinical_context": "MRI brain w/o & w/ contrast is used to evaluate intracranial pathology where contrast enhancement improves lesion detection or characterization—such as tumors, metastases, infection/abscess, inflammatory/demyelinating disease, or to further evaluate abnormal findings on non-contrast MRI. It plays a pivotal role in diagnosis, treatment planning (including surgical or radiation planning), and follow-up assessment of known intracranial disease.",
+  "common_use_cases": [
+    "New focal neurological deficit or progressive neurologic signs where a mass, metastasis, or inflammation is suspected",
+    "Workup of new-onset seizures when structural lesion is suspected",
+    "Evaluation and characterization of an intracranial mass or lesion seen on prior imaging",
+    "Follow-up surveillance of known brain tumor or metastases after treatment to assess residual/recurrent disease",
+    "Suspected infectious or inflammatory intracranial processes (e.g., abscess, encephalitis, demyelinating disease)"
+  ],
+  "example_scenarios": [
+    "A 58-year-old with a history of lung cancer presents with new persistent headaches and focal weakness; clinician orders MRI brain w/o & w/ contrast to evaluate for possible brain metastases.",
+    "A 29-year-old with new-onset generalized tonic-clonic seizures and an abnormal CT head with a suspected mass; MRI brain with and without contrast is ordered to better define lesion margins and enhancement pattern before neurosurgical consultation.",
+    "A 42-year-old with progressive visual disturbances and multiple white matter lesions on prior MRI without contrast; clinician orders MRI brain w/ and w/o contrast to assess for active enhancing plaques consistent with multiple sclerosis."
+  ],
+  "related_diagnoses": [
+    "C79.31 — Secondary malignant neoplasm of brain and cerebral meninges (brain metastasis)",
+    "G40.909 — Epilepsy, unspecified, not intractable, without status epilepticus (new-onset seizures)",
+    "G35 — Multiple sclerosis",
+    "R51 — Headache",
+    "I63.9 — Cerebral infarction, unspecified (stroke evaluation; acute ischemic stroke workup often uses MRI)"
+  ],
+  "billing_considerations": "70553 includes both non-contrast and contrast sequences and should not be billed in addition to 70551 or 70552 for the same encounter; doing so is bundling/duplicate billing. Confirm payer policies on separate billing for contrast material—some payers allow a HCPCS code for the contrast agent while others bundle it into the facility/APC payment. Use TC/26 modifiers to split technical and professional components when applicable (e.g., independent radiology groups or facility billing). Common denials arise from lack of documented medical necessity, prior authorization requirements not met, or billing 70551/70552 in addition to 70553. For inpatient or emergency settings, ensure appropriate place-of-service and admit status are reported and that MRI is ordered by an authorized provider.",
+  "documentation_requirements": "The medical record must include a clear indication/clinical reason supporting medical necessity (symptoms, focal exam findings, oncologic history, or prior imaging results), the MRI request/order, informed consent if contrast is used (or allergy documentation or contraindication), documentation of IV access and contrast agent administered (agent name, dose, lot number), relevant comparison imaging, complete imaging protocol/technique, and a signed radiology report describing findings and impression. If billing professional and technical components separately, document who provided interpretation (radiologist) and where technical work was performed.",
+  "common_modifiers": [
+    "26 — Professional component (interpretation) when reporting only the radiologist’s interpretation",
+    "TC — Technical component when the facility bills only the technical portion",
+    "76/77 — Repeat procedure by same/another physician (used if the MRI is repeated the same day or on a subsequent date and is clinically justified)",
+    "59 — Distinct procedural service (rare; use only when a separate, unrelated imaging service was performed and clearly documented as distinct)"
+  ],
+  "frequency_limitations": "Frequency limits vary by payer. Many commercial plans and Medicare Advantage require prior authorization for advanced imaging and may limit repeat MRI without documented clinical change (e.g., surveillance intervals for post-treatment tumors often defined—commonly every 2–3 months initially then lengthened). Medicare local coverage determinations (LCDs) and individual payer policies govern medical necessity; ensure documentation supports repeat imaging. Clinical appropriateness criteria (e.g., ACR Appropriateness Criteria) are often referenced by payers.",
+  "typical_settings": [
+    "Hospital outpatient radiology/imaging department",
+    "Freestanding outpatient imaging centers (independent diagnostic testing facility)",
+    "Emergency department (acute evaluation)",
+    "Inpatient hospital (ordered during admission)"
+  ]
+}

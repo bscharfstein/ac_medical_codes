@@ -1,0 +1,42 @@
+{
+  "code": "73718",
+  "short_description": "Mri lower extremity w/o dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 73718 describes a magnetic resonance imaging (MRI) study of any joint or structure of the lower extremity performed without intravenous contrast material. The code represents the complete imaging exam (technical and professional components unless reported separately) producing cross-sectional images for diagnostic interpretation of knees, ankles, hips or other lower-extremity joints/soft tissues.",
+  "clinical_context": "This MRI is ordered to evaluate soft-tissue and osseous pathology of the lower extremity that is not well seen on plain radiographs or CT — for example meniscal or ligamentous knee injuries, tendon/ligament tears, occult fractures, bone marrow lesions, tumor, or pre-operative planning. It plays a central role in noninvasive diagnosis, surgical planning, and assessment of extent of injury or disease when detailed soft-tissue contrast is required.",
+  "common_use_cases": [
+    "Evaluation of suspected meniscal tear or ligamentous injury after knee trauma",
+    "Assessment of persistent ankle pain/swelling after sprain when radiographs are nondiagnostic",
+    "Characterization of suspected bone tumor or focal marrow lesion in the femur/tibia",
+    "Preoperative planning prior to arthroscopic or reconstructive knee surgery",
+    "Investigation of chronic joint pain or mechanical symptoms when conservative therapy has failed"
+  ],
+  "example_scenarios": [
+    "A 28-year-old recreational soccer player twisted his knee during a game, has persistent swelling and locking despite conservative treatment; MRI without contrast is ordered to evaluate for meniscal and ligamentous tears.",
+    "A 62-year-old patient with chronic worsening unilateral knee pain and functional limitation; radiographs show joint space narrowing but the surgeon requests an MRI without contrast for soft-tissue assessment and surgical planning.",
+    "A 35-year-old with ongoing lateral ankle pain months after an inversion injury with normal X-rays; MRI without contrast is obtained to assess for occult osteochondral lesion and tendon injury."
+  ],
+  "related_diagnoses": [
+    "S83.241A - Bucket-handle tear of medial meniscus, right knee, initial encounter",
+    "S83.221A - Disruption of lateral meniscus, current injury, right knee, initial encounter",
+    "M17.11 - Unilateral primary osteoarthritis, right knee",
+    "M25.561 - Pain in right knee",
+    "M84.37XA - Stress fracture, lower leg, initial encounter (use when evaluating suspected occult fracture)"
+  ],
+  "billing_considerations": "Do not report 73718 together with 73719 (with contrast) — if both without and with contrast imaging are performed, report 73720 (without and with). Use RT/LT (preferred) or modifier 50 when the same CPT is reported for bilateral studies; some payers require RT/LT instead of 50. If the technical and professional components are billed separately, append modifier TC (technical component) or 26 (professional component). Obtain and document prior authorization when required; common denials arise from lack of documented medical necessity, missing order, insufficient supporting clinical information, or inappropriate use of multiple MRI contrast/no-contrast codes. Verify payer-specific LCD/NCD for precertification, required prior imaging (e.g., x-ray), or conservative therapy prerequisites.",
+  "documentation_requirements": "Order with clinical indication and relevant history (mechanism of injury, duration, focal exam findings); documentation of physical exam findings that justify advanced imaging (instability, effusion, focal tenderness, mechanical symptoms). Radiology requisition, signed order, and evidence of prior conservative care when required by payer. Complete radiologist report with comparison to prior studies, description of sequences obtained, anatomic laterality, findings, and interpretation. Retain images in PACS and document informed consent when applicable.",
+  "common_modifiers": [
+    "26 - Professional component (use when physician bills only the interpretation)",
+    "TC - Technical component (use when facility bills only equipment and technologist services)",
+    "RT / LT - Right or Left (preferred for laterality reporting when scanning one side)",
+    "50 - Bilateral (some payers accept instead of RT/LT; check payer policy)",
+    "76 / 77 - Repeat procedure by same or different physician (used if the exam is legitimately repeated)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require documentation of medical necessity and may have LCDs that restrict MRI frequency (often review by local coverage criteria; repeat MRI typically requires a new or changed clinical indication — payers may deny repeat imaging within 3–12 months without justification). Prior authorization is commonly required; check individual payer policies for frequency constraints and required pre-imaging steps (e.g., prior x-rays, conservative management).",
+  "typical_settings": [
+    "Hospital outpatient radiology/imaging department",
+    "Freestanding outpatient imaging center",
+    "Physician office-based imaging suite (where permitted)",
+    "Ambulatory surgery center (less common for routine diagnostic MRI)"
+  ]
+}

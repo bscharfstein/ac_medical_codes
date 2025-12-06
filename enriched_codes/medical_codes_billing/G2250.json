@@ -1,0 +1,42 @@
+{
+  "code": "G2250",
+  "short_description": "\"Remot img sub by pt, non e/m\"",
+  "category": "Physical/Occupational Therapy & Speech-Language Pathology",
+  "detailed_description": "G2250 is a HCPCS/G‑code used to report the remote submission of images (store-and-forward) captured and sent by a patient or caregiver for review by a qualified clinician when the service is non–E/M in nature. It represents the clinician’s professional review and interpretation of patient-submitted images (for example wound photos) and any resulting assessment/recommendations when that activity is billed separately from an office/outpatient E/M visit.",
+  "clinical_context": "This service supports remote monitoring and assessment of visible clinical conditions (wounds, skin integrity, postoperative incision sites, device sites) where a clinician can evaluate photographs to determine changes in status and make treatment or triage decisions without an in‑person visit. It complements clinic-based care by allowing asynchronous review, early identification of complications, and remote management or care-plan adjustments between scheduled visits.",
+  "common_use_cases": [
+    "Monitoring healing or deterioration of chronic wounds (eg, diabetic foot ulcer, pressure ulcer) between clinic visits",
+    "Postoperative incision site assessment to detect infection, dehiscence, or abnormal drainage",
+    "Evaluation of skin reactions or rashes at the site of an orthotic/prosthetic device or therapy-related skin changes",
+    "Triage of new localized skin complaints (possible cellulitis, abscess) to determine need for urgent in-person evaluation",
+    "Remote follow-up for wound care/therapy patients to adjust dressings or therapy plan based on visual progress"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with diabetes sends clinic-ordered photos of a plantar foot ulcer. The wound care clinician reviews the images, documents increased erythema and exudate compared with prior photos, changes the topical regimen, and requests an urgent office visit—G2250 billed for the clinician’s asynchronous image review and interpretation.",
+    "Two weeks after abdominal hernia repair, a patient submits photos of the incision showing increased redness and a small area of drainage. The surgeon/nurse practitioner reviews the images, documents concern for superficial wound infection, prescribes oral antibiotics via telephone and schedules an in‑person wound check —G2250 billed for the non–E/M image review.",
+    "An outpatient physical therapist managing a chronic sacral pressure ulcer asks the patient to submit weekly photos. The therapist documents serial image comparisons, adjustments to offloading plan, and patient instructions—G2250 billed when the image review constitutes a distinct non‑E/M interpretation activity."
+  ],
+  "related_diagnoses": [
+    "E11.621 - Type 2 diabetes mellitus with foot ulcer (example for diabetic foot ulcer monitoring)",
+    "L89.309 - Pressure ulcer of sacral region, unspecified stage (chronic wound monitoring)",
+    "T81.4XXA - Infection following a procedure, initial encounter (postoperative incision concerns)",
+    "L03.90 - Cellulitis, unspecified (evaluation/triage of possible cellulitis)",
+    "S81.811A - Open wound of right lower leg, initial encounter (traumatic or post-procedural wound)"
+  ],
+  "billing_considerations": "Payer policy varies widely: some payers accept G2250 for asynchronous patient-submitted images, others do not or require prior authorization. G2250 is a non‑E/M code and should not duplicate an E/M billed the same day unless documentation supports a separately identifiable service (consider modifier -25 if applicable and supported by payer). It may be bundled into global surgical packages (not separately payable during the global period) or into other wound care/therapy service bundles; check local coverage and edits (NCCI) before billing. Commercial payers may have different modifiers, place-of-service or credentialing requirements; some deny for lack of secure transmission or if images are considered part of an already-billed service. Time-based reporting is usually not appropriate unless the payer specifically allows time or adjunct CPT codes.",
+  "documentation_requirements": "Record of date/time images were sent and received, identification of who submitted the images (patient/caregiver), clinical reason/indication for review, number and type of images, secure transmission method (if required by payer), clinician reviewer identity and credentials, detailed interpretation/assessment, clinical decision or recommendation (eg, change in dressing, prescription, request for in‑person visit), informed consent for remote image review if required by facility or payer, and any follow-up actions or communications with the patient.",
+  "common_modifiers": [
+    "25 — Use when a separately identifiable E/M service is provided on the same day (only if payer accepts and documentation supports separate service)",
+    "59 or XS — To indicate a distinct procedural service when required by payer edits (use carefully and only when clinical circumstances justify)",
+    "GQ — Historically used for asynchronous (store-and-forward) telemedicine by some payers (check payer policy for current modifier requirements)",
+    "95 — Synchronous telemedicine modifier (generally not appropriate for asynchronous patient-submitted image reviews, but some payers use telehealth modifiers differently)"
+  ],
+  "frequency_limitations": "No universal Medicare frequency limit; frequency and medical necessity must be supported by documentation. Some commercial payers impose limits on number of billable asynchronous image reviews in a period (eg, per week/month) or require that image review be part of an established care plan. Not payable during a global surgical period for the same surgical site or when the service is integral to another billed procedure. Always check payer-specific LCDs, policies, and billing guides for limits and acceptable usage.",
+  "typical_settings": [
+    "Outpatient wound care clinics",
+    "Physician offices (surgery, primary care, dermatology, orthopedics)",
+    "Home health programs and telehealth/wound telemonitoring services",
+    "Physical or occupational therapy clinics that manage wounds or skin integrity",
+    "Postoperative follow-up programs in ambulatory surgery or hospital outpatient settings"
+  ]
+}

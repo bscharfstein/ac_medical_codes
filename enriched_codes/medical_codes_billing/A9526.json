@@ -1,0 +1,39 @@
+{
+  "code": "A9526",
+  "short_description": "Nitrogen N-13 ammonia",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9526 is the HCPCS Level II code for Nitrogen N-13 ammonia, a radiopharmaceutical used for positron emission tomography (PET) myocardial perfusion imaging (MPI). It represents the radioactive tracer dose supplied for intravenous administration to evaluate myocardial blood flow and perfusion during a PET study.",
+  "clinical_context": "N-13 ammonia PET MPI is performed to detect and quantify myocardial ischemia, infarction, and myocardial viability, and to assess coronary artery disease severity and microvascular function. Because N-13 ammonia has a very short physical half-life, it enables high-quality quantitative perfusion imaging when produced on-site (cyclotron), and it is typically used when high-resolution or quantitative PET perfusion data are needed for clinical decision-making (e.g., revascularization planning or evaluation after equivocal SPECT).",
+  "common_use_cases": [
+    "Evaluation of suspected or known coronary artery disease (CAD) to detect reversible ischemia",
+    "Assessment of myocardial viability prior to revascularization (CABG or PCI) in patients with prior myocardial infarction or left ventricular dysfunction",
+    "Quantitative myocardial blood flow and flow reserve measurement (suspected microvascular disease or multivessel CAD)",
+    "When prior SPECT MPI results are equivocal or nondiagnostic and higher resolution PET imaging is indicated"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with exertional chest pain and an indeterminate SPECT MPI is referred for PET MPI using N-13 ammonia to better localize ischemia and quantify perfusion for revascularization planning.",
+    "A 58-year-old woman with prior anterior myocardial infarction and reduced ejection fraction is evaluated for myocardial viability with N-13 ammonia PET to determine whether viable myocardium exists that would benefit from CABG.",
+    "A 67-year-old diabetic patient with persistent angina despite prior PCI undergoes N-13 ammonia PET to measure myocardial blood flow reserve and evaluate for multivessel or microvascular disease."
+  ],
+  "related_diagnoses": [
+    "I20.0 - Unstable angina",
+    "I20.9 - Angina pectoris, unspecified",
+    "I21.4 - Non-ST elevation (NSTEMI) myocardial infarction",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "R07.9 - Chest pain, unspecified"
+  ],
+  "billing_considerations": "A9526 is a radiopharmaceutical supply code and is billed in addition to the PET imaging procedure codes; it generally represents the cost of the drug/tracer and not the imaging interpretation. Verify payer rules for unit reporting (per dose vs. per millicurie) because some payers require specific unitization or billing increments; if uncertain, confirm the payer's HCPCS unit definition. Many payers require documentation of medical necessity and prior authorization for PET MPI, and some Medicare contractors have Local Coverage Determinations that describe approved indications. Common denials arise from missing or insufficient documentation of clinical indication, lack of matching PET procedure code, billing the radiopharmaceutical without the associated technical/interpretive service when required, or billing units mismatched to the administered activity. Because N-13 ammonia requires on-site production, ensure the billing facility is the entity that supplied the radiopharmaceutical; some payers will deny charges billed by a different provider than the one performing the study.",
+  "documentation_requirements": "Medical record must include a signed order specifying the PET MPI, clinical indication and relevant symptoms/history, prior cardiac testing results (if applicable), documentation of medical necessity, informed consent (if required by facility/payer), and the contemporaneous nuclear medicine report with interpretation and physician signature. Radiopharmacy records must document dose administered (activity and units), lot number, expiration, route of administration, date/time of administration, quality control and release testing for the N-13 ammonia, name of the person who prepared and dispensed the dose, and any residual volume or waste disposal documentation. If separate professional/technical components are billed (26/TC), the report should support the professional component.",
+  "common_modifiers": [
+    "TC - Technical component: when the facility bills only the technical portion of the PET study (equipment, technologist, radiopharmaceutical administration); A9526 itself represents the radiopharmaceutical but is often billed with the technical component of the PET procedure.",
+    "26 - Professional component: when the interpreting physician bills only the professional component of the PET study (interpretation/report).",
+    "59 - Distinct procedural service: occasionally used if two separate and distinct imaging procedures are performed on the same day and payer guidance allows, but use cautiously and only when documentation clearly supports separate services to avoid denials."
+  ],
+  "frequency_limitations": "There is no universally applied global frequency rule for A9526; frequency is governed by medical necessity and payer-specific policies. Many payers and Medicare contractors require justification for repeat PET MPI (for example, new or worsening symptoms or change in clinical status) and may require prior authorization. Some payers limit routine surveillance PET MPI within short intervals (e.g., within 12 months) unless documentation supports earlier repeat imaging. Always check the relevant Local Coverage Determination (LCD) or commercial payer policy for explicit limits and preauthorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient imaging department (PET center)",
+    "Freestanding PET/nuclear medicine imaging center",
+    "Academic medical center with on-site cyclotron/radiopharmacy",
+    "Cardiac catheterization laboratory adjunct when PET perfusion is part of pre-procedure evaluation"
+  ]
+}

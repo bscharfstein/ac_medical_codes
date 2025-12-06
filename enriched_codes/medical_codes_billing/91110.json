@@ -1,0 +1,40 @@
+{
+  "code": "91110",
+  "short_description": "Gi tract capsule endoscopy",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 91110 describes gastrointestinal tract capsule endoscopy — ingestion or placement of an imaging capsule to visualize the esophagus, stomach and/or small intestine (and in some uses colon), with interpretation and written report. The code generally represents the complete service (imaging capture plus professional interpretation) for evaluation of mucosal abnormalities not seen or reached by conventional endoscopy.",
+  "clinical_context": "Capsule endoscopy is used to evaluate mucosal disease of the small bowel (and sometimes the esophagus/stomach/colon) when conventional endoscopy or imaging is nondiagnostic or cannot reach the region of interest. It addresses indications such as obscure gastrointestinal bleeding, iron deficiency anemia when upper and lower endoscopies are negative, suspected small-bowel Crohn's disease, and evaluation of small-bowel tumors or refractory diarrhea. It is typically a noninvasive next-step diagnostic tool that guides further management (e.g., targeted enteroscopy, medical therapy, or surgery).",
+  "common_use_cases": [
+    "Obscure GI bleeding or iron deficiency anemia after negative esophagogastroduodenoscopy (EGD) and colonoscopy",
+    "Assessment of suspected small-bowel Crohn's disease or extent of known inflammatory bowel disease when cross-sectional imaging/endoscopy are inconclusive",
+    "Evaluation for small-bowel tumors, angioectasias, or vascular malformations in patients with occult bleeding",
+    "Investigation of unexplained chronic abdominal pain or refractory diarrhea when small-bowel mucosal disease is suspected and other tests are nondiagnostic"
+  ],
+  "example_scenarios": [
+    "58-year-old with iron deficiency anemia and intermittent melena. Prior EGD and colonoscopy were normal — capsule endoscopy is ordered to identify small-bowel bleeding source such as angioectasia.",
+    "34-year-old with chronic diarrhea and weight loss. CT enterography inconclusive; capsule endoscopy performed to assess for small-bowel Crohn's disease or mucosal ulceration.",
+    "67-year-old with recurrent obscure GI bleeding and multiple transfusions. Prior upper and lower endoscopies were non-revealing; capsule endoscopy used to localize a small-bowel tumor or vascular lesion prior to push enteroscopy."
+  ],
+  "related_diagnoses": [
+    "K92.1 Melena",
+    "K92.2 Gastrointestinal hemorrhage, unspecified",
+    "D50.9 Iron deficiency anemia, unspecified",
+    "K50.90 Crohn's disease, unspecified, without complications",
+    "R10.9 Abdominal pain, unspecified"
+  ],
+  "billing_considerations": "91110 is typically billed for the capsule endoscopy service that includes image capture and interpretation; payer policies vary on whether the code is global or split into professional (26) and technical (TC) components — verify payer-specific rules. Many payers (including Medicare LCDs) require documentation of prior negative bidirectional endoscopy (EGD and colonoscopy) for obscure GI bleeding before approving capsule endoscopy; lack of prior workup or incomplete documentation is a common denial reason. Payers may bundle capsule endoscopy with other endoscopic procedures performed the same day; using modifiers to unbundle without strong documentation risks denials and audit. Repeated capsule studies often require clear new clinical indication; routine repeat testing without new findings is frequently denied.",
+  "documentation_requirements": "Medical record should include: clinical indication and symptoms; prior diagnostic workup (dates and results of EGD/colonoscopy, imaging); informed consent; procedure note documenting capsule ingestion/placement time and device identifiers; clear, dated interpretation report with findings and clinical significance; image storage reference; recommendations for follow-up or additional procedures; and documentation of medical necessity for the test (e.g., continued bleeding or anemia despite prior studies). If billing split components, document who supplied device/monitoring versus who interpreted images.",
+  "common_modifiers": [
+    "26 — Professional component: when only the physician interpretation/report is billed separately (verify payer allows split billing)",
+    "TC — Technical component: when the facility or supplier bills for the technical equipment/monitoring separately from the professional interpretation",
+    "25 — Significant, separately identifiable E/M service on the same day: may apply if a distinct E/M is performed and documented the same day as the capsule service",
+    "59 (or X{EPSU}) — Distinct procedural service: used cautiously and only when another unrelated procedure is performed the same day and documentation supports separate, distinct services"
+  ],
+  "frequency_limitations": "Many payers and Medicare LCDs impose medical necessity criteria (e.g., failed or non-diagnostic upper and lower endoscopy for obscure GI bleeding) and limit repeat studies unless new clinical evidence supports re-testing. Frequency restrictions vary by payer and by indication — check local payer LCD/NCD and private insurer policies for precise timeframes and allowable repeat testing criteria.",
+  "typical_settings": [
+    "Hospital outpatient department",
+    "Ambulatory surgical center (ASC)",
+    "Gastroenterology clinic/physician office with appropriate equipment",
+    "Diagnostic imaging center with capsule endoscopy capability"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "code": "A9507",
+  "short_description": "In111 capromab",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9507 is the HCPCS Level II code for the radiopharmaceutical Indium-111 capromab pendetide (commonly known by the trade name ProstaScint), a radiolabeled monoclonal antibody preparation used for diagnostic nuclear medicine imaging. It represents the drug/component (the radiopharmaceutical dose) supplied for a diagnostic study to image prostate cancer tissue or suspected metastatic lymph nodes using gamma camera (planar/SPECT) imaging.",
+  "clinical_context": "Indium-111 capromab pendetide binds to a prostate-associated antigen and is used to localize prostate cancer tissue and regional metastatic lymph nodes when conventional imaging is inconclusive or when there is a rising PSA suggesting recurrence. The test can assist in staging, restaging, and guiding management decisions (for example, planning radiation fields or determining extent of disease) but has limited sensitivity/specificity and is typically reserved for specific clinical scenarios when other modalities are insufficient.",
+  "common_use_cases": [
+    "Evaluation of suspected local recurrence or metastatic spread in a patient with rising PSA after prostatectomy with negative or equivocal CT/MRI/bone scan",
+    "Staging or restaging in high-risk prostate cancer patients when conventional imaging is indeterminate",
+    "Localization of pelvic lymph node metastases to assist in radiation therapy planning",
+    "Problem-solving study when PET/CT or conventional nuclear medicine studies are unavailable or contraindicated"
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with prior radical prostatectomy and a rising PSA from 0.2 to 2.1 ng/mL over 6 months; CT and bone scan are negative. The clinician orders Indium-111 capromab pendetide SPECT to attempt localization of recurrent disease prior to salvage radiation.",
+    "A 72-year-old man with newly diagnosed high-risk prostate adenocarcinoma (Gleason 9) and equivocal pelvic lymphadenopathy on MRI. Indium-111 capromab pendetide imaging is requested to help determine nodal involvement and radiation field planning.",
+    "A 65-year-old man with prior radiation therapy for prostate cancer and persistent biochemical evidence of disease progression; conventional imaging is inconclusive and ProstaScint is considered to assess for pelvic nodal metastasis."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "R97.2 - Elevated prostate specific antigen [PSA]",
+    "Z85.46 - Personal history of malignant neoplasm of prostate",
+    "C79.2 / C79.1 - Secondary malignant neoplasm of other/lymph nodes (used if metastases suspected)"
+  ],
+  "billing_considerations": "A9507 bills only for the radiopharmaceutical supply (the Indium-111 capromab dose); the imaging procedure itself must be billed separately under appropriate nuclear medicine CPT codes (e.g., planar/SPECT codes in the 78800–78830 range or CPT codes specified for antibody imaging). Distinguish the drug component (A9507) from the technical component (TC) and professional component (26) of the imaging study—some payers require separate billing by the radiopharmacy (supplier) and the imaging facility/physician. Common denials occur for lack of medical necessity (insufficient documentation of PSA kinetics or prior imaging), missing radiopharmaceutical lot/expiration/NDC information, or when a payer prefers alternative imaging (e.g., PET/CT with PSMA agents). Prior authorization requirements are common; check local coverage determinations (LCDs) and payer policies because many payers have narrowed indications or prefer newer PSMA PET agents.",
+  "documentation_requirements": "Medical record should include the clinical indication and rationale (e.g., rising PSA trend, prior imaging results and why inconclusive), pertinent history (prior prostate cancer treatment), informed consent for use of a radiolabeled monoclonal antibody, date/time of radiopharmaceutical administration, dose administered (activity in mCi), lot number and manufacturer, route of administration, patient weight if required by policy, imaging start times and views, imaging report with findings and interpretation, and any preauthorization/authorization approval code if obtained.",
+  "common_modifiers": [
+    "TC - technical component: when billing the facility’s technical portion of the imaging study",
+    "26 - professional component: when billing for the interpreting physician’s professional component (report and interpretation)",
+    "59 or XE/XU - distinct procedural service: used rarely when billing multiple separate imaging studies on same date and payer requires distinction (use cautiously and per payer guidance)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers may limit coverage to specific clinical circumstances (e.g., rising PSA with negative/equivocal conventional imaging) and may require prior authorization. Repeat studies are rarely covered frequently; justification for repeated doses must document a change in clinical scenario or prior nondiagnostic study. Some payers may consider this agent non-preferred compared to newer PSMA PET imaging agents and restrict coverage accordingly.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine departments",
+    "Freestanding nuclear medicine or radiology imaging centers",
+    "Academic medical centers with specialized prostate cancer imaging",
+    "Selected physician offices or clinics with licensed radiopharmacy capability (less common)"
+  ]
+}

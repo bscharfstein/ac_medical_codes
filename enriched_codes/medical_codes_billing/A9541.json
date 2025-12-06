@@ -1,0 +1,39 @@
+{
+  "code": "A9541",
+  "short_description": "Tc99m sulfur colloid",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9541 is an HCPCS supply code for the radiopharmaceutical technetium-99m (Tc-99m) sulfur colloid. It represents the administered diagnostic radiopharmaceutical material (the nuclear medicine tracer) used to perform imaging procedures such as sentinel lymph node mapping, gastric emptying studies (labeling of solid meals), and certain liver/spleen or lymphatic imaging studies.",
+  "clinical_context": "Tc-99m sulfur colloid is a radiopharmaceutical that localizes in reticuloendothelial tissues and lymphatic channels and is therefore used to visualize lymphatic drainage, sentinel lymph nodes, and to label solid meals for gastric emptying studies or to evaluate liver/spleen function. It supports preoperative mapping (e.g., sentinel node identification in breast cancer or melanoma), assessment of gastric motility, and evaluation of focal or diffuse hepatosplenic processes, guiding surgical planning and management.",
+  "common_use_cases": [
+    "Sentinel lymph node mapping for breast cancer or cutaneous melanoma prior to surgical excision",
+    "Gastric emptying study using Tc-99m sulfur colloid–labeled solid meal to evaluate suspected gastroparesis",
+    "Liver/spleen imaging to evaluate focal defects or reticuloendothelial function",
+    "Lymphoscintigraphy to identify lymphatic drainage patterns or obstructions prior to surgical intervention"
+  ],
+  "example_scenarios": [
+    "A 58-year-old woman with newly diagnosed invasive breast carcinoma scheduled for lumpectomy; Tc-99m sulfur colloid is injected preoperatively for sentinel lymph node mapping to guide selective node biopsy.",
+    "A 45-year-old man with chronic nausea, early satiety, and suspected gastroparesis undergoes a gastric emptying study where a solid meal is labeled with Tc-99m sulfur colloid to quantify gastric emptying times.",
+    "A 67-year-old patient with an indeterminate focal hepatic defect on ultrasound; Tc-99m sulfur colloid liver/spleen imaging is performed to assess reticuloendothelial uptake and help characterize the lesion."
+  ],
+  "related_diagnoses": [
+    "C50.* — Malignant neoplasm of breast (sentinel lymph node mapping)",
+    "C43.* — Malignant melanoma of skin (sentinel lymph node mapping)",
+    "K31.84 — Gastroparesis (gastric emptying study)",
+    "K76.* — Other diseases of liver (liver/spleen imaging)",
+    "I89.0 / I89.1* — Lymphatic complications/lymphangitis (lymphoscintigraphy)"
+  ],
+  "billing_considerations": "A9541 is a radiopharmaceutical supply code and is typically reported in addition to the nuclear medicine procedure (CPT) that describes the imaging or mapping study; reimbursement policies vary by payer. Some payers bundle the cost of the radiopharmaceutical into the global payment for the imaging procedure—check carrier-specific LCDs/LNAs and fee schedules. Inpatient services are often bundled into the DRG (Part A) and should not be separately billed to Medicare Part B. Common denials arise from missing documentation of medical necessity, failure to report proper units/doses or NDC/lot information, billing duplicate doses for the same encounter, or billing the radiopharmaceutical when the procedural CPT is not supported. Prior authorization may be required by some commercial payers.",
+  "documentation_requirements": "Order with clinical indication and signature; clear documentation of the specific radiopharmaceutical administered (Tc-99m sulfur colloid), administered dose (amount and units), administration date/time, route and site of injection, lot number and manufacturer (and NDC if available), any portion discarded (waste) and amount if wastage reporting required, and the interpreting physician's imaging report with findings and correlation to the clinical question. For sentinel node mapping, include injection site(s), technique, localization findings, and plan for intraoperative correlation.",
+  "common_modifiers": [
+    "No procedure-specific professional/technical modifiers are typically appended to A-codes themselves; do not append 26/TC to A9541 (those apply to CPT procedure lines).",
+    "JW/JZ (drug wastage) — only when a payer accepts these modifiers on supply/radiopharmaceutical codes and local billing policy requires reporting of discarded portions (verify payer policy before use).",
+    "Use of procedure modifiers (e.g., RT/LT) may be required on the associated imaging CPT if laterality is relevant for the procedure, not on the A9541 supply line."
+  ],
+  "frequency_limitations": "Frequency limits are payer-specific. Medicare policies typically allow billing the radiopharmaceutical once per study/administration and may deny duplicate billing for multiple units unless medical record clearly documents separate medically necessary administrations. Inpatient (Medicare Part A) encounters generally bundle drug/supply costs into the DRG. Commercial plans may require prior authorization or limit frequency (e.g., one gastric emptying study within a defined timeframe unless clinically justified).",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department",
+    "Ambulatory imaging center / outpatient radiology clinic",
+    "Nuclear medicine or radiology physician office",
+    "Preoperative/surgical center for sentinel node mapping (ASC) when performed outpatient"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "0219U",
+  "short_description": "Nfct agt hiv gnrj seq alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0219U is a temporary (Category I/PLA-style U-code) clinical laboratory code that describes a next-generation sequencing (NGS)–based assay for HIV genotypic analysis to detect resistance-associated mutations in the HIV genome. The code covers laboratory sequencing and bioinformatic analysis to identify viral variants relevant to antiretroviral drug selection and resistance interpretation.",
+  "clinical_context": "This test is performed to characterize HIV viral genotype and detect resistance-associated mutations when a patient has virologic failure, suspected transmitted drug resistance, or when guidance is needed to select or change antiretroviral therapy. Results directly inform therapeutic decision-making, public health surveillance of resistant strains, and management of pregnant patients or others in whom optimal regimen selection is critical.",
+  "common_use_cases": [
+    "Patient with rising or refractory HIV viral load while on antiretroviral therapy (suspected treatment failure) to determine resistance mutations",
+    "Newly diagnosed patient with HIV to evaluate for transmitted resistance prior to initiating therapy (when local practice/payer supports baseline genotyping)",
+    "Patient being considered for a regimen change after documented virologic rebound or suboptimal suppression",
+    "Pregnant patient with detectable viremia to guide maternal antiretroviral selection and reduce perinatal transmission risk"
+  ],
+  "example_scenarios": [
+    "A 38-year-old man on a first-line NNRTI-based regimen presents with viral load 12,000 copies/mL after 6 months on therapy. The clinician orders HIV genotypic NGS resistance testing (0219U) to identify possible resistance mutations before switching therapy.",
+    "A 27-year-old woman newly diagnosed with HIV prior to starting antiretroviral therapy has a detectable viral load; baseline NGS-based HIV genotyping (0219U) is ordered to check for transmitted resistance variants that could affect regimen choice.",
+    "A 32-year-old pregnant patient with HIV has a viral load of 1,500 copies/mL at 28 weeks’ gestation. The provider orders HIV genotypic sequencing (0219U) to determine if resistance is present and to select an effective antiretroviral regimen."
+  ],
+  "related_diagnoses": [
+    "B20 - Human immunodeficiency virus [HIV] disease",
+    "Z21 - Asymptomatic human immunodeficiency virus [HIV] infection status",
+    "Z11.4 - Encounter for screening for human immunodeficiency virus [HIV]",
+    "R75 - Inconclusive laboratory evidence of human immunodeficiency virus [HIV]",
+    "O98.7 - Human immunodeficiency virus [HIV] disease complicating pregnancy, childbirth and the puerperium"
+  ],
+  "billing_considerations": "0219U is a temporary/laboratory-specific code that payers may treat variably; coverage can be limited, require prior authorization, or be denied as investigational by some plans. Confirm payer policy for HIV genotypic NGS testing and medical necessity criteria (e.g., evidence of virologic failure or minimum viral load thresholds). Ensure testing is performed by a CLIA-certified laboratory. Common denials arise from lack of documentation of active infection or clinical justification (e.g., low/undetectable viral load without evidence of treatment failure), or from use when a payer considers the method experimental. Check bundling rules: sequencing/genotyping may be considered separate from routine HIV viral load (PCR) testing but some payers require sequencing only after a qualifying viral load; separate reimbursement may also hinge on whether the lab bills technical and professional components.",
+  "documentation_requirements": "Medical record should include: reason for testing (clinical indication), relevant clinical history (current antiretroviral regimen and adherence, prior resistance testing if any), recent HIV viral load value and date, specimen type and collection date, ordering provider’s signature/credentials, and the laboratory report with sequencing results and interpretation. Document attempts at prior authorization if required. For pregnancy-related testing, include obstetric details and gestational age.",
+  "common_modifiers": [
+    "90 - Reference laboratory; use when testing is performed by an outside/reference lab and payer requires reporting of reference lab modifier",
+    "91 - Repeat clinical diagnostic laboratory test; use when the exact same test is repeated on the same specimen or within a short time frame and payer requires this modifier",
+    "TC / 26 - Technical (TC) or Professional (26) component modifiers; may apply if separate billing of components is permitted (many clinical labs bill globally and do not append these modifiers)",
+    "59 - Distinct procedural service; rarely used but may be needed if payer requires separation of multiple distinct laboratory services on same date (use cautiously and only when documentation supports distinct services)"
+  ],
+  "frequency_limitations": "Payer frequency limits vary; many payers allow genotypic resistance testing when there is documented virologic failure, rebound, or before changing therapy, and may limit repeat testing to when there is a new virologic event. Some policies specify a minimum viral load threshold (e.g., >200–500 copies/mL) for reliable genotyping or for coverage; others require prior authorization. Always verify individual payer (Medicare LCD/MolDx, Medicaid, commercial) policies for medical necessity and repetition intervals.",
+  "typical_settings": [
+    "Independent/Reference clinical laboratory (diagnostic lab performing NGS)",
+    "Hospital outpatient laboratory or molecular pathology lab",
+    "Specialty infectious disease or HIV clinic (specimen collection and ordering; testing often sent out)",
+    "Public health or prenatal clinics (collection and send-out to reference lab)"
+  ]
+}

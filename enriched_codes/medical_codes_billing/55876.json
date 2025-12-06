@@ -1,0 +1,39 @@
+{
+  "code": "55876",
+  "short_description": "Place rt device/marker pros",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 55876 describes the placement of radiation localization devices or markers in the prostate (eg, fiducial markers or other radiopaque localization devices) to assist image-guided radiation therapy or localization for subsequent brachytherapy/external beam treatments. The procedure typically involves transrectal or transperineal placement under imaging guidance (ultrasound/fluoroscopy/CT) and includes verification imaging to document marker position.",
+  "clinical_context": "This service is performed to improve targeting accuracy of radiation treatments for prostate pathology (most commonly prostate cancer) by providing radiographic landmarks that allow daily image guidance and smaller treatment margins. It reduces geographic miss of the target, allows more precise dose delivery (eg, IMRT, SBRT, IGRT), and can decrease dose to adjacent normal tissues, lowering toxicity risk.",
+  "common_use_cases": [
+    "Placement of prostate fiducial markers prior to external beam radiation therapy (IMRT or SBRT) for localized prostate cancer",
+    "Insertion of radiopaque markers to assist localization for salvage radiation to the prostate or prostate bed",
+    "Placement of markers to guide high-precision boost treatments or hypofractionated regimens where daily image-guidance is required",
+    "Marker placement when planning or before repeating brachytherapy or combined-modality radiation procedures to aid targeting"
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with newly diagnosed, organ-confined prostate adenocarcinoma is scheduled for stereotactic body radiation therapy (SBRT). Under transrectal ultrasound guidance, three gold fiducial markers are placed in the prostate to enable daily cone-beam CT localization prior to each treatment fraction.",
+    "A 72-year-old man with recurrent PSA following radical prostatectomy is planned for salvage external beam radiation to the prostate bed. The radiation oncologist places radiopaque markers in the prostate bed region to help localize the target during daily treatment verification.",
+    "A 60-year-old patient undergoing combined-modality treatment has intraprostatic markers placed to permit a high-dose boost to a dominant intraprostatic lesion using image-guided techniques."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate (prostate adenocarcinoma)",
+    "Z85.46 - Personal history of malignant neoplasm of prostate (for salvage or recurrence planning)",
+    "N40.0 - Benign prostatic hyperplasia with lower urinary tract symptoms (occasionally when localization needed for benign disease radiation, uncommon)",
+    "D07.5 - Carcinoma in situ of prostate (rare)"
+  ],
+  "billing_considerations": "Verify payer policy prior to billing: some payers consider marker placement an integral part of radiation therapy planning and bundle it into global radiation therapy or brachytherapy codes; others allow separate payment. Common denials occur when placement is billed on the same date as a procedure that bundles marker placement (eg, some brachytherapy implantation codes) or when documentation does not show medical necessity for markers. If markers are placed at the same session as brachytherapy seeds, check bundling rules—seeding/brachytherapy procedure codes may already include localization. Confirm whether imaging guidance/verification is separately billable or included. Always check local Medicare Administrative Contractor (MAC) or commercial payer guidance for frequency and payment edits.",
+  "documentation_requirements": "Operative/procedure note must include: medical indication and necessity, consent, number/type of markers or devices placed, anatomic approach (transrectal vs transperineal), imaging guidance modality used, needle/technique details, verification imaging findings (eg, post-placement X-ray/CT/US confirming location), name of the performing clinician, anesthesia used, and any immediate complications. Include correlation to planned radiation therapy course and documentation that markers are required for IGRT or treatment localization.",
+  "common_modifiers": [
+    "59 or XS - distinct procedural service when marker placement is separate and distinct from other procedures on the same day (use with caution and payer guidance)",
+    "76 or 77 - repeat procedure by same/different physician when placement must be repeated (eg, migration or loss of markers)",
+    "RT/LT - generally not applicable to prostate (single midline organ) but used if payer requires laterality reporting for related services",
+    "GA/GZ - if payer requires an ABN or indicates no ABN on file for non-covered services (payer-specific)"
+  ],
+  "frequency_limitations": "Typically billed once per course of radiation therapy unless markers migrate or are lost and re-placement is medically necessary; many payers require documentation of necessity for repeat placement. Some payers/Medicare may consider marker placement included in the global package for brachytherapy or radiation planning if performed on the same date—check specific payer fee schedules and medical necessity edits.",
+  "typical_settings": [
+    "Radiation oncology clinic or suite (outpatient)",
+    "Hospital outpatient department",
+    "Ambulatory surgery center (ASC)",
+    "Office-based procedure room (physician office) with imaging guidance capability"
+  ]
+}

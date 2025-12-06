@@ -1,0 +1,41 @@
+{
+  "code": "76819",
+  "short_description": "Fetal biophys profil w/o nst",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 76819 describes a biophysical profile (BPP) performed by ultrasound without an accompanying non-stress test (NST). The exam evaluates fetal well-being by imaging and scoring biophysical parameters (fetal breathing movements, gross body movements, fetal tone, and amniotic fluid volume) and results in a numeric BPP score and interpretation.",
+  "clinical_context": "A BPP is performed to assess fetal oxygenation and overall fetal health when there is concern for compromise (e.g., decreased fetal movement, suspected placental insufficiency, IUGR, or maternal conditions such as preeclampsia/diabetes). The BPP helps guide timing of delivery and additional monitoring by providing objective data about fetal neurologic status and amniotic fluid volume.",
+  "common_use_cases": [
+    "Evaluation of decreased or absent maternal perception of fetal movement in the third trimester",
+    "Assessment of fetal well-being in pregnancies complicated by intrauterine growth restriction (IUGR) or suspected placental insufficiency",
+    "Surveillance of pregnancies complicated by preeclampsia, poorly controlled diabetes, or other maternal conditions that increase risk of fetal compromise",
+    "Follow-up assessment for abnormal antepartum testing (e.g., equivocal NST) when only ultrasound components are performed",
+    "Pre-delivery assessment in post-term pregnancies or when planning induction/early delivery for maternal or fetal indications"
+  ],
+  "example_scenarios": [
+    "A 36-week pregnant patient reports decreased fetal movement for 48 hours. The clinician orders a BPP without NST to evaluate fetal breathing movements, tone, gross body movements, and amniotic fluid volume; the ultrasound sonographer documents a total BPP score and the interpreting physician provides management recommendations.",
+    "A 33-week pregnancy with known fetal growth restriction and abnormal Dopplers: the maternal-fetal medicine specialist schedules twice-weekly surveillance alternating NSTs and BPPs; on one visit the patient receives a BPP without NST to quantify amniotic fluid and fetal activity.",
+    "A 39-week patient with preeclampsia presents for antepartum assessment prior to planned induction. The provider orders a BPP without NST to help confirm fetal well-being and decide immediate delivery vs continued observation."
+  ],
+  "related_diagnoses": [
+    "Suspected fetal compromise / decreased fetal movements",
+    "Fetal growth restriction (IUGR)",
+    "Oligohydramnios or polyhydramnios",
+    "Preeclampsia or maternal hypertensive disease of pregnancy",
+    "Gestational diabetes with concern for fetal status"
+  ],
+  "billing_considerations": "Do not bill 76819 on the same encounter as a biophysical profile that included an NST — use CPT 76818 when the NST is performed and documented as part of the BPP. Separate billing for the technical (TC) and professional (26) components may be appropriate if the facility and physician bill separately. Payers differ on whether routine prenatal visits include imaging — document medical necessity. Common denials arise from lack of documentation of medical necessity or failure to document the components and numeric BPP score. When multiple obstetric ultrasound procedures are performed the CCI edits may bundle services; use modifiers only when clinically justified and properly documented.",
+  "documentation_requirements": "Record the specific indication for the BPP, gestational age, each component assessed (fetal breathing, movements, tone, amniotic fluid volume), individual component scores and total BPP score, images/clips stored in PACS or the medical record, time and date, sonographer/tech identity and credentials if applicable, and a physician interpretation/signature with clinical impression and follow-up plan. If billing only the professional component, document that the technical component was provided by another entity.",
+  "common_modifiers": [
+    "26 – Professional component: when billing only the interpretation/physician portion",
+    "TC – Technical component: when the facility bills for the ultrasound equipment/technician portion",
+    "59 (or appropriate HCPCS modifier such as -XU/XE per payer policy) – Distinct procedural service: when an unrelated, separate ultrasound or procedure is performed the same day (use cautiously and ensure documentation supports distinct service)",
+    "52 – Reduced services: if a partial/limited study is performed (rare; ensure payer acceptance and clear documentation)"
+  ],
+  "frequency_limitations": "Medicare and commercial payers require demonstration of medical necessity for repeated BPPs; frequency policies vary by payer (some allow weekly or more frequent testing in high-risk pregnancies, others require documentation for each repeat exam). Repeated BPPs without clear clinical indication are a common denial reason. Check individual payer LCD/NCD and local medical policy for explicit frequency limits.",
+  "typical_settings": [
+    "Hospital outpatient obstetric unit / Maternal-Fetal Medicine clinic",
+    "Physician office with obstetric ultrasound capability",
+    "Labor and delivery triage unit",
+    "Freestanding diagnostic ultrasound center or imaging center"
+  ]
+}

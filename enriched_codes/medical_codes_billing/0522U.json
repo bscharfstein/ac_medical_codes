@@ -1,0 +1,40 @@
+{
+  "code": "0522U",
+  "short_description": "Ca vi psp&sp1 antb cl semiql",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0522U is an AMA Proprietary Laboratory Analytic (PLA) code that describes a semiquantitative chemiluminescent immunoassay for antibodies to PSP and SP1 antigens (short descriptor: \"Ca vi psp&sp1 antb cl semiql\"). The short descriptor indicates a laboratory-developed or manufacturer-proprietary serologic antibody test run on a chemiluminescent platform; the exact target organism or clinical antigen implied by \"Ca vi\" should be confirmed with the performing laboratory or test manufacturer.",
+  "clinical_context": "This PLA antibody assay is used to detect and roughly quantify patient antibodies against the PSP and SP1 antigens to aid diagnosis, epidemiologic surveillance, or assessment of immune response (for example post-infection or post-vaccination). Such semiquantitative serology tests commonly complement clinical, microbiologic, or molecular testing when determining past exposure, immune status, or when direct detection methods are negative or unavailable.",
+  "common_use_cases": [
+    "Evaluate serologic evidence of prior infection in a patient with compatible clinical history when molecular testing (PCR) is negative or no longer positive",
+    "Assess immune response following vaccination or documented exposure when the assay antigens correspond to vaccine or pathogen antigens",
+    "Epidemiologic or outbreak investigations where seroprevalence to PSP and SP1 antigens is required",
+    "Supplemental testing to aid diagnosis of atypical or culture-negative infections where antibody detection is informative"
+  ],
+  "example_scenarios": [
+    "A 45-year-old outpatient with several weeks of persistent cough and negative respiratory PCR tests — clinician orders serology (0522U) to evaluate for prior exposure to the pathogen that expresses PSP and SP1 antigens.",
+    "A patient who received a targeted vaccine six weeks prior — provider orders this semiquantitative antibody assay to document serologic response as part of post-vaccination follow-up or occupational health screening.",
+    "During a community outbreak of a pathogen with PSP and SP1 antigens, public health orders serologic testing on asymptomatic contacts to estimate attack rate and prior exposure."
+  ],
+  "related_diagnoses": [
+    "J18.9 - Pneumonia, unspecified organism (use only if clinically appropriate and test targets a respiratory pathogen)",
+    "B95.3 - Streptococcus pneumoniae as the cause of diseases classified elsewhere (if assay targets pneumococcal antigens)",
+    "A49.9 - Bacterial infection, unspecified",
+    "Z23 - Encounter for immunization (if test used to assess vaccine response)",
+    "R50.9 - Fever, unspecified (when ordered as part of a workup for suspected infection)"
+  ],
+  "billing_considerations": "0522U is billed as a PLA code; payers differ in recognition and payment for PLA codes — verify payer policy and the lab's contract. Many commercial payers and Medicare contractors require medical necessity documentation tied to an ICD-10 code; some payers have specific Local Coverage Determinations (LCDs) or may deny proprietary assays that are experimental or not clinically validated. Do not append 26/TC in most lab claims (laboratory services are typically global); use modifier 90 for services performed by a reference lab when required by payer. Common denials arise from: missing/insufficient diagnosis code, lack of medical necessity, testing frequency beyond payer limits, or use of a proprietary PLA test not covered by that payer.",
+  "documentation_requirements": "Medical record must contain an order from an authorized provider stating the clinical indication, relevant history/exam findings supporting the test, date/time of specimen collection, specimen type (e.g., serum), method (if available) and the performing laboratory, result with numeric/semiquantitative value and interpretation, and any follow-up plan. For payer audits, retain the manufacturer's test description/validation and lab's standard operating procedure if the test is proprietary or laboratory-developed.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (use when a billing provider is sending specimens to an outside lab and the payer requires this modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (used when multiple tests are performed on same day for reliability/monitoring and payer allows repetition)",
+    "QW - CLIA waived test (only if the specific proprietary assay is CLIA-waived; verify before applying)",
+    "GQ/GT - Telemedicine/remote communication add-ons are not applicable to lab tests themselves but may be relevant to associated clinical services"
+  ],
+  "frequency_limitations": "There is no universal Medicare frequency limit for PLA codes; frequency and medical necessity requirements are payer specific. Many payers limit serologic testing to clinically meaningful intervals (e.g., once during acute illness and once for convalescent serology) — check the payer’s LCD/NCD and commercial plan policies. Repeated semiquantitative testing for monitoring requires documentation of changing clinical status or justification.",
+  "typical_settings": [
+    "Independent/reference clinical laboratories",
+    "Hospital outpatient/laboratory departments",
+    "Large physician office/clinic labs that send specimens to reference labs",
+    "Public health laboratories during surveillance or outbreak investigation"
+  ]
+}

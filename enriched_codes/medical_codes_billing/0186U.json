@@ -1,0 +1,40 @@
+{
+  "code": "0186U",
+  "short_description": "Fut2 gnotyp fut2 exon 2",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0186U is a Proprietary Laboratory Analyses (PLA) molecular test code that describes genotyping of the FUT2 gene focused on exon 2 variants to determine secretor/non‑secretor status. The assay detects specific single nucleotide variants in FUT2 exon 2 that predict the functional secretion of ABO antigens in bodily fluids, reported as genotype and inferred secretor phenotype.",
+  "clinical_context": "FUT2 (fucosyltransferase 2) secretor status is associated with susceptibility or resistance to certain gastrointestinal viruses (notably norovirus and rotavirus), influences mucosal microbiome composition, and has been investigated in inflammatory bowel disease and other conditions. Testing is used when knowledge of a patient's secretor phenotype may explain recurrent or severe enteric infections, inform risk stratification in outbreak settings, or contribute to research/precision medicine evaluations. Clinical utility varies by indication and payers often consider it investigational unless a clear medical necessity is documented.",
+  "common_use_cases": [
+    "Evaluation of recurrent or severe norovirus infection to assess host susceptibility (secretor vs non‑secretor)",
+    "Investigation of unexplained, recurrent viral gastroenteritis or differential susceptibility to enteric pathogens",
+    "Support for clinical research or epidemiologic studies linking FUT2 genotype to microbiome, vaccine response, or inflammatory bowel disease phenotypes",
+    "Pre‑treatment or vaccine research studies where secretor status is an inclusion/exclusion or stratification variable"
+  ],
+  "example_scenarios": [
+    "Adult with multiple documented episodes of norovirus infection over 2 years despite standard prevention measures; provider orders FUT2 exon 2 genotyping to assess non‑secretor status as a contributor to infection pattern.",
+    "Pediatric patient hospitalized with severe rotavirus gastroenteritis prompting investigation into host susceptibility and enrollment in a clinical study evaluating vaccine response by FUT2 genotype.",
+    "Patient with recurrent chronic diarrhea and altered microbiome on stool testing where a gastroenterologist orders FUT2 genotyping to evaluate a possible genetic contributor to microbiome differences as part of a targeted management plan."
+  ],
+  "related_diagnoses": [
+    "A08.1 - Acute gastroenteropathy due to Norwalk agent (norovirus)",
+    "A08.0 - Rotaviral enteritis",
+    "K52.9 - Noninfective gastroenteritis and colitis, unspecified",
+    "K50.90 - Crohn's disease, unspecified, without complications (investigational association)",
+    "R19.7 - Diarrhea, unspecified"
+  ],
+  "billing_considerations": "0186U is a PLA/temporary molecular laboratory code; many payers treat FUT2 genotyping as molecular diagnostic testing and may require preauthorization and documentation of medical necessity. Common denials arise from classification as investigational/experimental, lack of a clear indication tied to the billed ICD‑10 code, or use for purely research purposes without clinical justification. Ensure the performing lab is CLIA‑certified and that the claim is submitted with the correct provider/lab NPI and place of service. PLA codes may not be recognized by all payers—if payer does not accept the PLA code, billing may require an alternate molecular CPT (e.g., 813XX family or 81479) per payer guidance. Check local coverage determinations (LCDs) and payer policies for genetic tests. Avoid duplicate billing for the same test; if both technical and professional components are billed separately, use TC and 26 modifiers appropriately per payer rules.",
+  "documentation_requirements": "The medical record should include: specific clinical indication linking the test to patient care (e.g., recurrent norovirus infections, enrollment in an approved clinical protocol), relevant clinical history and prior testing, ordering physician signature and date, specimen type and collection date, assay methodology (genotyping/exon sequencing) and laboratory report with variant interpretation and inferred phenotype, and evidence that results will influence patient management. For payer audits, retain CLIA certificate of the performing lab and any prior authorization or medical necessity documentation.",
+  "common_modifiers": [
+    "TC - Technical component (if billing only the lab's technical portion and payer permits splitting components)",
+    "26 - Professional component (if billing interpretation separately for providers qualifying to bill the professional component)",
+    "91 - Repeat clinical diagnostic laboratory test (for repeat testing on the same day when appropriate)",
+    "90 - Reference (if billing when a third‑party reference lab performed the test and payer requests this modifier)"
+  ],
+  "frequency_limitations": "There is no universal Medicare national frequency limit for FUT2 genotyping; however, many payers consider single‑time testing sufficient for genotype/secretor status and will deny repeated tests as not medically necessary unless there is a documented change in clinical circumstances, repeat testing due to prior test failure, or new testing methodology that changes clinical interpretation. Prior authorization may be required; consult payer LCDs and molecular testing policies for specific frequency and coverage rules.",
+  "typical_settings": [
+    "Reference clinical molecular/genetics laboratory",
+    "Hospital outpatient laboratory or academic medical center molecular lab",
+    "Specialty clinics (infectious disease, gastroenterology) ordering via outpatient specimen collection",
+    "Clinical research laboratories or translational research programs (billing and coverage differ for research)"
+  ]
+}

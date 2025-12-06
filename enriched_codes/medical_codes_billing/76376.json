@@ -1,0 +1,42 @@
+{
+  "code": "76376",
+  "short_description": "3d render w/o postprocess",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 76376 describes 3-dimensional (3D) image rendering and the associated professional interpretation/reporting derived from tomographic imaging modalities (CT, MRI, ultrasound or other volumetric studies) when the rendering is performed without additional image post-processing. It covers creation of 3D visualizations (surface/volume renderings) to aid interpretation or clinical decision-making, with a documented interpretive report by the performing professional.",
+  "clinical_context": "3D renderings are performed to improve anatomic visualization beyond standard axial, coronal and sagittal 2D images, supporting surgical planning, complex fracture assessment, vascular mapping, and congenital/anatomic anomaly evaluation. The service is intended when the 3D visualization provides additional diagnostic information or affects management beyond routine reformats and multiplanar reconstructions.",
+  "common_use_cases": [
+    "Preoperative planning for complex craniofacial or maxillofacial fractures from CT head/face",
+    "Vascular mapping for aneurysm or AVM evaluation from CTA/ MRA to guide endovascular or surgical intervention",
+    "Orthopedic surgical planning for pelvic/acetabular fractures or joint replacement templating using CT",
+    "Cardiac CT for coronary artery visualization or structural heart procedure planning",
+    "Assessment of complex congenital anomalies (e.g., airway, cardiac) to guide multidisciplinary care"
+  ],
+  "example_scenarios": [
+    "A 45-year-old male with high-energy facial trauma undergoes CT maxillofacial imaging. The radiologist generates a 3D surface rendering to delineate zygomaticomaxillary complex displacement for the operating surgeon and issues a separate interpretive report—use 76376.",
+    "A 62-year-old female with a known intracranial aneurysm has CTA brain/neck performed; a 3D volume rendering is created to demonstrate aneurysm neck morphology for endovascular treatment planning and is documented in a dedicated 3D interpretation report—use 76376.",
+    "A 70-year-old male with complex pelvic fracture from a motor vehicle collision undergoes CT pelvis. The trauma team requests 3D reconstructions to assist orthopedic fixation planning; the radiologist interprets and documents the 3D renderings separately—use 76376."
+  ],
+  "related_diagnoses": [
+    "S02.4 - Fracture of malar and maxillary bones (complex facial fracture)",
+    "S02.6 - Fracture of the orbit",
+    "I71.3 - Thoracic aortic aneurysm, ruptured/non-ruptured (aortic aneurysm/vascular lesions)",
+    "I67.1 - Cerebral aneurysm, nonruptured (intracranial aneurysm planning)",
+    "M84.4 - Pathological fracture (preoperative planning/complex bone disease)"
+  ],
+  "billing_considerations": "Payers commonly scrutinize 3D rendering codes for medical necessity and may bundle them into the primary tomographic study; many denials arise when documentation fails to show incremental diagnostic value beyond standard reformats. Confirm payer policy for separate payment — some carriers consider 3D rendering part of the CT/MR global interpretation and will not pay separately, while others allow separate professional billing when a distinct interpretation/report exists. Avoid billing 76376 and 76377 for the same data set without clear differentiation; check CCI/ED edits for bundling with the parent imaging codes. If reporting technical and professional components separately, use the appropriate TC/26 modifiers. Common denials: lack of distinct 3D report, routine use (not medically necessary), or duplicate billing for same anatomic region and same session.",
+  "documentation_requirements": "Medical record must include: indication/clinical reason for 3D rendering (referring request or clinical problem), description of the parent tomographic study (modality, date), statement that a 3D rendering was performed and the specific technique/software used, images saved to PACS or workstation identifiers, a separate interpretive report describing findings from the 3D rendering and how it affected diagnosis/management, identity/signature of interpreting physician, and correlation with 2D images. If billing TC/26 separately, document the division of technical vs professional services.",
+  "common_modifiers": [
+    "26 - Professional component (use when billing only the interpretation/report by the radiologist)",
+    "TC - Technical component (use when the facility bills only the technical work/processing and storage)",
+    "59 (or X{E,P,S,U}) - Distinct procedural service (rare; only when 3D rendering is distinctly separate from another billed service and payer allows)",
+    "76/77 - Repeat service by same/different physician (use if the 3D rendering/interpretation is legitimately repeated)"
+  ],
+  "frequency_limitations": "There is no U.S. national Medicare frequency limit specific to 76376, but payers require medical necessity for each service. Many payers will allow one 3D rendering per discrete study/anatomic region per episode of care; multiple renderings for the same study may be denied unless different anatomic regions or separate clinical indications are documented. Reimbursement policies vary—verify payer-specific rules and local coverage determinations that often constrain separate payment.",
+  "typical_settings": [
+    "Hospital outpatient radiology departments",
+    "Independent diagnostic imaging centers / outpatient imaging centers",
+    "Academic tertiary care centers (preoperative planning teams)",
+    "Ambulatory surgical centers or surgical clinics when tied to pre-op imaging consults",
+    "Radiology physician offices / teleradiology services (interpretation billed by radiologist)"
+  ]
+}

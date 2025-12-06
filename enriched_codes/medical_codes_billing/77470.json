@@ -1,0 +1,40 @@
+{
+  "code": "77470",
+  "short_description": "Special radiation treatment",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77470 describes a special radiation treatment procedure delivered by any radiation modality that is not described by other, more specific radiation therapy CPT codes. It is used for unique or technically complex radiation delivery sessions (for example intraoperative radiation therapy, certain hyperthermia adjunct treatments, total skin or total body techniques, or customized surface mold treatments) that require special equipment, positioning, or techniques.",
+  "clinical_context": "This code applies when a patient needs a non-routine radiation treatment approach because of tumor location, prior therapy, or the need to deliver radiation in the operating room or with adjunctive devices. These special treatments are used when standard external beam protocols, conventional brachytherapy, or routine fractionation are not appropriate; they can be part of definitive, adjuvant, palliative, or bridge therapy and are intended to maximize local control while limiting normal tissue exposure.",
+  "common_use_cases": [
+    "Intraoperative radiation therapy (IORT) delivered in the operating room as a single high-dose treatment to the surgical bed.",
+    "Specialized total skin electron therapy (TSET) or total body irradiation techniques that require nonstandard setup and delivery.",
+    "Adjunctive hyperthermia combined with radiation for recurrent superficial tumors where hyperthermia is delivered as a specialized session.",
+    "Application of custom surface molds or complex field shaping for superficial malignancies not covered by standard external beam codes."
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient with a recurrent soft-tissue sarcoma of the thigh undergoes tumor resection and receives a single intraoperative electron radiation boost to the tumor bed in the OR; 77470 is reported for the IORT session.",
+    "A 55-year-old patient with diffuse cutaneous T-cell lymphoma receives total skin electron therapy using a specialized six‑position technique and extended setup that is not captured by routine fractionated beam codes.",
+    "A 72-year-old patient with a locally recurrent chest wall skin metastasis receives a treatment session combining localized hyperthermia and radiation using specialized applicators not described by standard radiation therapy codes."
+  ],
+  "related_diagnoses": [
+    "C50.911 (Malignant neoplasm of unspecified site of right female breast)",
+    "C34.90 (Malignant neoplasm of unspecified part of unspecified bronchus or lung)",
+    "C44.9 (Malignant neoplasm of skin, unspecified)",
+    "C71.9 (Malignant neoplasm of brain, unspecified)",
+    "C49.9 (Malignant neoplasm of connective and soft tissue, unspecified)"
+  ],
+  "billing_considerations": "Payers vary in how they adjudicate 77470: many require prior authorization and detailed documentation because these are high-cost, atypical procedures. 77470 may be denied as bundled if the payer considers the special treatment part of a comprehensive radiation therapy course (simulation, planning, delivery) that is separately paid; check payer policy for bundling with simulation (77280–77290), dosimetry (77300–77317), and other therapy delivery codes. Confirm whether the payer requires reporting with professional (26) and technical (TC) components separately. Some payers may require unlisted codes or G‑codes in lieu of 77470 in specific situations — verify local coverage determinations. Common denial reasons include insufficient documentation of medical necessity, lack of operative/procedure notes for IORT, billing duplicate radiation delivery codes for the same session, and missing prior authorization.",
+  "documentation_requirements": "Medical record must include: specific indication and rationale for the special modality versus standard therapy; description of modality and equipment used (e.g., electron cone size, applicator type, hyperthermia device); treatment parameters (dose, fractionation, energy, field size, depth, dwell times if applicable); treatment planning/dosimetry summary; operative note for intraoperative treatments documenting dose and applicator placement; signed physician attestation that the special technique was necessary; consent and any prior authorization number when required.",
+  "common_modifiers": [
+    "26 — Professional component (use when physician bills the professional interpretation/administration separate from facility/technical component).",
+    "TC — Technical component (use when facility bills for equipment/technical portion and physician bills professional component separately).",
+    "59 — Distinct procedural service (may be used when 77470 is truly a separate session/service distinct from other radiation therapy codes on the same date; use with caution and follow payer guidance).",
+    "RT/LT — Right/Left (when applicable to laterality reporting; some payers may require laterality for surface treatments)."
+  ],
+  "frequency_limitations": "There is no universally published Medicare frequency limit for 77470, but payers commonly limit payment to appropriately indicated single-session uses (e.g., one IORT per surgical procedure) or require clear justification for repeat special treatments. Prior authorization is frequently required; repeated or serial use without documented medical necessity and outcome documentation is a common denial trigger.",
+  "typical_settings": [
+    "Hospital operating room (for intraoperative radiation therapy)",
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology center or cancer center",
+    "Specialized ambulatory surgery center with radiation capability (rare)"
+  ]
+}

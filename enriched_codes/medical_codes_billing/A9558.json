@@ -1,0 +1,39 @@
+{
+  "code": "A9558",
+  "short_description": "Xe133 xenon 10mci",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9558 is a HCPCS Level II supply code that describes Xenon-133 (Xe-133) radiopharmaceuticals billed in 10 millicurie (mCi) increments. It represents the radiopharmaceutical gas used for ventilation imaging in nuclear medicine lung ventilation studies (typically the ventilation portion of a V/Q — ventilation/perfusion — scan).",
+  "clinical_context": "Xe-133 ventilation imaging is performed as part of nuclear medicine pulmonary ventilation studies to visualize regional lung ventilation and, when combined with perfusion imaging, to evaluate for ventilation–perfusion mismatch such as that seen with pulmonary embolism. It is also used to assess regional lung function prior to lung resection, to evaluate obstructive lung disease and air trapping, and to help characterize causes of unexplained hypoxemia or dyspnea.",
+  "common_use_cases": [
+    "Ventilation portion of a V/Q study when evaluating suspected pulmonary embolism (often when CT pulmonary angiography is contraindicated)",
+    "Preoperative regional lung function assessment before lobectomy or pneumonectomy",
+    "Evaluation of regional ventilation abnormalities in COPD, asthma, or small airway disease",
+    "Pediatric ventilation studies where Tc-99m aerosol techniques are less desirable or not feasible"
+  ],
+  "example_scenarios": [
+    "An adult with sudden-onset dyspnea and contraindication to iodinated contrast (severe allergy and creatinine clearance <30 mL/min) undergoes a V/Q scan; Xe-133 is used for the ventilation portion and billed with A9558 per 10 mCi unit.",
+    "A 68-year-old with lung cancer being considered for lobectomy requires preoperative assessment of the remaining lung function; a ventilation study using Xe-133 is performed and the radiopharmaceutical is billed under A9558.",
+    "A pediatric patient with recurrent wheeze and focal air-trapping on chest radiograph is referred for a ventilation study; Xe-133 gas is used to evaluate regional ventilation and A9558 is billed for the radiopharmaceutical supplied."
+  ],
+  "related_diagnoses": [
+    "I26.9 — Pulmonary embolism without acute cor pulmonale",
+    "J44.9 — Chronic obstructive pulmonary disease, unspecified",
+    "R06.02 — Shortness of breath",
+    "J98.01 — Acute bronchospasm",
+    "Z90.2 — Acquired absence of lung (when preoperative or postoperative regional function is assessed)"
+  ],
+  "billing_considerations": "A9558 is a supply/drug HCPCS code and is billed in 10 mCi units; verify payer-specific unit rounding rules and bill the number of units corresponding to the amount dispensed/used. Radiopharmaceutical supplies may be billed by the supplier (radiopharmacy) or the facility performing the study depending on contractual arrangements — do not duplicate bill. The radiopharmaceutical is typically billed in conjunction with the nuclear medicine procedure codes for ventilation and/or perfusion studies (bill the appropriate CPT(s) for the imaging study); payers may bundle payment for radiopharmaceuticals with technical component payments in some settings (review the payer’s policy). Common denial reasons include incorrect units (billing per 1 mCi instead of per 10 mCi), missing supporting imaging procedure code, lack of documentation of dose administered, billing by both supplier and performing facility, or lack of medical necessity for repeat studies.",
+  "documentation_requirements": "Medical record should include: reason/clinical indication for the ventilation study (order), signed physician order, dose dispensed and dose administered (mCi), number of units billed (per 10 mCi), lot number and manufacturer of the radiopharmaceutical, date/time of administration, route and method of administration (Xe-133 gas delivery technique), the nuclear medicine imaging procedure code(s) performed, signed imaging report with interpretation and correlation to clinical problem, and any radiopharmacy invoice or dispensation record if requested by payer.",
+  "common_modifiers": [
+    "TC / 26 — These modifiers apply to associated CPT imaging codes to distinguish technical (TC) and professional (26) components; A9558 itself is a supply code and usually is not split with TC/26.",
+    "JW — Discarded amount of single-dose/ single-use drug (use when payer requires reporting of wasted portion of the radiopharmaceutical, per payer policy).",
+    "59 — Distinct procedural service (use on CPT procedure codes when ventilation imaging is separate and distinct from other billed services on the same day, per payer guidance)"
+  ],
+  "frequency_limitations": "There is no universal national frequency limit for A9558; frequency is governed by medical necessity and payer local coverage determinations (LCDs). Repeating a V/Q ventilation study without a clear new clinical indication may be denied; many payers require documentation of new/worsening symptoms or interval change to justify repeat imaging (often within 24–48 hours for acute workups is limited to clinically indicated repeats). Ensure documentation supports the timing and medical necessity of repeat administrations.",
+  "typical_settings": [
+    "Hospital inpatient nuclear medicine department",
+    "Hospital outpatient imaging / radiology department",
+    "Freestanding nuclear medicine or diagnostic imaging center",
+    "Radiopharmacy supplying outpatient clinics or hospitals"
+  ]
+}

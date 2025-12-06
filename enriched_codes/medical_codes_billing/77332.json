@@ -1,0 +1,40 @@
+{
+  "code": "77332",
+  "short_description": "Radiation treatment aid(s)",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77332 represents billing for radiation treatment aids — the design, fabrication or provision of custom or special devices used to facilitate delivery of therapeutic radiation (for example, custom immobilization devices, shielding, bolus, or compensators). It is intended to capture the work and materials associated with devices or aids that are not part of routine setup and that materially affect dose distribution or immobilization for radiation therapy.",
+  "clinical_context": "Radiation treatment aids are used in radiation oncology to ensure accurate, reproducible patient positioning and to modify dose distribution to target tumors while protecting normal tissues. These aids are used across a wide variety of malignancies and some non-malignant conditions when immobilization, tissue bolusing, custom shielding, or compensators are required to safely and effectively deliver the prescribed radiation therapy plan.",
+  "common_use_cases": [
+    "Fabrication and use of a custom thermoplastic immobilization mask for head and neck radiotherapy to ensure reproducible positioning and limit motion",
+    "Creation and use of a custom bolus (tissue-equivalent material) for superficial lesions (e.g., skin or post-operative chest wall) to bring dose to the surface",
+    "Construction of patient-specific shielding blocks or lead cutouts to protect critical structures during external beam treatments",
+    "Design and provision of custom compensators or compensating filters for non-standard anatomy to achieve desired dose homogeneity"
+  ],
+  "example_scenarios": [
+    "A 62-year-old with squamous cell carcinoma of the oropharynx requires daily head and neck IMRT. A custom thermoplastic mask is fabricated and used for each treatment fraction to immobilize the patient—77332 billed for the mask fabrication/service.",
+    "A 48-year-old with a superficial recurrent basal cell carcinoma on the cheek is treated with electron therapy. A custom bolus is created and placed during each treatment to ensure adequate surface dose—77332 billed for the bolus/treatment aid.",
+    "A 70-year-old receiving palliative radiotherapy for a lung tumor requires custom lead shielding to protect nearby contralateral lung tissue during select fractions—77332 billed for the custom shielding device."
+  ],
+  "related_diagnoses": [
+    "C44.9 - Skin cancer, unspecified (e.g., superficial lesions treated with bolus)",
+    "C02.9 - Malignant neoplasm of tongue, unspecified (head/neck cases needing immobilization)",
+    "C50.9 - Malignant neoplasm of breast, unspecified (postoperative chest wall bolus or shielding)",
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung (palliative/custom shielding)",
+    "C71.9 - Malignant neoplasm of brain, unspecified (stereotactic immobilization devices)"
+  ],
+  "billing_considerations": "Policies vary by payer. Some payers bundle treatment aids into the technical component of the radiation therapy delivery codes (e.g., external beam codes) or consider them included in global/multisession payments, while others reimburse 77332 separately when criteria for a custom device are met. Common denials occur when the device is considered routine (not custom), insufficiently documented, or duplicated within the global package. Verify whether the payer requires prior authorization for nonstandard devices and whether the device should be billed per course versus per fraction/session. If both professional and technical components apply, ensure correct component billing (TC/26) according to payer rules.",
+  "documentation_requirements": "Record must clearly describe the device/aids (type, why it is custom or beyond routine supplies), medical necessity linking the device to the treatment plan (how the device affects dose or immobilization), fabrication details (date, measurements, who performed the fabrication), when the device was used (treatment dates/fractions), and the responsible clinician/technician signature. Include photos or diagrams if helpful and retain ordering and consent documentation when required.",
+  "common_modifiers": [
+    "TC — Technical component, if payer requires separation of technical/professional components and the provider is billing only the technical portion",
+    "26 — Professional component, if applicable when the professional portion is billed separately",
+    "RT/LT — Right or Left side modifiers when laterality is relevant and required by payer",
+    "59 or XS — Distinct procedural service modifiers to indicate a separately identifiable service when payer guidance allows (use cautiously and only when documentation supports distinct service)"
+  ],
+  "frequency_limitations": "There is no universal CPT frequency limit; payers differ. Some allow 77332 once per course of therapy for a custom device (e.g., one mask or one custom bolus per course), others allow billing per fraction when a device is fabricated/used per session. Medicare and commercial carriers may require demonstration that the device is custom and medically necessary. Always check payer-specific frequency rules and prior authorization requirements to avoid denials.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology centers",
+    "Large physician-owned radiation therapy clinics",
+    "Academic medical centers and cancer centers where custom devices are fabricated in-house"
+  ]
+}

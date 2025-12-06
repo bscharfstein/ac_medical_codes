@@ -1,0 +1,39 @@
+{
+  "code": "0302U",
+  "short_description": "Iadna brtnla ddpcr flwg liq",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0302U is a PLA (Proprietary Laboratory Analyses) code used to report a laboratory-developed droplet digital PCR (ddPCR) assay marketed as iAdna for detection (and often quantitation) of Bartonella species DNA from a liquid specimen (e.g., plasma, whole blood). The code describes the analytic service performed by a reference or commercial molecular laboratory rather than a routine culture or serology.",
+  "clinical_context": "This test is ordered when clinicians suspect Bartonella infection (for example cat-scratch disease, bacillary angiomatosis in immunocompromised patients, or culture-negative endocarditis) and need direct molecular evidence of Bartonella DNA because serology can be insensitive or non-specific and cultures are slow or frequently negative. In patient care the assay can support diagnosis, guide antimicrobial therapy decisions, and—if quantitative—help monitor response to treatment in select cases.",
+  "common_use_cases": [
+    "Patient with regional lymphadenopathy and history of cat exposure where serology is indeterminate and clinician seeks direct pathogen detection",
+    "Immunocompromised patient (e.g., HIV) with cutaneous lesions suspicious for bacillary angiomatosis where rapid molecular confirmation is needed",
+    "Suspected culture-negative infective endocarditis where Bartonella is in the differential and blood cultures are negative",
+    "Fever of unknown origin with animal exposure and negative routine testing necessitating targeted molecular testing"
+  ],
+  "example_scenarios": [
+    "A 28-year-old with a recent cat bite presents with enlarging axillary lymph nodes; serologic Bartonella IgG is equivocal. The infectious disease physician orders 0302U (iAdna Bartonella ddPCR on plasma) to obtain direct evidence of Bartonella DNA prior to starting prolonged antibiotic therapy.",
+    "A 45-year-old HIV-positive patient presents with vascular skin lesions and systemic symptoms. Empiric therapy is considered; clinician orders the ddPCR assay to rapidly confirm Bartonella henselae infection to justify targeted therapy and to avoid unnecessary broad-spectrum agents.",
+    "A 62-year-old with prosthetic valve and negative blood cultures has persistent fevers; the cardiology team orders molecular testing including 0302U to evaluate for Bartonella as a cause of culture-negative endocarditis."
+  ],
+  "related_diagnoses": [
+    "A28.1 Bartonellosis (Bartonella infection) — use where available",
+    "I33.0 Acute and subacute infective endocarditis",
+    "R50.9 Fever, unspecified",
+    "A41.9 Sepsis, unspecified organism",
+    "B99.9 Other unspecified infectious disease (use when confirming infectious etiology)"
+  ],
+  "billing_considerations": "0302U is a PLA (U-code) that is typically billed by the performing/reference laboratory; payer policies vary widely. Common billing issues include: (1) denials for lack of documented medical necessity if chart lacks signs/symptoms or exposure history; (2) payer-specific coverage restrictions or prior authorization requirements for molecular pathogen testing; (3) possible bundling or denial when a panel or other molecular test for the same organism is billed concurrently—check payer-specific guidance for duplicate testing edits; (4) some payers require use of a specific CPT code mapping or deny PLAs if they consider the assay investigational. Confirm whether the ordering provider and performing lab are enrolled for the payer and whether the PLA code is recognized by that carrier.",
+  "documentation_requirements": "To support medical necessity and payment include: (1) clinical indication and reason for testing (symptoms, exposure history such as cat contact), (2) relevant physical exam findings (e.g., lymphadenopathy, skin lesions), (3) prior test results (negative/indeterminate serology or cultures) that justify molecular testing, (4) specimen type and collection date/time, (5) ordering provider signature/identification and date, and (6) any prior authorization or approval documentation when required by the payer.",
+  "common_modifiers": [
+    "TC — Technical component, if the lab/provider separates technical and professional components (most reference lab billing will report the global PLA without 26/TC split; check lab billing practice).",
+    "26 — Professional component, if applicable and the interpretation is billed separately from the performing lab.",
+    "91 — Repeat clinical diagnostic laboratory test (when the same test is repeated on the same day for serial monitoring and payer allows repeat reporting)."
+  ],
+  "frequency_limitations": "Many payers require documentation of change in clinical status or treatment plan for repeat testing; routine repeat testing is often not covered without clear justification. There may be limits to once-per-episode or once-per-acute-illness unless monitoring is clinically justified. Medicare and some commercial payers may explicitly list PLA codes they will or will not cover — check the current payer LCD/NCDs and the performing lab’s billing guidance for frequency and medical necessity rules.",
+  "typical_settings": [
+    "Reference or commercial molecular diagnostic laboratory (performing lab)",
+    "Hospital outpatient laboratory (sent-out testing)",
+    "Specialty infectious disease clinics (ordering site; specimen collection)",
+    "Academic medical center molecular pathology labs"
+  ]
+}

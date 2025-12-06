@@ -1,0 +1,40 @@
+{
+  "code": "Q0092",
+  "short_description": "Set up port xray equipment",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "Q0092 is a HCPCS Level II code that represents the set‑up or preparation of x‑ray equipment specifically for imaging of an implanted vascular port (port‑a‑cath) or central venous catheter. It is intended to describe the technical preparatory work for obtaining radiographic imaging related to port placement, confirmation, or evaluation rather than the imaging interpretation or the placement procedure itself.",
+  "clinical_context": "This service is performed when radiographic imaging is required to confirm the position of an implanted venous access port, to evaluate suspected port/catheter malposition or complication, or to document device integrity prior to use (for example before initiating chemotherapy). It supports safe patient care by ensuring correct device placement and identifying immediate post‑procedure complications such as pneumothorax, malposition, or kinking.",
+  "common_use_cases": [
+    "Intra‑procedural or immediate post‑procedural radiographic set‑up to confirm port or central venous catheter tip location after placement by surgery or interventional radiology.",
+    "Radiographic set‑up to evaluate suspected port malfunction, occlusion, migration, or breakage prior to device use.",
+    "Setup of portable x‑ray equipment in a non‑radiology location (e.g., OR, PACU, inpatient unit) to obtain images of a newly placed port when fixed radiology resources are not used.",
+    "Repeat imaging set‑up when additional views are required to document device position after repositioning or manipulation."
+  ],
+  "example_scenarios": [
+    "A 56‑year‑old oncology patient undergoes placement of an implanted venous port in the interventional radiology suite. After catheter placement the radiology technologist sets up portable x‑ray equipment in the IR room to obtain chest radiographs confirming catheter tip location—Q0092 is used to report the equipment setup.",
+    "A hospitalized patient with a recently placed port has difficulty flushing the device. The team requests radiographs to assess for malposition or kinking; portable x‑ray equipment is set up at bedside to obtain required imaging prior to contrast study or intervention.",
+    "Following surgical placement of a port in the operating room, the staff requires immediate post‑procedure chest x‑ray to rule out pneumothorax and confirm tip position; the OR technologist prepares and sets up the x‑ray equipment for these images."
+  ],
+  "related_diagnoses": [
+    "Encounter for vascular access device management or presence (e.g., Z45.2 or documentation of 'presence of vascular device')",
+    "Device complication or mechanical complication suspected (e.g., clinical problem codes documenting port malfunction or occlusion)",
+    "Need for central venous access for therapy (e.g., chemotherapy, long‑term antibiotics) — underlying condition necessitating port placement",
+    "Post‑procedural check for complication (e.g., clinical impression of pneumothorax or suspected catheter migration)"
+  ],
+  "billing_considerations": "Many payers consider Q0092 a technical/support charge and may bundle it into the global surgical/procedural code for port insertion (CPT codes for port placement) or into the facility's radiology technical component. Medicare and private payers differ in whether they reimburse Q0092 separately — verify individual payer policy. Common denials occur when Q0092 is billed concurrently with an imaging CPT that already includes equipment setup, when billed during the surgical global period, or when documentation does not show that a distinct equipment setup (portable x‑ray or special positioning) was required. Some payers require that the radiographic interpretation be billed separately with appropriate radiology CPT codes and that modifiers (TC/26) are applied correctly.",
+  "documentation_requirements": "Medical record must document the medical necessity for imaging of the port, location and type of port/catheter, that x‑ray equipment setup was performed (including portable vs fixed equipment), date/time and personnel performing the setup, the images obtained (views), and any findings/interpretation. If the setup was separate from a procedure, documentation should explain why the setup was not included in the procedure's global package (e.g., portable bedside imaging, additional views required). Cross‑reference the procedural note for port insertion if the imaging was performed for post‑placement confirmation.",
+  "common_modifiers": [
+    "TC — technical component when reporting only the technical portion of the imaging study (apply if payer requires separation and Q0092 represents technical work)",
+    "26 — professional component when reporting only the interpreting physician's service (use with radiology interpretation CPT code, not typically with Q0092)",
+    "59 or XU — distinct procedural service if you need to indicate the setup was a distinct service from another billed procedure (use cautiously and only when documentation supports distinctness)",
+    "LT/RT — left or right site modifiers if payer requires site‑specific reporting for device location imaging (rare for central ports but use if applicable)"
+  ],
+  "frequency_limitations": "Payers commonly limit payment to one setup charge per discrete imaging event; repeated billing on the same day without clear medical necessity and separate documented setup is likely to be denied. Many carriers will not pay Q0092 separately if it is included in the global surgical package (typical 90‑day global for port insertion) or if the imaging CPT already includes setup as part of its technical component. Always check payer‑specific medical necessity and frequency rules.",
+  "typical_settings": [
+    "Interventional radiology suite",
+    "Hospital operating room or post‑anesthesia care unit (PACU)",
+    "Hospital inpatient unit (portable radiograph at bedside)",
+    "Outpatient radiology department or ambulatory surgical center (ASC)",
+    "Physician office or infusion suite when portable imaging is required prior to device use"
+  ]
+}

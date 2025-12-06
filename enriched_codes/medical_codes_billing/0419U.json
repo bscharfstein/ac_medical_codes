@@ -1,0 +1,56 @@
+{
+  "code": "0419U",
+  "short_description": "Nrpsyc gen seq vrnt aly 13",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA 0419U describes a laboratory sequencing service that performs variant analysis of a defined 13-gene neuropsychiatric panel. The code covers the analytic sequencing (technical component) and the laboratory’s interpretive variant classification/reporting for those 13 genes as described by the test developer.",
+  "clinical_context": "This test is performed to identify pathogenic or likely pathogenic variants in genes associated with neurodevelopmental or neuropsychiatric disorders (for example intellectual disability, autism spectrum disorder, early-onset epilepsy, or syndromic neuropsychiatric presentations). Results can inform diagnosis, prognosis, family counseling, and sometimes treatment decisions or need for additional evaluations (e.g., metabolic testing, surveillance for comorbidities).",
+  "common_use_cases": [
+    "Evaluation of a child with global developmental delay and suspected genetic etiology when a targeted 13-gene neuropsychiatric panel is appropriate",
+    "Workup of early-onset or treatment-resistant epilepsy where genes on the 13-gene panel are implicated",
+    "Investigation of unexplained intellectual disability or autism spectrum disorder after initial clinical assessment",
+    "Familial testing to clarify the significance of a variant identified in a relative when the variant falls within one of the 13 genes"
+  ],
+  "example_scenarios": [
+    "A 2-year-old male with global developmental delay and hypotonia: the clinician orders the 13-gene neuropsychiatric sequencing panel to look for pathogenic variants that could explain the developmental phenotype and guide genetic counseling.",
+    "A 10-month-old infant with focal seizures unresponsive to first-line antiepileptic therapy: physician orders the 13-gene neuropsychiatric panel because several genes on the panel are known causes of early-onset epileptic encephalopathies.",
+    "A 7-year-old with autism spectrum disorder and a family history of intellectual disability: the geneticist orders the panel to detect actionable genetic findings and determine recurrence risk for the family."
+  ],
+  "related_diagnoses": [
+    "F84.0 (Autistic disorder)",
+    "R62.0 (Delayed milestone in childhood)",
+    "F70 (Mild intellectual disabilities)",
+    "G40.909 (Epilepsy, unspecified, not intractable, without status epilepticus)",
+    "F80.2 (Mixed receptive-expressive language disorder)"
+  ],
+  "billing_considerations": "0419U is a PLA (proprietary laboratory) code and generally should be billed by the performing laboratory (the lab that furnished the test). Check payer medical policies — many commercial plans and Medicare contractors have specific coverage criteria for genetic testing panels and may require prior authorization and detailed medical necessity documentation. Common denials arise from lack of documented medical necessity, billing a full panel when single-gene testing or reflex testing would be more appropriate, or submitting the test under the wrong code (some payers require gene-level CPT/HCPCS or different PLA codes). If the report contains separate professional (interpretive) and technical components billed separately, confirm payer rules for use of modifiers (see below). Avoid duplicate billing when confirmatory or reflex tests are performed — some payers bundle follow-up testing into a single payment.",
+  "documentation_requirements": "The medical record should include a clear test order, the clinical indication and relevant history (developmental milestones, seizure types/onset, family history), prior diagnostic testing and results, and documentation of informed consent for genetic testing if required by state law or institutional policy. The laboratory report must include methods (sequencing platform), scope (genes analyzed), detected variants with standardized nomenclature (HGVS), variant classification per ACMG guidelines, interpretation of clinical significance, recommendations for follow-up (segregation or parental testing), and CLIA certification information. For coverage/payer audits, include notes supporting medical necessity and any prior authorization approvals.",
+  "common_modifiers": [
+    {
+      "modifier": "26",
+      "when_to_use": "Professional component — used if the laboratory bills separately for the interpretive component and the payer requires separation between technical and professional components."
+    },
+    {
+      "modifier": "TC",
+      "when_to_use": "Technical component — used when the performing lab bills only the technical (analytic) portion and the professional interpretation is billed separately by another entity."
+    },
+    {
+      "modifier": "90",
+      "when_to_use": "Reference laboratory — used when a service is performed by a laboratory other than the billing provider (payer-specific acceptance varies)."
+    },
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic laboratory test — used when a repeat of the same test is medically necessary within a short timeframe (verify payer policy before use)."
+    },
+    {
+      "modifier": "59",
+      "when_to_use": "Distinct procedural service — rarely used for lab tests but may be used in select cases to indicate distinct services when multiple lab procedures are billed together (use with caution and payer guidance)."
+    }
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer. Many commercial and Medicare contractors will require documentation that testing is medically necessary and may limit panel testing to a single lifetime evaluation for a given indication unless new clinical information justifies repeat testing. Some payers consider broad neuropsychiatric gene panels investigational; prior authorization is commonly required. Always check individual payer policies for limitations, required indications, and pre-authorization processes.",
+  "typical_settings": [
+    "Reference or specialty clinical molecular diagnostic laboratory",
+    "Hospital outpatient laboratory (academic medical center)",
+    "Genetics clinic or medical genetics laboratory",
+    "Large commercial/centralized testing laboratory that performs complex molecular diagnostics"
+  ]
+}

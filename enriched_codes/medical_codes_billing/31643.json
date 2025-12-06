@@ -1,0 +1,39 @@
+{
+  "code": "31643",
+  "short_description": "Diag bronchoscope/catheter",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 31643 is reported for a diagnostic bronchoscopy procedure that includes use of a catheter for aspiration or instillation through the bronchoscope (for example, bronchoalveolar lavage or targeted airway aspiration). It represents a diagnostic endoscopic evaluation of the tracheobronchial tree in which a catheter is introduced through the bronchoscope to obtain samples or clear secretions rather than perform therapeutic interventions or tissue biopsy.",
+  "clinical_context": "This service is performed to directly visualize the airways and obtain lower respiratory tract specimens (lavage, brushings, or directed aspirates) to diagnose infectious, inflammatory, or neoplastic processes; to evaluate unexplained respiratory symptoms such as persistent cough, hemoptysis, or radiographic lung lesions; and to assist in staging or workup of suspected lung disease. It plays a key role when noninvasive testing (sputum culture, imaging) is nondiagnostic or when sampling of the distal airways/alveoli is required.",
+  "common_use_cases": [
+    "Bronchoalveolar lavage (BAL) to evaluate suspected pneumonia, opportunistic infections (e.g., PCP) in immunocompromised patients",
+    "Airway aspiration for microbiology in a patient with persistent infiltrates and negative sputum cultures",
+    "Diagnostic sampling for interstitial lung disease workup when high-resolution CT and noninvasive tests are inconclusive",
+    "Evaluation of hemoptysis to localize bleeding and obtain samples for cytology/microbiology (when no therapeutic intervention such as embolization is performed)"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with progressive shortness of breath and diffuse ground-glass opacities on CT after empirical antibiotics; bronchoscopic BAL is performed using a catheter through the flexible bronchoscope to obtain lavage fluid for bacterial, fungal, AFB, and cytology testing.",
+    "A 45-year-old HIV-positive patient with fever, worsening hypoxia, and negative sputum studies; diagnostic bronchoscopy with catheter-directed aspiration (BAL) is performed to obtain specimens to rule out Pneumocystis jirovecii and other opportunistic infections."
+  ],
+  "related_diagnoses": [
+    "J18.9 - Pneumonia, unspecified organism",
+    "R04.2 - Hemoptysis",
+    "J84.10 - Pulmonary fibrosis, unspecified (or other interstitial lung disease codes e.g., J84.9)",
+    "R91.8 - Other nonspecific abnormal finding of lung field (abnormal chest imaging)",
+    "C34.9 - Malignant neoplasm of bronchus and lung, unspecified (when sampling for suspected malignancy)"
+  ],
+  "billing_considerations": "Verify payer-specific coding rules: diagnostic bronchoscopy with lavage/catheter is often separate from biopsy or therapeutic bronchoscopy codes — do not report 31643 if a more specific bronchoscopy code (e.g., with transbronchial biopsy or removal of foreign body) applies. Many payers bundle bronchoscopy-related respiratory specimen processing/transport or pathology interpretation; ensure those are billed separately only when payable. Common denials occur when documentation does not support medical necessity, when the wrong bronchoscopy code is chosen (e.g., using a therapeutic or biopsy code instead), or when specimen handling/lab charges lack appropriate linkage. If multiple distinct bronchoscopic procedures are performed the same day, use appropriate modifiers and check payer bundling edits (often multiple bronchoscopic services are considered part of the same encounter).",
+  "documentation_requirements": "The medical record must document the clinical indication/medical necessity, pre-procedure evaluation and informed consent, type of bronchoscope used (flexible vs rigid), explicit description that a catheter was introduced and the purpose (lavage, aspiration), volumes instilled/returned for BAL, specimens collected and to whom they were sent (microbiology, cytology, pathology), findings, any complications, and post-procedure instructions. If performed with sedation/anesthesia, document anesthesia type and provider. Link documentation to diagnosis codes supporting the procedure’s necessity.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable E/M service on same day (when an E/M that meets criteria was provided)",
+    "59 or XS - Distinct procedural service (when this bronchoscopy is distinct from another bronchoscopic procedure performed same day and payer requires modifier for separate payment)",
+    "76/77 - Repeat procedure by same/different physician (if procedure is repeated within the same or subsequent encounter)",
+    "26/TC - Professional and technical components apply only if billing split services are allowed by facility/payer (rare for bronchoscopy; generally facility bills TC and physician bills professional component)"
+  ],
+  "frequency_limitations": "There is no universal CPT frequency limit for diagnostic bronchoscopy; medical necessity must be documented for repeat procedures. Medicare and many commercial payers may require prior authorization for bronchoscopic procedures in certain clinical contexts (e.g., staging/diagnostic workup for malignancy) and may scrutinize repeat procedures without new clinical findings. Check local coverage determinations (LCDs) for specific criteria and any limits on repeat BAL or bronchoscopic sampling.",
+  "typical_settings": [
+    "Hospital inpatient (ICU or ward) for unstable or acutely ill patients",
+    "Hospital outpatient department (endoscopy suite) for elective diagnostic bronchoscopies",
+    "Ambulatory Surgical Center (ASC) when permitted by payer/local rules",
+    "Pulmonary procedure suite/bronchoscopy suite in a physician clinic or academic center"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "78468",
+  "short_description": "Heart infarct image (ef)",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78468 describes a nuclear medicine myocardial imaging study performed to identify myocardial infarction/viability and to quantify ventricular function (ejection fraction and/or wall motion). The study is typically performed using gated radionuclide techniques (e.g., gated SPECT or MUGA) to provide both perfusion/viability information and objective EF measurement.",
+  "clinical_context": "This service is used when clinicians need objective assessment of myocardial perfusion/viability and quantitative left ventricular function. Indications include evaluation after acute myocardial infarction, assessment of myocardial viability prior to revascularization, monitoring cardiotoxicity from chemotherapy, and assessment of unexplained heart failure or cardiomyopathy. Results inform decisions about reperfusion, revascularization, device therapy, and medical management.",
+  "common_use_cases": [
+    "Assessment of myocardial viability in a patient with chronic ischemic cardiomyopathy being evaluated for revascularization (CABG or PCI).",
+    "Evaluation of extent of infarction and quantification of left ventricular ejection fraction following an acute myocardial infarction.",
+    "Baseline and follow-up EF monitoring in a patient receiving potentially cardiotoxic chemotherapy (e.g., anthracyclines).",
+    "Investigation of new or worsening heart failure to determine systolic function and contribution of prior infarction to dysfunction."
+  ],
+  "example_scenarios": [
+    "A 62-year-old male presents 2 weeks after STEMI with persistent LV dysfunction on echo; cardiology orders a gated nuclear perfusion/viability study to determine viable myocardium and measure exact EF prior to CABG scheduling.",
+    "A 48-year-old female about to start doxorubicin chemotherapy receives a baseline MUGA/gated SPECT study to establish ejection fraction; repeat studies are ordered every 3 months to monitor cardiotoxicity.",
+    "A 75-year-old patient with progressive dyspnea and an inconclusive echocardiogram undergoes a radionuclide gated perfusion study to quantify EF and detect prior silent infarction that may explain reduced function."
+  ],
+  "related_diagnoses": [
+    "I21.09 - ST elevation (STEMI) myocardial infarction of other coronary sites",
+    "I21.3 - ST elevation (STEMI) myocardial infarction of unspecified site",
+    "I50.9 - Heart failure, unspecified",
+    "I25.110 - Atherosclerotic heart disease of native coronary artery with unstable angina",
+    "I42.0 - Dilated cardiomyopathy"
+  ],
+  "billing_considerations": "Verify payer-specific guidance: this nuclear cardiology service is often payable with separate payment for radiopharmaceuticals (HCPCS) and may be reported with professional (26) and technical (TC) components as appropriate. Do not duplicate-bill other myocardial perfusion CPT codes for the same session; stress-only or rest-only studies use distinct CPT codes and bundling rules apply. Common denials arise from lack of documented medical necessity, missing or unclear documentation of EF or images, improper use of modifiers (e.g., billing both 26 and TC when the provider performed both components without appropriate split billing), or failure to obtain prior authorization when required. Inpatient claims may be bundled into the DRG; check status indicator rules for outpatient facility billing.",
+  "documentation_requirements": "Order and clinical indication (reason for test), relevant history (MI, angina, heart failure, chemotherapy), description of procedure performed (gated SPECT or MUGA, rest/stress, pharmacologic or exercise stress), radiopharmaceutical name and dose and injection times, acquisition protocol, quantitative EF and wall motion results with numerical value and method of calculation, comparison to prior studies if available, signed final interpretive report by the reading physician, and any complications or limitations of the study.",
+  "common_modifiers": [
+    "26 - Professional component: used when reporting the physician's interpretation/reading only",
+    "TC - Technical component: used when reporting facility, equipment, technologist services and radiopharmaceutical (if payer requires split billing)",
+    "59 - Distinct procedural service: rarely used; only if another distinct procedure was performed the same day and is not normally bundled (use cautiously and per payer guidance)",
+    "76/77 - Repeat procedure by same/other physician: if the study is legitimately repeated the same day due to technical failure or other valid reason (document reason)"
+  ],
+  "frequency_limitations": "No universal Medicare frequency rule; medical necessity must be documented for each repetition. Many payers require prior authorization for repeated studies within short intervals. For chemotherapy monitoring, baseline and periodic follow-up (often every 3 months while on therapy) are commonly accepted but must be justified. Repeat imaging shortly after prior study without clear clinical change or documentation is a frequent cause of denial.",
+  "typical_settings": [
+    "Hospital outpatient imaging / nuclear medicine department",
+    "Freestanding imaging centers / cardiology outpatient centers with nuclear capability",
+    "Inpatient hospital (when clinically indicated, though may be bundled into DRG)",
+    "Cardiology offices / clinics that maintain nuclear medicine capability or mobile MUGA services"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "code": "0510U",
+  "short_description": "Onc pncrtc ca alg alys 16gen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0510U is a Proprietary Laboratory Analyses (PLA) code describing a multigene (16-gene) oncology algorithm assay performed on pancreatic tumor tissue (or validated specimen type) that generates a composite score or risk category to inform prognosis and/or treatment selection. The code captures the analytic service (molecular profiling + algorithmic interpretation) provided by a single laboratory provider rather than a panel of independent single-gene tests.",
+  "clinical_context": "This assay is used in the management of patients with suspected or confirmed pancreatic adenocarcinoma to refine prognostic estimates and help guide decisions about neoadjuvant or adjuvant systemic therapy, intensity of surveillance, or suitability for clinical trials. It supplements pathology and staging information by providing molecular risk stratification that may change clinical management when standard clinicopathologic data are insufficient.",
+  "common_use_cases": [
+    "Newly diagnosed, resectable pancreatic adenocarcinoma where results may influence choice or timing of adjuvant vs neoadjuvant therapy.",
+    "Post‑surgical (post‐resection) risk stratification to inform adjuvant chemotherapy intensity and surveillance schedule.",
+    "Patients with borderline resectable disease being evaluated for neoadjuvant therapy to estimate expected response or prognosis.",
+    "Clinical trial screening or enrollment where molecular risk strata are part of eligibility or stratification criteria."
+  ],
+  "example_scenarios": [
+    "A 64‑year‑old patient with biopsy‑proven pancreatic head adenocarcinoma (clinical stage IIB) planned for pancreaticoduodenectomy — provider orders the 16‑gene algorithm on the diagnostic biopsy to assess recurrence risk and to determine whether neoadjuvant chemotherapy should be offered prior to surgery.",
+    "A 58‑year‑old patient status post distal pancreatectomy with pathology showing T2N1 pancreatic adenocarcinoma — the oncologist orders the assay on the surgical specimen to refine prognosis and decide between standard adjuvant therapy versus intensified regimens or clinical trial enrollment."
+  ],
+  "related_diagnoses": [
+    "C25.9 - Malignant neoplasm of pancreas, unspecified",
+    "C25.4 - Malignant neoplasm of tail of pancreas",
+    "C25.0 - Malignant neoplasm of head of pancreas",
+    "Z85.07 - Personal history of malignant neoplasm of pancreas",
+    "C25.1 - Malignant neoplasm of body of pancreas"
+  ],
+  "billing_considerations": "0510U is billed as a single PLA laboratory code. Payers vary widely in coverage — many require documented medical necessity and prior authorization; some private payers and Medicare contractors may consider it investigational and deny. Do not bill as multiple single‑gene CPT codes in addition to this PLA for the same specimen unless separate, separately reportable tests were performed. Common denials arise from missing or non‑specific diagnosis codes, lack of documentation that results will affect management, missing pathology confirming pancreatic malignancy, or use of specimen types not validated by the performing lab. Check payer-specific rules for reimbursement, use the performing laboratory's billing NPI and CLIA number when applicable, and confirm whether the lab will bill as a reference lab (modifier -90 may be required by some payers).",
+  "documentation_requirements": "Medical record must include: (1) a clear order for the specific test with clinical indication, (2) pathology report or biopsy confirming pancreatic malignancy (or clinical justification if pre‑pathology), (3) specimen type and date of collection and processing verification, (4) documentation of how results will be used to guide treatment (e.g., decision point for adjuvant/neoadjuvant therapy or trial eligibility), (5) the laboratory report with algorithm score/interpretation, and (6) any signed patient consent required by the performing laboratory or institution. Retain communication notes showing the result informed the care plan to support medical necessity.",
+  "common_modifiers": [
+    "-90: Reference (outside) laboratory (used when test is performed by an outside/reference lab and payer requires this modifier).",
+    "-91: Repeat clinical diagnostic laboratory test (used when the same test is repeated on the same day/encounter and payer accepts modifier for repeats).",
+    "-59: Distinct procedural service (rare for lab services; may be used only in unusual situations to indicate a distinct test if payer requires distinct coding rationale)."
+  ],
+  "frequency_limitations": "Frequency limits are payer‑dependent. Many payers restrict multigene prognostic/predictive assays to a single test per diagnostic/treatment decision or once per 12 months unless a clear clinical rationale for repeat testing is documented (e.g., new biopsy after disease progression). Medicare contractors may have local coverage guidance or deem the assay investigational; prior authorization is common. Document explicit medical necessity for repeats or short‑interval testing.",
+  "typical_settings": [
+    "Independent/reference clinical molecular laboratory (sent-out testing)",
+    "Hospital outpatient laboratory / pathology department (if lab performs test in‑house)",
+    "Comprehensive cancer center or academic medical center (ordering provider, but testing often sent to reference lab)",
+    "Oncology clinic (specimen collection and order; testing performed offsite)"
+  ]
+}

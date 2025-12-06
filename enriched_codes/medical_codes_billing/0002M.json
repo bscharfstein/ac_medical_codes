@@ -1,0 +1,40 @@
+{
+  "code": "0002M",
+  "short_description": "Liver dis 10 assays w/ash",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0002M is a clinical laboratory panel code that represents a bundled multianalyte assay consisting of 10 individual liver-related tests (a 10‑assay liver disease panel) reported as a single service. The panel typically combines routine liver chemistries, markers of hepatic synthetic function and additional biomarkers associated with inflammation or fibrosis into one reported test (often with algorithmic interpretation or a composite score).",
+  "clinical_context": "This panel is performed to evaluate, risk‑stratify, or monitor patients with known or suspected liver disease — for example to assess the presence and severity of hepatic inflammation, cholestasis, synthetic dysfunction or fibrosis. It is used as a noninvasive alternative or complement to imaging and liver biopsy for diagnosis, treatment planning (for example prior to antiviral or antifibrotic therapy), and serial monitoring of disease progression or treatment response.",
+  "common_use_cases": [
+    "Initial workup of unexplained abnormal liver tests (eg, elevated transaminases or bilirubin)",
+    "Evaluation and staging of chronic liver diseases such as nonalcoholic fatty liver disease (NAFLD)/NASH or chronic viral hepatitis",
+    "Baseline assessment before initiation of potentially hepatotoxic medications or antiviral therapy",
+    "Monitoring progression of known chronic liver disease or response to therapy to avoid or delay biopsy"
+  ],
+  "example_scenarios": [
+    "A 52‑year‑old patient presents with incidental ALT and AST elevation on routine labs; the clinician orders the 10‑assay liver panel to characterize liver injury pattern and assess fibrosis risk before further imaging or referral.",
+    "A 60‑year‑old patient with obesity, type 2 diabetes and suspected NASH undergoes the 10‑assay liver panel to help determine degree of inflammation/fibrosis and guide lifestyle and therapeutic decisions.",
+    "A 48‑year‑old patient with chronic hepatitis C is evaluated prior to antiviral therapy; the 10‑assay panel is ordered as a baseline assessment of liver function and fibrosis risk."
+  ],
+  "related_diagnoses": [
+    "K76.0 - Fatty (change of) liver, not elsewhere classified (NAFLD)",
+    "K75.81 - Nonalcoholic steatohepatitis (NASH)",
+    "K74.60 - Unspecified cirrhosis of liver",
+    "B18.2 - Chronic viral hepatitis C",
+    "R74.0 - Nonspecific elevation of levels of transaminase and lactic acid dehydrogenase"
+  ],
+  "billing_considerations": "This is a laboratory panel code typically billed by the performing laboratory. Key billing issues: do not bill the panel and individual component CPT codes for the same analytes separately (risk of duplicate billing and NCCI edits). Some payers require prior authorization or specific clinical indications for coverage; Medicare contractors/payers may have local coverage determinations about noninvasive fibrosis testing. Modifier use (eg, TC/26, 90, 91) must reflect the actual service situation. Common denials arise from lack of documented medical necessity, billing both panel and single analyte codes, incorrect place-of-service or specimen source, or missing prior authorization.",
+  "documentation_requirements": "The medical record must include a signed order for the test, clinical indication or symptoms supporting medical necessity (eg, abnormal LFTs, diagnosis code), date/time and source of specimen, test result report, and any professional interpretation if applicable. Documentation should also show how the result affected patient management when audited (eg, therapy initiation, referral, avoidance of biopsy). Retain the lab report and chain‑of‑custody/collection details per CLIA/payer rules.",
+  "common_modifiers": [
+    "TC (Technical Component) — when billing only the laboratory's technical component",
+    "26 (Professional Component) — when billing only the interpretive/professional component (rare for most automated panels)",
+    "90 (Reference laboratory) — when testing is performed by an outside laboratory and the billing entity is different",
+    "91 (Repeat clinical diagnostic laboratory test) — when a repeat test is clinically necessary within a short interval (document reason for repeat)"
+  ],
+  "frequency_limitations": "Frequency and medical necessity limits vary by payer. Many payers will require clinical justification for repeat testing within short intervals (commonly scrutinized if repeated within 30 days). Prior authorization may be required for routine monitoring or screening indications. Medicare Advantage and commercial plans may have specific policies limiting use for screening without documented abnormal LFTs or risk factors.",
+  "typical_settings": [
+    "Reference/independent clinical laboratory (most common)",
+    "Hospital outpatient laboratory",
+    "Large physician group or hospital clinic laboratory (if CLIA certified for high‑complexity testing)",
+    "Specialty clinics (hepatology, infectious disease) that send specimens to reference labs"
+  ]
+}

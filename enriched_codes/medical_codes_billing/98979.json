@@ -1,0 +1,40 @@
+{
+  "code": "98979",
+  "short_description": "Rtm tx mgmt 1st 10 min",
+  "category": "Physical/Occupational Therapy & Speech-Language Pathology",
+  "detailed_description": "CPT 98979 is a time-based code for remote therapeutic monitoring (RTM) treatment management representing the first unit of clinician time (10 minutes) in a calendar month spent by a physician, therapist, or qualified clinical staff reviewing RTM therapy data and delivering interactive patient/caregiver communication related to a therapeutic regimen. It covers management activities based on remotely collected non-physiologic therapy-related data (for example, therapeutic exercise adherence, range-of-motion, or respiratory therapy metrics) and includes interpretation of the data, clinical decision-making and real-time or synchronous interaction with the patient/caregiver to adjust the treatment plan.",
+  "clinical_context": "RTM treatment management is used when a patient is prescribed a home-based therapeutic program (musculoskeletal, speech/respiratory, or other therapy-focused interventions) and data about adherence, performance, or function are collected remotely by a device or app. The clinician reviews that information, determines whether the therapy plan needs modification, and communicates with the patient/caregiver to provide instruction, progression, or troubleshooting. This supports continuity of care, improves adherence, and helps avoid in-person visits when remote adjustments suffice.",
+  "common_use_cases": [
+    "Post-operative knee rehabilitation where a wearable/home device reports range of motion and exercise completion; clinician reviews data and adjusts home exercise prescription.",
+    "Chronic low back pain remote exercise program where motion sensors report activity/adherence; clinician provides coaching and progression via phone/teleconference.",
+    "Home respiratory muscle training for COPD where a device records therapy sessions and the clinician modifies training intensity or technique after review and discussion with the patient.",
+    "Speech-language therapy for dysphagia where home practice adherence and swallow-exercise metrics are transmitted and the therapist provides remote retraining/instructions."
+  ],
+  "example_scenarios": [
+    "A 58-year-old patient 3 weeks after total knee arthroplasty uses a home ROM sensor that transmits daily motion and exercise compliance. The treating PT spends 12 minutes in the month reviewing the transmitted reports, identifies limited flexion progress, and conducts a 6-minute phone call to instruct on technique modification and progression—98979 billed for the first 10 minutes (and an additional unit if payer recognizes add-on for the extra time).",
+    "A 45-year-old with chronic low back pain enrolled in a remote therapeutic exercise program transmits adherence and repetition counts. The clinician spends 10 minutes reviewing the data and then performs a synchronous 8-minute video visit to cue corrective movement patterns; 98979 is used to report the first 10 minutes of RTM treatment management that month.",
+    "An adult post-stroke patient using a speech therapy app that captures daily swallow-exercise completion. The SLP reviews the month’s logs for 18 minutes, identifies poor adherence, and calls the caregiver to re-educate and adjust the home program—bill 98979 for the first 10 minutes and the appropriate additional-unit code if supported by the payer for the extra time."
+  ],
+  "related_diagnoses": [
+    "M17.11 - Unilateral primary osteoarthritis, right knee (post-op knee therapy/ROM monitoring)",
+    "M54.5 - Low back pain (remote exercise adherence monitoring)",
+    "J44.9 - Chronic obstructive pulmonary disease, unspecified (respiratory therapeutic monitoring)",
+    "R13.10 - Dysphagia, unspecified (speech/swallow RTM therapy)",
+    "M25.561 - Pain in right knee (therapy management and home exercise monitoring)"
+  ],
+  "billing_considerations": "Verify payer policy before billing: RTM treatment-management codes are time-based and typically require an order, qualified data from an RTM-capable device or software, and documented interactive communication with the patient/caregiver. Some payers require that device-supply RTM codes or monthly device payments meet a minimum number of days with data transmission (commonly cited is 16 days/30 days for device supply codes) — confirm whether similar thresholds apply to treatment-management codes. 98979 is often the initial time unit; additional time is reported with the specified add-on code (check the CPT descriptor for the correct add-on code number and allowed increment). Common denials arise from lack of documented time, absence of interactive communication, missing device data logs, missing physician/therapist order, or billing the treatment-management code on the same date as other services without documentation of a separately identifiable service.",
+  "documentation_requirements": "Include a written order for RTM with indication and objectives; device set-up/patient education note; therapy plan of care specifying measurable goals; device/system-generated data summaries (dates, timestamps, metrics) showing transmitted therapy-related data; clinician time logs (start/end times or total time spent) linking the activity to RTM review; documentation of the interactive communication (mode, participants, content, clinical decisions, and any change to therapy); and monthly service notes tying the service to medical necessity. Maintain device vendor records and interoperability logs when used to substantiate data transmission.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable E/M service on the same day (use when a face-to-face E/M is performed the same day and RTM time is distinct and separately documented)",
+    "59 or XS/XP/XU (if necessary to indicate a distinct procedural service where payer requires it) - use cautiously and only when documentation supports distinctness",
+    "95 - Synchronous telemedicine service via a real-time interactive audio and video telecommunications system (some payers apply this to telehealth interactions related to RTM, but Medicare does not consider RTM a telehealth POS service — verify payer guidance)"
+  ],
+  "frequency_limitations": "Payers vary. Many commercial and Medicare Advantage plans allow reporting of the initial RTM treatment-management unit once per calendar month with additional units for extra time as specified by CPT and payer policy. Device-supply RTM codes frequently have monthly limitations and may require a minimum number of days with transmitted data (commonly 16/30) to be billable; confirm whether payers apply the same requirement to treatment-management codes. Medical necessity documentation must support ongoing monthly management. Always verify whether a payer allows the code for the therapist type (PT/OT/SLP) submitting the claim.",
+  "typical_settings": [
+    "Outpatient rehabilitation/physical therapy clinics",
+    "Speech-language pathology outpatient services and telepractice",
+    "Hospital outpatient therapy departments",
+    "Home health agencies or home-based therapy programs",
+    "Ambulatory physician offices that manage remote therapy programs"
+  ]
+}

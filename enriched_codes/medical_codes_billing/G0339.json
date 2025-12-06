@@ -1,0 +1,39 @@
+{
+  "code": "G0339",
+  "short_description": "\"Robot lin-radsurg com, first\"",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "G0339 is a Medicare HCPCS G‑code that describes the initial session (first fraction or first day) of robotic linear accelerator radiosurgery/radiotherapy delivered as a complete course of treatment (this generally includes the planning and delivery components associated with the first treatment). It is used to report robotic, frameless stereotactic radiosurgery/radiotherapy delivered with a robotic linear accelerator system (for example, CyberKnife-type delivery) when billed under Medicare reporting conventions.",
+  "clinical_context": "This code is used in the context of stereotactic radiosurgery (SRS) or stereotactic body radiotherapy (SBRT) delivered via a robotic linear accelerator system. The procedure provides highly conformal, image‑guided, high‑dose radiation in one or a few fractions to small targets (intracranial lesions, spinal metastases, selected extracranial tumors) when surgery is not indicated or as an adjunct to systemic therapy. It plays a role in local tumor control, palliation of symptoms (pain, neurologic deficits), and in some curative or oligometastatic treatment strategies.",
+  "common_use_cases": [
+    "Single‑fraction stereotactic radiosurgery for a solitary brain metastasis using a robotic linear accelerator system.",
+    "Stereotactic body radiotherapy (SBRT) delivered with robotic tracking for a small primary lung tumor in a medically inoperable patient (first treatment day billed as G0339).",
+    "Delivering the first fraction of robotic SBRT to a painful vertebral metastasis with real‑time tracking for spine stabilization and pain control."
+  ],
+  "example_scenarios": [
+    "An adult patient with a 2.5 cm solitary metastatic lesion in the right parietal lobe (diagnosed as C79.31) is not a surgical candidate because of comorbidities; the radiation oncology team prescribes single‑fraction robotic stereotactic radiosurgery. The radiation center documents simulation, planning, target volumes, and delivers the first/only fraction and bills G0339 for the course.",
+    "A patient with a 1.8 cm primary non‑small cell lung carcinoma (T1N0M0, C34.90) who is medically inoperable is treated with robotic SBRT in 3 fractions. The facility bills G0339 for the first fraction and G0340 for each subsequent fraction as required by the payer's guidance.",
+    "A patient with painful thoracic vertebral metastasis (secondary malignant neoplasm of bone, C79.51) undergoes CT simulation with fiducial placement and image‑guided robotic radiosurgery; the center documents the treatment plan and delivers fraction 1, reporting G0339."
+  ],
+  "related_diagnoses": [
+    "C79.31 - Secondary malignant neoplasm of brain (brain metastasis)",
+    "C71.9 - Malignant neoplasm of brain, unspecified",
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung",
+    "C79.51 - Secondary malignant neoplasm of bone (including spine metastasis)",
+    "G50.0 - Trigeminal neuralgia (when radiosurgery is used for functional disorders)"
+  ],
+  "billing_considerations": "Payers vary in recognition of G‑codes; Medicare uses G0339 for the first session of robotic linac radiosurgery and typically uses a companion G‑code (e.g., G0340) for subsequent fractions — verify local Medicare carrier guidance. G0339 often represents a global/complete course component (includes planning and intrafraction tracking) so do not duplicate bill separate planning or delivery CPT codes that are considered bundled by the payer. Common denial reasons: lack of prior authorization when required, billing G0339 when payer expects CPT radiosurgery codes (77371/77373) or when documentation does not support use of robotic linac technology, failure to bill subsequent fractions with the correct follow‑on code, or missing proof that the service was a robotic linac delivery. Always check commercial payer, Medicare Administrative Contractor (MAC), and local coverage determinations for specific bundling, auditing, or pricing rules.",
+  "documentation_requirements": "Medical record must include: indication/medical necessity for radiosurgery (diagnosis and staging), consultation and informed consent, CT/MRI simulation images and any fiducial placement notes, detailed radiation treatment plan (target volumes, margins, prescribed dose and fractionation), immobilization and tracking method (robotic tracking details), treatment delivery record (dose delivered, images used for guidance, intra‑fraction tracking logs), physics chart check and quality assurance, date of service and identity of treating radiation oncologist. If a payer requires, include prior authorization/coverage approval documentation.",
+  "common_modifiers": [
+    "26 (Professional component) — if payer requires separation of professional and technical components and they are reported separately (verify payer policy since many G‑codes are global).",
+    "TC (Technical component) — when only the technical component is being billed and payer allows split billing.",
+    "59 (Distinct procedural service) — rarely used; may be applied when billing another distinct service on the same day (use with caution and follow NCCI guidance).",
+    "GA/GY/GZ — payer‑specific modifier for waiver of liability/medically necessary/service denied or expected denial (use per payer rules)."
+  ],
+  "frequency_limitations": "Medicare/payer rules generally treat G0339 as the code for the initial fraction/session of a robotic linac radiosurgery course; subsequent fractions are reported with the appropriate follow‑on G‑code(s) (e.g., G0340). Payers may limit the number of fractions allowable per course or require documentation of fractionation/intended total dose; prior authorization is frequently required for radiosurgery/SBRT. Repeating the same G0339 within the same course is typically not allowed.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology center / outpatient cancer center",
+    "Academic medical center / tertiary care radiation oncology clinic",
+    "Specialized radiosurgery centers (certain centers that operate robotic linear accelerator systems)"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "0242U",
+  "short_description": "Trgt gen seq alys pnl 55-74",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0242U is a proprietary laboratory analysis (PLA) code for a targeted genomic sequencing panel that sequences and analyzes a defined set of genes (panel size indicated as 55–74 genes) using next‑generation sequencing methods to detect single nucleotide variants, small insertions/deletions, selected copy number alterations and/or gene fusions relevant to oncology. The code represents the billed laboratory assay (analytic and interpretive services) performed on a clinical specimen (tumor tissue or plasma/cfDNA) to identify actionable somatic variants.",
+  "clinical_context": "This targeted NGS panel is performed to molecularly profile a patient’s tumor to identify driver mutations, resistance mutations, and other genomic alterations that inform targeted therapy selection, prognostic assessment, eligibility for biomarker‑driven clinical trials, and treatment planning in solid tumors. It is used when more limited single‑gene testing is insufficient or when a broad panel increases the chance of finding actionable alterations that will change management.",
+  "common_use_cases": [
+    "Initial molecular profiling of advanced or metastatic solid tumors (e.g., non‑small cell lung cancer, colorectal cancer, melanoma) to guide targeted therapy selection.",
+    "Tumor profiling at progression to detect acquired resistance mutations after targeted therapy (e.g., EGFR T790M or other resistance variants).",
+    "Comprehensive genomic assessment when multiple genes could influence therapy decisions or clinical trial eligibility instead of serial single‑gene testing.",
+    "Testing of recurrent or metastatic disease to determine therapeutic options when prior testing was limited or unavailable."
+  ],
+  "example_scenarios": [
+    "A 64‑year‑old patient with newly diagnosed metastatic non‑small cell lung adenocarcinoma who requires broad genomic profiling to identify EGFR, ALK, ROS1, BRAF, MET, RET and other actionable alterations for first‑line targeted therapy or trial enrollment.",
+    "A 58‑year‑old patient with metastatic colorectal cancer whose earlier testing was limited to KRAS/NRAS; clinician orders a broader 55–74 gene panel to evaluate for BRAF V600E, HER2 amplifications, NTRK fusions, and other actionable alterations to consider targeted agents or trials.",
+    "A 47‑year‑old patient with recurrent ovarian carcinoma after platinum therapy where a broad panel is ordered to identify mutations that may confer sensitivity to PARP inhibitors or other targeted treatments."
+  ],
+  "related_diagnoses": [
+    "C34.90 – Malignant neoplasm of unspecified bronchus or lung",
+    "C18.9 – Malignant neoplasm of colon, unspecified",
+    "C50.912 – Malignant neoplasm of unspecified site of right female breast",
+    "C56.9 – Malignant neoplasm of ovary, unspecified",
+    "C43.9 – Malignant melanoma of skin, unspecified"
+  ],
+  "billing_considerations": "0242U is billed as a standalone PLA molecular laboratory code; verify payer coverage policies (MolDx/LCDs, commercial policies) because many payers require documentation of medical necessity (e.g., advanced/metastatic disease or results that will alter management) and prior authorization. Ensure the test billed matches the panel actually performed (panel size and gene content) — miscoding for a different panel size is a frequent denial. CMS/local Medicare contractors may have LCDs that limit payment to specific indications; some payers consider broad panels investigational/experimental and deny without appropriate justification. Labs must bill under the performing CLIA‑certified facility; use proper facility/provider identifiers and revenue codes. Common denials arise from missing or non‑specific diagnosis codes, lack of evidence that results will impact treatment, duplicate testing within restricted timeframes, or use of an unapproved test for the specimen type (e.g., plasma test billed for tissue sample).",
+  "documentation_requirements": "Medical record must include: the ordering clinician’s indication for testing and specific clinical question, relevant diagnosis and staging information (e.g., metastatic vs. localized), prior molecular testing and therapies, specimen type and collection date, signed test order and informed consent if germline testing may be implicated, and the laboratory report with methodology, genes tested (gene list), analytic performance (limit of detection), variant classification/interpretation, and clinical implications for therapy or trial eligibility. For payer audit, documentation should show how results will influence management decisions.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — when the test is performed by a reference laboratory and billing rules require indicating reference lab status.",
+    "91 (Repeat clinical diagnostic laboratory test) — when a repeat test is clinically indicated and payer allows repeat testing; include justification in documentation.",
+    "59 (Distinct procedural service) — rarely used; only when an otherwise bundled service is separately identifiable and supported by documentation (use cautiously per payer rules)."
+  ],
+  "frequency_limitations": "Coverage/frequency varies by payer; many Medicare LCDs and commercial policies limit broad panel testing to once per diagnosis episode or only when results will change management (e.g., at diagnosis of advanced/metastatic disease or at progression). Some payers restrict repeat panel testing within 6–12 months unless there is documented disease progression, a new primary tumor, or prior testing was inadequate. Always check the specific payer’s molecular testing policy and obtain prior authorization when required.",
+  "typical_settings": [
+    "Independent CLIA‑certified molecular diagnostic laboratory (reference lab) receiving specimens from clinics or hospitals",
+    "Hospital outpatient clinical laboratory (molecular pathology lab)",
+    "Academic medical center molecular diagnostics laboratory",
+    "Physician office/clinic (specimen collection) with testing performed at a reference lab"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "74170",
+  "short_description": "Ct abdomen w/o & w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 74170 describes a computed tomography (CT) examination of the abdomen performed both without and with intravenous contrast material (pre‑contrast and post‑contrast phases) in a single session. The code represents imaging of the abdominal region only (not the pelvis) with acquisition protocols that include noncontrast images and IV contrast-enhanced images to improve lesion detection and characterization.",
+  "clinical_context": "This study is performed when diagnostic information from both noncontrast and contrast-enhanced phases is needed — for example to detect, characterize, or stage masses, evaluate inflammatory or infectious processes (abscess), assess vascular involvement, or clarify findings seen on other imaging. It plays a central role in acute abdominal pain workups, oncologic staging/restaging, and evaluation of suspected intra‑abdominal complications where contrast timing improves sensitivity and specificity.",
+  "common_use_cases": [
+    "Evaluation of suspected appendicitis or diverticulitis when both noncontrast and IV contrast phases are indicated to identify inflammation and exclude alternative causes",
+    "Characterization and staging of abdominal tumors (primary or metastatic disease) where contrast phases help delineate vascularity and lesion enhancement",
+    "Assessment of suspected intra‑abdominal abscess, complex infection, or postoperative complication where contrast improves delineation of fluid collections",
+    "Clarification of an indeterminate lesion seen on prior ultrasound or noncontrast CT that requires contrast-enhanced characterization"
+  ],
+  "example_scenarios": [
+    "A 48‑year‑old female presents with acute right lower quadrant pain, fever, and leukocytosis. The clinician orders CT abdomen without and with IV contrast to evaluate for acute appendicitis and potential peri‑appendiceal abscess.",
+    "A 62‑year‑old male with recently diagnosed colon cancer requires baseline abdominal staging to assess for hepatic metastases. A CT abdomen without and with contrast is performed to detect and characterize liver lesions.",
+    "A 55‑year‑old postoperative patient with persistent fever and elevated WBC count; CT abdomen w/o and w/ contrast is ordered to evaluate for deep intra‑abdominal or pelvic abscess (note: if pelvis included, a combined abdomen and pelvis code should be used instead)."
+  ],
+  "related_diagnoses": [
+    "R10.9 - Abdominal pain, unspecified",
+    "K35.80 - Acute appendicitis (unspecified; without perforation/abscess)",
+    "K80.20 - Calculus of gallbladder without cholecystitis",
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "K65.9 - Peritonitis, unspecified"
+  ],
+  "billing_considerations": "74170 represents a single CT abdomen study performed both without and with IV contrast and should not be reported in addition to 74150 (CT abdomen without contrast) or 74160 (CT abdomen with contrast) for the same anatomic study. If the pelvis is also imaged, use the abdomen-and-pelvis combined codes (e.g., 74178 for without and with contrast covering abdomen and pelvis) rather than billing 74170 plus a pelvis code. Professional (interpretation) and technical (imaging) components may be billed separately using modifiers 26 and TC as appropriate. Common denial reasons include lack of documented medical necessity, missing documentation of renal function or contrast allergy screening, wrong code when pelvis is included, or billing duplicate/overlapping CT codes. Many commercial payers and Medicare require prior authorization for CTs with IV contrast in outpatient settings; check payer policies.",
+  "documentation_requirements": "Order/indication that justifies the CT (diagnostic question), history and relevant exam findings, prior imaging for comparison if available, documented renal function (serum creatinine and/or eGFR) when IV contrast is used per facility/payer rules, documented contrast allergy status and consent (if required by facility/payer), contrast agent name/volume/route/time and any adverse reactions, technical details (phases acquired, IV contrast timing, oral contrast if given), final radiologist report with findings and impression/opinion, and, if applicable, documentation of prior authorization.",
+  "common_modifiers": [
+    "26 - Professional component (report/interpretation) when radiologist bills separately from facility",
+    "TC - Technical component when facility/hospital bills for imaging acquisition",
+    "76 - Repeat procedure by same physician (e.g., repeat CT same day for clinical change)",
+    "77 - Repeat procedure by another physician",
+    "52 - Reduced services (if fewer images/phases acquired than typical) - use cautiously and document reason"
+  ],
+  "frequency_limitations": "There is no universal CPT-imposed frequency limit, but payers (including Medicare Advantage and commercial insurers) may have specific prior authorization, time‑frame, or medical necessity policies limiting repeat CTs or requiring clinical justification for repeated scans within short intervals. For IV contrast, many facilities/payers require documented eGFR within 30 days prior to administration. Repetitive imaging for surveillance (oncology) may be subject to payer-specific intervals and authorization requirements.",
+  "typical_settings": [
+    "Hospital emergency department / hospital outpatient radiology",
+    "Freestanding outpatient imaging center (radiology clinic)",
+    "Ambulatory surgical center (less common unless CT is available onsite)",
+    "Inpatient hospital radiology department"
+  ]
+}

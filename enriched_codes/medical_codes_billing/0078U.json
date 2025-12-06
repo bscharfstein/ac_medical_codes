@@ -1,0 +1,39 @@
+{
+  "code": "0078U",
+  "short_description": "Pain mgt opi use gnotyp pnl",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0078U is a proprietary laboratory analysis (PLA) code for a multi-gene pharmacogenomic panel used to inform pain management and opioid therapy. The test typically analyzes variants in genes that affect opioid pharmacokinetics and pharmacodynamics (for example, CYP2D6 and opioid receptor or metabolism–related genes) to guide medication selection and dosing for safer, more effective analgesic therapy.",
+  "clinical_context": "This panel is ordered when clinicians need genetic information to predict how a patient will metabolize or respond to opioid analgesics and related adjuvant pain medications. It is used in chronic pain management, oncology/palliative care, or in patients with prior poor response or adverse reactions to opioid therapy to personalize drug choice and dosing and to reduce risk of inefficacy or toxicity.",
+  "common_use_cases": [
+    "Prior to initiating or changing opioid therapy in a patient with chronic pain to guide selection and dosing",
+    "Evaluation of patients with inadequate analgesia or unexpected adverse reactions on standard opioid therapy (e.g., excessive sedation, lack of effect)",
+    "Preemptive pharmacogenomic testing for cancer pain management or palliative care where strong opioids are anticipated",
+    "Assessment after documented opioid-related adverse event (e.g., overdose or severe side effect) to identify high-risk metabolizer status"
+  ],
+  "example_scenarios": [
+    "A 52-year-old with chronic low-back pain on oxycodone reports poor pain control despite dose escalation; provider orders the panel and identifies a CYP2D6 poor metabolizer status that explains poor conversion of prodrug opioids and leads to changing to an opioid not dependent on CYP2D6.",
+    "A 68-year-old cancer patient about to start strong opioid therapy undergoes genotyping which shows ultra-rapid metabolism of certain opioids; the oncologist chooses an alternative agent and adjusts dosing to decrease risk of toxicity.",
+    "A 35-year-old with a history of excessive sedation and nausea on codeine is tested and found to be a CYP2D6 ultra-rapid metabolizer, prompting discontinuation of codeine and selection of a different analgesic strategy."
+  ],
+  "related_diagnoses": [
+    "M54.5 - Low back pain (example of chronic non-cancer pain)",
+    "G89.4 - Chronic pain syndrome",
+    "G89.2 - Chronic pain, not elsewhere classified",
+    "C80.1 / G89.3 - Neoplasm related pain / cancer-related pain (palliative settings)",
+    "Z79.891 - Long term (current) use of opiate analgesic"
+  ],
+  "billing_considerations": "This PLA code is billed as a clinical laboratory test; payer coverage is highly variable and many payers consider multi-gene opioid PGx panels investigational or medically unnecessary without documentation. Prior authorization may be required. Common denials arise for lack of documented medical necessity, failure to show prior therapy trials or adverse events, or if a payer prefers billing individual single-gene CPT codes instead. Do not bill overlapping single-gene molecular codes for the same gene variants the panel already reports; follow payer guidance about use of PLA codes versus gene-specific CPT codes. If the performing laboratory is a reference lab, include appropriate billing flags (payer-specific) — some payers require modifier 90 (reference laboratory) but not all accept it.",
+  "documentation_requirements": "Order must include clinical indication and relevant history (pain diagnosis, prior medication trials, inadequate response or adverse reaction to opioid therapy); signed test order by an authorized provider; informed consent if required by state law; specimen type and collection documentation; the laboratory report with genotype results and interpretation; documentation in the medical record showing how results informed or will inform medication changes (e.g., therapy selection/dose adjustment); any prior authorization approval and payer-specific documentation supporting medical necessity.",
+  "common_modifiers": [
+    "90 - Reference laboratory (used when test performed by an outside/reference lab) — payer acceptance varies",
+    "91 - Repeat clinical diagnostic laboratory test (used when same test is repeated on the same day for quality control or verification) — use only if appropriate",
+    "RT/LT/59 - Uncommonly used; modifier 59 may be used only when billing distinct procedural services as allowed by payer policy (rare for single lab panel)"
+  ],
+  "frequency_limitations": "Genotype is generally stable over a lifetime; repeat testing is rarely medically necessary and payers commonly deny repeats unless there is documented lab error, a change in testing platform that affects variant coverage, or a new clinical situation that justifies re-testing. Many payers require evidence of prior adverse reaction, failed therapy, or clear clinical rationale for initial testing; check payer-specific LCDs and prior authorization rules.",
+  "typical_settings": [
+    "Reference/central clinical molecular laboratory (test performed by specialty lab)",
+    "Hospital outpatient laboratory or health-system lab that sends specimens to a reference lab",
+    "Pain management and specialty clinics (ordering, specimen collection)",
+    "Oncology/palliative care clinics where tailored opioid therapy is being planned"
+  ]
+}

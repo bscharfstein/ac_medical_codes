@@ -1,0 +1,40 @@
+{
+  "code": "90684",
+  "short_description": "Pcv21 vaccine im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 90684 represents the vaccine product code for a pneumococcal conjugate vaccine (PCV), 21-valent, for intramuscular administration. It describes the vaccine product itself (not the administration) and is used on claims to report supply of the PCV21 vaccine when given to a patient per current immunization guidance.",
+  "clinical_context": "This vaccine is used to prevent invasive pneumococcal disease (e.g., bacteremia, meningitis) and pneumococcal pneumonia caused by vaccine-included serotypes. It is administered according to current FDA labeling and ACIP/CDC recommendations for primary immunization, catch-up, or to provide broadened serotype coverage for patients at routine or increased risk of pneumococcal disease (for example older adults or those with chronic medical conditions and immunocompromising conditions).",
+  "common_use_cases": [
+    "Routine immunization of an eligible adult or child per current ACIP/CDC schedule to prevent pneumococcal disease.",
+    "Vaccination of adults with chronic medical conditions (e.g., diabetes, chronic heart or lung disease) to reduce risk of invasive pneumococcal disease.",
+    "Immunization of immunocompromised patients or those with asplenia to provide expanded serotype coverage.",
+    "Catch-up dosing when a patient’s immunization history indicates missing or incomplete pneumococcal conjugate series and PCV21 is indicated per current guidance."
+  ],
+  "example_scenarios": [
+    "A 68-year-old presents for a preventive visit and, per ACIP guidance and shared decision-making, receives a PCV21 dose to provide broadened pneumococcal serotype coverage; provider documents vaccine product, lot, route (IM) and administration.",
+    "A 45-year-old with chronic kidney disease and diabetes who has not previously received a conjugate pneumococcal vaccine receives PCV21 to reduce risk of invasive pneumococcal infection, with documentation of medical necessity and prior vaccine history.",
+    "A child in a catch-up schedule who is eligible for a conjugate pneumococcal vaccine receives PCV21 (if indicated by age/ACIP recommendations), and the office documents dose number in series and counseling provided."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization (primary diagnosis for preventive vaccination claims)",
+    "E11.9 - Type 2 diabetes mellitus without complications (common comorbidity indicating increased risk)",
+    "J44.9 - Chronic obstructive pulmonary disease, unspecified (chronic lung disease increasing risk)",
+    "B20 - Human immunodeficiency virus [HIV] disease (immunocompromising condition that may indicate high-risk vaccination)",
+    "D70.9 / or other codes for asplenia/hematologic disorders when used to support medical necessity (e.g., D57.x for sickle cell disease)"
+  ],
+  "billing_considerations": "90684 reports the vaccine product only; you must also report the appropriate vaccine administration CPT (e.g., 90471 for first intramuscular vaccine administration or 90472 for each additional vaccine given at the same encounter, or the correct counseling/administration codes per payer). Many payers (including Medicare) have specific coverage rules and may require specific diagnosis codes (Z23) or documentation of medical necessity for high-risk indications. Common denials arise from missing or incorrect administration code, wrong diagnosis code, billing product code when payer expects NDC-based billing, or exceeding payer frequency limits. Some payers require submission of NDC/lot/manufacturer info on the claim or in their portal. Check payer policy for whether vaccine is covered under medical benefit (Part B) or pharmacy benefit, prior authorization requirements, and whether the vaccine is considered separately payable when administered in conjunction with other services (e.g., bundling with an E/M may require modifier 25).",
+  "documentation_requirements": "Medical record must show date and time of administration, vaccine name and CPT code (90684), manufacturer and lot number, expiration date, amount/volume given (dose), route (IM) and site (e.g., right deltoid), VIS (vaccine information statement) given and date, name and title of person administering vaccine, indication for vaccine (e.g., routine, high-risk), patient consent/counseling and any relevant prior pneumococcal vaccine history (dates/types) to support sequencing and interval decisions.",
+  "common_modifiers": [
+    "25 - When a significant, separately identifiable E/M is performed and billed on the same day as vaccine administration (use per payer rules).",
+    "59 or XS - Rarely used; only if another distinct procedural service is performed that meets modifier criteria (use cautiously; many payers prefer modifier 25 for E/M).",
+    "RT/LT - Laterality modifiers if payer requires specific site identification (most vaccine billing does not require laterality but some payers accept or require site modifiers)."
+  ],
+  "frequency_limitations": "Follow ACIP/CDC and payer-specific guidance for intervals between conjugate pneumococcal vaccines and between PCV and PPSV23. Many payers limit payment to a single PCV dose in an indicated timeframe or require specific sequencing (for example, minimum interval between PCV and PPSV23 or between different conjugate vaccines). Medicare policies and commercial payer rules differ; verify current payer coverage for PCV21, whether prior receipt of PCV15/PCV20 affects coverage, and minimum interval requirements (commonly documented as weeks or months depending on clinical scenario).",
+  "typical_settings": [
+    "Physician office / primary care clinic",
+    "Pharmacy-based immunization clinics",
+    "Hospital outpatient department",
+    "Public health clinics / community vaccination sites",
+    "Long-term care facility (administered by visiting nurse or facility clinician)"
+  ]
+}

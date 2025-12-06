@@ -1,0 +1,40 @@
+{
+  "code": "0559U",
+  "short_description": "Onc brs quan elisa bf9ag srm",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0559U identifies a proprietary quantitative enzyme-linked immunosorbent assay (ELISA) intended to measure a specific breast oncology-associated antigen (listed in the short description as BF9AG/SRM). It represents the laboratory analytic service (technical and analytic phases) that produces a numeric value used to inform diagnosis, prognosis, or monitoring of breast cancer–related biology for clinical decision-making.",
+  "clinical_context": "This assay is used in the evaluation or monitoring of patients with known or suspected breast malignancy by measuring a tumor-associated antigen or protein biomarker. Results may be used in conjunction with imaging, histopathology and other molecular tests to help stage disease, follow response to therapy, detect recurrence, or provide prognostic information. Use should be supported by clinical evidence or applicable payer coverage policies for the specific biomarker.",
+  "common_use_cases": [
+    "Baseline measurement of the specific breast tumor antigen at diagnosis of invasive breast cancer to provide a reference value",
+    "Serial monitoring of antigen levels to assess response to systemic therapy (chemotherapy, endocrine, targeted agents)",
+    "Evaluation of suspected recurrence when clinical symptoms or imaging raise concern for disease return",
+    "Adjunct testing when pathology or other molecular tests are inconclusive and the biomarker may clarify tumor biology"
+  ],
+  "example_scenarios": [
+    "A 58-year-old woman with recently diagnosed ER+/HER2- invasive ductal carcinoma has the assay ordered prior to initiation of neoadjuvant chemotherapy to establish a baseline tumor-antigen level to compare against on-treatment measurements.",
+    "A 46-year-old patient previously treated for stage II breast cancer presents with new bone pain and equivocal PET/CT findings; the oncologist orders the quantitative ELISA to evaluate for biochemical evidence of recurrence to supplement imaging.",
+    "A metastatic breast cancer patient on targeted therapy has serial antigen measurements using this ELISA to track biochemical response and help guide treatment continuation vs change."
+  ],
+  "related_diagnoses": [
+    "C50.912 - Malignant neoplasm of unspecified site of left female breast",
+    "C50.911 - Malignant neoplasm of unspecified site of right female breast",
+    "D05.90 - Unspecified carcinoma in situ of breast",
+    "Z08.3 - Encounter for follow-up examination after treatment for malignant neoplasm of breast",
+    "Z85.3 - Personal history of malignant neoplasm of breast"
+  ],
+  "billing_considerations": "0559U is a PLA/proprietary laboratory code and must be billed as the specific code describing the test; payers often require exact test name and PLA code on the claim. Verify Medicare/Medicaid or commercial payer LCDs/NCDs for coverage and medical necessity criteria for this specific biomarker—many proprietary assays have limited coverage and may be considered investigational without supporting documentation. Typical denials arise from: (1) lack of medical necessity/indication in the chart, (2) absence of prior authorization when required, (3) billing by the wrong provider (the performing laboratory should bill), or (4) bundling/NCCI edits if other lab services were billed incorrectly. If the performing lab bills only the technical component, use modifier TC; if a physician bills the professional interpretation portion (rare for automated ELISA), use modifier 26. Use modifier 90 when a reference laboratory performed the test but another provider’s NPI is submitting the claim.",
+  "documentation_requirements": "To support medical necessity and payment, the record should include: (1) the ordering provider’s written order specifying the assay and clinical reason, (2) relevant clinical history and diagnosis (symptoms, imaging/pathology results), (3) date/time and type of specimen collected with accession number and collection/handling details, (4) CLIA certificate for performing laboratory (if required by payer), (5) the numeric test result with units and reference range, and (6) interpretation and how the result influenced clinical management (treatment decision, monitoring plan). Retain any prior test results used for comparison.",
+  "common_modifiers": [
+    "TC - Technical component: when the performing laboratory bills only the analytic/technical portion",
+    "26 - Professional component: when reporting only interpretation/professional component (rare for automated ELISA)",
+    "90 - Reference laboratory: when a different laboratory performed the test than the billing provider",
+    "91 - Repeat clinical diagnostic laboratory test: when a repeat test is clinically indicated and billed as a separate service (ensure medically necessary and documented)"
+  ],
+  "frequency_limitations": "There is no universal frequency for PLA codes; coverage and allowable frequency are payer-specific. Many payers and Medicare LCDs limit repeat testing to clinically justified intervals (for example, baseline and periodic monitoring only when change in clinical status or to assess therapy response). Prior authorization may be required for serial testing; excessive or routine surveillance testing without documented clinical indication is a common reason for denial.",
+  "typical_settings": [
+    "Independent/reference clinical laboratory",
+    "Hospital outpatient laboratory (central lab)",
+    "Specialty oncology laboratory",
+    "Large physician office laboratory with high-complexity CLIA certification"
+  ]
+}

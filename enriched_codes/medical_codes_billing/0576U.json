@@ -1,0 +1,40 @@
+{
+  "code": "0576U",
+  "short_description": "Trnsplj med lar quan ddcfdna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0576U is a proprietary laboratory analytic (PLA) code that represents a quantitative assay for donor‑derived cell‑free DNA (dd‑cfDNA) used to monitor transplant recipients for allograft injury or rejection. The test measures the fraction or absolute amount of cell‑free DNA in the recipient's plasma that originates from the donor organ to assess graft integrity and guide clinical decision‑making.",
+  "clinical_context": "dd‑cfDNA assays are used in the surveillance and diagnostic evaluation of solid‑organ transplant recipients (most commonly kidney, heart, lung, and liver) to detect early allograft injury or rejection noninvasively. Elevated dd‑cfDNA levels can indicate active graft injury from immune‑mediated rejection, infection, or other causes of cell death; clinicians use results along with clinical assessment, labs (e.g., creatinine), imaging and biopsy to determine need for treatment or confirm rejection.",
+  "common_use_cases": [
+    "Surveillance testing post‑solid organ transplant to detect early graft injury before clinical/laboratory deterioration",
+    "Evaluation of a transplant patient with unexplained rise in organ‑specific lab values (e.g., serum creatinine in kidney transplant) to help decide on need for biopsy",
+    "Monitoring response to anti‑rejection therapy after treatment for biopsy‑proven rejection",
+    "Adjunct testing when biopsy is contraindicated, nondiagnostic, or to decrease frequency of surveillance biopsies per protocol"
+  ],
+  "example_scenarios": [
+    "A 45‑year‑old kidney transplant recipient 3 months post‑transplant has a gradual rise in serum creatinine without clear cause. The clinician orders a dd‑cfDNA quantitative assay to assess for possible rejection prior to scheduling an invasive allograft biopsy.",
+    "A 60‑year‑old heart transplant patient presents with new dyspnea and low‑grade fever. Echocardiogram is equivocal; a dd‑cfDNA test is obtained to help differentiate rejection from infection and to guide whether to pursue endomyocardial biopsy.",
+    "A lung transplant recipient treated for acute rejection receives dd‑cfDNA testing serially at 2 and 8 weeks after therapy to document decreasing donor‑derived DNA and clinical response, supporting de‑escalation of immunosuppression."
+  ],
+  "related_diagnoses": [
+    "Z94.0 — Kidney transplant status",
+    "Z94.1 — Heart transplant status",
+    "Z94.2 — Lung transplant status",
+    "T86.- — Complications of transplanted organs and tissues (e.g., graft rejection, failure)",
+    "Z48.21 — Encounter for aftercare following organ transplant (surveillance)"
+  ],
+  "billing_considerations": "0576U is a PLA/proprietary molecular laboratory code and is typically billed by the performing laboratory. Coverage and reimbursement vary widely by payer; many payers require documented medical necessity or prior authorization and some consider dd‑cfDNA tests investigational for certain indications. Common denial reasons include lack of supporting clinical documentation, billing without appropriate diagnosis codes indicating transplant status or suspicion of rejection, or use for routine screening outside of payer protocols. Verify payer policy for bundling (some molecular panels/tests may be considered inclusive) and for whether the ordering provider or a reference lab should bill (modifier 90 may be required when using a reference lab).",
+  "documentation_requirements": "Medical record should include: transplant type and date, clinical indication for testing (e.g., rising organ‑specific biomarkers, clinical signs/symptoms), prior biopsy results if applicable, baseline dd‑cfDNA if available, specimen type and collection date/time, ordering provider signature, and documentation of how results will inform management. For payers requiring medical necessity, include explicit rationale for test (e.g., suspected acute rejection vs routine surveillance per transplant protocol) and any prior authorizations.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory (use if test performed and billed through another laboratory and the ordering provider's facility is billing)",
+    "91 — Repeat clinical diagnostic laboratory test (when a repeat run is billed separately within a short timeframe)",
+    "59 — Distinct procedural service (rare; only when billing with another unrelated procedure and documentation supports separate service)",
+    "26 / TC — Typically not used for stand‑alone lab tests; may apply in rare cases if a physician bills only the professional interpretation separate from the technical component"
+  ],
+  "frequency_limitations": "Frequency limits vary by payer and are often defined in medical policy or local coverage determinations. Many programs allow dd‑cfDNA at defined post‑transplant intervals (e.g., baseline, monthly early post‑transplant, then spaced surveillance) or when clinically indicated for suspected rejection; routine, asymptomatic screening without clinical justification is commonly restricted. Prior authorization is frequently required for surveillance testing beyond protocolized intervals.",
+  "typical_settings": [
+    "Reference / commercial molecular laboratories (majority of testing)",
+    "Hospital outpatient laboratory affiliated with a transplant center",
+    "Transplant clinic or specialty outpatient practice (specimen collected and sent to reference lab)",
+    "Academic medical center or transplant program"
+  ]
+}

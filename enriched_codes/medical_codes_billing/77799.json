@@ -1,0 +1,41 @@
+{
+  "code": "77799",
+  "short_description": "Radium/radioisotope therapy",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77799 is an unlisted procedure code in the radiation therapy category used to report radium or other radioisotope therapeutic procedures (special radiation therapy procedures) when no specific CPT code applies. It is a catch‑all code that requires a detailed report to describe the procedure, isotope used, dose delivered, administration method and any associated devices or implants so the payer can determine appropriate reimbursement.",
+  "clinical_context": "This code is used for therapeutic applications of radioactive isotopes — either localized (brachytherapy using radium/radioisotope sources) or systemic radiopharmaceutical therapy — to treat malignant disease (for example, bone metastases, thyroid cancer, or other tumor types) or certain benign conditions (for example, hyperthyroidism). Its role in patient care is to deliver cytotoxic radiation to target tissues that are not amenable to or have failed conventional external beam radiation or to provide systemic targeted radiation via radiopharmaceuticals.",
+  "common_use_cases": [
+    "Administration of a therapeutic radiopharmaceutical for which no specific CPT/HCPCS procedure code exists or for an experimental/novel radioisotope therapy.",
+    "Delivery of radium or other radioisotope brachytherapy using a source or technique not described by a listed brachytherapy CPT code.",
+    "Single-session or nonstandard radioisotope applications (e.g., intraoperative placement or specialized interstitial radioisotope that lacks a specific CPT code).",
+    "When a radiopharmaceutical is administered in conjunction with unique procedural steps (isotope handling, dosimetry calculations, specialized isolation) that are not captured by standard administration/drug codes."
+  ],
+  "example_scenarios": [
+    "A 72-year-old man with castration-resistant prostate cancer and painful bone metastases receives radium-223 dichloride injections per nuclear medicine protocol; no specific CPT radiation procedure code applies for the facility’s method of administration, so 77799 is submitted with a full report plus the radiopharmaceutical J‑code and dose documentation.",
+    "A 46-year-old woman with Graves’ disease undergoes a nonstandard high‑dose I‑131 outpatient therapy protocol at a tertiary center where the method of delivery and associated patient isolation differ from standardized codes; 77799 is billed with documentation of isotope, activity (mCi), and safety procedures.",
+    "A patient receives a novel lutetium-177 based peptide receptor radionuclide therapy (PRRT) protocol under an FDA‑cleared but newly adopted technique; because there is no specific procedure CPT for the administration technique used, 77799 is submitted along with the drug HCPCS/J‑code and a detailed procedural report."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate (prostate cancer with bone metastases often treated with radium-223)",
+    "C73 - Malignant neoplasm of thyroid gland (thyroid cancer treated with I‑131)",
+    "C79.51 - Secondary malignant neoplasm of bone",
+    "E05.00 - Thyrotoxicosis with diffuse goiter (Graves’ disease treated with radioactive iodine)",
+    "C79.9 - Secondary malignant neoplasm, unspecified site (used when metastasis site not otherwise specified)"
+  ],
+  "billing_considerations": "Because 77799 is an unlisted procedure code, payers universally require an itemized and narrative report describing the service and usually expect the provider to submit a comparable CPT code or rationale for valuation (crosswalk) and supporting documentation. Radiopharmaceutical products themselves are typically billed separately with HCPCS J‑codes (or pass‑through/drug codes) — ensure the drug J‑code is reported when applicable. Common denials arise from insufficient documentation, failure to submit the required narrative report, duplicative billing with bundled radiation oncology services (treatment planning or delivery), or lack of prior authorization for investigational therapies. Check payer-specific policies and Local Coverage Determinations (LCDs) for rules on bundling: some insurers consider certain isotope therapies included in global radiation packages, while others reimburse separately. Prior authorization is commonly required for high‑cost radiopharmaceuticals and for off‑label or experimental uses.",
+  "documentation_requirements": "Medical record must include: indication/diagnosis and medical necessity, informed consent, isotope name and manufacturer, lot number (if applicable), activity administered (mCi or MBq) and calculation/dosimetry, route and technique of administration (intravenous, oral, intracavitary, seed implantation), number and type of sources if brachytherapy, date/time of procedure, personnel (ordering physician and performing/observing clinicians), radiation safety/isolation instructions and duration, any devices implanted or removed, pre‑ and post‑procedure assessments, complications and post‑treatment instructions. Include operative/procedural note or service report and attach any imaging/dosimetry reports and the radiopharmaceutical billing (HCPCS J‑code) documentation. For Medicare and many commercial payers, include justification for using an unlisted code vs. a specific listed code.",
+  "common_modifiers": [
+    "59 - Distinct procedural service (use when 77799 represents a distinct, separate service from other procedures on the same date)",
+    "76 / 77 - Repeat procedure by same / different provider (for repeated administrations on the same patient when clinically indicated)",
+    "RT / LT - Right / Left (rarely applicable; use only if laterality is clinically meaningful and payer requires laterality modifiers)",
+    "GA / GZ / GY - Medicare modifiers for non‑covered services / ABN situations (GA when an ABN is on file and patient accepted liability; GZ when no ABN)",
+    "XE / XS / XP - Separately identifiable service modifiers (payer dependent) when needed to indicate separate encounter or service component"
+  ],
+  "frequency_limitations": "No universal frequency limit for 77799; frequency and number of administrations are agent‑specific and governed by FDA‑labeled dosing regimens and payer medical necessity policies. Example: radium‑223 (Xofigo) is typically given every 4 weeks for up to 6 injections — payers often require documentation for each dose and prior authorization. Insurers may deny repeat uses lacking documented clinical benefit or beyond labeled limits; verify individual payer coverage, prior authorization requirements, and step therapy or quantity limits.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology or nuclear medicine department",
+    "Freestanding radiation oncology centers affiliated with hospitals",
+    "Physician office or specialty oncology clinic with appropriate licensure and radiation safety resources",
+    "Ambulatory infusion centers or dedicated radiopharmaceutical administration suites"
+  ]
+}

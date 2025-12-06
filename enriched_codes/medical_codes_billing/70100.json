@@ -1,0 +1,41 @@
+{
+  "code": "70100",
+  "short_description": "X-ray exam of jaw",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 70100 describes a plain radiographic (X‑ray) examination of the jaw (mandible and/or maxilla), typically performed with limited (often 1–2) views to evaluate bony structures. The code represents acquisition of the images and interpretation for diagnosis of fracture, infection, bony pathology, or pre/post‑operative assessment of the jaws.",
+  "clinical_context": "This radiographic study is ordered when clinicians need a quick, low‑cost assessment of jaw bone integrity, alignment, or pathology. It is commonly used in acute trauma to detect or localize mandibular or maxillary fractures, to evaluate suspected osteomyelitis or odontogenic infection extension into bone, and as an initial imaging step before more advanced imaging (CT, CBCT) or oral/maxillofacial procedures.",
+  "common_use_cases": [
+    "Acute facial trauma with suspected mandibular or maxillary fracture",
+    "Evaluation of localized jaw pain/swelling where bony involvement (osteomyelitis, tooth‑related abscess) is suspected",
+    "Pre‑operative or pre‑procedural evaluation for oral and maxillofacial surgery planning (limited assessment)",
+    "Assessment of chronic jaw pain or painless bony swelling to screen for cyst or tumor before advanced imaging"
+  ],
+  "example_scenarios": [
+    "A 27‑year‑old male presents to the ED after an assault with facial swelling and malocclusion; clinician orders jaw X‑rays to look for mandibular fracture prior to CT or surgical consult.",
+    "A 55‑year‑old diabetic patient has persistent jaw pain and local swelling after a non‑healing tooth extraction; a jaw radiograph is obtained to evaluate for possible osteomyelitis or sequestra.",
+    "A patient with chronic TMJ pain and limited mouth opening undergoes jaw X‑rays to screen for gross bony changes or ankylosis prior to referral to oral surgery."
+  ],
+  "related_diagnoses": [
+    "S02.6x (Fracture of mandible — e.g., S02.601A initial encounter for closed fracture of unspecified part of mandible)",
+    "K04.7 (Periapical abscess without sinus)",
+    "M26.60 (Temporomandibular joint disorder, unspecified)",
+    "M86.9 (Osteomyelitis, unspecified)",
+    "C41.2 (Malignant neoplasm of mandible) — when evaluating bony lesion"
+  ],
+  "billing_considerations": "Verify payer policy for medical vs dental coverage: dental insurers commonly expect D‑codes for intraoral/panoramic exams and may deny medical CPT claims for routine dental imaging. Ensure correct use of CPT (plain radiograph) versus dental panoramic/CBCT codes; cone beam CT and panoramic dental films use different procedure codes and may not be billed as 70100. Use of multiple additional views may require a different CPT or add‑on code if available; check payer guidance. Apply -26 (professional component) and -TC (technical component) appropriately. Common denials arise from lack of documented medical necessity (routine dental care), bundling with other radiology services, incorrect billing of dental imaging to medical payers, or missing order/signature. If a related CT is performed, radiograph may be considered redundant; document why both were necessary to avoid bundling denials.",
+  "documentation_requirements": "Include a signed order or referral specifying clinical indication, focused history (mechanism of injury, symptoms), anatomical site (mandible/maxilla, right/left if applicable), number and type of views performed, the interpreting radiologist or provider's written report with findings and impression, comparison studies if available, and technologist notes. For trauma, document time of injury and clinical exam findings supporting medical necessity. If billed separately from other imaging, document why distinct services were medically necessary.",
+  "common_modifiers": [
+    "26 — Professional component (use when billing only the interpreting physician’s service)",
+    "TC — Technical component (use when billing only the facility/technical portion)",
+    "59 or X{E,S} — Distinct procedural service when the jaw X‑ray is separate from another imaging study on the same day (use payer guidance cautiously)",
+    "76/77 — Repeat procedure by same/other physician if the study must be repeated for medical reasons",
+    "LT/RT — Left/Right (rarely used for midline structures but applicable if payer requires side-specific reporting)"
+  ],
+  "frequency_limitations": "No universal numeric frequency limit, but Medicare and many commercial payers require medical necessity for each instance; routine/dental follow‑up films (for purely dental maintenance) are frequently denied. For trauma or changing clinical status, repeat imaging is allowable with documentation. Preauthorization may be required by some payers for non‑urgent imaging or when performed outside emergency settings.",
+  "typical_settings": [
+    "Hospital emergency department/radiology (acute trauma evaluation)",
+    "Hospital outpatient radiology department / imaging center",
+    "Oral and maxillofacial surgery or ENT clinic",
+    "Physician office with plain film capability (primary care, urgent care) — subject to payer acceptance"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "0496U",
+  "short_description": "Onc clrct cfdna 8/7 genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0496U is a Proprietary Laboratory Analyses (PLA) code that describes an oncologic circulating cell‑free DNA (cfDNA) targeted gene panel that interrogates approximately 7–8 cancer‑related genes to detect somatic tumor variants in plasma. The test is used to identify actionable or clinically relevant mutations, report variant allele fractions, and support treatment selection or disease monitoring when tumor tissue testing is unavailable or as a complementary assay.",
+  "clinical_context": "This cfDNA panel is performed in oncology care to detect tumor‑derived mutations shed into the bloodstream (liquid biopsy). It is used for initial molecular profiling when tumor tissue is unobtainable or insufficient, to identify resistance mutations after targeted therapy, and to monitor disease burden or minimal residual disease. Results may guide targeted therapy selection, enrollment in clinical trials, or serial monitoring of treatment response.",
+  "common_use_cases": [
+    "Newly diagnosed metastatic cancer when tissue biopsy is not feasible or tissue is inadequate for molecular profiling",
+    "Detection of acquired resistance mutations after progression on targeted therapy (e.g., to guide second‑line targeted agents)",
+    "Serial monitoring of known actionable mutations to assess response to systemic therapy or early evidence of recurrence",
+    "Supplemental testing when tissue NGS is negative or incomplete for clinically actionable alterations"
+  ],
+  "example_scenarios": [
+    "A 64‑year‑old patient with metastatic non‑small cell lung cancer who cannot undergo a repeat biopsy — clinician orders cfDNA 7–8 gene panel to detect EGFR, ALK resistance or other actionable variants to guide first‑line targeted therapy selection.",
+    "A 58‑year‑old patient with metastatic colorectal cancer progressing on anti‑EGFR therapy — cfDNA panel ordered to evaluate for RAS pathway resistance mutations to inform next‑line treatment.",
+    "A 45‑year‑old breast cancer patient after surgery and adjuvant therapy with rising tumor markers but no radiographic disease — cfDNA testing ordered for MRD surveillance to detect low‑level PIK3CA or other actionable variants."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified part of unspecified bronchus or lung (lung cancer)",
+    "C18.9 — Malignant neoplasm of colon, unspecified (colorectal cancer)",
+    "C50.919 — Malignant neoplasm of unspecified site of right female breast (breast cancer)",
+    "C61 — Malignant neoplasm of prostate (prostate cancer)",
+    "C71.9 — Malignant neoplasm of brain, unspecified (brain tumor)"
+  ],
+  "billing_considerations": "0496U is a PLA code specific to a manufacturer/test; payers treat PLA codes variably. Many commercial payers and Medicare contractors require prior authorization and documentation of medical necessity (e.g., lack of usable tissue, specific clinical question). PLA codes are billed as single, discrete laboratory services and may be denied as experimental/investigational if the payer does not cover that specific assay. Avoid duplicate billing for substantially similar molecular tests (e.g., the same genes already tested on tissue by another lab) — payers may bundle or deny duplicate molecular testing. Verify whether the lab bills global test vs split components; some payers require modifier -90 (reference lab) or separate professional/technical components.",
+  "documentation_requirements": "Order must document clinical indication (diagnosis and specific clinical question), history of prior testing and results (if any), reason tissue testing is not possible or insufficient, specimen type and collection details (plasma collection time, tube type, processing), date/time of draw, signed physician order, and clinical notes supporting test necessity (e.g., progression on targeted therapy, intent to change therapy based on results). The laboratory report must include methodology, genes/exons covered, analytic sensitivity and specificity, variant allele fractions, interpretation, limitations, and recommended follow‑up testing if applicable.",
+  "common_modifiers": [
+    "26 — Professional component (use only if the laboratory/physician bills interpretation separately from the performing lab)",
+    "TC — Technical component (use if the performing lab bills only the technical component and a referring physician bills professional interpretation)",
+    "90 — Reference (outside) laboratory (used when a performing reference lab bills the test and requirements by payer demand marking it as reference lab service)",
+    "91 — Repeat clinical diagnostic laboratory test (used when an identical test is repeated on the same day for quality control or verification per payer rules; use sparingly and with documentation)"
+  ],
+  "frequency_limitations": "Coverage and frequency are payer‑dependent. Medicare and many commercial plans require documentation of medical necessity for repeat testing and may limit surveillance testing frequency unless there is clear change in clinical management (e.g., new progression, therapy change). Prior authorization is commonly required; routine serial screening without change in management or unsupported MRD surveillance may be non‑covered or restricted. Check specific payer LCD/NCD and commercial policy for molecular diagnostic panels and PLA codes.",
+  "typical_settings": [
+    "Independent clinical reference laboratories (IDL/IDN labs)",
+    "Hospital outpatient laboratory or molecular diagnostics laboratory",
+    "Oncology clinics that collect and send plasma specimens to reference labs",
+    "Academic medical center molecular pathology laboratories"
+  ]
+}

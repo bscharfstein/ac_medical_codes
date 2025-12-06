@@ -1,0 +1,40 @@
+{
+  "code": "75572",
+  "short_description": "Ct hrt w/3d image",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 75572 describes a computed tomography (CT) study of the heart performed with intravenous contrast using ECG-gating and including image post-processing (such as 3‑D/volume-rendered reconstructions) and interpretation. In practice this code is used for coronary CT angiography (coronary CTA) to visualize the coronary arteries and cardiac structures after contrast injection.",
+  "clinical_context": "Coronary CTA (75572) is performed to evaluate suspected or known coronary artery disease, coronary anatomy/stenosis, coronary anomalies, bypass grafts or stent patency when noninvasive anatomic detail is needed. It is commonly used in the diagnostic workup of chest pain in low-to-intermediate risk patients, to clarify equivocal stress test results, and as a noninvasive alternative to invasive coronary angiography in appropriate patients.",
+  "common_use_cases": [
+    "Acute or stable chest pain evaluation in low-to-intermediate pre-test probability of CAD to rule out obstructive coronary disease",
+    "Further anatomical evaluation after an equivocal or indeterminate noninvasive stress imaging study",
+    "Assessment of suspected coronary artery anomalies or congenital coronary anatomy prior to surgery",
+    "Evaluation of coronary artery bypass graft patency or suspected graft stenosis in symptomatic patients"
+  ],
+  "example_scenarios": [
+    "A 55-year-old man with atypical chest pain and an intermediate pre-test probability of coronary artery disease has a normal ECG and low troponin; coronary CTA (75572) is ordered to noninvasively assess for obstructive coronary stenosis.",
+    "A 62-year-old woman with prior CABG presents with new exertional angina; coronary CTA with contrast and 3‑D reconstructions (75572) is requested to evaluate graft patency and identify potential stenoses before considering invasive angiography.",
+    "A 22-year-old athlete with exertional syncope is suspected to have a coronary artery anomaly; coronary CTA (75572) is performed to delineate coronary origin and course with 3‑D imaging."
+  ],
+  "related_diagnoses": [
+    "R07.9 - Chest pain, unspecified",
+    "I20.9 - Angina pectoris, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I21.A1 or I21.9 - (used cautiously) for suspected acute coronary syndromes depending on clinical scenario",
+    "Z13.6 - Encounter for screening for cardiovascular disorders (used rarely and payer-dependent)"
+  ],
+  "billing_considerations": "75572 includes the CT acquisition, ECG-gating technique, and image post-processing (3‑D) when performed, so separate reporting of image processing codes (e.g., 76376/76377) is generally not appropriate. If both non-contrast calcium scoring and contrast coronary CTA are performed in the same session, report CPT 75573 (both with and without contrast) rather than 75571 + 75572. Contrast agent drugs are billed separately via applicable HCPCS/J-codes; documentation of contrast use and any related administration services should be captured per payer rules. Preauthorization is commonly required by commercial payers and some Medicare Advantage plans; denials often occur for lack of documented medical necessity, inadequate documentation of symptoms/pre-test probability, incomplete renal function/contrast allergy assessment, or failure to meet institutional heart rate requirements. Split-billing for professional (26) and technical (TC) components is allowed when applicable.",
+  "documentation_requirements": "The medical record must include: clinical indication and symptoms (e.g., chest pain, dyspnea, change in status), relevant prior testing (stress test, ECG, troponins), documentation of medical necessity and pre-authorization (if required), heart rate control measures and heart rate at time of scan (beta-blocker administration if used), documentation of renal function and contrast allergy assessment/consent, technical details (ECG-gated technique, contrast administration), description of post-processing/3‑D reconstructions, a signed radiology interpretation with findings and stenosis quantification, and any comparison to prior imaging when available.",
+  "common_modifiers": [
+    "26 - Professional component (use when billing only the interpretation/physician component)",
+    "TC - Technical component (use when billing only the equipment/technical component)",
+    "76/77 - Repeat procedure by same/another physician if repeated on same day for documented reason",
+    "52/53 - Reduced services/discontinued procedure when study is limited or prematurely terminated (use with caution and document reason)"
+  ],
+  "frequency_limitations": "Frequency limits are payer-dependent. Many commercial carriers and Medicare Advantage plans require prior authorization for coronary CTA and may restrict repeat CTA to intervals justified by new/worsening symptoms; routine screening without symptoms is usually not covered. For calcium scoring (non-contrast CT, CPT 75571) there may be explicit screening coverage policies; 75572 (contrast CTA) is typically judged on medical necessity rather than an annual frequency rule. Always check specific payer policies and obtain authorization when required.",
+  "typical_settings": [
+    "Hospital outpatient radiology or cardiology CT suite (outpatient imaging)",
+    "Emergency department/ED-based CT for acute chest pain evaluation",
+    "Freestanding outpatient imaging centers specializing in cardiac CT",
+    "Inpatient hospital (when clinically indicated and feasible)"
+  ]
+}

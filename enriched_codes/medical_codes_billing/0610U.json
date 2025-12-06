@@ -1,0 +1,48 @@
+{
+  "code": "0610U",
+  "short_description": "Nfct ds antmcr sc phenotypic",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0610U is a proprietary laboratory analysis (PLA) code that describes a phenotypic antimicrobial susceptibility test for infectious disease pathogens. The code is used to report a lab-based assay that determines the phenotypic response of an isolated microorganism to one or more antimicrobial agents (i.e., whether the organism is susceptible, intermediate, or resistant).",
+  "clinical_context": "Phenotypic antimicrobial susceptibility testing is performed when a clinical specimen yields a bacterial, fungal, or other microbial isolate and the clinician needs guidance for targeted antimicrobial therapy. This testing informs antibiotic selection in conditions such as sepsis, complicated urinary tract infections, pneumonia, and other invasive or difficult-to-treat infections, and plays a critical role in antimicrobial stewardship and infection control.",
+  "common_use_cases": [
+    "Guiding targeted antimicrobial therapy for bloodstream infections (sepsis) after pathogen isolation from blood cultures",
+    "Determining susceptibility of a urinary pathogen in complicated or recurrent urinary tract infection when empiric therapy has failed",
+    "Assessing susceptibility of respiratory pathogens (e.g., in hospital-acquired or ventilator-associated pneumonia) to tailor therapy",
+    "Evaluating multidrug-resistant organisms (e.g., MRSA, ESBL-producing Enterobacterales, carbapenem-resistant organisms) to confirm phenotypic resistance patterns"
+  ],
+  "example_scenarios": [
+    "A 68-year-old hospitalized patient with fever and hypotension has blood cultures positive for Klebsiella pneumoniae. After organism identification, the lab performs phenotypic susceptibility testing to determine which carbapenems or other agents remain effective.",
+    "A 45-year-old woman with recurrent complicated UTI grows Escherichia coli on urine culture that is non-responsive to empiric trimethoprim-sulfamethoxazole; the lab runs a phenotypic antimicrobial susceptibility panel to guide next-line oral or IV therapy.",
+    "An ICU patient with ventilator-associated pneumonia grows Pseudomonas aeruginosa; phenotypic susceptibility testing is performed to differentiate effective anti-pseudomonal agents given prior antibiotic exposure."
+  ],
+  "related_diagnoses": [
+    "A41.9 - Sepsis, unspecified organism",
+    "N39.0 - Urinary tract infection, site not specified",
+    "J18.9 - Pneumonia, unspecified organism",
+    "B96.2 - Klebsiella pneumoniae as the cause of diseases classified elsewhere",
+    "A49.9 - Bacterial infection, unspecified"
+  ],
+  "billing_considerations": "PLA codes (codes with a trailing letter) are proprietary lab test codes and may have limited payer recognition; verify payer-specific coverage, coding guidance, and reimbursement policies before billing. Antimicrobial susceptibility testing may be considered part of or bundled with culture/identification services by some payers or facility contracts; do not bill 0610U separately if the payer considers it included in a culture/identification panel. Common denials occur when the test is billed without documentation of an isolate, without a clear clinical indication, or when the payer requires prior authorization or lab-specific reporting (e.g., Medicare local coverage determinations may vary). Ensure that the ordering clinician is licensed and that the performing lab is CLIA-certified; some payers require performance by an accredited reference lab for proprietary assays.",
+  "documentation_requirements": "Medical record must include the ordering clinician's request/indication for testing, specimen source and collection date/time, laboratory report showing organism identification and susceptibility results, evidence of organism isolation (e.g., positive culture), clinical signs/symptoms or reason for testing (e.g., treatment failure, sepsis), and lab accession/performing lab details (CLIA number or accreditation where applicable). If the test is used because routine methods were inconclusive or for detection of multidrug resistance, documentation of prior test results and rationale should be present.",
+  "common_modifiers": [
+    {
+      "modifier": "90",
+      "when_to_use": "Reference (outside) laboratory service — used when another laboratory performs the test on behalf of the billing provider; payer-specific acceptance varies."
+    },
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic laboratory test — used when the same test is performed on the same day on the same patient and results are reported more than once; use per payer rules."
+    },
+    {
+      "modifier": "59",
+      "when_to_use": "Distinct procedural service — rarely applicable for lab PLA codes; may be used only if clinical justification demonstrates a distinct service from another billed procedure and permitted by payer policy."
+    }
+  ],
+  "frequency_limitations": "Frequency and medical necessity are payer-dependent. Medicare and many commercial payers require that susceptibility testing be performed only when an organism has been isolated or when a clinically justified repeat test is needed (e.g., new infection, change in clinical status, treatment failure). There are no universal national frequency edits specific to PLA code 0610U, so verify local coverage determinations and payer-specific lab panels for limits or prior authorization requirements.",
+  "typical_settings": [
+    "Hospital clinical microbiology laboratory (inpatient/hospital outpatient)",
+    "Reference laboratory (private commercial labs performing proprietary assays)",
+    "Large physician office laboratories or hospital-based molecular/lab services",
+    "Public health or specialized infectious disease labs"
+  ]
+}

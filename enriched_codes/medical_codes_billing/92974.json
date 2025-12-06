@@ -1,0 +1,37 @@
+{
+  "code": "92974",
+  "short_description": "Cath place cardio brachytx",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 92974 describes percutaneous catheter placement specifically for cardiac (intracoronary) brachytherapy. The code reports placement of the radiation delivery catheter (and associated imaging/dosimetry required for accurate positioning) used as part of intracoronary radiation therapy to treat coronary artery lesions, typically in the setting of restenosis after percutaneous coronary intervention.",
+  "clinical_context": "Intracoronary brachytherapy is performed to deliver localized radiation to a coronary artery segment to inhibit neointimal hyperplasia and reduce recurrent restenosis after conventional angioplasty or stent failure. It is typically considered when patients have recurrent in-stent restenosis or diffuse restenosis not amenable to repeat standard PCI, and it is used as a salvage or adjunctive therapy in complex coronary disease management.",
+  "common_use_cases": [
+    "Treatment of recurrent in-stent restenosis after one or more repeat percutaneous coronary interventions",
+    "Salvage therapy for diffuse coronary restenosis not amenable to additional stenting or balloon angioplasty alone",
+    "Adjunctive therapy after debulking procedures (e.g., atherectomy) when restenosis risk is high",
+    "When restenosis has failed standard therapies and localized radiation is chosen to limit neointimal proliferation"
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient with recurrent angina three months after DES placement with angiography confirming focal in-stent restenosis refractory to repeat balloon angioplasty; intracoronary brachytherapy catheter is placed for targeted radiation.",
+    "A 74-year-old patient with diffuse restenosis of a saphenous vein bypass graft after multiple prior interventions where further stent placement is not feasible; catheter-based cardiac brachytherapy is planned and the radiation catheter is positioned via percutaneous access.",
+    "A 60-year-old patient with recurrent restenosis after atherectomy of a heavily calcified coronary lesion; a brachytherapy catheter is placed for localized radiation to reduce the risk of re-restenosis."
+  ],
+  "related_diagnoses": [
+    "I20.0 - Unstable angina",
+    "I21.9 - Acute myocardial infarction, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "Z95.5 - Presence of coronary angioplasty implant and graft"
+  ],
+  "billing_considerations": "Verify payer coverage — many commercial payers and some Medicare contractors may consider intracoronary brachytherapy specialized and subject to specific coverage policies or prior authorization. CPT 92974 reports catheter placement/dosimetry; separate codes exist for actual radiation delivery and source insertion — do not unbundling inappropriately. Imaging/fluoroscopy used for placement is typically included; do not bill separate fluoroscopy/angiography codes unless there is a distinct, separately reportable service. Common denials arise from lack of documented medical necessity (e.g., failure of prior standard PCI therapies), missing prior authorization, or billing delivery and placement codes incorrectly; when brachytherapy is performed the relationship to any simultaneous PCI must be clearly documented to justify separate reporting. Use of modifiers to indicate distinct procedural service (e.g., 59/XS/XE) may be required when CPT 92974 is reported on the same date as other catheterization/PCI codes — check local payer bundling edits and NCCI guidance.",
+  "documentation_requirements": "Indication for brachytherapy (clinical rationale and prior failed therapies), pre-procedure diagnostic imaging and angiographic findings (lesion location, length, vessel diameter), description of access site and catheter insertion technique, imaging used for catheter positioning, dosimetry parameters and radiation source details, number of treatments/sessions planned and delivered, informed consent specific to brachytherapy, device identifiers (manufacturer, model/serial numbers if required), and operative/procedure note signed and timed by the performing physician.",
+  "common_modifiers": [
+    "26 - Professional component, when the physician bills the professional portion of a service and the facility bills the technical component (use only if payer allows split billing for this service)",
+    "TC - Technical component, when the facility bills technical component (equipment and technical staff) and the physician bills professional component",
+    "59 or X{E,P,S,U} - Distinct procedural service modifiers (e.g., 59, XE, XU, XS, XP) when 92974 is reported on the same day as other invasive cardiac procedures and the placement is separate and distinct (use with caution and follow payer NCCI edits)"
+  ],
+  "frequency_limitations": "Brachytherapy is typically a limited-course therapy (often a single planned series of radiation treatments); payers frequently require documentation of prior failed standard therapies and may require prior authorization. Medicare Local Coverage Determinations (LCDs) or commercial policies may restrict indications or number of treatment sessions; check payer-specific medical necessity policies and prior authorization requirements before scheduling.",
+  "typical_settings": [
+    "Hospital cardiac catheterization laboratory (inpatient or outpatient hospital setting)",
+    "Hospital outpatient department with specialized interventional cardiology/brachytherapy capability",
+    "Tertiary care centers or academic medical centers with cardiac brachytherapy programs"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "0026U",
+  "short_description": "Onc thyr dna&mrna 112 genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0026U is a Proprietary Laboratory Analysis (PLA) code that describes a multi-gene molecular assay of thyroid tissue or fine-needle aspiration (FNA) specimens analyzing DNA and mRNA across a 112-gene panel to detect mutations, gene fusions, and expression signatures associated with thyroid cancer. The test is used to provide diagnostic and prognostic molecular information that complements cytology and imaging to help characterize indeterminate thyroid nodules and guide clinical management.",
+  "clinical_context": "This molecular diagnostic assay is performed when cytology and imaging are insufficient to determine benign versus malignant behavior of a thyroid nodule (commonly indeterminate Bethesda III/IV results) or when additional molecular detail is needed to guide the extent of surgery or targeted therapy for known or suspected thyroid cancer. It improves risk stratification, can reduce unnecessary diagnostic surgery for benign nodules, and may identify actionable mutations (e.g., BRAF, RET fusions) relevant to targeted treatments.",
+  "common_use_cases": [
+    "Evaluation of an indeterminate thyroid nodule (e.g., Bethesda III/IV) to help decide observation versus diagnostic surgery",
+    "Preoperative risk stratification to guide extent of thyroidectomy (lobectomy vs total thyroidectomy)",
+    "Molecular characterization of a known thyroid malignancy to identify targetable alterations or inform prognosis",
+    "When ultrasound and cytology are discordant and additional diagnostic clarity is needed before surgery",
+    "Assessment of recurrent or persistent thyroid disease when tissue is available for molecular analysis"
+  ],
+  "example_scenarios": [
+    "A 45-year-old woman with a 1.3 cm thyroid nodule; FNA cytology returns Bethesda III (atypia of undetermined significance). The clinician orders the 0026U assay on the FNA specimen to determine malignant potential and avoid unnecessary lobectomy.",
+    "A 62-year-old man with a 2.0 cm nodule and indeterminate cytology; ultrasound shows suspicious features. The surgeon orders the 112-gene DNA/mRNA panel (0026U) to identify mutations that would support performing a total thyroidectomy instead of a diagnostic lobectomy.",
+    "A 54-year-old patient with confirmed thyroid carcinoma; the clinician orders the multi-gene panel to identify actionable gene fusions or mutations (e.g., RET, NTRK, BRAF) to inform eligibility for targeted therapies or clinical trials."
+  ],
+  "related_diagnoses": [
+    "R22.1 (Localized swelling, mass and lump, neck — thyroid nodule)",
+    "D34 (Benign neoplasm of thyroid gland)",
+    "C73 (Malignant neoplasm of thyroid gland)",
+    "E04.1 (Nontoxic single thyroid nodule)",
+    "R94.31 (Abnormal results of thyroid function studies) "
+  ],
+  "billing_considerations": "0026U is a PLA code reported by the performing laboratory. Coverage varies by payer—many commercial plans require prior authorization and documentation of medical necessity (e.g., indeterminate cytology, suspicious ultrasound). Medicare coverage is carrier-dependent; some MACs treat PLA codes case-by-case and may deny if clinical utility is not demonstrated. Avoid duplicate billing for substantially similar molecular tests (payer will deny as duplicate testing). Typical denials arise from: lack of supporting documentation (no FNA/cytology report), test considered investigational by payer, wrong specimen type, or prior testing for same indication. Ensure the performing CLIA-certified lab bills for the test; ordering clinician should not bill CPT pathology codes for testing done by outside reference lab. Be aware of payer-specific coding guidance — some payers require submission of supplemental clinical data or use of an internal lab-specific code set for claims processing.",
+  "documentation_requirements": "Medical record must include: clinical indication for testing (e.g., FNA cytology result with Bethesda category), relevant imaging findings (ultrasound report), signed order for the molecular test, specimen type and adequacy statement, CLIA-certified laboratory name and report, formal molecular test report with methodology, gene list tested, results with variant classification/interpretation, and documentation of how results will impact management (e.g., surgical decision-making). Retain prior cytology/pathology reports to justify medical necessity.",
+  "common_modifiers": [
+    "91 (Repeat clinical diagnostic laboratory test) — when the exact same test is repeated on a separate specimen and payer allows repeat billing",
+    "90 (Reference laboratory) — historically used when testing performed by a reference laboratory on behalf of the billing provider (check payer guidance; some payers no longer accept 90)",
+    "QW (CLIA waived test) — generally NOT applicable to this complex molecular assay; include only if payer guidance specifically requires it (rare)",
+    "Modifier usage note — 26/TC are generally not applicable for laboratory PLA codes because the performing laboratory bills the global service; use modifiers only per payer-specific instructions"
+  ],
+  "frequency_limitations": "No universal national frequency limit — many payers and Medicare contractors require medical necessity for each test instance and may limit repeat testing unless new clinical indications arise. Typical clinical practice performs the assay once per diagnostic episode (initial indeterminate FNA) and not repeatedly unless disease status changes or a new specimen is obtained. Obtain prior authorization when required to avoid claim denials.",
+  "typical_settings": [
+    "Reference/central clinical molecular diagnostic laboratories (testing performed off-site)",
+    "Hospital outpatient laboratories (specimen collection at hospital, testing may be sent out)",
+    "Ambulatory/physician offices or endocrine clinics (specimen collection and ordering)",
+    "Pathology labs associated with academic medical centers or cancer centers"
+  ]
+}

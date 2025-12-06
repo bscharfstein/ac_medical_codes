@@ -1,0 +1,40 @@
+{
+  "code": "0476U",
+  "short_description": "Rx metab psyc 14gen&cyp2d6",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0476U is a proprietary laboratory analysis (PLA) code for a multi-gene pharmacogenomic assay used to inform psychotropic medication selection and dosing. The test reports genotype-based metabolizer status and actionable gene-drug interactions by analyzing a panel of genes (panel of 14 genes with specific emphasis on CYP2D6 variants in this descriptor) relevant to psychiatric medication metabolism and response.",
+  "clinical_context": "This service is performed to personalize psychotropic therapy (antidepressants, antipsychotics, mood stabilizers, anxiolytics) by identifying genetic variants that affect drug metabolism, efficacy, or risk of adverse effects. It is used when clinicians wish to reduce trial-and-error prescribing, mitigate side effects, or manage patients with inadequate response or intolerance to prior psychiatric medications. Results are intended to guide selection, dosing, or avoidance of specific agents based on genotype-guided recommendations.",
+  "common_use_cases": [
+    "Patient with major depressive disorder who has had inadequate response or intolerable side effects to one or more antidepressants and clinician is considering genotype-guided drug selection.",
+    "Newly diagnosed psychiatric patient for whom the prescriber wants baseline pharmacogenomic information to guide initial medication selection and dosing.",
+    "Patient with history of severe adverse reactions or unexpected toxicity to psychotropic medications where genetic poor/ultrarapid metabolizer status is suspected.",
+    "Management of polypharmacy in psychiatric patients where potential gene-drug interactions could contribute to side effects or drug interactions."
+  ],
+  "example_scenarios": [
+    "A 35-year-old woman with recurrent major depressive disorder failed two SSRI trials due to lack of efficacy and a third caused severe nausea; clinician orders the 14-gene panel including CYP2D6 to identify metabolism phenotypes that could explain poor response and guide next medication choice.",
+    "A 62-year-old man about to start an antipsychotic and multiple psychotropic agents has complex medical history and polypharmacy; the provider orders the pharmacogenomic panel to identify enzymes (e.g., CYP2D6 status) that may alter dosing or increase risk of interactions.",
+    "A 28-year-old patient experienced severe extrapyramidal symptoms on a low dose of an antipsychotic; genetic testing with emphasis on CYP2D6 is ordered to detect poor metabolizer status that would warrant alternative therapy or dose adjustment."
+  ],
+  "related_diagnoses": [
+    "F32.9 - Major depressive disorder, single episode, unspecified",
+    "F33.1 - Major depressive disorder, recurrent, moderate",
+    "F41.1 - Generalized anxiety disorder",
+    "F31.3 - Bipolar disorder, current episode depressed",
+    "F20.9 - Schizophrenia, unspecified"
+  ],
+  "billing_considerations": "This is a PLA/multigene lab code with payer-specific coverage policies; many commercial payers and Medicare contractors treat broad pharmacogenomic panels as investigational or require prior authorization and specific documentation of medical necessity. Common denial reasons include classification as experimental/investigational, lack of documented therapeutic impact, missing prior medication trials or lack of indication linking testing to a planned medication change. Do not bill both the panel code and individual single-gene codes for the same service — panels typically represent one comprehensive test. Check payer policy for whether technical (TC) and professional (26) components are billable separately; many laboratories bill globally. Ensure correct specimen source, CLIA certification of performing lab, and match ordering NPI/ordering provider requirements for reference labs.",
+  "documentation_requirements": "Order from a licensed provider with a clinical indication linked to medication management (e.g., failed trials, adverse reactions, planned therapy). Include relevant medical history, current/past psychotropic medications and responses, reason for testing, informed consent if required by facility/payer, specimen collection details, and the laboratory report with genotype/phenotype interpretation and recommended drug-specific guidance. Documentation should also show how results were used in a treatment plan (medication changes, dosing adjustments) to support medical necessity for coverage and audit.",
+  "common_modifiers": [
+    "TC - technical component (when lab separates technical component and bills separately)",
+    "26 - professional component (when laboratory/consultant bills interpretation separately)",
+    "90 - reference laboratory (used by some payers when testing is performed by an outside/reference lab)",
+    "91 - repeat clinical diagnostic laboratory test (if an identical test is repeated within a short time frame and payer allows)"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer; many payers consider broad pharmacogenomic panels non-covered or require prior authorization and specific clinical criteria. Typically testing is clinically useful once per lifetime for germline pharmacogenomic variants unless there is a documented reason to repeat (e.g., prior indeterminate result, new clinical question, or different medication class). Be aware of LCD/NCDs and commercial policies — Medicare Administrative Contractors may exclude broad multi-gene PGx panels while covering select single-gene tests under narrow indications.",
+  "typical_settings": [
+    "Outpatient physician office (psychiatry, primary care) with send-out to a reference laboratory",
+    "Independent clinical reference laboratory / commercial molecular diagnostics lab",
+    "Hospital outpatient laboratory (when testing is performed in-house or sent-out)",
+    "Behavioral health clinics and integrated care settings ordering pre-therapy pharmacogenomic testing"
+  ]
+}

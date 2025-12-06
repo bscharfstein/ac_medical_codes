@@ -1,0 +1,40 @@
+{
+  "code": "A9515",
+  "short_description": "Choline c-11",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9515 is the HCPCS level II code for the PET radiopharmaceutical Choline C-11, reported per study dose (commonly described as up to 10 millicuries per study). It represents the drug/supply component used to perform PET imaging studies that visualize cellular choline uptake, and is billed in addition to the imaging procedure (CPT) when the radiopharmaceutical is separately supplied and reimbursed.",
+  "clinical_context": "Choline C-11 PET is used to image tissues with increased cell membrane synthesis and choline uptake; clinically it is most commonly used to localize recurrent or metastatic prostate cancer (especially in patients with rising PSA) and can be used for assessment of certain brain tumors. The radiopharmaceutical itself is the administered tracer component of a PET study; the drug code documents supply and cost of the tracer while the PET CPT code documents image acquisition and interpretation.",
+  "common_use_cases": [
+    "Biochemical recurrence of prostate cancer with rising PSA after prostatectomy or radiotherapy to localize sites of disease.",
+    "Staging or restaging when conventional imaging (CT, MRI, bone scan) is inconclusive for suspected recurrent/metastatic prostate cancer.",
+    "Differentiation of tumor recurrence versus radionecrosis in patients with previously treated brain tumors.",
+    "Research or clinical trial PET imaging using Choline C-11 as the tracer (when trial-specific imaging protocols require this agent)."
+  ],
+  "example_scenarios": [
+    "A 68-year-old man status post radical prostatectomy now has a PSA rise to 0.6 ng/mL. Ordering physician requests Choline C-11 PET to localize a site of recurrent disease prior to salvage therapy planning.",
+    "A 62-year-old man previously treated with radiotherapy has inconclusive pelvic MRI and a steadily increasing PSA. A Choline C-11 PET/CT is ordered to evaluate for pelvic nodal metastasis and guide targeted therapy.",
+    "A 55-year-old patient with a history of high-grade glioma and prior radiation presents with new contrast-enhancing lesion on MRI; Choline C-11 PET is performed to help distinguish tumor recurrence from post-radiation change."
+  ],
+  "related_diagnoses": [
+    "C61 (Malignant neoplasm of prostate)",
+    "R97.20 (Unspecified elevated prostate specific antigen [PSA])",
+    "C79.51 (Secondary malignant neoplasm of bone)",
+    "C71.9 (Malignant neoplasm of brain, unspecified)",
+    "Z08 (Encounter for follow-up examination after completed treatment for malignant neoplasm)"
+  ],
+  "billing_considerations": "A9515 bills the radiopharmaceutical supply and is typically reported separately from the PET imaging CPT (e.g., CPT 78811-78816). Payment and bundling vary by payer: some payers (and some facility reimbursement methodologies) bundle the tracer into the global imaging rate while others reimburse the radiopharmaceutical separately. Common denial reasons include lack of documented medical necessity (e.g., no PSA trend or inadequate indication), missing or mismatched dose/lot/NDC information, billing more than one unit per study when only one dose was administered, and billing the A-code without an associated PET imaging CPT when required. Preauthorization is commonly required by private payers and sometimes by Medicare Advantage plans.",
+  "documentation_requirements": "Medical record should include: written order with clinical indication, relevant clinical history (e.g., PSA values and trends, prior treatments), signed informed consent (if required by facility), documentation of administered dose (mCi), route of administration, date/time of administration, lot number and NDC (if available), name and credentials of administering technologist, and the interpreting physician's signed diagnostic report correlating findings to the clinical question. For trials, protocol documentation and trial identifiers should be present.",
+  "common_modifiers": [
+    "TC (Technical component) — when facility/performing site bills only the technical portion of the imaging study (applies to PET CPT, not typically to the A-code itself)",
+    "26 (Professional component) — when billing the physician interpretation separately from the technical component (applies to imaging CPTs rather than the A-code)",
+    "Q0 (Investigational clinical service provided in a clinical trial) — when study is billed under a clinical trial and payer allows this modifier",
+    "JW (Drug discarded/not administered) — if applicable and allowed by payer rules when part of the dose is discarded (use per payer policy)"
+  ],
+  "frequency_limitations": "Frequency and medical necessity are payer-specific. Medicare/most payers require documentation of clinical need (e.g., rising PSA or specific indications); routine surveillance without appropriate clinical indication is often not covered. Many payers require preauthorization for PET with choline tracers and may limit repeat studies to situations with new/worsening clinical indicators or after an interval defined by policy. Because A9515 is generally billed per study dose, only one unit is typically appropriate per PET study unless multiple distinct doses were administered for separate studies.",
+  "typical_settings": [
+    "Hospital outpatient radiology/nuclear medicine departments",
+    "Freestanding PET/CT imaging centers",
+    "Academic medical centers and tertiary care hospitals",
+    "Specialized nuclear medicine or molecular imaging clinics"
+  ]
+}

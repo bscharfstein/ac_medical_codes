@@ -1,0 +1,39 @@
+{
+  "code": "0025U",
+  "short_description": "Tenofovir liq chrom ur quan",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0025U is a laboratory code that describes a quantitative assay for tenofovir in urine performed by liquid chromatography (typically LC-MS/MS). The test reports the measured concentration of tenofovir in a urine specimen and is used to confirm recent drug exposure and estimate recent adherence to tenofovir-containing antiretroviral or prophylactic regimens.",
+  "clinical_context": "This assay is used in the management of HIV prevention (PrEP) and HIV treatment to objectively assess recent ingestion of tenofovir disoproxil fumarate (TDF) or tenofovir alafenamide (TAF). It can help distinguish nonadherence from pharmacologic failure, guide counseling or regimen changes, and may be used in clinical trials, therapeutic drug monitoring, or evaluation of suspected toxicity (e.g., nephrotoxicity).",
+  "common_use_cases": [
+    "Objective adherence monitoring for patients prescribed tenofovir-containing PrEP regimens",
+    "Assessment of recent dosing in patients with HIV who have viral rebound or suspected nonadherence",
+    "Pharmacokinetic monitoring in clinical trials of tenofovir-based therapies",
+    "Investigation of suspected tenofovir-related renal toxicity where confirmation of drug exposure is useful"
+  ],
+  "example_scenarios": [
+    "A 26-year-old patient on daily TDF/FTC PrEP reports inconsistent dosing; the clinician orders a urine tenofovir quantitative assay to document recent drug exposure and guide adherence counseling.",
+    "A 42-year-old patient on tenofovir-containing ART has an unexpected rise in HIV viral load; urine tenofovir quantitation is ordered to determine whether subtherapeutic exposure due to nonadherence explains the virologic failure.",
+    "A participant in a tenofovir safety study provides periodic urine samples for quantitative tenofovir measurement to document drug exposure and correlate with renal biomarker changes."
+  ],
+  "related_diagnoses": [
+    "B20 — Human immunodeficiency virus [HIV] disease",
+    "Z20.6 — Contact with and (suspected) exposure to HIV (often used for PrEP encounters)",
+    "Z11.4 — Encounter for screening for HIV (screening context where PrEP may be considered)",
+    "N18.9 — Chronic kidney disease, unspecified (monitoring for tenofovir nephrotoxicity)"
+  ],
+  "billing_considerations": "0025U is a laboratory (proprietary/PLA-style) code; payer coverage and payment vary — many commercial plans and Medicare contractors require documented medical necessity and may have specific policies for novel/PLA tests. Confirm whether the performing laboratory bills globally or whether a professional (-26) and technical (-TC) split is appropriate. Common denials occur for lack of documented medical necessity (e.g., routine monitoring without indication), missing or illegible orders/specimen source/time, and when payers consider testing experimental for the indication billed. Check local NCCI and payer laboratory coding policies for bundling with other toxicology/therapeutic drug monitoring codes; some payers may bundle urine drug quantitation into panels or have limits on frequency or number of analytes reimbursed.",
+  "documentation_requirements": "The medical record should include: (1) a signed test order specifying tenofovir urine quantitation and clinical indication; (2) relevant clinical history (e.g., PrEP, ART with regimen documented, symptoms, reason for testing such as adherence check or suspected toxicity); (3) specimen source and collection date/time; (4) documentation of prior relevant medication use and dosing timeframe; (5) the laboratory report with method (e.g., LC-MS/MS), quantitative result with units and reference interval or interpretive guidance; and (6) CLIA certification of the performing laboratory when requested by payer.",
+  "common_modifiers": [
+    "90 — Reference laboratory (use when the test is performed by an outside/referral lab and payer requires this modifier)",
+    "26 — Professional component (report only when a separate professional interpretation is billed apart from the performing lab)",
+    "TC — Technical component (if only the laboratory technical component is billed by the performing lab)",
+    "91 — Repeat clinical diagnostic laboratory test (use when the same test is repeated on the same day for a clinical reason)"
+  ],
+  "frequency_limitations": "There is no universal national frequency limit for 0025U; coverage and allowable frequency are payer-specific. Many payers require documentation of medical necessity for repeated testing (e.g., periodic adherence checks documented in care plan) and may limit routine surveillance testing without specific clinical justification. For Medicare/Medicaid, local coverage determinations (LCDs) or state policies may apply — verify prior authorization or local policy before routine use.",
+  "typical_settings": [
+    "Hospital outpatient laboratories and reference laboratories",
+    "Independent clinical/reference laboratories (samples sent from clinics)",
+    "Sexual health / PrEP clinics and public health clinics",
+    "Academic medical centers and clinical trial research laboratories"
+  ]
+}

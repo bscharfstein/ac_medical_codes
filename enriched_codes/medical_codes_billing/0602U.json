@@ -1,0 +1,39 @@
+{
+  "code": "0602U",
+  "short_description": "Endocrin dm ins gen mthyltn",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0602U is a PLA (proprietary / FDA-related) clinical laboratory code that describes a molecular assay measuring DNA methylation status of the insulin (INS) gene locus. The test reports quantitative or qualitative methylation patterns used to provide information about endocrine/diabetes-related biology (for example, beta-cell injury, insulin gene regulation, or to support phenotyping of diabetes subtypes).",
+  "clinical_context": "This assay is performed when clinicians need molecular information about insulin gene regulation that may help in differentiating diabetes etiologies, assessing beta‑cell status, or providing prognostic/diagnostic adjunct information in ambiguous cases of hyperglycemia. It is not a routine glucose or autoantibody test but rather a specialized molecular test used when conventional clinical, biochemical, or immunologic tests are inconclusive or when more detailed epigenetic characterization is clinically indicated.",
+  "common_use_cases": [
+    "Evaluate insulin gene methylation in patients with unclear diabetes phenotype to help distinguish autoimmune (type 1) from non-autoimmune forms",
+    "Assess beta‑cell injury or dysfunction in atypical diabetes presentations (e.g., adult-onset with rapid insulin requirement)",
+    "Adjunct testing when genetic or antibody testing is inconclusive (e.g., atypical or monogenic diabetes workups)",
+    "Research or specialized endocrine evaluation where epigenetic markers are being used to stratify disease or predict progression"
+  ],
+  "example_scenarios": [
+    "A 28-year-old adult with recent-onset insulin-requiring hyperglycemia but negative islet autoantibodies and BMI 22 — clinician orders INS gene methylation testing to help characterize beta‑cell status and support diagnosis of type 1 versus atypical diabetes.",
+    "A 45-year-old patient with long-standing diabetes whose clinical course rapidly accelerated (requiring insulin) and has conflicting autoantibody and C‑peptide results — methylation assay ordered to assess for epigenetic evidence of beta cell loss.",
+    "A pediatric patient with early-onset hyperglycemia and non-diagnostic genetic panel — provider orders the insulin methylation assay as part of a specialized endocrine/genetic evaluation."
+  ],
+  "related_diagnoses": [
+    "E10.9 - Type 1 diabetes mellitus without complications",
+    "E11.9 - Type 2 diabetes mellitus without complications",
+    "E13.9 - Other specified diabetes mellitus without complications",
+    "R73.03 - Prediabetes",
+    "R73.01 - Impaired fasting glucose"
+  ],
+  "billing_considerations": "0602U is a PLA (U-code) laboratory test; coverage and reimbursement are highly payer-dependent. Many payers (including Medicare) treat PLA codes as non-covered or require demonstration of medical necessity and may require prior authorization. This code is reported by the performing laboratory — do not bill it as a typical CPT chemistry panel. Do not unbundle or report ancillary CPT codes that describe individual technical steps; the U-code represents the entire assay. Common denials arise from lack of documented medical necessity, absence of an appropriate clinical indication, or billing to a payer that does not recognize or reimburse the PLA code. Verify whether the payer expects a different coding approach (e.g., an unlisted lab code or placement under molecular pathology) and check local coverage determinations (LCDs) or payer policy.",
+  "documentation_requirements": "The medical record must include: (1) a signed order from the treating clinician specifying the clinical question/indication, (2) relevant clinical history supporting medical necessity (symptoms, prior lab/immunologic/genetic results), (3) specimen source and collection details, (4) the laboratory report with methodology, analytic performance (where applicable), results, and interpretation, and (5) clinician note documenting how the test results were used in patient management. For payer review, include prior test results (C‑peptide, autoantibodies, genetic testing) that justify the need for a specialized methylation assay.",
+  "common_modifiers": [
+    "90 - Reference laboratory (payer-specific; many payers no longer accept modifier 90; use only if payer requires)",
+    "91 - Repeat clinical diagnostic laboratory test (same test, same day) when applicable and supported by documentation",
+    "59 - Distinct procedural service (rare; use only if billing rules require separation from another service and documentation supports distinctness)"
+  ],
+  "frequency_limitations": "No universal Medicare frequency limit exists for PLA codes; many commercial payers will limit use to when clinically indicated and may restrict to one baseline test per diagnostic episode or require justification for repeats. Prior authorization may be required. Repetitive/serial testing without clear documentation of change in clinical status is a common reason for denial.",
+  "typical_settings": [
+    "Reference / specialty molecular diagnostic laboratories",
+    "Hospital outpatient laboratory / academic medical center molecular labs",
+    "Endocrinology specialty clinics that send out to commercial labs",
+    "Clinical research laboratories (when used in investigational contexts)"
+  ]
+}

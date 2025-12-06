@@ -1,0 +1,38 @@
+{
+  "code": "77061",
+  "short_description": "Breast tomosynthesis uni",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 77061 describes digital breast tomosynthesis (DBT) of a single breast (unilateral). DBT is a volumetric, low-dose x‑ray technique that acquires multiple projection images through an arc and reconstructs a 3‑D representation of breast tissue to improve lesion conspicuity compared with conventional 2‑D mammography.",
+  "clinical_context": "DBT is performed as part of breast imaging for screening or diagnostic evaluation to improve detection and characterization of masses, architectural distortion, and focal asymmetries that may be obscured on traditional 2‑D views. It is used when improved visualization of overlapping tissue is needed (e.g., dense breasts, focal clinical findings, or equivocal 2‑D mammography findings) and plays a role in early cancer detection and problem‑solving in symptomatic patients.",
+  "common_use_cases": [
+    "Screening mammography with DBT for a single breast (e.g., patient requests unilateral screening due to prior mastectomy on the contralateral side)",
+    "Diagnostic evaluation of a palpable lump or focal breast complaint localized to one breast",
+    "Problem‑solving follow‑up imaging for an equivocal finding on prior 2‑D mammogram confined to one breast",
+    "Preoperative imaging focused on a single breast when additional lesion detail is required"
+  ],
+  "example_scenarios": [
+    "A 58‑year‑old woman presents for annual screening but reports a prior mastectomy of the left breast; DBT is performed on the right breast for screening and billed as unilateral tomosynthesis.",
+    "A 46‑year‑old woman has a newly palpated 1.5 cm lump in the right breast; diagnostic mammography with DBT of the right breast is performed to better characterize the mass.",
+    "A patient has an area of focal asymmetry on a prior 2‑D mammogram confined to the left breast; tomosynthesis of the left breast is obtained to evaluate for architectural distortion."
+  ],
+  "related_diagnoses": [
+    "Z12.31 (Encounter for screening mammogram for malignant neoplasm of breast)",
+    "N63 (Unspecified lump in breast)",
+    "R92.8 (Other abnormal and inconclusive findings on diagnostic imaging of breast)",
+    "C50.912 (Malignant neoplasm of left female breast) — example when imaging is used in cancer workup or surveillance"
+  ],
+  "billing_considerations": "Payer policies vary: some payers reimburse DBT in addition to 2‑D mammography when both are performed, others require specific screening vs diagnostic code pairs. Verify whether the payer requires reporting of DBT separately or considers it bundled with conventional mammography. Use laterality modifiers (RT/LT) for unilateral services; professional (26) and technical (TC) components may be reported if services are split. Common denials arise from missing medical necessity for diagnostic DBT, billing bilateral codes when only unilateral imaging was performed, or billing DBT without appropriate accompanying 2‑D mammography codes when the payer requires it. Prior authorization may be required by certain commercial plans.",
+  "documentation_requirements": "Medical record must include indication for the exam (screening vs diagnostic and specific clinical reason), laterality (right or left), technique documented as digital breast tomosynthesis, number of views, comparison imaging (if available), detailed radiologist interpretation with findings and impression, technologist/operator identity, date/time, and image availability in PACS. For diagnostic exams, document the clinical breast exam findings and symptoms that justify imaging.",
+  "common_modifiers": [
+    "RT / LT — specify laterality for unilateral tomosynthesis",
+    "26 — professional component (interpretation) when the professional and technical components are split",
+    "TC — technical component when the facility/technical portion is billed separately",
+    "59 (or X{EPSU}) — only when applicable to indicate a distinct procedural service if payer rules allow separate billing (use cautiously; payer-specific guidance applies)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers cover screening mammography (including DBT where covered) once every 12 months for eligible women; diagnostic tomosynthesis has no set interval and is covered when medically necessary. Coverage for DBT as an adjunct to screening/diagnostic mammography varies by payer — check local medical policy and preauthorization rules. Excessive repeat imaging without documentation of new clinical concern is at risk for denial.",
+  "typical_settings": [
+    "Hospital outpatient radiology departments",
+    "Freestanding imaging centers / breast imaging centers",
+    "Physician office-based imaging (where appropriate equipment is available)"
+  ]
+}

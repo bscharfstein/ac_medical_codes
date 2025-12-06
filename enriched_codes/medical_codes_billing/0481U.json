@@ -1,0 +1,39 @@
+{
+  "code": "0481U",
+  "short_description": "Idh1 idh2&tert promoter ngs",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0481U is a Proprietary Laboratory Analyses (PLA) code describing a next-generation sequencing (NGS) assay that detects mutations in IDH1, IDH2 and the TERT promoter regions. It represents a targeted molecular test performed on tumor tissue (or validated alternate specimen) to identify somatic variants in these genes/promoter used for diagnosis, prognostication and therapy selection.",
+  "clinical_context": "This NGS panel is ordered in oncology and neuro-oncology to detect IDH1/IDH2 mutations (important in gliomas and some myeloid and cholangiocarcinomas) and TERT promoter mutations (common in glioblastoma, hepatocellular carcinoma and others). Results influence tumor classification (WHO CNS criteria), prognosis, and eligibility for targeted therapies (e.g., IDH inhibitors) or enrollment in clinical trials.",
+  "common_use_cases": [
+    "Initial molecular workup of adult diffuse glioma to determine WHO classification and prognosis (IDH and TERT status).",
+    "Molecular testing at diagnosis or relapse of acute myeloid leukemia or myelodysplastic syndrome to detect IDH1/IDH2 variants guiding targeted therapy.",
+    "Testing cholangiocarcinoma/hepatocellular carcinoma tissue when IDH or TERT promoter alterations are suspected or to inform clinical trial eligibility.",
+    "Reflex testing when immunohistochemistry suggests IDH mutation or when sequencing is required to confirm ambiguous IHC results."
+  ],
+  "example_scenarios": [
+    "A 48-year-old patient presents with a left frontal lobe mass. Neurosurgeon sends tumor tissue for molecular profiling; 0481U is ordered to assess IDH1/2 and TERT promoter status to establish glioma subtype and prognosis.",
+    "A 62-year-old patient diagnosed with relapsed AML; the oncologist orders 0481U to determine presence of IDH1 or IDH2 mutations to evaluate eligibility for ivosidenib or enasidenib therapy.",
+    "A 55-year-old patient with intrahepatic cholangiocarcinoma referred for clinical trial screening; 0481U performed to detect IDH1/2 mutations and TERT promoter variants required by trial inclusion criteria."
+  ],
+  "related_diagnoses": [
+    "C71.9 — Malignant neoplasm of brain, unspecified (glioma/glioblastoma workup)",
+    "C92.0 — Acute myeloblastic leukemia (AML) (IDH1/2 mutation testing)",
+    "C22.0 — Malignant neoplasm of liver cell carcinoma (hepatocellular carcinoma; TERT promoter relevance)",
+    "C24.9 — Malignant neoplasm of biliary tract, unspecified (cholangiocarcinoma where IDH mutations can occur)"
+  ],
+  "billing_considerations": "0481U is a PLA molecular test; payer coverage is variable and often subject to medical necessity criteria and Local Coverage Determinations (LCDs) such as MolDx. Do not append professional/technical split modifiers (26/TC) because this is a full-service laboratory test under CLFS; some payers discourage or do not recognize modifier 90 (reference lab). Avoid duplicate billing if the same analytes are reported as part of a broader NGS panel — many payers deny overlapping molecular tests. Common denials occur for lack of documented medical necessity, incorrect ICD pointer, non-CLIA lab performing the test, or billing when an equivalent panel code was already reimbursed.",
+  "documentation_requirements": "A documented written order that includes clinical indication/diagnosis and how results will influence management; pathology report and specimen source (tumor site, block ID, biopsy/resection date); documentation of prior testing (e.g., IHC) if applicable; provider signature and date; lab report with method, genes/regions tested, detected variants with interpretation and clinical significance; CLIA-certified performing laboratory name and CLIA ID. If results could have germline implications, documentation of informed consent/genetic counseling should be present per institutional policy.",
+  "common_modifiers": [
+    "90 (Reference lab) — occasionally used to indicate testing performed by an outside/reference laboratory, but many payers prefer submitting the performing lab NPI instead; check payer rules.",
+    "91 (Repeat clinical diagnostic laboratory test) — used when an immediate repeat of the exact same test is medically necessary (verify payer acceptance).",
+    "26 / TC — generally NOT applicable because PLA molecular tests are full-service lab tests (do not split professional/technical components).",
+    "59 / X{EPSU} — not typically appropriate; use only when distinct procedural circumstances are clearly documented and payer allows."
+  ],
+  "frequency_limitations": "Frequency limitations are payer-specific. Medicare and many commercial payers may allow testing at initial diagnosis and again at disease progression or relapse when results will change management; routine repeat testing without new clinical indication is often denied. Prior authorization may be required for commercial plans; coverage often follows LCD criteria (e.g., documentation that results will guide therapy selection or enrollment in a clinical trial).",
+  "typical_settings": [
+    "Reference molecular pathology laboratories (commercial or academic) performing CLIA-certified NGS testing",
+    "Hospital/health system molecular diagnostic labs and cytogenetics/molecular departments",
+    "University/tertiary care centers and specialty cancer centers",
+    "Oncology clinics or pathology services that send out to external CLIA-certified labs"
+  ]
+}

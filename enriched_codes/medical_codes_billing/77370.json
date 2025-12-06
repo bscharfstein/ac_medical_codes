@@ -1,0 +1,41 @@
+{
+  "code": "77370",
+  "short_description": "Radiation physics consult",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77370 describes a non-routine radiation physics consultation performed by a qualified medical physicist or other authorized physics professional to evaluate, advise, or resolve complex physics/dosimetry issues related to a patient’s radiation therapy course. This code is used when the consult is separate from routine treatment planning or delivery and documents specific physics analysis, measurements, calculations, or recommendations that affect treatment safety, delivery, or plan quality.",
+  "clinical_context": "Physics consults are performed when a radiation oncology team encounters technical, dosimetric, or safety issues that require expert physics input beyond standard planning/chart checks. Typical situations include stereotactic radiosurgery (SRS)/SBRT setup questions, complex re‑irradiation dosimetry, unusual shielding or hardware considerations, or troubleshooting machine/plan discrepancies; the consult helps ensure accurate dose delivery, patient safety, and compliance with treatment prescriptions.",
+  "common_use_cases": [
+    "Physics review and recommendations for SRS/SBRT plan verification or non-routine immobilization/target localization issues",
+    "Dosimetric assessment for re-irradiation where prior dose must be summed and constraints reconciled",
+    "Investigation and resolution of unexpected treatment machine or planning system discrepancies affecting a specific patient plan",
+    "Designing patient-specific shielding or bolus and verifying its effect on dose distribution for an individual treatment",
+    "Special commissioning/verification associated with use of a novel modality (e.g., proton or MR-guided RT) for a particular patient case"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with a single 2.5 cm brain metastasis planned for SRS: the dosimetry team requests a physics consult to perform independent dose calculations, verify target localization accuracy with the SRS system, and document acceptance criteria prior to single-fraction treatment.",
+    "A 70-year-old prostate cancer patient previously irradiated to the pelvis years ago is being considered for a second course. The radiation oncologist requests a physics consult to sum prior and proposed dose distributions, evaluate cumulative organ-at-risk doses, and recommend safe dose constraints and technical approach.",
+    "During routine QA, a discrepancy is discovered between planned and delivered MU for a head-and-neck IMRT field for a single patient. A physics consult is requested to investigate the cause, re-evaluate the plan, perform measurements, and recommend corrective actions before further fractions are delivered."
+  ],
+  "related_diagnoses": [
+    "C34.90 – Malignant neoplasm of unspecified part of bronchus or lung (lung cancer eligible for thoracic RT)",
+    "C50.912 – Malignant neoplasm of unspecified site of left female breast (breast cancer requiring complex planning)",
+    "C61 – Malignant neoplasm of prostate (complex prostate RT or re-irradiation scenarios)",
+    "C71.9 – Malignant neoplasm of brain, unspecified (SRS/SBRT or complex cranial treatments)",
+    "C79.31 – Secondary malignant neoplasm of brain and cerebral meninges (metastatic disease requiring stereotactic management)"
+  ],
+  "billing_considerations": "77370 should be reported only for non-routine, patient-specific physics consultations not otherwise included in other services. Many payers bundle physics work into treatment planning (CPT 77261-77263, 77295) or into radiation delivery codes (CPT 77401-77499) when the work is part of routine planning or delivery; check payer policy. Verify whether the payer recognizes billing from nonphysician medical physicists or requires physician billing with modifier -26. Common denials arise from: (1) inadequate documentation demonstrating that the service was non-routine and patient-specific, (2) billing when the work is included in treatment planning/delivery, and (3) incorrect provider type or credentialing for the service. Prior authorization may be required by some payers for complex modalities (proton, SRS) or re-irradiation consults.",
+  "documentation_requirements": "Medical record must include: reason for the consult and indication why routine physics activities are insufficient; dated consult note describing the physics evaluation performed (measurements, calculations, independent dose checks), methodology, results, and explicit recommendations; identity and credentialing of the physicist performing the consult; time spent (if payer requires time-based justification) and any communications with the treating physician and treatment team; copies of any supporting data (measurement reports, dose summation spreadsheets, imaging/plan snapshots). Documentation should clearly show the consult was patient-specific and not routine QA or machine maintenance.",
+  "common_modifiers": [
+    "26 – Professional component: use when billing only the professional component under a split billing arrangement (if payer allows splitting physics services)",
+    "TC – Technical component: use if billing the technical component separately (rare; verify payer policy)",
+    "59 or XS – Distinct procedural service: may be used if the consult is distinct from other services on the same day and payer requires an identification modifier (use cautiously and per NCCI guidance)",
+    "77 – Repeat procedure by another physician: use if a separate, subsequent consult by a different qualified physicist is medically necessary (support with documentation)"
+  ],
+  "frequency_limitations": "There is no universal CPT-defined frequency for 77370; Medicare and many commercial payers generally expect this to be billed only when medically necessary and not for routine/recurring chart checks. Some payers limit payment to one consult per distinct clinical problem or course of therapy; others may require preauthorization for repeat or modality-specific consults (e.g., proton, SRS). Always check individual payer medical necessity and preauthorization rules.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation therapy centers / radiation oncology clinics",
+    "Academic medical centers with dedicated medical physics departments",
+    "Proton therapy centers or specialized radiosurgery centers"
+  ]
+}

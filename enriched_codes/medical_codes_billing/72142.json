@@ -1,0 +1,41 @@
+{
+  "code": "72142",
+  "short_description": "Mri neck spine w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 72142 describes magnetic resonance imaging (MRI) of the cervical spine (spinal canal and contents) performed with intravenous contrast material (gadolinium-based agent). The code represents the imaging acquisition and interpretation for the cervical spinal canal, cord, nerve roots and surrounding soft tissues using contrast-enhanced sequences to improve visualization of pathology.",
+  "clinical_context": "This study is performed to evaluate cervical spine pathology when contrast enhancement will aid diagnosis — for example to delineate tumors, infection (epidural abscess/osteomyelitis), inflammatory/demyelinating disease, or to better characterize an enhancing lesion or postoperative scar versus recurrent disease. It plays a central role in surgical planning, assessing cord compression or myelopathy, and in distinguishing enhancing processes that are occult or equivocal on non-contrast MRI.",
+  "common_use_cases": [
+    "New or progressive myelopathy (gait disturbance, weakness, hyperreflexia) where cord signal/contrast enhancement is needed to assess inflammation, tumor, or compressive lesion",
+    "Suspected epidural abscess, vertebral osteomyelitis, or postoperative infection where contrast helps identify enhancing collections",
+    "Known malignancy with new neck pain or neurologic deficits to evaluate for metastatic disease or leptomeningeal enhancement",
+    "Characterization of an indeterminate lesion seen on non-contrast MRI or CT to differentiate scar tissue from recurrent tumor"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with pancreatic cancer develops new severe neck pain and progressive right arm weakness; a contrast-enhanced cervical MRI (72142) is ordered to evaluate for spinal metastasis and epidural tumor compression.",
+    "A 45-year-old patient presents with fever, severe neck pain, and elevated inflammatory markers after recent spinal surgery; 72142 is performed to look for an epidural abscess and to localize any enhancing phlegmon.",
+    "A 55-year-old with slowly progressive hand clumsiness and hyperreflexia has a non-contrast MRI showing a suspicious intramedullary lesion; 72142 is used to assess intramedullary enhancement to distinguish tumor from demyelination."
+  ],
+  "related_diagnoses": [
+    "M54.2 (Cervicalgia)",
+    "M54.12 (Radiculopathy, cervical region)",
+    "Cervical spondylotic myelopathy (clinical condition)",
+    "Spinal metastasis / secondary malignant neoplasm involving the spine (clinical condition)",
+    "Infectious processes of the spine (epidural abscess, vertebral osteomyelitis)"
+  ],
+  "billing_considerations": "Report only one cervical spine MRI code for the same session — do not report 72141 (without contrast) and 72142 (with contrast) together for the same anatomic study; the 'with contrast' code represents the contrast-enhanced study. Gadolinium contrast material may be billed separately depending on payer rules and site-of-service (facility often bundles contrast into the global fee; physician offices may bill the drug with an HCPCS J-code if allowable). Prior authorization is commonly required by many commercial payers and some Medicare Advantage plans — lack of authorization can lead to denial. Common denials occur for insufficient documentation of medical necessity (e.g., vague pain without focal neuro deficits, recent adequate imaging), incomplete records regarding renal function or contrast allergies, and inappropriate frequency (repeat MRI without change in clinical status).",
+  "documentation_requirements": "Medical record should document clinical indication, relevant history and physical exam findings (neurologic deficits, focal signs), prior imaging results and why contrast is necessary, informed consent for contrast when required, and renal function assessment (e.g., eGFR) in patients at risk for renal impairment. For infection or tumor workup, include signs/symptoms, labs (e.g., elevated ESR/CRP), and relevant oncology history. Include the radiologist's interpretation and comparison to prior imaging.",
+  "common_modifiers": [
+    "26 — Professional component: when reporting only the radiologist's interpretation and not the technical component",
+    "TC — Technical component: when the facility bills only the imaging acquisition and not the interpretation",
+    "76 — Repeat procedure or service by same physician (e.g., repeated MRI during same encounter for valid reason)",
+    "77 — Repeat procedure or service by another physician",
+    "59 (or X{E,P,S,U} modifiers per payer guidance) — Distinct procedural service (use cautiously and only when imaging a separate anatomic region or distinctly separate service)"
+  ],
+  "frequency_limitations": "Frequency limits vary by payer and by clinical scenario; many payers require strong justification for repeat cervical MRI within 30–90 days unless there is documented clinical change, acute neurologic decline, or postoperative concern. Medicare LCDs and commercial policies often require prior authorization for repeat studies within a defined timeframe; check local coverage determinations and payer medical necessity criteria.",
+  "typical_settings": [
+    "Hospital outpatient imaging center / radiology department",
+    "Freestanding ambulatory imaging center",
+    "Office-based MRI (physician office) when available",
+    "Inpatient hospital (for acute neurologic decline or perioperative evaluation)"
+  ]
+}

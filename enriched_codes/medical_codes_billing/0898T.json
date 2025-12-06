@@ -1,0 +1,41 @@
+{
+  "code": "0898T",
+  "short_description": "N-invas prst8 cancer est map",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "0898T is a Category III (temporary) CPT code that describes a non‑invasive imaging-derived prostate cancer estimation and mapping procedure in which imaging data and post‑processing software produce a spatial map estimating likelihood of clinically significant prostate cancer within prostate sectors. The service generally uses multiparametric imaging input (commonly mpMRI) and proprietary or cleared software to generate probability maps or heat maps to guide clinical decision making (biopsy targeting, surveillance, or focal therapy planning).",
+  "clinical_context": "This service is used when clinicians need a noninvasive, image‑based assessment of the location and relative risk of prostate cancer within the gland. It addresses scenarios such as elevated or rising PSA, prior negative biopsy with persistent suspicion, active surveillance follow‑up, and planning or targeting of biopsies or focal therapies. The map complements clinical data (PSA, DRE, prior pathology) and can change management by directing targeted sampling or monitoring known lesions.",
+  "common_use_cases": [
+    "Pre‑biopsy risk mapping in a patient with elevated/rising PSA to identify regions to target for MRI‑targeted biopsy.",
+    "Active surveillance imaging to monitor known low‑risk prostate cancer and locate changes in lesion probability over time.",
+    "Workup after a prior negative biopsy but ongoing clinical suspicion to identify occult lesions for repeat targeted biopsy.",
+    "Planning focal therapy (e.g., cryotherapy, HIFU) by demarcating probable tumor location(s) within the gland.",
+    "Assessment for recurrence in a patient with prior definitive therapy (if combined with appropriate imaging sequences) to localize suspected intraprostatic recurrence."
+  ],
+  "example_scenarios": [
+    "A 63‑year‑old man with PSA rising from 3.4 to 7.8 ng/mL over 9 months and a normal digital rectal exam undergoes multiparametric MRI with software mapping to identify high‑probability sectors for targeted biopsy.",
+    "A 70‑year‑old man on active surveillance for Gleason 3+3 prostate cancer has interval mpMRI and a generated probability map showing enlargement and increased likelihood in the right peripheral zone, prompting targeted re‑biopsy.",
+    "A 66‑year‑old man with prior negative systematic TRUS biopsy but persistent elevated PSA undergoes noninvasive prostate cancer estimation mapping to detect a suspicious anterior lesion for transperineal targeted biopsy planning."
+  ],
+  "related_diagnoses": [
+    "C61 – Malignant neoplasm of prostate",
+    "R97.2 – Elevated prostate specific antigen [PSA]",
+    "Z85.46 – Personal history of malignant neoplasm of prostate",
+    "N40.0 – Benign prostatic hyperplasia with lower urinary tract symptoms (context: PSA evaluation/observation)",
+    "R94.5 – Abnormal results of prostate function studies (used when an abnormal test result prompts imaging)"
+  ],
+  "billing_considerations": "0898T is a Category III (temporary tracking) code; coverage and reimbursement vary widely. Many payers (including Medicare contractors) may consider Category III codes experimental or noncovered — check payer policy and local coverage determinations before billing. Do not uncritically bill this code in addition to standard prostate MRI CPT codes (e.g., established MRI CPT codes) without verifying bundling rules; payers may consider the mapping an adjunct to the MRI and bundle it into the MRI technical/professional component. Some payers require prior authorization or explicit coverage statements for software‑assisted or AI‑derived imaging analyses. Common denial reasons: lack of documented medical necessity, absence of documentation that the mapping provided additional clinically actionable information, billing both the MRI exam and the mapping without payer allowance, and lack of device/software identification when requested.",
+  "documentation_requirements": "Medical record should document clinical indication (PSA trend, abnormal DRE, prior biopsy status), informed consent (if applicable), imaging modality and protocol used (e.g., mpMRI sequences), name/version of post‑processing software or algorithm, images and resulting probability/sector map as part of the record, radiologist/qualified physician interpretation linking map findings to management recommendations, date/time, and comparison to prior imaging when available. For payers that require additional evidence, include documentation that the mapping impacted management (e.g., directed targeted biopsy, surveillance interval change, focal therapy planning).",
+  "common_modifiers": [
+    "26 – Professional component (use when billing the interpreting physician’s service separately if payer allows separation)",
+    "TC – Technical component (use if billing only the facility/technical portion, where applicable and allowed)",
+    "59 or XS – Distinct procedural service (use rarely and only when the mapping is a truly separate service from other billed imaging; justify in documentation)",
+    "GA/GZ – Use GA (or GZ if no ABN on file) per payer rules when service is expected to be noncovered/elective and advance beneficiary notice is applicable"
+  ],
+  "frequency_limitations": "No universal Medicare frequency rule for this Category III code; frequency is driven by medical necessity. Payers commonly limit repeat studies to clinically justified intervals (e.g., change in PSA, interval change in DRE, or new symptoms). Many payers require prior authorization for repeat or initial mapping; some limit coverage to specific indications (e.g., pre‑biopsy mapping after prior negative biopsy, active surveillance). Document clinical change to justify repeats.",
+  "typical_settings": [
+    "Hospital outpatient radiology departments",
+    "Free‑standing outpatient imaging centers (diagnostic radiology centers)",
+    "Academic medical centers and specialty prostate clinics",
+    "Large urology practices with advanced imaging capabilities"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "0284U",
+  "short_description": "Vw factor type 2n eval plsm",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0284U identifies a laboratory test that evaluates von Willebrand factor (VWF) type 2N function using patient plasma. The assay assesses VWF’s ability to bind and stabilize factor VIII (a functional/diagnostic plasma-based evaluation) and is used to distinguish type 2N von Willebrand disease from other VWF defects or isolated hemophilia A presentations.",
+  "clinical_context": "This test is performed when there is clinical suspicion of a VWF qualitative defect that specifically impairs binding to factor VIII (type 2N), which can present with low factor VIII activity and bleeding symptoms. It is part of a targeted hemostasis workup after abnormal initial screening tests (VWF antigen, VWF activity/Ristocetin cofactor or GPIb binding assays, and factor VIII activity) to establish the subtype of von Willebrand disease and guide treatment and genetic counseling.",
+  "common_use_cases": [
+    "Evaluation of a patient with low factor VIII activity and equivocal or normal VWF antigen/ristocetin activity to differentiate type 2N VWF from hemophilia A.",
+    "Workup of an unexplained mucocutaneous bleeding disorder when initial VWD screening tests suggest a binding defect.",
+    "Family cascade testing when a relative has confirmed type 2N von Willebrand disease to determine carrier/affected status.",
+    "Preoperative evaluation in a patient with a history of bleeding and abnormal preliminary VWF/FVIII tests when subtype clarification will affect perioperative management."
+  ],
+  "example_scenarios": [
+    "A 22-year-old woman with heavy menstrual bleeding and a history of easy bruising has lab results showing VWF antigen normal, VWF activity borderline, and factor VIII activity mildly reduced; a VWF type 2N plasma evaluation (0284U) is ordered to assess VWF:FVIII binding and determine whether type 2N VWD accounts for the low FVIII.",
+    "A 10-year-old boy with moderate bleeding after minor procedures is found to have low FVIII activity but no known FVIII gene mutation; the hematologist orders a VWF type 2N functional assay to rule out VWF-mediated FVIII deficiency before pursuing hemophilia A testing.",
+    "A mother with genetically confirmed type 2N VWD requests testing of her adolescent son to determine carrier status; the lab performs the plasma VWF type 2N evaluation to assess functional binding and guide further genetic counseling."
+  ],
+  "related_diagnoses": [
+    "D68.0 - von Willebrand disease",
+    "D68.9 - Coagulation defect, unspecified",
+    "R79.1 - Abnormal coagulation profile",
+    "Z84.81 - Family history of hemophilia (used when family history prompts testing)",
+    "Z13.6 - Encounter for screening for genetic disease (used for family or carrier screening contexts)"
+  ],
+  "billing_considerations": "0284U is a PLA (proprietary laboratory analytic) code reported by the performing laboratory; payer coverage and reimbursement vary by carrier. Check whether the lab bills global only or separates professional/technical components—many specialty/reference labs bill the global code and do not report 26/TC. Prior authorization or medical necessity documentation may be required by some payers; common denials arise from lack of an appropriate diagnostic code (use supporting bleeding history/abnormal preliminary labs), absence of prior abnormal VWF/FVIII testing, or when testing is considered investigational by the payer. This assay may be billed as a send-out by hospital/clinic labs to a reference lab; when required by payer, use applicable reference-lab reporting conventions (some payers accept modifier -90, though usage is payer-specific).",
+  "documentation_requirements": "Medical record must include: clinical indication and bleeding history, relevant physical findings, prior lab results (VWF antigen, VWF activity/ristocetin assay, factor VIII activity), rationale for ordering the type 2N evaluation, specimen source and collection details (plasma, anticoagulant type), date/time of collection and processing, performing lab and CLIA certification for the testing laboratory. If testing is for family screening or genetic evaluation, document family member’s confirmed diagnosis and counseling notes as applicable. If the assay performed is a genetic test rather than a functional assay, include informed consent and genetic counseling documentation per payer requirements.",
+  "common_modifiers": [
+    "TC - technical component (if the performing laboratory and billing entity separate technical and professional services; verify payer acceptance)",
+    "26 - professional component (used when a separate professional interpretation is billed by a different entity; uncommon for most reference labs)",
+    "90 - reference laboratory (sometimes used to indicate testing performed by an outside lab; payer-dependent and not universally accepted)",
+    "91 - repeat clinical diagnostic test (used when an immediate repeat test is performed on the same date for verification; use per payer rules)"
+  ],
+  "frequency_limitations": "There is no CMS national CPT frequency limit specifically for 0284U, but many payers require documentation of abnormal initial VWD/FVIII screening prior to approval. Repeat testing is typically limited to changes in clinical status, confirmation of results, or family testing; routine serial repeats without new clinical indication are often denied. Prior authorization may be required by some commercial plans.",
+  "typical_settings": [
+    "Reference/central clinical laboratories (specialty coagulation labs)",
+    "Hospital outpatient laboratory or hematology service (as send-out testing)",
+    "Specialty hematology clinics (ordering and coordinating testing)",
+    "Academic medical centers with coagulation diagnostic capability"
+  ]
+}

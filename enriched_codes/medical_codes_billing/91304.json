@@ -1,0 +1,38 @@
+{
+  "code": "91304",
+  "short_description": "Sarscov2 vac 5mcg/0.5ml im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 91304 is a vaccine product code that identifies a SARS-CoV-2 (COVID-19) vaccine supplied as 5 micrograms per 0.5 mL for intramuscular administration. This code represents the vaccine product itself (the biologic), not the administration service, and is used when billing the specific vaccine dose supplied to the patient.",
+  "clinical_context": "This vaccine is administered to induce or boost immunity against SARS-CoV-2 infection according to current public health and ACIP/CDC guidance (primary series or booster doses as indicated). It is used to prevent COVID-19 disease, reduce severity of illness, hospitalizations and deaths, and is part of routine immunization programs or targeted vaccination campaigns (including for people who prefer or require a non-mRNA protein-adjuvanted option).",
+  "common_use_cases": [
+    "Initial (primary) vaccination dose for an eligible adult or adolescent per product EUA/approval and ACIP guidance",
+    "Booster dose for an eligible individual per current CDC/ACIP booster recommendations",
+    "Vaccination offered to patients who have contraindications or precautions to other vaccine platforms (e.g., mRNA) or who prefer a protein subunit vaccine",
+    "Mass vaccination clinics or workplace vaccination programs offering a non-mRNA COVID-19 vaccine option"
+  ],
+  "example_scenarios": [
+    "A 45-year-old adult with no prior COVID-19 vaccination presents to a clinic requesting initiation of COVID-19 immunization; the provider administers the 5 mcg/0.5 mL intramuscular vaccine as dose 1 of the primary series (vaccine product billed with 91304 and the appropriate administration code).",
+    "A 70-year-old who completed an initial mRNA series several months ago requests a booster and opts for the protein subunit vaccine; the clinic administers the 5 mcg/0.5 mL booster dose and bills the vaccine product as 91304 with the appropriate administration CPT and documentation of eligibility.",
+    "A patient with a documented anaphylactic reaction to an mRNA COVID-19 vaccine receives the protein subunit 5 mcg/0.5 mL vaccine as an alternative; the clinic documents the contraindication to mRNA vaccine and bills 91304 plus administration code."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization (most common primary diagnosis for routine vaccine administration)",
+    "Z20.822 - Contact with and (suspected) exposure to COVID-19 (used when vaccinating exposed contacts per public health guidance)",
+    "U07.1 - COVID-19 (used in contexts where vaccination is provided after recent infection per payer guidance or to document recent illness; check payer rules)",
+    "Z71.89 - Other specified counseling (vaccine counseling/education when billed separately)"
+  ],
+  "billing_considerations": "91304 bills only the vaccine product; the vaccine administration must be billed separately using the appropriate vaccine administration CPT (per payer guidance) or temporary COVID-19 administration codes if required by the payer. Verify payer-specific rules: some payers (including Medicare Part B) cover COVID-19 vaccines and administration without cost-sharing, but documentation of indication and adherence to ACIP guidance may be required. Common denials occur when the product CPT is billed without a corresponding administration code, when the wrong age/dose CPT is used for the patient’s age, when billing exceeds payer frequency limits, when NDC/lot/manufacturer information is missing, or when billing during the acute phase of infection contrary to policy. Check for bundling edits — the vaccine product is separate from E/M but E/M on the same day often requires modifier 25 to indicate a significant, separate service.",
+  "documentation_requirements": "Medical record must state vaccine brand/manufacturer, lot number, NDC, expiration date, dose (5 mcg/0.5 mL), route (IM), anatomical site of injection, date/time administered, name and credentials of the person administering the vaccine, any patient consent and counseling (including Vaccine Information Statement provided and date), indication for vaccine (primary/booster/medical contraindication to other platforms if relevant), and any immediate adverse reaction and management. Record of CDC/ACIP eligibility assessment and any special medical necessity rationale for off-guideline use should be documented.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable evaluation and management service by the same physician on the same day (apply when an E/M is billed in addition to vaccine administration and documentation supports separate service)",
+    "59 (or X{E,P,S,T}R) - Distinct procedural service (rarely used; only when services are truly separate and meet payer requirements)",
+    "GA/GB/GZ - Use payer-specific modifiers where required to indicate that the service was provided under an exception, not covered, or where prior authorization was not obtained (follow specific payer guidance)"
+  ],
+  "frequency_limitations": "Follow CDC/ACIP guidance for primary series and booster intervals; payers may enforce frequency limits and require coding to reflect dose number and timing. Medicare Part B generally covers COVID-19 vaccines per current CMS policy; additional doses outside of recommended schedules may require medical necessity documentation. Always check current ACIP recommendations and payer-specific frequency rules before billing.",
+  "typical_settings": [
+    "Physician office / primary care clinic",
+    "Pharmacy-based vaccination clinic",
+    "Public health or community vaccination site",
+    "Hospital outpatient clinic or occupational health clinic"
+  ]
+}

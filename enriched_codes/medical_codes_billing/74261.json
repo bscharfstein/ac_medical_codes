@@ -1,0 +1,41 @@
+{
+  "code": "74261",
+  "short_description": "Ct colonography dx",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 74261 describes a computed tomography (CT) colonography (also called virtual colonoscopy) performed for diagnostic purposes; it includes the CT imaging acquisition of the colon, any image postprocessing necessary for 2D/3D evaluation, interpretation, and reporting. This code represents the complete diagnostic service (professional and technical components when billed without modifiers) for evaluating the colon for polyps, masses, or other intraluminal/colonic wall abnormalities.",
+  "clinical_context": "CT colonography is indicated when visualization of the colon is required but conventional optical colonoscopy is contraindicated, incomplete, refused by the patient, or when a noninvasive evaluation is preferred; it helps detect colorectal polyps, masses, strictures, and other structural causes of symptoms. In patient care it serves as a less-invasive alternative to optical colonoscopy for diagnostic evaluation or, in some payers, as a screening modality, but findings suspicious for clinically significant polyps generally require follow-up conventional colonoscopy for biopsy or removal.",
+  "common_use_cases": [
+    "Patient unable to tolerate or medically unfit for conventional colonoscopy (e.g., severe cardiopulmonary comorbidity) needing colon evaluation",
+    "Incomplete optical colonoscopy where the colonoscope could not reach the cecum and further evaluation of the colon is required",
+    "Patient declines optical colonoscopy but requests colorectal cancer screening or evaluation of symptoms",
+    "Evaluation of unexplained lower gastrointestinal symptoms (e.g., persistent abdominal pain, change in bowel habits, unexplained iron-deficiency anemia) when endoscopy is not feasible"
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient with significant cardiopulmonary disease who is at elevated risk for sedation-related complications is referred for colon evaluation after positive fecal immunochemical test but cannot safely undergo conventional colonoscopy — CT colonography is performed (74261).",
+    "A 55-year-old patient undergoes optical colonoscopy that is incomplete due to a tortuous sigmoid colon; the gastroenterologist orders CT colonography to evaluate the remainder of the colon for polyps or masses (74261).",
+    "A 60-year-old patient refuses invasive colonoscopy but requests colorectal cancer screening; after informed discussion of limitations, CT colonography is performed as the chosen screening/diagnostic modality (74261)."
+  ],
+  "related_diagnoses": [
+    "Z12.11 - Encounter for screening for malignant neoplasm of colon (screening context)",
+    "K63.5 - Polyp of colon (evaluation of known or suspected polyp)",
+    "D12.6 - Benign neoplasm of colon (e.g., adenomatous polyp)",
+    "K92.1 - Melena (evaluation for source of lower GI bleeding)",
+    "R19.5 - Other fecal abnormalities / change in bowel habit (non-specific lower GI symptoms)"
+  ],
+  "billing_considerations": "74261 is a diagnostic CT colonography code that includes image postprocessing and interpretation; it may be billed globally or split into professional (modifier 26) and technical (modifier TC) components if the billing entity performs only part of the service. Coverage and payment vary by payer: some payers (and historically many Medicare carriers) have limited or non-covered policies for CT colonography when used solely for routine colorectal cancer screening — verify payer policy and prior authorization requirements. Common denials occur for lack of documented medical necessity, billing a screening code when payer requires a diagnostic indication, inadequate documentation of bowel preparation/technique, or billing both CT colonography and conventional colonoscopy for the same anatomical service on the same date without appropriate modifiers or explanations. Do not bill 74261 in addition to another abdominal/pelvic CT for the same service unless the documentation supports separate and distinct medically necessary studies.",
+  "documentation_requirements": "Medical record should document the clinical indication and relevant history (symptoms, prior positive stool tests, prior incomplete colonoscopy, comorbidities making colonoscopy high risk), informed consent (risks/limitations of CT colonography), details of bowel preparation and stool/contrast tagging protocol, insufflation technique (CO2 vs air), CT acquisition parameters, use of IV contrast (if used) and whether additional views were obtained, complete radiologist interpretation including polyp size, morphology and location with recommendations (e.g., size threshold prompting optical colonoscopy), and clear report of limitations. If the service is performed for screening and payer requires a diagnostic descriptor for coverage, include documentation supporting medical necessity.",
+  "common_modifiers": [
+    "26 - Professional component (when only the physician interpretation is billed separately)",
+    "TC - Technical component (when only the facility/equipment/technologist portion is billed separately)",
+    "59 (or X{E,P,S,U}U) - Distinct procedural service (rarely appropriate; only when a separate, distinct CT service is performed and documented on the same day)",
+    "52 - Reduced services (if a reduced or limited CT colonography was performed and well-documented)",
+    "GA / GZ / GY - Medicare/administrative modifiers used to indicate ABN signed or item not covered (use according to Medicare/payer policy when screening is non-covered or patient liable)"
+  ],
+  "frequency_limitations": "Payer policies vary: when used for colorectal cancer screening, many payers that cover CT colonography limit screening frequency to once every 5 years (consistent with some guideline-based intervals). For diagnostic indications there is no specific frequency limit but repeat studies require documentation of new or persistent clinical need. Prior authorization may be required by some payers; lack of prior auth can result in claim denial. Check individual payer medical policies (including Medicare contractor guidance) before scheduling.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding imaging center/diagnostic imaging clinic",
+    "Ambulatory surgery center or outpatient facility with CT capability (less common)",
+    "Large multispecialty clinics or physician-owned imaging suites with CT scanners"
+  ]
+}

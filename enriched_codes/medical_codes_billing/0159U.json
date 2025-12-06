@@ -1,0 +1,40 @@
+{
+  "code": "0159U",
+  "short_description": "Msh2 mrna seq alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0159U is a Proprietary Laboratory Analyses (PLA) CPT code that identifies MSH2 mRNA sequence analysis — a molecular laboratory test that sequences MSH2 messenger RNA to detect abnormal transcripts (such as exon skipping or cryptic splice events) that can indicate loss of function. The assay is used to characterize MSH2 expression/splicing variants from patient-derived tissue or RNA-containing specimens and provides interpretive results about pathogenic splicing or transcript-level abnormalities.",
+  "clinical_context": "This test is performed in the evaluation of mismatch repair (MMR) gene dysfunction, most commonly when Lynch syndrome (hereditary nonpolyposis colorectal cancer) is suspected, or when prior DNA testing is inconclusive for a pathogenic MSH2 variant. It is also used to resolve variants of uncertain significance that may affect splicing and to explain abnormal immunohistochemistry (IHC) or microsatellite instability (MSI) results in tumor tissue. Results can impact diagnostic classification, cascade testing of relatives, and treatment decisions related to MMR-deficiency (for example, immunotherapy candidacy in advanced cancers).",
+  "common_use_cases": [
+    "Patient with colorectal or endometrial cancer and loss of MSH2 staining on IHC where DNA sequencing did not identify a clear pathogenic MSH2 variant — mRNA testing to detect splice-altering changes.",
+    "Individual with a suspected hereditary colorectal cancer syndrome and a VUS (variant of uncertain significance) in MSH2 where mRNA analysis can clarify pathogenicity by demonstrating abnormal splicing.",
+    "Tumor profiling with abnormal MSI-high or absent MSH2 protein on IHC requiring confirmatory RNA-level testing to distinguish somatic from germline splicing events.",
+    "Confirmatory testing when genomic DNA testing (deletion/duplication or sequencing) is negative but clinical suspicion for MSH2-related disease remains high."
+  ],
+  "example_scenarios": [
+    "A 42-year-old woman with endometrial carcinoma demonstrates loss of MSH2 by IHC; germline MSH2 sequencing and large rearrangement testing are negative. The laboratory performs MSH2 mRNA sequencing (0159U) on tumor or blood RNA to look for aberrant splicing explaining protein loss.",
+    "A 35-year-old man with early-onset colorectal cancer has a rare intronic DNA change classified as a VUS. MSH2 mRNA sequencing is ordered to determine whether the intronic variant leads to exon skipping and should be reclassified as pathogenic.",
+    "A patient with a family history of colon cancer and prior tumor MSI-high result but equivocal germline testing undergoes MSH2 mRNA analysis to clarify whether an observed transcript abnormality supports a hereditary diagnosis and cascade testing for relatives."
+  ],
+  "related_diagnoses": [
+    "C18.9 — Malignant neoplasm of colon, unspecified",
+    "C54.1 — Malignant neoplasm of endometrium",
+    "Z15.09 — Genetic susceptibility to other malignant neoplasms (used for documented concern for hereditary cancer syndromes)",
+    "Z80.0 — Family history of malignant neoplasm of digestive organs",
+    "Z84.81 — Family history of carrier of genetic disease (use when ordering for cascade/family testing)"
+  ],
+  "billing_considerations": "0159U is a PLA/molecular laboratory code and may not be recognized or reimbursed by all payers; many insurers have specific molecular pathology or genetic testing policies (LCDs/LTACs) that require defined clinical criteria (e.g., prior IHC/MSI, family history, or presence of a VUS). Common payer behaviors include: denying for lack of documented medical necessity, requiring prior authorization, or requesting bundling into broader molecular panels. If a payer does not accept the PLA code, the lab may need to bill an alternative code (e.g., unlisted molecular pathology 81479) per payer instructions. Ensure correct linkage of diagnosis codes to justify medical necessity. Specimen type and prior test results are commonly requested during claim review; common denials arise from absent documentation of prior IHC/MSI testing, insufficient clinical indication, or missing genetic counseling/consent.",
+  "documentation_requirements": "Medical record should include: clinical indication and signs/symptoms (e.g., tumor type, age of onset), relevant prior test results (IHC for MSH2, MSI status, prior germline DNA sequencing/MLPA results), specimen type and collection details, written test order, documentation of informed consent for genetic testing when required by payer/state law, and any genetic counseling notes. The laboratory report must contain method description, specimen source, limitations, identified transcript abnormalities with interpretation of pathogenicity, and recommended follow-up. Retain linkage between CPT 0159U and the supporting ICD-10 diagnosis on the lab requisition and claim.",
+  "common_modifiers": [
+    "90 — Reference laboratory (use when reporting by a performing/reference lab to a billing provider)",
+    "91 — Repeat clinical diagnostic laboratory test (use when an identical test is repeated on the same day for quality control or verification as allowed by payer)",
+    "59 — Distinct procedural service (rare; use only if another unrelated procedure/test is performed the same day and payer requires separation; use cautiously and with documentation)",
+    "26/TC — Professional/Technical component (infrequently used; apply only if the reporting/interpretive and technical components are being split between providers and payer accepts split billing)"
+  ],
+  "frequency_limitations": "Coverage and frequency vary by payer. Many payers cover targeted germline RNA testing once per diagnostic evaluation or once per lifetime for a particular clinical indication; additional testing generally requires new clinical justification (new primary cancer, changed family history, or new inconclusive results). Medicare and many private payers require documented prior testing (IHC/MSI or DNA sequencing) and demonstration of medical necessity per the payer's molecular testing LCD/NCD. Prior authorization is commonly required for genetic/molecular tests.",
+  "typical_settings": [
+    "Reference commercial molecular diagnostic laboratory (sent-out testing)",
+    "Hospital or academic medical center molecular pathology laboratory",
+    "Specialty genetics clinic or hereditary cancer program (sample collection and ordering)",
+    "Hospital outpatient laboratory associated with oncology services"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "code": "Q9964",
+  "short_description": "\"HOCM>= 400mg/ml iodine, 1ml\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "Q9964 is an HCPCS Level II temporary code that describes a high‑iodine concentration radiologic contrast agent (HOCM) with iodine concentration greater than or equal to 400 mg of iodine per milliliter, reported per 1 mL. It represents the supply/drug item of a high‑concentration iodinated contrast media used to opacify vascular structures or enhance tissue attenuation for CT, angiography, or interventional radiology procedures and is billed in milliliter units administered.",
+  "clinical_context": "High‑iodine concentration iodinated contrast agents are used when increased iodine load or higher attenuation is required to visualize small vascular structures, perform CT angiography, or improve lesion conspicuity (for example, in CTA, digital subtraction angiography, or some interventional procedures). Their role is to maximize vessel opacification and diagnostic quality, particularly when rapid bolus and high contrast attenuation are needed; clinical use must consider renal function and allergy history.",
+  "common_use_cases": [
+    "CT angiography (CTA) of the head/neck or chest when high iodine concentration is needed for optimal arterial opacification (e.g., suspected acute ischemic stroke or pulmonary embolism study).",
+    "Digital subtraction angiography or interventional vascular procedures that require a concentrated bolus for fine vessel visualization (e.g., peripheral angioplasty, cerebral angiography).",
+    "Cross‑sectional imaging (CT) for tumor staging or liver lesion characterization when higher iodine concentration improves lesion-to-liver contrast."
+  ],
+  "example_scenarios": [
+    "An ED patient presents with acute neurologic deficits within the stroke window. A CTA head/neck is ordered; 70 mL of HOCM (>=400 mg/mL iodine) is administered to opacify the cerebral arteries. Q9964 is billed with quantity reflecting the number of mL administered.",
+    "A patient with suspected pulmonary embolism undergoes CT pulmonary angiography requiring a rapid high‑concentration bolus; 60 mL of HOCM >=400 mg/mL is used. The imaging facility bills Q9964 per mL along with the CT procedure code, consistent with payer policy.",
+    "During a peripheral arterial angioplasty, the interventional radiologist uses concentrated iodinated contrast to visualize small tibial vessels; 30 mL of HOCM >=400 mg/mL is documented and billed as Q9964."
+  ],
+  "related_diagnoses": [
+    "I63.9 — Cerebral infarction, unspecified (indication for CTA head/neck)",
+    "I26.9 — Pulmonary embolism without acute cor pulmonale (indication for CTPA)",
+    "R10.9 — Abdominal pain, unspecified (indication for contrast CT abdomen/pelvis)",
+    "C78.7 — Secondary malignant neoplasm of liver and intrahepatic bile duct (staging CT with contrast)",
+    "I71.3 — Abdominal aortic aneurysm, ruptured or symptomatic (vascular imaging/angiography)"
+  ],
+  "billing_considerations": "Verify payer policy before separate billing — some payers bundle contrast media into the imaging procedure payment while others reimburse contrast separately using HCPCS Q‑codes. Q9964 is reported per mL; ensure quantity matches the documented administered milliliters. Common denials occur when: (1) contrast is considered bundled with the imaging CPT by the payer, (2) quantity billed does not match documentation, (3) missing NDC/lot documentation where required, or (4) the service lacks medical necessity (e.g., repeat contrast without justification). Some payers require NDC reporting or prior authorization for specific contrast agents or high concentration formulations.",
+  "documentation_requirements": "Essential documentation to support Q9964: drug name and concentration (>=400 mg/mL), total volume administered in mL, date/time of administration, route (IV intra-arterial), indication/medical necessity for using high‑concentration agent, lot number and manufacturer (if payer/NDC required), patient allergy history and renal function (e.g., eGFR) if relevant, consent if needed, and provider signature. If billing for discarded/wasted amount, include documentation of total dispensed, total administered, amount wasted, and institutional policy justification (and only bill wastage if payer permits, typically with modifier JW).",
+  "common_modifiers": [
+    "JW — Used when billing for the discarded amount of a drug (wastage) if the payer permits billing for wastage; must be supported by documentation of amount wasted and payer policy.",
+    "None typically — TC (technical component) and 26 (professional component) are procedure modifiers for imaging services and are generally not applied to drug/contrast HCPCS codes; do not routinely append 26/TC to Q9964.",
+    "59 (distinct procedural service) — rarely applicable to the drug itself; use cautiously and only when a separate, distinct service meets criteria and the payer permits modifier 59 for the associated procedure billing."
+  ],
+  "frequency_limitations": "There is no universal HCPCS frequency limit for Q9964, but payers (including Medicare) expect medical necessity for each administration. Repeated contrast studies in a short interval often require justification (e.g., clinical change in status) due to risk of contrast‑induced nephropathy and cost. Some commercial plans and hospital contracts may limit separate payment for contrast or restrict reimbursement to specific indications or quantities — always check payer-specific policies and prior authorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient radiology department (CT/angiography suites)",
+    "Inpatient hospital (radiology/interventional procedures billed by facility and/or provider)",
+    "Freestanding imaging centers and outpatient CT/angiography centers",
+    "Ambulatory surgical centers and interventional radiology suites within surgical facilities"
+  ]
+}

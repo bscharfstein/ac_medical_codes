@@ -1,0 +1,40 @@
+{
+  "code": "G9143",
+  "short_description": "Warfarin respon genetic test",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "G9143 is a healthcare common procedure coding system (HCPCS) G‑code used to report genetic testing to assess a patient’s likely response to warfarin therapy. The test typically interrogates pharmacogenetic variants (for example, CYP2C9 and VKORC1) that influence warfarin metabolism and sensitivity and is billed as a clinical laboratory service performed in a CLIA‑certified laboratory.",
+  "clinical_context": "This pharmacogenetic test is ordered to guide initial warfarin dosing and to help explain unexpected warfarin sensitivity or resistance, with the goal of reducing time to therapeutic INR and lowering bleeding or thrombotic complications. It is used in the care of patients requiring anticoagulation for conditions such as atrial fibrillation, venous thromboembolism, mechanical heart valves, or after ischemic stroke where warfarin therapy is being considered or adjusted.",
+  "common_use_cases": [
+    "Initial warfarin dose selection for a patient starting anticoagulation (to inform dosing algorithms)",
+    "Evaluation of labile or unexpectedly high/low INR despite adherence to prescribed warfarin dose",
+    "Pre‑operative or pre‑procedural assessment when warfarin therapy or bridging decisions depend on predicted sensitivity",
+    "Patients with prior warfarin‑related serious bleeding or thrombotic events where genetic contribution is suspected"
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old with newly diagnosed atrial fibrillation who will start warfarin; clinician orders warfarin pharmacogenetic testing to help determine the initial dose rather than using empirical dosing.",
+    "A 55‑year‑old with recurrent subtherapeutic and supratherapeutic INR values despite adherence and no interacting medications; provider orders genetic testing for CYP2C9 and VKORC1 variants to identify a genetic cause for unpredictable response.",
+    "A 72‑year‑old with a recent ischemic stroke who requires long‑term anticoagulation; team orders warfarin response genetic testing due to high bleeding risk and to optimize dosing strategy."
+  ],
+  "related_diagnoses": [
+    "I48.91 - Unspecified atrial fibrillation",
+    "I82.409 - Acute embolism and thrombosis of unspecified deep veins of lower extremity",
+    "I26.99 - Other pulmonary embolism without acute cor pulmonale",
+    "I63.9 - Cerebral infarction, unspecified",
+    "Z95.2 - Presence of prosthetic heart valve"
+  ],
+  "billing_considerations": "Coverage and billing for G9143 vary by payer; many commercial payers and some Medicare contractors require prior authorization and will only consider testing medically necessary if results will affect dosing/management. The test must be performed in a CLIA‑certified laboratory; claims may be denied if documentation does not show medical necessity, lack of CLIA certification, or if the payer expects reporting with CPT molecular pathology codes instead of a G‑code. Do not duplicate bill molecular/CPT codes and G9143 for the same service. Common denials arise from missing physician justification (how results will change management), lack of prior auth, or billing by an unapproved lab. If a provider uses a reference lab, use modifier 90 on the ordering provider’s claim per payer rules; however, many labs bill directly and the ordering clinician should not bill the test separately.",
+  "documentation_requirements": "Medical record must include: clinical indication and diagnosis supporting the test (e.g., reason warfarin is being started or reason for unstable INR), documentation that results will influence dosing or management, informed consent/genetic counseling if required by payer or state law, specimen source and collection date, CLIA certification of performing lab, test name and method, final test report with genotype and interpretation, and clinician plan describing how results altered or will alter therapy.",
+  "common_modifiers": [
+    "TC (technical component) — when billing only the laboratory technical component and payer accepts modifier use",
+    "26 (professional component) — when a separate professional interpretation/service is billed by the ordering physician and payer requires separation",
+    "90 (reference laboratory) — when the ordering/performing arrangement requires reporting a reference lab (payer‑specific; many labs bill themselves instead)",
+    "91 (repeat clinical diagnostic laboratory test) — if the identical test is legitimately repeated and payer allows; use cautiously and document medical necessity"
+  ],
+  "frequency_limitations": "Most payers consider warfarin pharmacogenetic testing a one‑time test per patient unless there is a clear change in clinical circumstances or a new test methodology. Medicare/local coverage determinations and commercial policies vary widely — prior authorization is commonly required and medical necessity must be documented (i.e., that results will influence dosing). Repeating the test is rarely covered without new justification.",
+  "typical_settings": [
+    "Independent diagnostic laboratory (IDL) or reference laboratory",
+    "Hospital outpatient laboratory",
+    "Anticoagulation clinic (specimen collected and sent to an external CLIA lab)",
+    "Physician office/clinic (specimen collected, testing performed by a contracted CLIA lab)"
+  ]
+}

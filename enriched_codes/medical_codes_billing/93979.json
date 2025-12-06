@@ -1,0 +1,41 @@
+{
+  "code": "93979",
+  "short_description": "Vascular study",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 93979 is reported for a vascular diagnostic ultrasound study — a noninvasive Doppler/duplex examination of peripheral vessels used to evaluate blood flow, patency, and hemodynamics. The code is applied to a vascular imaging study (arterial and/or venous) as defined by the payer/CPT descriptor; providers should confirm the exact CPT narrative in the current CPT manual or payer policy prior to billing.",
+  "clinical_context": "Vascular ultrasound studies are performed to detect and characterize arterial disease (stenosis, occlusion, peripheral arterial disease) and venous disease (deep vein thrombosis, venous insufficiency, graft patency). These exams aid diagnosis, guide management (anticoagulation, revascularization, surveillance), and are frequently used in pre-operative assessment, post-procedural surveillance, and acute presentations (e.g., limb swelling or acute ischemia).",
+  "common_use_cases": [
+    "Evaluation of suspected deep vein thrombosis (unilateral leg swelling, pain, erythema)",
+    "Assessment of peripheral arterial disease in a patient with claudication or nonhealing foot ulcer",
+    "Postoperative surveillance of vascular grafts or stents to assess patency",
+    "Workup of acute limb ischemia (pain, pallor, pulselessness) to localize occlusion"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man presents with acute onset left leg pain and swelling after recent long-haul travel; physician orders a vascular duplex to evaluate for DVT.",
+    "A 70-year-old woman with diabetes and nonhealing foot ulcer complains of exertional leg pain; a vascular ultrasound is ordered to evaluate for peripheral arterial disease and determine ankle-brachial indices and arterial waveforms.",
+    "A 58-year-old patient three months after fem-pop bypass undergoes duplex surveillance to assess graft patency and detect any developing stenosis."
+  ],
+  "related_diagnoses": [
+    "I80.2 - Phlebitis and thrombophlebitis of other deep vessels of lower extremities (DVT)",
+    "I70.20-I70.29 - Atherosclerosis of native arteries of the extremities (PVD/claudication) — use specific 4th/5th characters as appropriate",
+    "I87.2 - Venous insufficiency (chronic)",
+    "I74.3 - Embolism and thrombosis of arteries of lower extremities (acute arterial occlusion)",
+    "Z95.2 - Presence of prosthetic heart valve or Z95.x series for presence of vascular grafts (relevant to graft surveillance)"
+  ],
+  "billing_considerations": "Confirm the exact CPT descriptor and payer policy before billing — some payers have specific codes for complete vs limited studies (and arterial vs venous) and may not accept 93979 for all vascular duplex exams. Common denials occur for: insufficient documentation of medical necessity (screening without indication), billing both a complete and a limited study for the same anatomy on the same day, incorrect laterality reporting (use RT/LT), and bundling conflicts when technical and professional components are incorrectly split. Verify whether the payer requires use of separate CPT codes for duplex vs Doppler-only exams and whether modifiers (TC/26) or facility billing rules apply.",
+  "documentation_requirements": "The record must include: clinical indication/medical necessity (symptoms, history, or surveillance reason), specific vessels examined and laterality, technique used (duplex, continuous wave Doppler, compression maneuvers, color flow), comparison with prior studies if applicable, detailed findings (patency, stenosis percentage if applicable, presence/location of thrombus), interpretation and diagnostic conclusion, and the performing/interpreting clinician's name and signature. For surveillance exams, note prior procedures and timelines supporting surveillance frequency.",
+  "common_modifiers": [
+    "RT / LT — to indicate side when applicable",
+    "26 — professional component (interpretation) when facility bills technical component separately",
+    "TC — technical component when the facility bills for performance of the test and physician bills interpretation separately",
+    "59 or XS — (use cautiously and only when appropriate) to indicate a separate and distinct service when bundling edits might apply; ensure documentation supports distinct procedural service"
+  ],
+  "frequency_limitations": "Frequency limits are payer-specific. Medicare and many commercial payers require documentation of medical necessity for repeated studies (e.g., surveillance intervals for grafts are often defined by clinical protocol); routine screening without symptoms/history is usually denied. Repeated exams within short intervals generally require new or changed clinical indications (e.g., change in symptoms or post-procedural concern).",
+  "typical_settings": [
+    "Hospital outpatient vascular laboratory",
+    "Dedicated vascular lab (office-based or hospital-owned)",
+    "Physician office with vascular ultrasound capability",
+    "Emergency department for acute presentations",
+    "Ambulatory surgery center for pre-/post-procedural surveillance when applicable"
+  ]
+}

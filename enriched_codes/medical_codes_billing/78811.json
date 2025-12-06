@@ -1,0 +1,39 @@
+{
+  "code": "78811",
+  "short_description": "PET image ltd area",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78811 describes positron emission tomography (PET) imaging of a limited/single anatomic area. The code covers performance of PET imaging for a focused region (for example, head, chest, or pelvis), including image acquisition and reconstruction and any necessary attenuation correction performed as part of that single-area PET study.",
+  "clinical_context": "PET imaging provides functional/metabolic information by imaging distribution of a radiopharmaceutical (commonly 18F-FDG) and is performed when metabolic activity information of a discrete area will affect diagnosis, staging, or management. It is commonly used in oncology for staging or evaluation of focal disease, in neurology for focal brain metabolic assessment, and in certain infection/inflammation indications; it complements anatomic imaging (CT/MRI) and can change therapeutic decisions.",
+  "common_use_cases": [
+    "Staging or restaging of a malignancy when only one anatomic region is under evaluation (e.g., chest for lung cancer and regional nodes).",
+    "Evaluation of a solitary or focal suspected recurrent tumor (e.g., isolated pelvic recurrence suspected on exam or tumor marker rise localized to pelvis).",
+    "Focused brain PET for evaluation of seizure foci or focal neurodegenerative metabolic patterns.",
+    "Targeted evaluation of unexplained focal inflammatory or infectious process (e.g., single joint or localized soft-tissue site) when a limited PET area is appropriate."
+  ],
+  "example_scenarios": [
+    "A 67-year-old with a newly diagnosed 3.5 cm right upper lobe lung mass and no symptoms outside thorax—physician orders a chest-limited PET to evaluate mediastinal nodal involvement prior to surgical planning.",
+    "A 54-year-old with rising carcinoembryonic antigen (CEA) after colorectal cancer resection and a suspicious lesion on pelvic MRI—provider requests a pelvis-limited PET to determine metabolic activity of that lesion.",
+    "A 45-year-old with focal refractory epilepsy undergoes a brain-limited FDG-PET to localize the epileptogenic focus prior to epilepsy surgery evaluation."
+  ],
+  "related_diagnoses": [
+    "C34.90 – Malignant neoplasm of unspecified part of bronchus or lung (lung cancer)",
+    "C18.9 – Malignant neoplasm of colon, unspecified (colorectal cancer/staging or recurrence)",
+    "C71.9 – Malignant neoplasm of brain, unspecified (brain tumor/localized brain PET)",
+    "G40.901 – Epilepsy, unspecified, intractable, without status epilepticus (localization for seizure focus)",
+    "R50.9 – Fever, unspecified (selected focal infection/inflammation evaluations)"
+  ],
+  "billing_considerations": "Key considerations: 78811 is for a limited/single-area PET study — do not bill it for whole-body studies. Many payers cover PET only for specific indications; verify the payer’s LCD/NCD for covered cancer types and indications. The CT portion used solely for attenuation correction is considered integral to PET and typically is not separately billable; a diagnostic CT performed and documented as separate (with appropriate technique and interpretation) may be payable only when modifier and documentation justify a distinct diagnostic study. Common denials arise from lack of documented medical necessity, missing or incomplete radiopharmaceutical documentation (agent, dose, time), incorrect coding when whole-body PET is performed, and improper modifier use (e.g., billing both PET and its technical component incorrectly).",
+  "documentation_requirements": "Medical record must include: clinical indication and relevant history, prior imaging reports and why PET is needed, radiopharmaceutical name and dose (including lot number and time administered), patient preparation (fasting, blood glucose for FDG), area imaged and reason for limiting to single area, acquisition parameters (attenuation correction performed), image interpretation with comparison to prior studies when available, and signature/credentials of interpreting physician. For separate diagnostic CT billing, documentation must justify that a diagnostic CT was intentionally performed and interpreted separately from attenuation correction.",
+  "common_modifiers": [
+    "26 — Professional component: use when billing only the physician interpretation (report) of the PET study.",
+    "TC — Technical component: use when billing only the facility/technical portion (scanner, technologist, radiopharmaceutical administration).",
+    "59 (or X{EPS}) — Distinct procedural service: may be used when a separate diagnostic CT (distinct from attenuation correction) is performed and billed separately; must be supported by documentation demonstrating separate, distinct service."
+  ],
+  "frequency_limitations": "Frequency limits and medical necessity criteria are payer-specific and should be checked against applicable Medicare LCDs/NCDs or commercial policies. Common policy themes: PET is often not covered for routine surveillance without new/worsening signs or symptoms, repeat PET for treatment response may have time-based limitations, and some cancers have specific covered intervals/indications. Always document clinical change or specific management decision that justifies repeat imaging.",
+  "typical_settings": [
+    "Hospital outpatient imaging department (PET/CT suite)",
+    "Freestanding diagnostic imaging center accredited for PET",
+    "Academic medical center/nuclear medicine department",
+    "Large multispecialty outpatient imaging facility"
+  ]
+}

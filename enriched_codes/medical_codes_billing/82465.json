@@ -1,0 +1,40 @@
+{
+  "code": "82465",
+  "short_description": "Assay bld/serum cholesterol [only when billed with ICD-10-CM code Z13.6]",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT/HCPCS code 82465 represents an assay of blood or serum to measure cholesterol (typically total cholesterol) performed as a laboratory diagnostic test. This code is commonly used when the cholesterol assay is performed specifically for preventive cardiovascular screening (often billed with ICD-10-CM code Z13.6) rather than as part of a comprehensive chemistry panel.",
+  "clinical_context": "Total cholesterol measurement is performed to assess a patient’s lipid status and cardiovascular disease (CVD) risk, to screen asymptomatic patients for hyperlipidemia, and to guide risk reduction and treatment decisions (lifestyle counseling, initiation or adjustment of lipid-lowering therapy). It is frequently used in primary prevention screening programs and as part of monitoring in patients with known dyslipidemia or conditions that increase CVD risk (diabetes, hypertension).",
+  "common_use_cases": [
+    "Asymptomatic adult undergoing preventive cardiovascular screening (annual or periodic) with diagnosis Z13.6",
+    "Baseline lipid evaluation prior to initiating statin therapy or other lipid-lowering medication",
+    "Follow-up monitoring of lipid control in patients with known hypercholesterolemia or on lipid-lowering therapy",
+    "Screening laboratory during an annual wellness visit or cardiovascular risk assessment"
+  ],
+  "example_scenarios": [
+    "A 52-year-old male presents for an annual preventive visit; clinician orders a screening total cholesterol test (code 82465) with ICD-10 Z13.6 to assess cardiovascular risk.",
+    "A 60-year-old female with type 2 diabetes attends a follow-up visit; provider orders a total cholesterol to monitor response to statin therapy and overall lipid control (coded as 82465 with an appropriate diabetes code as primary or secondary).",
+    "A 40-year-old adult with a strong family history of premature coronary artery disease is referred for cardiovascular screening; a cholesterol assay (82465) is ordered as part of the risk assessment."
+  ],
+  "related_diagnoses": [
+    "Z13.6 (Encounter for screening for cardiovascular disorders)",
+    "E78.0 (Pure hypercholesterolemia)",
+    "E78.5 (Hyperlipidemia, unspecified)",
+    "E11.9 (Type 2 diabetes mellitus without complications)",
+    "I10 (Essential (primary) hypertension)"
+  ],
+  "billing_considerations": "Verify payer-specific rules for preventive cholesterol screening—many payers require ICD-10 Z13.6 for screening claims. Do not separately bill 82465 if the cholesterol measurement is included in a comprehensive lipid panel (for example, CPT 80061 or a billed lipid panel that includes total cholesterol, HDL, LDL, triglycerides) — expect bundling edits. Common denials occur when the test is billed without an appropriate order, without a linking diagnosis (Z13.6 for screening when required), when billed as a duplicate within payer frequency limits, or when billed separately while a comprehensive panel was billed. If testing is performed by an external/reference laboratory, use the appropriate modifier (e.g., 90) or billing mechanism per payer rules. Check CLIA and local payer rules for waived tests and point-of-care reporting requirements.",
+  "documentation_requirements": "Medical record must include a written or electronic laboratory order specifying the test, indication (e.g., screening, monitoring), the ICD-10 diagnosis code supporting medical necessity (Z13.6 for screening when required), specimen source and collection date/time, the laboratory result, and clinician interpretation/plan based on the result. For preventive services, documentation of the preventive visit and rationale for screening (age, risk factors) should be present. If sent to an outside lab, documentation should note the reference lab and any report received.",
+  "common_modifiers": [
+    "26 — Professional component (use if only the physician interpretation is billed by the provider separate from the lab technical component)",
+    "TC — Technical component (use when billing only the lab’s technical component)",
+    "90 — Reference laboratory (use when testing is performed by an outside/reference laboratory and payer requires this modifier)",
+    "91 — Repeat clinical diagnostic laboratory test (use when a repeat test is medically necessary and performed within the same timeframe — check payer rules)"
+  ],
+  "frequency_limitations": "Frequency and coverage vary by payer. Some commercial plans allow annual or risk‑based screening; others have defined intervals (e.g., every 1–5 years) or limit coverage to high‑risk patients. Medicare and individual payers may have specific policies for cardiovascular screening labs — always verify payer policy before billing. Overuse or testing more often than allowed is a frequent cause of denial.",
+  "typical_settings": [
+    "Physician office / outpatient clinic (point-of-care or specimen collection with send-out testing)",
+    "Independent or hospital outpatient laboratory",
+    "Hospital outpatient department",
+    "Community health clinics and preventive screening programs"
+  ]
+}

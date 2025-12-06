@@ -1,0 +1,38 @@
+{
+  "code": "90682",
+  "short_description": "RIV4 vacc recombinant dna im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 90682 describes the seasonal influenza virus vaccine, quadrivalent, recombinant hemagglutinin (RIV4), 0.5 mL dosage, for intramuscular use. It is a product code for the vaccine itself (the drug/product) and does not include the administration — the vaccine dose is billed with a separate administration CPT code.",
+  "clinical_context": "This vaccine is used for active immunization against seasonal influenza strains and is part of routine preventive care to reduce influenza-related morbidity and mortality. It is often selected for adults (product labeling typically indicates ages 18 years and older; verify current manufacturer labeling) and for patients with egg allergy because recombinant vaccines are produced without egg-based processes.",
+  "common_use_cases": [
+    "Annual seasonal influenza immunization for adults during the influenza season",
+    "Administration to patients with egg allergy or concerns about egg-based vaccines",
+    "Vaccination of high-risk adults (chronic cardiopulmonary disease, diabetes, immunocompromised states) to prevent influenza complications",
+    "Occupational or healthcare worker vaccination programs offering the recombinant quadrivalent vaccine"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with COPD presents to the primary care clinic in October for their annual influenza shot; the clinician administers RIV4 and documents vaccine lot, route, site, and provides VIS — bill 90682 for the vaccine product plus the appropriate administration CPT (e.g., 90471).",
+    "A 45-year-old patient with a history of severe egg allergy requests an influenza vaccine; provider selects the recombinant quadrivalent vaccine (RIV4) and documents counseling and administration — 90682 is billed for the vaccine product.",
+    "A hospital outpatient occupational health service gives RIV4 to a 30-year-old nurse during an employee vaccine clinic; record includes NDC, lot, site, and consent — bill 90682 for the vaccine and the appropriate administration code."
+  ],
+  "related_diagnoses": [
+    "Z23 (Encounter for immunization)",
+    "J44.9 (Chronic obstructive pulmonary disease, unspecified) — example high-risk condition",
+    "E11.9 (Type 2 diabetes mellitus without complications) — example high-risk condition",
+    "Z20.828 (Contact with and suspected exposure to other viral communicable diseases) — exposure context where vaccination status may be documented"
+  ],
+  "billing_considerations": "90682 is the product (vaccine) code and should be billed with a separate administration CPT (commonly 90471 for the first intramuscular vaccine given in a visit, 90472 for each additional intramuscular vaccine). Many payers (including Medicare Part B) require submission of the vaccine NDC, lot number, manufacturer, date, and route in electronic claims or via remittance fields; failure to include NDC/lot can cause denials. Medicare Part B covers one influenza vaccine per influenza season; billing a second influenza dose in the same season without clear medical necessity may be denied. If an E/M visit is billed on the same day, document a significant, separately identifiable service and append modifier 25 to the E/M when payer rules allow; otherwise E/M may be bundled and denied. Ensure the patient meets age/indication per current product labeling — billing for an out-of-indication age may be denied. Common denials: missing administration code, missing/invalid NDC, wrong diagnosis (lack of Z23), duplicate vaccine in same season, and age/indication mismatches.",
+  "documentation_requirements": "Medical record should document: vaccine product name, manufacturer, NDC, lot number, expiration date, dose (0.5 mL), route (intramuscular), anatomical site (e.g., right deltoid), date/time of administration, name and title of person administering, informed consent or refusal counseling, VIS (Vaccine Information Statement) given and date, screening for contraindications/allergies, and clinical indication (e.g., Z23 or high-risk condition). If an E/M is billed same day, documentation must support a significant, separate E/M service.",
+  "common_modifiers": [
+    "25 — Significant, separately identifiable E/M service on same day as vaccine administration (use per payer rules and document clearly)",
+    "59 (or X{EPSU} subset modifiers) — rarely used; only if reporting an unrelated, distinct procedure that meets modifier criteria",
+    "RT/LT — generally not used for vaccine CPT codes; use only if payer specifically requires laterality for administration site (uncommon)"
+  ],
+  "frequency_limitations": "Most payers, including Medicare Part B, cover one influenza vaccination per influenza season (generally defined annually by CDC guidelines). Repeat dosing in the same season is rarely covered except under documented medical necessity (e.g., vaccination error, documented inadequate dose) and should be supported with clear documentation. Confirm payer-specific policies and the vaccine’s age-based indications on the manufacturer labeling.",
+  "typical_settings": [
+    "Physician office / primary care clinic",
+    "Pharmacy-based vaccination clinics",
+    "Hospital outpatient clinics / occupational health departments",
+    "Urgent care centers and public health immunization clinics"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "0153U",
+  "short_description": "Onc breast mrna 101 genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0153U identifies a proprietary multi-gene mRNA expression assay for breast cancer that measures the expression of 101 genes to provide prognostic and/or predictive information about tumor biology and recurrence risk. The code represents the laboratory analytic and reporting service (molecular pathology/genomic assay) performed on tumor tissue, producing a numerical or categorical result used to inform adjuvant therapy decisions.",
+  "clinical_context": "This test is used in the management of patients with newly diagnosed invasive breast cancer (most commonly estrogen receptor–positive, HER2-negative disease) to estimate risk of distant recurrence and to inform decisions about the need for adjuvant systemic chemotherapy versus endocrine therapy alone. It is not typically used for screening, and its clinical utility is primarily in early-stage disease to personalize treatment intensity and avoid overtreatment. Results are interpreted alongside pathology (tumor size, grade, nodal status) and receptor status.",
+  "common_use_cases": [
+    "Early-stage (stage I–II) invasive breast cancer, ER+/HER2−, node-negative, to help decide if adjuvant chemotherapy is warranted.",
+    "Patients with limited nodal involvement (1–3 positive axillary nodes) where genomic risk assessment may influence chemotherapy recommendation.",
+    "Clinical situations where standard clinicopathologic factors give equivocal risk and further genomic prognostic information is needed to guide shared decision-making.",
+    "When considering de-escalation of systemic therapy in older patients or those with comorbidities where chemotherapy risks may outweigh uncertain benefit."
+  ],
+  "example_scenarios": [
+    "A 55-year-old woman with a 1.8 cm, grade 2, ER+/PR+, HER2− invasive ductal carcinoma, node-negative on sentinel node biopsy. The oncology team orders the 101-gene mRNA assay to determine recurrence risk and whether to omit adjuvant chemotherapy.",
+    "A 46-year-old patient with a 2.4 cm ER+/HER2− breast cancer and one micrometastatic sentinel lymph node; the tumor board requests genomic risk assessment using the 101-gene panel to guide chemotherapy recommendations.",
+    "A 70-year-old woman with early-stage ER+/HER2− breast cancer where comorbidities raise concern about chemotherapy toxicity; the physician orders the assay to support a decision for endocrine therapy alone if genomic risk is low."
+  ],
+  "related_diagnoses": [
+    "C50.912 – Malignant neoplasm of left female breast, unspecified site",
+    "C50.911 – Malignant neoplasm of right female breast, unspecified site",
+    "C50.919 – Malignant neoplasm of breast, unspecified",
+    "D05.90 – Lobular carcinoma in situ of breast, unspecified breast",
+    "Z85.3 – Personal history of malignant neoplasm of breast"
+  ],
+  "billing_considerations": "0153U is a proprietary laboratory test (PLA) code and is billed by the performing laboratory; payer coverage varies. Many payers require documentation of ER/PR/HER2 status, pathologic stage, and a clear statement that results will affect management. Common denials occur when the test is ordered for metastatic disease, for tumor types or receptor profiles outside the test's intended use, or when pathology reports or receptor status are missing. Check payer medical policy (LCD/NCD and commercial policies) for investigational exclusions, prior authorization requirements, and whether the test is eligible for payment under molecular diagnostic benefit provisions. Because this is a single lab test service, modifiers like -26/TC are typically not applicable; some payers may require provider-specific identifiers or CLIA certification on claims. Avoid billing the assay together with other genomic tests for the same tumor episode unless clinically justified; duplicate testing can be denied as not medically necessary.",
+  "documentation_requirements": "Medical record must include: a signed pathology report with tumor type, size, grade, and margin status; receptor testing results (ER, PR, HER2) with methodology and interpretation; nodal status (sentinel node/axillary dissection results); the clinical indication and how the result will influence treatment (e.g., to decide on adjuvant chemotherapy); specimen source and adequacy (FFPE block/cell block, tumor percentage); and the laboratory final report with interpreted results. For Medicare/commercial prior authorization, include clinical notes demonstrating that clinicopathologic factors leave clinical equipoise and that the test result will impact management.",
+  "common_modifiers": [
+    "-90 (Reference laboratory), when applicable and accepted by payer to indicate testing performed by a reference lab",
+    "-91 (Repeat clinical diagnostic laboratory test) when an identical test is legitimately repeated on the same specimen or a new specimen and payer allows billing for repeat testing",
+    "-59 (Distinct procedural service) rarely applicable but may be used if a separate unrelated test or procedure is performed on the same day and documentation supports distinct services"
+  ],
+  "frequency_limitations": "Payers commonly limit molecular prognostic assays to a single test per primary tumor; repeat testing is generally disallowed unless there is a new primary tumor or a clear change in clinical status that justifies retesting. Many policies require testing be performed only once for initial adjuvant decision-making; testing in metastatic settings or for surveillance is typically considered not medically necessary. Prior authorization may be required; coverage policies differ between Medicare contractors and commercial payers, so verify case-specific requirements before testing.",
+  "typical_settings": [
+    "Independent commercial molecular diagnostic laboratories (reference labs)",
+    "Hospital-based pathology/molecular labs (hospital outpatient setting)",
+    "Breast oncology clinics/medical oncology offices (specimen sent out to reference lab)",
+    "Academic medical centers with integrated molecular diagnostics"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "code": "74182",
+  "short_description": "Mri abdomen w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 74182 describes magnetic resonance imaging (MRI) of the abdomen performed with intravenous contrast material (gadolinium-based contrast agent) to enhance visualization of abdominal organs and pathology. This code represents the imaging acquisition and interpretation (unless split billing with modifiers 26/TC) for an abdominal MRI study using contrast only (not a combined without-and-with study).",
+  "clinical_context": "An MRI abdomen with contrast is performed to improve detection and characterization of liver, pancreas, adrenal, renal and other intra-abdominal lesions, to stage malignancy, evaluate complex cystic or solid masses, and to assess vascular or inflammatory disease when contrast enhancement patterns are diagnostically important. It plays a key role when ultrasound or CT are inconclusive, when superior soft-tissue contrast is needed, or when iodinated contrast CT is contraindicated or insufficient.",
+  "common_use_cases": [
+    "Characterization of a focal liver lesion (e.g., differentiate hemangioma vs. metastasis vs. hepatocellular carcinoma) following abnormal ultrasound/CT",
+    "Evaluation and staging of known or suspected abdominal malignancy (liver, pancreas, adrenal, retroperitoneal)",
+    "Assessment of suspected pancreatic mass or ductal pathology when contrast enhancement is needed",
+    "Evaluation of complex renal masses or adrenal lesions when enhancement characteristics distinguish benign vs malignant",
+    "Problem-solving for equivocal CT/US findings or when iodinated contrast is contraindicated"
+  ],
+  "example_scenarios": [
+    "A 64-year-old patient with a newly found 2.2 cm indeterminate liver lesion on ultrasound: MRI abdomen with IV gadolinium (74182) is ordered to characterize the lesion and assess for features of hepatocellular carcinoma versus benign lesion.",
+    "A 52-year-old with weight loss and abnormal liver function tests and a suspicious pancreatic mass on CT; MRI abdomen with contrast ordered to better delineate tumor extent and vascular involvement for surgical planning.",
+    "A 45-year-old with incidental adrenal nodule on CT; MRI abdomen with contrast performed to evaluate lesion signal and enhancement pattern to differentiate adenoma from metastatic disease."
+  ],
+  "related_diagnoses": [
+    "R10.9 - Abdominal pain, unspecified",
+    "K76.0 - Fatty (change of) liver, not elsewhere classified",
+    "C78.7 - Secondary malignant neoplasm of liver and intra-abdominal organs",
+    "K74.60 - Unspecified cirrhosis of liver",
+    "N28.9 - Disorder of kidney and ureter, unspecified (for renal mass/lesion evaluation)"
+  ],
+  "billing_considerations": "Do not bill 74181 (without contrast) plus 74182 for the same encounter when both pre- and post-contrast sequences were performed — instead use 74183 (MRI abdomen without and with contrast) if both without-and-with contrast imaging was performed. CPT 74182 may be reported with modifier 26/TC when splitting professional (interpretation) and technical (equipment/staff) components. Contrast agent supply is billed separately using appropriate HCPCS/J-codes where applicable; check payer rules because some payers bundle contrast into the technical component. Common denial reasons: lack of documented medical necessity, missing pre-authorization (many payers require prior auth for MRI), absence of renal function documentation prior to gadolinium in high-risk patients, or incorrect code selection (billing 74181 + 74182 instead of 74183). For inpatient stays, hospital facility reimbursement may be bundled into the DRG — hospitals should follow inpatient billing rules and not expect separate APC/OPPS payment for inpatient imaging in all cases.",
+  "documentation_requirements": "Must include a signed physician order with clear clinical indication/diagnosis and supporting signs/symptoms, prior imaging comparisons if available, documentation of review for contraindications (e.g., pacemaker, implants), informed consent for IV contrast when required by facility/payer, recent renal function (eGFR/serum creatinine) if patient at risk for nephrogenic systemic fibrosis, name/dose/lot of contrast agent administered, time of injection, any sedative/anesthesia used, a finalized radiologist report with findings and impression, and notation of whether the study included only post-contrast sequences or both pre- and post-contrast sequencing (to support correct CPT selection).",
+  "common_modifiers": [
+    "26 - Professional component (radiologist interpretation) when billing interpretation separate from facility/technical component",
+    "TC - Technical component when facility bills equipment, technologist, and contrast supplies",
+    "59 (or X{EPSU}) - Distinct procedural service when billing a separate, unrelated procedure on same day (use with caution and payer rules)",
+    "76/77 - Repeat procedure by same/different physician if the study is legitimately repeated",
+    "52 - Reduced services if study was truncated or limited by patient tolerance (document reason)"
+  ],
+  "frequency_limitations": "Medicare and commercial payers often require documentation of medical necessity and may require prior authorization for MRI abdomen with contrast; local coverage determinations (LCDs) vary by region/payer. Repeated MRIs without change in clinical status or without interval change on other studies are frequently denied; many payers will limit routine surveillance imaging frequency (commonly requiring >30–90 days or evidence of clinical change depending on indication). Gadolinium use in patients with severe renal impairment (eGFR <30 mL/min/1.73 m2) requires careful justification and documentation due to increased risk and some payers may deny if safety steps not documented.",
+  "typical_settings": [
+    "Hospital outpatient radiology department (outpatient imaging)",
+    "Independent outpatient imaging centers / freestanding MRI centers",
+    "Ambulatory surgery centers with MRI capability (less common)",
+    "Inpatient hospital setting (study performed while patient admitted; facility payment often bundled into DRG)"
+  ]
+}

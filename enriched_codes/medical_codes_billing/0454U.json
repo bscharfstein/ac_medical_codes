@@ -1,0 +1,41 @@
+{
+  "code": "0454U",
+  "short_description": "Rare ds id opt genome mapg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0454U is a proprietary laboratory analysis (PLA) code that describes an optical genome mapping-based assay performed to detect structural genomic variants (large insertions/deletions, copy number variants, translocations, and complex rearrangements) relevant to rare genetic disease diagnosis. The code denotes the laboratory analytic service (including laboratory processing and generation of a clinically interpreted report) that uses high-molecular-weight DNA and optical mapping technology to identify variants not readily detected by standard sequencing or microarray.",
+  "clinical_context": "This test is performed when patients have clinical features suggesting a rare genetic disorder driven by structural genomic variation (for example multiple congenital anomalies, unexplained intellectual disability, developmental delay, or complex neurodevelopmental phenotypes) where prior testing (karyotype, chromosomal microarray, or short-read sequencing) is inconclusive or insufficient. It serves as an advanced diagnostic tool to find structural variants that can clarify diagnosis, inform prognosis and management, guide family testing/recurrence risk counseling, or direct further molecular testing.",
+  "common_use_cases": [
+    "Evaluation of unexplained developmental delay or intellectual disability after negative/indeterminate chromosomal microarray and/or exome sequencing",
+    "Workup of multiple congenital anomalies or dysmorphic features where standard cytogenetics and CMA are non-diagnostic",
+    "Assessment of suspected structural chromosomal rearrangements (balanced/unbalanced translocations) when karyotype resolution is insufficient",
+    "Clarification of complex genomic rearrangements identified but not fully characterized by other methods",
+    "Prenatal or postnatal investigation of fetuses/infants with major anomalies when standard testing is inconclusive (coverage/payer policies vary)"
+  ],
+  "example_scenarios": [
+    "Pediatric patient with global developmental delay, hypotonia, and multiple dysmorphic features: prior chromosomal microarray and fragile X testing were negative; clinician orders optical genome mapping (0454U) to evaluate for cryptic structural variants.",
+    "Adolescent with progressive neurodevelopmental regression and a previously reported but incompletely characterized chromosomal rearrangement on karyotype; the laboratory performs optical genome mapping to define breakpoints and guide prognostication and family testing.",
+    "Newborn with multiple congenital anomalies on prenatal ultrasound; postnatal CMA and rapid exome are nondiagnostic. The clinical team orders optical genome mapping to detect structural variants missed by sequencing or microarray."
+  ],
+  "related_diagnoses": [
+    "R62.0 - Delayed milestone (developmental delay)",
+    "F79 - Unspecified intellectual disabilities",
+    "Q87.8 - Other specified congenital malformation syndromes affecting multiple systems",
+    "Q99.9 - Chromosomal abnormality, unspecified",
+    "Z13.79 - Encounter for screening for other genetic and chromosomal anomalies / or Z13.6 depending on payer terminology"
+  ],
+  "billing_considerations": "0454U is a PLA code and many payers treat it as a specialized genetic test: obtain prior authorization when required, bill with the performing laboratory's CLIA-certified NPI and include the test name and methodology on the claim if requested. Common denial reasons include lack of documented medical necessity, failure to try/consider less costly/stepwise testing required by payer policies (e.g., CMA or karyotype first), missing prior authorization, or submitting the claim under the incorrect provider/performing lab. This service may be considered distinct from sequencing and microarray CPT codes — check payer policies for bundling rules; some payers will not allow payment if a substantially similar test was performed contemporaneously. Medicare/Medicaid/local MACs and commercial payers vary in coverage — confirm coverage, molecular testing policies, and any specific coverage criteria (e.g., age limits, diagnostic vs. screening).",
+  "documentation_requirements": "Medical record must include a signed physician order specifying the clinical indication, relevant clinical history (phenotype, prior test results such as CMA/exome/karyotype), documentation of informed consent for genetic testing where required, specimen type and date/time of collection, and the laboratory final report describing methodology, findings (variants described using accepted nomenclature), interpretation, and recommended follow-up or confirmatory testing. Retain documentation of prior testing and any payer prior authorization or medical necessity justification.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory; use when another laboratory performs the service on behalf of the billing provider (payer acceptance varies)",
+    "91 - Repeat clinical diagnostic laboratory test; use for repeat testing on same day or series per payer rules (use sparingly and document reason)",
+    "26 / TC - Professional component (26) or Technical component (TC); applicable only when the reporting arrangement separates interpretation (professional) from lab technical work (technical) and the payer accepts split billing",
+    "59 - Distinct procedural service; rarely applicable for lab PLA codes but may be used to indicate a distinct service when payer requires it (document justification clearly)"
+  ],
+  "frequency_limitations": "Many payers require documentation of prior genetic testing (CMA, karyotype, exome) before approving advanced structural variant testing and may restrict frequency to a single diagnostic workup per clinical episode; repeat testing generally requires new clinical indications. Medicare/local MAC coverage is variable—confirm local LCDs and payer-specific policies. If testing is ordered for screening (no clinical indication), it is frequently non-covered.",
+  "typical_settings": [
+    "Reference/Commercial molecular genetic laboratories (centralized testing facilities)",
+    "Hospital outpatient laboratories with advanced genomics capabilities",
+    "Academic medical center genetics laboratories",
+    "Specialty pediatric genetics clinics or centers (samples sent to reference lab)"
+  ]
+}

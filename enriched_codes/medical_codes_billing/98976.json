@@ -1,0 +1,39 @@
+{
+  "code": "98976",
+  "short_description": "Rtm dev sply resp sys 16-30d",
+  "category": "Physical/Occupational Therapy & Speech-Language Pathology",
+  "detailed_description": "CPT 98976 describes the remote therapeutic monitoring (RTM) device supply and related monitoring for the respiratory system covering a monitoring period of 16–30 days. It is used when a therapeutic medical device (not a diagnostic-only physiologic monitor) is provided and remote data or programmed alerts for respiratory parameters are collected and transmitted for that 16–30 day interval.",
+  "clinical_context": "This service supports ongoing remote monitoring of respiratory therapy and interventions to optimize treatment, detect deterioration early, and guide therapy adjustments without an in-person visit. It is commonly used for chronic pulmonary conditions or post-acute care where respiratory metrics (for example, respiratory rate, inhaler/nebulizer use patterns, or device-derived breath metrics) are tracked to reduce exacerbations, guide medication changes, or monitor therapy adherence.",
+  "common_use_cases": [
+    "A patient with COPD discharged after an exacerbation is supplied an RTM respiratory device and daily respiratory data are collected for remote follow-up during the 16–30 day transition period.",
+    "A patient with moderate-to-severe asthma is given a device that records inhaler use and respiratory patterns to monitor adherence and control over a 16–30 day period.",
+    "A patient starting home noninvasive ventilation or nocturnal bilevel PAP receives an RTM-capable device to transmit respiratory metrics for therapy titration and troubleshooting during the first month.",
+    "A neuromuscular disease patient (eg, early amyotrophic lateral sclerosis) receives remote respiratory monitoring to detect declining ventilation performance over a 16–30 day interval."
+  ],
+  "example_scenarios": [
+    "Mr. A, discharged after a COPD hospitalization, is sent home with a respiratory RTM device that records breathing rate and nebulizer use. The device is supplied and monitored for 18 days; the clinician bills 98976 for that 16–30 day supply period.",
+    "Ms. B begins a new inhaled biologic and is given an RTM device that tracks inhaler actuations and respiration patterns; data are transmitted daily for 20 days to evaluate response and adherence, supporting billing of 98976.",
+    "Mr. C with ALS is started on a home ventilatory support program with an RTM-capable interface that transmits ventilation usage and respiratory rate; the supplier bills 98976 for the 16–30 day monitoring supply period."
+  ],
+  "related_diagnoses": [
+    "J44.1 - Chronic obstructive pulmonary disease with (acute) exacerbation",
+    "J44.9 - Chronic obstructive pulmonary disease, unspecified",
+    "J45.901 - Unspecified asthma with (acute) exacerbation",
+    "G12.21 - Amyotrophic lateral sclerosis (when monitoring respiratory decline)",
+    "J96.00 - Acute respiratory failure, unspecified (post-acute monitoring)"
+  ],
+  "billing_considerations": "98976 is a supply/monitoring code specifically for respiratory-system RTM covering 16–30 days; it is distinct from RPM codes (99453/99454/99457/99458) and other RTM codes for other body systems. Common payer issues include: lack of payer acceptance of RTM codes (check local Medicare/Medicaid and commercial policies), denials for insufficient days of data (must meet the 16–30 day threshold for this code), or billing duplication with RPM codes. Some payers require billing of the initial setup/education code (eg, 98975) once at initiation before or in addition to device supply codes. Verify whether the supplier or the clinician bills the device supply vs management services and whether separate technical (TC) vs professional (26) components apply. Common denials arise from inadequate documentation of device capability (must be therapeutic RTM device tracking respiratory parameters), absence of documented medical necessity, missing patient consent, or lack of transmitted/recorded data during the billing period.",
+  "documentation_requirements": "Document the device supplied (make/model and that it is an RTM therapeutic respiratory device), inclusive dates covered (demonstrating 16–30 days of monitoring), objective data or summary of transmitted respiratory parameters/alerts, clinician review/interpretation and any clinical actions taken, medical necessity linking the respiratory condition to the need for RTM, patient consent/acknowledgement of remote monitoring, and whether the initial setup/education code (eg, 98975) was performed and documented if required by payer.",
+  "common_modifiers": [
+    "TC - Technical component, when a supplier or DME provider bills only the technical/supply component (use according to payer rules).",
+    "26 - Professional component, if a clinician bills separately for interpretation/management distinct from the device supply (use only when allowed by payer).",
+    "59 or XU - Distinct procedural service, in rare cases where another billed service is separate and documentation supports distinctness (use with caution and payer guidance)."
+  ],
+  "frequency_limitations": "CPT 98976 specifically represents a 16–30 day supply/monitoring period and is typically billed once per 16–30 day interval; do not bill multiple units to represent fewer than separate 16–30 day periods. Payers vary on limits and medical necessity requirements—confirm commercial and Medicare Administrative Contractor (MAC) policies, as some payers require demonstration of ongoing clinical necessity, prior authorization, or limit coverage to specific diagnoses or clinical scenarios.",
+  "typical_settings": [
+    "Home health / patient residence (device supplied to patient at home)",
+    "DME suppliers or remote monitoring vendors who supply RTM devices",
+    "Outpatient clinic or physician office coordinating remote monitoring",
+    "Telehealth/virtual care programs managing patients remotely after hospital discharge"
+  ]
+}

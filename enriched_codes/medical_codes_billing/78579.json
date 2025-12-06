@@ -1,0 +1,39 @@
+{
+  "code": "78579",
+  "short_description": "Lung ventilation imaging",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78579 represents a radionuclide lung ventilation imaging study in which a radiopharmaceutical is inhaled (e.g., xenon-133 gas or technetium-99m–labeled aerosol) and gamma camera images are obtained to evaluate regional pulmonary ventilation. This code covers the imaging portion and interpretation of a ventilation-only nuclear medicine study used to assess distribution of inspired tracer within the lungs.",
+  "clinical_context": "Ventilation imaging is performed to evaluate regional air distribution in the lungs and is most commonly used as part of the evaluation for pulmonary embolism (when combined with perfusion imaging for a V/Q study) and for preoperative assessment prior to lung resection, or to assess ventilation–perfusion mismatch in unexplained dyspnea. It assists clinicians in differentiating ventilatory defects from perfusion abnormalities and guides management decisions such as anticoagulation, further diagnostic testing, or surgical planning.",
+  "common_use_cases": [
+    "Suspected pulmonary embolism when CT angiography is contraindicated (e.g., contrast allergy, renal insufficiency) — ventilation is performed together with perfusion imaging as a V/Q study",
+    "Preoperative regional lung function assessment (e.g., lobectomy or pneumonectomy planning) to quantify ventilation contribution of lung segments",
+    "Assessment of ventilation–perfusion mismatch in unexplained hypoxemia or dyspnea, or chronic thromboembolic pulmonary hypertension evaluation",
+    "Evaluation of suspected airway obstruction or localized air-trapping (e.g., xenon washout studies in obstructive lung disease)"
+  ],
+  "example_scenarios": [
+    "A 68-year-old woman with sudden onset dyspnea and tachycardia, elevated D-dimer, but severe renal insufficiency precluding CT pulmonary angiography — a V/Q study is ordered; ventilation imaging (78579) is performed followed by perfusion imaging.",
+    "A 57-year-old man scheduled for right upper lobectomy for lung cancer — preoperative quantitative ventilation imaging is performed to estimate regional function and predict postoperative respiratory reserve.",
+    "A 45-year-old patient with chronic dyspnea and emphysema demonstrating focal ventilation defects on pulmonary function testing — a ventilation scan is performed to evaluate regional ventilation prior to consideration of bronchoscopic or surgical intervention."
+  ],
+  "related_diagnoses": [
+    "I26.9 — Pulmonary embolism, unspecified",
+    "R06.02 — Shortness of breath",
+    "J44.9 — Chronic obstructive pulmonary disease, unspecified",
+    "J96.00 — Acute respiratory failure, unspecified",
+    "Z01.818 — Encounter for other preprocedural examination (preoperative evaluation)"
+  ],
+  "billing_considerations": "Ventilation imaging is frequently performed with perfusion imaging (V/Q study); the ventilation and perfusion components are reported separately when both are performed and appropriately documented. Payers may bundle or have specific rules for combined reporting — always check individual payer policies. Common denials occur when the medical necessity for repeat studies is not documented, when ventilation is billed but perfusion was omitted without justification for a ventilation-only study, or when the procedure is billed without proper documentation of the radiopharmaceutical used. During infectious outbreaks (e.g., aerosol-generating concerns), some payers or facilities limited aerosol ventilation studies — verify current payer/facility policies. For professional/technical split billing, use the appropriate -26 (professional) and -TC (technical) components as required by the payer.",
+  "documentation_requirements": "Required documentation includes a dated order with clinical indication and medical necessity, documentation of contraindications to alternative testing if applicable (e.g., contrast allergy or renal insufficiency), type and dose of radiopharmaceutical (e.g., xenon-133, Tc-99m DTPA aerosol), detailed imaging technique, images retained in the PACS, formal interpretation with findings and impression, comparison to prior studies if available, and any recommendations for follow-up. For preoperative or repeat studies, documentation must justify why the test is needed at that time.",
+  "common_modifiers": [
+    "26 — Professional component (interpretation) when the interpreting physician bills separately",
+    "TC — Technical component when the facility or imaging center bills equipment, technologist, and radiopharmaceuticals",
+    "59 (or XU/XS when supported by payer) — Distinct procedural service if ventilation is reported in addition to other separately identifiable services and documentation supports distinctness",
+    "RT / LT — Rarely used; some payers may require laterality reporting conventions, confirm payer rules"
+  ],
+  "frequency_limitations": "There is no universally fixed Medicare frequency limit for ventilation imaging, but payers require clear medical necessity for repeat studies; for acute PE evaluation, many guidelines recommend V/Q imaging only when CTA is contraindicated. Repeated scans for monitoring must be justified with new clinical information. Check individual payer medical policies for specific frequency limits and prior-authorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient radiology/nuclear medicine department",
+    "Inpatient hospital (nuclear medicine service) or emergency department–directed imaging",
+    "Freestanding imaging center or dedicated nuclear medicine facility"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "0172U",
+  "short_description": "Onc sld tum alys brca1 brca2",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0172U is a proprietary laboratory analysis (PLA) code that describes molecular testing of BRCA1 and BRCA2 genes performed on solid tumor tissue to detect somatic sequence variants and small indels that may influence oncologic management. The assay is typically performed using next‑generation sequencing (NGS) or another validated sequencing method and reports pathogenic/likely pathogenic variants, variants of uncertain significance (VUS), and sometimes large rearrangements if the assay is validated for them. This code represents the laboratory analytic service (technical and interpretive components) for tumor-based BRCA1/BRCA2 testing rather than germline-only testing.",
+  "clinical_context": "Tumor BRCA1/BRCA2 testing is performed to identify somatic alterations that can predict sensitivity to DNA damage response–targeted therapies (for example, PARP inhibitors) and to help guide systemic therapy selection in cancers where BRCA mutations are actionable (ovarian, breast, prostate, pancreatic and other solid tumors). Results can influence treatment decisions (eligibility for targeted therapies, clinical trial enrollment) and may prompt reflexive germline testing when a pathogenic variant is found to evaluate hereditary cancer risk. Because tumor testing can detect both somatic and potential germline variants, results must be interpreted in the clinical context and, when germline implication exists, confirmatory germline testing and genetic counseling are recommended.",
+  "common_use_cases": [
+    "Analyze tumor tissue from high-grade serous ovarian carcinoma to determine eligibility for PARP inhibitor therapy.",
+    "Test metastatic triple-negative breast cancer tissue to identify actionable BRCA1/BRCA2 somatic mutations when systemic therapy selection is being considered.",
+    "Assess metastatic castration‑resistant prostate cancer or pancreatic adenocarcinoma tumor specimens for BRCA1/BRCA2 alterations to guide targeted therapy or clinical trial enrollment.",
+    "Reflex tumor testing when prior somatic NGS panels did not include comprehensive BRCA1/2 coverage but clinical situation requires assessment for DNA repair deficiency."
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old woman with newly diagnosed high‑grade serous ovarian carcinoma: the oncology team orders tumor BRCA1/BRCA2 sequencing (0172U) on surgical specimen to determine whether to incorporate a PARP inhibitor into first‑line maintenance therapy.",
+    "A 48‑year‑old woman with metastatic triple‑negative breast cancer progressing after chemotherapy: the tumor sample from a core biopsy is sent for BRCA1/BRCA2 tumor analysis to evaluate eligibility for PARP inhibitor clinical trials.",
+    "A 71‑year‑old man with metastatic castration‑resistant prostate cancer: retrospective testing of tumor tissue for BRCA1/BRCA2 alterations is requested to guide targeted therapy selection and possible enrollment in a precision oncology trial."
+  ],
+  "related_diagnoses": [
+    "C56.9 — Malignant neoplasm of ovary",
+    "C50.912 / C50.911 — Malignant neoplasm of breast (specify laterality) (e.g., metastatic breast cancer)",
+    "C61 — Malignant neoplasm of prostate",
+    "C25.9 — Malignant neoplasm of pancreas",
+    "Z15.01 — Genetic susceptibility to malignant neoplasm of breast (used when family/genetic risk is documented or follow‑up germline evaluation is planned)"
+  ],
+  "billing_considerations": "0172U is a PLA molecular laboratory code reported by the performing CLIA‑certified laboratory. Coverage and payment are highly payer‑specific — many commercial payers and Medicare contractors require documentation of medical necessity (e.g., candidate for targeted therapy) and prior authorization. Do not bill tumor BRCA testing simultaneously as germline BRCA testing without clear medical necessity and documentation; payers frequently deny duplicate testing. If the hospital bills separately for professional and technical components, confirm whether the PLA code allows split‑billing or if the performing reference lab should bill the global service. Common denials arise from: lack of documented indication (medical necessity), testing performed without prior authorization when required, submitting tumor testing as genetic screening (preventive) rather than for therapeutic decision‑making, or billing both tumor and germline BRCA tests without appropriate justification. Check local Medicare LCDs (MolDX or Palmetto, etc.) and commercial policies for specific coverage criteria and coding instructions.",
+  "documentation_requirements": "Medical record must include: clinical indication and relevant history (diagnosis, stage, prior therapies), specimen type and collection details (date, site), signed test requisition, documentation that results will affect treatment selection (e.g., consideration of PARP inhibitor or trial), CLIA laboratory name and report, method/assay description and limitations (e.g., tumor‑only vs tumor‑normal paired testing), complete test report with variant classification and interpretation, and, if a pathogenic variant with possible germline origin is reported, documentation of recommendation for confirmatory germline testing and genetic counseling. Retain consent for genetic testing when required by institution/payer.",
+  "common_modifiers": [
+    "26 — Professional component: used if the interpreting physician bills separately for the professional interpretation when payer permits split billing (rare for PLA tests billed by reference labs).",
+    "TC — Technical component: used if the facility/lab bills only the technical component and professional interpretation is reported by another entity (apply only when payer allows separation).",
+    "91 — Repeat clinical diagnostic laboratory test: used for a repeat performance of the same test on the same day for quality control or confirmation when payer allows (use sparingly and document reason).",
+    "59 or XU — Distinct procedural service: rarely applicable; only use when a distinct, separate service is being reported on the same day and documentation supports separate testing beyond what the primary assay covered."
+  ],
+  "frequency_limitations": "Coverage and frequency limits are payer‑dependent. Many payers (including Medicare LCDs) will allow tumor BRCA1/2 testing once per diagnosis or at time of disease progression when results would change management; repeat testing without new clinical indication is often denied. Prior authorization is commonly required by commercial plans. If initial tumor testing is negative or inconclusive and clinical status changes (e.g., new metastasis or progression after therapy), repeat testing may be allowed if documented. Always verify individual payer policy for time limits, coverage criteria, and whether reflexive germline testing requires separate authorization.",
+  "typical_settings": [
+    "Hospital outpatient laboratory or pathology department (specimen collection and/or testing billed by hospital)",
+    "Reference/central commercial molecular diagnostics laboratory (most common performing setting)",
+    "Academic medical center molecular pathology lab",
+    "Oncology clinic or physician office (specimen collection with send‑out to performing lab)"
+  ]
+}

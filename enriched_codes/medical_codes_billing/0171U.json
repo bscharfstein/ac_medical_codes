@@ -1,0 +1,40 @@
+{
+  "code": "0171U",
+  "short_description": "Trgt gen seq alys pnl dna 23",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0171U is a proprietary laboratory analysis (PLA) code that describes a targeted genomic sequencing panel of DNA covering 23 genes. The code is used to report a multi-gene, next-generation sequencing (NGS) based assay that detects sequence variants across a defined 23-gene panel for clinical interpretation.",
+  "clinical_context": "Targeted multi-gene DNA panels are ordered to evaluate patients for inherited or somatic variants that have diagnostic, prognostic, therapeutic, or risk-assessment implications. Common clinical roles include hereditary cancer risk assessment, clarification of a suspected genetic syndrome, and providing molecular information that can guide management or targeted therapies; results are typically integrated with family history and other clinical data.",
+  "common_use_cases": [
+    "Hereditary cancer risk evaluation when a clinician suspects an inherited cancer predisposition (e.g., breast/ovarian cancer panels).",
+    "Investigation of a suspected inherited cardiomyopathy or arrhythmia syndrome when a defined 23-gene panel maps to the relevant condition.",
+    "Patients with earlier-onset or multiple primary tumors where a targeted multi-gene panel is indicated to identify actionable germline variants.",
+    "Situations where tumor profiling requires a focused germline or somatic panel of clinically relevant genes (when this specific 23-gene panel matches testing needs)."
+  ],
+  "example_scenarios": [
+    "A 38-year-old woman with a personal history of early-onset breast cancer and a first-degree relative with ovarian cancer — clinician orders a 23-gene hereditary cancer panel to look for pathogenic germline variants that would affect risk assessment and management.",
+    "A 45-year-old man with unexplained dilated cardiomyopathy and a family history of sudden cardiac death — clinician orders a targeted 23-gene cardiomyopathy panel (if the lab's 23-gene test is validated for cardiomyopathies) to search for pathogenic variants.",
+    "A patient with multiple colorectal polyps and a family history suggestive of a hereditary colorectal syndrome — ordering the laboratory's 23-gene gastrointestinal cancer susceptibility panel to identify a causative germline mutation."
+  ],
+  "related_diagnoses": [
+    "Z15.01 — Genetic susceptibility to malignant neoplasm of breast (used when evaluating for hereditary breast/ovarian cancer).",
+    "Z15.09 — Genetic susceptibility to other malignant neoplasms (other hereditary cancer risk testing).",
+    "Z80.3 — Family history of malignant neoplasm of breast (family-history-based screening/assessment).",
+    "Z13.79 — Encounter for screening for other genetic and chromosomal anomalies (screening context when indicated).",
+    "R97.89 — Other abnormal tumor markers (when genetic testing is pursued after abnormal tumor marker or molecular findings)"
+  ],
+  "billing_considerations": "0171U is a PLA/unique lab test code; payers treat it as a single discrete test. Do not additionally report method-based molecular CPT codes for the same assay unless the payer specifically requires it. Many commercial carriers and Medicare contractors require prior authorization and have LCD/NCD coverage criteria for multi-gene panels — verify medical necessity against the payer's policy before performing testing. Common denials occur for lack of documented medical necessity, testing performed for routine screening without risk factors, missing prior authorization, incorrect use of family-history codes, or billing the test under an incorrect code. Ensure CLIA certification/waiver and laboratory accreditation information are available for payers that request it.",
+  "documentation_requirements": "The medical record should include: (1) a clear clinical indication and rationale for testing (personal/family history, phenotype, tumor characteristics), (2) a signed and dated laboratory test order, (3) relevant family history and pedigree documentation when available, (4) informed consent for genetic testing (per institutional/payer requirements), (5) specimen collection details and chain-of-custody as applicable, and (6) the laboratory report with methodology, gene list tested, reported variants with classification (pathogenic/likely pathogenic/VUS/benign), interpretation, and recommended follow-up or referrals (e.g., genetic counseling).",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory: use when the performing lab is different from the billing provider.",
+    "26 — Professional component: applied only if the payer requires separate reporting of interpretation by a physician and the lab permits splitting (rare for PLA codes).",
+    "TC — Technical component: similar caveat as -26; most PLA codes encompass both components and do not require TC/26 split.",
+    "59 — Distinct procedural service: rarely used but may be applied if multiple unrelated molecular tests are performed the same day and payer requires separation."
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer. Many payers cover multi-gene panels once per clinical indication (e.g., one-time hereditary testing per lifetime or only when clinical criteria are met). Repeat testing is typically disallowed unless there is a new clinical indication, additional family information, or testing limitations in the prior result. Prior authorization and demonstration of medical necessity per LCD/NCD or commercial policy are common requirements.",
+  "typical_settings": [
+    "Clinical reference/diagnostic molecular laboratories (the performing lab where sequencing is run)",
+    "Hospital outpatient laboratories and hospital-based molecular pathology labs",
+    "Physician offices, specialty clinics, or genetic counseling clinics (specimen collection and ordering site)",
+    "Independent commercial laboratories and genomic testing companies"
+  ]
+}

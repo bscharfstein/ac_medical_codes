@@ -1,0 +1,40 @@
+{
+  "code": "0207U",
+  "short_description": "Neuro alzheimer quan imaging",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0207U represents a proprietary quantitative imaging/analysis service related to Alzheimer disease (neurodegenerative) biomarkers derived from brain imaging studies. It typically describes an algorithmic or laboratory-performed analysis that provides quantitative measures (for example hippocampal volume, cortical thickness, or amyloid/tau burden) from MRI or PET images to support diagnosis or monitoring of Alzheimer-related pathology.",
+  "clinical_context": "This service is used to augment clinical evaluation of cognitive impairment by generating objective, quantitative imaging biomarkers that support diagnosis, prognostication, or tracking of neurodegenerative disease. It is ordered when clinicians need additional, reproducible imaging-derived metrics to distinguish Alzheimer disease from other causes of cognitive decline, establish baseline disease burden, or document progression for management or research purposes.",
+  "common_use_cases": [
+    "Baseline quantitative assessment in a patient with progressive memory impairment to support a working diagnosis of Alzheimer disease.",
+    "Objective volumetric/MRI or PET biomarker reporting to monitor disease progression or response to therapy in a patient with established Alzheimer disease or mild cognitive impairment.",
+    "Supplemental analysis when conventional radiology reads are inconclusive but quantitative measures (e.g., hippocampal atrophy, amyloid burden) would affect diagnosis or treatment planning.",
+    "Quantitative imaging endpoint used in clinical trials or registries of Alzheimer therapies where standardized imaging biomarkers are required."
+  ],
+  "example_scenarios": [
+    "An outpatient neurology clinic refers a 68-year-old with 18 months of progressive short-term memory loss and an MMSE of 23. The neurologist orders brain MRI with a quantitative volumetric analysis (0207U) to measure hippocampal volume to support a diagnosis of probable Alzheimer disease.",
+    "A 72-year-old enrolled in a clinical trial receives amyloid PET. The imaging core requests quantitative amyloid load reporting via a vendor algorithm (0207U) to provide standardized SUVR measures for trial endpoints.",
+    "A geriatrician evaluates a 75-year-old with unclear cognitive decline. Prior imaging was nondiagnostic; a PET scan plus proprietary quantitative analysis (0207U) is ordered to clarify presence/absence of significant amyloid deposition to guide treatment decisions."
+  ],
+  "related_diagnoses": [
+    "G30.0 (Alzheimer disease with early onset)",
+    "G30.1 (Alzheimer disease with late onset)",
+    "G30.9 (Alzheimer disease, unspecified)",
+    "G31.84 (Mild cognitive impairment, so stated)",
+    "R41.3 (Other amnesia and memory loss)"
+  ],
+  "billing_considerations": "Payers treat vendor/software quantitative analyses differently: some allow separate payment, others consider the analysis bundled into the imaging study (global facility fee) or disallow as not medically necessary without strong documentation. Common denials arise from lack of documented clinical necessity (no cognitive testing, no specialist evaluation), duplicate billing when the facility bills the imaging study and the vendor bills for analysis, and lack of CLIA certification/appropriate lab identifiers if the service is billed as a laboratory test. Verify payer-specific coverage policies, local MAC guidance, and whether the test has a specific LCD/NCD or requires prior authorization. If the imaging study is billed by the facility, obtain payer guidance on whether the analytical service may be billed separately (and by whom).",
+  "documentation_requirements": "Documented physician order including clinical indication; relevant cognitive testing scores (MMSE, MoCA, etc.) or specialist evaluation notes; description of the imaging modality and acquisition parameters or the accession number linking the image to the analysis; signed report from the quantitative analysis vendor or laboratory with numeric results and interpretive comments; CLIA certification or lab/provider NPI/CLIA number if billed as a laboratory service; and any prior authorization or medical necessity rationale if required by the payer.",
+  "common_modifiers": [
+    "26 — Professional component (use only if a split professional/technical billing model applies and payer accepts it)",
+    "TC — Technical component (for the facility/technical portion when applicable)",
+    "90 — Reference laboratory (occasionally used when an outside/reference laboratory performs the test; payer use varies)",
+    "59 — Distinct procedural service (rare; may be used to indicate a distinct service from the imaging study when payer allows separate payment)"
+  ],
+  "frequency_limitations": "Frequency limits and medical necessity criteria are payer-specific. Many payers permit a baseline quantitative analysis and then limit repeat testing to instances of documented clinical change, trial protocol requirements, or at multi-year intervals. Medicare and commercial carriers may require documentation of cognitive impairment and specialty evaluation; some payers restrict coverage to cognitive specialists or clinical trial settings. Always check the payer's LCD/NCD and prior authorization rules before billing.",
+  "typical_settings": [
+    "Hospital outpatient radiology/ imaging centers performing MRI or PET",
+    "Specialty memory disorder or neurology clinics (when partnering with a commercial analysis vendor)",
+    "CLIA-certified reference laboratories or imaging analysis vendors (remote processing)",
+    "Academic medical centers and clinical trial imaging cores"
+  ]
+}

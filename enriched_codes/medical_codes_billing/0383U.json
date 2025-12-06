@@ -1,0 +1,38 @@
+{
+  "code": "0383U",
+  "short_description": "Tyrosinemia typ i mntr quan",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0383U is a PLA/Category III clinical laboratory code for a quantitative assay used to monitor Tyrosinemia type I by measuring succinylacetone (SA) concentration in a patient specimen (commonly blood/plasma or dried blood spot) using a mass-spectrometry–based method. The test provides a numeric result used to assess disease activity and response to therapy (for example, nitisinone/NTBC therapy) rather than a simple qualitative screen.",
+  "clinical_context": "Succinylacetone measurement is performed to confirm a positive newborn metabolic screen for tyrosinemia type I, to establish baseline disease severity, and to monitor biochemical control during treatment (nitisinone and dietary management) because SA is pathognomonic for fumarylacetoacetate hydrolase deficiency. It guides therapeutic decisions (dose adjustments, adherence assessment) and surveillance for metabolic control and risk of hepatic or renal complications.",
+  "common_use_cases": [
+    "Confirmatory testing after a positive newborn metabolic screen for tyrosinemia (to differentiate true positives from false positives).",
+    "Therapeutic monitoring of patients with known tyrosinemia type I while on nitisinone to assess biochemical response and treatment efficacy.",
+    "Periodic surveillance in children/adults with tyrosinemia type I to detect biochemical relapse or inadequate disease control.",
+    "Pre- and post-liver transplant monitoring to document metabolic control or recurrence."
+  ],
+  "example_scenarios": [
+    "A newborn has an abnormal newborn screen with elevated markers suggestive of hereditary tyrosinemia; the clinician orders quantitative succinylacetone (0383U) on a plasma/dried blood spot to confirm diagnosis and expedite initiation of therapy.",
+    "A 2-year-old with known tyrosinemia type I on nitisinone therapy has rising liver enzymes; the provider orders quantitative SA to assess whether metabolic control has deteriorated and whether medication adherence or dosing changes are needed.",
+    "An adolescent with tyrosinemia who underwent liver transplant requires periodic surveillance; the transplant team orders SA quantitation to ensure no biochemical evidence of residual disease."
+  ],
+  "related_diagnoses": [
+    "E70.2 — Tyrosinemia (disorder of tyrosine metabolism)",
+    "E70.20 — Tyrosinemia, unspecified (used when type not otherwise specified on record)",
+    "E70.21 — Tyrosinemia type I (when documented specifically)",
+    "E70.9 — Disorder of amino-acid metabolism, unspecified (used when presenting signs require biochemical clarification)"
+  ],
+  "billing_considerations": "0383U is a laboratory PLA/Category III code and should be billed with an appropriate ICD-10 diagnosis supporting medical necessity. Payers may require prior authorization or restrict coverage to confirmatory/monitoring indications; many private and government payers will deny for routine screening outside established indications. Check for bundling: if a comprehensive metabolic or newborn screening panel is billed by the same lab/provider, payers may consider SA measurement included or deny as duplicate testing; conversely, separate reference labs must be billed correctly (see modifier 90). Common denials arise from missing or non-specific diagnosis codes, lack of documented medical necessity, incorrect specimen type, or billing the test more frequently than payer policy allows.",
+  "documentation_requirements": "The medical record must include a written order (date/time), specific indication/diagnosis (e.g., positive newborn screen, monitoring tyrosinemia type I), specimen type and collection details, relevant clinical history (diagnosis, current therapy such as nitisinone, symptoms, prior SA results), the laboratory report with numeric SA result and method (e.g., LC-MS/MS), and provider interpretation/plan when applicable. For repeat or frequent testing, documentation must justify medical necessity and frequency.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory (use when the specimen is sent to an outside lab that performs the test)",
+    "91 — Repeat clinical diagnostic laboratory test (use when a repeat test is performed on the same day to confirm a result; ensure payer allows modifier 91)",
+    "59 — Distinct procedural service (rare for labs; only when clinically justified to indicate a separate and distinct test not normally bundled)"
+  ],
+  "frequency_limitations": "There is no universally mandated Medicare frequency limit specific to 0383U, but many payers enforce medical necessity review for repeated assays (common clinical practice is monitoring every few weeks to months depending on clinical status). Payers often require documentation supporting frequency (e.g., unstable control, dose changes, clinical symptoms). Prior authorization or local coverage determination (LCD) rules for metabolic testing may apply—verify payer-specific policies.",
+  "typical_settings": [
+    "Clinical/reference laboratory (independent or hospital-based lab performing specialized testing)",
+    "Hospital outpatient laboratory or pathology service",
+    "Pediatric metabolic/genetics clinic (specimen collection with send-out to specialized lab)",
+    "Newborn screening/public health laboratory (confirmatory testing after initial screen)"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "77402",
+  "short_description": "Radiation tx delivery lvl 1",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77402 describes the daily delivery of external beam radiation therapy for a simple treatment plan (level 1). It is reported once per treatment fraction (per day) when the radiation delivery technique and setup meet the criteria for a \"simple\" plan (straightforward immobilization, limited fields, and basic beam arrangements without complex planning or special devices).",
+  "clinical_context": "This code is used in radiation oncology when patients receive external beam radiation for palliation or definitive therapy that does not require intermediate or complex planning/ delivery techniques (e.g., no intensity modulation, no custom compensators, simple immobilization). It addresses conditions such as localized tumors, symptomatic metastatic lesions, or superficial skin cancers where a straightforward beam arrangement is clinically appropriate and sufficient for symptom control or tumor management.",
+  "common_use_cases": [
+    "Daily palliative treatment of a painful bone metastasis using a single posterior field or other simple field arrangement",
+    "Daily electron beam treatment of a small, superficial skin cancer with simple immobilization and single-field technique",
+    "Routine daily delivery of a previously planned, uncomplicated external beam regimen where no special modulation, segmentation, or advanced image guidance is required",
+    "Simple postoperative chest wall or nodal field treatments that meet criteria for a simple delivery technique"
+  ],
+  "example_scenarios": [
+    "An 68-year-old with metastatic prostate cancer and a painful L3 vertebral metastasis receives daily 3 Gy fractions delivered with a single posterior field using basic immobilization; each day’s delivery is billed with 77402.",
+    "A 72-year-old with a 2-cm basal cell carcinoma of the cheek treated with daily electron beam therapy using a single field and a standard mask for immobilization; each treatment fraction is billed with 77402.",
+    "A patient with localized superficial recurrence on the chest wall receives daily uncomplicated tangential fields planned previously with no need for IMRT or complex compensators; each fraction is coded as 77402."
+  ],
+  "related_diagnoses": [
+    "C79.51 — Secondary malignant neoplasm of bone and bone marrow (bone metastasis)",
+    "C50.911 — Malignant neoplasm of unspecified site of right female breast",
+    "C34.90 — Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "C44.91 — Unspecified malignant neoplasm of skin of other and unspecified parts of face",
+    "C61 — Malignant neoplasm of prostate"
+  ],
+  "billing_considerations": "77402 is a per-fraction code and should be billed once for each day a fraction is delivered. Do not report 77402 for fractions that meet criteria for intermediate (e.g., 77407/77412 series) or complex/IMRT deliveries (e.g., 77418/77385-77386/77418 depending on payer rules). Treatment delivery is frequently bundled with certain simulation, planning (CPT 77261-77336), and physics services—verify payer-specific bundling rules. Common denials occur for lack of documentation of fraction number/plan, billing multiple daily sessions when not medically indicated, or billing 77402 in addition to advanced technique codes for the same session. Prior authorization may be required by some payers for course length or technique; check medical policy for fraction limits and indications.",
+  "documentation_requirements": "Medical record must include: indication/diagnosis for radiation, signed radiation prescription (dose per fraction, total dose, number of fractions, treatment site), simulation and plan documentation, daily treatment record (fractions given, date, fields treated, machine/energy used), immobilization devices and setup notes, verification images if used, physician supervision/weekly on-treatment visit notes, and any prior authorization or medical necessity documentation. Specify fraction number (e.g., fraction 3 of 10) on each treatment record.",
+  "common_modifiers": [
+    "26 — Professional component (when the physician's professional component is billed separately)",
+    "TC — Technical component (when the facility bills only the technical component)",
+    "RT / LT — Right or left laterality when applicable to indicate which side was treated",
+    "59 — Distinct procedural service (rare; only when a separately identifiable, distinct service on the same day meets 59 criteria and is documented)"
+  ],
+  "frequency_limitations": "Report 77402 once per treatment day (one unit per fraction). Payers, including Medicare, require medical necessity for the total number of fractions and may require prior authorization for nonstandard or protracted courses. Some carriers have published limits for palliative vs. definitive courses; ensure documentation supports the course length and clinical indication.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology center or cancer center",
+    "Physician office with on-site radiation therapy capability (where applicable)",
+    "Inpatient hospital (for hospitalized patients receiving daily fractions)"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "A9576",
+  "short_description": "Inj prohance multipack",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS A9576 identifies ProHance (gadoteridol) supplied as a multi-pack contrast agent for intravenous administration during MRI procedures. It represents the billed supply of the gadolinium-based MRI contrast medium (multi-pack formulation) and is reported in addition to the MRI procedure when the contrast agent is separately payable.",
+  "clinical_context": "Gadoteridol (ProHance) is an extracellular gadolinium-based contrast agent used to enhance MR images by increasing conspicuity of lesions, blood-brain barrier disruption, inflammation, and vascular anatomy. It is administered when contrast-enhanced MRI is necessary to characterize tumors, infection, demyelinating disease, vascular lesions, or to better delineate anatomy for diagnosis and treatment planning.",
+  "common_use_cases": [
+    "Contrast-enhanced brain MRI to evaluate suspected tumor, metastasis, infection, or active demyelinating lesions",
+    "Spine MRI with contrast to assess epidural disease, spinal infection, or tumor vs. postoperative scar",
+    "Body MRI (liver, pelvis, prostate, breast) for lesion characterization when gadolinium-enhancement improves diagnostic accuracy",
+    "Pre- or post-operative imaging to delineate vascular anatomy or tumor extent with contrast-enhanced sequences"
+  ],
+  "example_scenarios": [
+    "A 58-year-old with new focal neurologic deficits undergoes a contrast-enhanced brain MRI to evaluate for a primary brain tumor or metastasis; ProHance multi-pack is used and A9576 is billed with the MRI CPT code.",
+    "A 67-year-old with known lung cancer presents with new back pain and progressive weakness; a contrast-enhanced spine MRI is performed to evaluate for epidural metastatic disease, using ProHance (A9576 billed).",
+    "A 42-year-old with suspected multiple sclerosis presents with new visual changes; a contrast brain MRI is performed to detect active demyelinating plaques using ProHance (A9576)."
+  ],
+  "related_diagnoses": [
+    "C71.9 — Malignant neoplasm of brain, unspecified",
+    "C79.31 — Secondary malignant neoplasm of brain",
+    "G35 — Multiple sclerosis",
+    "R90.8 — Other abnormal findings on diagnostic imaging of central nervous system",
+    "Spinal metastasis / epidural disease (clinical condition commonly associated; code dependent on primary malignancy and site)"
+  ],
+  "billing_considerations": "A9576 is a supply/drug HCPCS code for the ProHance multi-pack and is billed separately from the MRI procedure when payers allow separate reimbursement. Verify payer policy: some payers bundle contrast into the global radiology payment while others reimburse separately. Common denials arise from missing NDC/lot number or unit discrepancies, bundling edits, duplicate billing (billing both multi-pack and single-use vials), or failing to meet medical necessity for contrast. Follow payer-specific guidance for reporting units (match units to ml or defined billing unit), include NDC and quantity when required, and document wastage per payer rules. Do not routinely bill a separate CPT administration code for standard IV contrast injection if the imaging CPT includes contrast administration—only bill additional infusion/administration CPTs when payer policy allows and documentation supports a separately payable service.",
+  "documentation_requirements": "Medical record must document the medical necessity and indication for contrast-enhanced MRI, name of agent (ProHance), dose administered, volume/units billed, lot number and NDC (if required by payer), route of administration (IV), date/time of administration, identity of administering clinician/technician, patient consent (if required), and the linked imaging study report showing contrast-enhanced sequences and findings. If reporting wastage, document amount prepared, amount administered, and amount discarded with reason.",
+  "common_modifiers": [
+    "JW — Discarded drug/bio product (use when payer accepts reporting of discarded portion of a single-use vial and separate reimbursement for waste is allowed)",
+    "JZ — No discarded drug/bio product (use when there is no wastage; payer-dependent)",
+    "NDC reporting indicator (not a modifier but many payers require NDC and unit of measure on the claim)"
+  ],
+  "frequency_limitations": "Coverage and frequency are determined by medical necessity and payer policy. Medicare and most payers allow contrast for each medically necessary imaging encounter; routine repeat contrast imaging may require documentation of new/worsening symptoms or clinical rationale. Some payers limit coverage for surveillance imaging intervals—verify local payer frequency rules and pre-authorization requirements. For multi-dose or multi-pack supplies, follow payer rules on units billed per exam and wastage reporting.",
+  "typical_settings": [
+    "Hospital outpatient radiology/imaging department",
+    "Independent or hospital-affiliated MRI imaging centers",
+    "Physician office-based MRI (where available)",
+    "Ambulatory Surgery Centers (ASCs) when MRI is performed"
+  ]
+}

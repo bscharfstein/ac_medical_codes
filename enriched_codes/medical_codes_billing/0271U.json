@@ -1,0 +1,40 @@
+{
+  "code": "0271U",
+  "short_description": "Hem cgen neutropenia 24 gen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0271U is a Proprietary Laboratory Analyses (PLA) / molecular pathology style code that describes a multilocus genetic test — a 24-gene sequencing panel for hereditary (congenital) neutropenia. The service covers sequencing and analysis of a defined set of genes known to cause congenital neutropenia/cyclic neutropenia or related inherited neutropenia syndromes, including result interpretation and reporting.",
+  "clinical_context": "This panel is ordered to evaluate patients (often infants, children, or young adults) with chronic, severe, or recurrent neutropenia to identify a hereditary cause, guide prognosis, targeted therapy (e.g., G-CSF responsiveness) and decisions about hematopoietic stem cell transplant, and enable family counseling and cascade testing. It helps distinguish congenital/inherited neutropenia from drug-induced, autoimmune, or acquired bone marrow failure causes.",
+  "common_use_cases": [
+    "Infant or child with persistent absolute neutrophil count (ANC) <500/mm3 and recurrent bacterial infections where an inherited neutropenia is suspected",
+    "Evaluation of cyclic or chronic neutropenia to identify a pathogenic variant that explains the phenotype and directs management",
+    "Work-up prior to bone marrow transplant or when determining long-term G-CSF therapy in suspected congenital neutropenia",
+    "Genetic counseling and cascade testing in relatives after identification of an index case with hereditary neutropenia"
+  ],
+  "example_scenarios": [
+    "A 6-month-old infant with recurrent otitis media, skin abscesses, and ANC repeatedly <200/mm3 — clinician orders a 24-gene congenital neutropenia panel to identify a causative mutation and inform treatment and family testing.",
+    "A 12-year-old with a long history of cyclical fevers and documented cyclic neutropenia; prior targeted testing was negative, so the provider orders the comprehensive 24-gene panel to evaluate less common genetic causes.",
+    "An adult with chronic severe neutropenia since childhood being evaluated for hematopoietic stem cell transplantation; a 24-gene panel is requested to establish a genetic diagnosis and guide donor selection and transplant planning."
+  ],
+  "related_diagnoses": [
+    "D70.9 — Neutropenia, unspecified",
+    "Congenital neutropenia / severe congenital neutropenia (clinical condition)",
+    "Cyclic neutropenia (clinical condition)",
+    "D61.9 — Aplastic anemia, unspecified (when bone marrow failure differential is considered)",
+    "Family history of genetic hematologic disorder / Z84.8 (family history of other specified conditions) — for cascade testing contexts"
+  ],
+  "billing_considerations": "0271U is a PLA/proprietary genetic test code and coverage/reimbursement is payer-specific. Common issues: many commercial payers and Medicare contractors require prior authorization or an LCD determination for genetic testing; lack of documented medical necessity is the most common denial reason. Some payers will deny if the panel includes genes considered investigational or not medically necessary for the indication. Do not unbundle improperly: separate interpretation vs technical components may be billed only if the lab/provider performs and documents distinct services (use TC/26 as appropriate). Ensure the CPT/PLA code used matches the lab's billing guidance — labs may submit under their own PLA code or via unlisted/molecular CPTs if PLA code is not accepted by the payer. Be aware of payer policies limiting panel vs single-gene testing and step-therapy requirements (e.g., requirement to perform single-gene testing first).",
+  "documentation_requirements": "Medical record must include: clinical history documenting neutropenia (ANC values with dates), symptoms (recurrent infections, timing), prior testing (CBC trends, bone marrow biopsy results if done), rationale for ordering the 24-gene panel and how results will affect management, informed consent for genetic testing (if required by state/payer), and documentation of genetic counseling or plan for result disclosure. The lab requisition should include ICD-10 code(s), specimen type, ordering provider, and signed order.",
+  "common_modifiers": [
+    "TC — Technical component (when only the lab/technical portion is billed separately)",
+    "26 — Professional component (when a separate professional interpretation/report is billed by provider/lab)",
+    "90 — Reference laboratory (when another laboratory performed the test)",
+    "59 — Distinct procedural service (rare; used only if separate services meet modifier 59 criteria and supported by documentation)"
+  ],
+  "frequency_limitations": "Frequency and medical necessity limits vary by payer and LCD. Medicare and many commercial payers may restrict testing frequency (e.g., once per diagnostic episode or unless there is a significant change in clinical status) and may require documentation that results will change management. Prior authorization is commonly required; repeat testing is typically not supported unless new technology or an expanded panel not previously performed is justified.",
+  "typical_settings": [
+    "Reference / commercial molecular genetics laboratories",
+    "Hospital outpatient molecular pathology laboratories",
+    "Specialty clinics (pediatric hematology/oncology, clinical genetics)",
+    "Academic medical centers and tertiary care centers"
+  ]
+}

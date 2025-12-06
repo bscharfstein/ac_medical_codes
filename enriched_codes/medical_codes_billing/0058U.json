@@ -1,0 +1,39 @@
+{
+  "code": "0058U",
+  "short_description": "Onc merkel cll carc srm quan",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0058U is a Proprietary Laboratory Analysis (PLA) code that represents a quantitative clinical laboratory assay performed on serum to measure a Merkel cell carcinoma–related biomarker. The test is used to provide objective tumor-related information (for example, viral or tumor-specific protein/antibody levels or circulating tumor marker quantification) that aids in staging, prognosis, or disease monitoring for patients with suspected or known Merkel cell carcinoma.",
+  "clinical_context": "This assay is ordered in the diagnosis and management of Merkel cell carcinoma (MCC), a rare cutaneous neuroendocrine carcinoma. It is used as an adjunct to histopathology and imaging to help establish baseline tumor burden, stratify prognosis, detect residual or recurrent disease during surveillance, or monitor response to systemic therapy. Because the test measures a serum marker rather than providing tissue diagnosis, it complements — but does not replace — biopsy and imaging.",
+  "common_use_cases": [
+    "Baseline assessment at time of MCC diagnosis to establish a serologic marker level prior to definitive therapy.",
+    "Post-treatment surveillance to detect biochemical recurrence earlier than or in conjunction with imaging.",
+    "Monitoring response to systemic therapy (e.g., immunotherapy, chemotherapy) in metastatic or locally advanced MCC.",
+    "Clarifying equivocal clinical or radiographic findings when recurrence is suspected and tissue biopsy is not feasible."
+  ],
+  "example_scenarios": [
+    "A 72-year-old patient with a recently excised primary skin lesion confirmed as Merkel cell carcinoma. The oncologist orders 0058U prior to adjuvant radiation to obtain a baseline serum tumor marker level for future surveillance.",
+    "A 65-year-old patient with history of MCC treated two years earlier presents with new nodal enlargement on CT. The clinician orders 0058U to assess for a rise in the MCC-associated serum marker to support recurrence suspicion while arranging biopsy.",
+    "A 78-year-old patient with metastatic MCC undergoing immunotherapy has serial 0058U tests every 6–8 weeks to objectively track biochemical response alongside periodic imaging."
+  ],
+  "related_diagnoses": [
+    "C44.x – Merkel cell carcinoma (use the appropriate site-specific C44 code for the primary location)",
+    "C44.9 – Malignant neoplasm of skin, unspecified (when MCC site not specified in record)",
+    "History of Merkel cell carcinoma (surveillance/monitoring) — use appropriate Z-code for personal history when applicable",
+    "Metastatic neuroendocrine carcinoma of skin (site-specific C44.* or C7* metastatic codes depending on documented spread)"
+  ],
+  "billing_considerations": "0058U is a PLA (laboratory-developed/proprietary) code billed as a standalone clinical laboratory service. Payers vary widely in coverage policies for PLA codes: many commercial plans require prior authorization and documentation of medical necessity, and Medicare contractors may have local coverage determinations (LCDs) or may deny as experimental if no LCD supports the test. The test must be performed by a CLIA-certified laboratory; using modifier 90 (reference lab) may be required if another facility sends the specimen out. Common denials arise from lack of documentation of MCC diagnosis or clinical indication, use of an unaccepted PLA without payer coverage, or submitting the test under an incorrect code. Ensure the facility/practice follows payer-specific billing instructions for PLA codes and reportable test name/LOINC if required by the payer.",
+  "documentation_requirements": "Medical record must contain: (1) a clear clinical indication for the test (e.g., confirmed diagnosis of Merkel cell carcinoma, suspicion of recurrence, or active monitoring plan); (2) date and signed order from an authorized/ordering provider; (3) relevant pathology/imaging reports or clinical notes linking the test to patient management; (4) specimen source and collection date/time; (5) final lab report with numeric result and interpretation; and (6) documentation of how the result will affect patient management (treatment decisions, surveillance intervals, etc.). Retain CLIA certificate and test method validation documentation at the performing laboratory (for audit).",
+  "common_modifiers": [
+    "90 – Reference laboratory (use when another laboratory performs the test and a billed entity needs to indicate reference testing)",
+    "91 – Repeat clinical diagnostic laboratory test (use when a repeat test is performed on the same day for verification)",
+    "RT/LT – Generally not applicable (site modifiers for laterality are rarely used for serum assays)",
+    "59 or -X{EPSU} – Not typically appropriate; avoid using 59 to unbundle lab tests unless payer guidance specifically permits"
+  ],
+  "frequency_limitations": "There is no universal Medicare national frequency limit for PLA codes; frequency is payer-dependent and must be justified by medical necessity. Many payers will only cover one baseline test at diagnosis and then periodic testing for surveillance (for example, every 1–3 months during active therapy and less frequently during long-term follow-up), but prior authorization may be required for repeats. Repetitive testing without documented clinical change or management impact is a common reason for denial.",
+  "typical_settings": [
+    "Independent/reference clinical laboratory (most common performing location for PLA assays)",
+    "Hospital outpatient laboratory (sent-out to certified reference lab)",
+    "Oncology clinic or hospital outpatient oncology infusion center (ordering and specimen collection; testing performed by reference lab)",
+    "Academic medical center lab that developed/validated the proprietary assay"
+  ]
+}

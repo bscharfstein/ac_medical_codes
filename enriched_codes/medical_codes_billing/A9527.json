@@ -1,0 +1,40 @@
+{
+  "code": "A9527",
+  "short_description": "Iodine I-125 sodium iodide",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "HCPCS A9527 is a Level II code that identifies the radiopharmaceutical Iodine I-125 in the sodium iodide formulation. It represents the radioactive drug product (measured and billed by activity) used in nuclear medicine and radiation therapy procedures where I-125 is administered or implanted as part of diagnostic or therapeutic care.",
+  "clinical_context": "I-125 (iodine-125) is a low‑energy gamma‑emitting radionuclide used in several specialized clinical contexts — most commonly as a component of brachytherapy seed implants (e.g., prostate, ocular plaques) and in select diagnostic or calibration applications in nuclear medicine. The radiopharmaceutical product identified by A9527 supplies the radioactive material required for these procedures and thus supports tumor control (brachytherapy) or radionuclide-based testing and imaging when clinically indicated.",
+  "common_use_cases": [
+    "Brachytherapy seed implantation (I-125 seeds) for prostate cancer treatment",
+    "Ocular plaque brachytherapy for uveal melanoma using I-125 plaques",
+    "Provision of I-125 radiopharmaceutical doses for specialized nuclear medicine studies or laboratory calibration where I-125 sodium iodide is indicated",
+    "Replacement/administration of prepackaged I-125 radiopharmaceutical material for facility or device loading"
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with localized prostate adenocarcinoma undergoes low‑dose‑rate brachytherapy. The clinic bills A9527 to report the supply of I-125 seeds (activity specified) used to load the implant.",
+    "A 55-year-old patient with a diagnosed choroidal melanoma receives an I‑125 ocular plaque. The radiation oncology department bills A9527 for the I-125 sodium iodide radiopharmaceutical used to prepare the plaque.",
+    "A nuclear medicine laboratory uses I-125 sodium iodide for a specialized thyroid assay or calibration procedure and bills A9527 for the radiopharmaceutical material dispensed and administered."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "C69.3 - Malignant neoplasm of choroid (uveal melanoma/ocular tumors)",
+    "C73 - Malignant neoplasm of thyroid gland",
+    "E05.9 - Thyrotoxicosis, unspecified (when radiopharmaceutical used for diagnostic testing)",
+    "D49.2 - Neoplasm of uncertain behavior of other endocrine glands (selected specialized uses)"
+  ],
+  "billing_considerations": "A9527 bills the radiopharmaceutical product (supply) and is typically reported in addition to the procedure CPT/HCPCS that describes administration, implantation, or imaging. Check payer-specific policies: some payers require use of alternative codes or J‑codes, require submission of the activity (mCi) or NDC, or bundle the drug into an APC/DRG payment for the procedure. Common denials occur for missing dose/activity documentation, failure to report discarded drug amounts (JW modifier when applicable), incorrect pairing with the procedure code, or billing the radiopharmaceutical separately when the payer bundles it into the procedural payment. For hospital outpatient claims, confirm APC grouping and whether the radiopharmaceutical is payable separately. Verify prior authorization rules for therapeutic uses with many commercial payers.",
+  "documentation_requirements": "Medical record should include a physician order specifying the radiopharmaceutical and indication, the exact product administered (I-125 sodium iodide), lot number, manufacturer, total activity supplied and activity administered (in mCi) with date/time, route and method of administration (implanted vs. injected), consent and procedure notes (implantation details or imaging study report), reconciliation of doses (including discarded amount and reason), and correlation with the billed CPT/HCPCS procedure code. For Medicare/commercial payers, retain packaging inserts/NDC or vendor invoice if requested for audit.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/not administered (use per payer rules when part of a single‑use vial is discarded)",
+    "JZ - No drug administered (if applicable and supported by documentation, rarely used)",
+    "59 or XS - Distinct procedural service (only when documentation supports separate and distinct procedure from another service billed on same day)",
+    "GA/GZ - Prior authorization/medical necessity exceptions or when an ABN exists (use per payer policy)"
+  ],
+  "frequency_limitations": "Frequency depends on clinical indication and payer medical necessity rules. Therapeutic brachytherapy supplies are billed once per implant event; repeat billing requires new documented clinical necessity. Medicare and many commercial payers require that radiopharmaceuticals be reasonable and necessary for the diagnosis or treatment — prior authorization may be required for therapeutic uses. There are no universal HCPCS frequency limits, but local coverage determinations (LCDs) and payer policies may restrict repeat use or require documentation for each dose.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology or nuclear medicine department",
+    "Ambulatory surgical center (for some brachytherapy procedures, subject to payer/ASC coverage policies)",
+    "Physician office/clinic that performs brachytherapy seed implants under appropriate accreditation",
+    "Specialized ocular oncology centers or tertiary care hospitals for ocular plaque procedures"
+  ]
+}

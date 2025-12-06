@@ -1,0 +1,40 @@
+{
+  "code": "A9500",
+  "short_description": "Tc99m sestamibi",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9500 is a HCPCS Level II code that designates the radiopharmaceutical technetium Tc-99m sestamibi supplied for diagnostic use and reported per study dose. It represents the drug/supply component used to perform nuclear medicine imaging (most commonly myocardial perfusion SPECT) and is billed in addition to the imaging procedure when the radiopharmaceutical is separately supplied and reimbursed.",
+  "clinical_context": "Tc-99m sestamibi is a lipophilic radiotracer taken up by myocardium and certain other tissues; it is used primarily for myocardial perfusion imaging to detect ischemia, infarction, and to assess myocardial viability. It is also used for localization studies such as parathyroid adenoma scanning and, less commonly, certain tumor imaging applications. The radiopharmaceutical is an essential component of the nuclear study because without it the functional imaging cannot be performed.",
+  "common_use_cases": [
+    "Rest and stress myocardial perfusion SPECT studies to evaluate chest pain or suspected ischemic heart disease",
+    "Post-infarction assessment of myocardial viability to guide revascularization planning",
+    "Localization of hyperfunctioning parathyroid tissue prior to parathyroidectomy",
+    "Occasional use in tumor imaging/localization when sestamibi uptake is clinically indicated"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with exertional chest pain and an abnormal exercise ECG undergoes a stress/rest myocardial perfusion SPECT. The nuclear pharmacy supplies Tc-99m sestamibi and A9500 is billed for the per-study radiopharmaceutical dose.",
+    "A 58-year-old woman with elevated serum calcium and suspected parathyroid adenoma is scheduled for a sestamibi parathyroid scan to localize the adenoma prior to surgical planning; the imaging facility bills A9500 for the Tc-99m sestamibi used.",
+    "A 70-year-old patient with prior MI and persistent symptoms is evaluated for myocardial viability testing to determine candidacy for revascularization; Tc-99m sestamibi is administered and A9500 is reported by the supplier."
+  ],
+  "related_diagnoses": [
+    "I20.9 - Angina pectoris, unspecified",
+    "I21.9 - Acute myocardial infarction, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I50.9 - Heart failure, unspecified",
+    "E21.0 - Primary hyperparathyroidism"
+  ],
+  "billing_considerations": "A9500 represents the radiopharmaceutical supply and is typically billed in addition to the nuclear medicine imaging CPT code; whether it is separately payable depends on payer policy. Some payers (including some Medicare contractors) reimburse the radiopharmaceutical separately, while others may bundle it into the procedure payment—verify local payer/NCD/LCD guidance. Common denial reasons include: missing corresponding imaging procedure or documentation of administration, billing without proof of medical necessity, incorrect units or dose reported, or failing to follow payer-specific billing rules (e.g., bundling). If the radiopharmaceutical is provided by an external pharmacy, ensure correct billing entity (supplier vs. facility) and NDC-to-HCPCS mapping if required by the payer.",
+  "documentation_requirements": "Medical record should include the physician order/indication for the study, clinical history supporting medical necessity, date/time of administration, radiopharmaceutical name (Tc-99m sestamibi), administered activity (dose in mCi or MBq), route of administration, lot number and expiration, name/credentials of administering technologist, residual/waste amount if applicable, corresponding imaging procedure note/CPT code and final imaging interpretation signed by the interpreting physician. For repeat studies, documentation must justify medical necessity for the interval since prior study.",
+  "common_modifiers": [
+    "JW — Amount of drug discarded/unreimbursed; used when reporting the discarded portion of the radiopharmaceutical per payer policy",
+    "GA — Waiver of liability statement on file (used if an item/service is expected to be non-covered and patient agreed to pay)",
+    "GZ — Item/service expected to be non-covered (no ABN on file) — payer-specific and used rarely",
+    "59/XE/XS — Occasionally used with the corresponding procedure code (not with A9500 itself) to indicate distinct/separate services when clinically appropriate; use per modifier guidance"
+  ],
+  "frequency_limitations": "Coverage and allowable frequency are payer-dependent. For myocardial perfusion imaging, many Medicare contractors and private payers limit routine MPI frequency (e.g., not repeated within a short interval without new/worsening symptoms or change in clinical status) and require documentation of medical necessity for repeat studies. Parathyroid scans are generally allowed as clinically indicated; however payers may require justification for repeat imaging. Always check local coverage determinations (LCDs/NCDs) and prior authorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine or radiology department",
+    "Freestanding outpatient imaging centers / nuclear cardiology labs",
+    "Cardiology offices with nuclear imaging capability",
+    "Ambulatory surgical centers or specialty clinics when equipped for nuclear studies (less common)"
+  ]
+}

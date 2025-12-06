@@ -1,0 +1,40 @@
+{
+  "code": "Q2039",
+  "short_description": "\"Influenza virus vaccine, nos\"",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "Q2039 is an HCPCS Level II code used to report an influenza (flu) vaccine product when a more specific product/brand/dose code is not identified on the claim (i.e., influenza vaccine, not otherwise specified). It represents the vaccine product itself (the drug/vaccine supply) and not the act of administration, which is reported separately using vaccine administration CPT/HCPCS codes or Medicare administration G-code.",
+  "clinical_context": "Influenza vaccination is a preventive immunization given annually to reduce the risk of seasonal influenza infection and its complications; it is recommended for most patients, especially those at higher risk for severe disease (older adults, pregnant people, young children, and persons with chronic medical conditions). The vaccine reduces morbidity and mortality from influenza, decreases hospitalizations, and is a cornerstone of outpatient and public-health preventive care.",
+  "common_use_cases": [
+    "Reporting a flu vaccine product provided in an outpatient visit when the specific brand/dose HCPCS or CPT product code is not available or documented.",
+    "Billing for influenza vaccine supplied during mass immunization clinics or public-health drives where a generic/unspecified product code is used for undocumented or mixed inventory.",
+    "When an organization’s inventory or billing system is unable to map the NDC/brand to a specific CPT/HCPCS vaccine product code and a generic influenza code is submitted.",
+    "Situations where a payer or local claim processing accepts a generic Q-code for vaccine product reimbursement in lieu of a brand-specific CPT/HCPCS code."
+  ],
+  "example_scenarios": [
+    "A primary care clinic administers a seasonal influenza injection to an adult patient but the biller cannot identify the manufacturer or NDC (lost packaging). The clinic bills the vaccine product with Q2039 and bills the administration separately (G0008 or 90471/90472 depending on payer).",
+    "A public-health mobile clinic vaccinates multiple patients using donated influenza vaccine vials without recorded brand information; the clinic uses Q2039 to bill the vaccine product for several patients and documents administration details in the chart.",
+    "A patient in a long-term care facility receives an influenza shot during a standing clinic. The facility’s electronic inventory did not capture the specific NDC, so billing uses Q2039 for the vaccine product and the appropriate administration code for the injection."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization (most appropriate primary diagnosis for routine influenza vaccination)",
+    "J45.909 - Asthma, uncomplicated (example of a chronic condition increasing influenza risk and indicating vaccination)",
+    "E11.9 - Type 2 diabetes mellitus without complications (common comorbidity for which vaccination is recommended)",
+    "J44.9 - Chronic obstructive pulmonary disease, unspecified (high-risk condition for influenza complications)",
+    "I50.9 - Heart failure, unspecified (cardiovascular disease that increases influenza risk/complications)"
+  ],
+  "billing_considerations": "Q2039 denotes the vaccine product only; administration must be billed separately where payable (e.g., Medicare uses G0008 for influenza vaccine administration, many commercial payers accept CPT 90471/90472 or 90460/90461). Payers frequently require the vaccine NDC, manufacturer, lot number, and vaccine VIS documentation — failure to include NDC/lot or using Q2039 when a specific CPT/HCPCS product code exists can lead to denials or reduced payment. Pharmacies and some payers require billing via NDC/durable drug billing rather than HCPCS; confirm payer-specific rules. Common denials arise from: missing NDC or lot information, use of a nonspecific Q-code where product-specific code is expected, duplicate billing for product and included administration, age or dosing mismatches (e.g., billing an adult-only product for a pediatric patient), and exceeding frequency limits (more than one influenza vaccine billed in the same season without medical justification). If partial vials/wasted doses occur, report discarded portion per payer policy (JW modifier) if allowed and documented.",
+  "documentation_requirements": "Medical record should include patient identifiers, date/time of vaccination, vaccine name/brand (if known) or NDC, manufacturer, lot number, expiration date (if available), dose given, route (e.g., IM, intranasal), anatomical site (e.g., left deltoid), name and credentials of the administering clinician, documented informed consent and Vaccine Information Statement (VIS) given with date issued and date provided to patient, reason for vaccination (or diagnosis code Z23), any counseling provided, and any adverse reaction or contraindication history. For claims using Q2039 because brand/NDC is unknown, documentation must explain why specific product identifiers are unavailable; many payers will request the missing details in post-payment review.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/not administered (use if a portion of single-use vaccine vial is wasted and payer allows reporting of waste)",
+    "25 - Significant, separately identifiable evaluation and management service (used on the E/M service line when an E/M is provided on the same day as vaccine administration and payer requires modifier to consider separate payment)",
+    "59 or XS (distinct procedural service) - Occasionally used to indicate service distinct from other procedures on same day, but use cautiously and only when documentation supports a separate, distinct service (modifiers 59/XS are audited frequently)"
+  ],
+  "frequency_limitations": "Most payers, including Medicare, cover one influenza vaccine per influenza season per patient (Medicare Part B covers one seasonal influenza vaccine and its administration per season). Children receiving influenza vaccine for the first time in a season may require two doses in that season per ACIP guidance—document medical necessity and prior dose dates. Payers may deny additional doses in the same season unless there is clear medical justification (e.g., vaccination error, significantly immunocompromised status requiring revaccination per guidance). Verify commercial payer policies and seasonal definitions (start/end dates) as they can vary.",
+  "typical_settings": [
+    "Physician or primary care office",
+    "Pharmacy or retail immunization clinic (billing practices vary; many pharmacies bill via NDC)",
+    "Public-health clinics and community vaccination events",
+    "Long-term care facilities and skilled nursing facilities",
+    "Hospital outpatient clinics and urgent care centers"
+  ]
+}

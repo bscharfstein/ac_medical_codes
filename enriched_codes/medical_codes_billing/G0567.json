@@ -1,0 +1,43 @@
+{
+  "code": "G0567",
+  "short_description": "Screening hep c detect",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "G0567 is a Medicare/HCPCS screening code used to report an encounter for laboratory screening to detect hepatitis C virus (HCV) infection, typically an HCV antibody screening assay performed to identify persons who may have been exposed to HCV. It represents the screening test (qualitative antibody or point‑of‑care immunoassay) rather than confirmatory nucleic acid (RNA) testing, which is billed separately if indicated.",
+  "clinical_context": "HCV screening is performed to identify persons with past or current hepatitis C exposure so that those with positive antibody results can receive confirmatory RNA testing and linkage to care. Screening addresses public health goals (identify chronic infections to prevent liver disease progression and transmission), is recommended for broad adult populations (per USPSTF guidance) and for pregnant individuals, and is used more frequently in persons with ongoing risk (e.g., injection drug use, prior transfusion before routine screening).",
+  "common_use_cases": [
+    "One‑time screening of an asymptomatic adult during a routine physical exam (per USPSTF-based coverage policies)",
+    "Initial prenatal visit screening for HCV antibody as part of prenatal infectious disease screening",
+    "Screening of a patient with a history of injection drug use, incarceration, or other ongoing HCV risk behaviors",
+    "Screening prompted by abnormal liver function tests (elevated ALT/AST) without known cause",
+    "Public health screening campaigns (e.g., community clinics, syringe service programs)"
+  ],
+  "example_scenarios": [
+    "A 32‑year‑old pregnant woman at her first prenatal visit receives an HCV antibody screening test to detect possible maternal infection (G0567 billed for screening).",
+    "A 45‑year‑old male with a history of past injection drug use presents for a primary care visit and the clinician orders an HCV antibody screening to assess for prior exposure (G0567 billed).",
+    "A 58‑year‑old asymptomatic patient born between 1945–1965 requests routine screening during an annual wellness visit; clinician orders HCV antibody screening (G0567 billed)."
+  ],
+  "related_diagnoses": [
+    "Z11.59 (Encounter for screening for other viral diseases) — commonly used for HCV screening encounters",
+    "Z11.3 (Encounter for screening for infections with a predominantly sexual mode of transmission) — used sometimes depending on payer guidance",
+    "B18.2 (Chronic viral hepatitis C) — used when a patient is known to have chronic HCV (not a screening indication but commonly on charts where follow‑up occurs)",
+    "O98.5- series (Infectious and parasitic diseases complicating pregnancy, e.g., hepatitis C in pregnancy) — pregnancy‑related HCV documentation (use the specific fifth‑character pregnancy code)",
+    "Z72.51 (High‑risk sexual behavior) or risk‑factor codes such as F11.x (opioid use disorder) — used when risk factor justification is needed for repeat screening"
+  ],
+  "billing_considerations": "G0567 denotes screening; confirmatory HCV RNA (molecular) testing has separate CPT/HCPCS codes and is typically billed only if the antibody screen is reactive or per payer rules for reflex testing. Payers vary: many follow USPSTF and cover one‑time adult screening and pregnancy screening without cost‑sharing, but prior authorization, coverage for repeat testing, or required diagnosis code may differ by payer. Common denial reasons include: billing screening code when diagnostic or reflex RNA was required without appropriate documentation, missing or incorrect diagnosis code (use a screening code when appropriate), lack of physician order, or attempting to bill both the screening and a reflex confirmatory test when the payer requires the lab to bundle or restrict billing. Ensure the performing lab's CLIA status is reported appropriately; some payers require modifier QW or specific reporting for waived tests.",
+  "documentation_requirements": "Order for the HCV screening test, indication for screening (e.g., routine screen, pregnancy, documented risk factor), consent if required by state law, date/time specimen collected, result and interpretation (reactive/nonreactive), documentation of counseling or plan for confirmatory testing and linkage to care if positive, and the performing laboratory's name/CLIA number when required by the payer or facility. For repeat testing, documentation of ongoing risk or reason for repeat screening must be present to support medical necessity.",
+  "common_modifiers": [
+    "QW — CLIA waived test (used when applicable and accepted by the payer/lab reporting rules)",
+    "90 — Reference (outside) laboratory (if the performing lab is different from the billing entity)",
+    "91 — Repeat clinical diagnostic laboratory test (when a repeat test is medically necessary and payer allows)",
+    "59 — Distinct procedural service (rare for screening labs but may be used if multiple unrelated services are performed on the same day and payer requires)",
+    "26/TC — Professional/technical component split (uncommon for automated screening immunoassays but applicable if a specific lab test has an identified professional component)"
+  ],
+  "frequency_limitations": "Frequency limits vary by payer. Many payers that follow USPSTF cover one‑time HCV screening for adults (18–79) and screening of all pregnant individuals during each pregnancy; repeat screening is generally covered for persons with ongoing risk (often annually) or specific clinical indications (e.g., new exposure, elevated LFTs). Medicare/Medicaid and commercial plans may have specific local coverage determinations — check payer policy for limits on repeat screens, reflex RNA testing rules, and documentation requirements.",
+  "typical_settings": [
+    "Physician office (primary care, family medicine, internal medicine)",
+    "Obstetrics / prenatal clinics",
+    "Hospital outpatient labs and ambulatory clinic laboratories",
+    "Public health clinics, STD clinics, and community screening programs",
+    "Substance use disorder treatment programs / correctional facility health services"
+  ]
+}

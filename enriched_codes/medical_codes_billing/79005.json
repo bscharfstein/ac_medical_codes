@@ -1,0 +1,41 @@
+{
+  "code": "79005",
+  "short_description": "Nuclear rx oral admin",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 79005 describes the oral administration of a radiopharmaceutical (radiotracer) for a nuclear medicine procedure. It represents the act of giving an oral radioactive compound to a patient (including any immediate patient monitoring related to administration) as part of a diagnostic or therapeutic nuclear medicine study.",
+  "clinical_context": "This service is performed when a diagnostic nuclear medicine study or certain therapies require an orally administered radiopharmaceutical so the radioisotope can be absorbed via the gastrointestinal tract and imaged or exert a therapeutic effect. Common clinical roles include evaluation of thyroid function/uptake, gastrointestinal transit/gastric emptying studies, and certain breath tests or orally-administered therapeutic isotopes; it provides physiologic information that complements other imaging and laboratory tests.",
+  "common_use_cases": [
+    "Thyroid uptake study using an orally administered radioiodine (e.g., I-123/I-131 for uptake measurement)",
+    "Gastric emptying study using a radiolabeled solid or liquid meal (Tc-99m-labeled meal) where the tracer is administered orally",
+    "Oral radiolabeled breath or stool test (e.g., C-14 urea breath test or other oral radiopharmaceutical diagnostic tests)",
+    "Oral administration of therapeutic radioisotope when payer allows billing of oral radiopharmaceutical administration separately (e.g., certain outpatient I-131 administrations — verify payer rules)"
+  ],
+  "example_scenarios": [
+    "A 38-year-old woman with suspected hyperthyroidism undergoes a thyroid uptake study: the technologist documents oral administration of I-123, dose, lot number, time, and monitors the patient prior to imaging — CPT 79005 is billed for the oral radiopharmaceutical administration.",
+    "A 56-year-old man with chronic nausea and suspected gastroparesis is given a Tc-99m–labeled egg meal orally for a gastric emptying study; the oral administration of the radiolabeled meal is reported with 79005 in addition to the imaging procedure codes as required by payer rules.",
+    "A patient being evaluated for Helicobacter pylori infection undergoes a C-14 urea breath test that requires oral administration of the radiolabeled substrate; the act of oral administration is reported with 79005 (if payer recognizes separate administration code) and the breath-test processing/billing follows payer-specific rules."
+  ],
+  "related_diagnoses": [
+    "E05.90 - Thyrotoxicosis, unspecified",
+    "C73 - Malignant neoplasm of thyroid gland",
+    "K31.84 - Gastroparesis",
+    "K30 - Functional dyspepsia (dyspepsia)",
+    "B96.81 - Helicobacter pylori as the cause of diseases classified elsewhere"
+  ],
+  "billing_considerations": "Confirm payer-specific rules: some payers bundle oral radiopharmaceutical administration into the nuclear medicine procedure or into the radiopharmaceutical supply charge; others allow separate payment. Radiopharmaceuticals themselves are often billed separately as HCPCS A95xx/Qxxxx or by NDC. Document and bill the appropriate technical (TC) and professional (-26) components as required; some payers expect 79005 to be billed only by the facility/technical component. Common denials arise from missing documentation of drug name/dose/lot/route, lack of medical necessity, duplicate billing with the imaging study or radiopharmaceutical supply, or failure to use the correct HCPCS/NDC for the radiopharmaceutical. For therapeutic oral isotopes (e.g., I-131 therapy), ensure prior authorization if required and verify whether the administration is covered separately or included in a therapy package.",
+  "documentation_requirements": "Medical record must show the clinical indication/diagnosis, order for the radiopharmaceutical, name of the radiopharmaceutical, exact dose administered, route documented as oral, lot number and expiration, date/time of administration, identity of administering clinician/technologist, vital signs/monitoring notes as applicable, informed consent if required (especially for therapeutic doses), any adverse reactions and management, and correlation with subsequent imaging or therapy notes. For billing, include linkage between the administration entry and the imaging/therapy study in the record.",
+  "common_modifiers": [
+    "-TC (Technical component) — when billing only the facility/technical portion of the service",
+    "-26 (Professional component) — when billing only the physician interpretation/supervision portion, if applicable",
+    "-59 (Distinct procedural service) — rarely used; only when documentation supports a separate and distinct service that is not bundled (use with caution and payer rules)",
+    "-76 (Repeat procedure by same physician) / -77 (Repeat procedure by another physician) — when an additional, separate administration is medically necessary on the same day",
+    "-JW (Drug amount discarded/not administered) — used with HCPCS drug codes to report discarded portion of radiopharmaceuticals (not a CPT modifier but commonly relevant)"
+  ],
+  "frequency_limitations": "No universal CPT frequency limit, but payers (including Medicare) may limit frequency by medical necessity: e.g., diagnostic thyroid uptake or gastric emptying studies are typically allowed only when clinically indicated and not repeated without new clinical justification. Therapeutic oral radioisotope administrations (I-131) often require justification and prior authorization; some payers have specific limits or require waiting periods between therapeutic doses. Always check local coverage determinations (LCDs) and payer policy for frequency and medical necessity rules.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department / outpatient imaging center",
+    "Hospital inpatient setting for certain therapeutic administrations (inpatient radiation isolation rooms)",
+    "Ambulatory care centers or physician office-based nuclear medicine (if facility equipped and payer permits)",
+    "Specialty nuclear medicine clinics"
+  ]
+}

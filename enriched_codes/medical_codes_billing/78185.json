@@ -1,0 +1,41 @@
+{
+  "code": "78185",
+  "short_description": "Spleen imaging",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78185 describes a nuclear medicine spleen imaging study (planar static imaging or blood-pool imaging) performed to evaluate splenic anatomy and/or function using a radiopharmaceutical. The code covers acquisition and interpretation of images to detect splenic tissue, assess splenic size, identify accessory or ectopic spleen, evaluate splenic trauma or infarction, or assess splenic sequestration.",
+  "clinical_context": "Spleen imaging is performed when clinical questions involve splenic structure or function that cannot be answered by plain radiography or when functional imaging is preferred (for example, to localize accessory splenic tissue after splenectomy, evaluate suspected splenic rupture or infarct after trauma, or assess splenic sequestration in hematologic disease). It helps guide management decisions such as need for surgery, observation, or further diagnostic testing.",
+  "common_use_cases": [
+    "Evaluation for accessory splenic tissue prior to or after splenectomy (e.g., persistent hematologic disease)",
+    "Assessment for splenic injury or rupture following blunt abdominal trauma when CT is equivocal or when functional information is needed",
+    "Investigation of suspected splenic infarct or focal splenic defects",
+    "Evaluation of splenic sequestration in sickle cell disease or other hemolytic anemias",
+    "Localization of ectopic splenic tissue when there are unexplained focal lesions in the left upper quadrant"
+  ],
+  "example_scenarios": [
+    "A 28-year-old with recurrent idiopathic thrombocytopenic purpura after splenectomy; spleen scan performed to identify residual accessory splenic tissue contributing to persistent thrombocytopenia.",
+    "A 42-year-old involved in a motor vehicle collision with left upper quadrant pain and indeterminate CT findings; spleen scintigraphy obtained to assess for splenic rupture or focal non-perfused areas.",
+    "A child with sickle cell disease presents with acute worsening anemia and left-sided abdominal pain; spleen imaging performed to evaluate for splenic sequestration."
+  ],
+  "related_diagnoses": [
+    "S36.0XXA — Traumatic rupture of spleen (initial encounter)",
+    "R16.1 — Splenomegaly",
+    "D73.9 — Disease of spleen, unspecified"
+  ],
+  "billing_considerations": "Report 78185 as the nuclear medicine spleen imaging procedure; many payers permit reporting of the technical component (-TC) and professional component (-26) separately if facility and physician bill separately. Radiopharmaceuticals are typically billed separately using HCPCS Level II codes — verify payer-specific HCPCS for the radiotracer used (e.g., heat-damaged RBCs or Tc-99m colloid). Check NCCI edits and payer policies for bundling with other nuclear medicine studies same day; some payers bundle multiple organ scans or limit payment to the primary study. Common denials arise from lack of documented medical necessity, use of an inappropriate ICD-10 code, missing or illegible physician order, or failure to bill the radiopharmaceutical separately when required.",
+  "documentation_requirements": "Order/indication documenting medical necessity; relevant clinical history (trauma, prior splenectomy, hematologic disorder); radiopharmaceutical used and dose, route and time of administration; imaging technique (planar views, number of images, SPECT if performed); time stamps for injection and imaging; findings with description of focal defects, accessory tissue, or size measurements; impression and interpretation by qualified nuclear medicine physician (signature and credentials); comparison studies when available.",
+  "common_modifiers": [
+    "26 — Professional component (when physician interpretation is billed separately)",
+    "TC — Technical component (when facility/technical services are billed separately)",
+    "59 — Distinct procedural service (rare; only if another unrelated procedure is performed the same day and clinical documentation supports distinctness)",
+    "76/77 — Repeat procedure by same/another physician (for documented repeat imaging)",
+    "GA/GZ — When payer-specific preauthorization is required/denied (use per payer guidance)"
+  ],
+  "frequency_limitations": "There is no universal CPT frequency limit for 78185; Medicare and private payers require documentation of medical necessity for repeated studies and may deny repeat scans without a new clinical indication. Some payers require prior authorization for repeat or surveillance imaging, or for specific radiopharmaceutical use. Also consider radiation exposure and institutional protocols limiting repeat nuclear studies within short intervals.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department / imaging center",
+    "Hospital inpatient (nuclear medicine or radiology service) when ordered during admission",
+    "Emergency department (stat evaluation for trauma when nuclear medicine is available)",
+    "Stand-alone outpatient imaging centers equipped for nuclear medicine",
+    "Large specialty clinics or physician offices that maintain nuclear medicine capability"
+  ]
+}

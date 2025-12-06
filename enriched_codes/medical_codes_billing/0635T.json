@@ -1,0 +1,40 @@
+{
+  "code": "0635T",
+  "short_description": "Ct breast w/3d uni c-/c+",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 0635T is a Category III (temporary) code describing dedicated computed tomography (CT) imaging of a single breast using three-dimensional acquisition, performed without and with intravenous contrast (unenhanced and contrast-enhanced) in a single session. The code captures the imaging procedure and associated interpretation for evaluation of breast parenchyma using CT technology to create high-resolution 3D breast images for diagnostic purposes.",
+  "clinical_context": "Dedicated breast CT with 3D acquisition is used as a problem-solving diagnostic tool when conventional breast imaging (mammography and ultrasound) is inconclusive or limited (for example, dense breasts or complex postoperative anatomy). It can help define lesion extent, characterize abnormalities, and assist surgical planning or interventional localization in patients with suspicious findings or known breast cancer. Because it is a Category III code, clinical use is still evolving and payer coverage is variable.",
+  "common_use_cases": [
+    "Further evaluation of an indeterminate abnormality on screening or diagnostic mammography in a patient with dense breast tissue",
+    "Preoperative assessment to determine extent of disease (multifocal or multicentric) in a patient with a known breast malignancy when MRI is contraindicated or inconclusive",
+    "Problem-solving imaging for complex postsurgical breasts or scar tissue where mammography/ultrasound do not clearly define an abnormality",
+    "Assessment of an equivocal palpable abnormality after inconclusive mammography and ultrasound"
+  ],
+  "example_scenarios": [
+    "A 52-year-old woman with heterogeneously dense breasts has a screening mammogram revealing an asymmetry; ultrasound is non-diagnostic. The ordering physician requests dedicated unilateral breast CT (0635T) without and with contrast to better characterize the finding prior to biopsy planning.",
+    "A 60-year-old woman with a biopsy-proven 2.0 cm invasive ductal carcinoma has ambiguous additional foci on digital mammography. MRI is contraindicated due to a pacemaker, so the surgeon orders dedicated 3D breast CT (0635T) of the affected breast to assess disease extent for surgical planning.",
+    "A 47-year-old woman with prior breast lumpectomy has a new palpable area; mammogram and ultrasound are inconclusive given postoperative changes. The breast radiologist performs a unilateral dedicated breast CT (0635T) with and without contrast to differentiate scar from recurrent/residual tumor."
+  ],
+  "related_diagnoses": [
+    "N63 - Unspecified lump in breast",
+    "R92.8 - Other abnormal and inconclusive findings on diagnostic imaging of breast",
+    "C50.9 - Malignant neoplasm of breast, unspecified",
+    "R92.1 - Abnormal mammogram",
+    "Z85.3 - Personal history of malignant neoplasm of breast (for surveillance/assessment contexts)"
+  ],
+  "billing_considerations": "0635T is a Category III (temporary) CPT code; many payers consider it investigational or will only reimburse with strong documented medical necessity. Verify payer policy and prior authorization requirements before performing. Determine whether professional (-26) and technical (-TC) components should be reported separately per contract; some payers accept TC/26 for imaging T-codes, others require global billing. Use RT/LT modifiers to indicate laterality. Common denials arise when the service is billed as routine screening, when documentation lacks prior imaging or clear medical necessity, or when the payer considers dedicated breast CT experimental. Do not routinely bill this in addition to breast MRI or diagnostic mammography for the same indication without documentation supporting distinct medically necessary services; check bundling policies and local coverage determinations.",
+  "documentation_requirements": "The medical record should contain: a physician order specifying laterality and contrast use; clinical indication and relevant symptoms or prior imaging findings (mammogram/ultrasound/MRI reports); documentation of patient consent (especially for IV contrast), contrast agent, dose and administration details; description of imaging technique (dedicated breast CT, 3D acquisition, unilateral, unenhanced and contrast-enhanced phases); comparison studies if available; a signed radiologist interpretation with findings, impressions, and recommendations; and any preauthorization or medical necessity documentation required by the payer.",
+  "common_modifiers": [
+    "RT / LT - to indicate right or left breast (useful because 0635T is unilateral)",
+    "26 - Professional component (interpretation) when billed separately and allowed by payer",
+    "TC - Technical component (equipment, technologist) when billed separately and allowed by payer",
+    "59 (or more specific HCPCS modifiers like XS/XU) - when reporting a distinct procedural service in the same session, only if documentation supports separate and distinct service (use sparingly and per payer rules)"
+  ],
+  "frequency_limitations": "No universal Medicare national frequency limit exists for this Category III code, but many payers restrict use to specific clinical indications and may deny repeat studies without new or changed clinical findings. Prior authorization is commonly required. Because payers frequently classify dedicated breast CT as investigational, routine surveillance or screening use is often non-covered; repeat exams should be justified by new symptoms or changes on other imaging.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Dedicated breast imaging center/breast center",
+    "Free-standing outpatient imaging facility",
+    "Academic medical center with advanced breast imaging capabilities"
+  ]
+}

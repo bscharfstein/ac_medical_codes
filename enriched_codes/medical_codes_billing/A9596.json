@@ -1,0 +1,40 @@
+{
+  "code": "A9596",
+  "short_description": "Gallium illuccix 1 millicure",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9596 is an HCPCS Level II code describing the radiopharmaceutical Illuccix (gallium Ga‑68 gozetotide) charged per millicurie. It represents the drug component (the radioactive tracer) used for PET imaging to localize somatostatin receptor–positive neuroendocrine tumors (NETs) and is billed in addition to the imaging procedure when applicable.",
+  "clinical_context": "This radiopharmaceutical is used to perform PET/CT or PET-only imaging that targets somatostatin receptors on neuroendocrine tumor cells. Its role is to detect, stage, restage, and help select patients for somatostatin receptor–targeted therapies (for example, peptide receptor radionuclide therapy), particularly when conventional imaging is inconclusive or additional lesion characterization is required.",
+  "common_use_cases": [
+    "Initial localization and staging of a suspected or biopsy-proven neuroendocrine tumor (NET), including detection of primary tumor and metastatic disease",
+    "Restaging or detection of recurrent NET in a patient with rising tumor markers (e.g., chromogranin A) or new/worsening symptoms",
+    "Assessing somatostatin receptor expression to determine eligibility for peptide receptor radionuclide therapy (PRRT)",
+    "Problem solving when CT/MRI results are equivocal for suspected NET lesions",
+    "Pre-operative mapping of disease extent to guide surgical planning"
+  ],
+  "example_scenarios": [
+    "A 58-year-old patient with episodic flushing and diarrhea, elevated chromogranin A, and an indeterminate pancreatic lesion on CT—Illuccix PET/CT is ordered to localize a suspected pancreatic neuroendocrine tumor and detect metastatic disease.",
+    "A 65-year-old patient with a prior small bowel NET resected 3 years prior has rising tumor markers and new liver lesions on ultrasound—Illuccix PET/CT is used to evaluate for recurrent or metastatic disease and to determine candidacy for PRRT.",
+    "A 47-year-old patient with metastatic liver lesions of unknown primary: conventional imaging (CT/MRI) fails to identify the primary; Illuccix PET/CT is performed to search for an SSTR-positive primary tumor."
+  ],
+  "related_diagnoses": [
+    "Neuroendocrine tumor (NET) — malignant (use site‑specific malignant neoplasm ICD-10 codes or the C7A category where applicable)",
+    "Carcinoid tumor / Carcinoid syndrome (site-specific malignant neoplasm codes based on primary site)",
+    "Metastatic disease to liver — C78.7 (secondary malignant neoplasm of liver and intrahepatic bile duct)",
+    "Pancreatic neoplasm (pancreatic NETs often coded to C25.x as site-specific malignant neoplasm of pancreas)",
+    "Neoplasm of unknown primary (used when imaging is to localize an unknown primary tumor)"
+  ],
+  "billing_considerations": "A9596 represents the radiopharmaceutical supply and is billed in addition to the imaging CPT codes (PET/CT PET procedure codes), subject to payer rules. Typical pitfalls: (1) failing to obtain prior authorization when required — many payers require documentation of suspected/known NET and rationale; (2) billing the radiopharmaceutical and the imaging procedure inappropriately bundled — verify payer-specific bundling rules and whether the facility or radiopharmacy bills the A-code; (3) incorrect dosing/billing units — A9596 is per millicurie, so document and bill the exact administered millicurie amount per payer policy; (4) failure to report discarded portion correctly — some payers permit JW (discarded drug) modifier for unused radiopharmaceutical portions while others do not; (5) using an incorrect HCPCS (some payers use alternative A-codes for specific Ga-68 agents). Always confirm local payer/NCD/LCD policies and Medicare contractor guidance for coverage and reimbursement.",
+  "documentation_requirements": "Medical record should contain: (1) clear clinical indication supporting medical necessity (symptoms, lab results such as rising tumor markers, prior imaging findings); (2) the ordering provider’s signed order and diagnosis code(s); (3) radiopharmaceutical name (Illuccix/gallium Ga‑68 gozetotide), total dose ordered and administered (millicuries), lot number and expiration, route and time of administration; (4) imaging procedure performed (CPT code), acquisition details, and finalized imaging report with findings and clinical interpretation; (5) documentation of prior authorization when required; (6) documentation of any wasted/discarded dose and whether JW modifier was used if applicable.",
+  "common_modifiers": [
+    "JW — Drug or biological quantity discarded (when payer permits reporting discarded portion of a single‑use injectable radiopharmaceutical); use per payer policy and local coverage rules",
+    "XE, XS, XP, XU, or 59 — Distinct procedural service modifiers are rarely applied to A-codes themselves but may be relevant to associated procedure CPTs to indicate distinct services when clinically appropriate",
+    "No TC/26 typically for A-codes — TC (technical component) and 26 (professional component) apply to imaging CPTs (PET/CT), not to the A9596 radiopharmaceutical line item; ensure modifiers are used on the imaging CPT as indicated"
+  ],
+  "frequency_limitations": "Coverage and frequency limits are payer-specific. Medicare and many commercial plans require medical necessity documentation and may restrict repeat imaging to situations where the result will affect management (for example, baseline and then for suspected recurrence or progression). Some payers require a specified interval before repeating imaging if there is no new clinical information. Obtain prior authorization when in doubt; document why repeat imaging is clinically indicated.",
+  "typical_settings": [
+    "Hospital outpatient imaging department (PET/CT)",
+    "Freestanding PET/CT imaging center or nuclear medicine clinic",
+    "Academic medical centers and comprehensive cancer centers",
+    "Inpatient nuclear medicine service (when clinically indicated and logistics permit)"
+  ]
+}

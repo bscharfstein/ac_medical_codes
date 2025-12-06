@@ -1,0 +1,38 @@
+{
+  "code": "0018U",
+  "short_description": "Onc thyr 10 microrna seq alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0018U is a proprietary molecular laboratory test CPT/PLA code that describes a next-generation sequencing–based algorithm measuring a panel of 10 microRNAs (miRNAs) from a thyroid specimen to aid in classification and risk stratification of thyroid nodules. The assay integrates expression levels of those miRNAs into an algorithmic result to help distinguish benign from malignant lesions or to predict biologic behavior, and is reported as a result that informs clinical decision-making for patients with indeterminate cytology or suspected thyroid neoplasia.",
+  "clinical_context": "This service is performed when cytology (typically fine-needle aspiration [FNA]) is indeterminate (for example Bethesda III/IV) or when additional molecular information is needed to decide between surveillance and surgery, or to plan the extent of surgery. The test addresses diagnostic uncertainty in thyroid nodules and may reduce unnecessary diagnostic lobectomies, guide extent of resection, and contribute to prognosis/management planning in patients with suspected or confirmed thyroid neoplasms.",
+  "common_use_cases": [
+    "Indeterminate thyroid FNA cytology (Bethesda III or IV) to help distinguish benign from malignant and avoid diagnostic surgery",
+    "Preoperative molecular risk stratification to determine whether lobectomy or total thyroidectomy is indicated",
+    "Adjunct test when cytology and ultrasound features are discordant and additional data are needed for management",
+    "Evaluation of a thyroid nodule in a patient with prior inconclusive FNA or nondiagnostic sample to inform repeat biopsy versus definitive surgery"
+  ],
+  "example_scenarios": [
+    "A 45-year-old woman with a 1.8 cm thyroid nodule undergoes FNA; cytology returns Bethesda III (atypia of undetermined significance). The clinician orders the 10‑miRNA sequencing algorithm (0018U) to refine malignancy risk and decide on surgery versus active surveillance.",
+    "A 60-year-old man with a 2.5 cm thyroid nodule and ultrasound features that are suspicious has an indeterminate FNA (Bethesda IV). Results of the 10‑miRNA algorithm are used to determine whether a total thyroidectomy or lobectomy is appropriate.",
+    "A 35-year-old patient with a prior nondiagnostic FNA and persistent clinical concern opts for molecular testing (0018U) on a repeat FNA sample to avoid immediate diagnostic surgery if the molecular profile suggests benign disease."
+  ],
+  "related_diagnoses": [
+    "C73 - Malignant neoplasm of thyroid gland",
+    "D44.0 - Neoplasm of uncertain behavior of thyroid gland",
+    "R22.1 - Localized swelling, mass and lump, neck (thyroid nodule)",
+    "E04.1 - Nontoxic single thyroid nodule"
+  ],
+  "billing_considerations": "0018U is a PLA/proprietary laboratory code; payer coverage and payment vary widely. Many commercial payers require specific clinical criteria (e.g., indeterminate FNA cytology) and prior authorization; Medicare coverage may be limited or absent depending on local coverage determinations and whether the test meets reasonable and necessary criteria. Common denials arise from lack of documented medical necessity, incorrect use when cytology is clearly benign/malignant, missing order or specimen documentation, or billing the test under an incorrect CPT/PL A code. Do not bill this molecular test along with other molecular panels that specify identical content without checking for bundling—payers may consider overlapping molecular analyses as mutually exclusive or bundled. If the performing laboratory bills separately from the ordering clinician, ensure correct use of TC/26 components per payer policy.",
+  "documentation_requirements": "Documented indication for testing (e.g., FNA cytology report with Bethesda category), signed test order, relevant clinical history (nodule size, ultrasound characteristics, prior biopsies), specimen type and collection date, informed consent if required by laboratory/payer, laboratory requisition and chain-of-custody as applicable, and the final molecular report with interpretation and how results were used in management. For prior authorization or appeals, include operative planning notes or multidisciplinary tumor board discussion if the result affected surgical decision-making.",
+  "common_modifiers": [
+    "TC - technical component, when the performing lab bills only the technical component and payer allows splitting",
+    "26 - professional component, when a physician bills interpretation separate from the lab's technical component (rare for proprietary lab assays)",
+    "59 (or -X{E,B,S}) - distinct procedural service, only when an unrelated separate service is performed on the same date and payer policy supports modifier use"
+  ],
+  "frequency_limitations": "Many payers limit molecular testing to a single test per nodule or per lifetime unless there is a new clinical change or a new lesion; commercial payers commonly require documentation that prior testing was indeterminate and that results will affect management. Medicare/local coverage determinations may restrict coverage or deem the test investigational if clinical utility is not established; check payer-specific LCDs/NCDs and local policy for frequency and medical necessity requirements.",
+  "typical_settings": [
+    "Independent reference/diagnostic molecular laboratories (IDLs)",
+    "Hospital outpatient laboratory or pathology department",
+    "Specialty endocrine surgery or endocrinology clinics that collect and send FNA specimens",
+    "Academic medical centers with molecular diagnostics services"
+  ]
+}

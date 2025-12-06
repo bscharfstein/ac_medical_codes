@@ -1,0 +1,40 @@
+{
+  "code": "77399",
+  "short_description": "External radiation dosimetry",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77399 is an unlisted procedure code used to report external radiation dosimetry services that are not described by a specific CPT code. It typically covers unique, patient-specific dosimetric measurements, calculations, or quality assurance activities performed by medical physicists or dosimetrists for external beam radiation therapy when an established CPT descriptor is not applicable.",
+  "clinical_context": "External radiation dosimetry is performed to ensure accurate dose delivery in external beam radiation therapy (e.g., IMRT, VMAT, stereotactic treatments, total body irradiation) by verifying beam output, patient‑specific dose calculations, or device/phantom measurements. These services support safe and effective treatment by validating treatment planning system calculations, measuring complex dose distributions, commissioning special devices, or performing in‑vivo or phantom-based quality assurance for atypical treatment situations.",
+  "common_use_cases": [
+    "Patient‑specific QA for a complex IMRT/VMAT plan when the measurement/analysis does not fit an available CPT code",
+    "Commissioning or dosimetric validation of a unique treatment accessory or custom bolus/compensator for external beam therapy",
+    "In‑vivo or phantom dosimetry for an unusual treatment geometry (e.g., combined photon/electron fields, non‑standard energies or shielding) not described by existing codes",
+    "Dosimetric measurements for total body irradiation, TSET, or other non‑standard large‑field techniques when no specific code applies",
+    "Special physics measurement or calculation requested by the treating physician that is outside routine machine QA and planning (e.g., secondary independent MU verification with extensive measurement)"
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old man with locally advanced prostate cancer scheduled for hypofractionated VMAT. The physics team performs patient‑specific phantom measurements and complex 3‑D dose reconstruction because the plan uses an investigational immobilization device; the service is reported with 77399 and accompanied by a detailed dosimetry report.",
+    "A 55‑year‑old woman receiving post‑mastectomy radiation with mixed electron and photon fields requiring a custom bolus and extensive in‑phantom verification of dose distributions that cannot be reported with standard CPT dosimetry codes; the facility bills 77399 with supporting measurement data.",
+    "A radiation oncology center commissions a specialized total skin electron therapy (TSET) technique requiring bespoke dosimetric commissioning and full documentation of field uniformity and patient setup; the unique, non‑routine dosimetry work is billed under 77399."
+  ],
+  "related_diagnoses": [
+    "C61 — Malignant neoplasm of prostate",
+    "C50.912 — Malignant neoplasm of left female breast, unspecified site",
+    "C34.90 — Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "C71.9 — Malignant neoplasm of brain, unspecified"
+  ],
+  "billing_considerations": "77399 is an unlisted procedure and many payers (including Medicare) require submission of a clear narrative description of the service, an itemized invoice if applicable, and supporting documentation (e.g., physics/dosimetry report). Payers may deny or bundle the charge if they consider the service part of routine planning, simulation (e.g., CPT 77280–77290), treatment delivery (CPT 77401–77499), or standard physics services (e.g., CPT 77336, 77338, 77370 when applicable). Prior authorization is highly recommended for atypical dosimetry. Reimbursement is payer‑specific and often determined by review of the submitted report; failure to submit adequate documentation or to demonstrate medical necessity are common denial reasons. Avoid billing 77399 when a specific existing CPT code accurately describes the service.",
+  "documentation_requirements": "Medical record must include: physician order/indication for the dosimetry service; description of the specific dosimetric procedure performed; patient identifiers and date(s) of service; measurement setup and equipment used (phantom type, detectors, linac ID, energies); raw data and analysis (measurement results, comparisons to planned dose, dose difference statistics, gamma analysis parameters if used); interpretation/conclusion by the medical physicist or dosimetrist; time expended and whether the service was professional vs technical; and the signature and credentials of the individual performing or interpreting the work. Include any prior authorization or payer correspondence if available.",
+  "common_modifiers": [
+    "26 — Professional component: use when billing only the physician/physicist professional portion of the service",
+    "TC — Technical component: use when billing only the facility/technical portion (equipment, technologist time) of the dosimetry",
+    "59 — Distinct procedural service: use cautiously if the dosimetry is distinct from other services on the same day (must meet CMS/NCCI criteria)",
+    "XE/XU/XP — Requirement for use of an X modifier from the -59 family when distinct circumstances, separate encounter, unusual service, or separate practitioner justify separate payment"
+  ],
+  "frequency_limitations": "There is no universal frequency rule for 77399 because it is unlisted; payment is based on medical necessity and payer policy. Many payers will only reimburse once per course of treatment for a given patient‑specific QA or will consider routine QA/commissioning as non‑billable. Prior authorization and pre‑billing consultation with the payer are advised for repeat or high‑cost dosimetry. Medicare contractors may require demonstration that the service is not included in the global package of planning or treatment delivery.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology clinic/center",
+    "Academic medical center or tertiary cancer center physics laboratory",
+    "Specialized proton or particle therapy center"
+  ]
+}

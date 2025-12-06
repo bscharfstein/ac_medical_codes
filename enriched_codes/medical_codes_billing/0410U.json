@@ -1,0 +1,40 @@
+{
+  "code": "0410U",
+  "short_description": "Onc pncrtc dna whl gn seq 5-",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT PLA code 0410U represents a proprietary clinical laboratory test for comprehensive DNA whole-genome sequencing of a pancreatic (oncology) specimen to identify somatic genomic alterations. The assay sequences tumor DNA to report single nucleotide variants, insertions/deletions, copy number changes, and structural variants relevant to pancreatic cancer diagnosis, prognosis, targeted therapy selection, and clinical-trial eligibility.",
+  "clinical_context": "This test is ordered for patients with known or suspected pancreatic malignancy (e.g., pancreatic ductal adenocarcinoma) when broad genomic profiling is needed to identify actionable molecular alterations, resistance mechanisms, or enrollment opportunities for genotype-matched clinical trials. It is used as part of precision oncology workups when limited hotspot panels are insufficient and a more comprehensive genomic landscape is required to inform systemic treatment decisions.",
+  "common_use_cases": [
+    "Newly diagnosed, unresectable or metastatic pancreatic cancer where comprehensive genomic profiling will guide first-line targeted therapy or trial eligibility",
+    "Progressive or refractory pancreatic cancer to identify acquired resistance mutations or new actionable targets",
+    "Patients with resected pancreatic cancer with high-risk features when genomic information could support adjuvant therapy decisions or clinical trial enrollment",
+    "Cases with atypical histology or diagnostic uncertainty where broad sequencing aids differential diagnosis or identification of a treatable genomic driver"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient presents with liver metastases from a pancreatic mass (biopsy-confirmed pancreatic ductal adenocarcinoma). The oncologist orders whole-genome tumor DNA sequencing to look for actionable targets (e.g., NTRK fusions, BRCA1/2 alterations) and mechanisms of resistance to prior therapy.",
+    "A 55-year-old patient with locally advanced pancreatic cancer progresses after FOLFIRINOX. The care team orders comprehensive tumor DNA sequencing to identify potential targeted therapy options or clinical trials addressing novel mutations discovered on whole-genome profiling.",
+    "A 68-year-old patient with an unusual pancreatic tumor histology where standard panel testing was non-diagnostic; whole-genome sequencing is ordered to identify rare structural variants or gene fusions that could clarify diagnosis and guide treatment."
+  ],
+  "related_diagnoses": [
+    "C25.9 - Malignant neoplasm of pancreas, unspecified",
+    "C25.0 - Malignant neoplasm of head of pancreas",
+    "C25.1 - Malignant neoplasm of body of pancreas",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct",
+    "Z85.07 - Personal history of malignant neoplasm of pancreas"
+  ],
+  "billing_considerations": "0410U is a Proprietary Laboratory Analysis (PLA) code and coverage/payment vary by payer. Many payers require prior authorization and documentation of medical necessity; Medicare/Medicaid coverage is subject to national and local coverage policies for next-generation sequencing (NGS) and may require that the test be FDA-cleared/approved or meet specific LCD criteria. Avoid duplicate billing for overlapping genomic tests (e.g., simultaneous billing for multiple comprehensive genomic profiling assays) and do not bill separate extraction or sequencing technical steps that are included in the PLA; check payer rules for bundling. Common denial reasons include lack of prior authorization, insufficient documentation of medical necessity, billing an investigational test without coverage, wrong provider or POE lab billing mistakes, or specimen inadequacy.",
+  "documentation_requirements": "Medical record should include the clinical indication (diagnosis and stage), prior treatment history and why broad genomic profiling is needed, source and adequacy of specimen (biopsy site, date, % tumor content), pathology report confirming tumor histology, signed informed consent if required by the lab, prior molecular testing results if applicable, and how the results will potentially influence current treatment or trial eligibility. Include authorization/pre-certification documentation when required by the payer.",
+  "common_modifiers": [
+    "90 - Reference laboratory: when the test is performed by an outside/reference lab and billing party differs (use per payer rules)",
+    "91 - Repeat clinical diagnostic laboratory test: when an identical test is repeated on the same specimen/patient for verification per payer policy (use cautiously and only when allowed)",
+    "GQ/G0 - Not typically used for PLA lab tests; verify payer policy before applying clinical research or telemedicine related modifiers",
+    "26/TC - Generally not applicable for standalone laboratory PLA codes (professional/technical components are usually bundled into the PLA), verify specific payer billing rules"
+  ],
+  "frequency_limitations": "Coverage and frequency limits are payer-specific. Many payers authorize one comprehensive genomic profiling test at initial metastatic diagnosis and may only authorize repeat testing upon disease progression or if a new primary tumor arises; Medicare local coverage articles and private payer policies may specify timing, clinical criteria, and reauthorization intervals. Always check payer-specific LCD/NCD or policy guidance and obtain preauthorization when required to avoid denials.",
+  "typical_settings": [
+    "Reference/central molecular pathology laboratory (commercial genomic testing lab)",
+    "Hospital outpatient laboratory or academic medical center molecular diagnostics lab",
+    "Oncology clinics that send specimens to a central lab (physician office specimen collection followed by send-out)",
+    "Specialty cancer centers and research institutions when used for clinical-trial screening"
+  ]
+}

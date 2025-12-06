@@ -1,0 +1,37 @@
+{
+  "code": "0582U",
+  "short_description": "Rare ds rpd whlgen dna vrnts",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0582U is a proprietary laboratory analyte (PLA) code that describes rapid whole genome sequencing (rWGS) to detect DNA variants associated with rare genetic diseases. The service covers laboratory processing, high-throughput sequencing of the whole genome, bioinformatic analysis for single nucleotide variants, indels, copy number variants and structural variants, and clinical reporting of pathogenic/likely pathogenic variants relevant to the patient's phenotype.",
+  "clinical_context": "rWGS is performed when a rapid, comprehensive genomic evaluation is needed to diagnose suspected monogenic or complex genetic disorders—especially in critically ill neonates, infants, or children in the NICU/PICU who have unexplained congenital anomalies, metabolic decompensation, or refractory seizures. The test can shorten the diagnostic odyssey, guide immediate management (including targeted therapies), and inform prognosis and family counseling.",
+  "common_use_cases": [
+    "Critically ill neonate in the NICU with multiple congenital anomalies and no diagnosis after initial metabolic and chromosomal testing",
+    "Infant or child with new-onset, treatment-resistant seizures and suspected genetic epileptic encephalopathy",
+    "Pediatric patient with rapidly progressive, unexplained metabolic crisis or organ failure where a genetic cause would change acute management",
+    "Patients for whom rapid turnaround is required to inform immediate clinical or surgical decisions (e.g., targeted therapy, transplantation eligibility)"
+  ],
+  "example_scenarios": [
+    "A term newborn in the NICU presents with hypotonia, dysmorphic facial features, and cardiopulmonary instability; chromosomal microarray and rapid metabolic screen are nondiagnostic — ordering clinician requests rWGS (0582U) to identify a possible monogenic syndrome that would alter treatment.",
+    "A 6-week-old infant with refractory seizures and lactic acidosis who has not responded to empiric therapies; rWGS is ordered to rapidly detect a mitochondrial or nuclear gene defect that may have a specific treatment.",
+    "A 3-month-old with acute liver failure of unknown etiology where identification of a genetic cause would impact candidacy for liver transplant and immediate management decisions."
+  ],
+  "related_diagnoses": [
+    "P90 - Convulsions of newborn (neonatal seizures)",
+    "R62.0 - Delayed milestone / developmental delay",
+    "Q87.8 - Other specified congenital malformation syndromes affecting multiple systems",
+    "G40.909 - Epilepsy, unspecified (presentation of new-onset or refractory seizures)"
+  ],
+  "billing_considerations": "0582U is a standalone PLA code that typically represents a bundled end-to-end test (wet lab + analysis + interpretation). Do not separately bill routine sequencing component CPT codes (e.g., molecular sequencing technical components) for the same specimen without checking payer policy. Many payers, including Medicare contractors, have specific coverage criteria or LCDs for genomic sequencing (often limited to critically ill infants or when prior testing has been non-diagnostic) and may require prior authorization. Common denial reasons include insufficient documentation of medical necessity, lack of prior authorized coverage, failure to show that less comprehensive testing was inappropriate or exhausted, and billing the test in addition to other genome sequencing codes for the same encounter. Ensure the performing lab is CLIA-certified; non‑CLIA labs will not be reimbursed for diagnostic testing.",
+  "documentation_requirements": "The medical record should include: detailed clinical indication (signs/symptoms and why rWGS is indicated), documentation of urgency/clinical status (e.g., NICU/PICU admission), prior genetic/metabolic testing results and rationale why rWGS is next, informed consent for genomic testing including potential secondary/incidental findings, ordering clinician identification and justification that results will affect immediate management, specimen source and collection details, and final laboratory report with variant classification and interpretation. For payer audits, include documentation showing how results changed care or were expected to.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (use if a non‑patient‑related lab performs the test and payer requires identification of reference lab)",
+    "91 - Repeat clinical diagnostic laboratory test (when an exact repeat is billed for the same patient, specimen and date — verify payer rules)",
+    "59 - Distinct procedural service (rarely used; only if an unrelated distinct service is performed same day and supported by documentation)"
+  ],
+  "frequency_limitations": "Coverage and allowable frequency vary by payer. Many Medicare contractors and commercial payers limit rWGS to a single test per diagnostic episode or once per lifetime for neonatal critical illness and require that prior, less-expansive tests (e.g., chromosomal microarray, targeted panels) were non-diagnostic unless rapid testing is clinically urgent. Prior authorization is frequently required. Repeat testing is generally not covered unless there is new, clinically relevant information or a different indication.",
+  "typical_settings": [
+    "Hospital inpatient (NICU/PICU) — most common for rapid testing",
+    "Hospital outpatient genetics or metabolic clinics",
+    "Academic medical center or reference clinical laboratory (CAP/CLIA-certified)"
+  ]
+}

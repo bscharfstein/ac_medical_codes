@@ -1,0 +1,39 @@
+{
+  "code": "0295U",
+  "short_description": "Onc brst dux carc 7 proteins",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0295U is a Proprietary Laboratory Analyses (PLA) code that describes a specific multianalyte proteomic assay for breast ductal carcinoma that measures a panel of seven proteins to provide diagnostic, prognostic, or predictive information. The code is used to bill the performance of the commercial laboratory test (analytic processing and reporting) rather than individual component measurements.",
+  "clinical_context": "This test is ordered to further characterize breast ductal carcinoma (for example, to refine risk stratification, predict likelihood of recurrence, or inform therapeutic decision-making) when standard histopathology and receptor testing are insufficient for clinical management. It supplements pathology and clinical staging by providing molecular/proteomic information that may influence chemotherapy, endocrine therapy, or surveillance strategies.",
+  "common_use_cases": [
+    "Adjunct risk stratification for early-stage invasive ductal carcinoma to guide adjuvant therapy decisions",
+    "Prognostic assessment when pathology (grade, size, node status) provides equivocal risk for recurrence",
+    "Predictive testing to help determine benefit from specific systemic therapies when standard biomarkers (ER/PR/HER2) are borderline or discordant",
+    "Clinical decision support in cases where patient preference or comorbidity makes chemotherapy benefit uncertain"
+  ],
+  "example_scenarios": [
+    "A 58-year-old woman with a 1.8 cm, ER-positive, HER2-negative invasive ductal carcinoma with negative sentinel nodes: clinician orders the 7-protein assay to help decide whether to recommend adjuvant chemotherapy in addition to endocrine therapy.",
+    "A 46-year-old woman with a core biopsy diagnosis of invasive ductal carcinoma and equivocal histologic grade where the oncology team requests the proteomic 7-protein panel to better define recurrence risk before a shared decision on neoadjuvant systemic therapy.",
+    "A 72-year-old comorbid patient with small, node-negative ductal carcinoma where the treating physician wants additional prognostic data from the 7-protein assay to potentially avoid chemotherapy."
+  ],
+  "related_diagnoses": [
+    "C50.x — Malignant neoplasm of breast (e.g., C50.9 malignant neoplasm of breast, unspecified)",
+    "D05.x — Carcinoma in situ of breast (e.g., D05.9 carcinoma in situ of breast, unspecified) when in situ/early disease assessment is needed",
+    "Z85.3 — Personal history of malignant neoplasm of breast (for recurrence-risk assessment)",
+    "R92.8 — Other abnormal and inconclusive findings on diagnostic imaging of breast (when imaging/pathology inconclusive and additional testing sought)"
+  ],
+  "billing_considerations": "0295U is a PLA (0####U) proprietary laboratory code and should be billed by the performing laboratory using the lab's CLIA number. Coverage and payment are payer- and policy-specific; many commercial and Medicare contractors require documentation of medical necessity and may consider some proprietary tests investigational. Common denial reasons include lack of documented medical necessity, use of an incorrect ICD-10 that does not support the request, missing pathology that demonstrates ductal carcinoma, and billing by the ordering physician rather than the performing/reference lab. Do not unbundle or report component CPT codes for the individual analytes when billing this PLA code. Prior authorization may be required by some payers.",
+  "documentation_requirements": "Order requisition with clinical indication and specific question to be answered, documentation of pathology confirming ductal carcinoma (e.g., pathology report or biopsy/cytology results), specimen type and accession information (FFPE block or slide IDs), dated provider signature/order, the lab test report with interpretation, and clinical notes showing how the result will inform management. Retain any payer-specific pre-authorization or medical necessity form in the chart.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory (when the performing lab is different from billing entity)",
+    "TC — Technical component (rare; if separate billing of TC applies and payer allows)",
+    "26 — Professional component (rare; only if there is a separately reportable professional interpretation and payer requires split billing)",
+    "91 — Repeat clinical diagnostic laboratory test (when an exact repeat is justified and supported by documentation)"
+  ],
+  "frequency_limitations": "Frequency and medical necessity limits vary by payer; many payers will only allow one baseline assay per primary breast cancer diagnosis or will require clear documentation for repeat testing (e.g., new primary or changed clinical circumstances). Verify individual payer policies for coverage criteria, prior authorization requirements, and any limits on repeats.",
+  "typical_settings": [
+    "Reference / specialty commercial molecular pathology laboratories (send-out testing)",
+    "Hospital outpatient laboratory that sends specimens to a centralized testing facility",
+    "Academic medical centers with molecular oncology labs",
+    "Oncology clinics/physician offices (specimen collection and send-out)"
+  ]
+}

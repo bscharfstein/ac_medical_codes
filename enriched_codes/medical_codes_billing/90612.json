@@ -1,0 +1,38 @@
+{
+  "code": "90612",
+  "short_description": "Inf&sarscov2 vacc 31.7/.32im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 90612 is a vaccine product code that describes the influenza virus vaccine (split virus) supplied for intramuscular administration (0.5 mL dose). This code represents the vaccine drug itself (the product) and is reported in addition to the appropriate immunization administration code when the influenza vaccine is given.",
+  "clinical_context": "This vaccine is given for the prevention of seasonal influenza infection and its complications in eligible patients. Annual influenza vaccination reduces risk of influenza-related illness, hospitalization, and death, and is especially recommended for older adults, young children, pregnant people, and persons with chronic medical conditions.",
+  "common_use_cases": [
+    "Routine annual influenza immunization during flu season for an outpatient visiting a primary care clinic",
+    "Occupational health clinic providing flu vaccine to healthcare workers/staff",
+    "Walk-in or urgent care clinic administering flu vaccine to an adult with chronic pulmonary disease",
+    "School or community vaccination clinic providing seasonal influenza vaccine to eligible children and adults"
+  ],
+  "example_scenarios": [
+    "A 67-year-old patient with COPD presents for a yearly wellness visit in October; the office administers the influenza vaccine. The clinic bills CPT 90612 for the vaccine product and 90471 for the administration.",
+    "A 4-year-old child comes to a pediatric clinic during flu season and receives a single 0.5 mL intramuscular influenza vaccine dose appropriate for age; the practice documents lot number, manufacturer, and gives the VIS. CPT 90612 is billed for the vaccine product along with the appropriate administration code(s)."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization (most common primary diagnosis when billing routine vaccines)",
+    "J44.9 - Chronic obstructive pulmonary disease, unspecified (high-risk condition that indicates priority vaccination)",
+    "E11.9 - Type 2 diabetes mellitus without complications (chronic disease indication for vaccination)",
+    "Z91.14 - Allergy to vaccine component (used when documenting contraindication or history of reaction)"
+  ],
+  "billing_considerations": "90612 is a vaccine product code and must usually be billed in addition to an immunization administration code (for example 90471 for the first intramuscular/subcutaneous vaccine administration, and 90472 for each additional vaccine given at the same encounter) or appropriate Medicare HCPCS if required. Medicare Part B covers one influenza vaccine per season; for Medicare billing, some MACs require reporting the vaccine product CPT/HCPCS and the administration using G0008 (influenza vaccine administration) or other payer-specified codes—verify local contractor guidance. Include the vaccine NDC on the claim as many payers require product-level detail; failure to include NDC, lot number, or correct administration code are common denial reasons. Do not bill the vaccine product separately for inpatient hospital stays (bundled into DRG) unless payer rules permit outpatient vaccination billing. Watch for age-specific product restrictions — using an age-inappropriate vaccine can trigger denials or medical review.",
+  "documentation_requirements": "Medical record must document date of administration, vaccine product (manufacturer), lot number, NDC, expiration date (if available), dose (0.5 mL), route (intramuscular), anatomical site (e.g., left deltoid), name and title of the person administering, that the appropriate Vaccine Information Statement (VIS) was provided and the date it was given, consent (or declination if refused), and any immediate adverse reaction or counseling provided. If billing a same-day E/M with vaccination, document a medically necessary, separate, and significant E/M service to justify modifier -25.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable evaluation and management service on the same day (use only if E/M meets criteria and is documented)",
+    "59 - Distinct procedural service (rarely used for vaccines; only if bundling edits require distinct procedure clarification)",
+    "RT/LT - Right/Left (used only when laterality is relevant and payer requires it for the administration site)"
+  ],
+  "frequency_limitations": "Most payers, including Medicare, allow one influenza vaccine per influenza season (typically annually). Medical necessity documentation is generally not required for routine seasonal influenza vaccination, but documentation of contraindications or prior severe reactions is required when refusing or deferring vaccination. Pediatric vaccines may also be subject to VFC program rules (if VFC-supplied vaccine is used).",
+  "typical_settings": [
+    "Physician office / primary care clinic",
+    "Pharmacy-based vaccination clinics",
+    "Urgent care and walk-in clinics",
+    "Public health / community vaccination clinics",
+    "Occupational health clinics"
+  ]
+}

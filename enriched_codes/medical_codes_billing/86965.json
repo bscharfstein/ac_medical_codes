@@ -1,0 +1,38 @@
+{
+  "code": "86965",
+  "short_description": "Pooling blood platelets",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 86965 represents the laboratory/blood-bank service of preparing/POOLING platelet units (combining platelets from multiple donor units into a single therapeutic dose or aliquot) for transfusion. The code documents the technical activity in the blood bank of pooling, labeling, and preparing platelet product(s) for patient administration.",
+  "clinical_context": "Pooling platelets is performed to create a therapeutic platelet dose when single-donor pheresis units are not available or when small-volume recipients (e.g., neonates) require appropriately sized units. It supports management of patients with quantitative or qualitative platelet disorders (for example, chemotherapy-induced thrombocytopenia, immune thrombocytopenia, or surgical bleeding) by providing a platelet product suitable for transfusion.",
+  "common_use_cases": [
+    "Creating a therapeutic dose by pooling multiple random-donor platelet concentrates when a single-donor apheresis unit is not available.",
+    "Preparing small, aliquoted pooled platelet units for neonatal or pediatric transfusion to avoid over-transfusion.",
+    "Pooling platelets to produce ABO-compatible or volume-adjusted products for a specific patient requirement (e.g., small body size or specific volume constraints).",
+    "Pooling platelets prior to issuing the product for an urgent transfusion in bleeding or perioperative patients when matched single-donor units are unavailable."
+  ],
+  "example_scenarios": [
+    "Adult oncology patient receiving induction chemotherapy with platelet count 6,000/µL and active mucosal bleeding; blood bank pools three random-donor platelet concentrates to produce a therapeutic dose and documents preparation (86965) prior to transfusion.",
+    "Premature neonate (weight 1.2 kg) requires platelet support; blood bank prepares small-volume pooled platelet aliquots from multiple donor units to match neonatal volume needs and documents pooling activity.",
+    "Patient undergoing emergency cardiac surgery develops thrombocytopenia intraoperatively; the hospital blood bank quickly pools platelets from available units to assemble an appropriate transfusion dose for immediate administration."
+  ],
+  "related_diagnoses": [
+    "D69.3 - Immune thrombocytopenic purpura (ITP)",
+    "D69.6 - Thrombocytopenia, unspecified (or broadly: chemotherapy-associated thrombocytopenia)",
+    "D61.9 - Aplastic anemia, unspecified (cytopenias requiring transfusion support)",
+    "Z51.11 - Encounter for antineoplastic chemotherapy (context: chemotherapy-induced thrombocytopenia)"
+  ],
+  "billing_considerations": "Pooling of platelets may be billed by the blood bank or facility, but payer rules vary: many payers consider pooling a blood-bank technical service bundled into blood product charges or the overall transfusion episode, while others may require separate reporting. Common denials arise from: lack of a documented transfusion order/indication, missing blood-bank logs, or billing both a pooled-product code and an HCPCS blood product code for the same service without correct sequencing. Facilities should verify whether the payer expects a CPT vs HCPCS blood-product code and whether pooling is included in bundled transfusion payment. Use appropriate revenue center codes (e.g., blood bank revenue lines) per facility billing guidelines. Always check payer-specific guidance for billing blood product preparation and transfusion services.",
+  "documentation_requirements": "Medical record must include: a specific transfusion order with indication and target threshold (e.g., platelet count trigger or active bleeding), pre-transfusion platelet count and clinical rationale, blood bank documentation of pooling activity (date/time, donor unit identifiers, lot numbers, volumes, ABO/Rh compatibility, pooling method), labeling and final product details, recipient verification prior to issue, informed consent if required, and post‑transfusion monitoring and outcome notes. Blood bank logs and crossmatch/compatibility testing records must be retained to support billing.",
+  "common_modifiers": [
+    "TC - Technical component, when reporting only the technical/lab portion (if payer allows separation of technical vs professional component)",
+    "59 or X{P,S,E} (e.g., 59, XS) - to indicate a distinct procedural service if pooling is performed distinctly and payer requires modifier to show it is separate from other services (use cautiously and per payer rules)",
+    "QK/QW/etc. - NOT typically applicable; consult payer guidance rather than routinely appending molecular/CA modifiers"
+  ],
+  "frequency_limitations": "There are no universal numeric frequency edits for pooling itself, but medical necessity for each platelet transfusion must be documented (indication, platelet count, bleeding status). Some payers review frequency of platelet transfusions for appropriateness (e.g., prophylactic transfusions thresholds) and may request justification for repeated transfusions or frequent pooling activity; prior authorization may be required by some commercial plans for non-emergent, repeated transfusions.",
+  "typical_settings": [
+    "Hospital blood bank / transfusion service (inpatient)",
+    "Hospital outpatient infusion/transfusion center",
+    "Ambulatory surgical center with onsite blood-bank services (rare)",
+    "Specialty pediatric or neonatal hospitals (for small-volume pooled products)"
+  ]
+}

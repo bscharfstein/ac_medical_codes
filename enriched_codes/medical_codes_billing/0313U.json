@@ -1,0 +1,40 @@
+{
+  "code": "0313U",
+  "short_description": "Onc pncrs dna&mrna seq 74",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT Category III 0313U describes a next‑generation sequencing (NGS) based oncology assay that performs combined DNA and mRNA sequencing of a 74‑gene panel specific to pancreatic malignancies. The code covers the analytic process from specimen processing through sequencing and bioinformatic interpretation that identifies single nucleotide variants, small insertions/deletions, gene fusions or expression alterations relevant to pancreatic cancer diagnosis, prognosis, and targeted therapy selection.",
+  "clinical_context": "This combined DNA/mRNA panel is ordered for patients with known or suspected pancreatic cancer to comprehensively profile tumor genomic and transcriptomic alterations that may inform targeted therapy, eligibility for clinical trials, prognosis, or mechanisms of resistance. It is often used when single‑gene testing is insufficient, when standard therapies have failed or when tailoring precision oncology treatment decisions (e.g., targeted agents or immunotherapy biomarkers) is desired.",
+  "common_use_cases": [
+    "Newly diagnosed pancreatic ductal adenocarcinoma where comprehensive molecular profiling is needed to identify actionable alterations and trial eligibility",
+    "Metastatic or recurrent pancreatic cancer to identify acquired resistance mutations or new actionable targets after progression on prior therapy",
+    "Patients being considered for precision medicine clinical trials that require both DNA mutation and RNA fusion/expression data",
+    "When prior limited single‑gene testing was negative or inconclusive and a broader panel is indicated"
+  ],
+  "example_scenarios": [
+    "A 64‑year‑old patient with metastatic pancreatic ductal adenocarcinoma who progressed after first‑line chemotherapy — clinician orders 0313U to identify actionable mutations (e.g., BRCA, KRAS G12C) or gene fusions that may guide second‑line targeted therapy or trial enrollment.",
+    "A 58‑year‑old post‑resection patient with rapidly rising tumor markers and atypical histology — combined DNA/mRNA sequencing is performed to clarify tumor biology, detect rare fusion events, and determine adjuvant therapy decisions or referral to specialty centers.",
+    "A 45‑year‑old with unresectable pancreatic cancer whose prior single‑gene panel was negative — clinician orders a 74‑gene DNA/mRNA panel to look for less common actionable alterations and transcriptomic biomarkers that could match the patient to a precision‑medicine trial."
+  ],
+  "related_diagnoses": [
+    "C25.9 Malignant neoplasm of pancreas, unspecified",
+    "C25.4 Malignant neoplasm of body of pancreas",
+    "C25.7 Malignant neoplasm of pancreas, overlapping sites",
+    "C78.7 Secondary malignant neoplasm of liver (common metastatic site for pancreatic cancer)",
+    "D49.8 Neoplasm of uncertain behavior of other specified sites (when diagnostic uncertainty exists)"
+  ],
+  "billing_considerations": "0313U is a Category III (temporary) tracking code used for emerging tests and may not be recognized or reimbursed by all payers; obtain preauthorization and check payer coverage policies/LCDs. Do not bill redundant or overlapping comprehensive genomic profiling codes for the same specimen and service—verify payer rules about bundling with CPT molecular pathology codes (81400–81479) or other proprietary test codes. Common denials occur for lack of documented medical necessity, use for screening/surveillance without clinical justification, or when the same service is billed more than once without justification. Ensure correct place of service and provider taxonomy for lab claims; Medicare contractors may treat Category III codes variably, and many commercial payers require demonstration that the test is not investigational.",
+  "documentation_requirements": "Order requisition with clinical indication and relevant history (diagnosis, stage, prior therapies), pathology report confirming tumor type and specimen adequacy, specimen source and collection date, informed consent if required by institution, documentation of medical necessity (why broader panel is indicated), final lab report including methods (DNA/RNA sequencing platform, genes covered), analytic sensitivity, detected variants with clinical interpretation, and clinician sign‑off or treatment plan tied to results.",
+  "common_modifiers": [
+    "TC — Technical component (use only if the technical portion is billed separately by a performing laboratory)",
+    "26 — Professional component (use if a physician bills the interpretive component separately from the performing lab)",
+    "59 — Distinct procedural service (rare; use only if an unrelated, separate service is documented on same date)",
+    "91 — Repeat clinical diagnostic laboratory test (use only when multiple separate runs/tests are medically required on the same date)"
+  ],
+  "frequency_limitations": "There is no universal Medicare frequency rule for 0313U — coverage and allowable frequency depend on payer policy and medical necessity. Many payers only reimburse comprehensive tumor profiling at initial advanced/metastatic diagnosis and at documented disease progression or when results will change management; multiple tests on the same lesion without new clinical indication are frequently denied. Always check local coverage determinations and prior authorization requirements.",
+  "typical_settings": [
+    "CLIA‑certified reference molecular diagnostic laboratories",
+    "Academic medical center molecular pathology labs",
+    "Hospital outpatient departments or cancer center labs",
+    "Specialty oncology clinics that send specimens to external labs"
+  ]
+}

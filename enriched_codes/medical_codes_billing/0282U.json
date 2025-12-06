@@ -1,0 +1,42 @@
+{
+  "code": "0282U",
+  "short_description": "Rbc dna gntyp 12 bld grp gen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0282U is a PLA (Proprietary Laboratory Analyses) molecular laboratory code that describes red blood cell (RBC) DNA genotyping for multiple blood group genes — a multiplex nucleic acid test that detects genetic variants to predict RBC antigen phenotype across approximately 12 blood‑group loci. The assay is used to determine antigen profiles when serologic testing is inconclusive or unavailable (e.g., recently transfused or positive direct antiglobulin test) and to support transfusion compatibility and donor unit selection.",
+  "clinical_context": "RBC genotyping is performed when serologic methods cannot reliably determine a patient's red cell antigen phenotype (for example after recent transfusion, hemolytic transfusion reactions, autoimmune hemolysis, or when multiple alloantibodies are present). It guides selection of antigen‑negative blood, helps prevent hemolytic reactions, assists prenatal risk assessment for hemolytic disease of the fetus/newborn, and informs long‑term transfusion planning in chronically transfused patients (e.g., sickle cell disease, thalassemia).",
+  "common_use_cases": [
+    "Patient recently transfused where serologic typing may reflect donor cells rather than the patient's native phenotype",
+    "Patient with multiple alloantibodies or panreactive antibody screens where serologic typing is inconclusive",
+    "Pre‑transfusion genotyping in chronically transfused patients (e.g., sickle cell disease) to match donors by extended antigen profile",
+    "Prenatal/fetal risk assessment when maternal antibodies and fetal/newborn hemolytic disease risk are a concern",
+    "Donor unit genotyping to identify antigen‑negative donor units for inventory management"
+  ],
+  "example_scenarios": [
+    "A 28‑year‑old woman with sickle cell disease on chronic transfusion therapy has a positive antibody screen and recent transfusions; serologic phenotype is unreliable — RBC DNA genotyping for an extended 12‑antigen panel is ordered to determine her true antigen profile for future matched transfusions.",
+    "A newborn with hemolytic disease and a mother with known anti‑D and anti‑K antibodies where serologic typing cannot determine fetal/newborn antigen status; RBC genotyping is performed to assess fetal risk and guide management.",
+    "A hospitalized patient with autoimmune hemolytic anemia and a strong positive direct antiglobulin test (DAT) in whom serologic typing yields discrepant results — molecular RBC genotyping of multiple blood group genes is requested to determine the patient's native antigen status prior to transfusion."
+  ],
+  "related_diagnoses": [
+    "D57.0 — Sickle-cell anemia with crisis (frequent transfusion indication)",
+    "D56.9 — Thalassemia, unspecified (sometimes requires extended matching)",
+    "D59.0 — Autoimmune hemolytic anemia (positive DAT complicating serologic typing)",
+    "P55.9 — Hemolytic disease of newborn, unspecified (prenatal/newborn risk assessment)",
+    "Z51.3 / Z51.81 (use clinical transfusion management or hematology visit codes paired with genotyping when applicable)"
+  ],
+  "billing_considerations": "0282U is a PLA code and may be subject to variable payer recognition and reimbursement; verify payer coverage policies prior to testing. Medicare and many commercial payers require documentation of medical necessity (recent transfusion, positive DAT, multiple antibodies, prenatal concern) and may deny if serologic testing could have provided the same information. Avoid duplicate billing for overlapping services (e.g., billing both broad serologic phenotyping and an equivalent molecular panel for the same clinical indication without justification). Some payers require prior authorization for genetic or molecular blood‑bank tests. Tests performed at a reference lab should be billed with modifier 90 as appropriate per payer rules. Pricing and payment may follow the Clinical Laboratory Fee Schedule (CLFS) for Medicare but check local coverage determinations (LCDs) and commercial policies.",
+  "documentation_requirements": "Order or physician note stating the clinical indication/medical necessity for RBC genotyping (e.g., recent transfusion date, positive DAT, presence of alloantibodies, prenatal risk); relevant serology results (antibody screen, ID panels, DAT) and transfusion history; specimen source and collection date/time; test performed, method, genes/antigens analyzed, and a signed laboratory report with interpretation; documentation of informed consent or genetic counseling when required by institutional policy or state law for genetic testing.",
+  "common_modifiers": [
+    "90 — Reference laboratory (use when a testing laboratory performs the test on behalf of another provider and payer requires identification)",
+    "TC — Technical component (if the technical component is billed separately by the performing laboratory; many labs bill the global test without TC/26 split)",
+    "26 — Professional component (if a separate professional interpretation is billed by a physician or lab director)",
+    "91 — Repeat clinical diagnostic laboratory test (use per payer rules when a repeat test is performed within a specified time frame and documentation justifies repetition)"
+  ],
+  "frequency_limitations": "No universal Medicare national frequency limit specific to 0282U is published; however, payers commonly limit repeat testing and require justification for repeats (e.g., new transfusion event, change in clinical status). Commercial payers may restrict genotyping to once per pregnancy for prenatal indications or only when serologic testing is inadequate; prior authorization may be required for repeat or routine screening use.",
+  "typical_settings": [
+    "Hospital blood bank/transfusion service (inpatient and hospital outpatient laboratory)",
+    "Reference molecular or specialty transfusion laboratory",
+    "Hospital outpatient clinic or pathology laboratory performing molecular diagnostics",
+    "Regional donor center or blood center performing donor unit genotyping",
+    "Perinatal/prenatal diagnostic centers when assessing fetal/newborn hemolytic risk"
+  ]
+}

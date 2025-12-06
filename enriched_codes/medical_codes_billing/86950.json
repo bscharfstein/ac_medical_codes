@@ -1,0 +1,38 @@
+{
+  "code": "86950",
+  "short_description": "Leukacyte transfusion",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 86950 describes a leukocyte (granulocyte) transfusion — the administration of donor white blood cells to a patient to provide temporary augmentation of innate immune function. The service covers collection/processing and transfusion of leukocyte-rich blood components (commonly granulocyte concentrates) intended to treat severe neutropenia or dysfunctional neutrophil states when clinically indicated.",
+  "clinical_context": "Leukocyte transfusions are used in patients with profound neutropenia or dysfunctional neutrophils who have life‑threatening infections that are not responding to antimicrobial therapy and supportive measures (including G‑CSF when appropriate). They are a temporizing therapy to supply functional phagocytic cells while awaiting marrow recovery (eg, post‑chemotherapy, aplastic anemia, or after hematopoietic stem cell transplantation).",
+  "common_use_cases": [
+    "Severe, documented neutropenia with persistent or progressive bacterial/fungal infection despite appropriate antimicrobials and supportive care",
+    "Neutropenic patient with sepsis where rapid neutrophil support is needed and other options (G‑CSF, antibiotics) are insufficient or contraindicated",
+    "Patients with bone marrow failure syndromes (eg, aplastic anemia) or marrow suppression from chemotherapy who develop refractory or invasive infection",
+    "Bridge therapy for patients awaiting marrow recovery after HSCT (hematopoietic stem cell transplant) when infection risk is high"
+  ],
+  "example_scenarios": [
+    "A 45‑year‑old patient with acute myeloid leukemia is 7 days post‑induction chemotherapy, ANC 0.1 x10^9/L, with persistent Pseudomonas bacteremia despite broad‑spectrum antibiotics and G‑CSF; a granulocyte transfusion is ordered to help control the infection.",
+    "A 60‑year‑old patient with severe aplastic anemia admitted to the ICU for invasive candidiasis and refractory neutropenia (ANC < 200/µL) who fails to improve on antifungal therapy — leukocyte transfusion considered as adjunctive therapy while awaiting marrow recovery or donor graft."
+  ],
+  "related_diagnoses": [
+    "D70.9 — Neutropenia, unspecified",
+    "D61.9 — Aplastic anemia, unspecified",
+    "C92.0 — Acute myeloblastic leukemia (use appropriate subcode per documentation)",
+    "D72.8 — Other specified disorders of white blood cells (eg, functional neutrophil disorders)"
+  ],
+  "billing_considerations": "Verify payer policy before billing: many payers require prior authorization and strict medical necessity documentation for leukocyte/granulocyte transfusions. Some payers treat leukocyte products as blood products with distinct HCPCS/P codes (or may bundle into facility transfusion services), so verify whether the CPT 86950 is recognized or if a blood product HCPCS code is required. Common denials occur for insufficient documentation of refractory infection, lack of ANC values, missing prior authorization, or if the service is considered experimental or not covered by the payer. When provided in an inpatient hospital setting, components of transfusion care (eg, product administration, routine monitoring) may be bundled into the facility claim; when billed by physician/provider, ensure correct place-of-service and that the payer accepts CPT 86950 for physician billing.",
+  "documentation_requirements": "Medical record must include: signed physician order for leukocyte transfusion; clear clinical indication and rationale (eg, persistent life‑threatening infection despite antibiotics and G‑CSF), recent ANC values and trend, prior therapies attempted and response (antimicrobials, growth factors), informed consent acknowledging risks/benefits, donor/product information (product type, unit identifiers, CMV/irradiation status if applicable), transfusion start/stop times, vitals and transfusion reaction monitoring notes, and post‑transfusion assessment including effects on infection and any adverse events.",
+  "common_modifiers": [
+    "59 — Distinct procedural service (when another distinct procedure is reported on same day and meets criteria)",
+    "76 — Repeat procedure by same physician (if multiple transfusions are administered and specifically required and documented)",
+    "77 — Repeat procedure by another physician (if a subsequent transfusion by a different provider is reported and supported)",
+    "GA — Waiver of liability statement issued (Medicare) when services are expected to be denied and ABN/waiver is on file (use per payer/Medicare rules)"
+  ],
+  "frequency_limitations": "No universal CPT frequency limit; coverage is payer‑specific. Medicare and many commercial payers require demonstration of medical necessity for each transfusion episode and may limit use to life‑threatening, refractory infections or to a defined number of units/treatment days. Repeated transfusions require documentation of ongoing benefit or changing clinical status. Prior authorization is commonly required and repeated courses are subject to closer review.",
+  "typical_settings": [
+    "Inpatient hospital (ICU or ward) — most common",
+    "Hospital outpatient infusion/transfusion center",
+    "Hematology/oncology clinic or ambulatory transplant center",
+    "Specialized apheresis or blood bank/transfusion service"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "78803",
+  "short_description": "Rp loclzj tum spect 1 area",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78803 describes nuclear medicine tumor localization using single-photon emission computed tomography (SPECT) of a single anatomic area after administration of a radiopharmaceutical. The code represents the imaging portion for localization and characterization of a tumor focus (one area) and is typically billed for the procedure (technical and/or professional component as applicable).",
+  "clinical_context": "This SPECT study is performed to localize or stage tumor tissue by imaging distribution of a tumor-seeking radiopharmaceutical (e.g., Tc-99m sestamibi for parathyroid, I-123/I-131 MIBG for neuroendocrine tumors, or other tumor-specific agents). It helps define lesion location, number, and extent when planar imaging is inadequate and guides surgical planning, biopsy targeting, or therapy decisions.",
+  "common_use_cases": [
+    "Preoperative localization of a suspected parathyroid adenoma when ultrasound is inconclusive (Tc-99m sestamibi SPECT).",
+    "Localization and staging of neuroendocrine tumors (e.g., MIBG SPECT) to detect occult or metastatic disease.",
+    "Characterization/localization of a known tumor site when planar images are equivocal and 3D localization is needed.",
+    "Restaging or evaluation for recurrence when prior imaging suggests focal radiotracer uptake requiring precise localization."
+  ],
+  "example_scenarios": [
+    "A 55-year-old with hypercalcemia and elevated PTH with negative/indeterminate neck ultrasound — Tc-99m sestamibi SPECT (CPT 78803) is ordered to localize a parathyroid adenoma before surgical referral.",
+    "A 40-year-old with hypertension, episodic headaches and elevated catecholamines — I-123 MIBG SPECT (CPT 78803) performed to localize a suspected pheochromocytoma in the adrenal medulla.",
+    "A patient with prior octreotide planar images showing focal uptake in the abdomen — SPECT (CPT 78803) obtained to better localize lesion for possible surgical resection."
+  ],
+  "related_diagnoses": [
+    "D35.1 — Benign neoplasm of parathyroid gland (parathyroid adenoma)",
+    "E21.0 — Primary hyperparathyroidism (indication for parathyroid localization)",
+    "C73 — Malignant neoplasm of thyroid gland (thyroid cancer evaluation/recurrence)",
+    "C7A.9 — Malignant neuroendocrine tumor, unspecified (neuroendocrine tumor localization)"
+  ],
+  "billing_considerations": "Determine if you bill the professional component (-26) and/or technical component (-TC) separately; many facilities bill the TC and the interpreting physician bills the -26. Radiopharmaceuticals are typically billed separately using HCPCS A95xx codes (or payer-specific codes) — confirm local payer rules. If a diagnostic CT portion is performed as part of SPECT/CT, the CT may be separately reportable only if it meets the definition of a diagnostic CT and payer rules; low-dose CT for attenuation correction is generally bundled. Common denials result from lack of documented medical necessity (missing indication/prior imaging), failure to bill or document radiopharmaceutical administration separately when required, incorrect use of SPECT/CT CT billing, or duplicate billing of the same service.",
+  "documentation_requirements": "Document clinical indication and symptoms, referring diagnosis, prior imaging and reason SPECT is needed, radiopharmaceutical name, dose, lot number, route and time of administration, time and site of imaging, detailed imaging protocol, number and type of image sets acquired, comparison studies if available, complete written interpretation with findings, impression, and signature of interpreting physician; record whether study included CT and whether CT was diagnostic or for attenuation correction only.",
+  "common_modifiers": [
+    "26 — Professional component (used when physician interpretation is billed separately)",
+    "TC — Technical component (used when facility supplies equipment, radiopharmaceutical and technologist services)",
+    "59 — Distinct procedural service (occasionally used if another service on same day is unrelated and bundling edits conflict; use cautiously and only when supported by documentation)",
+    "RE, RT, LT — (RT/LT for laterality where payer allows; not commonly applicable to single-area SPECT unless payer requires laterality)"
+  ],
+  "frequency_limitations": "No universal CPT-based frequency limit, but Medicare and many commercial payers require documentation of medical necessity for repeat exams (e.g., before re-do surgery or if clinical change). Some payers require prior authorization for specific radiopharmaceuticals or for repeating studies within short intervals. Repeating the same localization study without new clinical justification commonly leads to denials.",
+  "typical_settings": [
+    "Hospital outpatient radiology/nuclear medicine department",
+    "Freestanding imaging center or nuclear medicine clinic",
+    "Large multispecialty physician groups with nuclear medicine capabilities",
+    "Occasionally in ambulatory surgery centers if equipped for nuclear medicine procedures"
+  ]
+}

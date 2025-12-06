@@ -1,0 +1,40 @@
+{
+  "code": "78306",
+  "short_description": "Bone imaging whole body",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78306 describes whole‑body bone scintigraphy (nuclear medicine bone scan) performed after administration of a radiopharmaceutical (commonly a technetium-labeled diphosphonate) with planar whole‑body imaging using a gamma camera. The code represents the imaging procedure and includes acquisition of whole‑body planar images with subsequent interpretation by a qualified physician.",
+  "clinical_context": "Whole‑body bone scintigraphy is used to evaluate the entire skeleton for abnormal osteoblastic activity such as metastatic disease, multifocal fractures, occult or stress fractures, infection (osteomyelitis) and metabolic bone disease. It is a sensitive screening tool for detecting multiple or occult lesions that are not easily identified on plain radiographs and plays a central role in staging, restaging and guiding further targeted imaging or biopsy.",
+  "common_use_cases": [
+    "Staging or surveillance for bone metastases in cancers with high propensity for skeletal spread (e.g., prostate, breast, lung).",
+    "Evaluation of unexplained bone pain or suspected occult/insufficiency fractures when x‑rays are non‑diagnostic.",
+    "Assessment for multifocal osseous involvement in suspected osteomyelitis or inflammatory bone disease.",
+    "Evaluation of metabolic bone disease or diffuse skeletal processes when whole‑skeleton assessment is indicated."
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old man with newly diagnosed prostate cancer and rising PSA presents with new onset hip pain; the oncologist orders a whole‑body bone scan to evaluate for osseous metastases prior to treatment planning.",
+    "A 55‑year‑old woman with a history of breast cancer has nonspecific back pain and normal x‑rays; the clinician orders CPT 78306 to screen the entire skeleton for metastatic lesions or occult compression fractures.",
+    "A 40‑year‑old diabetic patient with persistent foot infection and equivocal local imaging where a whole‑body bone scan is ordered to look for multifocal osteomyelitis or increased uptake suggesting bone involvement."
+  ],
+  "related_diagnoses": [
+    "C79.51 - Secondary malignant neoplasm of bone",
+    "M81.0 - Age‑related osteoporosis without current pathological fracture",
+    "M86.9 - Osteomyelitis, unspecified",
+    "M84.50XA / M84.50X* - Pathologic fracture (site specific, use appropriate laterality and encounter code) — commonly investigated with bone scan",
+    "M25.5X / R52.* - Bone/joint pain or unspecified pain when bone scan is ordered for evaluation (use appropriate specific pain code)"
+  ],
+  "billing_considerations": "This CPT code represents the imaging procedure; the radiopharmaceutical agent is billed separately (HCPCS/pecialty drug codes) per payer rules. The procedure may be billed as global or split into professional (26) and technical (TC) components depending on provider ownership and payer requirements. SPECT or SPECT/CT acquisitions are reportable separately with appropriate SPECT/SPECT‑CT CPT codes if performed in addition to whole‑body planar imaging. Common denials arise from lack of documented medical necessity (e.g., routine surveillance without indication), incorrect modifier use, missing or incorrect ICD‑10 codes, duplicate billing for the same encounter, and not billing the radiopharmaceutical or camera usage correctly. Check NCCI edits and local coverage determinations (LCDs) for bundling and frequency guidance.",
+  "documentation_requirements": "Order with clinical indication and relevant history (cancer history, focal bone pain, prior imaging). Documentation of radiopharmaceutical administered (agent name, dose, lot number, route, date/time), imaging procedure performed (whole‑body planar views, SPECT if done), comparison studies if available, detailed written interpretation by physician, and technologist notes (images acquired, any complications). For Medicare/payers, documentation must support medical necessity (symptoms, prior imaging findings, change in clinical status).",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when billing interpretation separate from technical component",
+    "TC - Technical component when billing equipment/personnel separately from physician interpretation",
+    "59 / XU / XS - Distinct procedural service modifiers when another procedure is performed the same day and properly supported (use per payer/NCCI guidance)",
+    "76 / 77 - Repeat procedure (same or different physician) when a repeat scan is medically necessary during the same day or short interval"
+  ],
+  "frequency_limitations": "There is no single national Medicare frequency rule for 78306; frequency and medical necessity criteria are payer‑specific. Many carriers require clear clinical change, new symptoms, or specific indications to repeat a whole‑body bone scan within short intervals. For cancer surveillance, local coverage determinations (LCDs) may specify when bone scans are reasonable (e.g., symptomatic patients or specific staging scenarios) and may deny routine asymptomatic surveillance. Always check the applicable LCD/MAC policy and payer guidelines before repeat imaging.",
+  "typical_settings": [
+    "Hospital outpatient imaging/nuclear medicine department",
+    "Freestanding outpatient imaging center or nuclear medicine center",
+    "Ambulatory surgical centers with nuclear medicine capability (less common)",
+    "Inpatient hospital setting when ordered for hospitalized patients"
+  ]
+}

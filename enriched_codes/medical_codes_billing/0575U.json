@@ -1,0 +1,46 @@
+{
+  "code": "0575U",
+  "short_description": "Trnsplj med lar rtpcr 4genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0575U is an AMA-assigned proprietary laboratory analytic (PLA) CPT code that describes a specific laboratory-developed or manufacturer-owned RT‑PCR molecular assay that measures expression of a defined 4‑gene panel related to transplant biology. The code is used to report the performance of that specific 4‑gene reverse transcription PCR test (assay method, specimen processing and analytic interpretation reported by the performing laboratory).",
+  "clinical_context": "This molecular RT‑PCR 4‑gene panel is used in the transplant setting to evaluate graft status—typically for detection or surveillance of immune activation or early allograft injury/rejection signals that complement clinical and biochemical assessment. Results can be used alongside clinical data (creatinine, imaging, biopsy) to guide decisions about diagnostic biopsy, adjustment of immunosuppression, or closer monitoring of the transplant recipient.",
+  "common_use_cases": [
+    "Evaluation of suspected acute allograft rejection when standard clinical markers (e.g., rising creatinine, LFTs, or clinical decline) are equivocal.",
+    "Routine surveillance for subclinical rejection in post‑transplant follow‑up (per transplant center protocol) to identify early molecular signs of graft injury.",
+    "Adjunct to biopsy or to triage patients for biopsy when noninvasive molecular evidence of rejection is needed.",
+    "Monitoring response to changes in immunosuppressive therapy (to document decrease in molecular markers of immune activation)."
+  ],
+  "example_scenarios": [
+    "A 42‑year‑old kidney transplant recipient presents with a gradual rise in serum creatinine over 2 weeks. The transplant team orders the 4‑gene RT‑PCR assay (0575U) to assess for molecular evidence of rejection prior to scheduling an invasive biopsy.",
+    "A heart transplant patient at a transplant center is undergoing routine 3‑month surveillance and receives the 4‑gene RT‑PCR panel as part of a center protocol to screen for subclinical rejection and guide immunosuppression dosing."
+  ],
+  "related_diagnoses": [
+    "T86.* (Complications of transplanted organ and tissue — e.g., suspected or confirmed graft rejection)",
+    "Z94.* (Transplant status codes — e.g., kidney/heart/liver transplant status) ",
+    "Z48.2 (Aftercare following organ transplant / post‑transplant care and monitoring)",
+    "Clinical presentations such as: suspected acute graft rejection, allograft dysfunction, surveillance post‑transplant"
+  ],
+  "billing_considerations": "0575U is a PLA (proprietary) laboratory code and must be billed exactly as assigned for that specific manufacturer's or laboratory's 4‑gene RT‑PCR test. Payers vary widely in coverage — many require medical necessity documentation, prior authorization, or alignment with a local coverage determination (LCD) or policy. Common denial reasons include use without documentation of transplant status or clinical indication, billing a nonmatching PLA code for the assay performed, missing CLIA certification information, and performance more frequently than payer guidelines allow. PLA codes are reported by the performing laboratory; if testing is sent to a reference lab, use of modifier 90 or appropriate billing by the reference lab is required per payer rules. Check payer-specific mappings (some payers map PLA codes to existing molecular panels or deny as experimental without clinical evidence).",
+  "documentation_requirements": "To support medical necessity and payment, the medical record should include: the ordering provider’s signed test order with clinical indication, transplant type and date, relevant symptoms/lab abnormalities prompting the test (e.g., rising creatinine or LFTs), prior diagnostic testing (recent biopsy, serologies, imaging), specimen type and collection date/time, the laboratory report with methodology (RT‑PCR), genes assayed, result interpretation and clinical comment, and CLIA certification of the performing laboratory. If used per protocol (surveillance), include the center protocol or order set documenting indication.",
+  "common_modifiers": [
+    {
+      "modifier": "90",
+      "when_to_apply": "Reference laboratory — when the service is performed by a different (reference) lab than the billing provider and payer requires identification of reference lab testing."
+    },
+    {
+      "modifier": "91",
+      "when_to_apply": "Repeat clinical diagnostic test — when an identical molecular test is repeated on the same patient within a defined short interval and payer requires this modifier to indicate repetition rather than a separate event."
+    },
+    {
+      "modifier": "59",
+      "when_to_apply": "Distinct procedural service — rarely used for lab tests but may be used when required to indicate a distinct, separate service on the same date (use with caution; many payers prefer different modifiers such as X{EPSU} or do not accept 59 on lab PLA codes)."
+    }
+  ],
+  "frequency_limitations": "Coverage and frequency are payer‑dependent. Many payers and Medicare contractors require demonstration of medical necessity and limit surveillance testing intervals (e.g., not more frequently than clinically indicated or per center protocol). Repeated testing without documented change in clinical status is a common denial trigger. Always review the payer’s LCD/NCD, local policy, and any prior authorization requirements before routine surveillance testing.",
+  "typical_settings": [
+    "Independent clinical reference laboratories that offer the proprietary assay",
+    "Hospital or health system central laboratories (when the lab owns/manufactures the PLA test)",
+    "Transplant center laboratories and specialty clinics as part of post‑transplant monitoring programs",
+    "Outpatient phlebotomy sites with specimens sent to the performing lab"
+  ]
+}

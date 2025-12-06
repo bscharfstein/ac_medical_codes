@@ -1,0 +1,52 @@
+{
+  "code": "86927",
+  "short_description": "Plasma fresh frozen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 86927 represents a clinical laboratory compatibility/serologic procedure specifically involving fresh frozen plasma (FFP). It is used for testing and procedures to assess plasma product compatibility or characterization (for example, antibody detection or compatibility testing related to plasma transfusion or plasma-based therapies).",
+  "clinical_context": "This service is performed in transfusion medicine and clinical immunohematology to ensure that fresh frozen plasma can be safely issued and administered to a patient. It addresses risks of hemolytic transfusion reactions and transfusion incompatibility, and plays a role in pre-transfusion testing, management of bleeding disorders, massive transfusion protocols, and therapeutic plasma exchange where plasma products are used.",
+  "common_use_cases": [
+    "Pre‑transfusion compatibility testing of fresh frozen plasma prior to issuance for a patient who requires plasma transfusion (e.g., active bleeding, coagulopathy).",
+    "Compatibility or antibody testing when a patient is receiving therapeutic plasma exchange that uses donor FFP.",
+    "Urgent/massive transfusion protocol where rapid confirmation of plasma compatibility is required before administration.",
+    "Re‑evaluation of compatibility after detection of new alloantibodies or a change in patient serologic status."
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old man with cirrhosis and active gastrointestinal bleeding requires FFP to correct coagulopathy. The transfusion service performs plasma compatibility testing prior to release of FFP (86927 billed).",
+    "A trauma patient on a massive transfusion protocol requires immediate FFP. The blood bank performs rapid compatibility testing of the intended FFP units to confirm safety before transfusion (86927 billed).",
+    "A patient undergoing therapeutic plasma exchange is scheduled to receive donor FFP volume replacement; the blood bank runs compatibility/antibody testing on the plasma product prior to administration (86927 billed)."
+  ],
+  "related_diagnoses": [
+    "D68.9 — Coagulation defect, unspecified",
+    "K72.90 — Acute and chronic liver disease with coagulopathy (when FFP is used to correct coagulopathy)",
+    "D62 — Acute posthemorrhagic anemia (active bleeding requiring plasma transfusion)",
+    "T86.x — Complications of transplanted organ and tissue (if compatibility testing related to transplant/plasma therapies)",
+    "R58 — Hemorrhage, unspecified"
+  ],
+  "billing_considerations": "Ensure correct linkage between the laboratory compatibility test (86927) and the associated blood product HCPCS codes (blood components/units) — many payers expect separate billing for the laboratory test and the blood product. Verify payer edits for bundling with other transfusion services: some payers bundle certain crossmatch/testing services into a transfusion fee or into facility payment. Common denials arise from lack of clear medical necessity, absence of supporting transfusion or order documentation, or when the service is billed but no corresponding transfusion or release of product occurred. If the lab performs only the technical portion or the professional interpretation separately, use appropriate modifiers (see modifiers). Be aware of payer‑specific policies on charged services during massive transfusion/emergency situations and local coverage determinations (LCDs) covering transfusion medicine procedures.",
+  "documentation_requirements": "Medical record must include: a written or electronic order for plasma transfusion or plasma testing with clinical indication; specimen collection details (type, date/time, source and labeling); documentation of patient blood bank testing results (type and screen, antibody screen, crossmatch results), donor unit identification numbers and issuing documentation; technologist/physician review and signature or electronic authentication; documentation of transfusion event if product was administered (start/stop times, units issued, reactions if any). For repeat testing, document clinical reason for repeat (e.g., new antibody, repeat transfusion requirement, hemolytic reaction concern).",
+  "common_modifiers": [
+    {
+      "modifier": "26",
+      "when_to_use": "Professional component — reporting physician interpretation when technical component is billed separately by the performing lab."
+    },
+    {
+      "modifier": "TC",
+      "when_to_use": "Technical component — when the performing facility/lab bills only the technical portion of the test."
+    },
+    {
+      "modifier": "90",
+      "when_to_use": "Reference (outside) laboratory — when the test was performed by an outside/laboratory reference lab and billing requires indicating outside performance."
+    },
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic laboratory test — when the same test is legitimately repeated on the same day for medical necessity (verify payer acceptance)."
+    }
+  ],
+  "frequency_limitations": "There is no universal CPT frequency cap for code 86927, but payers and Medicare require medical necessity for repeated tests. Repeated compatibility testing is typically justified by changes in patient serologic status (new antibodies), change in clinical condition, or when prior testing exceeds the laboratory/policy time window (many institutions use time limits such as 48–72 hours for prior specimen validity; verify local policy). Check payer LCDs and commercial plan policies for specific frequency or documentation requirements.",
+  "typical_settings": [
+    "Hospital blood bank / transfusion service (inpatient)",
+    "Hospital outpatient laboratory (ambulatory infusion centers, emergency department)",
+    "Transplant center laboratory",
+    "Reference/central immunohematology laboratory supporting multiple hospitals"
+  ]
+}

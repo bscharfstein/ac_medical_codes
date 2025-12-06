@@ -1,0 +1,39 @@
+{
+  "code": "0390U",
+  "short_description": "Ob pe kdr eng&rbp4 ia alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0390U is a Proprietary Laboratory Analysis (PLA) code for a multi‑analyte maternal plasma test that measures biomarkers KDR (VEGFR2), ENG (endoglin) and RBP4 (retinol‑binding protein 4) and applies a proprietary algorithm to generate a risk score for obstetric preeclampsia. The code represents the analytic performance plus algorithmic interpretation/reporting of those biomarker results as a single reported test.",
+  "clinical_context": "This assay is used in prenatal care to help stratify a pregnant patient’s short‑term risk of developing or progressing to preeclampsia (including severe forms), particularly in patients with new or persistent hypertension or other risk factors. The result is intended to support clinical decision‑making (triage, monitoring intensity, timing of delivery, referral to maternal‑fetal medicine) alongside clinical assessment and other laboratory/imaging data.",
+  "common_use_cases": [
+    "Pregnant patient with new‑onset hypertension after 20 weeks gestation to help determine likelihood of imminent preeclampsia",
+    "Triage of ED or obstetric triage patients with concerning symptoms (severe headache, visual changes, epigastric pain) but equivocal proteinuria results",
+    "Risk stratification in high‑risk pregnancies (prior preeclampsia, chronic hypertension, renal disease, multiple gestation) to guide surveillance frequency",
+    "Assessment when uterine artery Doppler or clinical indicators are borderline and additional objective risk information would change management"
+  ],
+  "example_scenarios": [
+    "A 30‑year‑old primigravida at 32 weeks presents with blood pressure 150/95 mmHg and mild edema; urinalysis is unclear for protein. The clinician orders the 0390U assay to help decide whether to admit for observation or continue outpatient management with close follow‑up.",
+    "A 36‑year‑old with chronic hypertension who is 28 weeks pregnant has increasing headaches and borderline lab abnormalities; the maternal‑fetal medicine specialist orders the biomarker algorithm to evaluate short‑term risk of progression to severe preeclampsia and to plan timing of enhanced surveillance or delivery.",
+    "A patient with prior early‑onset preeclampsia presents at 23 weeks with rising blood pressures; the 0390U risk score is used as part of a comprehensive assessment to determine need for prophylactic interventions, referral, and monitoring frequency."
+  ],
+  "related_diagnoses": [
+    "O13.9 - Gestational (pregnancy‑induced) hypertension without significant proteinuria, unspecified",
+    "O14.0 - Mild to moderate preeclampsia",
+    "O14.1 - Severe preeclampsia",
+    "Z35.8 - Supervision of other high‑risk pregnancy (useful when monitoring high‑risk status alongside testing)"
+  ],
+  "billing_considerations": "0390U is a PLA (proprietary) laboratory code and coverage is payer‑dependent. Common issues: many commercial and public payers may consider novel/algorithmic biomarker panels investigational and deny coverage without prior authorization or defined medical necessity criteria; Medicare contractors may have local coverage determinations that vary. The performing laboratory (not the ordering clinician) typically bills the test. Ensure billing under the CLIA‑certified lab NPI; do not split technical/professional components unless the laboratory separates interpretation (rare). Common denials arise from lack of documented medical necessity (e.g., screening without symptoms or risk factors), use outside an allowed gestational window, or testing billed by the wrong entity (ordering provider vs reference lab).",
+  "documentation_requirements": "Record should include indication for testing (signs/symptoms, blood pressure readings, prior obstetric history), gestational age/date of last menstrual period or ultrasound, pertinent physical exam findings, relevant laboratory or imaging results (urinalysis/protein, platelet count, liver enzymes, fetal assessments), the lab requisition/test name, and how the result was used to guide management (admission, monitoring intensity, referral, delivery planning). Maintain the laboratory report in the chart.",
+  "common_modifiers": [
+    "No routine 26/TC split for most laboratory PLA tests — the performing laboratory typically bills the global service. Use 26 (professional component) only if a separate physician interpretation was billed by a different entity.",
+    "QW (if applicable) — modifier indicating a CLIA‑waived test is not generally applicable to PLA high‑complexity assays; verify with payer.",
+    "91 - Repeat clinical diagnostic laboratory test (used if a repeat test is medically necessary and payer requires explicit repeat modifier)",
+    "59 or XS - Rarely used; only when reporting another distinct, separate service on the same day and supported by documentation"
+  ],
+  "frequency_limitations": "Payers may limit testing frequency (for example, once per pregnancy, once per specified gestational window, or only when clinically indicated). Many policies restrict use to symptomatic patients or those with specific risk factors; screening of asymptomatic low‑risk patients is frequently considered not medically necessary. Prior authorization may be required. Always check applicable commercial, Medicaid, and Medicare contractor policies before ordering.",
+  "typical_settings": [
+    "Reference/central clinical laboratory (commercial molecular or specialty lab)",
+    "Hospital outpatient laboratory or hospital clinical pathology department",
+    "Maternal‑fetal medicine clinic when specimens are collected on‑site and sent to a reference lab",
+    "Obstetric office/clinic specimen collection with send‑out to a CLIA‑certified laboratory"
+  ]
+}

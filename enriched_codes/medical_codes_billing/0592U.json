@@ -1,0 +1,40 @@
+{
+  "code": "0592U",
+  "short_description": "Onc hl neo dna tgs 417 genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0592U is a Proprietary Laboratory Analogue (PLA) code for a comprehensive next‑generation sequencing (NGS) tumor DNA panel that interrogates 417 cancer‑related genes to detect somatic DNA alterations (e.g., single nucleotide variants, indels, copy number alterations, selected structural variants) used for oncology tumor profiling. The test provides a genomic report intended to inform targeted therapy selection, prognostic assessment, and clinical trial eligibility for patients with solid tumors or hematologic malignancies.",
+  "clinical_context": "This assay is performed in the precision oncology setting to identify actionable somatic mutations, resistance mechanisms, and biomarkers (such as tumor mutational burden or MSI if reported by the lab) that affect therapeutic decision making. It is most often ordered for patients with advanced, recurrent, or metastatic malignancies to guide targeted treatments, enroll patients in genotype‑directed clinical trials, or evaluate mechanisms of progression after prior therapy.",
+  "common_use_cases": [
+    "Comprehensive genomic profiling of a newly diagnosed advanced or metastatic solid tumor to identify actionable alterations for first‑line or subsequent targeted therapy.",
+    "Evaluation of tumor tissue (or circulating tumor DNA, if validated by the lab) after clinical progression to detect resistance mutations and guide change of therapy.",
+    "Screening for clinical trial eligibility where inclusion requires presence/absence of specific genomic alterations across a broad gene panel.",
+    "When single‑gene or small panel testing was negative/inconclusive but broader profiling is needed to uncover less common actionable targets."
+  ],
+  "example_scenarios": [
+    "A 64‑year‑old with metastatic non‑small cell lung cancer who is negative for common driver alterations on reflex testing; the oncologist orders the 417‑gene NGS panel to look for less common actionable mutations (e.g., RET, MET exon 14, NTRK fusions if included by assay) and tumor mutational burden.",
+    "A 57‑year‑old with metastatic colorectal cancer that progressed on anti‑EGFR therapy; the clinician orders comprehensive tumor DNA profiling to identify emergent RAS mutations or other resistance mechanisms and to evaluate potential targeted therapy or trial options.",
+    "A 48‑year‑old with recurrent, unresectable sarcoma referred to a tertiary center where broad genomic profiling is ordered to search for rare, targetable alterations and to determine eligibility for basket or genotype‑specific clinical trials."
+  ],
+  "related_diagnoses": [
+    "C34.90 – Malignant neoplasm of unspecified part of bronchus or lung (NSCLC)",
+    "C18.9 – Malignant neoplasm of colon, unspecified (colorectal cancer)",
+    "C50.911 – Malignant neoplasm of unspecified site of right female breast (breast cancer)",
+    "C61 – Malignant neoplasm of prostate (advanced prostate cancer)",
+    "C79.51 – Secondary malignant neoplasm of bone (metastatic disease)"
+  ],
+  "billing_considerations": "0592U is a PLA/HCPCS laboratory procedure code typically billed by the performing CLIA‑certified laboratory. Coverage and payment vary by payer: Medicare and some contractors will only cover NGS tests that meet their NCD/LCD criteria (e.g., FDA‑cleared/approved tests or local coverage criteria such as MolDX) and when medical necessity criteria are met (advanced/metastatic disease, treating physician documents use of results). Common denial reasons include payer determination that the test is investigational/experimental, lack of documentation of advanced/recurrent/metastatic disease or clinical utility, duplicate testing within an unaccepted timeframe, or missing prior authorization. Avoid billing multiple overlapping large NGS panels for the same clinical episode; many payers bundle or deny redundant panels. When the laboratory splits the technical and professional components among different entities, use appropriate modifiers or billing arrangements per payer rules.",
+  "documentation_requirements": "Medical record must include: (1) a signed test order stating the clinical indication and diagnosis; (2) relevant history (stage, prior therapies, clinical question) demonstrating medical necessity; (3) pathology report identifying specimen type, site, and adequacy; (4) informed consent if required (especially if germline/paired testing or ancillary germline findings possible); (5) laboratory report with methods (NGS platform, genes analyzed — i.e., list of 417 genes or reference), analytic sensitivity, detected variants with classifications, interpretation and recommended clinical implications, and the reporting pathologist/medical director signature; (6) documentation of how results will or did influence treatment decisions, when requested by payer or for appeals.",
+  "common_modifiers": [
+    "26 – Professional component (use if a physician/pathologist separately bills for interpretation when the lab bills the technical component)",
+    "TC – Technical component (use if lab bills technical component separately and another entity bills the professional interpretation)",
+    "90 – Reference (Laboratory) Service (use when a performing/reference laboratory performed the test and another lab/clinic is billing)",
+    "59 – Distinct procedural service (rare; may be used only if payer allows and there is a clearly distinct medical indication for separate testing during the same encounter)"
+  ],
+  "frequency_limitations": "Payers commonly limit broad NGS panels to one baseline test for advanced or metastatic disease and may allow repeat testing only for clinical progression, new primary malignancy, or when a new actionable target is suspected; Medicare NCD and many LCDs require that the test be ordered for patients with recurrent/relapsed/metastatic, or advanced stage disease and that results are used to manage treatment. Prior authorization is frequently required. Check individual payer (and regional Medicare contractor / MolDX) policies for exact frequency and medical necessity criteria.",
+  "typical_settings": [
+    "Reference/central commercial molecular diagnostic laboratory (testing performed here; ordering originates from oncology practice)",
+    "Hospital outpatient molecular pathology or molecular diagnostics laboratory",
+    "Academic medical center/university cancer center with integrated genomic profiling",
+    "Oncology clinics or community cancer centers (ordering site; specimen collection and shipping to performing lab)"
+  ]
+}

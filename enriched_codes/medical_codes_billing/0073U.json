@@ -1,0 +1,41 @@
+{
+  "code": "0073U",
+  "short_description": "Cyp2d6 gen cyp2d7-2d6 hybrid",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0073U is a proprietary laboratory analysis (PLA) code for a molecular pharmacogenomic assay that detects CYP2D6 gene variants including identification of CYP2D7-2D6 hybrid alleles and copy number changes. The test characterizes sequence variants and structural rearrangements that affect CYP2D6 enzyme function to inform drug metabolism phenotype (e.g., poor, intermediate, normal, ultrarapid metabolizer).",
+  "clinical_context": "This assay is used in pharmacogenetic testing to predict patient-specific CYP2D6 metabolic activity because CYP2D6 metabolizes many opioids, antidepressants, tamoxifen and other drugs. Detection of CYP2D7-2D6 hybrid alleles and complex structural variants is clinically important because standard genotyping can miss hybrids that change copy number and alter predicted phenotype, which can affect drug selection, dosing and risk of adverse drug reactions.",
+  "common_use_cases": [
+    "Prior to initiating or changing therapy with medications substantially metabolized by CYP2D6 (e.g., codeine, tramadol, certain SSRIs, tamoxifen) to optimize drug choice and dosing.",
+    "Workup after an unexpected lack of efficacy or severe adverse drug reaction suspected to be related to altered CYP2D6 metabolism.",
+    "Oncology patients (e.g., breast cancer) where tamoxifen efficacy is influenced by CYP2D6 activity and knowledge of hybrid alleles alters phenotype assignment.",
+    "Psychiatry or pain management patients with polypharmacy where precise genotype/structural information clarifies drug interactions and dosing."
+  ],
+  "example_scenarios": [
+    "A 48-year-old woman with ER+ breast cancer being considered for tamoxifen therapy; clinician orders CYP2D6 testing including hybrid detection because presence of CYP2D7-2D6 hybrids may render tamoxifen less effective.",
+    "A 35-year-old patient with severe constipation and inadequate analgesia on codeine—despite dose escalation—tests are ordered to identify a CYP2D6 poor metabolizer genotype or copy-number loss due to a CYP2D7-2D6 hybrid.",
+    "A 27-year-old patient with treatment-resistant depression experiencing paradoxical side effects on standard SSRI dosing; comprehensive CYP2D6 testing including hybrid allele detection is performed to guide alternative therapy."
+  ],
+  "related_diagnoses": [
+    "F32.9 - Major depressive disorder, single episode, unspecified (pharmacogenetic testing for antidepressant management)",
+    "G89.4 - Chronic pain syndrome (guidance for opioid prescribing)",
+    "C50.919 - Malignant neoplasm of unspecified site of unspecified female breast (tamoxifen pharmacogenetics)",
+    "T88.7XXA - Unspecified adverse effect of drug or medicament, initial encounter (evaluation after adverse drug reaction)",
+    "Z13.79 - Encounter for screening for other genetic and chromosomal anomalies (genetic/pharmacogenetic screening)"
+  ],
+  "billing_considerations": "0073U is a PLA molecular diagnostic code; payer coverage and payment vary widely. Common issues: many commercial payers and Medicare contractors require documentation of medical necessity (e.g., prior therapy failure, anticipated therapy altered by results) and may consider testing experimental/investigational for some indications. Avoid duplicate billing for substantially similar CYP2D6 services (e.g., other CYP2D6 CPT/PLA codes) for the same specimen—many payers will deny overlapping genotyping tests. Some carriers require prior authorization; others require testing to be performed only by CLIA-certified labs. Because PLA codes are proprietary, check each payer’s LCD/NCD and local coverage for bundling and reimbursement. Common denials occur for lack of documented indication, missing order, or if payer policy limits testing to specific diagnoses or provider types.",
+  "documentation_requirements": "Medical record must include: a signed order for the CYP2D6 test; clear clinical indication (e.g., medication change, adverse reaction, therapeutic failure, planned tamoxifen therapy); relevant medication history and prior therapy attempts or reactions; informed consent for genetic testing if required by state law or institutional policy; the laboratory report showing genotype, detected hybrids/copy-number calls, and interpretive phenotype with recommendations; CLIA certification of performing lab and billing provider identification. Keep supporting notes showing how results will impact treatment decisions to support medical necessity.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (use when specimen sent to an outside lab and billing entity is different)",
+    "91 - Repeat clinical diagnostic laboratory test (use if repeat testing is clinically necessary and documented)",
+    "26 - Professional component (rare; use only if separate physician interpretation is billed independently and payer allows split billing)",
+    "TC - Technical component (rare; use if the facility bills only the technical portion and payer allows split billing)",
+    "59 - Distinct procedural service (use with caution; only if a distinct and separate lab service is performed on same day and documentation supports distinctness)"
+  ],
+  "frequency_limitations": "CYP2D6 genotype (inherited germline) is generally stable lifelong; most payers consider testing medically necessary only once per lifetime unless there is a clear reason (e.g., a prior inadequate or invalid test, new assay that detects variants previously untested like hybrids, or documented analytic failure). Many payers limit repeat testing and require new clinical justification. Check payer-specific LCDs for explicit frequency rules and prior authorization requirements.",
+  "typical_settings": [
+    "Reference molecular diagnostic laboratories / commercial genetics labs",
+    "Hospital outpatient clinical laboratories (molecular pathology/molecular diagnostics)",
+    "Specialty clinics (oncology, psychiatry, pain management) that send specimens to reference labs",
+    "Academic medical center molecular diagnostic laboratories"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "0483U",
+  "short_description": "Nfct ds ng gyra s91f pt mut",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0483U is a molecular diagnostic laboratory code for an assay that detects the Neisseria gonorrhoeae gyrA S91F point mutation associated with ciprofloxacin resistance. The test uses nucleic acid amplification or targeted sequencing to identify the specific gyrA S91F mutation in clinical specimens to predict antimicrobial susceptibility.",
+  "clinical_context": "This assay is performed after a positive N. gonorrhoeae nucleic acid amplification test (NAAT) or when antimicrobial susceptibility information is needed to guide targeted therapy. Identification of the gyrA S91F mutation helps clinicians determine whether ciprofloxacin can be used safely (absence of the mutation) or should be avoided due to predicted resistance (presence of the mutation), supporting antimicrobial stewardship and individualized treatment.",
+  "common_use_cases": [
+    "Reflex testing after a positive N. gonorrhoeae NAAT to determine ciprofloxacin susceptibility",
+    "Guiding outpatient oral antibiotic selection when susceptibility information will allow use of ciprofloxacin instead of injectable/extended-spectrum cephalosporins",
+    "Evaluation of treatment failure or persistent/recurrent symptoms after therapy to detect resistance-associated mutations",
+    "Public health outbreak investigations and antimicrobial resistance surveillance"
+  ],
+  "example_scenarios": [
+    "A 24-year-old man presents with urethral discharge; NAAT returns positive for N. gonorrhoeae. The clinician orders the gyrA S91F molecular assay (0483U) to determine if ciprofloxacin can be used for treatment instead of ceftriaxone.",
+    "A local health department investigates a cluster of gonorrhea cases with suspected rising fluoroquinolone resistance and orders gyrA S91F testing on NAAT-positive specimens to guide public health recommendations and targeted therapy.",
+    "A female patient treated empirically for gonorrhea returns with persistent symptoms; culture is not available. The clinician orders the gyrA S91F mutation test to assess for resistance and inform second-line therapy choices."
+  ],
+  "related_diagnoses": [
+    "A54.00 - Gonococcal infection, unspecified site",
+    "A54.01 - Gonococcal infection of cervix",
+    "A54.02 - Gonococcal infection of urethra and epididymis",
+    "Z11.3 - Encounter for screening for infections with a predominantly sexual mode of transmission",
+    "Z20.2 - Contact with and exposure to infections with a predominantly sexual mode of transmission"
+  ],
+  "billing_considerations": "0483U is a specific molecular/PLA-type laboratory code; confirm payer recognition of the code (some payers require a PLA or unique CPT U-code mapping). Typical prerequisites include documentation of a positive N. gonorrhoeae NAAT or clinical justification for resistance testing—payers may deny standalone ordering without evidence of infection. Check for bundling: if the payer considers this part of another molecular panel or reflex algorithm, payment may be denied; also verify whether the performing laboratory is CLIA-certified for high-complexity molecular testing. Common denials occur for missing or nonspecific diagnosis codes, lack of documentation of prior positive NAAT or medical necessity, or incorrect specimen/source coding. Verify local coverage articles or payer policies for molecular resistance testing and any required prior authorization.",
+  "documentation_requirements": "Order requisition and clinical indication showing positive N. gonorrhoeae NAAT or explicit medical necessity for resistance testing; specimen source and collection date/time; laboratory report with method (e.g., PCR, targeted sequencing), result (presence/absence of gyrA S91F), and interpretation relating to ciprofloxacin susceptibility; performing laboratory CLIA certificate and accession number; ordering provider signature and date. For surveillance or public health testing, include agency authorization or outbreak investigation documentation if applicable.",
+  "common_modifiers": [
+    "90 - Reference laboratory (use when test performed by an outside/reference lab)",
+    "91 - Repeat clinical diagnostic laboratory test (use when repeat testing is performed on same day for quality control/confirmatory reasons)",
+    "QW - CLIA-waived test (unlikely to apply for this high-complexity molecular assay but included for completeness)",
+    "59 - Distinct procedural service (rare; only if payer requires separation from another billed lab service on same day and clinical circumstances support distinct service)"
+  ],
+  "frequency_limitations": "No universal Medicare national frequency limit specific to 0483U; many payers expect testing only when medically necessary—typically once per positive NAAT episode, at baseline for guiding therapy, or if treatment failure/reinfection is suspected. Payers may require documentation that supports repeat testing (treatment failure, new infection, or surveillance needs). Check local coverage determinations and commercial payer policies for specific limits or prior authorization requirements.",
+  "typical_settings": [
+    "Reference laboratory / commercial molecular diagnostics laboratory",
+    "Hospital outpatient laboratory / hospital-based molecular lab",
+    "Public health laboratory (state or local health department)",
+    "Sexual health/STD clinics that send specimens to a contracted reference lab"
+  ]
+}

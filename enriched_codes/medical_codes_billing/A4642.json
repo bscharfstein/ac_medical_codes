@@ -1,0 +1,40 @@
+{
+  "code": "A4642",
+  "short_description": "In111 satumomab",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS A4642 represents the radiopharmaceutical diagnostic agent Indium-111 satumomab (an 111In‑labeled murine monoclonal antibody) supplied per dose for use in radioimmunoscintigraphy/tumor imaging. This HCPCS A‑code is for the drug/agent itself and does not include the imaging procedure, image acquisition, or physician interpretation, which are billed separately.",
+  "clinical_context": "Indium‑111 satumomab is used as a targeted nuclear medicine imaging agent that binds tumor‑associated antigens (historically TAG‑72) to localize primary or metastatic epithelial tumors (most commonly colorectal and ovarian cancers) when conventional imaging is inconclusive or when localization of occult disease is required. Its role is primarily diagnostic — to help detect recurrent or metastatic disease, stage disease in select cases, or guide surgical planning — and it is not a therapeutic agent.",
+  "common_use_cases": [
+    "Localization of suspected recurrent colorectal cancer when CT/MRI/PET results are equivocal and clinical tumor markers (e.g., rising CEA) suggest recurrence.",
+    "Evaluation for occult metastatic disease in a patient with history of ovarian epithelial carcinoma and new pelvic symptoms or imaging findings that are indeterminate.",
+    "Preoperative mapping to help surgeons localize lesions in patients with prior multiple surgeries or when conventional imaging does not clearly define disease extent.",
+    "Problem‑solving study when other nuclear medicine studies (e.g., FDG PET) are inconclusive or not available/contraindicated."
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old man with prior resection of stage II colon adenocarcinoma presents with steadily rising CEA and nondiagnostic pelvic CT; the oncologist orders Indium‑111 satumomab imaging to localize potential recurrent disease prior to planning surgical exploration.",
+    "A 54‑year‑old woman with history of serous ovarian carcinoma has persistent pelvic pain and an indeterminate adnexal mass on ultrasound and CT; Indium‑111 satumomab is requested to better characterize whether this represents recurrent ovarian tumor.",
+    "A patient with multiple prior abdominal surgeries and a new focal liver lesion on MRI that is difficult to biopsy; radioimmunoscintigraphy with Indium‑111 satumomab is performed to assess whether the lesion is metastatic tumor versus postoperative change."
+  ],
+  "related_diagnoses": [
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C20 - Malignant neoplasm of rectum",
+    "C56.9 - Malignant neoplasm of ovary, unspecified",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct (liver metastasis)",
+    "R97.2 - Elevated tumor marker (e.g., rising CEA) — common clinical justification for imaging"
+  ],
+  "billing_considerations": "A4642 is a supply/drug HCPCS code that represents the radiopharmaceutical agent only; the nuclear medicine imaging procedure (technical component) and physician interpretation (professional component) must be billed separately (appropriate CPT nuclear medicine codes). Many payers require prior authorization and supporting documentation of medical necessity (e.g., history of malignancy, rising tumor markers, or equivocal conventional imaging). Common denial reasons include lack of documented malignancy or clinical indication, missing prior authorization, or use for routine surveillance without justification. Check payer policies for whether the agent is covered, if it is considered investigational, and for specific pricing/reimbursement rules. If any portion of a single‑use vial is discarded, some payers require modifier JW (discarded drug) or have specific billing rules for partial doses — verify payer guidance. Do not double‑bill the drug within a single encounter if the imaging CPT already includes a bundled agent per local payer rules.",
+  "documentation_requirements": "Medical record must contain: the specific diagnosis and medical indication for the radiopharmaceutical (e.g., suspected recurrence, rising tumor marker), prior imaging results that justify the study, an explicit written order for Indium‑111 satumomab, informed consent if required, dose administered (activity in millicuries), lot number/expiration and manufacturer, route and time of administration, detailed nuclear medicine imaging protocol (timing of imaging post‑injection, acquisition parameters), the interpreting physician's report with findings and clinical impression, and documentation of any adverse reactions or drug wastage.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/not administered (use if part of a single‑use vial is wasted and payer allows reporting of discarded drug amounts)",
+    "26 - Professional component (used on the CPT imaging/interpretation code when billing the physician interpretation separate from the technical component)",
+    "TC - Technical component (used on the CPT imaging code when billing the facility/technical portion separate from the professional component)",
+    "59 - Distinct procedural service (use sparingly and only when appropriate to indicate a separate, distinct service when another procedure is billed same day and documentation supports separate service)"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer. Many payers (including Medicare contractors) require specific medical necessity documentation for initial and repeat studies; routine surveillance without new clinical findings is frequently denied. Repeated use is typically limited and must be justified by new symptoms, rising tumor markers, or change in clinical status; some local coverage determinations may limit repeat imaging to intervals (e.g., only when clinically necessary) — verify the relevant LCD/NCD and commercial payer policy prior to scheduling.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department",
+    "Freestanding nuclear medicine or diagnostic imaging center",
+    "Academic medical centers/cancer centers",
+    "Large multispecialty clinics with on‑site nuclear medicine capabilities"
+  ]
+}

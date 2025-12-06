@@ -1,0 +1,40 @@
+{
+  "code": "0401U",
+  "short_description": "Crd c hrt ds 9 gen 12 vrnts",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0401U is a proprietary laboratory analysis code that describes a targeted molecular/genetic test for inherited cardiac disease, reporting results for 12 specified variants across 9 genes associated with hereditary cardiac conditions. It represents a lab-performed assay (single-report code) that identifies predetermined pathogenic/likely pathogenic variants used to inform diagnosis, risk stratification, and family cascade testing.",
+  "clinical_context": "This test is used in the evaluation of patients with suspected inherited cardiomyopathies or channelopathies (for example hypertrophic cardiomyopathy, dilated cardiomyopathy, long QT syndrome, or other arrhythmia predisposition syndromes) and for targeted testing of at-risk family members when a known familial variant is suspected. The result can guide clinical management (surveillance, device consideration, medication choices) and genetic counseling/family screening.",
+  "common_use_cases": [
+    "Index patient with unexplained syncope, documented ventricular arrhythmia, or family history of sudden cardiac death where a targeted panel for known variants is appropriate",
+    "Cascade (targeted) testing of a relative when a specific pathogenic variant has been previously identified in the family",
+    "Work-up of a patient with clinical features suspicious for inherited cardiomyopathy or channelopathy when a limited/targeted variant panel (9 genes/12 variants) is clinically indicated",
+    "Pre-test or post-test genetic counseling visit documentation to support medical necessity and interpretation of results"
+  ],
+  "example_scenarios": [
+    "A 22-year-old with exertional syncope and a family history of sudden cardiac death: clinician orders 0401U to detect known pathogenic variants in a focused set of cardiac genes to rapidly assess inherited arrhythmia risk.",
+    "A 38-year-old asymptomatic sibling undergoes targeted testing (0401U) after a first-degree relative was found to carry a pathogenic variant in one of the panel genes, to determine if the sibling carries the same familial variant.",
+    "A patient with newly diagnosed hypertrophic cardiomyopathy and unclear etiology — clinician orders the targeted 9-gene/12-variant assay (0401U) when prior broader panels were nondiagnostic but specific founder/known variants are suspected based on ancestry."
+  ],
+  "related_diagnoses": [
+    "I42.2 Hypertrophic cardiomyopathy",
+    "I42.0 Dilated cardiomyopathy",
+    "I45.81 Long QT syndrome",
+    "I47.2 Ventricular tachycardia",
+    "R55 Syncope and collapse (as a presenting symptom prompting genetic testing)"
+  ],
+  "billing_considerations": "0401U is a PLA/laboratory code reported by the performing laboratory — payment and bundling vary by payer. Verify whether the payer recognizes this PLA code or requires use of alternative molecular codes or modifier conventions. Many payers require prior authorization and documentation of medical necessity (clinical signs, symptoms, or family history). Common denials occur when testing is billed without documentation of phenotype, when testing duplicates previously performed full sequencing, or when payer policy requires a broader or narrower panel. If the performing lab bills both professional and technical components separately, use modifier 26 (professional) and TC (technical) per payer rules; otherwise the lab generally bills globally. For Medicare, confirm Local Coverage Determinations (LCDs) as coverage for targeted genetic tests can be limited or conditional; some payers limit coverage to once per lifetime or only for cascade testing when a known familial variant exists.",
+  "documentation_requirements": "Documented clinical indication (symptoms, phenotype, or family history), specific genes/variants being targeted or rationale for the 9-gene/12-variant panel, informed consent for genetic testing, ordering physician's signed test order, relevant prior genetic test results (if any), documentation of genetic counseling (pre- and/or post-test) when required by payer, specimen type and collection details, and interpretation/medical plan tied to test results.",
+  "common_modifiers": [
+    "26 — Professional component (use only if the laboratory or physician bills separately for interpretation/professional services)",
+    "TC — Technical component (use if only the laboratory portion is billed separately by the performing lab)",
+    "91 — Repeat clinical diagnostic laboratory test (use when the exact same test is repeated on the same day/sample per payer rules; confirm payer acceptance)",
+    "59 or XS — Distinct procedural service (rare; use only if payer requires to indicate a distinct service not normally reported together; ensure appropriate documentation)"
+  ],
+  "frequency_limitations": "Coverage and allowable frequency are payer-dependent. Many commercial and Medicare contractors require demonstration of new clinical indication for repeat testing and may only cover targeted cascade testing once per family member unless clinical changes occur. Prior authorization is commonly required; repeats without new clinical justification are frequently denied.",
+  "typical_settings": [
+    "Reference / commercial molecular diagnostic laboratories",
+    "Hospital-based molecular pathology laboratories",
+    "Cardiology practices with genetic testing coordination (outpatient)",
+    "Inherited cardiovascular disease/genetics clinics and academic medical centers"
+  ]
+}

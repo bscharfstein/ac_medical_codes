@@ -1,0 +1,41 @@
+{
+  "code": "72195",
+  "short_description": "Mri pelvis w/o dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 72195 describes a magnetic resonance imaging (MRI) study of the pelvis performed without intravenous contrast material. The service includes acquisition of multiplanar MR sequences of the pelvic anatomy (bones, muscles, reproductive organs, bladder, rectum and surrounding soft tissues) and a formal radiologist interpretation and report.",
+  "clinical_context": "MRI pelvis without contrast is used to evaluate pelvic pain, masses, suspected neoplasm, congenital anomalies, inflammatory disease, and bony or soft-tissue pathology when noninvasive soft-tissue detail is needed. It is often selected when contrast is contraindicated (e.g., severe contrast allergy or renal insufficiency) or when unenhanced sequences are sufficient for the clinical question. The exam guides diagnosis, staging, surgical planning and follow-up.",
+  "common_use_cases": [
+    "Evaluation of unexplained pelvic pain or pelvic inflammatory disease when initial ultrasound is inconclusive",
+    "Characterization of adnexal or uterine masses identified on ultrasound as a problem-solving (non-contrast) exam when contrast is contraindicated",
+    "Assessment of bony pelvis or soft-tissue lesions (e.g., suspected sacral tumor, pelvic fracture sequelae, or marrow abnormality) that do not require contrast",
+    "Preoperative anatomic mapping in congenital pelvic anomalies or complex gynecologic surgical planning when contrast is not necessary"
+  ],
+  "example_scenarios": [
+    "A 32-year-old woman with chronic cyclic pelvic pain and prior allergic reaction to gadolinium undergoes MRI pelvis without contrast to evaluate for endometriosis and adhesions after a nondiagnostic transvaginal ultrasound.",
+    "A 68-year-old woman with an 8-cm complex adnexal mass on ultrasound and chronic kidney disease (eGFR <30) receives MRI pelvis without contrast to further characterize the lesion because IV gadolinium is contraindicated.",
+    "A 45-year-old patient presents after trauma with localized pelvic bone pain; MRI pelvis without contrast is performed to evaluate suspected stress fracture or bone marrow edema."
+  ],
+  "related_diagnoses": [
+    "R10.2 - Pelvic and perineal pain",
+    "N80.0 - Endometriosis of uterus",
+    "C56.9 - Malignant neoplasm of ovary, unspecified",
+    "N83.20 - Unspecified ovarian cyst (or other adnexal mass)",
+    "M54.5 / localized codes for sacral/pelvic musculoskeletal pain (e.g., sacroiliitis) as clinically appropriate"
+  ],
+  "billing_considerations": "72195 is specifically the MRI pelvis without contrast code. If both non-contrast and contrast-enhanced pelvic MRI sequences are performed during the same encounter, CPT 72197 (MRI pelvis without and with contrast) is reported instead of separately billing 72195 + 72196. The professional (physician interpretive) component and technical component may be billed separately using modifiers 26 and TC where allowed. Prior authorization is commonly required by commercial payers and many Medicare Advantage plans; lack of authorization is a frequent denial. Common denial reasons include insufficient documentation of medical necessity, billing 72195 in addition to 72197, or improper bundling when abdomen and pelvis imaging are performed (payers differ on whether separate reimbursement is allowed). Always check individual payer policies for bundling, coverage of body regions imaged, and frequency rules.",
+  "documentation_requirements": "The record should include: a written order with specific clinical indication/diagnosis and urgency; relevant history and prior imaging results; documentation of contraindications to contrast if contrast is not used (when applicable); precise description of exam performed and sequences; radiologist’s signed interpretation with findings and impressions; date/time of exam; and, for separate billing of professional and technical components, documentation of who performed the acquisition and who interpreted the study. Retained images stored in the PACS and evidence of prior authorization (if required) should also be present.",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when billing only the physician component",
+    "TC - Technical component when billing only facility/equipment portion",
+    "59 (or XU/XS) - Distinct procedural service when separate, unrelated imaging service is performed the same day (use cautiously and follow payer guidance)",
+    "76/77 - Repeat procedure by same/different physician when study is legitimately repeated the same day",
+    "RT/LT - Rarely used (pelvis is midline) but may be required by some payers if laterality applies to a specific structure"
+  ],
+  "frequency_limitations": "No universal national Medicare frequency limit exists for CPT 72195, but local coverage determinations (LCDs) and commercial payers commonly require medical necessity documentation for repeats and may deny studies repeated within a short interval unless a documented change in clinical status exists. Preauthorization requirements are common; failure to obtain required prior authorization is a frequent cause of denial. Review payer-specific policies for exact frequency constraints.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding outpatient imaging center / diagnostic center",
+    "Inpatient hospital setting (inpatient MRI order)",
+    "Ambulatory surgery center or specialty clinics equipped with MRI (less common)"
+  ]
+}

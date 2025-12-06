@@ -1,0 +1,38 @@
+{
+  "code": "0442U",
+  "short_description": "Nfct ds respir nfctj mxa&crp",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0442U is a Proprietary Laboratory Analyses (PLA) code that describes a combined laboratory assay: a multiplex infectious-respiratory pathogen panel performed with a simultaneous quantitative C‑reactive protein (CRP) measurement. The test detects and differentiates multiple respiratory pathogens (viral and/or bacterial targets depending on the specific assay) while providing a CRP result to assist in inflammation/infection assessment and management decisions.",
+  "clinical_context": "This service is used when clinicians need rapid, simultaneous identification of respiratory pathogens together with an inflammation biomarker to help distinguish viral from bacterial infections, guide antibiotic stewardship, and inform triage/level-of-care decisions. It is commonly ordered in acute respiratory illness (fever, cough, dyspnea) presentations in emergency departments, urgent care, outpatient clinics, and for hospital admission evaluation.",
+  "common_use_cases": [
+    "Acute febrile respiratory illness in the emergency department where a rapid multiplex respiratory pathogen result plus CRP is used to guide disposition and need for antibiotics",
+    "Pediatric patient with bronchiolitis/wheezing to identify viral etiology and assess systemic inflammation",
+    "Urgent care assessment of an adult with fever, cough and unclear severity to support decision on empiric antibiotics vs supportive care",
+    "Admission workup for suspected community-acquired pneumonia when rapid pathogen identification and CRP may affect early management"
+  ],
+  "example_scenarios": [
+    "A 55-year-old with 2 days of fever, cough and shortness of breath presents to the ED. The clinician orders a multiplex respiratory panel with CRP to identify influenza vs COVID-19 vs other viral/bacterial pathogens and to measure CRP for assessing inflammatory burden prior to deciding on admission and empiric therapy.",
+    "A 9-month-old infant with cough, poor feeding and wheeze is seen in urgent care. The provider orders the combined respiratory multiplex plus CRP to confirm viral bronchiolitis (e.g., RSV) and to avoid unnecessary antibiotics if CRP is low and viral pathogen is detected."
+  ],
+  "related_diagnoses": [
+    "J06.9 - Acute upper respiratory infection, unspecified",
+    "J20.9 - Acute bronchitis, unspecified",
+    "J12.89 - Other viral pneumonia",
+    "R05 - Cough",
+    "R50.9 - Fever, unspecified"
+  ],
+  "billing_considerations": "0442U is a PLA code and payers frequently have specific coverage policies for PLA tests — many payers require submission of the proprietary test name/manufacturer and may request clinical validation or documentation. Laboratories must bill the PLA code on the claim line (not a generic panel code); the performing lab’s CLIA certification and provider/supplier identifiers must be on file. Common denials arise from lack of documented medical necessity, billing duplicate/overlapping respiratory molecular panels or separate pathogen codes for organisms already covered by the panel, and failure to follow payer-specific prior authorization rules. Modifier 26/TC generally do not apply to clinical laboratory services; do not unbundle CRP or individual pathogen tests if they are part of the single PLA panel. Reimbursement and pricing frequently follow the Clinical Laboratory Fee Schedule (CLFS) or payer-specific contracts for PLA codes, and payment amounts may be limited or non-covered if the test is considered investigational by the payer.",
+  "documentation_requirements": "Medical record must include: indication and clinical signs/symptoms prompting the test (fever, cough, hypoxia, etc.), date/time of specimen collection, specimen type, ordering provider signature, and interpretation/impact on patient care in the clinical note. The laboratory report should contain method, result values (including CRP numeric), and test name/manufacturer. For payer audits, include CLIA certificate number of performing lab, and if required, documentation of medical necessity or prior authorization.",
+  "common_modifiers": [
+    "90 - Reference laboratory service: use when the service was performed by a laboratory other than the billing provider",
+    "91 - Repeat clinical diagnostic laboratory test: use when an exact repeat test is performed on the same day for documented reason (follow payer rules)",
+    "QW - CLIA waived test indicator: only if the specific assay is CLIA-waived (rare for multiplex + CRP); confirm before use"
+  ],
+  "frequency_limitations": "Frequency and medical necessity limits are payer-specific. Medicare and commercial payers may limit coverage to once per illness episode or require justification for repeat testing; repeat testing without documented clinical change is a common denial reason. Preauthorization may be required by some plans, and PLA codes are frequently scrutinized for investigational status — coverage may be denied if the payer considers the combined assay not medically necessary for the presented diagnosis.",
+  "typical_settings": [
+    "Hospital emergency department / hospital outpatient laboratory",
+    "Reference laboratory / commercial molecular lab",
+    "Urgent care clinic (if specimen sent to reference lab)",
+    "Outpatient physician office (if lab has appropriate CLIA certification or sends to reference lab)"
+  ]
+}

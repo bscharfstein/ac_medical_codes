@@ -1,0 +1,40 @@
+{
+  "code": "A9509",
+  "short_description": "Iodine I-123 sod iodide mil",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9509 is an HCPCS Level II code for Iodine I-123 sodium iodide expressed and billed per millicurie (mCi). It represents the radiopharmaceutical agent I-123 sodium iodide used for diagnostic nuclear medicine procedures such as thyroid uptake measurements and thyroid imaging (SPECT or planar) and is billed in addition to the nuclear medicine procedure code.",
+  "clinical_context": "I-123 sodium iodide is administered orally (or rarely intravenously depending on protocol) to evaluate thyroid physiology and morphology by providing gamma emissions suitable for imaging and uptake quantification. This radiopharmaceutical is used to diagnose and characterize hyperthyroidism, evaluate thyroid nodules, perform whole-body or neck scans for differentiated thyroid cancer surveillance, and measure radionuclide uptake for therapy planning.",
+  "common_use_cases": [
+    "Thyroid radionuclide uptake and scan to differentiate causes of hyperthyroidism (e.g., Graves' disease vs toxic nodular disease).",
+    "Evaluation of a solitary thyroid nodule or multinodular goiter to determine functional status (hot vs cold nodule).",
+    "Post-thyroidectomy surveillance or whole-body neck imaging in patients with differentiated thyroid carcinoma.",
+    "Pre-therapy dosimetry or planning prior to radioactive iodine (I-131) therapy when uptake measurements are required."
+  ],
+  "example_scenarios": [
+    "A 42-year-old woman with unexplained weight loss, palpitations and suppressed TSH is referred for a thyroid uptake and scan; I-123 sodium iodide (A9509) is administered and imaging differentiates diffuse increased uptake consistent with Graves' disease.",
+    "A 58-year-old man with a newly palpable thyroid nodule has a thyroid scan ordered; I-123 is given to determine that the nodule is 'cold' prompting fine-needle aspiration biopsy rather than conservative management.",
+    "A 35-year-old woman with history of papillary thyroid carcinoma post-thyroidectomy undergoes an I-123 diagnostic whole-neck scan prior to consideration of I-131 ablation to assess residual functioning thyroid tissue and metastatic uptake."
+  ],
+  "related_diagnoses": [
+    "C73 - Malignant neoplasm of thyroid gland (thyroid cancer surveillance)",
+    "E05.90 - Thyrotoxicosis, unspecified (hyperthyroidism evaluation)",
+    "E04.1 - Nontoxic single thyroid nodule (assessment of nodule function)",
+    "E04.9 - Nontoxic goiter, unspecified",
+    "E07.9 - Disorder of thyroid, unspecified"
+  ],
+  "billing_considerations": "A9509 is a pass-through/supply/ radiopharmaceutical HCPCS code billed per mCi; the number of units billed must match the actual millicuries dispensed/ administered. It is typically billed in addition to the nuclear medicine procedure CPT code for the thyroid scan/uptake; check payer policy for separate reimbursement vs bundling with facility APCs. Common denials arise from mismatched units, lack of documented administration, missing linkage to a billed procedure CPT, billing in an incorrect setting where the drug is bundled into the facility payment, or absent medical necessity for repeat studies. Many payers require the drug's NDC or manufacturer/lot information on claim forms or in supporting documentation. If drug wastage occurs, append appropriate drug-wastage modifiers (see modifiers) per payer rules. Some payers require prior authorization for diagnostic radiopharmaceuticals or limit coverage frequency — verify payer-specific policies before billing.",
+  "documentation_requirements": "The medical record must include a physician order specifying the type and amount (mCi) of I-123 to be administered, clinical indication/diagnosis justifying the study, informed consent when applicable, date/time of administration, route (oral), exact dose actually administered (and amount wasted if any), lot number and manufacturer of the radiopharmaceutical, identity of the individual who prepared/ administered the dose, corresponding nuclear medicine procedure report (images and interpretation), and any pre/post uptake count measurements if an uptake test was performed.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/not administered to any patient (when single-dose vial wastage is discarded; document amount discarded)",
+    "JZ - No drug wastage (when no portion of the drug was discarded)",
+    "TC / 26 - Not applicable to the drug itself but commonly applied to the accompanying imaging procedure: TC for technical component (facility/equipment) and 26 for professional interpretation when procedure billing is split",
+    "59 - Distinct procedural service (rarely used for the radiopharmaceutical itself but may be used on associated procedure codes to indicate distinct services when required by payer)"
+  ],
+  "frequency_limitations": "There is no single national frequency limit for A9509, but most payers, including Medicare, expect studies to be medically necessary; repeat diagnostic I-123 scans should be justified by a change in clinical status, post-therapy surveillance intervals, or new findings. Some commercial plans may limit diagnostic thyroid scans to once per 12 months without additional justification; prior authorization may be required for repeat or high-frequency imaging. Always document medical necessity for repeat administrations.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine / radiology department",
+    "Freestanding outpatient imaging center with nuclear medicine capability",
+    "Physician office-based nuclear medicine practice or endocrine clinic (where licensed to handle radiopharmaceuticals)",
+    "Academic medical center or specialty thyroid clinics with SPECT capability"
+  ]
+}

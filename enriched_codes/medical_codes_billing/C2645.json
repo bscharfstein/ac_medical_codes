@@ -1,0 +1,39 @@
+{
+  "code": "C2645",
+  "short_description": "\"Brachytx planar, p-103\"",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "C2645 is a HCPCS temporary code used to report the supply of a Palladium-103 (Pd-103) planar brachytherapy source (planar implant configuration) for therapeutic radiation delivery. It represents billing for the radioactive source/device used in a planar brachytherapy implant rather than the physician procedure of implantation or planning.",
+  "clinical_context": "Planar brachytherapy places radioactive sources in a flat or surface configuration to deliver high-dose radiation to a localized tumor or surgical bed while limiting dose to adjacent normal tissues. Pd-103 is a low–dose-rate (LDR) isotope used for permanent or temporary implants in select clinical situations (most commonly LDR prostate implants but also for certain surface/planar applications). The coded supply is part of a multidisciplinary radiation oncology treatment that includes imaging, treatment planning, implantation, dosimetry and radiation-safety oversight.",
+  "common_use_cases": [
+    "Supply of Pd-103 seeds or sources for a low–dose-rate prostate brachytherapy implant (when sources are supplied and billed separately from the procedural service)",
+    "Provision of a Pd-103 planar source array for treatment of a superficial or otherwise planar target (e.g., post-excisional margin of a skin/soft-tissue malignancy) when a planar configuration is used",
+    "Billing for Pd-103 source supply in hospital outpatient or outpatient radiation oncology settings where the source is reported as a separate device or implant supply under OPPS",
+    "Situations where the radioactive source is replaced or provided as part of a staged brachytherapy course and the payer requires reporting of the supply"
+  ],
+  "example_scenarios": [
+    "A 66-year-old man with low-risk localized prostate cancer undergoes LDR brachytherapy. The radiation oncology clinic implants Pd-103 seeds. The facility bills C2645 to report the Pd-103 source supply in addition to the implantation/professional procedure codes.",
+    "A patient with a superficial post-surgical tumor bed on the oral mucosa receives a planar Pd-103 implant delivered via a surface applicator. The outpatient hospital bills C2645 for the Pd-103 planar source device used during the treatment."
+  ],
+  "related_diagnoses": [
+    "C61 — Malignant neoplasm of prostate",
+    "C44._ — Other and unspecified malignant neoplasm of skin (e.g., superficial tumors where surface/planar brachytherapy may be used)",
+    "C00–C14 range — Malignant neoplasms of lip, oral cavity and pharynx (select superficial lesions)",
+    "C53 — Malignant neoplasm of cervix uteri (select cases where brachytherapy is indicated and planar techniques are used as part of care)"
+  ],
+  "billing_considerations": "C-codes for brachytherapy sources usually represent the supply/device (technical component) and are often paid under hospital outpatient prospective payment systems (OPPS). Common pitfalls: (1) attempting to bill the source supply separately when the payer bundles the source cost into the brachytherapy procedure/CPT payment; (2) missing or incorrect linkage between the source supply (C2645) and the procedural CPT/ICD claim lines; (3) failing to follow payer-specific policy for C-code use (some payers require different HCPCS or will deny C-codes outside of OPPS); (4) not obtaining prior authorization when required by the payer; (5) incorrect billing of both source supply and implant procedure when payer considers them inclusive. Always check current Medicare OPPS and individual payer guidance for whether C2645 is payable and whether it is packaged or separately payable.",
+  "documentation_requirements": "Medical record must document the indication for brachytherapy, informed consent, isotope type (Palladium-103), number of sources/seeds or planar sources used, activity per source (mCi or MBq), total implanted activity, lot numbers/identifiers of radioactive sources, date/time of implantation, radiation treatment plan/dosimetry (prescription dose, target volumes, dose distribution), physician and radiation safety officer signatures, any imaging used for placement verification, and documentation of disposal/return of unused sources when applicable.",
+  "common_modifiers": [
+    "None specifically required for the supply C-code in many cases; however:",
+    "26 — Professional component (used on associated professional service lines when applicable)",
+    "TC — Technical component (used on facility or technical service lines when applicable)",
+    "RT / LT — Laterality modifiers if payer requires laterality reporting for a particular implant site",
+    "59 — Distinct procedural service (rare; only when distinct and supported by documentation to indicate separate services)"
+  ],
+  "frequency_limitations": "Medicare and other payers may limit payment to one supply charge per implant episode or may consider the source cost bundled into the global brachytherapy payment. Some payers require prior authorization or documentation that demonstrates medical necessity for brachytherapy with Pd-103. Rebilling for replacement of sources or staged implants must be supported by documentation and payer policy; duplicate submissions or routine multiple billing without clear medical necessity are common denial reasons.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department (OPPS)",
+    "Freestanding radiation oncology clinics that bill facility charges",
+    "Ambulatory surgery centers (when they support brachytherapy procedures and payer allows C-code billing)",
+    "Inpatient hospitals (rarely, when brachytherapy is performed during an inpatient stay and sources are billed as facility supplies)"
+  ]
+}

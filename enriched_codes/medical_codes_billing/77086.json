@@ -1,0 +1,39 @@
+{
+  "code": "77086",
+  "short_description": "Fracture assessment via dxa",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 77086 describes a fracture assessment performed using dual-energy X-ray absorptiometry (DXA) technology (commonly a vertebral fracture assessment, VFA). The code covers acquisition, interpretation, and a written report of the DXA-based fracture (vertebral) imaging study.",
+  "clinical_context": "This service is used to detect prevalent vertebral compression fractures and other vertebral deformities that may not be clinically obvious; it supplements bone mineral density (BMD) testing to refine fracture risk assessment and to guide osteoporosis management. VFA is commonly employed when there is clinical suspicion of vertebral fracture (height loss, acute or chronic back pain), in patients on long‑term glucocorticoids, or when BMD results and fracture risk are discordant.",
+  "common_use_cases": [
+    "Patient with recent height loss or progressive kyphosis to evaluate for vertebral compression fractures",
+    "Older patient with low BMD (osteopenia) where detection of a vertebral fracture would change management (start osteoporosis therapy)",
+    "Patient on long‑term systemic corticosteroids being evaluated for secondary fracture risk",
+    "Follow-up imaging for new or worsening back pain in a patient with known osteoporosis to identify acute or subacute vertebral fractures"
+  ],
+  "example_scenarios": [
+    "A 72‑year‑old woman with a T‑score of −2.3 on DXA and reported 2 cm loss of height over the past year. A VFA (77086) is ordered to look for previously unrecognized vertebral compression fractures that would upstage her fracture risk.",
+    "A 65‑year‑old man on chronic prednisone for interstitial lung disease presents with acute mid‑back pain after coughing. The clinician orders a DXA vertebral fracture assessment (77086) in addition to BMD to evaluate for vertebral fracture.",
+    "A 68‑year‑old postmenopausal woman with known osteoporosis and new back pain. Provider requests VFA to evaluate whether a recent vertebral compression fracture has occurred and to document for treatment decisions."
+  ],
+  "related_diagnoses": [
+    "M81.0 — Age‑related osteoporosis without current pathological fracture",
+    "M80 (category) — Osteoporosis with current pathological fracture",
+    "M48.5x — Collapsed vertebra (vertebral compression) (site‑specific subcodes)",
+    "Z79.52 — Long term (current) use of systemic corticosteroids",
+    "Z87.310 — Personal history of (healed) osteoporosis fracture"
+  ],
+  "billing_considerations": "77086 includes interpretation and report; it may be billed separately when a VFA is performed in addition to a DXA BMD study (e.g., 77080/77081) but payers differ on bundling—verify payer policy. Use of 26/TC is appropriate when professional and technical components are split. Common denials occur for lack of documented medical necessity (e.g., using 77086 as a routine screening without indication) or when frequency rules for DXA are exceeded. Some payers consider VFA part of the DXA session and may require it to be billed with/alongside the primary DXA code or may deny if not documented as additive. Check local LCD/NCD and commercial payer policies for coverage specifics.",
+  "documentation_requirements": "Document clinical indication (height loss, new/worsening back pain, history of prior vertebral fracture, long‑term steroid use, reason VFA is needed beyond BMD), date and site of service, imaging technique and images obtained, comparison to prior imaging when available, detailed interpretation describing presence/absence and level(s) of vertebral deformity or fracture, and the interpreting clinician's name and signature. If performed same day as BMD, document that VFA was medically necessary and distinct from the BMD measurement.",
+  "common_modifiers": [
+    "26 — Professional component (when only interpretation/reporting is billed by physician)",
+    "TC — Technical component (when the imaging facility bills only the equipment/technologist portion)",
+    "59 or XS — Distinct procedural service when payer requires separation of services performed the same day (use carefully per payer guidance)"
+  ],
+  "frequency_limitations": "Medicare generally covers DXA BMD testing (77080/77081) at intervals of roughly every 24 months unless medical necessity justifies earlier testing (e.g., recent fracture, recent therapy change, or other clinical circumstances). VFA (77086) is typically allowed when clinically indicated; many payers require documentation supporting increased frequency beyond routine surveillance. Always check payer‑specific LCD/NCD and commercial policies for numeric frequency limits and allowable indications.",
+  "typical_settings": [
+    "Hospital outpatient radiology/imaging department",
+    "Freestanding imaging centers",
+    "Physician offices with certified DXA equipment",
+    "Bone density clinics/osteoporosis centers"
+  ]
+}

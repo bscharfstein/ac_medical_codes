@@ -1,0 +1,39 @@
+{
+  "code": "77790",
+  "short_description": "Radiation handling",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77790 describes charges for special handling of radioactive sources or radiopharmaceuticals related to therapeutic radiation procedures when that handling is not already included in the primary radiation therapy or brachytherapy procedure. It is intended to capture discrete activities such as preparation, transport, receipt/return and disposal of radioactive materials and any radiation-safety processes specifically required for a therapeutic procedure.",
+  "clinical_context": "This service is performed when therapy requires specialized handling of radioactive materials (sealed sources or therapeutic radiopharmaceuticals) beyond routine radiation treatment delivery. It supports brachytherapy (e.g., HDR/LDR source management), therapeutic radioisotope administration and the radiation-safety tasks that protect patients and staff. Proper handling is integral to safe, effective delivery of the prescribed therapeutic radiation dose and regulatory compliance.",
+  "common_use_cases": [
+    "Preparation, packaging and receipt of a high-dose-rate (HDR) brachytherapy afterloader source prior to a brachytherapy procedure when those tasks are not bundled into the brachytherapy code",
+    "Physical transport/return and logging of sealed brachytherapy sources (temporary or permanent) between storage, treatment suite, and vendor when billed separately",
+    "Special handling and on-site preparation of a therapeutic radiopharmaceutical (for example, I-131 or Y-90 microspheres) when the handling tasks exceed what is included in the drug administration code",
+    "Disposal/documentation of radioactive waste and source decay monitoring associated with a therapeutic procedure when not included in other radiation therapy services"
+  ],
+  "example_scenarios": [
+    "A 68-year-old man undergoing HDR prostate brachytherapy: the radiation oncology team receives an afterloader source from an external vendor and performs source inventory, calibration check and radiation safety checks before treatment — facility bills 77790 to reflect the separate handling tasks not included in the brachytherapy technical service.",
+    "A 55-year-old woman scheduled for radioiodine ablation for thyroid cancer: the nuclear medicine team prepares, measures and documents the therapeutic I-131 dose, completes radiation safety counseling and arranges specialized transport and disposal procedures — 77790 billed if payer allows separate reporting for the handling activities.",
+    "An ocular melanoma patient receiving a sealed plaque brachytherapy implant: the clinic documents receipt, sterilization/handling and return of the radioactive plaque and associated chain-of-custody and disposal procedures — 77790 reported when these tasks are not bundled."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "C50.9 - Malignant neoplasm of breast, unspecified",
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung",
+    "C73 - Malignant neoplasm of thyroid gland (e.g., I-131 therapy)",
+    "C71.9 - Malignant neoplasm of brain, unspecified (brain brachytherapy or stereotactic-related handling)"
+  ],
+  "billing_considerations": "Many payers treat 77790 as an add-on or non-covered/bundled line because handling is frequently considered part of the technical component of radiation/brachytherapy services; always check payer-specific policies and local coverage determinations (LCDs). In hospital outpatient billing the costs may be packaged into APC payments. Common denial reasons include: lack of documentation showing the handling was distinct and not included in the primary radiation/brachytherapy service, billing when the payer explicitly bundles the handling into the primary code, and failure to obtain prior authorization for therapeutic radiopharmaceuticals. If billed separately, ensure units and dates match the documented handling events and that the charge isn’t duplicative of charges billed by a vendor or supplier.",
+  "documentation_requirements": "Medical record must document the specific handling activities (what was handled, why, and by whom), date/time of receipt/return/transport, source/radiopharmaceutical identifiers (lot/serial numbers and isotope), dosimetry/calibration checks, radiation safety officer (RSO) or qualified staff sign-off, chain-of-custody logs, disposal or decay-storage records if applicable, and clinical justification that these services were necessary and distinct from routine treatment delivery.",
+  "common_modifiers": [
+    "Modifier 59 or X{E,S,U} (e.g., -59, -XE, -XS, -XU) — when payer requires demonstration that handling was distinct/separate from other procedures (use cautiously and per payer guidance)",
+    "Modifier -GA/-GZ (for Medicare Advanced Beneficiary Notice/noncoverage communications) — when applicable for noncovered services or beneficiary liability situations",
+    "Do not routinely use -TC/-26 unless payer specifically requires splitting professional/technical components for this service (most radiation-handling charges are facility/technical in nature)"
+  ],
+  "frequency_limitations": "No universal CPT frequency limit, but most payers will only allow separate payment when the activity is not included in another billed radiation therapy or brachytherapy service for the same episode. Repeated billing on the same date without clear discrete handling events is likely to be denied. Many payers require prior authorization for therapeutic radiopharmaceuticals; absence of authorization may lead to denial.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology or nuclear medicine departments",
+    "Freestanding radiation oncology centers and brachytherapy suites",
+    "Ambulatory surgery centers (for implant procedures)",
+    "Inpatient hospital settings when therapy and source handling occur during an admission"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "93356",
+  "short_description": "Myocrd strain img spckl trck",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 93356 describes myocardial strain imaging using speckle-tracking analysis performed on transthoracic echocardiographic data. It represents a quantitative post-processing or real-time analytic service that measures myocardial deformation (for example global longitudinal, circumferential, and/or radial strain) to assess regional and global left ventricular function, reported in addition to the base transthoracic echocardiogram when performed.",
+  "clinical_context": "Speckle-tracking myocardial strain analysis is used to detect subclinical ventricular dysfunction, quantify regional wall mechanics after ischemia or infarction, and monitor cardiotoxicity from chemotherapy. It augments conventional measures such as LVEF by providing sensitive, reproducible indices (eg, global longitudinal strain) that help guide diagnosis, prognosis, and management decisions in cardiology.",
+  "common_use_cases": [
+    "Baseline and serial monitoring of patients receiving potentially cardiotoxic chemotherapy (eg, anthracyclines, HER2 inhibitors) to detect early ventricular dysfunction.",
+    "Assessment of myocardial function after acute myocardial infarction to quantify regional strain abnormalities and refine prognosis.",
+    "Evaluation of unexplained dyspnea or suspected cardiomyopathy to detect subclinical systolic dysfunction not apparent from ejection fraction alone.",
+    "Differentiation of athlete’s heart vs early cardiomyopathy or assessment of valve disease impact on myocardial mechanics.",
+    "Serial follow-up in heart failure patients to assess changes in myocardial performance beyond standard EF measurements."
+  ],
+  "example_scenarios": [
+    "A 55-year-old woman starting trastuzumab for breast cancer has a baseline transthoracic echo with speckle-tracking strain (93356) to document global longitudinal strain before therapy; repeat testing is planned during therapy to detect subclinical decline.",
+    "A 67-year-old man admitted for acute inferior STEMI receives a transthoracic echocardiogram with speckle-tracking analysis (93356) to quantify regional strain abnormalities and assist in risk stratification and post-MI management.",
+    "A 48-year-old patient with a mildly reduced LVEF on routine echo undergoes speckle-tracking (93356) to determine whether there is diffuse subclinical systolic dysfunction that could influence medical therapy choices."
+  ],
+  "related_diagnoses": [
+    "I50.9 - Heart failure, unspecified",
+    "I21.9 - Acute myocardial infarction, unspecified",
+    "I42.0 - Dilated cardiomyopathy",
+    "Z51.11 - Encounter for antineoplastic chemotherapy (for baseline/monitoring related to cardiotoxicity)",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris"
+  ],
+  "billing_considerations": "93356 is typically reported in conjunction with a transthoracic echocardiogram (eg, complete or limited TTE CPT codes) rather than as a standalone procedure; many payers consider it an add-on analytic/reporting service. Verify payer policy: some payers reimburse 93356 only when medical necessity is documented (eg, chemotherapy monitoring, post-MI evaluation) and may deny as investigational for routine screening. Common denials arise from lack of a primary echo code on the claim, absent medical necessity documentation, missing or incomplete strain values in the report, or when performed solely for research without documented clinical indication. Always check local coverage determinations (LCDs) and commercial payer bulletins for coverage criteria and bundling rules.",
+  "documentation_requirements": "The record should include the clinical indication for strain analysis, the associated transthoracic echo report (CPT for the base study), strain analysis method/software used (vendor and version if applicable), numeric strain results (eg, global longitudinal strain with %), comparison to prior studies if available, interpreting physician's narrative interpretation and clinical correlation, date/time of study, and the signature of the interpreting physician. If performed for chemotherapy monitoring, document oncology regimen and monitoring schedule/need.",
+  "common_modifiers": [
+    "26 - Professional component: use when reporting the professional (interpretation) portion if technical component is billed separately.",
+    "TC - Technical component: use when the facility or imaging center bills only the technical/performing portion.",
+    "76/77 - Repeat procedure by same/different physician: use when same imaging service (including strain analysis) is repeated during same encounter for medical necessity (document reason).",
+    "59 - Distinct procedural service: rarely appropriate; use only if payer allows and documentation supports a distinct and separate service from other imaging sessions."
+  ],
+  "frequency_limitations": "There is no universal CPT-defined frequency limit, but many payers (including Medicare contractors through LCDs) require demonstration of medical necessity for repeat testing and may limit routine repeat 93356 evaluations (eg, more frequent than once per 3–12 months) unless a new clinical event or change in management is documented. For chemotherapy monitoring, common protocols require baseline and interval testing at defined cycles — document oncology protocol and clinical justification.",
+  "typical_settings": [
+    "Hospital inpatient echocardiography lab",
+    "Hospital outpatient imaging department",
+    "Freestanding cardiology or echocardiography clinics",
+    "Ambulatory imaging centers / diagnostic imaging offices"
+  ]
+}

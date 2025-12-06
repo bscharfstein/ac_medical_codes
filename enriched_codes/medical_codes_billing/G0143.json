@@ -1,0 +1,37 @@
+{
+  "code": "G0143",
+  "short_description": "\"Scr c/v cyto,thinlayer,rescr\"",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "G0143 is an HCPCS screening laboratory code used for cervical or vaginal cytology performed using a thin-layer (liquid-based) preparation that is a rescreen (secondary review) of previously prepared screening material. It specifically represents a screening Pap (cervical/vaginal cytology) technique performed on a thin-layer specimen where a rescreen is performed as part of laboratory quality control or clinical follow-up.",
+  "clinical_context": "This service is performed as part of cervical cancer screening and early detection of pre-cancerous cellular changes caused by HPV or other etiologies. Rescreening thin-layer cytology can be used for quality assurance, to resolve borderline/indeterminate findings, or to ensure accuracy of an initially negative or equivocal result; its role is to improve detection of atypical or malignant cells and guide further management such as repeat testing, HPV testing, or colposcopy.",
+  "common_use_cases": [
+    "Routine cervical cancer screening specimen prepared with a liquid-based (thin-layer) method that requires a laboratory rescreen for QA or due to borderline initial interpretation.",
+    "Laboratory quality control rescreen after an initial negative or low-grade result as part of the laboratory’s rescreening protocol.",
+    "Rescreening performed when the initial thin-layer slide returns an equivocal/indeterminate result and further review is ordered before issuing a final report.",
+    "Follow-up rescreen after a repeat order from the clinician requesting review of the original thin-layer specimen (e.g., clinical concern despite an initial negative report)."
+  ],
+  "example_scenarios": [
+    "A 34-year-old woman presents for routine well-woman care. A liquid-based Pap (ThinPrep) is collected. The lab’s QA protocol calls for 10% rescreening of negative thin-layer slides; the laboratory performs a rescreen and bills G0143 for the rescreen service.",
+    "A 45-year-old woman has a liquid-based Pap with cytology reported as ASC-US. The cytotechnologist requests a rescreen of the original thin-layer slide for confirmation before issuing a final report — the lab performs the rescreen and uses G0143 to report the rescreening procedure."
+  ],
+  "related_diagnoses": [
+    "Z12.4 - Encounter for screening for malignant neoplasm of cervix",
+    "R87.610 - Atypical squamous cells of undetermined significance (ASC-US) on cytologic smear",
+    "N87.0 - Mild cervical dysplasia (CIN I)",
+    "N72 - Cervicitis and endocervicitis"
+  ],
+  "billing_considerations": "Confirm payer policy before billing. Some payers may require CPT cytology codes (88141-88175) instead of G-codes or may deny G-code submissions if CPT equivalents are expected. Frequent denials occur when the diagnosis does not support screening (e.g., missing Z12.4), when the specimen is unsatisfactory, or when documentation does not support a rescreen vs. a repeat/new collection. Ensure the service is not billed in duplicate with the initial cytology test; many payers consider rescreening bundled into the initial test unless specifically allowed. Medicare and other carriers may have specific coverage/frequency rules and may require modifiers (see modifiers section) or lab-to-lab billing indicators; check individual Medicare Administrative Contractor (MAC) and commercial payer guidance.",
+  "documentation_requirements": "Medical record must document specimen source (cervical/vaginal), collection method (liquid-based/thin-layer), date and time of collection, indication (screening or follow-up), the laboratory report including initial result and reason for rescreen, signature of interpreting cytotechnologist/pathologist, and any orders or clinician notes requesting rescreen or explaining clinical concern. Maintain lab QA logs if rescreen performed under a QA protocol.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (use when test performed and billed through a reference lab)",
+    "91 - Repeat clinical diagnostic laboratory test (if payer recognizes this modifier for repeated testing)",
+    "59 - Distinct procedural service (rare; only if rescreen is separately identifiable and payer allows separate payment)"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer. Routine cervical cancer screening intervals generally follow clinical guidelines (e.g., Pap every 3 years for ages 21–65 or Pap+HPV co-testing every 5 years for ages 30–65); payers may limit payment for routine screening to those intervals and may require documented medical necessity for more frequent testing or rescreening. Medicare contractors and commercial carriers may have specific policies on rescreen billing and may only allow rescreen when performed as part of documented QA protocols or when clinically warranted.",
+  "typical_settings": [
+    "Physician office (specimen collection) with referral to an independent/outpatient laboratory for cytology processing",
+    "Independent clinical laboratory or hospital outreach laboratory (performing thin-layer processing and rescreen)",
+    "Hospital outpatient laboratory or pathology department",
+    "Community health centers/FQHCs with specimens sent to a central lab"
+  ]
+}

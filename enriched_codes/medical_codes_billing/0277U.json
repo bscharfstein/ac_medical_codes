@@ -1,0 +1,37 @@
+{
+  "code": "0277U",
+  "short_description": "Hem gen pltlt funcj do 40",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0277U is a Proprietary Laboratory Analyses (PLA) code for a laboratory-developed platelet function assay marketed under a specific proprietary name. The test measures platelet functional response (platelet aggregation/activation) using the vendor’s specified method and reporting algorithm (the short description suggests a hem/platelet–genotype or platelet function assay tied to a 40-unit/parameter testing protocol).",
+  "clinical_context": "Platelet function assays are used to evaluate bleeding symptoms with a normal platelet count, to assess congenital platelet function disorders, and to monitor the effectiveness or residual effect of antiplatelet therapy (for example P2Y12 inhibitors). Results help guide clinical decisions such as reversal of antiplatelet therapy prior to procedures, further hematology workup, or targeted therapy for bleeding disorders.",
+  "common_use_cases": [
+    "Evaluation of a patient with mucocutaneous bleeding (easy bruising/epistaxis) and otherwise normal platelet count",
+    "Assessment of platelet function to determine residual effect of antiplatelet agents (e.g., before urgent surgery or invasive procedure)",
+    "Workup of suspected inherited platelet function disorder when initial screening tests (CBC, PT/INR, aPTT) are non-diagnostic",
+    "Follow-up testing after initiation or change of antiplatelet therapy to assess responsiveness or resistance"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient on clopidogrel presents for expedited hip fracture repair; treating team orders a platelet function assay to determine if platelet inhibition persists and to guide timing of surgery.",
+    "A 16-year-old with a lifelong history of frequent nosebleeds and easy bruising has normal platelet count and coagulation panel; the hematologist orders the proprietary platelet function test to evaluate for a congenital platelet function disorder."
+  ],
+  "related_diagnoses": [
+    "D69.3 - Immune thrombocytopenic purpura (ITP) (used when bleeding/platelet dysfunction suspected)",
+    "D69.6 - Thrombocytopenia, unspecified (when platelet dysfunction is part of the differential)",
+    "R58 - Hemorrhage, not elsewhere classified (acute bleeding prompting platelet function assessment)",
+    "Z79.82 - Long term (current) use of antiplatelet/antithrombotic drugs (when monitoring therapy effect)"
+  ],
+  "billing_considerations": "0277U is a PLA (proprietary) laboratory code. Coverage, pricing, and payer edits vary by insurer: many commercial payers and Medicare contractors require evidence of medical necessity and may review clinical documentation prior to payment. Common denial reasons include lack of documented indication, billing when an alternative covered platelet function test was available, or billing without required preauthorization for proprietary assays. Check payer policy for whether PLA codes are recognized, whether a specific LOINC/CPT crosswalk is required, and if the test is payable only through a reference lab. Avoid bundling errors: this represents a single lab test; do not also bill routine CBC (unless separately performed and documented) as part of the same draw without clear documentation. For Medicare, some PLA codes have specific MAC instructions—verify local coverage determinations.",
+  "documentation_requirements": "Order or signed physician request with specific clinical indication and relevant history (bleeding symptoms, perioperative antiplatelet management, monitoring therapy). Medication list with antiplatelet/anticoagulant agents and last dose/time. Specimen type, date/time collected and received, method or kit name (proprietary test name), and laboratory report with numeric/qualitative results and interpretation. Documentation of how results impacted patient management (e.g., surgery delayed, therapy changed) supports medical necessity for payers.",
+  "common_modifiers": [
+    "26 (Professional component) — when billing only the professional interpretation/reporting component and payer requires separation",
+    "TC (Technical component) — when billing only the laboratory/technical component (rare for reference labs but applicable if separated)",
+    "59 (Distinct procedural service) — only when another unrelated service is billed on same day and documentation justifies distinct service (use with caution)"
+  ],
+  "frequency_limitations": "No universally mandated Medicare frequency rule for PLA codes; frequency is determined by medical necessity. Payers commonly limit repeat testing unless there is a defined clinical change (e.g., new bleeding event, change in antiplatelet therapy, pre-procedural reassessment). Some payers require prior authorization or limit testing to specific clinical scenarios—check local payer policies.",
+  "typical_settings": [
+    "Reference clinical laboratory / commercial specialty lab",
+    "Hospital outpatient laboratory or inpatient hospital laboratory",
+    "Hematology clinic-associated laboratory (sent to a reference lab)",
+    "Large academic medical center clinical lab"
+  ]
+}

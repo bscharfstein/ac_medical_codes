@@ -1,0 +1,47 @@
+{
+  "code": "0176U",
+  "short_description": "Cdtb&vinculin igg antb ia",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0176U describes an immunoassay for IgG antibodies to CdtB (cytolethal distending toxin B) and vinculin. The test is a laboratory blood assay intended to detect host antibodies associated with post-infectious, diarrhea-predominant irritable bowel syndrome (IBS-D) and to help distinguish IBS-D from inflammatory bowel disease (IBD) or other causes of chronic diarrhea.",
+  "clinical_context": "This serologic panel is used in the diagnostic evaluation of patients with chronic or recurrent diarrhea or suspected IBS-D, particularly when a post-infectious etiology is suspected. Positive anti-CdtB and anti-vinculin IgG results have been associated with post-infectious IBS and can be used as a noninvasive adjunct to clinical assessment and exclusionary testing (e.g., stool studies, colonoscopy) to support an IBS-D diagnosis.",
+  "common_use_cases": [
+    "Workup of chronic or recurrent diarrhea where IBS-D is a diagnostic consideration after initial stool testing is negative",
+    "Evaluation of suspected post-infectious IBS following a documented enteric infection (e.g., Campylobacter) when symptoms persist",
+    "Adjunct testing to support differentiation between IBS-D and inflammatory bowel disease in outpatient GI evaluation",
+    "Situations where a noninvasive biomarker may reduce need for invasive testing (e.g., to support clinical diagnosis prior to colonoscopy)"
+  ],
+  "example_scenarios": [
+    "A 32-year-old patient with a 6-month history of frequent loose stools and crampy abdominal pain that began after an episode of acute bacterial gastroenteritis; stool infectious workup is negative and the clinician orders anti-CdtB/vinculin IgG to support a diagnosis of postinfectious IBS-D.",
+    "A 45-year-old patient with intermittent diarrhea and abdominal pain; prior colonoscopy was unrevealing and fecal calprotectin was normal. The gastroenterologist orders the CdtB & vinculin IgG immunoassay as an adjunctive test to distinguish IBS-D from IBD."
+  ],
+  "related_diagnoses": [
+    "K58.0 - Irritable bowel syndrome with diarrhea (IBS-D)",
+    "K58.9 - Irritable bowel syndrome, unspecified",
+    "R19.7 - Diarrhea, unspecified",
+    "A04.5 - Campylobacter enteritis (post-infectious context often associated)",
+    "K52.9 - Noninfective gastroenteritis and colitis, unspecified"
+  ],
+  "billing_considerations": "0176U is a proprietary/temporary laboratory (U) code that should be billed by the performing laboratory. Verify payer policy: many private payers and Medicare contractors consider CdtB/vinculin testing investigational or experimental for routine IBS diagnosis and may deny without specific medical necessity documentation. Common denials arise from lack of supporting diagnosis codes, incomplete documentation of prior diagnostic evaluation (e.g., stool studies, exclusion of IBD), or when ordered for screening rather than diagnostic evaluation. Ensure claims include the performing lab's CLIA number and that billing follows the lab's payer enrollment rules. Check for payer-specific prior authorization or coverage criteria before ordering.",
+  "documentation_requirements": "Include the test order with clinical indication, presenting symptoms (diarrhea frequency/duration, abdominal pain), relevant prior evaluations (stool infectious studies, fecal calprotectin, colonoscopy/biopsy results if performed), and rationale for testing (e.g., suspected post-infectious IBS vs IBD). Retain the laboratory report with result interpretation in the medical record and document how the result influenced clinical management. For payer audits, provide evidence that noninvasive and/or standard evaluations were performed and that the test was ordered to answer a specific diagnostic question.",
+  "common_modifiers": [
+    {
+      "modifier": "TC",
+      "when_to_use": "If the billing entity is reporting only the technical component (rare for reference labs that bill the complete test); use when split billing between technical and professional components applies and payer accepts it."
+    },
+    {
+      "modifier": "26",
+      "when_to_use": "If a physician or pathologist bills only the professional interpretation component of the assay and the payer allows split billing (uncommon for immunoassays that are usually billed complete by the performing lab)."
+    },
+    {
+      "modifier": "59",
+      "when_to_use": "Use to indicate a distinct procedural service only in rare situations where another service on the same date could be mistaken as bundled; include strong documentation to support separate, distinct testing necessity."
+    }
+  ],
+  "frequency_limitations": "There is no universally applied CPT-based national frequency edit for 0176U; frequency and coverage are payer-specific. Many payers limit repeat testing to clinical change or new symptoms and may require documentation that prior results no longer apply. Medicare and some commercial plans may deem routine or repeated use as not medically necessary without clear justification.",
+  "typical_settings": [
+    "Reference/central clinical laboratory (commercial molecular or specialty lab)",
+    "Hospital outpatient laboratory that sends specimen to a reference lab",
+    "Gastroenterology outpatient clinic (specimen collected and sent out)",
+    "Independent diagnostic testing facility (IDTF) or community laboratory"
+  ]
+}

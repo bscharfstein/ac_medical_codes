@@ -1,0 +1,39 @@
+{
+  "code": "G0471",
+  "short_description": "Ven blood coll snf/hha",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "G0471 is a Medicare HCPCS G‑code used to report collection of venous blood by venipuncture performed in certain non‑laboratory institutional settings (commonly skilled nursing facility or home health) when the specimen is collected for transfer to an external laboratory for testing. It represents the actual specimen collection procedure (venipuncture) and does not report the laboratory testing performed on the specimen.",
+  "clinical_context": "Venous blood collection by venipuncture is performed to obtain specimens for diagnostic laboratory testing (e.g., chemistry panels, hematology, infectious disease testing) that guide diagnosis, monitoring, and treatment decisions. In the SNF/HHA/home setting the service allows clinical teams to obtain blood draws when the patient cannot present to a laboratory or outpatient phlebotomy site, enabling continuity of care, monitoring of chronic conditions, and evaluation of acute changes.",
+  "common_use_cases": [
+    "Home health nurse performs a venous blood draw at a patient’s home and sends specimens to an outside reference laboratory for processing.",
+    "Skilled nursing facility staff draw venous blood for routine monitoring labs (BMP, CBC) and specimens are couriered to an independent lab.",
+    "Patient in a long‑term care facility requires lab testing following a change in condition; facility staff perform venipuncture and forward the specimens to the lab contracted by the facility."
+  ],
+  "example_scenarios": [
+    "An 82‑year‑old SNF resident with heart failure has increasing shortness of breath. The facility nurse collects a venous blood specimen for BNP and basic metabolic panel and sends it to the facility’s outside lab — the nurse documents the collection and the facility bills G0471 for the venipuncture.",
+    "A homebound diabetic patient receiving Medicare home health has a physician order for HbA1c and basic metabolic panel. A visiting home health nurse performs venipuncture in the home and forwards the samples to a reference lab; the agency bills G0471 for the collection portion.",
+    "A resident in a long‑term care facility falls and has signs of possible infection. Facility staff obtain venous blood for CBC and blood culture and submit the specimens to an off‑site lab; the facility documents the draw and bills G0471 for the specimen collection."
+  ],
+  "related_diagnoses": [
+    "E11.9 (Type 2 diabetes mellitus without complications) — for monitoring labs",
+    "I10 (Essential (primary) hypertension) — routine metabolic monitoring",
+    "R73.03 (Prediabetes) or R73.9 (Abnormal glucose) — glucose/HbA1c testing",
+    "N39.0 (Urinary tract infection) or R65.20 (Severe sepsis) — acute evaluation requiring labs",
+    "D50.9 (Iron deficiency anemia, unspecified) or other anemia diagnoses — CBC testing"
+  ],
+  "billing_considerations": "Verify payer policy before billing: many non‑Medicare payers expect CPT 36415 (collection of venous blood by venipuncture) rather than G0471; G0471 is a Medicare/Medicaid G‑code frequently used for SNF/HHA collections. Do not bill G0471 if the laboratory performing the test also performed the phlebotomy at their site (the lab may include collection in its fee) or when collection is bundled into another payable service. Check SNF consolidated billing and Medicare Part A rules — some services for inpatient SNF stays may be included in facility PPS and cannot be separately billed to Medicare Part B. Common denials arise from: duplicate billing (also billing CPT 36415 or billing both facility and testing lab for the same draw), missing physician order, missing documentation of who performed the draw, and billing when the lab product includes collection. If an E/M or other distinct service is reported on the same date, use appropriate modifiers and documentation to support separate billing.",
+  "documentation_requirements": "Medical record must include: date/time of venipuncture, identity and credentials of the person who performed the draw, explicit physician/provider lab order(s) authorizing the tests, specimens collected (type and number), destination laboratory, specimen labeling and handling details, reason for collection/clinical indication, any patient consent or refusal notes, and chain‑of‑custody if required (e.g., for legal/toxicology tests). If billing separately on the same day as other services, document the medically necessary, separate nature of each service.",
+  "common_modifiers": [
+    "25 — when a significant, separately identifiable E/M is performed by the same provider on the same day as the collection (document medical necessity and distinctness).",
+    "59 or XS/XE/XU — to indicate a distinct procedural service when multiple procedures on the same day might be considered bundled (use payer guidance for appropriate modifier selection).",
+    "76 / 77 — for repeat procedures (repeat collection by same or different provider) when clinically necessary and allowed by payer rules.",
+    "91 — for repeat clinical diagnostic laboratory test (for repeat lab test reporting; may be applied to lab test CPTs rather than the collection code depending on payer)."
+  ],
+  "frequency_limitations": "Medicare and other payers may limit payment to one venipuncture collection per date of service per patient unless multiple, medically necessary, distinct specimens are drawn for different tests or reasons — documentation must support additional draws. Verify local Part B rules and carrier medical policies; SNF consolidated billing rules or home health consolidated payments may restrict separate billing. Some payers require that collection be ordered and medically necessary; routine or screening draws without documentation of necessity may be denied.",
+  "typical_settings": [
+    "Skilled nursing facility (SNF)",
+    "Home health agency (HHA) / patient’s home",
+    "Long‑term care / nursing home",
+    "Outpatient clinic or physician office when facility staff collect specimens for an outside lab"
+  ]
+}

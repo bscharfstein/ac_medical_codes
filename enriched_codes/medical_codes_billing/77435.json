@@ -1,0 +1,40 @@
+{
+  "code": "77435",
+  "short_description": "Sbrt management",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77435 describes stereotactic body radiation therapy (SBRT) treatment management for a course of SBRT. It represents the physician’s management services for high‑precision, image‑guided, ablative external beam radiation therapy delivered to extracranial targets and is typically reported once per course of SBRT (not per fraction).",
+  "clinical_context": "SBRT is used to deliver very conformal, high biologic dose radiation in a small number of fractions to well‑defined extracranial tumors or oligometastatic lesions while minimizing dose to surrounding normal tissues. This code captures the physician’s overall management responsibilities for target definition verification, treatment plan approval, on‑treatment assessments and image guidance specific to SBRT and is indicated when SBRT is medically necessary for tumor control or palliation.",
+  "common_use_cases": [
+    "Definitive SBRT for early‑stage, medically inoperable non‑small cell lung cancer (peripheral lesion)",
+    "SBRT for a limited number of liver metastases to achieve local control",
+    "Palliative/oligometastatic SBRT to spinal or paraspinal metastatic lesions for pain control or neurologic symptom prevention",
+    "SBRT for primary renal or adrenal lesions when ablation/surgery is contraindicated"
+  ],
+  "example_scenarios": [
+    "A 72‑year‑old with a solitary 2.5 cm peripheral non‑small cell lung cancer who is not a surgical candidate undergoes CT simulation, SBRT plan with 54 Gy in 3 fractions. The radiation oncologist documents target volumes, approves the plan, oversees daily image guidance and charts on‑treatment evaluations — bill 77435 once for the SBRT course.",
+    "A 58‑year‑old with a single 3 cm liver metastasis receives SBRT 45 Gy in 5 fractions; physician documents immobilization technique, motion management (respiratory gating), plan approval, and daily cone‑beam CT verification — 77435 billed for the course.",
+    "A 65‑year‑old with painful T10 vertebral metastasis treated with SBRT 24 Gy in 1 fraction; radiation oncologist documents spinal cord constraints, image guidance workflow, on‑treatment assessment and follow‑up plan — 77435 billed for SBRT management."
+  ],
+  "related_diagnoses": [
+    "C34.x – Malignant neoplasm of bronchus and lung (e.g., early-stage NSCLC)",
+    "C78.7 – Secondary malignant neoplasm of liver",
+    "C79.5 – Secondary malignant neoplasm of bone and bone marrow (spinal metastases)",
+    "C61 – Malignant neoplasm of prostate (SBRT primary or salvage therapy)",
+    "Z51.0 – Encounter for antineoplastic radiation therapy (supporting service code)"
+  ],
+  "billing_considerations": "77435 is intended to be reported once per SBRT course (not per fraction); billing it per fraction may result in denials. Payers vary on whether certain image‑guidance, simulation, physics, or dosimetry services are separately reportable or bundled into the SBRT package—check payer policy and local coverage determinations (LCDs). Prior authorization is commonly required for SBRT; common denials arise from lack of documentation demonstrating medical necessity (e.g., no tumor size/location, no prior therapies), billing duplicate codes for the same service, or billing the code more than once per course. When both physician and facility bill, use appropriate professional/technical component reporting (see modifiers).",
+  "documentation_requirements": "Medical record should include: indication and medical necessity for SBRT (diagnosis, imaging showing target), consent, simulation details (immobilization, motion management), target volumes (GTV/CTV/PTV) and dose/fractionation, treatment plan approval and dose‑volume histogram constraints (esp. normal tissue constraints), physics/dosimetry review (if performed), daily image guidance/verification records, on‑treatment visit notes, and follow‑up assessments. Retain dates showing course start and completion and any modifications to the plan.",
+  "common_modifiers": [
+    "26 — Professional component (use when physician bills for professional services separate from facility)",
+    "TC — Technical component (use when facility bills for the technical portion and physician bills separately)",
+    "59 (or X{EPS} modifiers: XE, XS, XP) — Distinct procedural service (rare; use cautiously and only when another distinct service is legitimately separate and supported by documentation)",
+    "CAUTION: RT/LT modifiers generally not applicable because SBRT is usually site‑specific; use only if payer requires laterality reporting and documentation supports it."
+  ],
+  "frequency_limitations": "Medicare and many commercial payers expect 77435 to be billed once per SBRT course (regardless of number of fractions). Payers often require prior authorization and documentation of medical necessity (e.g., tumor size, location, prior therapies). Local Coverage Determinations (LCDs) or medical policy may set specific indications and exclusion criteria; verify payer‑specific limits before billing.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology center or clinic",
+    "Academic medical center / tertiary care facility",
+    "Ambulatory surgical center with specialized radiation oncology capabilities (less common)"
+  ]
+}

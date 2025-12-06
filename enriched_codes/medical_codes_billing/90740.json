@@ -1,0 +1,38 @@
+{
+  "code": "90740",
+  "short_description": "Hepb vacc 3 dose immunsup im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 90740 is the vaccine product code for the hepatitis B (HBV) vaccine, adolescent or adult dosage, given as a 3-dose schedule specifically tailored for immunosuppressed patients; the code describes the vaccine product itself (intramuscular). This code documents provision of the HBV vaccine product (not the administration service) and is reported once per vaccine dose given in the immunization series.",
+  "clinical_context": "Hepatitis B vaccination for immunosuppressed patients is performed to prevent hepatitis B virus infection in individuals whose immune response may be impaired by disease or therapy (e.g., HIV, organ transplantation, chemotherapy, chronic immunosuppressive drugs). Because immunosuppressed patients often have lower seroconversion rates, they may follow an altered schedule or dosing strategy and may require post-vaccination serologic testing (anti-HBs) to confirm immunity.",
+  "common_use_cases": [
+    "Adult patient with HIV infection receiving HBV vaccine using the immunosuppressed 3-dose schedule",
+    "Pre-transplant evaluation: liver or kidney transplant candidate receives HBV vaccine due to planned immunosuppression",
+    "Patient about to start chronic immunosuppressive therapy (e.g., biologic TNF inhibitors for rheumatoid arthritis) who needs HBV immunization",
+    "Oncology patient receiving chemotherapy who requires HBV vaccination because of increased risk"
+  ],
+  "example_scenarios": [
+    "A 52-year-old man with rheumatoid arthritis will begin treatment with a TNF-alpha inhibitor; the clinician administers the hepatitis B vaccine product (90740) intramuscularly today as dose 1 of the 3-dose immunosuppressed schedule and documents plan for doses at 1 and 6 months.",
+    "A 40-year-old woman with newly diagnosed HIV (CD4 250) receives the HBV vaccine product (90740) in clinic as part of prevention; anti-HBs will be checked after series completion to confirm response.",
+    "A 60-year-old patient listed for renal transplant receives the immunosuppressed 3-dose HBV vaccine (90740) series in the transplant clinic; documentation includes transplant status and plan for follow-up dosing and titer check."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization (commonly used when no specific disease code applies)",
+    "B20 - Human immunodeficiency virus [HIV] disease (indication for immunosuppressed schedule)",
+    "Z94.0 - Kidney transplant status (or other Z94.x transplant status codes indicating post-transplant immunosuppression)",
+    "Z51.11 - Encounter for antineoplastic chemotherapy (patients on chemo are often immunosuppressed)"
+  ],
+  "billing_considerations": "90740 represents the vaccine product only; administration must be reported separately (e.g., 90460/90461 when counseling is provided for patients ≤18 years, or 90471/90472 for adults/children when counseling is not separately reported). Verify payer vaccine coverage rules: Medicare Part B covers hepatitis B vaccine for certain high-risk groups (e.g., ESRD/dialysis) but many adult HBV vaccine claims fall under Part D or commercial vaccine policies — check payer-specific indications and bundling rules. Common denials: missing or incorrect administration code, using Z23 without documentation of medical necessity when payer requires a high-risk diagnosis, billing duplicate product codes for the same dose, or lack of proof of medical necessity for the immunosuppressed schedule. For dialysis patients a different vaccine/dosing schedule (and sometimes a different CPT/HICPCS product code) and payer rules may apply.",
+  "documentation_requirements": "Record vaccine product name/manufacturer, lot number, expiration date, dose, route (IM), anatomical site (right/left deltoid), date/time of administration, VIS date given and who provided it, name/credentials of administering clinician, indication for immunosuppressed schedule (e.g., diagnosis, current chemotherapy, transplant status, immunosuppressive medications), plan for subsequent doses and serologic testing (anti-HBs) if applicable, and separate documentation of any counseling if billing vaccine counseling codes (90460/90461).",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable E/M on the same day (use when an E/M is performed in addition to vaccine administration and meets criteria)",
+    "59 - Distinct procedural service (rare; use cautiously and per payer rules when another distinct service is provided at the same visit)",
+    "RT / LT - Right/Left (used to indicate the injection site when required by payer or facility documentation)"
+  ],
+  "frequency_limitations": "The standard HBV immunization for immunosuppressed adults is a 3-dose series (commonly 0, 1, and 6 months); documentation must support medical necessity for repeated series or doses. Payers may limit coverage to specific high-risk groups (check Medicare Part B policy and commercial plan rules). Some patients (e.g., dialysis) may follow a different dosing schedule and require specific payer documentation; many payers require evidence of immunosuppression or risk status for coverage of the immunosuppressed schedule.",
+  "typical_settings": [
+    "Physician office (primary care, infectious disease, transplant clinics)",
+    "Hospital outpatient clinic / specialty clinics (oncology, transplant, HIV clinics)",
+    "Dialysis centers or nephrology clinics (for patients with ESRD when indicated)",
+    "Public health or community vaccination clinics when authorized to administer adult/special-risk schedules"
+  ]
+}

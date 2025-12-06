@@ -1,0 +1,39 @@
+{
+  "code": "0339U",
+  "short_description": "Onc prst8 mrna hoxc6 & dlx1",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0339U is a Category III (temporary) CPT code that describes a clinical laboratory molecular test measuring expression of prostate-associated mRNA markers HOXC6 and DLX1. The assay quantifies these gene transcripts (typically from urine or prostate tissue) to provide information that can aid in detection, risk stratification, or management decisions related to prostate cancer.",
+  "clinical_context": "This molecular diagnostic test is used in the evaluation of men with suspected or known prostate cancer to improve risk assessment beyond PSA and clinical parameters. It can be used to help decide whether to perform an initial or repeat prostate biopsy, to refine cancer risk classification for men considering active surveillance, or to support other diagnostic decisions when standard tests (PSA, DRE, MRI, prior biopsy) leave uncertainty.",
+  "common_use_cases": [
+    "Patient with elevated PSA and equivocal MRI/DRE where clinician wants additional molecular risk information before proceeding to biopsy.",
+    "Patient with prior negative prostate biopsy but persistent elevated PSA to help determine need for repeat biopsy.",
+    "Men with newly diagnosed clinically low–risk prostate cancer considering active surveillance where molecular markers may influence treatment choice.",
+    "Adjunct testing when clinical and imaging risk stratification are discordant (e.g., low clinical risk but concerning molecular signature)."
+  ],
+  "example_scenarios": [
+    "62-year-old male with PSA 6.2 ng/mL and PIRADS 3 lesion on prostate MRI; urologist orders 0339U (HOXC6 & DLX1 mRNA) on urine to help decide whether to proceed to targeted biopsy.",
+    "67-year-old male with prior negative transrectal biopsy and persistent PSA elevation (5.8 → 6.3 ng/mL); molecular assay for HOXC6/DLX1 ordered to assess probability of missed clinically significant cancer and guide repeat biopsy decision.",
+    "70-year-old male diagnosed with Gleason 3+3 (grade group 1) prostate cancer considering active surveillance; clinician orders the assay to refine risk estimate and counsel on surveillance versus definitive therapy."
+  ],
+  "related_diagnoses": [
+    "R97.2 - Elevated prostate specific antigen [PSA]",
+    "C61 - Malignant neoplasm of prostate",
+    "Z12.5 - Encounter for screening for malignant neoplasm of prostate",
+    "N40.0 - Benign prostate hyperplasia (if associated evaluation of PSA changes)",
+    "Z85.46 - Personal history of malignant neoplasm of prostate (surveillance/recurrence evaluation)"
+  ],
+  "billing_considerations": "0339U is a temporary Category III code; payer coverage varies and many commercial and public payers consider such emerging molecular tests investigational unless specific medical necessity criteria are met. Before billing: check payer-specific molecular test policies and local coverage determinations; obtain prior authorization when required. Common reasons for denial include lack of documented medical necessity (missing PSA values, absence of prior biopsy/imaging documentation), use of an incorrect CPT or molecular pathology code (some labs may still bill proprietary/plA or molecular CPT codes), and failure to indicate specimen type or that the performing lab is CLIA-certified. Because Category III codes can change or be retired, confirm current billing guidance and reimbursement rates; some laboratories bill under a different test-specific PLA code or use molecular pathology CPT codes—verify with the performing lab to avoid miscoding and claims denial. Bundling: the test is generally billed separately as a standalone molecular diagnostic; ensure it is not incorrectly bundled with pathology interpretation or other lab panels when payer policy disallows separate payment.",
+  "documentation_requirements": "Medical record must show the clinical indication and medical necessity (e.g., recent PSA values, DRE findings, MRI results or prior biopsy reports), the ordering provider's signed order, specimen type and collection date, the full lab report with quantitative results and interpretation, and documentation of how the result influenced management (e.g., decision to biopsy, choose active surveillance, or pursue treatment). The laboratory must be CLIA-certified; keep proof of CLIA certification and any lab validation reports available for audit. If payer requires, retain prior authorization approval and corresponding clinical notes supporting the request.",
+  "common_modifiers": [
+    "90 - Reference laboratory (use when test is performed by an outside reference lab billed separately)",
+    "91 - Repeat clinical diagnostic laboratory test (use when the same test is legitimately repeated and payer allows repeats)",
+    "59 - Distinct procedural service (rare; only if another distinct diagnostic test/procedure is performed the same day and payer requires separation)"
+  ],
+  "frequency_limitations": "There is no universally accepted national frequency rule for 0339U; many payers limit payment to a single test per diagnostic episode or require documentation supporting repeat testing (e.g., significant clinical change). Medicare and many commercial payers may deem the test investigational and deny coverage unless local coverage determinations or specific policy language permit use. Always check payer-specific frequency policies and obtain prior authorization when required.",
+  "typical_settings": [
+    "Reference or specialty molecular pathology laboratory (CLIA-certified)",
+    "Hospital outpatient laboratory (specimen sent to reference lab)",
+    "Urology clinic with specimen collection and send-out to commercial lab",
+    "Academic medical center pathology/molecular diagnostics lab"
+  ]
+}

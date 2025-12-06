@@ -1,0 +1,39 @@
+{
+  "code": "0539U",
+  "short_description": "Onc sol tumor cfctdna 152gen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0539U is a proprietary laboratory (PLA) code for a targeted next‑generation sequencing assay that analyzes circulating tumor (cell‑free) DNA (ctDNA) across a 152‑gene oncology panel. The service covers extraction and sequencing of plasma cfDNA to detect somatic genomic alterations (single nucleotide variants, indels, copy number changes, and selected fusions) used to guide cancer therapy selection, resistance testing, and disease monitoring.",
+  "clinical_context": "This ctDNA 152‑gene panel is ordered when molecular profiling is needed but tissue is unavailable, insufficient, or when a less invasive test is preferred; it supports detection of actionable mutations, resistance mechanisms, and tumor heterogeneity in patients with known or suspected malignancy. It plays a role in precision oncology for selection of targeted therapies, identification of clinical trial eligibility, and serial monitoring of treatment response or emerging resistance.",
+  "common_use_cases": [
+    "Initial molecular profiling in a patient with metastatic solid tumor when tissue biopsy is unavailable or insufficient",
+    "Evaluation for actionable mutations in advanced non‑small cell lung cancer, colorectal cancer, breast cancer, or other solid tumors to guide targeted therapy",
+    "Investigation of acquired resistance mutations after progression on targeted therapy to inform next‑line treatment",
+    "Serial monitoring of ctDNA to assess treatment response or detect molecular relapse/ minimal residual disease in high‑risk patients"
+  ],
+  "example_scenarios": [
+    "A 67‑year‑old with newly diagnosed metastatic non‑small cell lung cancer (NSCLC) has insufficient tissue for NGS; the oncologist orders the 152‑gene ctDNA panel to identify EGFR, ALK, ROS1, or other actionable alterations to determine first‑line targeted therapy.",
+    "A 58‑year‑old with metastatic colorectal cancer progressing on anti‑EGFR therapy: the clinician orders the ctDNA 152‑gene test to detect emergent RAS or other resistance mutations to guide switching therapy.",
+    "A 45‑year‑old with resected stage II colon cancer with rising tumor markers and equivocal imaging: the clinician orders the plasma ctDNA panel to evaluate for molecular evidence of recurrence (minimal residual disease) to support treatment decisions."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung (NSCLC)",
+    "C18.9 - Malignant neoplasm of colon, unspecified (colorectal cancer)",
+    "C50.919 - Malignant neoplasm of unspecified site of unspecified female breast (breast cancer)",
+    "C61 - Malignant neoplasm of prostate (prostate cancer)",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct (metastatic disease)"
+  ],
+  "billing_considerations": "PLA (U) codes are billed by the performing laboratory; many commercial payers and Medicare have variable coverage policies for plasma ctDNA—coverage often limited to specific indications (e.g., FDA‑approved companion diagnostic uses or when tissue testing is not feasible). Common denials occur for lack of documented medical necessity, duplicate testing, screening/surveillance without supporting evidence, or when a payer requires prior tissue NGS first. Verify whether the specific 152‑gene test is FDA‑cleared/approved or covered by local Medicare Administrative Contractor (MAC) or MolDx policy; some payers require preauthorization and will deny if the test is not on their covered test list.",
+  "documentation_requirements": "Medical record must document the clinical indication (diagnosis and stage), reason for choosing plasma ctDNA vs tissue (e.g., unavailable/insufficient tissue or contraindication to biopsy), prior molecular test results if relevant, current or planned systemic therapies (to justify testing for actionable/resistance mutations), signed test order with specimen type and date, and the laboratory report filed in the chart. For surveillance/MRD uses, include rationale and how results will change management.",
+  "common_modifiers": [
+    "TC - Technical component (if billing entity separates technical and professional components; typically the performing lab bills both)",
+    "26 - Professional component (use only if physician bills the interpretation separate from the performing lab)",
+    "90 - Reference laboratory (used if a billing provider is submitting charges on behalf of an outside/reference lab; many labs bill directly so 90 is not commonly used)",
+    "91 - Repeat clinical diagnostic laboratory test (used when an identical test is repeated on the same date; use sparingly and per payer rules)"
+  ],
+  "frequency_limitations": "No universal Medicare national frequency limit for PLA ctDNA panels; however, many payers limit repeat testing to clinically justified intervals (commonly only once at baseline and repeated upon progression or significant change in clinical status). Payers often require evidence of medical necessity for repeats (e.g., therapy change, clinical progression, or new symptoms). Preauthorization and payer‑specific policies (MolDx LCDs) may impose additional limits.",
+  "typical_settings": [
+    "Reference/central clinical molecular laboratory (specimen collected in outpatient/oncology clinic and sent to lab)",
+    "Hospital outpatient phlebotomy or outpatient infusion/oncology clinic (sample collection site)",
+    "Academic medical center or cancer center where ordering oncologist coordinates testing"
+  ]
+}

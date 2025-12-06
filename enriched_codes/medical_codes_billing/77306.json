@@ -1,0 +1,37 @@
+{
+  "code": "77306",
+  "short_description": "Telethx isodose plan simple",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77306 describes the creation of a teletherapy (external beam) isodose plan for a simple treatment course. It covers the planning activity that produces isodose distributions and dose calculations for straightforward beam arrangements (single field or simple opposed fields) used to guide delivery of external beam radiation therapy.",
+  "clinical_context": "This service is performed during radiation therapy treatment planning to translate physician directives (target volumes, dose/fractionation) into calculated dose distributions that ensure prescribed dose to the target while limiting normal tissue exposure. It is used for external beam radiation when beam geometry and dosimetry are straightforward and do not require advanced 3-D conformal or intensity-modulated techniques.",
+  "common_use_cases": [
+    "Palliative radiotherapy for painful bone metastasis using a single direct field",
+    "Whole brain radiotherapy using two opposed lateral fields for metastatic brain disease",
+    "Simple post-operative chest wall radiation using two tangential opposed fields for early-stage breast cancer",
+    "Superficial skin lesion treated with a single en face electron field"
+  ],
+  "example_scenarios": [
+    "An 72-year-old with a painful lytic femoral metastasis receiving a single direct external beam field (single-fraction palliative course). The dosimetrist produces an isodose plan showing target coverage and adjacent normal tissue dose — CPT 77306 is billed.",
+    "A 65-year-old with newly diagnosed metastatic small cell lung cancer receives whole brain radiotherapy for brain metastases using two opposed lateral fields; the dosimetrist prepares simple isodose distributions and dose calculations for the course — CPT 77306 is appropriate."
+  ],
+  "related_diagnoses": [
+    "C79.51 - Secondary malignant neoplasm of bone",
+    "C71.9 - Malignant neoplasm of brain, unspecified",
+    "C50.9 - Malignant neoplasm of breast, unspecified",
+    "C44.9 - Malignant neoplasm of skin, unspecified"
+  ],
+  "billing_considerations": "77306 is reported for simple teletherapy isodose planning and should be selected only when the complexity meets the CPT definition of \"simple\" (see payer-specific definitions). Only one level of isodose planning (simple, intermediate, or complex) should be reported per course (do not report 77306 and 77307/77308 for the same course). Some payers bundle treatment planning into global radiation therapy bundles or facility payment and may not separately reimburse 77306; others require it to be billed by the facility or the physician/physics group depending on who performed the service. Common denials arise from: missing documentation of plan complexity, duplicate billing for the same course, or billing when planning is considered part of a global package. Verify payer rules for professional (26) vs technical (TC) component reporting; many physics/planning services are billed by the facility, while some payers allow physician or physics contractor billing for the professional component.",
+  "documentation_requirements": "Medical record must include: physician prescription (target, total dose, fractionation), simulation records (immobilization, imaging used), isodose distribution images or printouts, calculation worksheets or computer-generated dose reports, beam parameters (energy, field sizes, SSD/SSD or SAD, wedges/blocks as applicable), identification of target and critical structures, date of plan creation, name and credentials of planner and supervising radiation oncologist, and evidence of plan review/approval by the radiation oncologist.",
+  "common_modifiers": [
+    "26 - Professional component (when payer distinguishes/permits separate professional component reporting for the planning service and the physician/physicist is billing for the professional work)",
+    "TC - Technical component (when facility bills for the technical portion of planning services if payer allows split billing)",
+    "59 or XU - Distinct procedural service (rare; use only when 77306 represents a distinct service not usually reported together with another closely related radiation planning code, and payer policy supports modifier use)"
+  ],
+  "frequency_limitations": "Typically billed once per course of radiation therapy for that course’s planning complexity. Medicare and many commercial payers require medical necessity documentation and will not pay multiple 77306 charges for the same continuous course; do not bill again for minor replans unless payer-specific policy permits reimbursement for repeat planning and documentation supports a new plan (e.g., major change in treatment fields or intent). Always check individual payer policies for bundling into treatment delivery codes or global packages.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology center/clinic",
+    "Academic medical center radiation oncology service",
+    "Ambulatory surgical center (if radiation therapy services provided)"
+  ]
+}

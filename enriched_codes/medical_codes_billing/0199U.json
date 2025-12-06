@@ -1,0 +1,39 @@
+{
+  "code": "0199U",
+  "short_description": "Sc gnotyp ermap exons 4 12",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0199U is a proprietary laboratory (PLA) code for targeted molecular genotyping of the ERMAP gene covering exons 4–12 to determine Scianna (Sc) blood group antigen genotype/alleles. The test sequences or interrogates defined ERMAP loci to predict antigen expression for transfusion compatibility and immunohematology workups.",
+  "clinical_context": "This genotyping assay is used in transfusion medicine and immunohematology when serologic typing is inconclusive, when patients have alloantibodies or a history of transfusion reactions, or when extended antigen matching is required (for example, chronically transfused patients). Determining ERMAP genotype helps guide selection of compatible blood products, manage hemolytic transfusion reactions, and assess risk for hemolytic disease of the fetus/newborn related to Scianna antigens.",
+  "common_use_cases": [
+    "Patient with an unexplained positive antibody screen or panreactivity where serologic identification of a Scianna antibody is suspected or cannot be resolved by serology.",
+    "Pretransfusion workup for chronically transfused patients (e.g., sickle cell disease, thalassemia) requiring extended antigen matching to avoid alloimmunization.",
+    "Donor or recipient antigen typing when serologic reagents for Scianna antigens are unavailable or unreliable.",
+    "Evaluation after a suspected hemolytic transfusion reaction to identify recipient-donor antigen incompatibility related to ERMAP/Scianna antigens."
+  ],
+  "example_scenarios": [
+    "A 28-year-old woman with sickle cell disease receiving chronic transfusions develops a new, panreactive antibody on the indirect antiglobulin test. Serologic workup is inconclusive; ERMAP exons 4–12 genotyping (0199U) is ordered to determine Scianna genotype and guide antigen‑matched blood selection.",
+    "A transfused inpatient experiences hemolysis and a suspected delayed hemolytic transfusion reaction. The blood bank performs ERMAP genotyping on the patient and the implicated donor unit to detect a Scianna antigen mismatch that could explain the reaction.",
+    "A prenatal patient with a prior child affected by hemolytic disease of the newborn and unclear antibody specificity has molecular typing of ERMAP exons 4–12 to assess fetal/neonate risk for Scianna‑related hemolysis when serologic typing is limited."
+  ],
+  "related_diagnoses": [
+    "D57.0 - Sickle-cell anemia with crisis (patients often require extended antigen matching due to chronic transfusion)",
+    "D56.1 - Thalassemia (transfusion-dependent thalassemia patients requiring antigen matching)",
+    "D59.9 - Hemolytic anemia, unspecified (investigation of hemolysis etiologies, including alloimmune causes)",
+    "T80.2XXA - Hemolytic transfusion reaction, initial encounter (post‑transfusion hemolysis requiring immunohematology workup)"
+  ],
+  "billing_considerations": "0199U is a PLA (U) code and payers treat it as a specific molecular/genotyping laboratory service; reimbursement and coverage vary by payer. Check payer policies and any applicable Local Coverage Determinations (LCDs) for molecular immunohematology testing. Common denials occur for lack of documented medical necessity (no prior serologic workup, antibody identification, or transfusion history), missing ordering provider information, or when testing is considered investigational by the payer. Genotyping is usually billed separately from standard serologic ABO/Rh and antibody screens; ensure not to inappropriately bundle if payer considers molecular testing part of a broader panel. When testing is performed by a reference lab, use modifier 90 per payer rules if required and follow payer rules for reporting professional (26) vs technical (TC) components if the lab splits them.",
+  "documentation_requirements": "Medical record must include: clinical indication/medical necessity (e.g., positive/inconclusive antibody screen, suspected transfusion reaction, chronic transfusion requirement), previous serologic testing results (ABO/Rh, antibody identification, DAT), date and type of specimen, ordering provider signature, and the laboratory report with method, results (genotype and predicted phenotype), interpretation and implications for transfusion/donor selection. Retain communication documenting how results changed management (e.g., selection of antigen‑negative units).",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: used when the performing lab is a reference lab and payer requires designation.",
+    "91 - Repeat clinical diagnostic laboratory test: used for multiple repeat testing on same day when appropriate and payer allows.",
+    "26 / TC - Professional component (26) / Technical component (TC): may be used if the lab bills components separately (confirm payer policy before use).",
+    "59 - Distinct procedural service: rarely used; only when a separate distinct service is performed the same day and documentation supports distinctness."
+  ],
+  "frequency_limitations": "There is no universal Medicare frequency edit specifically for ERMAP genotyping; many payers will cover genotyping once per transfusion episode or once per lifetime unless there is a new clinical indication (new antibody, transfusion reaction, or donor testing). Prior authorization may be required by some commercial payers. Repeat testing is commonly denied without documentation of a change in clinical status or reason for retest.",
+  "typical_settings": [
+    "Hospital blood bank / transfusion medicine laboratory (inpatient and outpatient hospital settings)",
+    "Reference molecular diagnostic laboratory specializing in immunohematology",
+    "Academic medical centers with transfusion services",
+    "Specialty clinics managing chronically transfused patients (e.g., sickle cell centers)"
+  ]
+}

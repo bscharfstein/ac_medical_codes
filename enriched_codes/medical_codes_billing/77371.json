@@ -1,0 +1,41 @@
+{
+  "code": "77371",
+  "short_description": "Srs multisource",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77371 describes the delivery of stereotactic radiosurgery (SRS) using a multisource device (commonly a Gamma Knife system that uses multiple cobalt sources) and is reported for the treatment delivery portion of an SRS session. It represents the technical service of precisely delivering a high, single-fraction (or limited-fraction) focused radiation dose to intracranial target(s) and does not by itself represent planning, simulation, or separate image guidance services unless those services are specifically billed and documented.",
+  "clinical_context": "SRS is performed to ablate or control intracranial lesions with high precision while minimizing dose to surrounding normal brain. Typical indications include small brain metastases, certain benign intracranial tumors (e.g., vestibular schwannoma, meningioma), functional targets such as for trigeminal neuralgia, and vascular lesions like arteriovenous malformations when surgery is not preferred. SRS plays a role when a noninvasive alternative to open surgery or whole-brain radiation is desired, offering short treatment courses with focused high-dose therapy.",
+  "common_use_cases": [
+    "Single-fraction radiosurgical treatment of a solitary brain metastasis using Gamma Knife",
+    "SRS for small benign intracranial tumors (e.g., vestibular schwannoma or meningioma) in a patient who is a poor surgical candidate",
+    "Radiosurgical treatment for medically refractory trigeminal neuralgia targeting the root entry zone",
+    "SRS for a cerebral arteriovenous malformation to reduce nidus size/risk of hemorrhage when surgery/embolization not feasible"
+  ],
+  "example_scenarios": [
+    "A 64-year-old patient with a 2.2 cm lung cancer metastasis to the left frontal lobe, confirmed on MRI and discussed at tumor board; patient receives a single-session Gamma Knife SRS—77371 billed for the treatment delivery.",
+    "A 48-year-old with an arteriovenous malformation in the right temporal lobe deemed high risk for open resection; multidisciplinary team recommends Gamma Knife SRS to the nidus—77371 used for the session delivery with documentation of target volumes and dose.",
+    "A 57-year-old with recurrent trigeminal neuralgia refractory to medication and prior percutaneous procedures; the neurosurgeon and radiation oncologist deliver focused Gamma Knife SRS to the trigeminal root entry zone—77371 billed for the delivery."
+  ],
+  "related_diagnoses": [
+    "C79.31 - Secondary malignant neoplasm of brain",
+    "C71.9 - Malignant neoplasm of brain, unspecified",
+    "D33.3 - Benign neoplasm of brain, unspecified (e.g., meningioma, schwannoma)",
+    "G50.0 - Trigeminal neuralgia",
+    "D35.2 - Benign neoplasm of pituitary gland (pituitary adenoma)"
+  ],
+  "billing_considerations": "77371 typically represents the treatment delivery (technical component) of multisource SRS; payers often separate out and require separate billing and documentation for simulation/planning, dosimetry, and physician interpretation. Verify whether the payer considers 77371 inclusive of image guidance or immobilization charges—many payers bundle certain RT delivery-related services while others allow separate claims. Common denials occur for lack of documented medical necessity (e.g., lesion size/number not appropriate for SRS), missing treatment planning records, missing imaging to define targets, or billing the code more than allowable units or billing both SRS delivery and another conflicting radiation delivery code for the same session. Prior authorization is commonly required; check payer-specific Gamma Knife/SRS policies for limits on number of lesions, lesion size, and frequency.",
+  "documentation_requirements": "Documentation should include the clinical indication and medical necessity (history, symptoms), diagnostic imaging with lesion measurements (MRI/CT), multidisciplinary or treatment planning notes, explicit target volumes and prescribed dose/fractionation, immobilization/frame use or frameless system details, machine and technique (e.g., Gamma Knife multisource), physician treatment plan and approval, daily delivery record (including isocenter data/shot lists as applicable), motion/position verification images, and patient consent. Keep QA records and device-specific treatment logs readily available for audit.",
+  "common_modifiers": [
+    "26 - Professional component (when only physician interpretation/planning is billed separately)",
+    "TC - Technical component (when the facility bills only the technical delivery)",
+    "59 - Distinct procedural service (when delivery is distinct from other procedures billed the same day, use cautiously and only when documentation supports separate service)",
+    "76 / 77 - Repeat procedure by same / different provider (if the same service is repeated same day or on another date, as allowed)",
+    "53 - Discontinued procedure (if the treatment was started but aborted prior to completion)"
+  ],
+  "frequency_limitations": "Many payers require prior authorization and limit SRS to specific clinical indications, maximum lesion size (often ≤3–4 cm per lesion depending on policy), and sometimes a maximum number of lesions per course (policies vary; some cap number of targets or require separate justification for multiple lesions). Medicare/local coverage determinations may impose documentation and frequency rules. Re-treatment of the same lesion typically requires justification and documentation of interval imaging and clinical rationale.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology or Gamma Knife centers",
+    "Academic medical centers with neurosurgery/rad oncology programs",
+    "Specialized radiosurgery clinics (occasionally within larger ambulatory treatment centers)"
+  ]
+}

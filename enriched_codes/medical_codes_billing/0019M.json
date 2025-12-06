@@ -1,0 +1,41 @@
+{
+  "code": "0019M",
+  "short_description": "Cv ds plasma alys prtn bmrk",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0019M represents a clinical laboratory assay for one or more plasma protein biomarkers associated with cardiovascular disease (CVD). The code is used to report quantitative analysis of plasma proteins used for risk stratification, prognosis, or therapeutic monitoring related to cardiovascular conditions.",
+  "clinical_context": "This test is ordered to evaluate protein biomarkers that provide information about a patient’s cardiovascular risk, myocardial injury/strain, or disease progression beyond routine chemistry and traditional lipid testing. It is used in clinical decision-making for patients with suspected or established atherosclerotic cardiovascular disease, heart failure, or when additional biomarker information is needed to guide therapy or monitor response.",
+  "common_use_cases": [
+    "Risk stratification for a patient with intermediate calculated ASCVD risk where additional biomarker data may change management",
+    "Adjunct testing in a patient with unexplained dyspnea or suspected heart failure to help support diagnosis or assess severity",
+    "Follow-up monitoring of biomarker trends after myocardial infarction or initiation/titration of cardiovascular therapy",
+    "Evaluation of patients with chest pain when initial testing (ECG, troponin) is equivocal and additional biomarker information may assist clinical decisions",
+    "Enrollment or monitoring in a cardiology clinical trial where plasma protein biomarkers are part of endpoint assessment"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with diabetes and borderline LDL has a calculated 10-year ASCVD risk in the intermediate range; the clinician orders the plasma protein biomarker panel to refine risk and decide whether to intensify lipid-lowering therapy.",
+    "A 74-year-old woman presents with progressive exertional dyspnea; standard workup is inconclusive so a clinician orders the plasma biomarker assay to assess for biomarkers associated with heart failure and disease severity.",
+    "A 58-year-old man recovering from an NSTEMI is being monitored as an outpatient; serial plasma protein biomarker measurements are ordered to evaluate response to therapy and prognosis."
+  ],
+  "related_diagnoses": [
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I50.9 - Heart failure, unspecified",
+    "I20.9 - Angina pectoris, unspecified",
+    "E78.5 - Hyperlipidemia, unspecified",
+    "R07.9 - Chest pain, unspecified"
+  ],
+  "billing_considerations": "This laboratory code should be billed by the performing laboratory or entity that furnished the analysis; ensure the lab is CLIA-certified for the complexity of the assay. Payers may treat novel or proprietary biomarker assays as experimental/investigational and deny for lack of medical necessity — check payer policy and local coverage determinations before billing. The test may be bundled with other laboratory panels if performed as part of a multi-analyte panel; verify bundling rules and whether separate reporting is allowed. Common denials occur for missing or unsupported diagnosis pointers, lack of CLIA certification, and use of the code for screening without documented medical necessity.",
+  "documentation_requirements": "The medical record must include a signed physician order or request indicating clinical indication and ICD-10 diagnosis, specimen type and collection date/time, laboratory report with numeric results, reference ranges and units, assay methodology, interpretation if applicable, and the performing laboratory name/NPI and CLIA certification number. For serial testing, documentation must justify frequency and demonstrate how results are used in management decisions.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — used when testing was performed by a reference laboratory and payer requires this modifier",
+    "QW (CLIA-waived test) — if the specific assay is CLIA-waived and payer requires the modifier",
+    "91 (Repeat clinical diagnostic laboratory test) — when a repeat test is performed on the same day to confirm results (use per payer rules)",
+    "52 (Reduced services) — rare, if only a portion of the test was performed and payer allows"
+  ],
+  "frequency_limitations": "Frequency and coverage are payer-specific. Many payers and Medicare require documentation of medical necessity for repeat testing and may limit routine screening use; prior authorization may be required for novel or high-cost biomarker assays. There is no universal Medicare rule for 0019M — check each payer’s LCD/NCD and medical policy for limits (for example, some payers permit one baseline test and periodic repeats only if change in clinical status).",
+  "typical_settings": [
+    "Independent/reference clinical laboratory",
+    "Hospital outpatient laboratory",
+    "Large physician group or health system laboratory",
+    "Specialty cardiology clinic with access to send-out lab services"
+  ]
+}

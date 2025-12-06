@@ -1,0 +1,41 @@
+{
+  "code": "0229U",
+  "short_description": "Bcat1&ikzf1 prmtr mthln alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0229U is a proprietary molecular diagnostic laboratory code that describes an assay for detection and quantification of methylated BCAT1 and IKZF1 promoter DNA sequences in circulating cell-free (plasma) DNA. The test is used to detect tumor-derived methylated DNA markers associated with colorectal cancer and to aid in surveillance or detection of residual/recurrent disease.",
+  "clinical_context": "This assay is performed in the context of colorectal cancer care to detect circulating tumor DNA (ctDNA) methylation markers (BCAT1 and IKZF1) that can indicate presence of residual disease, recurrence after curative-intent therapy, or disease progression. It is typically used as an adjunct to imaging, colonoscopy, and serum biomarkers (e.g., CEA) to improve sensitivity for early detection of recurrence or to assist in clinical decision-making about surveillance and further diagnostic workup.",
+  "common_use_cases": [
+    "Post-operative surveillance for colorectal cancer recurrence after resection",
+    "Monitoring for minimal residual disease (MRD) following adjuvant chemotherapy",
+    "Assessment when CEA is equivocal or normal but clinical suspicion for recurrence remains",
+    "Adjunct test to evaluate unexplained radiologic findings or symptoms in a patient with history of colorectal cancer",
+    "Triage test to determine need for more invasive diagnostic evaluation (e.g., colonoscopy, CT/PET)"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with stage II colon cancer status post colectomy and adjuvant therapy undergoes routine surveillance: an order is placed for the BCAT1/IKZF1 methylation assay to evaluate for molecular evidence of residual disease prior to deciding on intensified imaging.",
+    "A 58-year-old patient with prior rectal cancer treated with chemoradiation and resection has a rising but still-normal CEA and new pelvic discomfort; clinician orders the methylated BCAT1/IKZF1 plasma assay to help determine whether to proceed with cross-sectional imaging and endoscopic evaluation.",
+    "A 70-year-old patient finished adjuvant chemotherapy 3 months ago; before resuming routine surveillance intervals the oncologist orders the assay to assess for early molecular recurrence as part of a multimodal follow-up strategy."
+  ],
+  "related_diagnoses": [
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C20 - Malignant neoplasm of rectum",
+    "Z85.038 - Personal history of malignant neoplasm of large intestine",
+    "Z08 - Encounter for follow-up examination after completed treatment for malignant neoplasm",
+    "Z51.11 - Encounter for antineoplastic chemotherapy"
+  ],
+  "billing_considerations": "0229U is a proprietary HCPCS/PLA-style molecular laboratory code and payer coverage varies widely. Many commercial payers and Medicare contractors may consider the test investigational or require specific criteria (e.g., documented history of colorectal cancer, timeframe since treatment, or evidence-based indication) and prior authorization. Labs must bill using the correct HCPCS/PLA code and include the performing laboratory's CLIA number and NPI on claims when required. Common denial reasons include 'experimental/investigational,' lack of medical necessity (missing linkage to prior cancer or surveillance indication), incorrect/absent diagnosis code, or duplicate testing. Some payers map these tests to molecular pathology CPT codes (e.g., 81479 unlisted molecular pathology) for adjudication; confirm each payer’s preferred coding and reimbursement policy. Avoid bundling errors: the assay is billed as a standalone molecular test and generally should not be bundled under global surgical packages when submitted separately as a laboratory test unless local policy dictates otherwise.",
+  "documentation_requirements": "The medical record should include: the signed provider order specifying the BCAT1/IKZF1 methylation assay, clinical indication clearly linking the test to colorectal cancer surveillance or suspected recurrence, relevant history (diagnosis, staging, dates of surgery/chemotherapy/radiation), specimen type and collection date (plasma), results and interpretive report from the performing CLIA-certified laboratory, and documentation of how the result influenced or will influence patient management. Retain lab requisition, pathology and operative reports, and any prior imaging or tumor marker results used to justify medical necessity.",
+  "common_modifiers": [
+    "90 - Reference laboratory: used if the performing laboratory is an outside/referral lab (payer-dependent and not universally accepted)",
+    "91 - Repeat clinical diagnostic lab test: used when the same test is repeated on the same specimen or to indicate duplicate/repeat testing (use per payer rules)",
+    "26 - Professional component: rarely used but may apply if a separate professional interpretation is billed by a physician distinct from the performing lab (verify payer rules)",
+    "TC - Technical component: rarely used alone for central laboratory tests, used only if splitting technical vs professional charges per payer guidance"
+  ],
+  "frequency_limitations": "No universal Medicare frequency limit; coverage and allowable frequency are payer-specific. Many payers restrict use to particular clinical timepoints (e.g., initial post-treatment surveillance, at suspicion of recurrence) and may limit routine serial testing (for example, not covered more often than every 3–6 months) unless medical necessity is documented. Prior authorization is commonly required; document clinical rationale for repeat testing.",
+  "typical_settings": [
+    "Independent/central reference molecular laboratory (test performed there)",
+    "Hospital outpatient laboratory (blood draw at hospital, specimen sent to reference lab)",
+    "Physician office or outpatient clinic (phlebotomy/collection with send-out to reference lab)",
+    "Comprehensive cancer center or oncology practice ordering laboratory-based molecular surveillance tests"
+  ]
+}

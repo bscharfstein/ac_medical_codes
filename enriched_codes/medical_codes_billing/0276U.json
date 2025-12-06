@@ -1,0 +1,40 @@
+{
+  "code": "0276U",
+  "short_description": "Hem inh thrombocytopenia 42",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0276U is a temporary (Category III) clinical laboratory code that represents a specific laboratory assay for evaluation of heparin‑induced thrombocytopenia (HIT). The code is used to report an identified laboratory test that detects antibodies or platelet‑activating activity related to HIT (eg, anti–PF4/heparin immunoassay or a functional platelet activation assay) performed on a patient specimen.",
+  "clinical_context": "This service is performed when HIT is suspected because of a significant drop in platelet count or new thrombosis in a patient with recent heparin exposure. Detecting HIT antibodies or platelet activation guides immediate clinical management (stop heparin, initiate non‑heparin anticoagulation) and helps prevent thrombotic complications; results are used in conjunction with clinical scoring systems (eg, 4Ts) and other laboratory tests.",
+  "common_use_cases": [
+    "Hospitalized patient with >50% fall in platelet count 5–14 days after starting heparin therapy",
+    "Patient on heparin who develops new venous or arterial thrombosis with concurrent thrombocytopenia",
+    "Suspected HIT in a patient requiring ongoing anticoagulation and need to choose a non‑heparin anticoagulant",
+    "Evaluation of thrombocytopenia in a heparin‑exposed patient where confirmatory laboratory evidence is needed to discontinue heparin safely"
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old post‑operative patient on prophylactic heparin develops a 60% drop in platelet count on post‑op day 7; clinician orders the HIT antibody/functional assay (0276U) to confirm diagnosis and guide switching to a direct thrombin inhibitor.",
+    "A dialysis patient receiving heparin for circuit patency develops sudden ipsilateral arm DVT and platelets fall from 250k to 90k within a week; the laboratory performs the HIT assay reported with 0276U to identify PF4/heparin antibodies.",
+    "An ICU patient with multiple transfusions and new pulmonary embolism after heparin exposure has an intermediate 4Ts score; clinician orders the specific HIT diagnostic assay (0276U) to support anticoagulation management while awaiting results."
+  ],
+  "related_diagnoses": [
+    "D75.82 - Heparin‑induced thrombocytopenia (HIT)",
+    "D69.6 - Thrombocytopenia, unspecified",
+    "T45.515A - Adverse effect of heparin, initial encounter",
+    "I82.4x/I82.9x - Acute deep vein thrombosis/venous thromboembolism (as presenting complication)"
+  ],
+  "billing_considerations": "0276U is a Category III (temporary) lab code. Coverage and payment vary by payer; many payers consider Category III codes experimental or may require preauthorization or local coverage policies. Some carriers will not reimburse Category III codes or will require use of an alternative CPT or HCPCS code if the assay is part of a panel or a multiplex test. Common denial reasons: lack of medical necessity documentation (eg, missing heparin exposure or platelet drop), submitting when test is bundled into a larger billed service, using the code for a waived or different assay than described, or submitting without appropriate CLIA certification/credentialing when required. If the facility performs only the technical component, consider TC or 90 modifiers per payer rules; if results are from a reference lab, use the appropriate reference‑lab modifier as requested by the payer.",
+  "documentation_requirements": "Medical record must include: a clear physician order for the HIT assay; indication for testing (dates of heparin exposure, timing relative to exposure); platelet count trend with baseline and nadir values; relevant signs/symptoms (eg, new thrombosis); clinical score (eg, 4Ts) or rationale for testing; specimen type and collection time, and the laboratory report with result and interpretation. For coverage, document why testing is medically necessary and any prior testing or alternative assays performed.",
+  "common_modifiers": [
+    "26 - Professional component (when applicable and payer accepts separate professional billing)",
+    "TC - Technical component (when lab bills only the technical portion)",
+    "90 - Reference laboratory (used when specimens are sent to an outside reference lab; payer‑specific)",
+    "91 - Repeat clinical diagnostic laboratory test (for repeat testing within a short period when clinically necessary)",
+    "59 or X{EPSU} - Distinct procedural service (rare; only when another same‑day unrelated lab/procedure requires separation and payer allows)"
+  ],
+  "frequency_limitations": "Many payers require documentation of medical necessity for initial and repeat testing; repeat testing may be limited (eg, only repeated if clinical status changes) and some carriers require waiting for functional confirmatory testing before additional identical tests are billed. Medicare and some commercial payers may not cover Category III codes or may require local coverage determinations — check the payer’s policy for frequency, documentation, and whether a Category I CPT alternative is acceptable.",
+  "typical_settings": [
+    "Hospital inpatient laboratory (sent to in‑house or reference lab)",
+    "Hospital outpatient/ED laboratory",
+    "Reference laboratory (sent‑out testing from physician office or hospital)",
+    "Large physician practice or specialty clinic (samples collected and sent out)"
+  ]
+}

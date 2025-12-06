@@ -1,0 +1,39 @@
+{
+  "code": "0423U",
+  "short_description": "Psyc genomic alys pnl 26 gen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0423U is a proprietary laboratory (PLA) pharmacogenomic panel code described as a psychiatric genomic analysis panel that interrogates ~26 genes to inform psychotropic drug selection and dosing. The code represents a laboratory molecular diagnostic service that analyzes multiple pharmacokinetic and pharmacodynamic gene variants (e.g., CYP enzymes, transporters, receptors) relevant to psychiatric medications and reports predicted metabolizer status and medication-specific guidance.",
+  "clinical_context": "This test is performed to personalize psychotropic medication choice and dosing by identifying genetic variants that affect drug metabolism, efficacy, or risk of adverse effects. It is used in the management of depression, anxiety disorders, bipolar disorder, ADHD and psychotic disorders when clinicians need guidance after treatment failure, intolerable side effects, or when initiating medications with known pharmacogenomic interactions. Results may be used to avoid trial-and-error prescribing, reduce adverse drug events, and support shared decision-making about medication strategies.",
+  "common_use_cases": [
+    "Patient with major depressive disorder and inadequate response to two or more antidepressant trials where pharmacogenomic guidance may influence next medication choice.",
+    "Newly diagnosed psychiatric patient for whom the prescriber wishes to optimize initial medication selection to reduce risk of adverse effects or treatment failure.",
+    "Patient experiencing unexpected severe side effects (e.g., toxicity, overdose-like symptoms) on standard doses of psychotropic medications suspected to be due to poor or ultra-rapid metabolism.",
+    "Helping guide dosing or choice of antipsychotics, mood stabilizers, or stimulants when drug–gene interactions are likely to affect therapeutic outcomes."
+  ],
+  "example_scenarios": [
+    "A 42-year-old woman with recurrent major depressive disorder (F33.1) has failed trials of two SSRIs and an SNRI; clinician orders the 26-gene psychiatric pharmacogenomic panel to identify CYP2D6/CYP2C19 variants that could explain poor response and to guide next-medication selection.",
+    "A 28-year-old man newly diagnosed with generalized anxiety disorder (F41.1) and a strong family history of medication sensitivity; clinician orders the psychiatric genomic panel prior to initiating therapy to tailor medication choice and starting dose.",
+    "A 55-year-old patient on nortriptyline develops signs of toxicity at low doses; testing with the 26-gene panel is ordered to evaluate for poor-metabolizer status (e.g., CYP2D6) that would necessitate dose reduction or alternative therapy."
+  ],
+  "related_diagnoses": [
+    "F32.1 - Major depressive disorder, single episode, moderate",
+    "F33.1 - Major depressive disorder, recurrent, moderate",
+    "F41.1 - Generalized anxiety disorder",
+    "F31.9 - Bipolar disorder, unspecified",
+    "F90.0 - Attention-deficit hyperactivity disorder, predominantly inattentive type"
+  ],
+  "billing_considerations": "0423U is a PLA/proprietary laboratory code; coverage and payment are payer-specific and commonly subject to medical necessity review. Many commercial payers consider broad pharmacogenomic panels investigational for routine use and may deny if documentation does not show prior medication failures or clear clinical rationale; Medicare contractors have variable policies—check Local Coverage Determinations (LCDs) and Medical Policy. Do not separately bill for single-gene CPT molecular pathology codes for genes that are included in the panel (duplicate billing); if another lab performs the test, modifier 90 (reference laboratory) may be required by some payers. Common denial reasons: lack of documented medical necessity (no prior failed therapy or relevant indication), missing signed order/consent for genetic testing, or billing the panel in addition to component single-gene codes. Prior authorization may be required by some commercial plans.",
+  "documentation_requirements": "Documented written order for the test including clinical indication and relevant history; prior medication history with trials and outcomes (medication names, doses, durations, response, adverse effects); informed consent for genetic testing when required by state or payer policy; copy of the lab report/results placed in the medical record; clinician interpretation of results and a documented plan showing how results will change management (e.g., specific medication changes, dose adjustments). Retain CLIA-certified laboratory report and chain-of-custody requisition as applicable.",
+  "common_modifiers": [
+    "90 - Reference laboratory (use when the performing/processing lab is different from the billing provider and the payer requires this modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (use when an immediate repeat test is clinically indicated and payer allows repetition)",
+    "None/Not typically used - Professional/Technical modifiers (26/TC) are usually not applicable when a single CLIA-certified lab bills the test; check payer rules before appending 26/TC."
+  ],
+  "frequency_limitations": "Many payers restrict repeat pharmacogenomic panel testing and may limit coverage to a single test per lifetime or only after a clinically meaningful change (e.g., new adverse event, new medication class) with documentation. Payers commonly require evidence of prior therapy failures, intolerance, or a clear plan for how results will influence treatment before authorizing or reimbursing the panel. Always verify payer-specific frequency and medical necessity policies and obtain prior authorization if required.",
+  "typical_settings": [
+    "Outpatient psychiatry clinic (ordered by psychiatrist or primary care provider)",
+    "Independent/reference clinical laboratory (test performed and billed by the lab)",
+    "Hospital outpatient clinic or ambulatory care center",
+    "Integrated behavioral health programs or specialty pharmacogenomics clinics"
+  ]
+}

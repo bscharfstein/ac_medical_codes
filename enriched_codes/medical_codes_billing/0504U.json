@@ -1,0 +1,39 @@
+{
+  "code": "0504U",
+  "short_description": "Nfct ds uti id 17 path orgs",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/HCPCS code 0504U is a clinical laboratory test code for a multiplex molecular assay that detects and identifies a panel of 17 pathogens associated with urinary tract infections (UTIs) from a urine specimen. The code represents a laboratory-based nucleic acid amplification or molecular identification service that provides pathogen-level results used to guide antimicrobial therapy.",
+  "clinical_context": "This assay is used when clinicians need rapid, specific identification of uropathogens to diagnose and direct therapy for suspected uncomplicated or complicated urinary tract infections, catheter-associated UTIs, or recurrent infections. It complements or may sometimes replace traditional urine culture by providing faster organism identification (and in some panels, resistance markers), which can improve early targeted antibiotic selection and patient management.",
+  "common_use_cases": [
+    "Adult patient with acute onset dysuria, frequency, and positive urinalysis where rapid pathogen identification is desired to tailor empiric antibiotics.",
+    "Recurrent UTI evaluation to identify causative organisms after multiple prior antibiotic courses or treatment failures.",
+    "Hospitalized patient with suspected complicated UTI or pyelonephritis where early organism identification can guide escalation/de-escalation of IV antibiotics.",
+    "Catheterized patient with signs of infection where mixed or polymicrobial infection is suspected and rapid broad pathogen identification is needed."
+  ],
+  "example_scenarios": [
+    "A 28-year-old woman presents to urgent care with dysuria, urinary frequency, and lower abdominal pain. Urinalysis is positive for leukocyte esterase and nitrites; the provider orders the 17-pathogen molecular UTI panel (0504U) to quickly identify the causative organism and choose targeted therapy.",
+    "A 72-year-old man with an indwelling urinary catheter develops fever and altered mental status. The ED orders the multiplex urine pathogen panel (0504U) in addition to blood cultures to expedite identification of potential uropathogens and direct empiric antibiotic coverage while awaiting culture.",
+    "A 35-year-old woman with three UTIs in the past 6 months and prior treatment failures is evaluated in clinic. The clinician orders the 17-organism molecular panel (0504U) to detect less common or polymicrobial causes and inform an evidence-based treatment plan."
+  ],
+  "related_diagnoses": [
+    "N39.0 - Urinary tract infection, site not specified (acute cystitis)",
+    "N30.00 - Acute cystitis without hematuria",
+    "N10 - Acute pyelonephritis",
+    "T83.511A - Infection and inflammatory reaction due to urinary catheter, initial encounter",
+    "N39.9 - Urinary tract infection, unspecified"
+  ],
+  "billing_considerations": "Confirm payer medical necessity and coverage policy for molecular UTI panels—some payers limit payment or require prior authorization. Common denials arise from lack of documented symptoms or ordering the panel in asymptomatic bacteriuria (often not medically necessary). Be aware of potential bundling or duplicate testing denials if a traditional urine culture (e.g., CPT 87086/87088) or another overlapping molecular panel is billed for the same episode; check payer rules on simultaneous culture and molecular testing. For Medicare, check whether the test appears on local coverage determinations (LCDs) or requires special billing instructions. Ensure correct specimen source and date of collection on the claim; if testing is performed by a reference laboratory, follow payer rules for reference lab reporting.",
+  "documentation_requirements": "Order requisition with clinical indication and signs/symptoms (e.g., dysuria, fever, leukocytosis), date/time of specimen collection and source (midstream clean-catch, catheter specimen), documentation of prior antibiotic use if relevant, ordering provider signature, laboratory report with method, organisms detected (and any resistance markers if included), test interpretation and clinician's plan/response to results. Retain documentation showing medical necessity (symptoms, exam findings, urinalysis results) to support reimbursement.",
+  "common_modifiers": [
+    "90 - Reference laboratory (use if the service was performed by an outside/reference lab and payer requires this modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (use when the same test is repeated on the same day for verification/medical necessity)",
+    "QN/QA - (payer-specific laboratory modifiers used in some payer systems to indicate CLIA status or lab performed; check payer rules before use)"
+  ],
+  "frequency_limitations": "Most payers require medical necessity for each billed instance; repeated testing may be limited to new symptomatic episodes, treatment failure, or suspected new infection. Some insurers require prior authorization for broad molecular UTI panels or limit frequency (e.g., once per episode or specified number per year). Check local payer LCDs and individual commercial policies for explicit limits.",
+  "typical_settings": [
+    "Hospital outpatient laboratory (including ED/observation settings)",
+    "Reference/central laboratory (testing performed off-site after specimen transport)",
+    "Urgent care or walk-in clinics (specimen collected and shipped to a lab)",
+    "Physician office with specimen sent to a commercial molecular laboratory"
+  ]
+}

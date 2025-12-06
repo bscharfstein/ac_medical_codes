@@ -1,0 +1,39 @@
+{
+  "code": "0162U",
+  "short_description": "Hered colon ca trgt mrna pnl",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0162U is a proprietary laboratory analysis (PLA) code that describes a targeted mRNA expression panel designed to assess gene expression patterns associated with hereditary colorectal (colon) cancer risk or tumor biology. The service typically involves extraction of RNA from a patient specimen (usually formalin-fixed paraffin-embedded tumor tissue or fresh/frozen tissue), quantitative measurement of a panel of mRNA transcripts, and generation of an interpretive report correlating results to hereditary cancer risk, prognosis, or therapeutic decision-making.",
+  "clinical_context": "This test is performed when clinicians need molecular information about colorectal tumors or a patient's risk profile that complements germline genetic testing, immunohistochemistry (IHC) for mismatch repair proteins, or microsatellite instability (MSI) testing. It can help clarify tumor biology, suggest the likelihood of an inherited cancer syndrome in equivocal cases, provide prognostic information, or inform treatment selection when mRNA expression patterns correlate with response to certain therapies.",
+  "common_use_cases": [
+    "Evaluation of a colorectal tumor when IHC/MSI results are indeterminate and additional molecular data are needed to assess possible hereditary (e.g., Lynch) syndrome association.",
+    "Prognostic assessment of stage II–III colon cancer to help guide adjuvant therapy decisions using gene expression signatures.",
+    "When a patient has a strong family history of colorectal cancer but prior germline panel testing was negative or inconclusive and an mRNA expression profile may provide additional evidence of hereditary risk.",
+    "As a reflex or add-on test when other molecular assays (eg, IHC, MSI, or targeted DNA sequencing) provide incomplete information relevant to management."
+  ],
+  "example_scenarios": [
+    "A 52-year-old patient with a newly diagnosed right-sided colon adenocarcinoma has equivocal MLH1 expression on IHC and negative MLH1 promoter hypermethylation testing; the oncologist orders a targeted mRNA panel (0162U) to help clarify whether the expression pattern is consistent with an inherited mismatch repair defect.",
+    "A 68-year-old patient with stage II colon cancer and comorbidities where the benefit of adjuvant chemotherapy is uncertain; the treating physician orders the mRNA expression panel to obtain prognostic information that will inform the shared decision about adjuvant therapy.",
+    "A 40-year-old patient with multiple relatives affected by early-onset colorectal cancer but no pathogenic germline variant identified on prior multigene testing; the clinician requests the targeted mRNA panel to look for tumor or expression signatures that might support further specialized genetic evaluation."
+  ],
+  "related_diagnoses": [
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "Z80.0 - Family history of malignant neoplasm of digestive organs (family history of colorectal cancer)",
+    "Z15.09 - Genetic susceptibility to other malignant neoplasms (used when documenting suspicion of hereditary cancer predisposition)",
+    "Z85.038 - Personal history of malignant neoplasm of large intestine (prior colon cancer)"
+  ],
+  "billing_considerations": "0162U is a PLA (U‑suffix) molecular pathology code and is typically billed by the performing CLIA-certified/appropriately accredited laboratory. Coverage and payment are highly payer-dependent; many payers consider proprietary mRNA panels experimental/investigational unless specific clinical utility is documented. Medicare contractors may handle payment via local coverage determinations or gap-fill pricing—verify the Local Coverage Determination (LCD) or National Coverage Determination (NCD) and fee schedule for your jurisdiction. Common reasons for denial include lack of documented medical necessity, absence of prior testing (eg, IHC/MSI) when required by payer policy, improper specimen type, or billing in conjunction with overlapping panel codes (avoid unbundled billing with other molecular panel codes unless guidance allows). Preauthorization is frequently required. Ensure the lab’s CLIA number and provider taxonomy are correct on claims to avoid administrative denials.",
+  "documentation_requirements": "Medical record must contain: a clear clinical indication and specific reason for testing (eg, indeterminate IHC/MSI, family history, treatment decision support), signed laboratory test order, specimen type and date of collection, prior relevant test results (IHC, MSI, germline testing) if available, copy of the laboratory report with methods, gene panel content, results, interpretation and how results impact diagnosis/management, and ordering clinician’s signature/date. For Medicare/Medicaid or private payers with policies, include documentation of medical necessity and any prior authorization or payer-specific forms.",
+  "common_modifiers": [
+    "26 - Professional component: used when the billing entity is reporting only the interpretive (professional) component of the test (rare for PLA tests; more common when a physician bills for interpretation separate from the performing lab).",
+    "TC - Technical component: used when billing only the technical portion (laboratory performing the test) and the interpreting physician or entity bills the professional component separately.",
+    "90 - Reference (outside) laboratory: used by a billing provider when the test was performed by an outside lab (some payers require provider to use the performing lab’s billing instead).",
+    "91 - Repeat clinical diagnostic laboratory test: used for repeat testing on the same patient when payer policy allows and the repeat is clinically indicated (check payer rules for timeframe and applicability)."
+  ],
+  "frequency_limitations": "No universal Medicare frequency limit exists for PLA codes; frequency and medical necessity are payer-specific. Many payers will authorize a single baseline test per cancer diagnosis or per lifetime for hereditary risk assessment; repeats are allowed only with new clinical indications (eg, new primary tumor, discordant results, treatment change). Always check payer medical policies and obtain prior authorization when required. Tests deemed experimental/investigational by the payer will be denied regardless of frequency.",
+  "typical_settings": [
+    "Independent/reference molecular diagnostic laboratories (CLIA-certified)",
+    "Hospital outpatient laboratory / hospital-associated molecular pathology lab",
+    "Academic medical centers with molecular pathology services",
+    "Specialty cancer centers or comprehensive cancer centers (samples sent to reference lab)"
+  ]
+}

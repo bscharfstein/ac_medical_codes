@@ -1,0 +1,38 @@
+{
+  "code": "0493U",
+  "short_description": "Trnspl med quan dd-cfdna ngs",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0493U is a laboratory (molecular) test code representing a quantitative measurement of donor-derived cell-free DNA (dd-cfDNA) in a transplant recipient’s plasma using next-generation sequencing (NGS). The assay provides a percent (or absolute) quantification of dd-cfDNA as a noninvasive biomarker of allograft injury or rejection.",
+  "clinical_context": "This test is used in the post-transplant setting to detect and monitor graft injury and help triage patients for further diagnostic evaluation (for example, biopsy). It supplements clinical assessment and conventional markers (creatinine, imaging, symptoms) for kidneys, hearts, lungs and other solid organ transplants and may be used for surveillance, for evaluation of unexplained graft dysfunction, or to assess response to anti-rejection therapy.",
+  "common_use_cases": [
+    "Noninvasive surveillance for acute rejection in solid-organ transplant recipients (kidney, heart, lung).",
+    "Evaluation of unexplained rise in graft injury markers (e.g., rising serum creatinine in kidney transplant) when biopsy is risky or non-diagnostic.",
+    "Monitoring response to treatment for proven or suspected rejection to document falling dd-cfDNA levels.",
+    "Adjunct testing when clinical/biopsy results are discordant or when biopsy is contraindicated."
+  ],
+  "example_scenarios": [
+    "A 45-year-old kidney transplant recipient, 6 months post-transplant, presents with rising serum creatinine and low-grade fever. The clinician orders dd-cfDNA by NGS (0493U) to assess the likelihood of acute rejection prior to (or in addition to) performing an allograft biopsy.",
+    "A 60-year-old heart transplant patient with new exertional dyspnea and reduced left ventricular function on echo; dd-cfDNA is ordered to noninvasively evaluate for possible acute rejection and to help determine need for endomyocardial biopsy.",
+    "A lung transplant recipient with chronic cough and mild decline in pulmonary function tests where biopsy is high-risk; dd-cfDNA NGS is sent to help determine whether graft injury from rejection is likely."
+  ],
+  "related_diagnoses": [
+    "Allograft rejection or suspected allograft rejection (e.g., kidney, heart, lung) - clinical condition",
+    "Unexplained graft dysfunction / rising organ-specific injury markers (e.g., rising serum creatinine post–kidney transplant)",
+    "Surveillance post–solid organ transplant (routine monitoring in high-risk periods)",
+    "Infection vs rejection differential in transplant recipients"
+  ],
+  "billing_considerations": "0493U is a laboratory test code for a specific molecular assay; it must be billed under the performing (CLIA-certified) laboratory. Verify payer coverage — many commercial payers and some Medicare contractors have specific policies and medical necessity criteria for dd-cfDNA testing and may limit coverage to certain transplant types or clinical scenarios. Common denial reasons: lack of documented transplant status, missing clinical indication (e.g., no evidence of graft dysfunction or surveillance rationale), and use outside payer-specific frequency limits. Ensure the test is not inadvertently bundled with other lab panels by payer edits; use the laboratory's billing guidance and payer-specific LCDs/NCDs when available.",
+  "documentation_requirements": "The medical record must document transplant type and date, clinical indication for the test (surveillance vs suspected rejection vs treatment monitoring), relevant clinical signs or laboratory/imaging abnormalities (eg, change in creatinine, symptoms, change in pulmonary function or cardiac function), ordering clinician's signed order, and any prior biopsy results or treatments relevant to interpretation. For post-procedure monitoring or coverage, include documentation showing why dd-cfDNA testing is medically necessary.",
+  "common_modifiers": [
+    "No standard professional component (26)/technical component (TC) split typically used for send-out clinical lab tests — bill as a single laboratory service by the performing lab.",
+    "Modifier -91 (repeat clinical diagnostic laboratory test) may be used if the payer requires explicit indication for repeat testing within a short interval (use per payer rules).",
+    "Modifier -59/XS rarely applicable; use only if payer requires distinction for separate, unrelated services on the same date and it is appropriate per documentation."
+  ],
+  "frequency_limitations": "Payers vary — some allow dd-cfDNA testing only under specified clinical scenarios (e.g., new/worsening graft dysfunction, at predefined surveillance intervals) and may limit frequency (for example, no more often than monthly unless justified). Medicare/contractor local coverage determinations (LCDs) may have specific criteria; always check current payer LCD/NCD and commercial medical policies for frequency and medical necessity requirements.",
+  "typical_settings": [
+    "Transplant clinic / outpatient specialty practice",
+    "Hospital outpatient laboratory (reference or core lab processing)",
+    "Reference commercial molecular laboratory (sent-out testing)",
+    "Inpatient hospital when used diagnostically for acute graft dysfunction"
+  ]
+}

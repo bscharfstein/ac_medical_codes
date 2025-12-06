@@ -1,0 +1,40 @@
+{
+  "code": "77333",
+  "short_description": "Radiation treatment aid(s)",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77333 (Radiation treatment aid(s)) describes the professional service charge for one or more devices or aids used specifically to facilitate delivery of external radiation therapy (for example, bolus material, shielding, immobilization/positioning aids used specifically as a treatment-day accessory). This code is intended to report the use of those treatment-day physical aids that are not otherwise separately described by another CPT/HCPCS code and that are necessary to achieve the intended therapeutic dose distribution.",
+  "clinical_context": "Radiation treatment aids are used during fractionated or single-fraction external beam radiation therapy to modify dose distribution, protect normal tissues, or ensure reproducible patient positioning. They are commonly applied when the prescribed treatment requires modification of surface dose (bolus), special shielding or blocking, or custom positioning/immobilization that is unique to the treatment daily setup rather than part of standard planning or fabrication services.",
+  "common_use_cases": [
+    "Application of tissue-equivalent bolus for superficial tumor coverage (e.g., postmastectomy chest wall treatment).",
+    "Use of custom lead or cerrobend shielding for small-field treatments to spare adjacent normal tissue.",
+    "Use of daily positioning/immobilization aids that are not part of the initial custom device fabrication (e.g., supplemental pads, wedges or bite blocks used as treatment aids).",
+    "Placement of vaginal cylinder or other applicator accessories on a treatment day when not otherwise separately coded."
+  ],
+  "example_scenarios": [
+    "A patient with a superficial chest wall recurrence following mastectomy receives daily external beam RT. A 1-cm tissue-equivalent bolus is placed on the chest wall each treatment to ensure adequate skin dose; the radiation therapist documents use of the bolus for that session.",
+    "A small, irregularly shaped field near the orbit requires custom shielding placed on the treatment day to limit dose to the eye. The cerrobend shield is created and utilized specifically for the daily treatment sessions.",
+    "A head-and-neck cancer patient requires a supplemental custom bite block on treatment days to reproducibly displace the tongue and protect normal tissue; the bite block is used specifically at treatment delivery and documented in the record."
+  ],
+  "related_diagnoses": [
+    "C50.912 — Malignant neoplasm of unspecified site of right female breast, post-surgical/postoperative chest wall treatment",
+    "C34.90 — Malignant neoplasm of unspecified part of unspecified bronchus or lung (lung cancer requiring localized shielding/bolus for superficial disease)",
+    "C71.9 — Malignant neoplasm of brain, unspecified (stereotactic or special shielding/positioning aids)",
+    "C61 — Malignant neoplasm of prostate (perineal or intracavitary applicator adjuncts for treatment)",
+    "C20 — Malignant neoplasm of rectum (vaginal/rectal applicators or shields used during radiation)"
+  ],
+  "billing_considerations": "Payers vary on whether 77333 can be billed separately: many payers bundle treatment aids into the global radiation delivery/planning fees (e.g., into 774xx or 773xx planning/delivery services) unless the aid is unique, medically necessary, and properly documented as not included in the global fee. Common denials occur when documentation does not justify why a standard immobilization or typical treatment accessory was insufficient, or when the device is considered part of a previously billed fabrication/planning service. Always check payer policy (Medicare LCDs, commercial medical policies) for whether 77333 is payable, whether a separate supply/HCPCS code should be used (e.g., A codes for supplies), and whether multiple units or per-day reporting is permitted. Avoid double-billing for devices billed under both durable medical equipment/supply codes and 77333.",
+  "documentation_requirements": "Record must include: date of service, description of the specific aid used (type, materials), clinical rationale explaining why the aid was necessary for that day's treatment and why it is not included in other billed services, provider or therapist who applied/overseen the aid, link to the active RT plan indicating how the aid modifies dose or protects normal tissues, and any pictures/diagrams or custom fabrication notes if applicable. If billed repeatedly, documentation that the aid was used for each billed session is required.",
+  "common_modifiers": [
+    "RT / LT — to designate laterality when applicable (useful if payer requires side-specific reporting)",
+    "59 / XU / XE / XS — to indicate a distinct procedural service or separate encounter when billing 77333 with other radiation services (use with caution; must meet modifier specificity and payer rules)",
+    "CR — catastrophe/disaster related when applicable per payer policies",
+    "GA / GY / GZ — Medicare modifiers for expected or denied coverage; GA for ABN on file, GY for statutorily excluded, GZ for expected noncoverage without ABN"
+  ],
+  "frequency_limitations": "There is no universal CPT-defined per-course frequency limit for 77333 — payer policies determine whether it is payable per session, per day, or only once per course. Many payers deny separate payment if the aid is considered part of the routine treatment delivery (bundled) or included in the construction of custom devices billed elsewhere; Medicare local coverage determinations and commercial plans may limit payment and require medical necessity documentation for each session. Always verify whether the payer requires prior authorization or an advance beneficiary notice (ABN) for non-covered items.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology departments",
+    "Freestanding radiation oncology clinics (physician office/outpatient centers)",
+    "Academic medical centers with radiation therapy services",
+    "Some ambulatory surgery centers or procedural suites when radiation therapy is delivered there"
+  ]
+}

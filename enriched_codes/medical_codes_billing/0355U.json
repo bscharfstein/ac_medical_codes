@@ -1,0 +1,42 @@
+{
+  "code": "0355U",
+  "short_description": "Apol1 risk variants",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0355U is an FDA‑tracking/proprietary laboratory (U‑code) for genotyping APOL1 risk variants — specifically detection of APOL1 G1 and G2 alleles that are associated with increased risk for non‑diabetic focal segmental glomerulosclerosis and faster progression of chronic kidney disease in people of recent African ancestry. The code represents a clinical molecular diagnostic test performed on a patient specimen (usually blood or saliva) to determine APOL1 risk allele carrier status.",
+  "clinical_context": "APOL1 testing is used to identify individuals who carry two risk alleles (high‑risk genotype) that confer substantially increased risk of certain kidney diseases (e.g., FSGS, HIV‑associated nephropathy) and accelerated CKD progression. It is used in nephrology for risk stratification, informing prognosis, guiding transplant donor evaluation and recipient management, and in some research or trial eligibility contexts. Results may influence monitoring intensity and transplant candidacy decisions.",
+  "common_use_cases": [
+    "Evaluation of a living kidney donor of recent African ancestry (to assess donor risk and inform consent)",
+    "Workup of patients with unexplained or early‑onset focal segmental glomerulosclerosis or rapidly progressive CKD",
+    "Risk stratification and prognosis in patients with CKD (particularly with clinical suspicion of APOL1‑associated disease)",
+    "Enrollment or screening for clinical trials targeting APOL1‑mediated kidney disease",
+    "Family testing or cascade testing when a proband has a known APOL1 high‑risk genotype"
+  ],
+  "example_scenarios": [
+    "34‑year‑old African‑American with nephrotic‑range proteinuria and biopsy‑proven focal segmental glomerulosclerosis — APOL1 genotyping ordered to determine whether APOL1 high‑risk alleles may explain disease and affect prognosis.",
+    "45‑year‑old potential living kidney donor of West African descent undergoing transplant evaluation — APOL1 testing performed to assess donor risk and support informed consent and transplant center decision‑making.",
+    "60‑year‑old patient of African ancestry with stage 3 CKD and recent accelerated decline in eGFR — APOL1 testing ordered to evaluate genetic contribution to progression and to inform monitoring and treatment planning."
+  ],
+  "related_diagnoses": [
+    "N18.3 — Chronic kidney disease, stage 3",
+    "N18.5 — Chronic kidney disease, stage 5 (including ESRD considerations)",
+    "N04.1 — Nephrotic syndrome with focal and segmental glomerulosclerosis (FSGS)",
+    "B20 / N18.9 context — HIV‑associated nephropathy or CKD, unspecified (APOL1 relevant in HIVAN)",
+    "Z31.89 / Z15.09 context — Genetic counseling or family history considerations (when applicable)"
+  ],
+  "billing_considerations": "0355U is an FDA‑tracking U‑code (proprietary/laboratory analyte code). Coverage, pricing and billing practice vary widely by payer — many commercial payers and Medicare contractors require medical necessity documentation or prior authorization. Common denial reasons: testing billed for general population screening without risk factors or ancestry documentation, lack of documentation showing how result will affect management, duplicate testing when APOL1 is included in a broader panel, or failure to follow payer specific claim submission rules. Verify whether the lab is CLIA‑certified and whether the payer expects a mapped CPT/G‑code; some payers may process U‑codes as miscellaneous or deny without prior authorization. If APOL1 was already included in a previously billed genetic panel, payers frequently deny as duplicate/bundled. For transplant donor testing, some payers consider this part of evaluation and have separate payment rules—check transplant center/payer policy.",
+  "documentation_requirements": "Order with clinical indication (e.g., FSGS, CKD with rapid decline, living donor evaluation), patient ancestry/family history, signed informed consent for genetic testing when required by institution/payer, pre‑ and/or post‑test genetic counseling notes (recommended/required by many centers), specimen type and collection date, CLIA lab performing the test, and how results will influence management (e.g., transplant candidacy, monitoring plan). Retain result interpretation and documentation of discussion with patient regarding implications (including insurance/life‑insurance implications).",
+  "common_modifiers": [
+    "91 — Repeat clinical diagnostic laboratory test (use when a repeat specimen/test is performed within a short interval and payer allows repeat modifier)",
+    "26 — Professional component (rarely used; generally not appended because clinical laboratory tests are billed as complete tests by the performing CLIA lab; may be used only if separate physician interpretation is billed)",
+    "TC — Technical component (generally not used for lab U‑codes because the performing laboratory bills the global test; use only per payer rules if splitting components)",
+    "59 — Distinct procedural service (not typically applicable to single molecular assay; use cautiously and only when documentation supports separate distinct service per payer rules)"
+  ],
+  "frequency_limitations": "There is no universally accepted frequency limit, but payers commonly restrict routine repeat testing (often one baseline test per individual or per donor evaluation) unless there is a clear change in clinical circumstance or documented clinical justification. Many payers require documentation of medical necessity and may require prior authorization for initial testing; transplant programs and insurers may have specific policies for donor testing. Check local Medicare contractor and commercial payer LCDs/medical policies for any specific frequency or coverage criteria.",
+  "typical_settings": [
+    "Hospital outpatient clinical laboratory / reference molecular genetics laboratory",
+    "Academic transplant center (living donor evaluation)",
+    "Nephrology clinic with specimens sent to a reference lab",
+    "Commercial/reference genetic testing laboratory",
+    "Clinical trial or research lab (when performed clinically rather than purely for research, billing rules apply)"
+  ]
+}

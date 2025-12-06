@@ -1,0 +1,39 @@
+{
+  "code": "0114U",
+  "short_description": "Gi barretts esoph vim&ccna1",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0114U is a Proprietary Laboratory Analyses (PLA) molecular diagnostic code that describes a laboratory test detecting methylation (or other DNA-based alterations) of the VIM and CCNA1 genes from esophageal samples to aid in identification of Barrett's esophagus and esophageal neoplasia. The assay is performed on esophageal cytology or tissue specimens and generates a qualitative or semi-quantitative result used as an adjunct to endoscopy and histopathology.",
+  "clinical_context": "This molecular assay is used in the diagnostic evaluation and surveillance of patients at risk for Barrett's esophagus and progression to dysplasia or esophageal adenocarcinoma. It is intended to improve detection sensitivity for intestinal metaplasia or early neoplastic change when combined with endoscopic sampling techniques (brushings, Cytosponge, or biopsy) and to help triage patients for further endoscopic evaluation or intensified surveillance.",
+  "common_use_cases": [
+    "Triage of patients with chronic GERD or alarm symptoms (dysphagia, weight loss) to determine need for endoscopy when non-endoscopic sampling is used.",
+    "Adjunct testing on esophageal brushings or Cytosponge samples when histology is equivocal or when additional molecular evidence is needed to support a diagnosis of Barrett's esophagus.",
+    "Surveillance in patients with known Barrett's esophagus to detect molecular changes suggestive of progression toward dysplasia/adenocarcinoma.",
+    "Evaluation of suspicious esophageal mucosal lesions when standard biopsy samples are small, fragmented, or nondiagnostic."
+  ],
+  "example_scenarios": [
+    "A 58-year-old man with long-standing GERD undergoes a non-endoscopic Cytosponge sampling in primary care; the specimen is sent for VIM and CCNA1 methylation testing to screen for Barrett's esophagus because endoscopy access is limited.",
+    "A 67-year-old woman with known Barrett's esophagus has an endoscopic brushing with biopsies that are indefinite for dysplasia; the laboratory performs the VIM/CCNA1 assay on the brushing to help determine need for earlier repeat endoscopy or therapy.",
+    "A 62-year-old patient presents with new-onset progressive dysphagia; endoscopy yields small, fragmented biopsies that are nondiagnostic — the clinician orders the VIM/CCNA1 assay on the collected cytology to aid in detection of occult neoplasia."
+  ],
+  "related_diagnoses": [
+    "K22.7 — Barrett's esophagus",
+    "K21.9 — Gastroesophageal reflux disease (GERD) without esophagitis",
+    "R12 — Heartburn/pyrosis (symptom code often used when screening indicated by reflux symptoms)",
+    "C15.9 — Malignant neoplasm of esophagus, unspecified (used when cancer suspected/confirmed)"
+  ],
+  "billing_considerations": "0114U is a PLA (proprietary) laboratory code and payers vary widely in coverage and reimbursement. Many commercial insurers and Medicare contractors may consider the test investigational or require documented medical necessity/prior authorization — check local coverage determinations and payer policies. Ensure the performing lab is CLIA-certified for high-complexity molecular testing. Common denial reasons include lack of documented indication (symptoms or surveillance justification), wrong specimen type, missing linkage between the ICD-10 code and the order, and billing the test inappropriately bundled with other molecular pathology or pathology interpretations. Because PLA codes describe a specific commercial assay, do not report alternative general molecular pathology codes for the same performed assay. Reimbursement amounts and coding guidance can change quickly for PLA codes; verify payer-specific rules before billing.",
+  "documentation_requirements": "Medical record must include: (1) specific clinical indication (e.g., GERD with alarm symptoms, surveillance of known Barrett's esophagus, indeterminate biopsy results); (2) description of specimen type and collection method (endoscopic biopsy, esophageal brushing, Cytosponge) including date/time; (3) test order with the laboratory name and the specific assay requested (VIM & CCNA1 test); (4) signed endoscopy/pathology reports and prior relevant pathology for comparison; (5) any prior authorization approvals if required; and (6) final laboratory report with methodology, result, and interpreting laboratory/pathologist signature.",
+  "common_modifiers": [
+    "None typically required for most laboratories — the PLA code is usually billed as a single laboratory service.",
+    "26 — Professional component only: Rarely used if a separate professional interpretation by a pathologist is billed apart from the performing laboratory (confirm payer rules).",
+    "90 — Reference laboratory: Some payers require modifier 90 when the ordering provider bills and the test is performed by an outside/reference lab (payer-dependent).",
+    "91 — Repeat clinical diagnostic lab test: Use when an immediate repeat is performed on the same patient and payer allows this modifier (limited situations)."
+  ],
+  "frequency_limitations": "No universal Medicare frequency limit for PLA codes, but many payers will limit testing frequency to clinically indicated intervals (e.g., only for initial diagnosis or when there is new/worsening clinical concern or indeterminate histology). Prior authorization or documented incremental value over prior testing may be required for repeat testing. Always check payer-specific LCDs, local policies, and the performing lab's coverage information.",
+  "typical_settings": [
+    "Hospital outpatient laboratory or hospital outpatient department (specimen collected during endoscopy and sent to reference lab)",
+    "Standalone reference molecular pathology laboratory (test performed off-site after specimen shipment)",
+    "Ambulatory/physician office or endoscopy suite for specimen collection (samples then sent to the performing lab)",
+    "Community clinics or primary care settings using non-endoscopic sample collection (e.g., Cytosponge) with referral to a reference lab"
+  ]
+}

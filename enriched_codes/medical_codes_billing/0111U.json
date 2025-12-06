@@ -1,0 +1,39 @@
+{
+  "code": "0111U",
+  "short_description": "Onc colon ca kras&nras alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0111U represents a proprietary clinical laboratory test for somatic mutation analysis of KRAS and NRAS genes in colorectal (colon) cancer specimens. The assay detects clinically actionable mutations in these RAS genes that inform eligibility for anti-EGFR targeted therapies and can be performed on tumor tissue or validated plasma (ctDNA) specimens.",
+  "clinical_context": "This test is ordered for patients with colorectal adenocarcinoma to identify activating mutations in KRAS and NRAS that predict lack of response to EGFR inhibitors (e.g., cetuximab, panitumumab) and to help select appropriate systemic therapy. It is used at initial metastatic workup, at progression to identify acquired resistance mutations, and occasionally for enrollment in targeted therapy clinical trials.",
+  "common_use_cases": [
+    "Initial molecular profiling of newly diagnosed stage IV/metastatic colorectal cancer to determine anti‑EGFR therapy eligibility",
+    "Re‑testing at clinical progression to detect acquired RAS mutations conferring resistance to prior targeted therapy",
+    "Reflex testing ordered by pathology when colorectal tumor histology and clinical stage indicate molecular testing is standard of care",
+    "Confirmatory testing when prior outside results are unavailable or of uncertain quality"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old patient with newly diagnosed metastatic sigmoid colon adenocarcinoma (liver metastases) — oncologist orders KRAS/NRAS testing on tumor tissue to determine eligibility for first‑line anti‑EGFR therapy if RAS wild‑type.",
+    "A 55‑year‑old patient with metastatic right‑sided colon cancer who progressed after chemotherapy and cetuximab — clinician orders KRAS/NRAS analysis on a new biopsy (or plasma ctDNA) to evaluate for acquired RAS mutations explaining resistance and to guide next therapy choice.",
+    "A pathology department reflexively orders KRAS/NRAS testing on a resection specimen from a patient with stage III colon cancer where institutional protocol performs RAS testing to guide adjuvant/treatment planning if recurrence occurs."
+  ],
+  "related_diagnoses": [
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C18.7 - Malignant neoplasm of sigmoid colon",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct (metastatic disease)",
+    "C80.1 - Malignant (primary) neoplasm, unspecified, with metastasis"
+  ],
+  "billing_considerations": "0111U is a proprietary (PLA) molecular test code and payers may have specific coverage policies — many require documentation of metastatic disease or medical necessity and prior authorization for targeted biomarker testing. Common denial reasons include lack of supporting diagnosis, duplication of testing (same analyte already tested on same tumor), use of an inappropriate specimen type, and testing considered experimental by the payer. If the same laboratory performs a multigene panel, payers may prefer or require billing the panel instead of single‑analyte PLA codes; verify payer policy to avoid unbundling denials. Ensure the performing lab is CLIA‑certified and that the claim uses the correct NPI and place of service; some payers require modifier 90 (reference lab).",
+  "documentation_requirements": "Medical record must include a signed physician order specifying the test and clinical indication, pathology report with tumor site and adequacy of specimen, specimen source and collection date, prior molecular testing history (if any), clinical notes documenting metastatic status or reason for testing, the lab report with method and result (mutation(s) identified or wild‑type), interpretation and impact on treatment, and informed consent/genetic counseling documentation if germline implications are possible.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory; use when test performed by an independent/reference laboratory",
+    "91 - Repeat clinical diagnostic laboratory test; use when a repeat of the same test is medically necessary on the same date",
+    "26 / TC - Professional/Technical component split; rarely used for send‑out molecular PLA codes but may apply if billing is split between facility and performing lab (verify payer rules)",
+    "59 - Distinct procedural service; used rarely when documentation supports a distinct, separate service on the same date (use with caution and justification)"
+  ],
+  "frequency_limitations": "There is no universal national frequency limit, but most Medicare LCDs and commercial payers consider one baseline RAS test per metastatic presentation medically necessary; repeat testing is generally allowed if there is clinical progression, new metastatic site, treatment resistance, or if the initial test was unsuccessful/inadequate. Prior authorization may be required for repeat tests or for testing in earlier stage disease.",
+  "typical_settings": [
+    "Independent commercial molecular/reference laboratories (send‑out testing)",
+    "Hospital or academic medical center molecular pathology laboratories",
+    "Hospital outpatient (hospital outpatient department) when specimen is processed in hospital lab",
+    "Specialty oncology clinics that send specimens to certified reference labs"
+  ]
+}

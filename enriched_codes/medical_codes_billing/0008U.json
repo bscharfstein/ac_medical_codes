@@ -1,0 +1,40 @@
+{
+  "code": "0008U",
+  "short_description": "Hpylori detcj abx rstnc dna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0008U describes a laboratory-developed molecular diagnostic test that detects Helicobacter pylori DNA in a patient specimen and simultaneously identifies genetic mutations associated with antibiotic resistance (eg, macrolide/clarithromycin resistance) by nucleic acid-based methods. The CPT U-code represents a specific proprietary/novel assay combining organism detection and antimicrobial resistance marker analysis to guide therapy decisions.",
+  "clinical_context": "This test is used when clinicians need both confirmation of H. pylori infection and information about likely antibiotic susceptibility to select appropriate eradication regimens. It is most useful when noninvasive testing is limited, when treatment failure has occurred, or in regions with high prevalence of resistance; the resistance information helps avoid ineffective antibiotics and improve eradication rates.",
+  "common_use_cases": [
+    "Patient with suspected H. pylori–related gastritis or peptic ulcer disease where molecular testing is preferred or specimen available for PCR.",
+    "Patient with prior failed eradication therapy where resistance testing is needed to select second-line antibiotics.",
+    "Pre-treatment testing in areas/populations with high clarithromycin resistance to inform initial regimen choice.",
+    "Testing performed on gastric biopsy, stool, or other clinical specimen when simultaneous organism detection and resistance profiling is required."
+  ],
+  "example_scenarios": [
+    "A 45-year-old with epigastric pain and endoscopic biopsy showing chronic gastritis: clinician orders molecular testing for H. pylori with resistance markers to confirm infection and identify clarithromycin resistance before prescribing therapy.",
+    "A 60-year-old who failed first-line triple therapy (PPI, clarithromycin, amoxicillin) returns with persistent dyspepsia; the gastroenterologist orders 0008U on a stool sample to detect H. pylori DNA and test for macrolide resistance to guide second-line treatment.",
+    "A primary care physician in a region with known high clarithromycin resistance orders combined detection/resistance testing prior to initiating eradication therapy to avoid empiric use of ineffective antibiotics."
+  ],
+  "related_diagnoses": [
+    "B96.81 (Helicobacter pylori as the cause of diseases classified elsewhere)",
+    "K29.50 (Chronic gastritis, unspecified without bleeding)",
+    "K29.70 (Gastritis, unspecified without bleeding)",
+    "K25.9 (Gastric ulcer, unspecified as acute or chronic, without hemorrhage or perforation)",
+    "R10.13 (Epigastric pain)"
+  ],
+  "billing_considerations": "0008U is a proprietary/molecular assay U-code; payer coverage and payment vary widely. Do not bill duplicate tests that separately report H. pylori antigen (eg, stool antigen CPT 87338) or other H. pylori molecular codes for the same specimen if 0008U explicitly includes both detection and resistance analysis — check payer policy for bundling rules. Many payers require prior authorization or documentation of treatment failure, positive screening test, or high-prevalence setting for resistance testing. Common denials stem from lack of documented clinical indication, billing a second overlapping H. pylori test the same day, or submitting specimen types not supported by the laboratory. Because this is a lab-developed/proprietary test, check the lab’s billing guidance (PLA/CPT usage) and insurer-specific medical policy.",
+  "documentation_requirements": "Medical record must document clinical indication for the test (symptoms, endoscopic findings, or prior positive H. pylori test), specimen type and collection date, the ordering clinician’s rationale (eg, initial diagnosis vs. treatment failure or need for resistance data), prior H. pylori treatment history when relevant, and final lab report with method and interpretive comment. Retesting must include justification (eg, persistent symptoms or confirmation of eradication when appropriate). Maintain proof of CLIA certification of performing laboratory if requested by payer.",
+  "common_modifiers": [
+    "26 (Professional component) — when separate interpretation by a physician/pathologist is billed separately from the performing laboratory.",
+    "TC (Technical component) — when billing only the laboratory technical component and the provider bills the professional interpretation separately.",
+    "91 (Repeat clinical diagnostic laboratory test) — when the identical test is repeated on the same patient within a short time for quality control or monitoring, if payer allows.",
+    "59 (Distinct procedural service) — rarely appropriate; only when a separate, distinct procedure/test is unrelated and appropriately documented (use with caution and payer guidance)."
+  ],
+  "frequency_limitations": "Payers often limit routine repeat testing; molecular detection for eradication verification is generally not done earlier than 4 weeks after completion of antibiotics and 2 weeks after stopping PPIs (to avoid false negatives). Resistance testing is typically covered when treatment failure is documented, prior to re-treatment, or in high-resistance populations — routine pre-treatment resistance testing may not be covered by all payers. Always check individual payer medical policy for frequency and medical necessity requirements.",
+  "typical_settings": [
+    "Reference/central clinical laboratory (molecular diagnostics lab)",
+    "Hospital outpatient laboratory (GI or pathology-associated testing)",
+    "Gastroenterology clinic (specimen collection with send-out to reference lab)",
+    "Large commercial laboratory and academic medical center labs performing advanced molecular testing"
+  ]
+}

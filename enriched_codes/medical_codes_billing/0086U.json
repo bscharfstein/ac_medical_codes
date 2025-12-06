@@ -1,0 +1,39 @@
+{
+  "code": "0086U",
+  "short_description": "Nfct ds bact&fng org id 6+",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0086U is a proprietary laboratory (PLA) code that reports a multiplex nucleic acid–based infectious disease test for identification of bacterial and fungal organisms, with the output reporting six or more distinct organism identifications. The code represents the analytic and interpretive service performed by a clinical laboratory using a validated platform (for example, next-generation sequencing or multiplex PCR panel) to detect and identify multiple bacterial and fungal pathogens from a clinical specimen.",
+  "clinical_context": "This test is used when rapid, broad-spectrum identification of bacterial and fungal pathogens is needed (for example in sepsis, severe/complex pulmonary infections, prosthetic device infections, or immunocompromised patients) and when conventional culture or targeted assays are negative, slow, or expected to miss fastidious organisms. The results guide antimicrobial selection, escalation/de-escalation, and infection-control decisions and can shorten time to appropriate therapy in critically ill patients.",
+  "common_use_cases": [
+    "Patient with suspected bloodstream infection/sepsis where blood cultures are negative or slow-growing and broad pathogen coverage is required",
+    "Immunocompromised patient (e.g., transplant recipient or chemotherapy) with pulmonary infiltrates and non-diagnostic routine testing",
+    "Prosthetic joint, device-related, or deep tissue infection where prior cultures are negative and polymicrobial infection is suspected",
+    "Critically ill patient with suspected polymicrobial intra-abdominal or soft-tissue infection requiring rapid organism identification to tailor therapy"
+  ],
+  "example_scenarios": [
+    "A 62-year-old ICU patient develops septic shock; 48 hours of blood cultures remain negative after empiric antibiotics. The infectious diseases team orders the multiplex nucleic acid test (0086U) on blood to detect fastidious bacteria and fungal pathogens to guide therapy.",
+    "A 45-year-old bone marrow transplant recipient presents with progressive hypoxia and CT showing multifocal nodular infiltrates. Routine sputum and bronchoalveolar lavage cultures are nondiagnostic; the lab performs the multiplex panel (0086U) on BAL fluid to evaluate for bacterial and fungal pathogens.",
+    "A 70-year-old with a painful, draining prosthetic knee and prior negative cultures after antibiotics; the clinician orders the multiplex organism ID test on synovial fluid/tissue to identify potential polymicrobial or uncommon organisms before revision surgery."
+  ],
+  "related_diagnoses": [
+    "A41.9 - Sepsis, unspecified organism",
+    "J18.9 - Pneumonia, unspecified organism",
+    "M00.9 - Pyogenic arthritis, unspecified",
+    "T84.5XXA - Infection and inflammatory reaction due to internal joint prosthesis, initial encounter",
+    "A49.9 - Bacterial infection, unspecified"
+  ],
+  "billing_considerations": "0086U is a PLA/proprietary lab code and payer coverage/policy varies. Verify payer acceptance of PLA codes and check for prior authorization/medical necessity criteria before testing. Common denial reasons: lack of documentation of medical necessity, testing when conventional culture/targeted tests would suffice, incorrect specimen type or improper collection, or billing alongside other organism-identification codes for the same work. Many payers require submission of the test name/manufacturer and clinical validation information on claim or via pre-authorization. Specimen collection, handling, and shipping fees may be billed separately where allowed; technical/interpretive components are generally included in a single PLA code so TC/26 split modifiers typically do not apply.",
+  "documentation_requirements": "Medical record must include: clinical indication and signs/symptoms prompting the test (e.g., suspected sepsis, immunocompromised status), source and description of specimen, date/time of collection, documentation of prior conventional testing and results (cultures, Gram stain, targeted PCR) if applicable, clinician order/authorization, lab report with method and organisms identified, and clinician interpretation/management plan demonstrating medical necessity.",
+  "common_modifiers": [
+    "90 - Reference laboratory service (when test performed by an outside/reference laboratory) — use per payer rules",
+    "91 - Repeat clinical diagnostic laboratory test (when an exact repeat is medically necessary within a short interval) — document clinical rationale",
+    "26/TC - Generally not applicable (PLA codes usually report the full service rather than separate professional/technical components); check payer-specific guidance"
+  ],
+  "frequency_limitations": "Frequency and medical necessity rules are payer-specific. Many payers will only pay once per infectious episode or require documentation showing new clinical change for repeat testing; common payer practice is to limit repeats within 14–30 days unless clinically justified. Medicare/Medicaid contractors may have Local Coverage Determinations (LCDs) or local policies that require prior negative/indeterminate conventional testing or specific clinical criteria.",
+  "typical_settings": [
+    "Hospital inpatient (often ordered by ICU or infectious disease teams)",
+    "Hospital outpatient departments (ED or observation units)",
+    "Reference or commercial clinical laboratories (centralized testing labs)",
+    "Academic medical center/tertiary care infectious disease laboratories"
+  ]
+}

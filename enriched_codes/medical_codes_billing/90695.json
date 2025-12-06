@@ -1,0 +1,41 @@
+{
+  "code": "90695",
+  "short_description": "H5n8 vacc drv cll cul adj im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 90695 is a vaccine product code that describes an influenza A (H5N8) vaccine produced from cell culture, adjuvanted, for intramuscular administration. This code represents the vaccine product itself (not the administration), and is reported once per dose of the H5N8 vaccine given to a patient.",
+  "clinical_context": "This vaccine is used to immunize individuals against avian-origin influenza A H5N8 virus strains when a licensed product is available and recommended. It is used for prevention of infection in persons at increased risk of exposure (e.g., poultry workers, certain travelers, healthcare personnel during an outbreak) and as a public health countermeasure during outbreaks or pandemic response; vaccination reduces risk of symptomatic disease and may mitigate transmission.",
+  "common_use_cases": [
+    "Occupational immunization of poultry farm or live-bird market workers during an H5N8 outbreak or targeted program",
+    "Pre-deployment or pre-travel immunization for personnel traveling to an area with active H5N8 circulation",
+    "Mass vaccination campaign run by public health authorities during a localized H5N8 outbreak",
+    "Immunization of healthcare workers or first responders during a containment response when H5N8 vaccine is recommended"
+  ],
+  "example_scenarios": [
+    "A 32-year-old poultry processing plant employee receives a single intramuscular dose of the cell-culture, adjuvanted H5N8 vaccine as part of an employer-sponsored outbreak response program; the clinic bills CPT 90695 for the vaccine product and the appropriate vaccine administration code.",
+    "A 45-year-old veterinarian scheduled to travel to a region with confirmed H5N8 transmission gets vaccinated in the occupational health clinic. The provider documents the indication (travel-related risk) and bills 90695 for the vaccine and the administration CPT (e.g., 90471/90472) separately.",
+    "A community public health clinic administers H5N8 vaccine during a targeted campaign for at-risk residents; the clinic records lot number and VIS details and bills payers for the vaccine product using 90695 and separately bills the administration code(s)."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization",
+    "J09 - Influenza due to certain identified novel influenza A viruses (use specific subcategory when the viral subtype is identified)",
+    "J10.* - Influenza due to other identified influenza virus (use with respiratory manifestations as appropriate)",
+    "Z20.828 - Contact with and (suspected) exposure to other viral communicable diseases (used when documenting exposure risk prompting vaccination)"
+  ],
+  "billing_considerations": "90695 is a vaccine product (not an administration code) and must be submitted as the vaccine CPT when that exact product is used; administration is billed separately using the appropriate vaccine administration CPT (90460-90474 or 90471-90474 depending on counseling and payer rules). Include NDC and CVX values on claims where required; many payers require NDC unit pricing and lot number in electronic claims. Verify payer coverage—some commercial plans, Medicaid programs, or Medicare Parts (B vs D) may treat novel or pandemic vaccines differently; prior authorization, public health program pricing, or specific billing instructions (e.g., billing to a state immunization program or using program-specific reimbursement) may apply. Common denials occur for missing NDC/lot, billing administration without the vaccine product (or vice versa), incorrect or omitted immunization encounter diagnosis (Z23), duplicate dosing outside allowable intervals, and lack of medical necessity documentation if vaccine is not universally recommended. If vaccine is furnished under Emergency Use Authorization (EUA) or public health program, follow payer- and program-specific billing guidance.",
+  "documentation_requirements": "The medical record should document: vaccine product name and CPT (90695), manufacturer and MVX if available, NDC and lot number, expiration date, dose amount, route (IM) and anatomical site (e.g., R deltoid), date of administration, name and credentials of administering clinician, informed consent or discussion of risks/benefits, copy of Vaccine Information Statement (VIS) given with date, indication for vaccination (e.g., occupational exposure, travel, outbreak response), and any counseling provided. If billing an E/M on the same day, documentation must support a significant, separately identifiable service (use modifier 25 when appropriate).",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable E/M on same day (use when E/M is properly documented in addition to vaccine service)",
+    "59 - Distinct procedural service (rare for vaccines; used when appropriate to indicate a separate service)",
+    "LT / RT - Left or Right (used if payer requires laterality for injection site reporting)",
+    "GA - Waiver of liability statement on file (Medicare: used when an ABN has been signed and a service is expected to be denied)",
+    "GY - Item or service statutorily excluded or not meeting the definition of any Medicare benefit (used when Medicare Part B does not cover the vaccine and claim is being submitted for informational purposes)"
+  ],
+  "frequency_limitations": "Most influenza vaccines are offered once per influenza season; payers commonly limit routine influenza immunization coverage to one dose per season except when clinical guidelines (e.g., for primary series or specific high-risk conditions) indicate additional doses. For novel or pandemic influenza vaccines like H5N8, payer policies may differ—coverage may be through public health programs, require prior authorization, or be covered under Part D versus Part B for Medicare beneficiaries. Additional doses given outside recommended intervals often trigger medical necessity review or denial.",
+  "typical_settings": [
+    "Physician office / primary care clinic",
+    "Occupational health clinic (employer-sponsored)",
+    "Public health department clinics / community vaccination events",
+    "Hospital outpatient departments",
+    "Pharmacies (billing methods differ; many pharmacies bill private payers or Medicare Part D rather than Part B)"
+  ]
+}

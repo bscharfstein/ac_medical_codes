@@ -1,0 +1,41 @@
+{
+  "code": "0227U",
+  "short_description": "Rx asy prsmv 30+rx/metablt",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0227U is a clinical laboratory code describing a presumptive (screening) assay designed to detect 30 or more prescription drugs and/or their metabolites in a biologic specimen (commonly urine, sometimes plasma). The code represents a high‑plex qualitative screening test used to rapidly identify the presence of multiple prescription medications and metabolites but does not by itself provide definitive quantitative confirmation of specific analytes.",
+  "clinical_context": "This service is performed to screen patients for prescribed medication adherence, unreported use of multiple prescription drugs, possible drug interactions or misuse, and to assist in management of pain, addiction treatment, perioperative risk assessment, or emergency evaluation of suspected overdose. As a presumptive screen it is used as an initial step; positive or unexpected results typically prompt confirmatory definitive testing (e.g., mass spectrometry) to inform clinical decisions.",
+  "common_use_cases": [
+    "Chronic pain management: monitoring compliance and detecting undisclosed opioids or sedatives in patients on long‑term opioid therapy.",
+    "Substance use disorder programs: routine surveillance of patients in medication‑assisted treatment or recovery programs to detect use of multiple prescription drugs.",
+    "Emergency department/overdose assessment: rapid screening when a patient presents with altered mental status or suspected polypharmacy overdose.",
+    "Pre‑procedure or perioperative medication reconciliation when there is concern for interacting prescription drugs or noncompliance.",
+    "Behavioral health or psychiatric medication monitoring when polypharmacy is suspected or adherence needs verification."
+  ],
+  "example_scenarios": [
+    "A 52‑year‑old patient on long‑term opioid therapy for chronic low back pain presents for a routine follow‑up. The clinician orders the 30+ analyte presumptive prescription drug screen to verify adherence and screen for benzodiazepines or unexpected controlled substances before renewing the opioid prescription.",
+    "A patient enrolled in an outpatient opioid treatment program has inconsistent clinic visits and suspected diversion. The program orders the high‑plex presumptive assay to screen for a broad range of prescription drugs and metabolites to guide further counseling and treatment decisions.",
+    "An emergency department patient is found confused and somnolent with an unknown pill bottle nearby. The ED orders the multi‑analyte presumptive screen to rapidly identify potential prescription drugs contributing to the presentation, with plan for confirmatory testing on any positive or unexpected findings."
+  ],
+  "related_diagnoses": [
+    "F11.20 - Opioid use disorder, uncomplicated",
+    "Z79.891 - Long term (current) use of opiate analgesic",
+    "F19.20 - Other psychoactive substance use, uncomplicated (polysubstance use)",
+    "T40.2X5A - Poisoning by other opioids, accidental (initial encounter) — used in suspected overdose evaluation",
+    "G89.29 - Other chronic pain (used when monitoring medications for chronic pain management)"
+  ],
+  "billing_considerations": "Payers commonly require documentation of medical necessity (reason for testing) and may deny payment for broad presumptive screens when used for routine or non‑specified screening. Many payers require confirmatory definitive testing (e.g., mass spectrometry) for positive or unexpected results before accepting them for clinical decisions or payment. Check payer policies for bundling rules — some insurers bundle presumptive screens into other visit or panel payments or limit coverage to specific indications (e.g., opioid use disorder, pain management). Ensure correct facility/provider identifiers and that the lab performing the test is CLIA‑certified for the complexity level of the assay. Common denials arise from lack of documented medical necessity, use in pre‑employment screening without payer coverage, or failure to order/perform required confirmatory testing when indicated.",
+  "documentation_requirements": "The medical record should include: a signed order indicating the specific test and specimen; clinical indication/medical necessity (e.g., chronic opioid therapy monitoring, suspected overdose); specimen type and collection date/time; testing location (in‑house vs reference lab) and CLIA status if relevant; documented test result and interpretation; plan of care tied to result (e.g., confirmatory testing ordered, medication change, counseling); and, for confirmatory testing, chain of custody documentation if the result has legal implications.",
+  "common_modifiers": [
+    "TC - Technical component (when billing only the laboratory/technical portion and the professional component is billed separately)",
+    "26 - Professional component (when a laboratory professional bills interpretation/consultation separately from the lab's technical component)",
+    "QW - CLIA waived test modifier (only when the specific test is CLIA‑waived and payer requires/accepts QW; verify applicability with payer)",
+    "59 or XS - Distinct procedural service (rarely used; only when documentation supports a separately identifiable service and payer allows modifier for lab services)"
+  ],
+  "frequency_limitations": "Frequency limits vary by payer; many Medicare and commercial payers require evidence of medical necessity for repeat testing and may limit routine presumptive multi‑drug screens to defined intervals (e.g., monthly or less frequent) unless there is a change in clinical status or new indications. For substance use disorder programs or medication monitoring, payers may allow more frequent testing if supported by documented risk factors. Confirm payer‑specific local coverage determinations (LCDs) and policies for exact limits.",
+  "typical_settings": [
+    "Hospital outpatient laboratories (ED or outpatient clinic specimen processing)",
+    "Physician offices and pain management clinics (either point‑of‑care or sent to reference lab)",
+    "Addiction treatment clinics and medication‑assisted treatment (MAT) programs",
+    "Independent reference laboratories and commercial diagnostic labs"
+  ]
+}

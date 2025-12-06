@@ -1,0 +1,39 @@
+{
+  "code": "0225U",
+  "short_description": "Nfct ds dna&rna 21 sarscov2",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0225U is a proprietary molecular laboratory test code for a multiplex nucleic acid assay that detects and differentiates a panel of infectious disease targets (21 DNA and RNA targets) including SARS-CoV-2. It represents a laboratory-performed molecular diagnostic panel that reports presence/absence (and sometimes semi-quantitative results) of multiple respiratory/ infectious pathogens with SARS-CoV-2 included among the targets.",
+  "clinical_context": "This type of multiplex molecular test is used to evaluate patients with suspected respiratory infection or systemic infection where identification of the causative pathogen(s) will affect clinical management, infection control, or public health reporting. It is commonly used when a broad differential diagnosis is likely (overlapping symptoms among viruses and bacteria) and clinicians need etiologic diagnosis to guide antiviral/antibacterial therapy, cohorting, or epidemiologic response during outbreaks including COVID-19.",
+  "common_use_cases": [
+    "Patient with acute respiratory symptoms (fever, cough, shortness of breath) where a multiplex panel including SARS-CoV-2 is needed to differentiate viral/bacterial causes.",
+    "Hospitalized patient with worsening respiratory status when identification of co-infection or alternative pathogen would change treatment or isolation precautions.",
+    "Outbreak or cluster investigation in congregate settings (nursing homes, shelters) to identify causative pathogens and implement control measures.",
+    "Immunocompromised patient with non-specific respiratory symptoms where comprehensive pathogen testing is indicated."
+  ],
+  "example_scenarios": [
+    "A 68-year-old nursing home resident develops fever and cough; the emergency physician orders a respiratory infectious disease multiplex panel (including SARS-CoV-2) to determine cause and guide cohorting and treatment decisions.",
+    "A 45-year-old hospitalized patient with progressive hypoxia and a negative rapid influenza/antigen test undergoes a comprehensive molecular panel that includes SARS-CoV-2 to evaluate for co-infection or an alternative viral etiology prior to escalation of care.",
+    "An oncology patient on chemotherapy presents with fever and rhinorrhea; the clinician orders a broad nucleic acid panel (21-target including SARS-CoV-2) to identify pathogens rapidly because empirical therapy and isolation depend on the result."
+  ],
+  "related_diagnoses": [
+    "U07.1 - COVID-19",
+    "J12.89 - Other viral pneumonia",
+    "J00 - Acute nasopharyngitis (common cold)",
+    "J06.9 - Acute upper respiratory infection, unspecified",
+    "R05 - Cough"
+  ],
+  "billing_considerations": "Ensure the ordering/provider documentation supports medical necessity and links to a valid ICD-10 diagnosis. Verify CLIA certification level of the performing lab and, if a reference lab performed the test, use appropriate lab billing practices. Common denials arise from lack of an order or documentation of symptoms/exposure, billing both a broad multiplex panel and individual target codes (unbundling), or using the code for asymptomatic screening when payer policy excludes coverage. Payer policies for COVID-19 and multiplex testing vary; some payers impose frequency limits or require prior authorization for panels. If the specimen was sent to a reference lab, include modifier 90 when requested by the payer. Check whether the test was billed under a proprietary PLA/temporary code or a laboratory’s CPT/HCPCS mapping — payers may require specific claim submission formats and may have contract pricing or lab fee schedules that affect reimbursement.",
+  "documentation_requirements": "Order signed or electronic order from an authorized provider, clinical indication (symptoms, exposure, reason for testing), date/time of specimen collection and type, test performed (name of panel or lab test), performing laboratory name and CLIA certification identifier, result report in the chart, and any interpretation or clinical follow-up. For repeat tests or surveillance testing, document the reason for repeat testing, change in clinical status, or exposure risk to justify frequency.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (use when test performed by an outside/reference lab and payer requires modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (use when same test is repeated on the same day or for verification per payer rules)",
+    "59 - Distinct procedural service (rare; only when a truly separate and distinct lab procedure is performed and supported by documentation)"
+  ],
+  "frequency_limitations": "Frequency limits vary by payer. Medicare and many commercial payers cover medically necessary diagnostic testing for SARS-CoV-2 and related pathogen panels but expect documentation of symptoms or exposure; some payers restrict routine asymptomatic screening or limit repeat testing (e.g., once per day or only when clinically indicated). For public health surveillance testing, different billing rules may apply. Always check payer-specific medical necessity policies and local coverage determinations prior to billing repeated or screening tests.",
+  "typical_settings": [
+    "Hospital outpatient or inpatient clinical laboratories",
+    "Independent reference laboratories (send-out testing)",
+    "Academic medical center laboratories",
+    "Public health laboratories or large commercial molecular diagnostic laboratories"
+  ]
+}

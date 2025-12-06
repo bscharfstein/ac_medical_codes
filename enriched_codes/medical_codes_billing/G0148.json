@@ -1,0 +1,40 @@
+{
+  "code": "G0148",
+  "short_description": "\"Scr c/v cyto, autosys, rescr\"",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "G0148 is an HCPCS screening cytopathology code describing an automated rescreen of a cervical or vaginal cytology specimen (Pap test) using an automated screening system. It specifically reports the laboratory's performance of an automated second-pass/rescreen of the collected specimen to identify/confirm abnormal cells after an initial automated or manual screen.",
+  "clinical_context": "This service is performed as part of cervical cancer screening and cytologic evaluation to improve detection of atypical or abnormal squamous or glandular cells. Automated rescreening is used to increase sensitivity or to follow laboratory quality control flags (e.g., instrument-flagged fields) before issuing a final cytology report, and it plays a role in early detection and triage of premalignant or malignant cervical disease.",
+  "common_use_cases": [
+    "Laboratory automated rescreen after the primary automated screen flags potential abnormal cells or quality control triggers.",
+    "Rescreen performed when initial cytology result is borderline/uncertain (e.g., ASC-US) to confirm or clarify findings prior to reporting and reflex testing.",
+    "Quality assurance rescreen mandated by the lab's standard operating procedures or regulatory/CLIA requirements.",
+    "Rescreening prior to reflex HPV testing or before issuing an abnormal result requiring clinical follow-up instructions."
+  ],
+  "example_scenarios": [
+    "A 35-year-old woman presents for routine cervical cancer screening. The lab's automated screening instrument flags the slide for potential atypical squamous cells and runs an automated rescreen; the lab bills G0148 for the automated rescreen performed before issuing the final Pap result.",
+    "A 45-year-old woman has a liquid-based Pap initially read as borderline by an automated system; the laboratory performs a second automated pass (rescreen) to confirm the presence of high-grade features before releasing the report and billing G0148.",
+    "During internal quality control, a cytology batch shows instrument QC alerts for several specimens; the laboratory performs automated rescreens on affected cervical specimens and reports those rescreens with G0148."
+  ],
+  "related_diagnoses": [
+    "Z12.4 - Encounter for screening for malignant neoplasm of cervix",
+    "R87.610 - Atypical cytologic findings in specimens from cervix, unspecified",
+    "Z01.411 - Encounter for gynecological examination (well woman) with abnormal findings of cervix",
+    "N87.9 - Dysplasia of cervix uteri, unspecified",
+    "N76.0 - Acute vaginitis (example of a symptomatic condition that may prompt cytology)"
+  ],
+  "billing_considerations": "G0148 is a laboratory service and is typically billed by the performing laboratory (technical component). Verify payer policy: some payers require the primary screening code to be reported on the claim (or otherwise documented) and may deny rescreen charges if an initial screen or supporting reason is not present. Payers commonly limit payment to one rescreen per accession/specimen; multiple rescreens without justification are often denied. Ensure CLIA certification of the performing lab is maintained; non-CLIA labs cannot bill. Some carriers treat automated rescreen as bundled into the primary cytology service—check local payer edits and Medicare local coverage determinations. Common denials arise from lack of supporting documentation, billing rescreen without an initial screen, or billing frequency limits exceeded.",
+  "documentation_requirements": "Medical record and lab report should include: specimen source and collection date/time, accession number, ordering provider, indication for test (screening vs diagnostic), name and model/version of automated system used, reason for rescreen (instrument flag, QC, indeterminate result), rescreen results and final interpretation, any reflex testing ordered (e.g., HPV), and CLIA certificate number of performing laboratory. Documentation must support medical necessity and link the rescreen to the original specimen.",
+  "common_modifiers": [
+    "TC - Technical component: used if separating technical and professional components and the lab reports only the technical portion (rare for standalone HCPCS lab codes but may apply in some billing models).",
+    "26 - Professional component: if a pathologist performs and bills a professional component separately (rare for automated rescreens), use when appropriate.",
+    "90 - Reference laboratory: when a physician or facility bills and the test was performed by another lab, modifier 90 may be used (many payers prefer billing be submitted by performing lab).",
+    "59 - Distinct procedural service: rarely appropriate; may be used in exceptional situations when rescreen represents a separate distinct service from the initial screen, but documentation must justify."
+  ],
+  "frequency_limitations": "Payer policies vary. Medicare and many commercial plans follow cervical cancer screening frequency (Pap alone every 3 years for ages 21–65; HPV co-testing every 5 years for ages 30–65) for the screening benefit — these are clinical screening intervals, not lab-rescreen frequency rules. For G0148 specifically, most payers limit payment to one automated rescreen per specimen/accession; additional rescreens generally require strong documentation of reason/medical necessity. Always check the specific carrier's laboratory fee schedule and local coverage determinations.",
+  "typical_settings": [
+    "Independent or hospital-based clinical laboratory (where the test is performed)",
+    "Physician office or clinic (specimen collection; billing for the rescreen usually remains with the lab)",
+    "Hospital outpatient laboratory",
+    "Reference/central laboratory processing for multiple clinics or health systems"
+  ]
+}

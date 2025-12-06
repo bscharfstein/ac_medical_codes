@@ -1,0 +1,37 @@
+{
+  "code": "A9517",
+  "short_description": "\"I131 iodide cap, rx\"",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "HCPCS code A9517 describes radioactive iodine I-131 supplied as a prescription capsule/therapeutic radiopharmaceutical and is reported per unit of activity (per millicurie, mCi). It represents the drug product (the radiopharmaceutical itself) used for therapeutic nuclear medicine procedures (thyroid ablation/therapy) and does not describe the professional interpretation or administration service.",
+  "clinical_context": "I-131 therapy is used to ablate residual thyroid tissue, treat hyperthyroidism (e.g., Graves disease, toxic nodular goiter), and treat or palliate iodine-avid metastatic differentiated thyroid cancer. The radiopharmaceutical is given to deliver targeted beta radiation to thyroid tissue; patient selection, pre-therapy evaluation (TSH, pregnancy test, imaging), and radiation safety procedures are part of the overall treatment process.",
+  "common_use_cases": [
+    "Radioactive iodine ablation of thyroid remnant after total or near-total thyroidectomy for differentiated thyroid cancer",
+    "Treatment of hyperthyroidism (Graves disease or toxic multinodular goiter) when antithyroid drugs or surgery are contraindicated or ineffective",
+    "High-dose I-131 therapy for known iodine-avid metastatic differentiated thyroid carcinoma",
+    "Repeat therapeutic dose for persistent or recurrent disease when clinically indicated"
+  ],
+  "example_scenarios": [
+    "A 45-year-old woman status post total thyroidectomy for papillary thyroid carcinoma is scheduled for remnant ablation with a prescribed I-131 activity of 30 mCi; A9517 is billed with units = 30 (mCi) for the radiopharmaceutical supplied.",
+    "A 68-year-old man with symptomatic toxic multinodular goiter refractory to methimazole is prescribed 20 mCi I-131 capsule for definitive therapy; the clinic bills A9517 with units = 20 (mCi) plus the appropriate administration/nuclear medicine CPT code.",
+    "A 55-year-old female with metastatic, iodine-avid papillary thyroid carcinoma is given a therapeutic dose of 150 mCi I-131; the provider bills A9517 with units = 150 (mCi) to report the radiopharmaceutical supply while also documenting inpatient/outpatient radiation safety and therapy monitoring."
+  ],
+  "related_diagnoses": [
+    "C73 - Malignant neoplasm of thyroid (e.g., differentiated thyroid carcinoma)",
+    "E05.00 / E05.* - Thyrotoxicosis / Hyperthyroidism (including Graves disease)",
+    "E04.* - Nontoxic goiter / benign thyroid nodules (when ablation or therapy indicated)",
+    "Z85.850 - Personal history of malignant neoplasm of thyroid (for surveillance/ablation context)"
+  ],
+  "billing_considerations": "A9517 is a supply/drug code that should be billed per millicurie (mCi) — units reported must equal the number of mCi supplied/administered. Distinguish the radiopharmaceutical supply (A9517) from CPT procedure codes for administration, imaging, or treatment planning (these must be billed separately when applicable). Verify payer-specific edits: some payers/Medicare contractors may require a J‑code instead or impose bundling rules (e.g., bundling the radiopharmaceutical into an all-inclusive procedure rate for certain inpatient or facility claims). Common denials arise from reporting incorrect units (billing capsules instead of mCi), missing NDC/lot number or dose documentation, lack of medical necessity documentation (indication, pre-treatment evaluation), or failing to obtain prior authorization when required. Ensure correct place-of-service and that the claim reflects whether the facility or physician supplies the radiopharmaceutical (affects billing responsibility and recovery).",
+  "documentation_requirements": "Medical record must include: the clinical indication/diagnosis supporting I-131 therapy; signed prescription/order specifying activity in mCi and intended capsule formulation; informed consent discussing risks (including radiation precautions) and alternatives; pregnancy test result for women of childbearing potential; relevant labs/imaging (TSH, thyroglobulin if applicable, diagnostic uptake/scan); date/time and amount of activity administered, lot number and NDC of the radiopharmaceutical supplied, any residual activity measured (waste), radiation safety instructions provided to patient, and follow-up plan. For metastatic/high-dose therapy, include documentation of hospitalization/observation and radiation safety clearance if required.",
+  "common_modifiers": [
+    "JW — Notation for discarded amount of a drug (use only if payer allows on A‑codes); report the amount discarded when part of the supplied radiopharmaceutical is unused and the payer accepts JW for this code",
+    "None/limited — Many payers do not require or accept professional/technical split modifiers (26/TC) for A‑codes since A9517 represents the drug. Use modifier 59/XS rarely and only when another distinct service is performed on the same day and payer edit requires it."
+  ],
+  "frequency_limitations": "There is no universal numeric frequency limit for A9517; coverage is driven by medical necessity. Payers (and Medicare contractors) may require prior authorization for repeat or high cumulative doses, limit coverage for elective/repeat treatments, or request documentation of prior response. For thyroid cancer, repeated doses are accepted when clinically indicated; for hyperthyroidism, single or multiple doses depend on response. Check payer policy for dose limits, covered indications, and required pre-authorization.",
+  "typical_settings": [
+    "Hospital outpatient / hospital-based nuclear medicine department",
+    "Freestanding nuclear medicine or radiology outpatient clinic",
+    "Specialty thyroid or endocrine clinics with nuclear medicine capabilities",
+    "Inpatient settings when high-dose therapy requires admission for radiation safety/monitoring"
+  ]
+}

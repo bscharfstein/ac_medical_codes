@@ -1,0 +1,39 @@
+{
+  "code": "U0001",
+  "short_description": "2019-ncov diagnostic p",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "U0001 is an HCPCS code created to report the CDC 2019-nCoV Real-Time RT-PCR Diagnostic Panel for detection of SARS-CoV-2 RNA. It represents the laboratory molecular diagnostic test (real-time RT-PCR) performed using the CDC assay and reported as a single lab service.",
+  "clinical_context": "This molecular diagnostic RT-PCR test is performed to detect active infection with SARS-CoV-2 (COVID-19). It is used to confirm infection in symptomatic patients, to evaluate exposed or asymptomatic persons when indicated, and to guide clinical management, infection control, and public health reporting.",
+  "common_use_cases": [
+    "Symptomatic patient with fever, cough, shortness of breath where clinician orders confirmatory SARS-CoV-2 PCR testing",
+    "Testing a hospitalized patient on admission to determine isolation and treatment",
+    "Testing close contacts of a confirmed COVID-19 case when public health guidance or clinician orders testing",
+    "Pre-procedural testing for elective procedures when facility policy or payer requires PCR testing prior to surgery"
+  ],
+  "example_scenarios": [
+    "A 58-year-old with new fever, cough and hypoxia presents to the ED. The clinician orders a SARS-CoV-2 RT-PCR using the CDC RT-PCR panel — U0001 is billed when the CDC assay is performed by the lab.",
+    "An asymptomatic patient with known household exposure to a confirmed COVID-19 case is seen in clinic and an RT-PCR using the CDC test is performed for diagnostic confirmation — lab bills U0001.",
+    "A patient being admitted for non-COVID surgery is tested on admission using the CDC RT-PCR diagnostic panel to determine isolation requirements — the lab bills U0001 for the CDC assay."
+  ],
+  "related_diagnoses": [
+    "U07.1 (COVID-19)",
+    "Z20.822 (Contact with and (suspected) exposure to COVID-19)",
+    "J12.82 (Pneumonia due to coronavirus)",
+    "R05 (Cough)",
+    "R50.9 (Fever, unspecified)"
+  ],
+  "billing_considerations": "U0001 specifically describes the CDC 2019-nCoV RT-PCR diagnostic panel — use only when the CDC assay was performed. Do NOT use U0001 for non-CDC EUA RT-PCR tests (U0002 or other specific molecular CPT/HCPCS codes should be used). Payers may have specific policies and separate payment rules for COVID-19 testing; check each payer for coverage, prior authorization and allowed place-of-service. Common denials arise from using U0001 for non-CDC tests, missing physician order, lack of medical necessity documentation, duplicate testing billed without justification, or billing the molecular test when a bundled visit payment includes testing per contract. Specimen collection charges may be reimbursable separately by some payers (check payer rules); some payers created separate specimen collection CPT/HCPCS codes or allowed 99000 in limited cases — verify current payer guidance.",
+  "documentation_requirements": "Provider order/indication for SARS-CoV-2 testing, patient identifying information, specimen type and date/time of collection, lab name and method (document that the CDC 2019-nCoV RT-PCR diagnostic panel was used), test result and interpretation, name of ordering/provider and signature, and any clinical notes supporting medical necessity (symptoms, exposure, admission status, pre-procedure requirement). Retain chain-of-custody or public health reporting documentation when applicable.",
+  "common_modifiers": [
+    "91 — Repeat clinical diagnostic laboratory test (when a repeat test is performed same day for subsequent result reporting)",
+    "90 — Reference (outside) laboratory (used when applicable to indicate testing performed by a reference lab)",
+    "RT/LT — Generally not applicable to molecular lab tests but used by some payers for laterality when required (rare)"
+  ],
+  "frequency_limitations": "Frequency and medical necessity rules vary by payer. During public health emergency periods many payers allowed testing more broadly; however, Medicare and private payers may still require justification for repeated testing (no routine unlimited repeat testing without clinical indication). Check payer-specific guidance for surveillance/screening policies, limits on repeat testing within specified timeframes, and any prior authorization requirements.",
+  "typical_settings": [
+    "Public health laboratories (CDC/state public health labs)",
+    "Hospital clinical laboratories (inpatient and outpatient hospital lab)",
+    "Reference/commercial laboratories that perform the CDC RT-PCR assay under EUA",
+    "Emergency department or urgent care specimen collection with testing performed by an off-site lab"
+  ]
+}

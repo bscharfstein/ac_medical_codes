@@ -1,0 +1,40 @@
+{
+  "code": "0330U",
+  "short_description": "Iadna vag pthgn panel 27 org",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0330U is a proprietary laboratory analysis (PLA) code describing a multiplex nucleic acid-based vaginal pathogen panel that detects and identifies 27 organisms associated with vaginitis and vaginal infection. The code represents a laboratory test performed on a vaginal specimen (e.g., clinician-collected or patient-collected vaginal swab) using a specified molecular method (PCR/sequencing) to provide organism identification and often semi-quantitative results.",
+  "clinical_context": "This panel is used to evaluate women with signs or symptoms of vaginitis (discharge, odor, irritation, dysuria) and to identify a broad range of bacterial, fungal, and protozoal pathogens and dysbiosis that can cause or contribute to symptoms. It supports targeted therapy decisions (antifungal, antiprotozoal, or antibiotic), management of recurrent or refractory infections, and assessment of potential contributors to adverse pregnancy outcomes when clinically indicated.",
+  "common_use_cases": [
+    "Evaluation of symptomatic vaginitis (abnormal discharge, pruritus, odor) when initial point-of-care tests are non-diagnostic or when broad pathogen coverage is desired",
+    "Investigation of recurrent or treatment-resistant vaginitis after empiric therapy has failed",
+    "Assessment of vaginal microbial composition in pregnant patients with symptoms or risk factors for preterm birth when clinician judges broad molecular testing necessary",
+    "Situations where simultaneous detection of multiple potential pathogens (bacterial vaginosis–associated bacteria, Candida species, Trichomonas vaginalis, and other bacterial pathogens) will change management"
+  ],
+  "example_scenarios": [
+    "A 27-year-old woman presents with persistent malodorous vaginal discharge and negative wet mount and whiff test; clinician orders the 27-organism vaginal pathogen panel to identify organisms not detected on microscopy and to guide targeted therapy.",
+    "A 33-year-old pregnant patient in the second trimester reports recurrent vaginitis after two prior courses of topical antifungal therapy; the clinician orders the multiplex panel to identify Candida species vs bacterial dysbiosis vs coinfection before selecting systemic vs topical treatment.",
+    "A 40-year-old woman with three episodes of vaginitis in six months (partial responses to different empiric regimens) — provider orders the broad molecular panel to identify uncommon or mixed infections driving recurrence."
+  ],
+  "related_diagnoses": [
+    "N76.0 (Acute vaginitis)",
+    "N76.1 (Subacute and chronic vaginitis)",
+    "B37.3 (Candidal vulvovaginitis)",
+    "A59.01 (Trichomonal vulvovaginitis)",
+    "Z11.3 (Encounter for screening for infections with a predominantly sexual mode of transmission) — when screening is being performed and clinically appropriate"
+  ],
+  "billing_considerations": "0330U is a PLA (proprietary laboratory) code and payers may have varying coverage policies—many commercial payers and Medicare contractors may consider PLA codes investigational or require local coverage determinations (LCDs), prior authorization, or additional documentation of medical necessity. Verify payer policy before billing; if payer does not recognize the PLA code, claims may be denied or require submission as an unlisted molecular pathology code. Be mindful of bundling: if other laboratory tests targeting the same organisms (e.g., individual PCRs for Trichomonas, Candida culture) are performed the payer may consider them redundant and deny as duplicate testing. Common denials occur for lack of documented symptoms or for tests ordered for routine screening without medical necessity. Also confirm whether the lab will bill both professional (26) and technical (TC) components separately or bill globally.",
+  "documentation_requirements": "The medical record should include: 1) clinical indication and signs/symptoms (e.g., discharge, pruritus, pelvic pain) or reason for testing (recurrent symptoms, pregnancy concern), 2) specimen source and collection method (vaginal swab, clinician- vs patient-collected), 3) prior treatments and response (if testing for recurrent disease), 4) the specific ordered test name and methodology (as required by some payers for PLA codes), and 5) test result with interpretation and treatment plan. For pregnancy-related testing, document gestational age and clinical rationale. Keep the lab report (including methodology/CLIA info) in the chart to support billing.",
+  "common_modifiers": [
+    "TC (Technical component) — when the laboratory bills only the technical component and the ordering/performing physician bills the professional component separately",
+    "26 (Professional component) — when billing only the professional interpretation and consultation portion",
+    "91 (Repeat clinical diagnostic laboratory test) — when a repeat of the identical test is medically necessary and the payer allows modifier 91 for repeat testing (document reason)",
+    "59 or X{EPSU} (Distinct procedural service) — rarely used for labs; only when a distinct separate lab service is performed on the same date and payer requires a modifier to indicate distinctness"
+  ],
+  "frequency_limitations": "There is no universal Medicare national frequency limit for PLA codes; coverage and frequency limits are payer-specific. Many payers require medical necessity documentation for each episode and may restrict repeat testing within a specified period unless there is documented clinical change or treatment failure. Check payer LCDs, local coverage articles, and prior authorization requirements before routine use.",
+  "typical_settings": [
+    "Independent/reference molecular laboratories (specimen sent-out from clinics)",
+    "Hospital outpatient laboratory and hospital-based clinics",
+    "Physician offices or clinics that collect vaginal swabs and send to reference lab",
+    "Obstetrics/gynecology clinics and prenatal care settings"
+  ]
+}

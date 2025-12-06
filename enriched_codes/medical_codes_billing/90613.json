@@ -1,0 +1,41 @@
+{
+  "code": "90613",
+  "short_description": "Inf&sarscov2 vacc 40/0.4 im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 90613 describes the influenza virus vaccine product (quadrivalent influenza vaccine for intramuscular use). It is the product code used to bill the vaccine itself (not the administration) for the specified formulation and dose as listed by the manufacturer and CPT descriptor.",
+  "clinical_context": "Influenza vaccination is administered to prevent seasonal influenza infection and its complications (hospitalization, secondary bacterial pneumonia, exacerbation of chronic conditions). It is part of routine preventive care and public health vaccination programs; clinicians vaccinate eligible patients annually according to CDC/ACIP guidance and manufacturer age indications for the product.",
+  "common_use_cases": [
+    "Routine annual seasonal influenza vaccination for eligible patients during influenza season",
+    "Vaccination of high-risk patients (eg, chronic cardiopulmonary disease, diabetes, immunocompromised states) to reduce risk of complications",
+    "Mass vaccination or employer clinics where the specific quadrivalent IIV product is provided from clinic inventory",
+    "Co-administration with other vaccines (eg, COVID-19 vaccine) when both are clinically indicated and documented",
+    "Vaccination of children or adults when the product's age indications match the patient (per manufacturer's labeling)"
+  ],
+  "example_scenarios": [
+    "A 52-year-old patient presents to a primary care clinic in October for their annual influenza shot; the clinic administers a quadrivalent, preservative-free intramuscular influenza vaccine from stock and bills CPT 90613 for the vaccine product and an administration code for the injection.",
+    "A 68-year-old with COPD receives the clinic's quadrivalent intramuscular influenza vaccine during a scheduled chronic care visit; the provider documents informed consent, vaccine lot and NDC, and bills 90613 for the vaccine plus the appropriate administration code or Medicare G-code as required.",
+    "A pediatric patient meeting the age indication for the product receives the quadrivalent intramuscular influenza vaccine as part of a school-associated clinic; the clinic documents VIS distribution, lot number, and bills 90613 for the vaccine product."
+  ],
+  "related_diagnoses": [
+    "Z23 (Encounter for immunization) — most common primary diagnosis when billing for routine vaccination",
+    "J10.1 (Influenza due to other identified influenza virus with other respiratory manifestations) — less commonly associated when vaccinating after recent illness or for related encounters",
+    "Z20.828 (Contact with and (suspected) exposure to other viral communicable diseases) — exposure-related prophylaxis or counseling visits",
+    "U07.1 (COVID-19) — relevant when co-administering or documenting relation to recent COVID-19 infection",
+    "J44.9 (Chronic obstructive pulmonary disease, unspecified) — example of a high-risk comorbidity justifying vaccination"
+  ],
+  "billing_considerations": "90613 is the vaccine product code and must be billed separately from the administration service (eg, CPT 90471–90474) unless payer instructions require a specific HCPCS G-code (Medicare often requires G0008 for influenza vaccine administration). Always include the vaccine NDC on the claim if the payer requires it; many payers deny for missing/incorrect NDC, lot number, or if the vaccine was provided under a federal program (eg, VFC) where billing to the insurer is not permitted. Check payer policy for coverage (Medicare Part B covers influenza vaccines annually; commercial plans follow ACA preventive vaccine rules). Common denials: duplicate administration, wrong administration code, billing vaccine when vaccine was provided at no charge, or billing product that does not match NDC/manufacturer documentation.",
+  "documentation_requirements": "Record of informed consent or patient acceptance, date/time of administration, vaccine product name/manufacturer, lot number, NDC, expiration date, dose/strength, route (intramuscular) and anatomical site, name and title of person administering the vaccine, Vaccine Information Statement (VIS) given and date, and any immediate adverse reaction or patient counseling. For Medicare/commercial claims, document medical necessity if vaccinating outside routine preventive schedule.",
+  "common_modifiers": [
+    "25 — significant, separately identifiable E/M service by the same physician on the same day as the vaccine administration (use only if E/M is documented separately)",
+    "59 or XU — when a distinct procedural service is performed on the same day and payer requires explicit modifier to indicate distinct services (use cautiously and per payer rules)",
+    "RT/LT — rarely used for vaccines but may be required by some payers if they request laterality for site-specific coding (confirm payer requirements)",
+    "QA/QW (Medicare Part B) — not typically appended to the vaccine product code; used in some Medicare reporting contexts for laboratory/testing modifiers, not for routine immunizations"
+  ],
+  "frequency_limitations": "Influenza vaccines are typically covered once per influenza season (annual frequency). Medicare Part B covers one influenza vaccine per season for enrolled beneficiaries; commercial payers generally follow annual coverage per ACIP. If a patient requires multiple doses per season due to special circumstances (rare), document medical necessity. Verify payer-specific timing rules (season start/end dates) and age-based dose frequency for pediatric vaccine series.",
+  "typical_settings": [
+    "Physician office / Primary care clinic",
+    "Retail or community pharmacy immunization clinics",
+    "Public health clinics and mass vaccination events",
+    "Urgent care centers and hospital outpatient clinics"
+  ]
+}

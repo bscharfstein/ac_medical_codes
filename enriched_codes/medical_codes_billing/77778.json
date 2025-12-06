@@ -1,0 +1,40 @@
+{
+  "code": "77778",
+  "short_description": "Apply interstit radiat compl",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77778 describes the application (placement) of interstitial radiation sources using a complex technique. It represents the surgical placement of radioactive sources or catheters into tissues (implant), typically as part of brachytherapy, when the implant requires advanced techniques (multiple catheters/templates, imaging guidance, or complex geometry).",
+  "clinical_context": "This procedure is performed to deliver high local doses of radiation directly to a tumor while minimizing dose to surrounding normal tissues. Interstitial brachytherapy is used for malignancies where tumor control is improved by placing sources within or immediately adjacent to the tumor (e.g., prostate, gynecologic, breast, soft tissue sarcomas, head and neck). It is typically part of a multimodality treatment plan and may be used alone or in combination with external beam radiation and/or surgery.",
+  "common_use_cases": [
+    "Low-dose-rate (LDR) or high-dose-rate (HDR) interstitial brachytherapy implant placement for prostate cancer (multiple seeds or catheters placed transperineally).",
+    "Complex interstitial gynecologic implants (cervix or vaginal vault) using template and multiple needles for bulky or irregular tumors.",
+    "Interstitial implants for accelerated partial breast irradiation (multi-catheter APBI) following lumpectomy.",
+    "Interstitial implantation for recurrent head and neck tumors or soft-tissue sarcomas where precise local control is required."
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with intermediate-risk prostate adenocarcinoma undergoes ultrasound-guided transperineal placement of multiple iodine-125 seeds (complex implant requiring template and multiple tracks) — CPT 77778 billed for the complex interstitial application.",
+    "A 52-year-old woman with bulky cervical cancer undergoes placement of an interstitial gynecologic implant using a perineal template and multiple needles with fluoroscopic/CT guidance prior to HDR afterloading — CPT 77778 billed for the complex interstitial application.",
+    "A 60-year-old patient with a localized soft tissue sarcoma of the thigh undergoes intraoperative placement of multiple interstitial catheters for postoperative brachytherapy due to close margins — CPT 77778 billed for the complex application."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "C53._ - Malignant neoplasm of cervix uteri (use appropriate subcode)",
+    "C50._ - Malignant neoplasm of breast (use appropriate subcode)",
+    "C49._ - Malignant neoplasm of connective and soft tissue (use appropriate subcode)",
+    "C00-C14 range - Malignant neoplasms of lip, oral cavity and pharynx (select specific code)"
+  ],
+  "billing_considerations": "Verify payer-specific coverage and prior authorization requirements for interstitial brachytherapy; many payers require documentation of tumor extent and rationale for interstitial approach. Check bundling rules: application codes for brachytherapy implants are often separate from radiation delivery/afterloading and dosimetry codes but can be denied as inclusive if documentation does not support distinct services. Common denials arise from missing operative notes, lack of imaging confirmation, or billing both simple and complex application codes for the same implant. If removal of implanted catheters or sources is reported separately by some payers, confirm whether removal is inclusive to the application code or must be billed with a distinct removal code. Ensure units and dates reflect a single implant episode; do not duplicate charge lines for the same implant.",
+  "documentation_requirements": "Operative/procedure note describing indication, informed consent, date/time of procedure, anesthesia, technique (number and type of catheters/sources/templates used), imaging guidance (US/CT/fluoroscopy), source strengths and dwell times (for HDR), specific anatomic sites and laterality, personnel involved, any complications, and removal details if applicable. Include treatment planning/dosimetry reports and pre/post-implant imaging confirming catheter/source positions. Document medical necessity and any prior authorization approvals required by the payer.",
+  "common_modifiers": [
+    "RT/LT - when laterality applies and payer requires specification (rare for midline implants but used when anatomic laterality is reportable)",
+    "59 - Distinct procedural service when another clearly distinct procedure is performed the same day (use only if documentation supports distinctness)",
+    "52 - Reduced services when the procedure performed is reduced or eliminated at the physician's discretion",
+    "78/79 - Return to the OR for related/unrelated procedure (use 78 for related return to OR during postoperative period and 79 for unrelated procedure)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers evaluate brachytherapy by medical necessity and treatment plan rather than a fixed frequency; implants are typically billed per implant episode. Repeated implants or multiple separate implant sessions require documentation of medical necessity for each episode. Prior authorization is commonly required for complex interstitial brachytherapy; lack of prior auth or insufficient documentation is a frequent reason for denial.",
+  "typical_settings": [
+    "Hospital outpatient department / ambulatory radiation oncology department",
+    "Freestanding radiation oncology center / brachytherapy center",
+    "Operating room in hospital (inpatient or outpatient surgery) when implant placement is intraoperative",
+    "Ambulatory surgery center (ASC) when facility and payer allow"
+  ]
+}

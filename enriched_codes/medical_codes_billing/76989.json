@@ -1,0 +1,40 @@
+{
+  "code": "76989",
+  "short_description": "Dx intraop epcar us chd i&r",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 76989 describes intraoperative ultrasonic guidance for needle placement (for example, biopsy, aspiration, injection, ablation probe placement, or localization device) performed during a surgical procedure. It covers the use of real‑time ultrasound imaging to direct and confirm placement of a needle or localization device while the patient is in the operating room or procedural suite.",
+  "clinical_context": "This service is used when real‑time ultrasound imaging is needed to accurately target lesions, fluids, or anatomic structures during surgery or an intervention — for example, to place a biopsy needle, aspirate an abscess, insert an ablation probe into a tumor, or place a localization marker. Intraoperative ultrasound guidance reduces the risk of needle misplacement and injury to adjacent structures and can change intraoperative management by confirming lesion localization or sampling adequacy.",
+  "common_use_cases": [
+    "Intraoperative localization and biopsy or ablation probe placement for hepatic tumors (primary or metastatic) during laparotomy or laparoscopy.",
+    "Intraoperative aspiration or drainage of an abscess identified at surgery with ultrasound guidance to direct needle or catheter placement.",
+    "Needle localization or injection (e.g., steroid or sclerosing agent) under ultrasound guidance performed during an operative procedure.",
+    "Placement of localization devices or fiducials under ultrasound guidance prior to resection of a soft tissue or breast lesion in the OR."
+  ],
+  "example_scenarios": [
+    "Patient with known colorectal cancer and a suspicious 2.5 cm liver lesion identified preoperatively; during laparoscopic exploration, the surgeon uses intraoperative ultrasound to guide placement of an ablation probe into the lesion for radiofrequency ablation.",
+    "Patient undergoing exploratory laparotomy for sepsis with a suspected hepatic abscess; the surgeon uses intraoperative ultrasound to direct needle aspiration and catheter placement for drainage.",
+    "Patient with a nonpalpable breast mass taken to the OR for excision; intraoperative ultrasound is used to guide placement of a localization needle and confirm margins prior to resection."
+  ],
+  "related_diagnoses": [
+    "C22.0 — Hepatocellular carcinoma",
+    "C78.7 — Secondary malignant neoplasm of liver and intrahepatic bile duct (hepatic metastasis)",
+    "C50.919 — Malignant neoplasm of unspecified site of right or left breast (breast cancer; for localization/biopsy)",
+    "K75.9 — Inflammatory disease of liver, unspecified (e.g., hepatic abscess may warrant aspiration/drainage)"
+  ],
+  "billing_considerations": "Payers vary on whether 76989 is separately payable or considered included in the primary surgical procedure; many denials occur when documentation does not support a distinct, separately reportable service. Confirm whether the ultrasound guidance is considered part of the global surgical package for the primary procedure — if performed by the operating surgeon and deemed routine to the procedure, some payers may consider it bundled. Distinguish professional (26) vs technical (TC) component billing; if both components are performed, document both. Be cautious when billing multiple guidance codes for the same operative session: check payer rules about multiple units or per‑lesion billing. Common denial reasons include lack of documentation that imaging influenced management, absence of saved images or operative note describing the guidance, and billing when guidance is considered inclusive to the surgical CPT code by the payer.",
+  "documentation_requirements": "Operative note and imaging documentation must state the medical necessity and indication for intraoperative guidance, description of the ultrasound exam (anatomic site, findings), that real‑time imaging was used to direct needle/device placement, who performed the ultrasound, description of needle/device placement and confirmation of location, any images stored in the medical record, and how the guidance changed or confirmed operative management. Time/date, laterality (if applicable), and separate professional vs technical components should be documented when billed.",
+  "common_modifiers": [
+    "26 — Professional component, when billing only the physician’s interpretation/oversight of the ultrasound",
+    "TC — Technical component, when billing only for equipment/technologist portion",
+    "59 or X{EPSU} (e.g., XS) — To indicate a distinct procedural service when payer requires separation from a bundled surgical procedure (use only when documentation justifies distinct service)",
+    "RT/LT — Right or left, when laterality is required or applicable",
+    "76/77 — Repeat procedure by same or different physician on same day (only when a repeat guidance service is medically necessary)"
+  ],
+  "frequency_limitations": "There is no universal CPT frequency limit, but Medicare and many commercial payers require documentation of medical necessity and may only allow one 76989 per operative session unless separate, medically necessary additional needle placements are documented. Some Medicare contractors or local coverage determinations (LCDs) may have specific guidance on bundling with the primary surgical procedure — verify payer‑specific policies prior to billing.",
+  "typical_settings": [
+    "Hospital operating room (inpatient or outpatient)",
+    "Ambulatory surgery center (ASC)",
+    "Interventional radiology suite when an open or closed surgical procedure is concurrently performed",
+    "Hybrid OR where image‑guided intraoperative procedures are performed"
+  ]
+}

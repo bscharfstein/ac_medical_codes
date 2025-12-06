@@ -1,0 +1,40 @@
+{
+  "code": "0218U",
+  "short_description": "Neuro musc dys dmd seq alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT Proprietary Laboratory Analyses code 0218U designates a targeted molecular sequencing analysis used to detect sequence variants in the DMD gene (dystrophin) and other neuromuscular-disease–related targets as specified by the performing laboratory. It describes a high-complexity clinical laboratory next-generation sequencing (NGS) or equivalent sequence analysis intended to identify pathogenic variants consistent with Duchenne or Becker muscular dystrophy or related neuromuscular disorders.",
+  "clinical_context": "This test is ordered when a clinician suspects a dystrophinopathy (Duchenne or Becker muscular dystrophy) or a related neuromuscular disorder based on clinical signs (progressive proximal muscle weakness, delayed motor milestones, calf pseudohypertrophy), markedly elevated creatine kinase (CK), or family history. Results guide diagnosis, prognosis, carrier testing, cascade family testing, reproductive counseling, and eligibility for disease-specific therapies or clinical trials.",
+  "common_use_cases": [
+    "Male child with progressive proximal muscle weakness and markedly elevated CK where DMD is suspected",
+    "Female or male with unexplained elevated CK or atypical neuromuscular findings when dystrophinopathy is in the differential",
+    "Confirmatory testing when deletion/duplication testing is negative but clinical suspicion for dystrophinopathy remains (reflex to sequencing)",
+    "Carrier testing or cascade testing in relatives of a patient with a known DMD pathogenic variant",
+    "Preconception or prenatal diagnostic workup when a family history of DMD/Becker muscular dystrophy is present (when indicated by lab policy)"
+  ],
+  "example_scenarios": [
+    "A 4-year-old boy presents with delayed walking, frequent falls, Gowers sign on exam, and CK of 12,000 U/L; the clinician orders DMD gene sequencing (0218U) to identify a causative dystrophin variant after initial deletion/duplication testing was negative.",
+    "A 28-year-old woman with a brother diagnosed with Duchenne muscular dystrophy seeks carrier testing; the laboratory performs targeted DMD sequencing (0218U) to determine carrier status and guide reproductive counseling.",
+    "A 10-year-old male with slowly progressive muscle weakness and prior nondiagnostic myopathy panel undergoes focused dystrophin gene sequence analysis (0218U) as part of further evaluation for Becker muscular dystrophy."
+  ],
+  "related_diagnoses": [
+    "Duchenne muscular dystrophy (clinical suspicion) - commonly documented as muscular dystrophy",
+    "Becker muscular dystrophy (clinical suspicion)",
+    "Unexplained markedly elevated creatine kinase (CK) or suspected myopathy",
+    "Family history of dystrophinopathy or known DMD pathogenic variant",
+    "Unspecified neuromuscular disorder or congenital myopathy when dystrophinopathy is in the differential"
+  ],
+  "billing_considerations": "0218U is a Proprietary Laboratory Analyses (PLA) / HCPCS ‘U’ code and is billed by the performing laboratory on the appropriate lab bill (usually UB or CMS-1450) or professional claim depending on payer rules. Ensure CLIA certification for high-complexity molecular testing. Payers commonly require medical necessity documentation and may have specific molecular testing policies (some require prior authorization). Common denials occur for lack of documented clinical indication, missing test order, absence of family history or prior relevant testing, or when payer policy limits testing to reflex algorithms (e.g., requiring deletion/duplication testing prior to sequencing). Confirm whether the payer bundles sequencing with other panel components or requires separate billing for reflex tests (deletion/duplication vs sequencing). Be aware of payer rules for experimental/investigational exclusions — many private payers and some Medicare contractors require explicit policy coverage of the specific test or lab.",
+  "documentation_requirements": "Include a signed test order or requisition with the specific test requested, clear clinical indication and signs/symptoms (e.g., developmental delay, muscle weakness, CK level), relevant family history (affected relatives, known variants), previous genetic or deletion/duplication testing results (if performed), documentation of informed consent for genetic testing or notation that consent was obtained per state/payer rules, and documentation of pre- or post-test genetic counseling when required by payer policy. Maintain specimen type, collection date/time, and chain-of-custody if applicable.",
+  "common_modifiers": [
+    "No routine professional/technical modifiers (26/TC) for most commercial lab billings because the performing lab bills the global service; use 26/TC only if a clinician separately bills for a distinct interpretation not included in the lab report.",
+    "Modifier 91 (Repeat clinical diagnostic laboratory test) — where payer allows billing for a medically necessary repeat test on the same patient within a short interval (document reason).",
+    "Modifier 90 (Reference laboratory) — used rarely when one laboratory refers testing to another and payer requires identification of the reference laboratory; follow payer guidance."
+  ],
+  "frequency_limitations": "Coverage and frequency are payer-specific. Many payers permit one diagnostic sequencing test per clinical indication/event; repeat testing is typically allowed only for new symptoms, new family information, or when prior testing was incomplete/technically failed. Prior authorization may be required. Medicare contractors and private payers often require stepwise testing (e.g., deletion/duplication analysis first) before full sequencing unless clinical documentation justifies immediate sequencing. Re-testing without new medical justification is a common denial reason.",
+  "typical_settings": [
+    "Reference molecular diagnostic laboratory (commercial clinical lab)",
+    "Hospital or academic medical center molecular genetics laboratory",
+    "Specialized neuromuscular or genetic testing laboratories",
+    "Hospital outpatient laboratory (when performed by the hospital’s molecular lab)"
+  ]
+}

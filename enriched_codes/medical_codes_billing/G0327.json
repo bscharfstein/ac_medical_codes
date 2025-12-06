@@ -1,0 +1,38 @@
+{
+  "code": "G0327",
+  "short_description": "Colon ca scrn;bld-bsd biomrk",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "G0327 is a HCPCS G-code that describes colorectal cancer screening using a fecal immunochemical test (FIT) or other fecal-occult blood immunoassay method for average-risk patients; it represents the screening test and any routine laboratory processing associated with that stool immunoassay. This code is used when a provider or testing entity bills for the noninvasive stool-based immunoassay performed as a screening service for colorectal cancer rather than as a diagnostic test for symptomatic patients.",
+  "clinical_context": "Stool-based immunochemical fecal occult blood testing (FIT) is performed to detect occult blood in stool that may indicate colorectal neoplasia (adenomas or colorectal cancer) in asymptomatic, average-risk adults. It is part of routine population-based colorectal cancer screening strategies and is an alternative to colonoscopy or stool DNA testing; positive results typically prompt diagnostic follow-up (most commonly colonoscopy). The test helps identify patients who need further evaluation while minimizing invasive procedures for those with negative screens.",
+  "common_use_cases": [
+    "Annual screening for colorectal cancer in an asymptomatic, average-risk adult using a FIT kit provided by a physician's office or clinic.",
+    "Office-lab processing and billing for a CLIA-waived FIT performed on a patient who declines colonoscopy.",
+    "Primary care clinic mails or distributes FIT kits to patients for at-home sample collection as part of a population health outreach program and bills for the screening test when processed in the clinic or contracted lab."
+  ],
+  "example_scenarios": [
+    "A 55-year-old asymptomatic man with no personal or strong family history of colorectal cancer comes to his PCP for preventive care. The provider orders a FIT, the patient completes the home collection, the clinic performs/coordinates processing, and the clinic bills G0327 for the screening immunoassay.",
+    "A 48-year-old woman requests colorectal cancer screening but declines colonoscopy. The clinic provides a FIT kit, receives the returned specimen, performs the immunoassay, documents the result, and bills G0327 (annual screening).",
+    "A primary care practice participating in a mailed FIT outreach program receives stool specimens from multiple average-risk patients, runs the immunoassay in their office lab under appropriate CLIA certification, documents orders/results, and bills G0327 for each screened patient."
+  ],
+  "related_diagnoses": [
+    "Z12.11 (Encounter for screening for malignant neoplasm of colon)",
+    "Z12.12 (Encounter for screening for malignant neoplasm of rectum)",
+    "Z80.0 (Family history of malignant neoplasm of digestive organs) — when screening due to family history guidance/policy",
+    "Z83.71 (Family history of colonic polyps) — may prompt more intensive screening/surveillance discussions",
+    "Z85.038 (Personal history of malignant neoplasm of large intestine) — may indicate surveillance rather than average-risk screening (verify appropriate code/payer rules)"
+  ],
+  "billing_considerations": "Verify payer policy before billing: some payers expect CPT lab codes (e.g., 82274 for FOBT immunoassay) instead of or in addition to G0327 depending on who performs and bills the test (physician office vs independent lab). Medicare historically covers FIT annually for average-risk beneficiaries; confirm current age eligibility with the payer (Medicare expanded screening coverage to include younger beneficiaries in recent years). Common denials arise from: incorrect diagnosis codes (use screening code rather than symptom/diagnostic codes), billing G0327 when the test was performed for diagnostic evaluation of symptoms (then different coding is required), missing documentation that patient is average-risk, and submitting screening code when the lab bills separately under a CPT code. If a screening FIT is positive and results in colonoscopy, ensure appropriate conversion of screening visit to diagnostic procedure per payer rules and apply required modifiers or different procedure codes for the colonoscopy to avoid inappropriate waiving of coinsurance.",
+  "documentation_requirements": "Medical record should include: provider order for FIT, indication (screening and documentation of average-risk status or pertinent family/personal history), informed consent or patient agreement to screening when required by payer, date of specimen collection and receipt, laboratory processing details (method: immunoassay), test result and interpretation, communication of results to patient, and any follow-up plans for positive results (referral for colonoscopy). If performed in-house, document CLIA certificate number or reference to lab performing the test if outsourced.",
+  "common_modifiers": [
+    "91 (Repeat clinical diagnostic laboratory test) — when a repeat of the same test is performed on the same day and payer allows repetition; use per payer rules.",
+    "59 or XS (Distinct procedural service) — rarely used; only when another distinct service is billed on same day and modifier is justified and supported by documentation.",
+    "QW (CLIA waived test) — sometimes appended by laboratories/providers to denote CLIA-waived testing when payer guidance allows or requires the modifier; verify payer acceptance before use."
+  ],
+  "frequency_limitations": "Most payers, including Medicare, consider stool-based FIT screening to be an annual service for average-risk individuals; verify payer-specific frequency (some commercial plans may follow USPSTF intervals or have different policies). Screening performed for diagnostic purposes or in high-risk individuals may not be payable under the screening code and may be subject to different frequency or payment rules.",
+  "typical_settings": [
+    "Primary care/physician office with onsite or contracted lab processing",
+    "Outpatient laboratory or reference lab (billing may use CPT lab codes instead of G0327 depending on payer)",
+    "Community health centers/FQHCs and preventive screening outreach programs",
+    "Hospital outpatient departments that provide screening services"
+  ]
+}

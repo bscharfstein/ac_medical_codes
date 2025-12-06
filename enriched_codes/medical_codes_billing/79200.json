@@ -1,0 +1,39 @@
+{
+  "code": "79200",
+  "short_description": "Nuclear rx intracav admin",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 79200 reports the intracavitary administration of a radiopharmaceutical into a body cavity for therapeutic (radioisotope) purposes. The code describes the procedure of delivering the radionuclide into a cavity (for example pleural, peritoneal, or intrathecal spaces) and documents the act of administration; depending on payer rules the radiopharmaceutical itself may be billed separately as a drug/HCPCS J‑code or may be bundled.",
+  "clinical_context": "Intracavitary radionuclide therapy is used to deliver localized radiation to a cavity-based process to palliate symptoms (for example control malignant effusions), reduce tumor burden within a serous cavity, or treat certain localized leptomeningeal disease. This targeted approach limits systemic exposure while delivering higher localized radiation doses, and is part of multimodal palliative or therapeutic care when systemic therapy or surgery is inadequate or inappropriate.",
+  "common_use_cases": [
+    "Control of recurrent malignant pleural effusion (intrapleural instillation of a radiopharmaceutical).",
+    "Palliative treatment of refractory malignant ascites via intraperitoneal radiopharmaceutical instillation.",
+    "Intrathecal/intracisternal radionuclide therapy for select leptomeningeal metastatic disease (where an appropriate radiopharmaceutical is indicated).",
+    "Radiopharmaceutical instillation into a surgically created or natural serous cavity for localized tumor ablation or symptom relief."
+  ],
+  "example_scenarios": [
+    "A 68-year-old with metastatic lung adenocarcinoma and recurrent left pleural effusions causing dyspnea receives intrapleural instillation of a therapeutic radiopharmaceutical to reduce re-accumulation of malignant fluid.",
+    "A 55-year-old with recurrent malignant ascites from ovarian carcinoma undergoes intraperitoneal instillation of a radiopharmaceutical to palliatively reduce ascites production and improve comfort.",
+    "A patient with leptomeningeal spread of lymphoma who is refractory to systemic therapy receives a single intrathecal administration of a radionuclide agent as part of palliative management."
+  ],
+  "related_diagnoses": [
+    "Malignant pleural effusion (malignancy-related pleural effusions)",
+    "Recurrent malignant ascites / peritoneal carcinomatosis",
+    "Leptomeningeal carcinomatosis (neoplastic meningitis)",
+    "Serous cavity tumor involvement (e.g., metastatic ovarian carcinoma with peritoneal disease)"
+  ],
+  "billing_considerations": "Confirm payer policy about whether the radiopharmaceutical is billed separately (typically via HCPCS J‑code) or bundled with the administration; many payers require prior authorization for intracavitary radiopharmaceutical therapy. Ensure the correct therapeutic vs diagnostic code is used (do not confuse with diagnostic intrathecal or cisternography codes). Common denials arise when medical necessity is not documented, when an experimental or non‑covered agent is used, or when the drug is billed incorrectly (no J‑code/NDC or wrong drug code). Verify whether facility technical component (TC) and professional component (26) should be split and document accordingly.",
+  "documentation_requirements": "Medical record must include a clear indication/diagnosis, documented medical necessity, informed consent that discusses risks and benefits, name of radiopharmaceutical, dose (activity in mCi/Bq), lot number and expiration, route and cavity of administration, date/time of administration, personnel present, any imaging or aspiration performed before/after administration, monitoring and post‑procedure instructions, and prior authorization information if required. If the radiopharmaceutical is billed separately, retain drug dispensing records and NDC/J‑code information.",
+  "common_modifiers": [
+    "TC / 26 — when splitting technical and professional components if applicable (use per payer rules).",
+    "59 or XS — when reporting a separate, distinct procedural service on the same day (use carefully and only when documentation supports separate services).",
+    "RT / LT — for laterality when applicable (e.g., left vs right pleural cavity instillation), if payer requires laterality reporting.",
+    "GA / GY / GZ — for prior authorization or noncoverage indicators when applicable (use following payer guidelines)."
+  ],
+  "frequency_limitations": "Frequency and coverage are payer specific; many payers require demonstration of prior conservative measures and restrict repeat intracavitary radiopharmaceutical instillations without documented response. Medicare/local coverage determinations may require prior authorization and documentation of medical necessity; follow payer policy for spacing of repeat treatments and maximum number of instillations. Routine repeat dosing without documented benefit is a common reason for denial.",
+  "typical_settings": [
+    "Hospital outpatient infusion suite (nuclear medicine or radiation oncology)",
+    "Inpatient hospital setting when performed as part of an admission",
+    "Free‑standing radiation oncology or nuclear medicine department",
+    "Ambulatory surgical center only if the facility and payer allow intrathecal or intracavitary radiopharmaceutical procedures in that setting"
+  ]
+}

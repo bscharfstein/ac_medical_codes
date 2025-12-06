@@ -1,0 +1,42 @@
+{
+  "code": "0516U",
+  "short_description": "Rx metab rxgenomic gnotyp 40",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0516U is a proprietary laboratory (PLA) code describing a multigene pharmacogenomic genotype panel that detects approximately 40 genetic variants associated with drug metabolism and response. The test analyzes multiple pharmacogenes (for example, CYP2C19, CYP2D6, CYP2C9, VKORC1, SLCO1B1, TPMT, DPYD, etc., depending on the specific laboratory) to generate genotype-based predictions used to guide medication selection and dosing.",
+  "clinical_context": "This pharmacogenomic panel is performed to identify inherited genetic variants that affect how a patient metabolizes or responds to commonly prescribed medications across multiple therapeutic classes (psychiatric drugs, opioids, anticoagulants/antiplatelets, statins, immunosuppressants, certain chemotherapies, etc.). Its role in care is to support precision prescribing: reduce adverse drug reactions, accelerate effective therapy selection, and inform dosing adjustments when single-gene results are insufficient or when multiple drug classes are relevant.",
+  "common_use_cases": [
+    "A patient with multi-drug treatment failure for depression where knowledge of CYP2D6/CYP2C19 status may guide choice or dosing of antidepressants.",
+    "Pre-therapy assessment for patients on or being considered for medications impacted by multiple pharmacogenes (e.g., before clopidogrel, warfarin, statins, or opioids).",
+    "Management of patients with unstable anticoagulation (warfarin) or unexpected bleeding/clotting events where genotype (CYP2C9, VKORC1) could explain variability.",
+    "Chronic pain patients being considered for opioid therapy when CYP2D6 status impacts opioid activation/efficacy and safety.",
+    "Oncology supportive care or chemotherapy dosing when DPYD, TPMT or other pharmacogenes affect toxicity risk."
+  ],
+  "example_scenarios": [
+    "A 46-year-old woman with recurrent major depressive disorder has failed two SSRIs and an SNRI; clinician orders the 40-variant pharmacogenomic panel to assess CYP2D6 and CYP2C19 metabolizer status to select an antidepressant with higher likelihood of benefit and lower risk of adverse effects.",
+    "A 72-year-old man with atrial fibrillation has highly variable INRs on warfarin despite adherence; provider orders the multigene panel to check CYP2C9 and VKORC1 genotypes to help explain sensitivity and guide dosing.",
+    "A 58-year-old patient with chronic low-back pain and prior poor opioid response is evaluated before starting a new opioid regimen; clinician orders the panel to determine CYP2D6 genotype to avoid prodrugs/ultra-rapid metabolism risks and select safer analgesic options."
+  ],
+  "related_diagnoses": [
+    "F33.1 - Major depressive disorder, recurrent, moderate",
+    "G89.4 - Chronic pain syndrome",
+    "I48.91 - Unspecified atrial fibrillation (clinical indication for anticoagulation/antiplatelet therapy)",
+    "Z79.01 - Long term (current) use of anticoagulants (monitoring/management indications)",
+    "Z15.09 - Genetic susceptibility to other diseases (familial/genetic testing context)"
+  ],
+  "billing_considerations": "0516U is a PLA/proprietary genomic test code; coverage and payment vary widely by payer. Many payers require medical necessity documentation or prior authorization and may restrict coverage to specific genes or single-gene tests if evidence for panels is limited. Medicare/MAC local coverage determinations (LCDs) often do not broadly cover multigene PGx panels and may cover only specific gene–drug pairs (e.g., CYP2C19 for clopidogrel) — verify LCDs and local payer policies. Common denial reasons include: considered experimental/investigational, lack of documented medical necessity, missing clinician interpretation or treatment plan tied to results, or billing both panel and component single-gene tests leading to bundling/redundant testing denials. Ensure the performing laboratory is CLIA-certified and that the billed laboratory NPI matches the performing lab; some payers require reporting of methodology and variant scope.",
+  "documentation_requirements": "A signed test order indicating clinical indication and the reason a multigene panel is requested (e.g., prior treatment failures, medication change, adverse reaction). Relevant medication history (current and prior drugs and responses), supporting clinical notes that document why test results will affect management, informed consent for genetic testing when required by state or payer, the lab report with genotype, phenotype assignments and actionable interpretation, and a clinician’s note documenting how results were used to change or plan therapy. Retain evidence of prior authorization or payer approval when obtained.",
+  "common_modifiers": [
+    "26 - Professional component (if a separate physician interpretation/report is billed apart from the performing laboratory; uncommon since labs usually bill the complete test)",
+    "TC - Technical component (if only the lab performs technical portion and physician bills interpretation separately — rare for PLA tests)",
+    "90 - Reference laboratory (used when services are performed by a reference lab on behalf of the billing provider; check payer rules)",
+    "GA - Waiver of liability (used when ABN applies and payer may deny as not medically necessary)",
+    "GZ/GY - Item/service statutorily excluded or expected to be denied (payer-specific; use where appropriate per policy)"
+  ],
+  "frequency_limitations": "There is no universal national frequency limit for PGx panels, but many payers will not reimburse repeat testing within a defined period unless there is a new clinical indication or prior testing did not include the relevant gene(s). Medicare and commercial payers commonly require medical necessity for repeat testing and may limit coverage to one baseline test per lifetime or per several years; verify each payer’s policy and any LCDs. Panels are generally not repeated unless variant interpretation changes, new clinically actionable genes are added, or transplant/therapy change necessitates retesting.",
+  "typical_settings": [
+    "Reference clinical molecular laboratories (commercial lab performing the test)",
+    "Hospital outpatient laboratories and hospital-based molecular diagnostics",
+    "Specialty clinics (psychiatry, cardiology, pain management, oncology) ordering the test",
+    "Ambulatory/physician offices that collect specimens and send to CLIA-certified labs"
+  ]
+}

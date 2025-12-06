@@ -1,0 +1,39 @@
+{
+  "code": "0417U",
+  "short_description": "Rare ds alys 335 nuc genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0417U is a Proprietary Laboratory Analysis (PLA) code describing a next-generation sequencing (NGS) panel that analyzes 335 nuclear genes associated with rare genetic diseases. The service typically includes sequence-level analysis (single nucleotide variants and small indels) and may include targeted copy-number or exon-level deletion/duplication analysis as offered by the performing CLIA-certified laboratory.",
+  "clinical_context": "This test is ordered when a patient has unexplained multisystem findings, developmental delays, congenital anomalies, neuromuscular disease, or other presentations suspicious for an inherited rare disorder for which a broad multi-gene panel is appropriate. It supports diagnosis, prognosis, and management decisions (including cascade testing and genetic counseling) when single-gene testing or smaller panels are insufficient or when phenotype is non-specific.",
+  "common_use_cases": [
+    "Child with global developmental delay, intellectual disability, or autism spectrum features without a clear syndromic diagnosis",
+    "Adult or pediatric patient with progressive neuromuscular symptoms (weakness, hypotonia, elevated CK) where multiple genes could explain the phenotype",
+    "Newborn or infant with multiple congenital anomalies or metabolic signs where broad genomic panel can expedite diagnosis",
+    "Patient with unexplained cardiomyopathy, arrhythmia, or multisystem involvement suspicious for a genetic etiology",
+    "Patient with suspected mitochondrial or metabolic disorder when nuclear gene defects in multiple pathways are possible"
+  ],
+  "example_scenarios": [
+    "A 2-year-old with global developmental delay, hypotonia, growth failure, and negative chromosomal microarray. The clinician orders the 335-gene rare disease NGS panel to identify a possible monogenic cause after initial targeted testing was non-diagnostic.",
+    "A 12-year-old with progressive proximal muscle weakness and elevated CK; prior testing for common muscular dystrophy genes was negative. The physician orders the broad 335-gene panel to evaluate for less common congenital myopathies and neuromuscular disorders.",
+    "A newborn with multiple congenital anomalies (cardiac defect, cleft palate, limb abnormalities) and no pathognomonic features. A comprehensive 335-gene panel is ordered to rapidly evaluate many potential syndromic and non-syndromic genetic causes."
+  ],
+  "related_diagnoses": [
+    "R62.0 - Delayed milestone (developmental delay)",
+    "Q87.8 - Other specified congenital malformation syndromes affecting multiple systems",
+    "G71.3 - Mitochondrial myopathy, not elsewhere classified (used when clinical suspicion of mitochondrial nuclear gene defects)",
+    "I42.9 - Cardiomyopathy, unspecified (when cardiomyopathy of suspected genetic etiology is being evaluated)"
+  ],
+  "billing_considerations": "0417U is a PLA laboratory code and should be billed by the performing CLIA-certified lab. Verify payer coverage policies: many commercial payers and Medicare contractors have specific molecular diagnostic LCDs that require demonstration of medical necessity and prior authorization. Common denial reasons include lack of documented medical necessity, failure to show prior targeted testing when required by payer policy, or missing prior authorization. PLA codes may not be recognized uniformly across payers — check whether the payer accepts the specific PLA code or requires alternate reporting (some payers require CPT molecular pathology codes or specific procedure codes). Do not bundle with other genetic tests that duplicate content; if multiple panels cover overlapping genes, document medical necessity for each. Be aware that CPT modifiers 26/TC typically do not apply to PLA lab codes; laboratories should follow payer guidance on modifiers for reference lab (90) or repeat testing (91) if applicable.",
+  "documentation_requirements": "Medical record should include: clear clinical indications and symptoms prompting testing; relevant family history/pedigree when available; prior genetic or targeted test results and rationale for broader panel; signed informed consent for genetic testing (as required by state/payer); documentation of genetic counseling or referral recommendation; specimen accession/requisition with test ordered and ordering provider signature; any payer prior-authorization approval and pertinent correspondence.",
+  "common_modifiers": [
+    "91 - Repeat clinical diagnostic laboratory test (used when the same test is repeated on the same patient to confirm result, per payer rules)",
+    "59 - Distinct procedural service (rare; used only if payer requires to indicate services are distinct and separate when multiple lab procedures performed the same day)",
+    "90 - Reference (Outside) Laboratory (used in some billing situations when specimen is sent out to another lab; confirm payer acceptance)"
+  ],
+  "frequency_limitations": "Coverage and frequency vary by payer. Many Medicare LCDs and commercial policies require documented medical necessity and may limit repeat panel testing unless there is new clinical information or initial testing was technically unsuccessful. Some payers require stepwise testing (single-gene or smaller panels first) before approving broad panels; others allow one-time comprehensive panel per diagnostic episode or lifetime unless clinical situation changes. Prior authorization is frequently required.",
+  "typical_settings": [
+    "Reference/Commercial molecular diagnostic laboratories (CLIA-certified)",
+    "Hospital outpatient laboratory / academic medical center genetics labs",
+    "Specialty genetics or neurology clinics ordering send-out testing",
+    "Pediatric genetics or metabolic clinics"
+  ]
+}

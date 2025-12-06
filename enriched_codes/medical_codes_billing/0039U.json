@@ -1,0 +1,39 @@
+{
+  "code": "0039U",
+  "short_description": "Dna antb 2strand hi avidity",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0039U is a proprietary laboratory test (PLA/’U’ code) that represents an immunoassay measuring high‑avidity antibodies to double‑stranded DNA (anti‑dsDNA, high avidity). The assay is a quantitative or semi‑quantitative laboratory test performed by a CLIA‑certified laboratory and reported when the laboratory method specifically identifies high‑avidity anti‑dsDNA antibodies.",
+  "clinical_context": "Anti‑dsDNA (high‑avidity) testing is used in the evaluation and management of systemic lupus erythematosus (SLE). It is more specific for SLE than many other autoantibodies, and rising anti‑dsDNA titers often correlate with disease activity, particularly lupus nephritis; it is ordered after a positive ANA or when there is clinical suspicion of SLE or an SLE flare.",
+  "common_use_cases": [
+    "Initial laboratory evaluation of a patient with signs/symptoms suggestive of SLE after a positive ANA (e.g., malar rash, inflammatory arthritis, photosensitivity).",
+    "Monitoring disease activity in a patient with established SLE, especially when assessing for possible renal involvement or flare.",
+    "Workup of new or worsening proteinuria/hematuria in a patient with suspected or known autoimmune disease to evaluate for lupus nephritis.",
+    "Differentiating SLE from other autoimmune or systemic conditions when immunology panel results are equivocal."
+  ],
+  "example_scenarios": [
+    "A 28‑year‑old woman with photosensitive rash, arthralgias, and positive ANA ordered anti‑dsDNA high‑avidity (0039U) to support a diagnosis of SLE.",
+    "A 42‑year‑old man with established SLE presents with new onset edema and rising serum creatinine — anti‑dsDNA high‑avidity is ordered to help assess for active lupus nephritis and guide therapy escalation.",
+    "A patient with unexplained low complement (C3/C4) and fatigue after initial immunology testing has anti‑dsDNA high‑avidity ordered to increase specificity for SLE vs other connective tissue diseases."
+  ],
+  "related_diagnoses": [
+    "M32.9 — Systemic lupus erythematosus, unspecified",
+    "M32.10 — Systemic lupus erythematosus with organ or system involvement, unspecified (used when organ involvement suspected/documented)",
+    "N08 — Glomerular disorders in diseases classified elsewhere (used when documenting lupus nephritis/renal involvement)",
+    "R94.5 — Abnormal immunological findings in serum (used for abnormal autoantibody findings when diagnosis pending)"
+  ],
+  "billing_considerations": "0039U is a PLA/’U’ laboratory code specific to a proprietary assay; not all payers recognize or reimburse PLA codes equally. Common issues: (1) payers may require use of a legacy CPT immunology code instead of the PLA code — verify payer policy; (2) some payers consider the test investigational/not covered unless clinical documentation demonstrates medical necessity (e.g., positive ANA, symptoms of SLE, suspicion of lupus nephritis); (3) avoid billing duplicate/general immunology codes for the same analyte (ensure not to also bill a generic anti‑DNA CPT if payer requires the PLA only); (4) some payers bundle anti‑dsDNA testing into broader autoimmune panels — check panel/bundling rules. Denials commonly occur for insufficient documentation of medical necessity or for tests performed by non‑CLIA certified labs.",
+  "documentation_requirements": "Order/indication showing clinical suspicion or monitoring of SLE (e.g., positive ANA, rash, arthritis, nephritis symptoms), clinician’s signed order, relevant prior labs (ANA, complement levels, urinalysis, creatinine) when available to justify need, lab result report including method and numeric/qualitative result, interpretation when provided, and linkage of diagnosis code(s) to the test in the patient chart. If repeat testing is requested for monitoring, document the clinical change or reason for repeat measurement.",
+  "common_modifiers": [
+    "TC — Technical component (use only if billing entity is billing only the technical component and payer accepts split billing for lab tests)",
+    "26 — Professional component (use only if billing the professional/interpretive component separately and payer accepts split billing)",
+    "90 — Reference laboratory (rare; indicates test was performed by a reporting lab on behalf of billing entity when payer requires)",
+    "91 — Repeat clinical diagnostic laboratory test (use when identical test is repeated and payer requires explicit modifier; verify payer policy before use)"
+  ],
+  "frequency_limitations": "There is no single national Medicare frequency limit specific to 0039U, but most payers require medical necessity documentation for each repeat test. Common payer policies require justification for serial testing (e.g., monitoring after clinical change, flare, or therapy adjustment). Some commercial payers limit routine repeat anti‑dsDNA testing to intervals (for example, once every 3 months) unless clinically indicated; always check individual payer guidance or local coverage determinations.",
+  "typical_settings": [
+    "Reference/central clinical laboratories (commercial/academic labs)",
+    "Hospital outpatient laboratories",
+    "Physician office/clinic as a send‑out to a CLIA‑certified lab (rheumatology, nephrology, internal medicine)",
+    "Specialty laboratory companies performing proprietary/validated high‑avidity immunoassays"
+  ]
+}

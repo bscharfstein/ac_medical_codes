@@ -1,0 +1,40 @@
+{
+  "code": "0184U",
+  "short_description": "Do gnotyp art4 exon 2",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT PLA code 0184U is a proprietary laboratory genotyping assay that targets exon 2 of the ART4 gene to determine Dombrock (Do) blood-group alleles/variants. The test identifies sequence variants that define Do antigens (for example Doa/Dob and variant alleles) to support transfusion compatibility and immunohematology workups.",
+  "clinical_context": "Dombrock (ART4) genotyping is performed when serologic typing is inconclusive or when an alloantibody to Dombrock antigens is identified; it supports selection of antigen‑negative blood units, risk assessment for hemolytic transfusion reactions or hemolytic disease of the fetus/newborn (HDFN), and resolution of serologic discrepancies in the blood bank. It is part of precision transfusion medicine and antibody workups, particularly for patients with prior transfusions, pregnancies, or multiple antibodies.",
+  "common_use_cases": [
+    "Patient with a suspected or identified anti‑Dombrock (anti‑Doa/anti‑Dob) alloantibody where serologic typing is inconclusive or unavailable",
+    "Chronically transfused patients (e.g., sickle cell disease) requiring extended antigen matching and molecular typing to find compatible donor units",
+    "Pregnant patient with maternal alloimmunization where fetal/newborn risk assessment for HDFN requires antigen status",
+    "Discrepant or weak serologic Dombrock typing where molecular confirmation of ART4 exon 2 genotype is needed"
+  ],
+  "example_scenarios": [
+    "A 30‑year‑old pregnant woman has a positive antibody screen; antibody identification suggests anti‑Doa but serologic reagents are inconclusive. ART4 exon 2 genotyping (0184U) is ordered to determine fetal risk and guide perinatal management.",
+    "A 22‑year‑old man with sickle cell disease and multiple prior transfusions develops hemolytic transfusion reactions and has a complex antibody profile. Molecular Dombrock genotyping is requested to identify Do antigen negativity for matching donor units.",
+    "A transfusion recipient has discrepant Dombrock serology between tube and solid‑phase testing; ART4 exon 2 sequencing is performed to clarify genotype and resolve crossmatch incompatibility."
+  ],
+  "related_diagnoses": [
+    "O36.0 - Maternal care for isoimmunization (maternal alloimmunization/HDFN workup)",
+    "D57.x - Sickle cell disease (patients on chronic transfusion programs requiring extended matching)",
+    "Z51.811 / Z51.89 (encounters related to transfusion management/aftercare where antibody workup is required)",
+    "D68.9 - Coagulation defect, unspecified (used when transfusion complications or complex transfusion needs exist)",
+    "T80.8 - Complications following transfusion, unspecified (context of transfusion reaction evaluation)"
+  ],
+  "billing_considerations": "0184U is a PLA (proprietary laboratory) molecular test code; many payers treat PLA codes differently from standard CPT molecular panel codes. Verify payer coverage and medical necessity requirements prior to testing — some payers require documentation of a positive or unexplained antibody screen or prior failed serologic typing. Do not bill the test together with redundant molecular or serologic Dombrock tests; payer policy may bundle serologic typing and molecular testing in some situations. Common denials occur for lack of medical necessity (no antibody/indication documented), wrong ordering provider specialty, missing prior serologic workup, or use of an inappropriate specimen type. Some payers require prior authorization and may only cover testing performed by specific certified/reference labs.",
+  "documentation_requirements": "Order and clinical indication (e.g., antibody ID result, transfusion history, pregnancy with detected maternal antibody); prior serologic testing results and explanation why serology is insufficient; provider signature/attestation; specimen type and collection date/time; lab method and report including detected variants and interpretation (predicted phenotype: Doa/Dob/Do‑null); documentation of how results will affect patient management (e.g., selection of antigen‑negative units). Retain communications showing coordination with transfusion service when test used for donor selection.",
+  "common_modifiers": [
+    "TC — technical component (if a payer requires separation of technical vs professional components and the lab bills only the technical portion)",
+    "26 — professional component (rare for most reference lab PLA tests; used when professional interpretation/reporting is billed separately)",
+    "90 — reference laboratory (used by some payers when testing is performed by another lab on behalf of the ordering provider)",
+    "59 — distinct procedural service (rare; only when a distinct, separate service on the same day is appropriately documented)"
+  ],
+  "frequency_limitations": "No universal Medicare frequency restriction specific to 0184U; however, payers commonly limit repeats to when clinical circumstances change (e.g., new antibody identified, change in transfusion history, or pregnancy). Repeats shortly after a valid result are often denied as not medically necessary. Check payer/local coverage determination (LCD/NCD) or policy for preauthorization and frequency limits.",
+  "typical_settings": [
+    "Reference molecular/transfusion medicine laboratories",
+    "Hospital blood bank / transfusion service (when molecular testing contracted out)",
+    "Tertiary care centers with immunohematology services",
+    "Specialty laboratory companies offering proprietary blood group genotyping"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "70488",
+  "short_description": "Ct maxillofacial w/o & w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 70488 describes a computed tomography (CT) scan of the maxillofacial region performed both without intravenous contrast and with intravenous contrast (pre- and post-contrast imaging during the same encounter). The code represents the complete study (both non-contrast and contrast-enhanced series) used to evaluate bony and soft-tissue structures of the midface, orbits, maxillary sinuses and adjacent soft tissues.",
+  "clinical_context": "This service is performed when clinicians need high-resolution imaging of maxillofacial bones and adjacent soft tissues—providing both noncontrast detail for fracture/bony anatomy and contrast enhancement to assess vascularity, soft-tissue inflammation, abscess, neoplasm or extension of infectious/inflammatory processes. It is commonly ordered in emergency trauma evaluations, preoperative planning for facial reconstruction, and workup of suspected neoplasm or complicated sinus/orbital infection.",
+  "common_use_cases": [
+    "Evaluation of suspected facial fractures after trauma where both bony detail and soft-tissue/vascular assessment are needed",
+    "Assessment of orbital cellulitis or suspected periorbital/orbital abscess where contrast is required to delineate abscess and venous thrombosis",
+    "Workup and staging of sinonasal or midface masses/tumors to evaluate extent and soft-tissue enhancement",
+    "Preoperative planning for complex maxillofacial reconstructive surgery to visualize both bone and surrounding soft tissues"
+  ],
+  "example_scenarios": [
+    "A 32-year-old male involved in a motor vehicle collision with facial swelling, deformity of the cheek, and epistaxis — CT maxillofacial w/o & w/ contrast is ordered to define zygomaticomaxillary complex and orbital fractures and to assess for associated soft-tissue injury.",
+    "A 48-year-old diabetic patient presents with progressive eyelid swelling, pain, and decreased vision; concern for orbital cellulitis with possible abscess prompts CT maxillofacial w/o & w/ contrast to identify enhancing abscess, cellulitis, and venous involvement.",
+    "A 61-year-old with nasal obstruction and epistaxis has an endoscopic exam suspicious for a sinonasal mass—CT maxillofacial w/o & w/ contrast is obtained to assess bony erosion and contrast enhancement pattern for surgical planning and staging."
+  ],
+  "related_diagnoses": [
+    "S02.4XXA — Fracture of malar and maxillary bones (initial encounter)",
+    "S02.3XXA — Fracture of orbital floor or orbital bones (initial encounter)",
+    "J32.0 — Chronic maxillary sinusitis",
+    "J01.90 — Acute sinusitis, unspecified",
+    "C31.9 — Malignant neoplasm of accessory sinuses, unspecified"
+  ],
+  "billing_considerations": "70488 is a single CPT for both noncontrast and contrast-enhanced CT of the maxillofacial region; do not separately bill 70486 (without contrast) or 70487 (with contrast) for the same combined study. Contrast administration and the use of the injector are generally bundled into the CT technical component and are not billed separately (contrast material charges are usually not separately payable unless a payer specifically allows HCPCS supply codes). Use TC and 26 modifiers when splitting the technical and professional components. Payers commonly deny when medical necessity is not documented, when preauthorization (if required by the payer) is missing, or when multiple overlapping CT codes are billed for the same anatomic region on the same date. Be cautious when performing additional head CTs the same day—ensure documentation supports distinct anatomic coverage or clinical necessity and append appropriate modifiers (e.g., 59) only when clinically justified.",
+  "documentation_requirements": "Documented imaging order with specific clinical indication and relevant history/symptoms; description of physical findings prompting the study (e.g., trauma, neurologic/ocular symptoms, suspected infection or mass); prior imaging comparisons (if available) and reason for repeat imaging; informed consent for IV contrast when required; pre-contrast renal function assessment or documentation of consideration of renal function if IV iodinated contrast is used (per institutional/payer policy); contrast administration record (agent, dose, route, time) and any adverse reactions; final radiology report with technique (w/o & w/ contrast), findings, impression and comparison to prior studies; interpreter name and credentials.",
+  "common_modifiers": [
+    "26 — Professional component: report the physician interpretation when billing professional portion separately",
+    "TC — Technical component: report facility/technical portion when billed separately",
+    "59 (or X{EPSU}/XS) — Distinct procedural service: when an additional, separate CT of a different anatomic region is performed the same day and documentation supports a distinct service (use cautiously and per payer guidance)",
+    "76/77 — Repeat procedure by same/another physician: when the study must be repeated during the same encounter for technical reasons or changed clinical status"
+  ],
+  "frequency_limitations": "There is no single national Medicare frequency limit specific to 70488, but medical necessity must be documented for each study. Many payers require justification for repeat imaging within short intervals and may deny multiple similar studies without evidence of interval change, new clinical findings, or emergent indications. Some commercial plans require prior authorization for advanced imaging—verify payer policies before scheduling non-urgent scans.",
+  "typical_settings": [
+    "Hospital emergency department / hospital outpatient radiology",
+    "Inpatient hospital radiology for hospitalized patients",
+    "Freestanding outpatient imaging centers / diagnostic imaging clinics",
+    "Ambulatory surgical centers or physician offices that maintain CT capability (less common)"
+  ]
+}

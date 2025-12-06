@@ -1,0 +1,52 @@
+{
+  "code": "A9602",
+  "short_description": "Fluorodopa f-18 diag per mci",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9602 is an HCPCS Level II code that describes fluorodopa F-18 (18F‑FDOPA) radiopharmaceutical supplied for diagnostic use and is reported per millicurie (mCi). It represents the radiotracer component used for PET imaging studies that assess presynaptic dopaminergic function in the brain and is billed in units corresponding to the activity (mCi) provided or administered.",
+  "clinical_context": "18F‑FDOPA PET imaging is used to evaluate the integrity of presynaptic dopaminergic pathways and can help differentiate Parkinsonian syndromes, evaluate suspected dopaminergic neuron loss, and assist in the workup of certain neuroendocrine tumors in specialized clinical settings. The radiopharmaceutical itself (A9602) is the drug/supply portion of the PET exam; interpretation and image acquisition are billed separately as PET procedure codes. Clinical decisions (diagnosis, management planning) depend on correlation of PET findings with the patient’s history, exam, and other testing.",
+  "common_use_cases": [
+    "Evaluation of suspected Parkinson’s disease versus other causes of tremor or parkinsonism when presynaptic dopaminergic dysfunction must be assessed",
+    "Differentiation between Parkinson disease and atypical parkinsonian syndromes (e.g., multiple system atrophy, progressive supranuclear palsy) in cases where imaging of dopaminergic neurons informs diagnosis",
+    "Assessment of suspected dementia with Lewy bodies versus Alzheimer disease when dopaminergic deficit imaging would alter diagnosis or management",
+    "Specialized PET imaging protocols in certain neuro-oncology or neuroendocrine evaluations where FDOPA uptake helps localize tumor activity (institution- and indication-specific)"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with 18 months of asymmetric resting tremor, bradykinesia and uncertain exam findings where the neurologist orders an 18F‑FDOPA PET to document presynaptic dopaminergic deficit to support diagnosis of Parkinson disease.",
+    "A 70-year-old woman with progressive cognitive decline and visual hallucinations where the clinician needs to distinguish dementia with Lewy bodies from Alzheimer disease; an 18F‑FDOPA PET is ordered to evaluate nigrostriatal dopaminergic integrity.",
+    "A 55-year-old patient with a history of carcinoid syndrome and equivocal conventional imaging where a specialized 18F‑FDOPA PET is requested to localize neuroendocrine tumor lesions as part of staging or treatment planning."
+  ],
+  "related_diagnoses": [
+    "G20 — Parkinson disease",
+    "G21.9 — Secondary parkinsonism, unspecified",
+    "G31.83 — Dementia with Lewy bodies",
+    "R25.1 — Tremor, unspecified",
+    "G23.1 — Progressive supranuclear ophthalmoplegia (Steele‑Richardson‑Olszewski)"
+  ],
+  "billing_considerations": "A9602 is billed as the radiopharmaceutical supply and should be reported in units equal to the number of mCi supplied/administered (follow payer rules for rounding/ancillary units). It is typically submitted on the same claim as the PET procedure CPT code(s) for the brain or whole-body PET. Many payers require pre-authorization and have strict medical necessity criteria; lack of documented indication or prior authorization is a frequent cause of denials. Be careful not to double-bill the supply if the facility purchases the dose and the radiopharmacy bills separately — follow contractual and payer guidance. Verify whether the payer reimburses the radiopharmaceutical separately or bundles it into the procedure payment. Incorrect unit reporting (mCi vs. activity supplied), missing invoice/lot documentation, and lack of linkage to an imaging CPT are common pitfalls.",
+  "documentation_requirements": "Documented physician order with clinical indication and rationale for FDOPA PET; relevant history and physical exam findings supporting the test; prior imaging or tests if applicable; signed consent (per facility policy); radiopharmaceutical details in the record including drug name, lot number, manufacturer, total activity ordered and administered (mCi), date/time of administration, route, identity of administering technologist/nuclear pharmacist, and documentation of any residual/discarded activity (and JW reporting if applicable). Include the PET image acquisition report, interpreted diagnostic report with comparison to prior studies, and any prior-authorization approval or clinical notes justifying repeat studies.",
+  "common_modifiers": [
+    {
+      "modifier": "26",
+      "when_to_use": "Applied to the professional component of the imaging interpretation when the physician separately bills for interpretation fees."
+    },
+    {
+      "modifier": "TC",
+      "when_to_use": "Applied to the technical component (facility side) of the PET procedure codes when billing for equipment, supply, and technologist services."
+    },
+    {
+      "modifier": "JW",
+      "when_to_use": "Used when a portion of a single‑dose vial or pre‑measured radiopharmaceutical is discarded (follow payer policy; verify acceptance of JW with HCPCS A‑codes)."
+    },
+    {
+      "modifier": "59",
+      "when_to_use": "Occasionally used to indicate a distinct procedural service if another unrelated procedure occurs on the same day, but use sparingly and document medical necessity."
+    }
+  ],
+  "frequency_limitations": "Frequency and coverage depend on payer medical policy. Many payers require prior authorization and may limit repeat FDOPA PET studies to situations with new clinical information or >12 months since the prior study, or they may deny repeat imaging as not medically necessary without clear justification. Medicare/local coverage determinations vary — always check the payer’s radiopharmaceutical and PET imaging policies before scheduling and billing.",
+  "typical_settings": [
+    "Hospital outpatient radiology/nuclear medicine department",
+    "Freestanding PET/CT imaging center",
+    "Academic medical center or tertiary care hospital (particularly movement disorder centers)",
+    "Contracted radiopharmacy supplying radiopharmaceuticals to imaging centers"
+  ]
+}

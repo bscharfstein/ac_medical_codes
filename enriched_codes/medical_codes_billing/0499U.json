@@ -1,0 +1,38 @@
+{
+  "code": "0499U",
+  "short_description": "Onc clrct&lng dna ngs 8genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0499U is a Proprietary Laboratory Analyses (PLA) code describing a next-generation sequencing (NGS) DNA panel that interrogates an 8-gene set for oncologic targets relevant to colorectal and lung cancers. The code represents the laboratory performance of high-throughput sequencing on a tumor specimen (or tumor-derived specimen) to detect DNA variants used for diagnostic, prognostic, or therapeutic decision-making.",
+  "clinical_context": "This targeted DNA NGS panel is performed to identify somatic mutations in genes that affect prognosis and guide targeted therapy selection or clinical trial eligibility in patients with colorectal cancer and non-small cell lung cancer (and occasionally in metastatic disease of uncertain primary). It is commonly used at initial molecular work-up of advanced disease and at progression to detect resistance mutations that may change systemic therapy choices.",
+  "common_use_cases": [
+    "Initial molecular profiling of newly diagnosed metastatic colorectal adenocarcinoma to identify RAS/BRAF and other actionable mutations prior to systemic therapy selection.",
+    "Molecular testing of advanced non-small cell lung cancer (NSCLC) tumor tissue or cell-free DNA to detect actionable driver mutations that guide targeted therapy or immunotherapy decisions.",
+    "Evaluation of tumor progression or acquired resistance following targeted therapy to identify secondary mutations that may explain treatment failure and inform next-line therapy.",
+    "Reflex testing when pathology indicates adenocarcinoma of lung or CRC and the clinician orders an 8-gene DNA panel rather than broader NGS panels for rapid, focused results."
+  ],
+  "example_scenarios": [
+    "A 64-year-old patient with newly diagnosed metastatic colorectal adenocarcinoma has a core biopsy submitted for molecular testing to determine KRAS/NRAS and BRAF status before starting anti-EGFR therapy; the lab performs the 8-gene DNA NGS panel and reports actionable mutations.",
+    "A 58-year-old patient with stage IV non–small cell lung adenocarcinoma and deteriorating performance status needs urgent molecular results; clinician orders the 8-gene DNA NGS panel on the diagnostic biopsy to rapidly screen for common driver mutations (e.g., EGFR) to guide first-line targeted therapy.",
+    "A patient with metastatic colorectal cancer progressing on anti-EGFR therapy undergoes repeat biopsy; the 8-gene DNA NGS panel is ordered to detect secondary resistance mutations to help select second-line treatment or clinical trial options."
+  ],
+  "related_diagnoses": [
+    "C18.9 — Malignant neoplasm of colon, unspecified (colorectal cancer)",
+    "C20 — Malignant neoplasm of rectum (rectal cancer)",
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung",
+    "C78.7 — Secondary malignant neoplasm of liver and intrahepatic bile duct (common site of metastasis from colorectal cancer)",
+    "Z85.038 — Personal history of malignant neoplasm of large intestine (context: surveillance or recurrent disease workup)"
+  ],
+  "billing_considerations": "0499U is a PLA/Proprietary Laboratory Analyses code and payer coverage, pricing, and reporting expectations vary. Common billing issues include: submitting 0499U when payers expect a different CPT molecular pathology or multigene panel code, duplicate billing when the same or overlapping genetic tests are billed separately, and lack of prior authorization when required. Many commercial payers and Medicare contractors require documentation of medical necessity (e.g., metastatic disease, therapeutic decision-making) and may have LCDs that prefer targeted testing only when clinically indicated. Laboratories should ensure proper use of PLA code versus CPT molecular codes, verify each payer's billing rules, and avoid unbundling tests that payers consider inclusive.",
+  "documentation_requirements": "The medical record should include: a written lab order with the specific test requested and clinical indication; pathology report confirming tumor type and specimen source; specimen collection date, type, and chain-of-custody/processing notes; documentation of how results will affect management (therapeutic decision or clinical trial eligibility) to support medical necessity; signed consent for genetic testing if applicable per state/payer; and the laboratory report with methodology, genes tested, variant interpretation, and limitations/assay sensitivity.",
+  "common_modifiers": [
+    "91 — Repeat clinical diagnostic laboratory test (used when the same test is repeated on the same day for confirmation; check payer acceptance)",
+    "RT/LT — Rarely used; generally not applicable to single-site CLIA laboratory testing but may be used if reporting multiple specimens from distinct sites when allowed by payer",
+    "GA/GR — Payer-specific modifiers to indicate ABN (patient liability) or that services were billed to a contractor; used per insurer rules"
+  ],
+  "frequency_limitations": "Frequency and medical necessity policies vary by payer. Medicare LCDs and many commercial policies typically allow one baseline tumor mutational test per diagnosis unless disease progression or new clinical information justifies repeat testing. Prior authorization/coverage determination is commonly required for multigene panels; repeat testing is usually only covered for treatment change, progression, or inadequate prior assay. Verify the individual payer LCD/NCD and commercial policy for PLA codes and molecular testing frequency limits.",
+  "typical_settings": [
+    "Reference or specialty molecular diagnostic laboratories (send-out testing)",
+    "Hospital or health-system clinical laboratories with NGS capability (hospital outpatient and inpatient settings)",
+    "Oncology clinics or academic cancer centers that send tumor specimens to in-house or external molecular labs"
+  ]
+}

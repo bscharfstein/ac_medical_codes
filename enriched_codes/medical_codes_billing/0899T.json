@@ -1,0 +1,38 @@
+{
+  "code": "0899T",
+  "short_description": "N-invas deter aqmbf aug cmr",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "0899T is a Category III (temporary) CPT code describing a noninvasive, image‑based quantitative determination of absolute myocardial blood flow (absolute myocardial perfusion) using augmented/advanced cardiac magnetic resonance (CMR) post‑processing algorithms. The service represents a quantitative perfusion analysis on CMR images (often stress and rest) using specialized software or computational augmentation to produce numeric myocardial blood flow values or perfusion maps.",
+  "clinical_context": "This test is performed to evaluate myocardial perfusion and ischemia, to quantify regional blood flow for assessment of coronary artery disease (including microvascular disease), and to guide diagnosis and management when anatomic imaging alone is insufficient. It complements clinical assessment, coronary angiography/CT angiography, and traditional qualitative perfusion imaging by providing objective, quantitative flow measurements that can aid in risk stratification and treatment decisions.",
+  "common_use_cases": [
+    "Evaluation of suspected ischemia in patients with chest pain and inconclusive noninvasive testing (e.g., equivocal stress ECG or nuclear perfusion study).",
+    "Assessment of microvascular dysfunction in patients (for example, diabetic patients) with angina and nonobstructive coronary arteries.",
+    "Quantitative monitoring of therapeutic response (e.g., after revascularization or medical therapy) when precise measurement of perfusion change is needed.",
+    "Pre‑procedural planning or triage when physiologic significance of coronary lesions is uncertain and a noninvasive quantitative perfusion measure is desired."
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old man with exertional chest pain and prior equivocal SPECT perfusion study undergoes stress CMR with augmented quantitative perfusion analysis to determine regional absolute myocardial blood flow and identify areas of inducible ischemia.",
+    "A 54‑year‑old woman with persistent chest pain, normal coronary angiography, and suspected microvascular angina has stress and rest CMR with advanced post‑processing to quantify myocardial blood flow and support diagnosis of microvascular dysfunction."
+  ],
+  "related_diagnoses": [
+    "I20.9 - Angina pectoris, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I21.3 - ST elevation (STEMI) myocardial infarction of unspecified site",
+    "R07.9 - Chest pain, unspecified",
+    "I50.9 - Heart failure, unspecified (when assessing perfusion contribution to symptoms)"
+  ],
+  "billing_considerations": "0899T is a temporary Category III code; many commercial payers and Medicare contractors consider Category III procedures investigational or noncovered unless specific local policies allow coverage. Verify payer policy before billing. This code may be reported only when the quantitative augmented analysis is performed in addition to the standard CMR acquisition — some payers may require that the underlying CMR imaging be reported with the appropriate CPT MRI/CV codes and treat 0899T as an add‑on or as bundled depending on policy. Common denial reasons: lack of documented medical necessity, failure to show that the advanced quantitative processing was performed (vs. routine qualitative read), and submitting 0899T alone without the appropriate CMR study codes. Obtain preauthorization when available.",
+  "documentation_requirements": "Medical record must include clinical indication/diagnosis, prior noninvasive or invasive testing results (if relevant), the CMR protocol (stress agent used, rest and stress image acquisition parameters), statement that augmented/quantitative post‑processing was performed, the numerical myocardial blood flow values or perfusion maps and their interpretation, the name/credentials of the interpreting physician, and date/time of the study. If billing as separate from standard CMR codes, document how the quantitative analysis exceeds routine image interpretation.",
+  "common_modifiers": [
+    "26 - Professional component: use when billing only the physician interpretation portion (if payer allows separate reporting)",
+    "TC - Technical component: use when billing only the imaging/technical portion (if payer allows separate reporting)",
+    "59 (or X{EPS} subsets) - Distinct procedural service: use when required to indicate the quantitative analysis is separate and distinct from another CMR procedure (use carefully and per payer guidance)",
+    "52 - Reduced services: if only a limited/partial analysis was performed"
+  ],
+  "frequency_limitations": "There is no single national Medicare frequency limit specific to 0899T, but because this is a Category III code many payers will consider it experimental/investigational and deny repeated studies unless clear medical necessity is documented. Payers that do cover the service may require time‑based medical necessity (e.g., changes in symptoms, interval clinical deterioration) to justify repeat testing—obtain preauthorization where available.",
+  "typical_settings": [
+    "Hospital outpatient imaging center (cardiac MRI lab)",
+    "Academic/tertiary care centers with advanced CMR capability",
+    "Freestanding outpatient imaging centers that provide cardiac MRI with advanced post‑processing"
+  ]
+}

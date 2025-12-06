@@ -1,0 +1,38 @@
+{
+  "code": "79445",
+  "short_description": "Nuclear rx intra-arterial",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 79445 describes intra-arterial administration of a radiopharmaceutical for therapeutic purposes (nuclear medicine radiopharmaceutical therapy delivered via an arterial catheter). The code reports the administration procedure (route = intra-arterial) and not the cost of the radiopharmaceutical itself or separate angiographic catheter placement unless explicitly allowed by the payer.",
+  "clinical_context": "Intra-arterial radiopharmaceutical therapy is used to deliver a radioactive therapeutic agent directly into an arterial supply of a lesion (commonly the hepatic artery for primary or metastatic liver tumors) to increase local radiation dose while limiting systemic exposure. It is performed when localized targeted radiation is clinically preferable to systemic therapy — frequently after staging imaging and multidisciplinary review — and is part of definitive, palliative, or salvage locoregional cancer care.",
+  "common_use_cases": [
+    "Y-90 (or other radiolabeled microsphere) radioembolization of liver tumors (primary hepatocellular carcinoma or metastatic disease) delivered via the hepatic artery",
+    "Intra-arterial delivery of tumor-selective radiopharmaceuticals for treatment of isolated intra-organ malignancies when direct arterial access provides therapeutic advantage",
+    "Staged lobar or segmental administration of radiopharmaceutical therapy for bilobar liver metastases (separate sessions for right and left hepatic arterial territories)"
+  ],
+  "example_scenarios": [
+    "A 64-year-old patient with a 4-cm hepatocellular carcinoma confined to the right hepatic lobe undergoes selective hepatic artery catheterization and intra-arterial Y-90 microsphere administration to the right hepatic artery after multidisciplinary tumor-board consensus.",
+    "A 58-year-old patient with multiple colorectal liver metastases not amenable to resection receives intra-arterial radiopharmaceutical therapy to the dominant arterial supply of the larger lesions as palliative locoregional therapy.",
+    "A patient with recurrent, solitary neuroendocrine tumor liver metastasis undergoes selective intra-arterial radiopharmaceutical infusion targeted to the segmental feeding artery under angiographic guidance."
+  ],
+  "related_diagnoses": [
+    "C22.0 - Hepatocellular carcinoma",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct (liver metastases)",
+    "C76.2 - Malignant neoplasm of liver, primary or unspecified (use when site unspecified)",
+    "K76.89 - Other specified diseases of the liver (used occasionally for complex non-malignant hepatic conditions where locoregional therapy considered)"
+  ],
+  "billing_considerations": "79445 reports only the intra-arterial radiopharmaceutical therapeutic administration. Do not double-bill the radiopharmaceutical agent itself (often billed as a HCPCS J- or C- code) with this CPT unless payer rules require separate drug reporting. Angiography, catheter placement, and image guidance (eg, CPT 362xx series, 77012, 76937) are frequently billed separately but require clear documentation that they are distinct services and are not bundled per payer edits. Hospital outpatient prospective payment systems or some commercial payers may package drug costs or consider the service bundled with other IR services; prior authorization is commonly required. Common denials arise from inadequate documentation of arterial route, missing radiopharmaceutical name/dose/lot, lack of medical necessity (no prior imaging or tumor board documentation), or attempting to bill the drug twice.",
+  "documentation_requirements": "Medical record must support medical necessity and include: indication and relevant imaging reports, multidisciplinary/tumor-board recommendations or consultation notes when applicable, informed consent specifying radiopharmaceutical therapy and intra-arterial route, procedural note with arterial access site, catheter position and angiographic confirmation, radiopharmaceutical name, total dose administered, lot number and expiration (if required by payer), time/date of administration, any reagents or adjunctive maneuvers, immediate complications and post-procedure monitoring/disposition, and any applicable pre-authorization or advanced beneficiary notice (ABN) documentation.",
+  "common_modifiers": [
+    "26 - Professional component (when only physician professional service is billed and the facility bills the technical component)",
+    "TC - Technical component (when the facility bills the technical portion and physician bills separately)",
+    "59 (or X{E,S,P,U} modifier) - Distinct procedural service when another service/procedure is performed on same day and payer requires separation of services",
+    "RT / LT - Right or left side when laterality reporting is required by payer (uncommon but used for segmental/lobar distinctions)"
+  ],
+  "frequency_limitations": "There is no universally fixed CPT-based frequency limit; Medicare and commercial payers commonly require prior authorization and will limit repeat administrations without documented interval imaging and clinical justification. Many programs treat separate lobes in staged sessions (several weeks apart); payers may require documentation of prior response, interval imaging, and a stated rationale for repeat or additional administrations. Coverage determination and allowable frequency vary by payer and product — verify local medical policies.",
+  "typical_settings": [
+    "Hospital outpatient interventional radiology suite (IR)",
+    "Academic medical centers and tertiary cancer centers",
+    "Inpatient interventional or hybrid angio-suites (when performed during an admission)",
+    "Freestanding interventional radiology centers or specialized outpatient cath suites (payer- and facility-dependent)"
+  ]
+}

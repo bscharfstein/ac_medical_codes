@@ -1,0 +1,39 @@
+{
+  "code": "0095U",
+  "short_description": "Ee 2 prtn bmrk mbp elisa est",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0095U is an FDA/PLA proprietary laboratory code for a specific immunoassay (ELISA) that estimates levels of a two‑protein biomarker panel including myelin basic protein (MBP) to assess central nervous system injury or neuroinflammatory activity. The code represents the performing laboratory's validated ELISA method and is reported when that named, proprietary two‑protein MBP ELISA is performed and reported by a CLIA‑certified laboratory.",
+  "clinical_context": "This assay is used to detect and quantify biomarkers released from injured or inflamed central nervous system tissue (MBP and a second protein in the proprietary panel) to help support the evaluation of acute traumatic brain injury, to supplement workup of suspected demyelinating disease (for example multiple sclerosis relapse), or to monitor CNS disease activity. Results are adjunctive to clinical exam, imaging (CT/MRI), and other laboratory data — not a standalone diagnostic test.",
+  "common_use_cases": [
+    "Emergency department evaluation of a patient after blunt head trauma when CT is equivocal and additional objective biomarker data are needed",
+    "Adjunctive testing in neurology clinic for a patient with new/worsening neurologic signs when MRI findings are inconclusive for demyelination",
+    "Monitoring CNS injury biomarker trends during inpatient care after moderate traumatic brain injury to document evolution of neuronal injury",
+    "Triage tool in settings investigating suspected concussion to support return-to-play/return-to-duty decision-making (if payer permits)"
+  ],
+  "example_scenarios": [
+    "A 28‑year‑old male presents to the ED after a fall from a bicycle with confusion and brief memory loss; CT head is negative but the clinician orders the two‑protein MBP ELISA (0095U) to aid assessment of mild TBI.",
+    "A 42‑year‑old female with known multiple sclerosis presents with progressive new limb weakness but MRI is equivocal; neurologist orders the proprietary two‑protein MBP ELISA (0095U) to support evidence of active demyelination.",
+    "A hospitalized patient after motor vehicle collision shows delayed neurologic decline; serial MBP ELISA measurements (0095U) are ordered to track biomarker trend and inform neurosurgical consultation."
+  ],
+  "related_diagnoses": [
+    "S06.0X0A - Concussion without loss of consciousness, initial encounter",
+    "S06.2X0A - Diffuse traumatic brain injury without loss of consciousness, initial encounter",
+    "G35 - Multiple sclerosis",
+    "G37.9 - Demyelinating disease of central nervous system, unspecified",
+    "R41.82 - Altered mental status, unspecified"
+  ],
+  "billing_considerations": "0095U is a Proprietary Laboratory Analysis (PLA/“U”) code and is payer‑specific in terms of coverage and reimbursement. Billing must identify the test by code and often include the test/manufacturer name on the claim or in attachments per payer rules. Many commercial payers and Medicare contractors have local coverage determinations or policies for proprietary biomarker panels; prior authorization may be required. Common denial reasons include lack of medical necessity (insufficient supporting diagnosis), missing provider documentation linking the test to the clinical presentation, duplicate testing (frequency limits), or billing the test under an incorrect CPT/CPT‑equivalent code. Do not duplicate-bill using generic immunoassay CPT codes (e.g., 86010 series) — use the PLA code when the proprietary test was performed. If the laboratory is a reference lab, report modifier 90 per payer guidance when required.",
+  "documentation_requirements": "The medical record must contain: clinical indication and reason the test was ordered (symptoms, exam findings, or imaging results), order details (date/time, ordering provider), specimen type and collection date/time, laboratory report with numeric result and units, interpretive comment (if provided), how the result influenced clinical decision‑making (diagnosis, treatment, disposition), CLIA certification of performing laboratory (if payer requests), and any prior authorization or payer correspondence authorizing the test.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (use if payer requires to indicate testing performed by an outside lab)",
+    "91 - Repeat clinical diagnostic laboratory test (use when identical test is repeated on the same day and payer supports reporting)",
+    "59 - Distinct procedural service (rare; only if another unrelated procedure/test on same day requires separation and documentation supports distinct service)"
+  ],
+  "frequency_limitations": "No universal Medicare national frequency limit; coverage and allowable frequency are payer‑specific. Many payers will limit use to one test per acute injury episode or require documentation for serial monitoring (e.g., justification for repeat testing). Prior authorization or medical‑necessity documentation is commonly required for repeat or surveillance testing.",
+  "typical_settings": [
+    "Hospital emergency department / hospital outpatient laboratory",
+    "Independent reference laboratory (commercial lab)",
+    "Inpatient hospital laboratory",
+    "Neurology clinic affiliated with a CLIA‑certified lab"
+  ]
+}

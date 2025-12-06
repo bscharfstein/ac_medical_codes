@@ -1,0 +1,41 @@
+{
+  "code": "G0027",
+  "short_description": "Semen analysis",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "G0027 is a HCPCS G‑code that represents a semen analysis (clinical laboratory service) used to evaluate semen characteristics such as specimen volume, sperm concentration (count), motility, and basic morphology. The code is used to report the laboratory performance of a diagnostic semen examination when the payer’s billing guidance requires or accepts the G‑code instead of specific CPT semen-analysis codes.",
+  "clinical_context": "Semen analysis is performed as part of the evaluation of male infertility, post‑vasectomy fertility assessment, monitoring of fertility treatment, or evaluation of suspected ejaculatory or testicular dysfunction. Results guide diagnosis and management (e.g., identify oligospermia, azoospermia, asthenozoospermia, or teratozoospermia) and influence decisions about medical therapy, assisted reproductive technology, or further urologic workup.",
+  "common_use_cases": [
+    "Initial male infertility workup when a couple cannot conceive after one year (or earlier if risk factors present)",
+    "Post‑vasectomy sperm count checks to document absence or very low levels of sperm",
+    "Follow‑up semen analysis after fertility treatment (e.g., after varicocele repair or medical therapy)",
+    "Evaluation of suspected ejaculatory dysfunction or testicular disease with abnormal physical exam or hormone results",
+    "Pre‑ART (assisted reproductive technology) assessment to plan IUI/IVF procedures"
+  ],
+  "example_scenarios": [
+    "A 34‑year‑old man and his partner have tried to conceive for 14 months. The clinician orders semen analysis (G0027) as part of the male infertility workup to evaluate sperm count, motility, and morphology.",
+    "A 42‑year‑old man returns 12 weeks after vasectomy. A semen specimen is collected and submitted for analysis (G0027) to confirm azoospermia prior to releasing him from contraception precautions.",
+    "A 29‑year‑old man treated for a recent mumps orchitis presents with decreased libido and concern for fertility. Semen analysis (G0027) is performed to assess sperm parameters and determine need for further testing."
+  ],
+  "related_diagnoses": [
+    "N46.9 - Male infertility, unspecified",
+    "N46.1 - Azoospermia",
+    "N46.0 - Oligospermia (if recognized by payer wording; may be reported as male infertility subcode)",
+    "E29.1 - Testicular hypofunction",
+    "Z31.41 - Encounter for male fertility testing"
+  ],
+  "billing_considerations": "Confirm payer policy before billing G0027: some payers/Medicare contractors prefer CPT semen analysis codes (laboratory CPT series) while others accept G0027 as the reportable code. Lab services generally must be billed by the performing laboratory (not the ordering physician) and require appropriate CLIA certification; Medicare pays the performing laboratory under Part B laboratory fee schedule rules. Common denials arise from: lack of medical necessity documentation, missing CLIA certification details, improper use of G0027 when CPT codes are required, or attempting to bill specimen collection separately when collection is bundled. For post‑vasectomy checks, payers may require a specific timing (e.g., 8–16 weeks post‑procedure) and may limit the number of reimbursable follow‑up tests.",
+  "documentation_requirements": "Medical record should include: clinical indication for semen analysis (e.g., infertility, post‑vasectomy check), date/time of specimen collection and who collected it, method of collection and any abstinence period documented, specimen condition on receipt, detailed lab results (volume, pH if done, sperm concentration/count, motility percentages, morphology assessment and method used), name/credentials of performing technologist, laboratory CLIA certification number and testing location, and interpretation or follow‑up recommendations from ordering clinician.",
+  "common_modifiers": [
+    "QW — clinic/lab CLIA waived test modifier when the specific payer requires designation of a CLIA‑waived test (use only if the test is CLIA waived and payer guidance specifies QW)",
+    "RT/LT — not typically applicable for semen analysis (not used unless a payer specifically requires laterality modifier reporting for a related service)",
+    "59/XS — not routinely used; modifier 59 should not be used to bypass bundling rules for components of the semen analysis",
+    "TC/26 — generally not applicable because laboratory tests are reported as complete services by the performing lab; do not split technical/ professional components unless payer guidance explicitly allows split billing"
+  ],
+  "frequency_limitations": "There is no single national frequency rule for semen analysis; medical necessity must be documented. Medicare and many commercial payers may restrict repeat testing (for example, limiting routine post‑vasectomy semen checks to a defined timeframe or requiring justification for repeated tests). Check local Medicare Administrative Contractor (MAC) and individual commercial payer policies for specific frequency limits and required waiting intervals.",
+  "typical_settings": [
+    "Independent or hospital clinical laboratories (performing lab bills for the test)",
+    "Hospital outpatient laboratory",
+    "Urology or reproductive endocrinology clinic (collection may occur onsite; testing often sent to certified lab)",
+    "Fertility/assisted reproduction clinics (onsite or contracted lab)"
+  ]
+}

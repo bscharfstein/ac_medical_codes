@@ -1,0 +1,40 @@
+{
+  "code": "0191U",
+  "short_description": "In gnotyp cd44 exons 2 3 6",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0191U is a Proprietary Laboratory Analyses (PLA) code that identifies a laboratory-developed or proprietary molecular test that genotypes the CD44 gene targeting exons 2, 3 and 6. The service typically refers to targeted sequence-based analysis (for example NGS or Sanger) to detect variants or alternative splicing/isoform changes in those exons from tumor or other tissue specimens.",
+  "clinical_context": "CD44 is a cell-surface glycoprotein with variant isoforms (resulting from alternative splicing of variant exons) implicated in tumor biology (adhesion, invasion, metastasis) across several solid tumors. Testing these specific CD44 exons can be used as part of tumor characterization, prognostic assessment, enrollment/selection for clinical trials, or research, and sometimes to clarify tumor biology when other molecular profiling is inconclusive. Use and medical necessity depend on the clinical scenario and payer coverage policies.",
+  "common_use_cases": [
+    "Molecular characterization of a solid tumor (e.g., colorectal, head and neck, breast) as part of comprehensive tumor profiling when CD44 variants are clinically or investigationally relevant.",
+    "Evaluation of tumor tissue to assess presence/absence of CD44 exon variants for prognostic information or eligibility for a clinical trial targeting CD44 pathways.",
+    "Further workup of recurrent or metastatic disease when prior panels did not evaluate CD44 exons 2, 3, 6 and an ID of variant/isoform might influence management or trial enrollment.",
+    "Research or translational studies where specific CD44 exon genotyping is required.",
+    "Reflex testing from a pathology report recommending additional molecular testing of CD44 exons after initial histopathology or marker results."
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with recurrent colorectal adenocarcinoma undergoes tumor profiling to guide trial eligibility; the oncologist orders genotyping of CD44 exons 2, 3 and 6 to evaluate for variant isoforms associated with aggressive behavior.",
+    "A 48-year-old with locally advanced head and neck squamous cell carcinoma has initial molecular testing negative for actionable mutations; the tumor board requests CD44 exon 2/3/6 genotyping to assess prognosis and potential trial options.",
+    "A breast cancer patient with unusual metastatic pattern has archived tumor tissue sent for extended molecular characterization including CD44 exon analysis to inform a personalized treatment plan or research enrollment."
+  ],
+  "related_diagnoses": [
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C50.919 - Malignant neoplasm of unspecified site of breast, female",
+    "C32.9 - Malignant neoplasm of larynx, unspecified",
+    "C11.9 - Malignant neoplasm of nasopharynx, unspecified",
+    "C71.9 - Malignant neoplasm of brain, unspecified"
+  ],
+  "billing_considerations": "0191U is a PLA (proprietary laboratory) code; coverage, payment and pricing may vary substantially by payer. Common issues: payers may deny as investigational or experimental unless documentation supports medical necessity; some payers require prior authorization or limit payment to specific clinical indications or testing intervals. Specimen processing, extraction, and interpretation are frequently considered inclusive with the PLA code — do not separately bill routine extraction or method-of-analysis unless payer policy permits. Do not substitute generic molecular pathology CPT codes without checking payer mapping; some payers require the PLA code submitted with the correct test name. Common denials arise from lack of documented clinical indication, submitting the wrong code for a lab-developed test, or missing prior auth when required.",
+  "documentation_requirements": "Order with clinical indication/diagnosis and relevant history; specimen source, collection date/time and chain-of-custody; method used (e.g., targeted NGS panel, Sanger sequencing), test report with results and clinical interpretation, signature or electronic authentication by the performing laboratory/pathologist, and documentation of informed consent when germline or hereditary testing implications exist. Include prior molecular testing results if reflexive testing was performed and any trial enrollment rationale if applicable.",
+  "common_modifiers": [
+    "91 - Repeat clinical diagnostic laboratory test (used when the exact same test/method is repeated on the same day for verification or QA).",
+    "59 - Distinct procedural service (rare; only when a distinct, separately identifiable service is performed on the same day and payer allows modifier 59 to indicate distinct testing).",
+    "RT/LT - Generally not applicable (laterality modifiers typically not used for most molecular lab tests but may be used if payer specifically requires laterality for a sample site)."
+  ],
+  "frequency_limitations": "Frequency limits are payer-specific. Medicare and many commercial payers may require strong clinical justification for repeat testing; routine repeated genotyping without new clinical indication is commonly denied. Prior authorization may be required. Check individual payer medical policy for PLA code coverage details and any specified time intervals or conditions for repeat testing.",
+  "typical_settings": [
+    "Reference/central molecular diagnostic laboratories (commercial or academic)",
+    "Hospital-based molecular pathology laboratories",
+    "Specialty oncology testing laboratories",
+    "Research or translational medicine laboratories (when billed clinically under a validated PLA test)"
+  ]
+}

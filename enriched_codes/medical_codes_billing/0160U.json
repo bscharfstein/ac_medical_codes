@@ -1,0 +1,40 @@
+{
+  "code": "0160U",
+  "short_description": "Msh6 mrna seq alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0160U is a Proprietary/Category III laboratory code describing MSH6 mRNA sequencing analysis. It represents a molecular diagnostic test that sequences the messenger RNA transcript(s) of the MSH6 gene to detect sequence changes (including splice-altering variants, exon skipping, and other transcript-level abnormalities) and includes laboratory analytic processing and written interpretation/reporting.",
+  "clinical_context": "This test is used in the evaluation of mismatch-repair (MMR) deficiency and hereditary cancer predisposition (notably Lynch syndrome) when MSH6 is suspected to be abnormal or when DNA-level testing and immunohistochemistry are inconclusive. It helps clarify the functional consequence of variants of uncertain significance or detect transcript-level defects missed by genomic DNA sequencing, guiding diagnostic classification and management including surveillance, therapy selection, and family cascade testing.",
+  "common_use_cases": [
+    "Tumor or germline workup for suspected Lynch syndrome after abnormal or equivocal IHC for MSH6",
+    "Follow-up testing when a DNA-level MSH6 variant of uncertain significance is found and transcript analysis is needed to evaluate impact on splicing",
+    "Investigation of patients with strong personal or family history of colorectal or endometrial cancer when standard germline testing is negative",
+    "Clarification of abnormal results from prior molecular tests (e.g., copy number neutral events or deep intronic variants) suspected to affect MSH6 mRNA"
+  ],
+  "example_scenarios": [
+    "A 52-year-old woman with endometrial carcinoma has tumor IHC showing loss of MSH6 expression; MSH6 mRNA sequencing is ordered to determine whether there is an underlying somatic or germline transcript alteration contributing to MMR deficiency.",
+    "A 40-year-old man with early-onset colorectal cancer has a germline MSH6 DNA variant reported as VUS by prior sequencing; MSH6 mRNA sequencing is ordered to assess whether the variant induces aberrant splicing and should be reclassified as pathogenic.",
+    "A patient with a strong family history of colorectal cancers had prior negative genomic sequencing for common Lynch genes; provider orders MSH6 mRNA sequencing to evaluate for cryptic transcript defects not detected by standard DNA testing."
+  ],
+  "related_diagnoses": [
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C54.1 - Malignant neoplasm of endometrium",
+    "Z15.09 - Genetic susceptibility to other malignant neoplasm (non-specific hereditary cancer susceptibility)",
+    "Z80.0 - Family history of malignant neoplasm of digestive organs",
+    "Z15.01 - Genetic susceptibility to breast and ovarian cancer (used when broader hereditary risk evaluation is being performed)"
+  ],
+  "billing_considerations": "0160U is a proprietary/Category III laboratory test code; payer coverage and reimbursement are variable. Verify commercial and Medicare (Medigap/MolDx) policies prior to billing — some payers require prior authorization or limit coverage to specific clinical criteria. Common denials arise from missing medical necessity documentation, testing that duplicates prior authorized tests, or use in surveillance when not supported by policy. Do not bill this code concurrently with other tests if the panel/report already includes the equivalent MSH6 transcript analysis—watch for bundling/overlap with multi-gene panels. Ensure the performing CLIA-certified laboratory bills for the test; improper split billing or billing by both the ordering provider and the lab will be denied.",
+  "documentation_requirements": "Medical record should include: clinical indication and pertinent history (personal/family cancer history), prior test results (IHC, DNA sequencing, prior panels) showing why mRNA analysis is needed, signed test requisition/consent for genetic testing if required, specimen type and collection details, and the laboratory report with methodology, results, interpretation per ACMG/AMP guidelines and recommended clinical implications. Documentation must justify medical necessity (how results will affect diagnosis/management) for payer review.",
+  "common_modifiers": [
+    "TC – Technical component (only if the performing lab bills separately for the technical portion; most lab PLA codes are billed by the performing lab as a single service)",
+    "26 – Professional component (when a separate clinician bills only the interpretive/consultative component; use only if policy permits splitting components)",
+    "91 – Repeat clinical diagnostic test (when a repeat of the identical test is performed on the same patient and the payer requires a modifier for repeat testing)",
+    "59 – Distinct procedural service (rare; use only when test is legitimately distinct from another billed service per payer guidance)"
+  ],
+  "frequency_limitations": "Frequency and medical necessity rules vary by payer; many payers will limit hereditary transcript testing to one episode of testing unless new clinical information justifies repeat testing (e.g., new variant identified or additional tumor testing). Medicare/MolDX and commercial plans may require prior authorization and will only cover transcript analysis when specific criteria are met (e.g., abnormal IHC, previous inconclusive DNA testing, or variant reclassification). Always check the payer’s molecular diagnostics/LDT coverage policy and local coverage determinations before ordering.",
+  "typical_settings": [
+    "Reference/central molecular diagnostic laboratories (CLIA-certified)",
+    "Hospital or health system molecular pathology laboratories",
+    "Academic medical centers with specialized cancer genetics or molecular diagnostics services",
+    "Independent commercial genetic testing laboratories contracted by oncology clinics"
+  ]
+}

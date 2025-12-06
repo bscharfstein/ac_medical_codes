@@ -1,0 +1,39 @@
+{
+  "code": "0458U",
+  "short_description": "Onc brst ca s100 a8&a9 elisa",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0458U is a Proprietary Laboratory Analyses (PLA) code that identifies a specific laboratory-developed ELISA assay measuring S100A8 and S100A9 protein levels in a patient specimen (typically serum or plasma) as an adjunct test related to breast cancer (Onc breast cancer S100 A8 & A9 ELISA). The code is used to bill for the analytic service performed by the laboratory that runs this proprietary biomarker assay rather than for generic immunoassay methodology.",
+  "clinical_context": "S100A8 and S100A9 are calcium-binding proteins (alarmins) associated with inflammation and have been studied as potential biomarkers in oncology; this assay is ordered as an adjunct prognostic/monitoring biomarker in patients with known or suspected breast cancer to help inform risk stratification, prognosis, or treatment response in certain clinical or research contexts. It is not a routine screening test but is used when a treating clinician believes measurement of these proteins will influence management (e.g., adjuvant therapy decisions or surveillance for recurrence).",
+  "common_use_cases": [
+    "Adjunct prognostic assessment in newly diagnosed early-stage breast cancer to inform risk of recurrence when standard clinicopathologic factors are indeterminate.",
+    "Monitoring for biochemical changes in a patient with treated breast cancer and concern for recurrence or progression when imaging/other markers are inconclusive.",
+    "Ancillary biomarker testing ordered as part of a clinical trial or translational research protocol investigating S100A8/A9 as predictive/prognostic markers in breast cancer.",
+    "When an oncologist requests additional tumor biomarker data to personalize adjuvant therapy decisions in borderline cases."
+  ],
+  "example_scenarios": [
+    "A 54-year-old woman with newly diagnosed Stage IIA ER+/HER2- invasive ductal carcinoma: oncologist orders the S100A8/A9 ELISA to obtain adjunct prognostic information to help decide between endocrine therapy alone versus adding adjuvant chemotherapy.",
+    "A 62-year-old woman with prior mastectomy and prior chemotherapy presents with rising tumor marker trend and equivocal imaging; the oncologist orders the S100A8/A9 ELISA as an additional laboratory marker to assist in assessing possible recurrence.",
+    "A 47-year-old woman enrolled in a breast cancer biomarker clinical trial has serial serum samples sent for the S100A8/A9 ELISA per the study protocol to correlate biomarker dynamics with treatment response."
+  ],
+  "related_diagnoses": [
+    "C50.911 - Malignant neoplasm of unspecified site of right female breast",
+    "C50.912 - Malignant neoplasm of unspecified site of left female breast",
+    "Z85.3 - Personal history of malignant neoplasm of breast",
+    "D05.10 - Lobular carcinoma in situ of breast (unspecified)",
+    "R92.8 - Other abnormal and suspicious findings on diagnostic imaging of breast"
+  ],
+  "billing_considerations": "0458U is a PLA (proprietary) laboratory code that must be billed to payers as the specific test performed; reimbursement and coverage are payer-specific. Ensure the performing lab is CLIA‑certified for high-complexity testing and that the test is reported only by the lab that performed the assay (do not report as a generic CPT immunoassay). Common payer issues include: lack of demonstrated medical necessity (leading to denial), failure to include an appropriate supporting diagnosis code, billing by the ordering provider instead of the performing (reference) lab, and billing with incorrect specimen or collection CPTs. Some payers require prior authorization or consider the test investigational/experimental—obtain payer policy or preauthorization when indicated. Avoid using laboratory modifiers like 26/TC; instead use reference-labor modifier (90) when required by payer rules to indicate testing performed by a reference lab.",
+  "documentation_requirements": "Medical record must include: a signed clinician order with the specific test name and clinical indication, documentation of pertinent history/physical and reasoning that the result will impact management (medical necessity), specimen type and date/time of collection, the performing laboratory name and CLIA number, the laboratory report with numeric results, units and reference ranges, and clinician interpretation/plan based on results (e.g., change or continuation of therapy). For research/clinical-trial use, include trial protocol documentation and patient consent if applicable.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (use when the ordering provider bills billing charges but testing performed by outside lab and payer requires modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (used when repeat testing on same day or as specified by payer to indicate repeat measurement)",
+    "QW - CLIA-waived test (only if this assay somehow qualified as waived—which is unlikely; generally not applicable to proprietary high-complexity ELISA)"
+  ],
+  "frequency_limitations": "There are no universal frequency rules; frequency and medical necessity are payer-specific. Medicare and many commercial payers may deny repetitive routine testing without documentation showing clinical need; for serial monitoring, document why repeat testing is needed (timing relative to treatment, symptoms, or imaging). Prior authorization or medical review may be required for initial or repeat testing, especially if the assay is considered investigational by the payer.",
+  "typical_settings": [
+    "Independent clinical reference laboratory (specialty oncology lab)",
+    "Hospital outpatient laboratory (sent-out testing)",
+    "Academic medical center or research laboratory (when used in trials)",
+    "Oncology practice that sends specimens to a central lab (ordering provider office / physician office as send-out)"
+  ]
+}

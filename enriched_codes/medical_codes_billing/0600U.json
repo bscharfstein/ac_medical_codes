@@ -1,0 +1,39 @@
+{
+  "code": "0600U",
+  "short_description": "Nfct ds wnd infctj 65orgs&30",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0600U is a Proprietary Laboratory Analysis (PLA) code describing a multiplex nucleic-acid based infectious disease assay for wound infections that detects a panel of organisms (up to 65 organisms) and associated antimicrobial resistance markers (≈30 resistance targets). The code represents the laboratory analytic service (molecular/NGS or multiplex PCR-based pathogen identification and resistance gene detection) performed on a clinical wound specimen to identify causative pathogens and resistance determinants.",
+  "clinical_context": "This assay is used when conventional methods (culture, Gram stain) are insufficient, slow, or when a rapid, broad-spectrum identification of organisms and resistance genes from a wound (eg, chronic, diabetic foot, surgical site) is clinically necessary to guide targeted antimicrobial therapy. It helps clinicians detect polymicrobial infections, fastidious organisms, and presence of resistance genes that can impact antibiotic selection and patient management.",
+  "common_use_cases": [
+    "Chronic diabetic foot ulcer with worsening cellulitis despite empiric antibiotics where culture results are negative, inconclusive, or delayed.",
+    "Complex surgical site or traumatic wound infection suspected to be polymicrobial or involving fastidious organisms needing broad molecular detection.",
+    "Immunocompromised patient with nonhealing wound and high risk for atypical/opportunistic pathogens where rapid pathogen identification influences therapy.",
+    "Cases where prior antibiotic therapy has rendered cultures negative and molecular detection is needed to identify residual pathogens or resistance markers."
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with poorly controlled diabetes presents with a deep, infected foot ulcer unresponsive to broad-spectrum empiric antibiotics for 5 days; wound swab and tissue are sent for the 0600U molecular panel to identify organisms (including anaerobes and atypical bacteria) and resistance genes to tailor therapy.",
+    "A 45-year-old woman after open fracture fixation develops a draining surgical site and radiographic concern for early osteomyelitis; tissue obtained intraoperatively is submitted for the 65-organ/30-resistance marker panel because prior culture returned no growth after antibiotics.",
+    "An immunocompromised patient with a chronic nonhealing decubitus ulcer has persistent purulence; the clinician orders the molecular wound infection panel to rapidly detect uncommon pathogens and resistance markers to avoid ineffective empiric regimens."
+  ],
+  "related_diagnoses": [
+    "L97.429 - Non-pressure chronic ulcer of left foot with unspecified severity (example: diabetic foot ulcer)",
+    "L08.9 - Local infection of skin and subcutaneous tissue, unspecified",
+    "M86.9 - Osteomyelitis, unspecified (if infection suspected to involve bone)",
+    "A49.9 - Bacterial infection, unspecified site",
+    "E11.621 - Type 2 diabetes mellitus with foot ulcer"
+  ],
+  "billing_considerations": "0600U is a PLA laboratory code and must be billed exactly as specified by the performing laboratory; payers may require the proprietary test name on the claim. Verify payer coverage and local LCD/NCD policies: many payers require documentation of medical necessity (eg, failure of culture, immunocompromised status, severe or deep infection) and may deny as not reasonable/necessary if conventional testing is appropriate. Do not assume bundling with standard cultures — some payers consider molecular panels duplicative if culture was performed and adequate; others allow both if clearly documented. Be aware that some payers limit payment for novel PLA codes or require prior authorization. Common denials arise from insufficient documentation of necessity, lack of order/medical record linkage, coding the wrong PLA or using an unlisted code instead of the PLA, and sending specimens to non-CLIA-certified labs. For Medicare, ensure the test is billed to the performing laboratory's NPI and that the lab has appropriate CLIA certification.",
+  "documentation_requirements": "Order with indication (clinical rationale) and signature, specimen source and type (eg, wound tissue, deep swab vs superficial swab), date/time of collection and submission, prior diagnostic testing results (culture, Gram stain) and prior/ongoing antimicrobial therapy, clinical notes documenting signs/symptoms prompting advanced testing, and final laboratory report placed in the medical record. Documentation must support medical necessity for advanced molecular testing (eg, failed empiric therapy, negative cultures despite clinical infection, immunocompromised status). Retain correspondence/consent if required by facility or payer policy.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (used when another lab performed the test on behalf of the billing lab/provider, per payer policy)",
+    "91 - Repeat clinical diagnostic laboratory test (used only when repeat testing on the same sample or same day is clinically indicated and permitted by payer)",
+    "None of the professional/technical split modifiers (26/TC) are typically appropriate for standalone laboratory PLA codes;"
+  ],
+  "frequency_limitations": "No universal national frequency edits apply to PLA codes, but many commercial payers and Medicare contractors apply medical necessity reviews for repeat testing and may limit reimbursement for repeated panels within a defined clinical episode. Prior authorization may be required by some payers. Document clear clinical changes or rationale if repeating within a short interval; check specific payer LCDs/MAC guidance for molecular infectious disease panels.",
+  "typical_settings": [
+    "Reference laboratory / commercial molecular laboratory (testing performed off-site)",
+    "Hospital outpatient laboratory (specimen collected inpatient or outpatient, sent to performing lab)",
+    "Ambulatory clinic / physician office (specimen collection with testing performed by external lab)",
+    "Surgical/OR setting for intraoperative tissue collection (testing performed by external lab)"
+  ]
+}

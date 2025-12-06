@@ -1,0 +1,39 @@
+{
+  "code": "86932",
+  "short_description": "Frozen blood freeze/thaw",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 86932 describes laboratory processing of a blood specimen by freezing and subsequently thawing (freeze/thaw) as part of immunohematology or serologic testing. The freeze/thaw procedure is a specimen preparation or confirmatory step used to detect certain hemolysins/antibodies or to liberate antigens/antibodies for downstream compatibility or specialized serologic assays.",
+  "clinical_context": "Freeze/thaw processing is used in transfusion medicine and hematology/serology to detect biphasic hemolysins (eg, Donath–Landsteiner antibodies), evaluate cold antibody–mediated hemolysis, or prepare specimens for specialized antibody identification when standard techniques are inconclusive. It supports diagnosis of cold-mediated hemolytic anemias and evaluation of suspected transfusion reactions by revealing antibody activity that is temperature- or complement-dependent.",
+  "common_use_cases": [
+    "Investigation of suspected paroxysmal cold hemoglobinuria (Donath–Landsteiner testing) when hemoglobinuria occurs after cold exposure",
+    "Evaluation of cold agglutinin disease or other cold antibody–mediated hemolysis when routine antibody screen is equivocal",
+    "Additional processing during workup of a suspected transfusion reaction when special serologic testing is required",
+    "Preparation of a specimen for specialized immunohematology assays performed by a reference laboratory"
+  ],
+  "example_scenarios": [
+    "Pediatric patient presents after an episode of dark urine following exposure to cold; hemolytic anemia suspected. The transfusion service performs a freeze/thaw procedure to detect a biphasic Donath–Landsteiner antibody.",
+    "Elderly patient with unexplained hemoglobin drop and positive direct antiglobulin test (DAT) at cold temperatures; laboratory performs freeze/thaw processing to demonstrate complement-mediated hemolysis consistent with cold agglutinin disease.",
+    "Hospital transfusion service investigating a suspected delayed hemolytic transfusion reaction where initial antibody identification is inconclusive; a frozen/thawed sample is sent to a reference lab for additional serologic testing."
+  ],
+  "related_diagnoses": [
+    "Paroxysmal cold hemoglobinuria (PCH) / suspected Donath–Landsteiner antibody",
+    "Cold agglutinin disease / cold antibody–mediated autoimmune hemolytic anemia",
+    "Unexplained hemolytic anemia",
+    "Suspected transfusion reaction (hemolytic)",
+    "Autoimmune hemolytic anemia (when testing for temperature-dependent antibodies)"
+  ],
+  "billing_considerations": "86932 may be reported when the freeze/thaw procedure is a distinct, billable laboratory processing step required to perform or interpret a serologic/immunohematology test. It can be bundled by payers into broader panels or into crossmatch/antibody identification codes if performed as part of those services—review payer policy and CPT parent codes for antibody screen/crossmatch. If the test is performed by an outside/reference laboratory, appropriate billing (eg, modifier -90 or separate billing by the reference lab) must be used per payer rules. Common denial reasons include lack of a documented clinical indication, missing physician order, insufficient documentation that freeze/thaw was required (eg, only routine testing indicated), and billing freeze/thaw in addition to a bundled panel that already includes necessary processing. Verify whether the payer considers this a separate payable service or part of an included panel.",
+  "documentation_requirements": "Medical record must include a physician order or authorized provider request for the test, clinical indication (symptoms, suspected diagnosis), specimen type and collection date/time, documentation that freeze/thaw processing was performed (time, temperatures if relevant), results of the testing and interpretation, and correlation with clinical findings. If testing was sent to a reference lab, include referral documentation and report from the reference lab. For repeat testing, document medical necessity for repeats (clinical change or verification).",
+  "common_modifiers": [
+    "-90 (Reference laboratory) — when testing is performed by an external/reference laboratory and billing rules require identification of reference lab services",
+    "-91 (Repeat clinical diagnostic laboratory test) — when the exact test is repeated on the same day for the same patient and payer allows reporting with -91",
+    "-59 (Distinct procedural service) — rarely used; only if freeze/thaw represents a distinct service separate from other billed immunohematology procedures and payer requires modifier to indicate distinct service"
+  ],
+  "frequency_limitations": "No universally published CPT/Medicare frequency limit specific to 86932; however, payers require medical necessity for repeats. Many payers will deny repeated freeze/thaw processing without documentation of clinical change or specific justification. When testing is part of a panel (eg, antibody identification, crossmatch), payers may not permit separate payment for the freeze/thaw step.",
+  "typical_settings": [
+    "Hospital blood bank / transfusion service (inpatient and outpatient)",
+    "Hospital clinical laboratory (special serology/immunohematology section)",
+    "Reference / regional immunohematology laboratory",
+    "Large outpatient laboratories that perform specialized transfusion-related testing"
+  ]
+}

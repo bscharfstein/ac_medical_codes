@@ -1,0 +1,39 @@
+{
+  "code": "C2640",
+  "short_description": "\"Brachytx, stranded, P-103\"",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "C2640 describes the supply of stranded radioactive brachytherapy seeds identified in the HCPCS description as \"Brachytx, stranded, P-103\" — i.e., low‑dose‑rate (LDR) stranded radioactive sources used for permanent or temporary interstitial brachytherapy implants. This code is a hospital/outpatient HCPCS-level supply/device code that reports the implanted radioactive strands (typically Pd‑103/P‑103 stranded seeds as noted in the descriptor) used as the radiation source for internal radiotherapy.",
+  "clinical_context": "Stranded radioactive seeds are implanted directly into or next to a tumor to deliver a high, localized radiation dose while sparing surrounding normal tissues. LDR stranded sources such as Pd‑103 are most commonly used for localized malignancies (for example, prostate cancer) where permanent seed implantation or temporary stranded source placement provides definitive or boost therapy. Their role is as the radiation source component of a brachytherapy procedure; clinical management also requires treatment planning, image guidance, implantation and post‑implant dosimetry.",
+  "common_use_cases": [
+    "Permanent low‑dose‑rate prostate seed implantation for localized prostate adenocarcinoma (definitive therapy).",
+    "Boost or targeted implant for small, localized tumors where interstitial brachytherapy is indicated (e.g., selected head & neck or ocular tumors when Pd‑103 is appropriate).",
+    "Recurrent local disease in previously irradiated areas where a localized implant is chosen to limit additional dose to surrounding normal tissues.",
+    "Situations where stranded seed configuration is preferred over loose seeds to maintain geometry/spacing and reduce migration risk."
+  ],
+  "example_scenarios": [
+    "A 65‑year‑old man with clinically localized, Gleason 3+4 prostate adenocarcinoma elects definitive low‑dose‑rate brachytherapy. The hospital supplies stranded Pd‑103 seeds; C2640 is billed to report the implanted stranded sources along with documentation of seed count and activity.",
+    "A 58‑year‑old patient with a small choroidal melanoma treated with a temporary stranded implant of Pd‑103 sources placed for localized radiation. The facility bills C2640 for the stranded radioactive sources used during the implant procedure.",
+    "A 72‑year‑old with a small recurrent soft‑tissue tumor in the head and neck receives interstitial stranded seed implantation as a focal salvage approach; the hospital bills C2640 for the stranded P‑103 source units implanted."
+  ],
+  "related_diagnoses": [
+    "C61 – Malignant neoplasm of prostate",
+    "C69.3 – Malignant neoplasm of choroid (ocular melanoma)",
+    "C44.91 – Basal cell carcinoma of skin, unspecified (or other localized cutaneous cancers treated with brachytherapy)",
+    "C01–C14 range – Malignant neoplasms of lip, oral cavity and pharynx (selected small head & neck tumors)"
+  ],
+  "billing_considerations": "C2640 is a HCPCS supply/device code typically billed by the hospital/ASC on outpatient claims (CMS OPPS/ASC payment systems may apply). Check payer-specific payment status — some C‑codes are packaged into the procedure payment and not separately payable outside a pass‑through period. Report the number of units to reflect the actual count of stranded sources/strands implanted; many payers expect quantity to equal the number of strands or device units. Payers commonly deny or downcode if there is no supporting documentation of the implantation procedure (operating/ophthalmic/radiation oncology procedure) or if billing duplicates physician CPT codes for the implant procedure rather than the device supply. Confirm whether the payer requires reporting lot numbers, seed activity, or NDC/UDI information on the claim or in supplemental documentation.",
+  "documentation_requirements": "Medical record must document: (1) diagnosis/indication justifying brachytherapy; (2) informed consent discussing radioactive implant; (3) procedural/operative note documenting implantation including number of stranded seeds/strands, isotope type (P‑103/Pd‑103), total activity per seed and total activity implanted, lot numbers and manufacturer when available; (4) pre‑implant treatment plan and imaging guidance (US/CT/MRI) and post‑implant dosimetry and treatment summary; (5) treating physician’s orders and radiation oncology treatment plan specifying dose and fractionation. Include correspondence or justification for medical necessity for off‑label or repeat implants.",
+  "common_modifiers": [
+    "59 – Distinct procedural service (when an otherwise bundled service is separately reportable and documentation supports distinct service)",
+    "RT/LT – Right/Left laterality modifiers (if payer requires for laterality‑specific implants)",
+    "25 – Significant, separately identifiable E/M on same day as procedure (when applicable to physician professional claim)",
+    "KX – Usage when payer requires attestation that specific medical necessity criteria are met (payer‑specific)"
+  ],
+  "frequency_limitations": "There are no universal HCPCS frequency rules for C2640, but payers (including Medicare contractors) typically require medical necessity for repeat implants and may limit payment to a single definitive implant per treatment episode for diseases like localized prostate cancer. Device pass‑through status (if previously assigned) is time‑limited; after pass‑through period some payers or APCs may package the supply into the procedure payment. Prior authorization may be required by commercial payers for brachytherapy supplies and repeat procedures.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Ambulatory surgery center (ASC) where brachytherapy implants are performed",
+    "Specialized brachytherapy centers or cancer centers",
+    "Intra‑operative settings when implants are placed in the operating room (OR)"
+  ]
+}

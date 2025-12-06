@@ -1,0 +1,40 @@
+{
+  "code": "0591U",
+  "short_description": "Onc prst8 ca 3prtns plsm srm",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0591U is a proprietary clinical laboratory test code for a blood-based oncology assay that measures a panel of three prostate cancer–related proteins in plasma or serum. The test is used to generate biomarker data that can aid in detection, risk stratification, or monitoring of prostate cancer when ordered by a licensed provider.",
+  "clinical_context": "This assay is performed when clinicians need additional biomarker information beyond PSA and tissue pathology to assess prostate cancer presence, recurrence risk, or disease activity. It can be used alongside PSA, imaging, and histopathology to inform decisions about biopsy, active surveillance, or treatment change and is typically ordered in patients with suspected or known prostate disease.",
+  "common_use_cases": [
+    "A patient with an elevated PSA where additional noninvasive biomarker information is sought prior to recommending prostate biopsy.",
+    "Risk stratification of a patient with newly diagnosed, low- to intermediate-risk prostate cancer to help decide between active surveillance and definitive therapy.",
+    "Monitoring for biochemical recurrence or disease activity after definitive therapy (prostatectomy or radiation) when additional circulating biomarkers are desired.",
+    "Adjunctive testing when imaging (e.g., MRI) is equivocal and clinicians want more molecular evidence to guide management."
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with a rising PSA (from 5.2 to 7.8 ng/mL) and a prior negative biopsy. The urologist orders the 3-protein plasma test to better estimate the likelihood of clinically significant prostate cancer before repeating biopsy.",
+    "A 68-year-old man recently diagnosed with Gleason 3+4 prostate adenocarcinoma being counseled about active surveillance vs. radical prostatectomy. The clinician orders this serum protein panel to help assess aggressiveness and guide shared decision-making.",
+    "A 70-year-old man status-post radical prostatectomy with a low but rising PSA. The oncologist orders the assay to assist in evaluating the probability of residual or recurrent disease as part of the workup."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "R97.2 - Elevated prostate specific antigen [PSA]",
+    "N40 - Benign prostatic hyperplasia",
+    "D40.0 - Neoplasm of uncertain behavior of prostate",
+    "Z85.46 - Personal history of malignant neoplasm of prostate"
+  ],
+  "billing_considerations": "0591U is a laboratory (clinical diagnostic) proprietary test code and should be billed by the performing CLIA-certified laboratory. Payers vary: some recognize and reimburse U-codes directly while others require a prior authorization or map the test to a different CPT/PLA code or to an unlisted molecular pathology code (eg, 81479) if not covered. Common denials occur for lack of documented medical necessity, use of an incorrect diagnosis code, testing performed without CLIA certification documented, duplicate testing (same analytes), or missing prior authorization. Ensure the claim includes the appropriate place of service and performing provider/lab NPI; do not append professional component (26) or technical component (TC) modifiers unless the payer specifically requires them for split billing. Check payer-specific policies for bundling rules — this test should not be billed separately if another panel or assay explicitly includes the same analytes and is already billed.",
+  "documentation_requirements": "The medical record should contain: a clear clinical indication for testing (symptoms, PSA trend, biopsy results, or reason for surveillance), relevant prior test results (PSA values, imaging and pathology reports), the ordering provider's signed order, specimen type and collection date/time (plasma or serum), the lab performing the test with CLIA certification, and documentation of how results will influence patient management. For payers requiring medical necessity, include notes showing decision impact (eg, intent to avoid biopsy or to choose active surveillance vs treatment). Retain test report and interpretation in the chart.",
+  "common_modifiers": [
+    "90 - Reference laboratory (use when the test is performed by a reference lab and the billing arrangement requires this modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (use when the same test is repeated on the same day for the same patient and payer allows repeat testing)",
+    "59 - Distinct procedural service (rare for lab tests; only if payer requires to indicate a separate service unrelated to other billed procedures)",
+    "QW - CLIA waived test (only if the specific assay is CLIA-waived, which is uncommon for multi-analyte oncology panels; verify CLIA status before use)"
+  ],
+  "frequency_limitations": "Frequency limits are payer-specific. Medicare and many commercial payers may limit molecular or proprietary oncology tests to once per diagnosis episode or require documentation that repeat testing is medically necessary (eg, change in clinical status). Prior authorization is increasingly required; verify payer policy for limitations on repeats and coverage criteria.",
+  "typical_settings": [
+    "Reference clinical molecular laboratory (central lab)",
+    "Hospital outpatient laboratory or pathology service",
+    "Urology or oncology clinic (specimen collection with testing performed by an outside lab)",
+    "Academic medical center molecular diagnostics lab"
+  ]
+}

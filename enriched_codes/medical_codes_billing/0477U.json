@@ -1,0 +1,39 @@
+{
+  "code": "0477U",
+  "short_description": "Rx metab psy 14&cyp2d6 gn-rx",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0477U is a Proprietary HCPCS (U-code) for a multi-gene pharmacogenomic laboratory test focused on psychiatric medication metabolism and response — described as a 14-gene psychiatric pharmacogenomic panel with specific CYP2D6 testing. The service generates genotype and phenotype information (e.g., CYP2D6 metabolizer status and gene variants relevant to psychiatric drug efficacy/tolerability) to guide psychotropic drug selection and dosing.",
+  "clinical_context": "This test is ordered when clinicians need genetic information to help choose or dose psychiatric medications (antidepressants, antipsychotics, mood stabilizers, certain analgesics) or to explain prior drug adverse reactions or therapeutic failures. It plays a role in precision psychiatry by identifying gene variants affecting drug metabolism (especially CYP2D6) and pharmacodynamics that can alter efficacy or risk of side effects, thereby supporting safer and more effective medication management.",
+  "common_use_cases": [
+    "Patient with depression or anxiety who has had inadequate response or adverse reactions to one or more psychotropic medications (treatment-resistant or intolerant).",
+    "Before initiating antidepressant or antipsychotic therapy in a patient with polypharmacy or high risk for drug–drug interactions to inform dosing and drug selection.",
+    "Patient with a history of severe side effects (e.g., extrapyramidal symptoms, serotonin syndrome) suspected to be related to altered drug metabolism.",
+    "When clinicians seek objective genetic data to rationalize medication changes and reduce trial-and-error prescribing in psychiatric care."
+  ],
+  "example_scenarios": [
+    "A 42-year-old woman with recurrent major depressive disorder who has failed two SSRIs and a SNRI due to lack of efficacy; clinician orders the pharmacogenomic panel (0477U) to check for CYP2D6 poor metabolizer status and other relevant gene variants to guide the next antidepressant choice.",
+    "A 28-year-old man developing severe nausea and sedation on low-dose nortriptyline and paroxetine; provider orders the panel to evaluate CYP2D6 and other pharmacokinetic genes to determine if dose adjustments or alternative agents are needed.",
+    "A 65-year-old patient on multiple medications (antidepressant, beta blocker, opioid) where potential CYP interactions are concerning; the test is ordered to identify metabolizer phenotype and minimize drug–drug interaction risks."
+  ],
+  "related_diagnoses": [
+    "F32.9 - Major depressive disorder, single episode, unspecified",
+    "F33.1 - Major depressive disorder, recurrent, moderate",
+    "F41.1 - Generalized anxiety disorder",
+    "F33.9 - Major depressive disorder, recurrent, unspecified",
+    "G89.4 - Chronic pain syndrome (when psychotropic agents are used for pain)"
+  ],
+  "billing_considerations": "0477U is a proprietary laboratory U-code; coverage and payment are highly payer-dependent. Many commercial payers require medical necessity documentation (e.g., prior medication trials, adverse reactions) or restrict coverage to specific indications such as treatment-resistant depression; some payers consider PGx testing experimental/investigational and will deny. Avoid billing duplicate genetic tests (do not bill both this panel and single-gene CPTs for the same genes). Prior authorization is commonly required. Medicare coverage varies by MAC and may not provide separate payment for U-codes—check local coverage determinations. Common denials arise from lack of documented medical necessity, missing prior auth, or billing both the panel and constituent molecular CPTs.",
+  "documentation_requirements": "Order with clinical indication and rationale (e.g., failed trials, adverse reactions), detailed medication history (names, doses, treatment durations, response), informed consent for genetic testing if required by institution/state law, specimen type and collection/date/time per lab instructions, copy of final lab report with genotype/phenotype interpretation, clinician plan describing how results will influence medication selection/dosing, and clinician signature/encounter note linking test to treatment decision.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: when the test is performed by a reference lab (use per payer rules).",
+    "91 - Repeat clinical diagnostic lab test: when an exact repeat of the test is clinically necessary within a short time frame (document clinical justification).",
+    "59 - Distinct procedural service: rarely used; only if billing a separately identifiable service that is not normally reported with the panel (use with caution and strong documentation)."
+  ],
+  "frequency_limitations": "Payers frequently limit pharmacogenomic panel testing to once per lifetime or only when there is a change in clinical status (e.g., new uncontrolled symptoms, new adverse drug reactions, or initiation of new psychotropic therapy). Some payers allow repeat testing only after a defined interval (e.g., >12 months) or when there is documented change that could alter interpretation. Prior authorization requirements and medical necessity criteria are common.",
+  "typical_settings": [
+    "Outpatient psychiatry clinics and behavioral health practices",
+    "Primary care clinics managing psychiatric medications",
+    "Independent/clinical molecular diagnostic laboratories (reference labs)",
+    "Hospital outpatient departments and specialty medication management clinics"
+  ]
+}

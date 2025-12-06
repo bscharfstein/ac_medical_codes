@@ -1,0 +1,41 @@
+{
+  "code": "A9573",
+  "short_description": "\"Inj, gadopiclenol, 1 ml\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9573 is an HCPCS supply code that describes 1 mL of gadopiclenol injection, a gadolinium-based MRI contrast agent. It is reported to identify the specific contrast drug and the volume dispensed/used when billing for contrast-enhanced magnetic resonance imaging (MRI) or MR angiography procedures.",
+  "clinical_context": "Gadopiclenol is a high-relaxivity gadolinium-based contrast agent used to improve lesion conspicuity and vascular delineation on contrast-enhanced MRI and MRA studies. It is used when enhanced soft-tissue contrast, tumor detection/staging, inflammatory lesion characterization, or vascular detail is clinically necessary; because it is a gadolinium agent, documentation of medical necessity and consideration of repeated dosing (gadolinium retention risk, eGFR for renal safety) are important.",
+  "common_use_cases": [
+    "Contrast-enhanced brain MRI to evaluate suspected or known intracranial neoplasm, metastasis, or infection",
+    "MRI spine with contrast for evaluation of suspected spinal tumor, epidural abscess, or inflammatory disease",
+    "Liver or body MRI with contrast to characterize focal hepatic lesions or evaluate for metastases on contrast-enhanced sequences",
+    "MR angiography to evaluate cerebral or peripheral vasculature for stenosis, aneurysm, or vascular malformation",
+    "Follow-up MRI to assess treatment response after surgery, radiation, or chemotherapy of known tumors"
+  ],
+  "example_scenarios": [
+    "Patient A: 58-year-old with new-onset focal neurologic deficit and brain MRI ordered to exclude hemorrhage and to detect an enhancing mass — gadopiclenol used to perform contrast-enhanced brain MRI.",
+    "Patient B: 45-year-old with known metastatic lung cancer undergoing surveillance whole-brain MRI to assess for new metastatic lesions — gadopiclenol billed per mL used during the study.",
+    "Patient C: 62-year-old with chronic back pain and progressive lower extremity weakness; contrast-enhanced MRI spine ordered to evaluate for an epidural abscess or enhancing neoplasm."
+  ],
+  "related_diagnoses": [
+    "C71.9 — Malignant neoplasm of brain, unspecified",
+    "C79.31 — Secondary malignant neoplasm of brain",
+    "G35 — Multiple sclerosis",
+    "I63.9 — Cerebral infarction, unspecified",
+    "R90.89 — Other abnormal findings on diagnostic imaging of central nervous system"
+  ],
+  "billing_considerations": "A9573 is a drug/supply HCPCS code billed per milliliter (1 mL unit). Payer policies vary: some payers reimburse contrast agents separately when properly billed with HCPCS and NDC information, while others bundle contrast into the imaging procedure payment or consider it part of the hospital inpatient stay. Common billing pitfalls include: reporting incorrect units (units must reflect mL administered), failing to submit the NDC and lot number when required, billing drug supply when no corresponding contrast-enhanced imaging CPT exists, and failing to account for wasted/discarded amounts (use JW/JZ when applicable). Denials commonly occur for lack of medical necessity documentation, mismatch between reported units and the administered volume, and omission of required drug identifiers.",
+  "documentation_requirements": "Medical record must contain a signed order for contrast-enhanced MRI specifying the contrast agent or class, clinical indication/diagnosis supporting medical necessity, documentation of informed consent/allergy screening (including prior gadolinium reactions), exact volume administered (mL) and route (IV), NDC and lot number (if payer requires), date/time of administration, name/signature of administering clinician or nurse, correlation to the imaging CPT code/report, and documentation of any adverse reaction and management. For waste reporting, document total vial size, amount used, and amount discarded.",
+  "common_modifiers": [
+    "JW — Drug amount discarded/not administered (used when part of a multi-dose vial is wasted)",
+    "JZ — No drug was wasted (used to report that the entire vial/dose was administered)",
+    "QS — Monitored anesthesia care service (rare for contrast but used when MAC provided during imaging) — use only when applicable and supported by documentation"
+  ],
+  "frequency_limitations": "There are no universal volume limits encoded in A9573; however, payers may impose frequency or dose limits based on medical necessity (especially for repeated studies) and safety concerns about gadolinium retention. Many payers require justification for repeat contrast-enhanced MRIs within short intervals and may require documentation of renal function (eGFR) for patients at risk of nephrogenic systemic fibrosis. Always check payer-specific Local Coverage Determinations (LCDs) and medical policies for frequency or prior authorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient radiology/imaging department",
+    "Freestanding outpatient imaging center (independent MRI center)",
+    "Inpatient hospital radiology (note: inpatient drug costs may be bundled into MS-DRG payment)",
+    "Ambulatory surgery center (when MRI with contrast is performed)",
+    "Large multispecialty clinics or physician offices with onsite MRI capability"
+  ]
+}

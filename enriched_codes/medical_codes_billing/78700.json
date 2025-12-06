@@ -1,0 +1,41 @@
+{
+  "code": "78700",
+  "short_description": "Kidney imaging morphol",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78700 describes morphologic renal imaging — a static nuclear medicine (planar) study of the kidneys performed to visualize renal cortical anatomy. The procedure involves administration of a radiopharmaceutical that localizes to the renal cortex (commonly Tc-99m DMSA) with planar image acquisition and a physician interpretation to assess cortical defects, scarring, or anatomic abnormalities.",
+  "clinical_context": "This morphologic renal scan is performed when visualization of renal cortical structure (rather than dynamic renal perfusion or drainage) is required. It is commonly used to detect cortical scarring from prior infection, evaluate focal cortical defects (eg, infarction), assess congenital cortical abnormalities, and contribute to management decisions after febrile urinary tract infections, especially in children.",
+  "common_use_cases": [
+    "Pediatric evaluation after recurrent febrile urinary tract infections to detect renal cortical scarring",
+    "Assessment for cortical defects or segmental infarction after trauma or suspected renal infarct",
+    "Evaluation of suspected congenital renal cortical anomalies or ectopic/duplicated renal tissue",
+    "Follow-up imaging to document renal cortical scarring after documented pyelonephritis or severe UTI"
+  ],
+  "example_scenarios": [
+    "A 4-year-old girl with two episodes of febrile UTI in the past year is referred for a DMSA renal cortical scan (78700) to evaluate for renal scarring.",
+    "A 55-year-old man with flank pain and CT-suspected focal renal infarction undergoes static renal cortical imaging to confirm the presence and extent of cortical nonviability.",
+    "A neonate with prenatal ultrasound suggesting a small/abnormal kidney is imaged with a renal cortical study to characterize cortical tissue and help differentiate dysplasia from severe hypoplasia."
+  ],
+  "related_diagnoses": [
+    "Acute pyelonephritis / febrile UTI (clinical indication for follow-up cortical imaging)",
+    "Recurrent urinary tract infection (evaluation for renal scarring)",
+    "Suspected renal cortical infarct or ischemia",
+    "Congenital renal anomalies/dysplasia (to assess cortical anatomy)",
+    "Chronic pyelonephritis / suspected renal scarring"
+  ],
+  "billing_considerations": "78700 is a nuclear medicine code — many payers separate the technical component (equipment, radiopharmaceutical, and technologist) and the professional interpretation; use modifier -TC for the technical component and -26 for the professional component when billing separately. Radiopharmaceuticals are often billed separately (HCPCS A-codes/Q-codes) and must be documented and charged appropriately. Common denials arise from lack of documented medical necessity (eg, routine screening without history), missing or inappropriate diagnosis codes, or failure to bill the radiopharmaceutical correctly. Confirm payer policy for prior authorization and whether the static renal study is considered distinct from dynamic renogram codes (do not unbundle improperly). For pediatric DMSA scans, some payers require specific clinical history (eg, documented febrile UTI) to consider the exam medically necessary.",
+  "documentation_requirements": "Order with clinical indication and relevant history (eg, UTIs, fever, trauma), radiopharmaceutical name and administered activity (dose and units), time of administration, imaging acquisition details (projections, counts/time), comparison studies if available (eg, prior DMSA, ultrasound), signed written interpretation by the reading physician describing findings and impression, and any sedation/anesthesia documentation if performed. For split billing, documentation must support which entity provided the technical component and which provided the professional component.",
+  "common_modifiers": [
+    "26 — Professional component (use when billing only the interpretation)",
+    "TC — Technical component (use when billing only equipment, technologist and radiopharmaceutical)",
+    "59 — Distinct procedural service (rare; only when another separately identifiable service was provided the same day and documentation supports separate service)",
+    "76/77 — Repeat procedure by same/another physician (use if the study is repeated the same day or at different times and clinically indicated)",
+    "RT/LT — Right/Left (only when payer requires laterality reporting for unilateral studies; morphologic renal imaging is typically billed once for bilateral imaging)"
+  ],
+  "frequency_limitations": "Payers commonly require documentation of medical necessity for each study; routine repeat imaging without new clinical indication is frequently denied. Many commercial plans and Medicare may require prior authorization for outpatient nuclear medicine studies. There is no universal CPT frequency cap, but expect reviewers to question repeated DMSA scans within short intervals (eg, within months) unless there is documented new infection or clinical change.",
+  "typical_settings": [
+    "Hospital outpatient radiology/nuclear medicine department",
+    "Freestanding imaging centers and outpatient radiology clinics",
+    "Pediatric hospitals and pediatric imaging centers",
+    "Inpatient hospital (when clinically indicated) — performed by nuclear medicine"
+  ]
+}

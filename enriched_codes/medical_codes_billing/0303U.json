@@ -1,0 +1,40 @@
+{
+  "code": "0303U",
+  "short_description": "Hem rbc ads whl bld hypoxic",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0303U is a proprietary clinical laboratory test code describing an assay of whole blood that evaluates hemoglobin/red blood cell adsorption or interaction under hypoxic conditions (as reflected in the short descriptor \"Hem rbc ads whl bld hypoxic\"). It is reported for the specific laboratory-performed analytic service that measures RBC/hemoglobin behavior when exposed to low-oxygen (hypoxic) conditions, typically using a validated platform designated by the test manufacturer.",
+  "clinical_context": "This assay is used to characterize RBC or hemoglobin properties that manifest or change under low-oxygen conditions. It may be applied when providers need functional information about RBC stability, sickling propensity, hemoglobin variants, or blood product evaluation in settings where hypoxic exposure alters cell behavior. The information can influence diagnosis, severity assessment, transfusion decisions, or targeted therapy for hemoglobinopathies and related disorders.",
+  "common_use_cases": [
+    "Evaluation of suspected sickle cell disease/trait or other hemoglobinopathies when functional RBC behavior under low oxygen is clinically relevant",
+    "Assessment of RBC stability or adsorption properties in patients with unexplained hemolysis or transfusion reactions",
+    "Pre-transfusion testing or specialized blood product characterization when hypoxic behavior may affect product selection or safety",
+    "Specialty laboratory testing ordered by hematology services when routine testing does not explain clinical hypoxemia-related symptoms"
+  ],
+  "example_scenarios": [
+    "Young adult with recurrent painful crises and borderline hemoglobin electrophoresis: hematologist orders the hypoxic RBC adsorption test to assess functional sickling/adsorption characteristics to guide disease severity assessment and therapy.",
+    "Patient with unexplained hemolysis after transfusion: transfusion medicine service orders the test on stored and patient whole blood to evaluate whether RBCs demonstrate abnormal adsorption or instability under hypoxic challenge that could explain the reaction.",
+    "Patient with chronic hypoxemia and unclear cause: clinician orders specialized testing to evaluate whether an underlying hemoglobin variant exhibits abnormal behavior under low oxygen that contributes to symptoms."
+  ],
+  "related_diagnoses": [
+    "D57.0 - Sickle-cell anemia with crisis (and other D57.x sickle cell diagnoses)",
+    "D64.9 - Anemia, unspecified",
+    "R09.02 - Hypoxemia",
+    "D56.9 - Thalassemia, unspecified",
+    "D75.1 - Secondary polycythemia (or D45 for polycythemia vera)"
+  ],
+  "billing_considerations": "0303U is a proprietary (U-) CPT code for a specific laboratory test; payers may treat it as a standalone molecular/clinical lab service with unique reimbursement rules. Verify payer coverage and requirement for prior authorization; many payers (including Medicare contractors) require documentation of medical necessity and may have local coverage determinations (LCDs) or reasonable and necessary criteria. Common denials arise from lack of documented indication, billing a panel that bundles this test, incorrect use of a non-specific CPT in place of the U-code, or omission of necessary ordering/provider information. If the test is performed by a reference lab, verify payer rules for lab-of-choice and use modifier 90 when required by the payer. Confirm whether the test is payable under the laboratory fee schedule or under a contractual/negotiated rate for proprietary assays.",
+  "documentation_requirements": "Order with clinical indication and diagnosis code, copy of the signed laboratory requisition, specimen source and collection time/date, CLIA certificate or facility performing the test, test method/manufacturer name (if proprietary test), test results with numeric/qualitative findings, interpretive report and clinical interpretation when applicable, name and credentials of the laboratory director/technical personnel who performed or verified the test, and documentation showing why this specialized test (versus routine testing) was medically necessary.",
+  "common_modifiers": [
+    "90 - Reference laboratory (use when the performing lab is a reference laboratory and payer requires this modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (use for repeat testing on same date of service when payer allows)",
+    "26 - Professional component (if a separable professional interpretation is billed separately by a physician/lab director; uncommon for most lab assays)",
+    "TC - Technical component (if splitting technical and professional components per payer rules; used when appropriate)"
+  ],
+  "frequency_limitations": "Payers often require medical necessity for each instance; there may be payer- or LCD-specific frequency limits (for example, limiting the test to once per clinical episode or only when indicated by change in clinical status). Medicare contractors may require documentation that less expensive or standard tests were insufficient. Prior authorization may be required by commercial plans for proprietary molecular/functional tests.",
+  "typical_settings": [
+    "Independent/reference clinical laboratory",
+    "Hospital outpatient laboratory (including transfusion medicine service)",
+    "Academic medical center specialized hematology lab",
+    "Large physician practice or specialty clinic with contract with a reference lab"
+  ]
+}

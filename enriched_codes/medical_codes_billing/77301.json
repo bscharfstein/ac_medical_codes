@@ -1,0 +1,40 @@
+{
+  "code": "77301",
+  "short_description": "Radiotherapy dose plan imrt",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77301 represents intensity-modulated radiation therapy (IMRT) treatment planning — a complex dosimetric planning service in which a patient-specific radiotherapy dose plan is developed using inverse planning, multi-leaf collimator segmentation and dose‑volume histogram analysis. The service includes contouring of targets and organs-at-risk, generation and calculation of beam arrangements and dose distributions, plan optimization and documentation/approval of the final treatment plan.",
+  "clinical_context": "IMRT planning is performed when highly conformal radiation dose distributions are required to maximize tumor dose while minimizing exposure to adjacent critical structures. It is commonly used in management of malignancies in anatomically complex regions (e.g., head & neck, central nervous system, prostate, thoracic sites) or for re-irradiation where steep dose gradients and organ sparing are essential to reduce toxicity.",
+  "common_use_cases": [
+    "Definitive or postoperative IMRT for head and neck cancer to spare salivary glands and spinal cord",
+    "IMRT planning for prostate cancer to escalate dose while limiting rectum and bladder dose",
+    "Complex thoracic or mediastinal tumor where cardiac and pulmonary sparing is required",
+    "Cranial IMRT/SRS-type planning for brain tumors adjacent to optic apparatus or brainstem"
+  ],
+  "example_scenarios": [
+    "A 62-year-old male with locally advanced oropharyngeal squamous cell carcinoma requiring multimodal therapy; IMRT planning is performed to deliver curative dose to primary and nodal targets while minimizing dose to parotid glands and spinal cord.",
+    "A 70-year-old male with intermediate-risk prostate adenocarcinoma scheduled for definitive external beam radiotherapy; IMRT inverse planning is used to achieve dose escalation to the prostate while limiting rectal and bladder doses.",
+    "A 55-year-old female with a left paraspinal metastatic lesion abutting the spinal cord where IMRT planning is required to deliver effective palliation while respecting spinal cord dose constraints."
+  ],
+  "related_diagnoses": [
+    "C11.9 - Malignant neoplasm of nasopharynx",
+    "C71.9 - Malignant neoplasm of brain, unspecified",
+    "C61 - Malignant neoplasm of prostate",
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung",
+    "C50.911 - Malignant neoplasm of unspecified site of right female breast (or other breast cancer codes)"
+  ],
+  "billing_considerations": "77301 is a planning code associated with IMRT and is distinct from simulation (CPT 77280–77290) and treatment delivery (e.g., 77418). Payers vary on whether the code is billed once per treatment course or per anatomical site; many carriers allow only one 77301 per course per region. Verify whether the service is payable as professional (26) and/or technical (TC) components — many institutions bill split components. Common denials occur for insufficient documentation of inverse planning steps, missing contours or DVH, billing 77301 in addition to other overlapping planning codes for the same course, or failure to obtain required prior authorization for IMRT. Always check payer policy for bundling with other physics or dosimetry services (e.g., codes for special physics consults or quality assurance).",
+  "documentation_requirements": "Medical record must include: indication/diagnosis justifying IMRT; signed physician order for IMRT planning; simulation images and immobilization details; delineated target volumes and organs-at-risk (with dates and author); treatment plan report including beam geometry, monitor units, dose distributions, and dose-volume histograms (DVHs); plan optimization/inverse planning notes; physicist/dosimetrist QA and verification results; and physician review/approval signature with date. Documentation should demonstrate medical necessity and that IMRT was chosen over simpler techniques.",
+  "common_modifiers": [
+    "26 - Professional component (use when billing physician interpretation/planning separate from technical component)",
+    "TC - Technical component (use when billing institution/equipment/dosimetrist component)",
+    "RT/LT - Right or Left side modifiers (when laterality is relevant and payers require)",
+    "59 or X{E,U,S}U - Distinct procedural service (when billing for a separate IMRT planning for a different anatomical region or when payer requires separation)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers generally expect IMRT planning (77301) to be billed once per course of radiation for a given treatment region; repeat billing requires documentation of a new, distinct plan (e.g., replanning for anatomical change, new course, or significant modification). Prior authorization is commonly required for IMRT; failure to obtain prior auth is a frequent cause of denial. Check individual payer LCD/NCD and commercial policy for explicit frequency rules.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology centers/cancer centers",
+    "Academic medical centers with radiation oncology services",
+    "Comprehensive cancer centers (occasionally in physician group practices affiliated with certified radiation facilities)"
+  ]
+}

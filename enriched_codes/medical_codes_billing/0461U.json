@@ -1,0 +1,40 @@
+{
+  "code": "0461U",
+  "short_description": "Onc rxgenom alys rtpcr 24gen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0461U describes a proprietary real-time PCR (RT‑PCR) based genomic/oncology assay that analyzes a 24‑gene panel to detect tumor biomarkers or expression signatures used to inform oncologic treatment decisions. It is a clinical laboratory test code used by the performing laboratory to report results from this specific 24‑gene RT‑PCR oncologic genomic analysis.",
+  "clinical_context": "This assay is performed to identify actionable genomic alterations or expression patterns in tumor tissue (or in some cases circulating tumor material) to guide targeted therapy selection, predict response to specific drugs, or stratify patients for clinical trials. It is used in the management of patients with known or suspected malignant neoplasms when molecular profiling affects therapeutic decision‑making.",
+  "common_use_cases": [
+    "Molecular profiling of a solid tumor to identify targetable mutations or expression biomarkers to guide targeted therapy or immunotherapy selection.",
+    "Evaluation of recurrent or metastatic disease to detect resistance mechanisms and inform change of systemic therapy.",
+    "Companion diagnostic type testing when an oncologist needs multi‑gene results to enroll a patient in a clinical trial or to select FDA‑approved targeted agents.",
+    "Reflex testing after an initial single‑gene test is negative or inconclusive, to provide broader genomic information."
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old patient with newly diagnosed metastatic non‑small cell lung adenocarcinoma where the oncologist orders a multi‑gene RT‑PCR panel to test for actionable alterations (EGFR, BRAF, etc.) to determine eligibility for targeted therapy.",
+    "A 58‑year‑old patient with recurrent colorectal adenocarcinoma after progression on first‑line therapy; the oncology team orders a 24‑gene RT‑PCR panel to identify mechanisms of resistance and to choose second‑line targeted treatment or trial enrollment.",
+    "A 45‑year‑old patient with advanced melanoma with atypical progression; the clinician orders the 24‑gene panel to seek additional biomarkers that may support off‑label targeted therapy or clinical trial options."
+  ],
+  "related_diagnoses": [
+    "C34.90 – Malignant neoplasm of unspecified part of bronchus or lung",
+    "C18.9 – Malignant neoplasm of colon, unspecified",
+    "C50.912 – Malignant neoplasm of unspecified site of right female breast",
+    "C71.9 – Malignant neoplasm of brain, unspecified",
+    "D49.1 – Neoplasm of unspecified behavior of respiratory and intrathoracic organs (used when precise malignant code unavailable)"
+  ],
+  "billing_considerations": "0461U is a PLA/proprietary laboratory test code that should be billed by the performing laboratory. Verify that the lab is CLIA‑certified and that the payer recognizes/accepts PLA codes; some payers may require use of an alternate test code or deny if the test is considered experimental or not medically necessary. Do not bundle this test with unrelated pathology or molecular tests unless documentation supports a single combined service; multiple molecular assays on the same specimen can trigger payer denials for duplicate testing. Common denials occur for lack of documented medical necessity, missing or non‑specific ICD‑10 linkage, failure to follow payer preauthorization rules, or when the payer considers the specific panel investigational. For Medicare billing, check local coverage determinations (LCDs) and laboratory billing guidance; when a test is non‑covered and the provider obtains a valid ABN, appropriate GA/GY/GZ modifiers or denial notices may be required per payer rules.",
+  "documentation_requirements": "Medical record must include: a signed order from the treating clinician specifying the test; relevant clinical history and indication explaining how results will impact management (e.g., treatment decision, trial eligibility); specimen type, collection date/time, and handling; prior related molecular test results if available; the lab report with method (RT‑PCR), genes tested, and interpreted results; performer CLIA number and report signatory; and documentation of any required prior authorization or patient consent/ABN if the test may be non‑covered.",
+  "common_modifiers": [
+    "GA – Used when an advance beneficiary notice (ABN) is on file and the service may be non‑covered by Medicare (provider expects denial and wants to bill patient).",
+    "GZ – Used when the provider expects that Medicare won’t cover the service and no ABN was obtained (indicates reasonable expectation of noncoverage).",
+    "GY – For services statutorily excluded or not a Medicare benefit (used to indicate test is not payable by Medicare).",
+    "91 – Repeat clinical diagnostic laboratory test performed on the same day to confirm a prior result (use only when clinically justified and payer allows repeat testing)."
+  ],
+  "frequency_limitations": "Payer policies may restrict frequency; many payers (including Medicare contractors) will require documentation that repeat testing is clinically necessary (e.g., progression or new therapy decision) and may limit routine repeats within a defined interval. Preauthorization may be required; tests billed without medical necessity documentation or outside the payer’s accepted clinical indications are commonly denied. Check the payer’s LCD/NCD and the performing lab’s coverage policy for specific limits.",
+  "typical_settings": [
+    "Reference/central molecular diagnostics laboratory (commercial or academic lab)",
+    "Hospital outpatient laboratory or pathology molecular laboratory",
+    "Cancer center/oncology clinic that sends specimens to a specialized lab",
+    "Independent pathology/molecular diagnostic laboratory contracted by physician practices"
+  ]
+}

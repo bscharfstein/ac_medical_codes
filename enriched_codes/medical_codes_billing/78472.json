@@ -1,0 +1,41 @@
+{
+  "code": "78472",
+  "short_description": "Gated heart planar single",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78472 represents radionuclide gated blood pool imaging (planar), a nuclear medicine study that uses a radiopharmaceutical and ECG gating to evaluate cardiac ventricular function in a single planar acquisition. The study quantifies parameters such as left (and sometimes right) ventricular ejection fraction and assesses wall motion and global systolic function.",
+  "clinical_context": "This test is performed to measure ventricular function (typically LVEF) and to assess ventricular wall motion abnormalities. It is commonly used for baseline and serial monitoring of cardiac function (for example during potentially cardiotoxic chemotherapy), evaluation of suspected cardiomyopathy or heart failure, and assessment after myocardial infarction when objective ejection fraction data are needed to guide management or device candidacy.",
+  "common_use_cases": [
+    "Baseline and serial LVEF monitoring in patients receiving potentially cardiotoxic chemotherapy (e.g., anthracyclines, trastuzumab).",
+    "Objective quantification of left ventricular ejection fraction in patients with known or suspected cardiomyopathy or heart failure.",
+    "Evaluation of global and regional ventricular function after acute myocardial infarction to guide therapy.",
+    "Preoperative cardiac risk assessment when precise measurement of LVEF is required and echocardiography is non-diagnostic or contraindicated.",
+    "Assessment of ventricular function when echocardiographic windows are poor (obesity, COPD, chest wall deformity) or when a reproducible gated radionuclide method is preferred."
+  ],
+  "example_scenarios": [
+    "A 54-year-old woman scheduled to begin trastuzumab for breast cancer: oncologist orders a baseline gated blood pool scan to document LVEF prior to therapy.",
+    "A 68-year-old man with progressive dyspnea and an inconclusive transthoracic echocardiogram due to poor acoustic windows: clinician orders a planar gated radionuclide ventriculogram to quantify LVEF and guide heart failure management.",
+    "A 72-year-old patient admitted with ST-elevation myocardial infarction and reduced clinical status: a gated blood pool study is ordered post-reperfusion to measure LVEF and help determine need for ACE inhibitor and device therapy evaluation."
+  ],
+  "related_diagnoses": [
+    "I50.9 - Heart failure, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I21.4 - Non-ST elevation (NSTEMI) myocardial infarction",
+    "I42.0 - Dilated cardiomyopathy",
+    "Z51.11 - Encounter for antineoplastic chemotherapy (monitoring for cardiotoxicity)"
+  ],
+  "billing_considerations": "Verify whether the payer requires an order and documentation of medical necessity (e.g., baseline/monitoring for cardiotoxic chemotherapy, symptomatic heart failure). Bill the professional and technical components appropriately: use modifier TC for technical component only and modifier 26 for physician interpretation only when services are split. Avoid unbundling: do not separately bill other nuclear myocardial perfusion codes for the same acquisition unless distinctly different studies were performed and documented. Common denials arise from lack of documentation of indication/medical necessity, missing signed report, or repeat testing without clinical justification. Check local coverage determinations (LCDs) for frequency/precertification requirements and for whether gated blood pool is the preferred method vs. MUGA or echocardiography in specific scenarios.",
+  "documentation_requirements": "Order with documented clinical indication and relevant history; signed physician order and informed consent if required by institution; description of radiopharmaceutical and dose, time of administration, and imaging times; method of ECG gating and acquisition parameters; measured values (LVEF, RVEF if obtained), wall motion interpretation, and comparison to prior studies when available; final signed report with interpretation and conclusion; technologist logs and image storage accessible for review.",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when physician interpretation is billed separate from technical component.",
+    "TC - Technical component when facility/equipment/technologist portion is billed separate from interpretation.",
+    "76/77 - Repeat procedure by same/another physician when an immediate repeat is clinically indicated (use per payer rules).",
+    "59 (or X{E,P,S,U} variants) - Rarely used; only when a distinct procedural service that is not normally billed together was performed and documentation supports separate reporting."
+  ],
+  "frequency_limitations": "No universal CPT frequency limit; payers (including Medicare LCDs) may require documentation of medical necessity for repeats and may limit frequency (for example, routine surveillance intervals for chemotherapy monitoring). Repetition of the study usually must be justified by a change in clinical status, new therapy, or monitoring protocol. Always check payer-specific policies for precertification and allowable intervals.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine or cardiology imaging department",
+    "Freestanding diagnostic imaging centers with nuclear medicine capability",
+    "Academic medical centers/teaching hospitals with cardiac imaging services",
+    "Oncology clinics/hospital outpatient departments when monitoring chemotherapeutic cardiotoxicity"
+  ]
+}

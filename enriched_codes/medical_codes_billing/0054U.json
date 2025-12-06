@@ -1,0 +1,40 @@
+{
+  "code": "0054U",
+  "short_description": "Rx mntr 14+ drugs & sbsts",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0054U is a clinical laboratory (PLA) code for a multiplex prescription medication and substance monitoring test that simultaneously detects and reports 14 or more prescription drugs and other substances. It represents a definitive laboratory assay (commonly LC‑MS/MS or similar confirmatory technology) used to identify presence, absence, or relative levels of multiple prescribed and non‑prescribed drugs in a patient specimen.",
+  "clinical_context": "This service is performed to monitor patient adherence to prescribed medication regimens, detect illicit drug use or unprescribed medications, evaluate possible drug interactions or toxicity, and guide treatment decisions in pain management, addiction medicine, psychiatry, and other specialties. Results help clinicians confirm adherence, adjust therapy, identify misuse or dangerous combinations, and provide objective data for ongoing care and risk management.",
+  "common_use_cases": [
+    "Routine or random monitoring of patients on complex multi‑drug regimens (e.g., chronic pain patients prescribed opioids plus benzodiazepines and other controlled medications).",
+    "Monitoring patients in medication‑assisted treatment (MAT) programs (e.g., buprenorphine or methadone clinics) to verify prescribed medication and screen for nonprescribed substances.",
+    "Assessment after unexpected clinical signs (toxicity, sedation, withdrawal symptoms) where comprehensive drug identification is needed to explain the presentation.",
+    "Pre‑treatment baseline or post‑treatment follow‑up in psychiatric patients on multiple psychotropics to document adherence and detect interacting substances."
+  ],
+  "example_scenarios": [
+    "A 54‑year‑old with chronic low back pain on long‑term oxycodone, clonazepam and gabapentin is seen for routine follow up; the prescriber orders comprehensive drug monitoring (14+ panel) to confirm adherence and absence of illicit substances prior to renewing opioid prescriptions.",
+    "A 32‑year‑old starting buprenorphine for opioid use disorder has a baseline comprehensive monitor ordered to identify recent exposures to heroin, fentanyl analogs, benzodiazepines, stimulants and other prescription drugs to guide induction dosing and safety planning.",
+    "A 46‑year‑old psychiatric patient presents with increased sedation after adding a new antidepressant; the clinician orders a multiplex definitive drug test to evaluate for co‑ingested sedative substances or unexpected medication levels that could explain the symptoms."
+  ],
+  "related_diagnoses": [
+    "F11.20 - Opioid use disorder, uncomplicated",
+    "F19.20 - Other psychoactive substance use, uncomplicated",
+    "Z79.899 - Other long term (current) drug therapy",
+    "R78.89 - Other specified abnormal findings of blood chemistry (used when abnormal drug/metabolite findings are reported)",
+    "F10.20 - Alcohol use disorder, uncomplicated (when testing for alcohol metabolites or co‑ingested substances)"
+  ],
+  "billing_considerations": "Payers vary widely in how they cover PLA/‘U’ codes; verify individual payer policies and any local coverage determinations (LCDs). Common denials occur when the test is billed without clear medical necessity, when a less specific immunoassay would be expected, or when the panel duplicates other billed tests. Compare the test scope to CPT toxicology codes (e.g., 80305–80307) because some payers may consider the PLA equivalent and bundle or deny payment if billed concurrently with overlapping tests. Ensure the performing laboratory is CLIA‑certified for the complexity of the test and that claims follow payer rules for laboratory billing (professional vs technical component splits, if applicable). Prior authorization may be required by some payers.",
+  "documentation_requirements": "A written or electronic physician order indicating clinical indication/medical necessity; current medication list (prescribed and over‑the‑counter) and relevant clinical history (pain contract, addiction treatment plan, recent symptoms); specimen type and collection documentation (chain‑of‑custody if required); laboratory report with specific analytes detected and interpretation; clinician's note documenting how results were used in clinical decision‑making (medication changes, counseling, safety interventions). Retain consent if required by facility or state rules for substance testing.",
+  "common_modifiers": [
+    "-TC (Technical component): If the laboratory and clinician split billing and the payer allows separate reporting of technical component.",
+    "-26 (Professional component): When a separate professional interpretation/report is billed by the physician or pathologist.",
+    "-59 (Distinct procedural service): Rarely used; only when this test is clearly separate and distinct from other procedures billed the same day and payer requires modifier to avoid bundling denials.",
+    "-91 (Repeat clinical diagnostic laboratory test): Used when the same test is repeated on a separate specimen for a distinct clinical reason and payer’s policy permits."
+  ],
+  "frequency_limitations": "Frequency limits are payer‑specific. Many payers and LCDs require documentation of medical necessity for repeat testing and may limit routine repeat monitoring frequency (e.g., deny routine daily/weekly panels without clear justification). For Medicare and commercial payers, review local coverage policies for drug testing panels — frequent testing may require evidence of changed clinical status, new symptoms, or documented treatment plan modifications.",
+  "typical_settings": [
+    "Independent clinical reference laboratories (send‑out testing)",
+    "Hospital outpatient laboratories",
+    "Pain management clinics and specialty addiction/MAT clinics",
+    "Behavioral health/psychiatry clinics that manage multi‑drug regimens"
+  ]
+}

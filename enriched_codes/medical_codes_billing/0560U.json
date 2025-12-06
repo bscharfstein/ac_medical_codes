@@ -1,0 +1,40 @@
+{
+  "code": "0560U",
+  "short_description": "Onc mrd gsa cfdna baseline",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0560U is a Category III CPT (temporary) code describing a laboratory genomic assay that performs tumor-informed or tumor-agnostic circulating cell-free DNA (cfDNA)/circulating tumor DNA (ctDNA) sequencing to establish a baseline minimal residual disease (MRD) profile in an oncology patient. The service typically involves next-generation sequencing (NGS) of plasma-derived cfDNA to detect tumor-specific variants at very low allele frequencies to be used as a baseline for subsequent MRD monitoring.",
+  "clinical_context": "This test is performed in the oncology setting after definitive or curative-intent therapy (for example surgery ± adjuvant therapy) or prior to starting therapy when clinicians want a baseline ctDNA/MRD status. It addresses the clinical need to detect molecular residual disease that is below imaging resolution, to stratify risk of recurrence, to inform adjuvant treatment decisions, or to establish a patient-specific molecular fingerprint for future longitudinal surveillance.",
+  "common_use_cases": [
+    "Establishing a post-operative baseline ctDNA/MRD status in a patient with stage II–III colorectal cancer to determine need for adjuvant chemotherapy and for future surveillance.",
+    "Obtaining a baseline plasma ctDNA profile after completion of curative-intent surgery (or neoadjuvant therapy) in early-stage breast cancer to guide adjuvant treatment planning and serial monitoring.",
+    "Creating a patient-specific molecular signature prior to initiation of systemic therapy in oligometastatic or high-risk localized solid tumors where MRD tracking will guide subsequent management decisions.",
+    "Baseline cfDNA profiling in patients enrolled on clinical trials evaluating MRD-guided therapy escalation or de-escalation strategies."
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with stage II colon adenocarcinoma who underwent resection. Clinician orders a baseline cfDNA MRD assay (0560U) on plasma collected 4 weeks post-op to document presence/absence of residual tumor DNA before considering adjuvant chemotherapy.",
+    "A 48-year-old woman with triple-negative breast cancer who completed neoadjuvant chemotherapy and lumpectomy. A baseline ctDNA assay is ordered to determine MRD status and to establish a personal molecular signature for serial monitoring.",
+    "A 70-year-old man with resected stage IIA non–small cell lung cancer for whom the oncologist orders a baseline plasma ctDNA test to assess microscopic residual disease and to inform surveillance intervals."
+  ],
+  "related_diagnoses": [
+    "C18.9 — Malignant neoplasm of colon, unspecified",
+    "C50.912 — Malignant neoplasm of unspecified site of right female breast (breast cancer)",
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung, unspecified side",
+    "C61 — Malignant neoplasm of prostate",
+    "Z85.038 — Personal history of malignant neoplasm of large intestine (used when documenting surveillance context)"
+  ],
+  "billing_considerations": "0560U is a Category III (temporary) code; many commercial and Medicare payers consider MRD ctDNA testing investigational or have narrow medical-necessity criteria, so prior authorization and clear documentation of intended clinical use are frequently required. Avoid duplicate billing for the same genomic analysis under different molecular pathology or PLA codes — coordinate with the performing lab to determine if additional molecular CPT codes (eg, 814xx series) or PLA/G-codes are being reported. If the hospital splits professional and technical components, the technical component may be billed separately; otherwise independent reference labs typically bill global. Common denials stem from lack of documented medical necessity, billing for both tumor tissue sequencing and plasma MRD for the same indication without justification, incorrect ordering physician credentials, missing CLIA number on claims, and using the code for surveillance without an initial baseline when payer policy requires a qualifying clinical event.",
+  "documentation_requirements": "Medical record must include: specific clinical indication and intent for the MRD baseline (eg, post-op surveillance, adjuvant decision-making, trial enrollment), pathology report confirming primary tumor diagnosis (and date of surgery/treatment), the date and source of the plasma specimen, written test order signed by the ordering clinician, relevant prior molecular or imaging results (if used to justify testing), and documentation of informed consent or counseling if required by institutional/payer policy. If the assay is tumor-informed, the record should document availability/access to tumor tissue sequencing or confirm that tumor tissue sequencing was performed.",
+  "common_modifiers": [
+    "TC — Technical component (use only if the hospital/lab splits technical vs professional components and the claim represents the technical component)",
+    "26 — Professional component (use if billing the physician interpretation separate from the lab technical process)",
+    "91 — Repeat clinical diagnostic laboratory test (use per payer rules when an immediate repeat of the same test is clinically indicated; many payers restrict use)",
+    "59 — Distinct procedural service (rarely appropriate; use cautiously if another procedure on same day meets strict separate-service criteria)"
+  ],
+  "frequency_limitations": "There is no universal CMS national coverage for routine MRD ctDNA testing; frequency limits vary by payer. Many commercial payers will only authorize a single baseline test (often after definitive therapy) and may limit follow-up testing to predefined intervals or clinical changes. Prior authorization and adherence to payer-specific clinical criteria (eg, stage, timing post-surgery, documentation of intent to use results for treatment decision) are commonly required to avoid denials.",
+  "typical_settings": [
+    "Reference/central molecular diagnostic laboratory (most common performing setting)",
+    "Hospital outpatient laboratory / hospital-owned reference lab",
+    "Oncology clinic or physician office (specimen collection only; testing performed off-site)",
+    "Clinical trial or research settings (used for enrollment or monitoring under protocol)"
+  ]
+}

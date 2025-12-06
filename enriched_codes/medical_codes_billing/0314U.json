@@ -1,0 +1,39 @@
+{
+  "code": "0314U",
+  "short_description": "Onc cutan mlnma mrna 35 gene",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0314U is a Proprietary Laboratory Analyses (PLA) code that represents a multi‑gene (35‑gene) mRNA expression assay designed to evaluate cutaneous melanoma tumor biology and provide prognostic risk stratification (risk of recurrence/metastasis). The test analyzes tumor tissue mRNA expression across 35 genes and returns a score or risk category used to inform surveillance intensity, sentinel lymph node biopsy decision‑making, and adjuvant therapy considerations.",
+  "clinical_context": "This molecular diagnostic/prognostic assay is performed on excised primary cutaneous melanoma tissue (usually formalin‑fixed paraffin‑embedded specimen) to better estimate risk of regional or distant metastasis beyond standard histopathologic features (Breslow depth, ulceration, mitotic rate). It is used when additional prognostic information could change clinical management (e.g., decision for sentinel lymph node biopsy, frequency of follow‑up imaging/dermatologic surveillance, or consideration of adjuvant systemic therapy).",
+  "common_use_cases": [
+    "Prognostic risk stratification for newly diagnosed invasive cutaneous melanoma with intermediate Breslow depth where SLNB decision is borderline",
+    "Further risk assessment after wide local excision when traditional pathologic features yield uncertain recurrence risk",
+    "Informing surveillance intensity and imaging follow‑up schedules in patients with primary melanoma",
+    "Adjunctive prognostic information to guide multidisciplinary tumor board recommendations for adjuvant therapy in high‑risk localized melanoma"
+  ],
+  "example_scenarios": [
+    "A 52‑year‑old patient with a 1.2 mm (Breslow) intermediate‑thickness cutaneous melanoma without ulceration: clinician orders the 35‑gene mRNA assay to refine risk of sentinel lymph node positivity and guide whether to perform SLNB.",
+    "A 68‑year‑old with a 2.1 mm ulcerated melanoma with comorbidities: treating team requests the mRNA 35‑gene profile to help weigh the risks and benefits of adjuvant systemic therapy and intensive imaging follow‑up.",
+    "A 45‑year‑old patient status post wide local excision for thin melanoma with atypical features (close margins, elevated mitotic rate): test ordered to determine if more aggressive surveillance or referral for further surgical staging is warranted."
+  ],
+  "related_diagnoses": [
+    "C43.9 — Malignant melanoma of skin, unspecified",
+    "C43.5 — Malignant melanoma of lower limb, including hip",
+    "C43.2 — Malignant melanoma of trunk",
+    "D03.9 — Melanoma in situ, unspecified (when used for borderline/precursor lesions — verify payer policy)",
+    "Z85.820 — Personal history of malignant melanoma of skin (for surveillance decisions)"
+  ],
+  "billing_considerations": "0314U is a PLA/molecular test billed by the performing laboratory; coverage and reimbursement are highly payer dependent. Many commercial payers require prior authorization and documentation of clinical utility; several payers may consider such tests investigational/experimental and deny without appropriate justification. Ensure correct linkage to an appropriate ICD‑10 diagnosis and avoid double billing for the same molecular analysis. Do not append physician technical (TC) or professional (26) modifiers for reference lab claims; labs should bill under the performing laboratory NPI. Common denials arise from lack of medical necessity documentation, use of inadequate specimen, failure to obtain prior authorization, or payer policy excluding prognostic molecular tests. If the test is performed as part of a panel or bundled molecular pathology service, review payer-specific bundling/compound rules and the laboratory’s billing guidance to avoid unbundling errors.",
+  "documentation_requirements": "Medical record must include: clinical indication and rationale for testing (e.g., tumor thickness, uncertain SLNB decision), pathology report confirming diagnosis and specimen type (FFPE block, biopsy/excision date), tumor stage and histologic features (Breslow depth, ulceration, mitotic rate), signed test requisition, informed consent if required by institution/payer, and final laboratory report with result interpretation and how results will affect management. For prior authorization, retain authorization number and payer correspondence. CLIA certification and laboratory CAP/CLIA result reports should be available for audit.",
+  "common_modifiers": [
+    "91 — Repeat clinical diagnostic laboratory test (use when exact same test is repeated on a new specimen and payer allows)",
+    "None typical for TC/26 — Molecular PLA tests are usually billed by the performing laboratory; 26/TC modifiers generally do not apply",
+    "59/XS — Rarely used; only when distinct procedural billing circumstances exist and supported by documentation (use cautiously to avoid denials)"
+  ],
+  "frequency_limitations": "There is no universal Medicare national coverage; payer policies vary. Many payers limit molecular prognostic assays to one test per primary tumor or one time per course of disease unless there is a new primary or significant change in clinical status. Prior authorization is commonly required and payers may require documenting that results will influence patient management. Repeat testing on the same tumor is often denied unless strong clinical justification is provided (e.g., technical failure, inadequate initial specimen).",
+  "typical_settings": [
+    "Reference/central commercial molecular pathology laboratories",
+    "Hospital‑based outpatient pathology labs",
+    "Academic medical center molecular diagnostics labs",
+    "Dermatology or surgical oncology clinics ordering send‑out tests"
+  ]
+}

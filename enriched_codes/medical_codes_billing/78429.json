@@ -1,0 +1,41 @@
+{
+  "code": "78429",
+  "short_description": "Myocrd img pet 1 std w/ct",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78429 describes a PET myocardial perfusion imaging study (single study) performed with attenuation correction using CT (PET/CT) for assessment of myocardial blood flow and perfusion. The code represents the technical acquisition (radiotracer administration and PET imaging) combined with the attenuation-correction CT acquisition when performed as part of the PET myocardial perfusion exam.",
+  "clinical_context": "Myocardial PET perfusion with CT attenuation correction is used to detect and quantify myocardial ischemia and infarct/viability, to evaluate patients with suspected or known coronary artery disease (CAD), and to guide management decisions such as revascularization. PET offers higher spatial and temporal resolution and can provide quantitative myocardial blood flow measurements; the CT component corrects photon attenuation and improves image localization and quality.",
+  "common_use_cases": [
+    "Evaluation of suspected CAD when SPECT images are equivocal (e.g., obesity or large-breasted female causing attenuation artifacts).",
+    "Assessment of myocardial ischemia in patients with chest pain and intermediate pre-test probability of CAD when noninvasive testing is indicated.",
+    "Viability assessment after myocardial infarction to determine viable myocardium for potential revascularization.",
+    "Quantitative myocardial blood flow/flow reserve assessment in patients with multi-vessel disease or microvascular dysfunction.",
+    "Preoperative risk stratification in high-risk patients when detailed perfusion assessment is needed."
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with exertional chest pain and an intermediate exercise stress test result; prior SPECT was nondiagnostic due to body habitus. The cardiologist orders a PET myocardial perfusion study with CT attenuation correction to evaluate for reversible ischemia.",
+    "A 58-year-old woman with prior inferior myocardial infarction and reduced ejection fraction is being evaluated for possible revascularization. PET perfusion with CT attenuation correction is performed to assess viable myocardium and quantify perfusion.",
+    "A 70-year-old diabetic patient with persistent atypical chest pain and multiple prior equivocal noninvasive tests undergoes PET myocardial perfusion imaging with attenuation correction to evaluate for multi-vessel ischemia and measure myocardial blood flow reserve."
+  ],
+  "related_diagnoses": [
+    "I20.9 - Angina pectoris, unspecified",
+    "I21.9 - Acute myocardial infarction, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I50.9 - Heart failure, unspecified",
+    "R07.9 - Chest pain, unspecified"
+  ],
+  "billing_considerations": "78429 typically includes the PET acquisition and the CT used solely for attenuation correction and localization; the CT is generally not separately payable unless a diagnostic-quality CT is performed and documented. Radiopharmaceutical costs are billed separately using the appropriate HCPCS/radiopharmaceutical code. Billers must separate the technical (TC) and professional (26) components when applicable. Common denials arise from lack of documented medical necessity, missing prior authorization, bundling/duplicate service edits (e.g., separate billing of a non-diagnostic CT), incorrect radiopharmaceutical coding, or failure to use appropriate modifiers for multiple services on the same day.",
+  "documentation_requirements": "Medical record must contain the referring diagnosis/indication, relevant history and prior noninvasive testing, signed order, informed consent if required, radiopharmaceutical name and dose, imaging protocol including CT for attenuation correction, start/stop times, images archived, and a finalized interpreted report with conclusions about perfusion, viability, and quantitative flow measures (if performed) signed by the interpreting physician. Documentation should also note any factors affecting image quality and any comparison to prior studies.",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when billing only the physician interpretation separate from the technical component.",
+    "TC - Technical component when billing only the equipment/radiology facility component.",
+    "59 (or X{E,P,S,U}) - Distinct procedural service modifier may be used rarely if another unrelated service was performed the same day and documentation supports distinctness; use with caution and payer guidance.",
+    "76/77 - Repeat procedure same day/by another physician when a repeat acquisition is medically necessary (document reason)."
+  ],
+  "frequency_limitations": "Coverage and frequency rules vary by payer and local coverage determinations; many payers require documentation of medical necessity and may require prior authorization for PET myocardial perfusion. Repeat PET perfusion studies are typically not covered without new or changed clinical status; some payers limit repeat testing within a specified timeframe (e.g., months) unless clinically justified. Check local Medicare LCDs and commercial payer policies for specific frequency and indication requirements.",
+  "typical_settings": [
+    "Hospital outpatient radiology or nuclear medicine department (PET/CT suite)",
+    "Freestanding PET/CT imaging center",
+    "Academic medical center / tertiary care hospital",
+    "Cardiac imaging centers with nuclear cardiology capability"
+  ]
+}

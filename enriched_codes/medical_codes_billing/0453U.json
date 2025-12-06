@@ -1,0 +1,39 @@
+{
+  "code": "0453U",
+  "short_description": "Onc clrct ca cfdna qpcr asy",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0453U is a Proprietary Laboratory Analysis (PLA) code describing a quantitative PCR (qPCR)-based assay that detects and quantifies circulating cell-free tumor DNA (cfDNA/ctDNA) associated with colorectal (colorectal carcinoma) cancer. The code represents the analytical service (laboratory test) that processes a patient blood/plasma specimen using a targeted qPCR method to identify tumor-derived DNA alterations and report presence/allele fraction and interpretation.",
+  "clinical_context": "This ctDNA qPCR assay is used in oncology management for colorectal cancer to help detect minimal residual disease (MRD) after surgery, monitor treatment response in advanced disease, and aid evaluation for possible recurrence when imaging or tumor markers are inconclusive. It is an adjunct diagnostic/monitoring tool and is not a replacement for tissue diagnosis, staging, or imaging but can inform adjuvant therapy decisions and surveillance strategy.",
+  "common_use_cases": [
+    "Post-operative surveillance for minimal residual disease (MRD) in patients with recent resection of stage II–III colorectal cancer to inform adjuvant chemotherapy decisions.",
+    "Monitoring systemic therapy response in metastatic colorectal cancer (serial ctDNA measurements to assess molecular response or progression).",
+    "Evaluation for recurrence in a patient with rising CEA or new symptoms when CT/MRI are equivocal or before ordering additional invasive diagnostic procedures.",
+    "Assessment of persistent or rising ctDNA after curative-intent surgery to guide earlier imaging / intervention."
+  ],
+  "example_scenarios": [
+    "A 62-year-old who underwent colectomy for stage II colon cancer 6 weeks ago. Surgical pathology shows high-risk features. The oncologist orders a postoperative ctDNA qPCR assay to assess MRD and determine need for adjuvant chemotherapy — 0453U billed on the reference lab claim.",
+    "A 58-year-old with known metastatic colorectal cancer on first-line chemotherapy who has mixed radiographic response. Serial ctDNA qPCR testing is ordered to evaluate molecular response and help inform a change in systemic therapy — 0453U billed for each specimen sent.",
+    "A 67-year-old with prior rectal cancer, treated 2 years prior, now with a rising CEA and no definitive lesion on CT. A ctDNA qPCR assay is ordered to help determine likelihood of recurrence before pursuing PET/biopsy — 0453U billed."
+  ],
+  "related_diagnoses": [
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C20 - Malignant neoplasm of rectum",
+    "Z85.038 - Personal history of malignant neoplasm of large intestine (surveillance/MRD context)",
+    "Z08 - Encounter for follow-up examination after completed treatment for malignant neoplasm",
+    "R97.2 - Elevated carcinoembryonic antigen [CEA] (use when ordering due to rising tumor marker)"
+  ],
+  "billing_considerations": "0453U is a PLA (proprietary lab) code and must be submitted as the single billed molecular test for that specific assay; do not separately bill other molecular CPTs for the same analytic service. Many payers consider ctDNA MRD tests investigational or have restrictive coverage criteria — prior authorization is commonly required. Denials commonly occur for lack of documentation of medical necessity (e.g., asymptomatic screening without high-risk features), incorrect ICD-10, or when testing is performed too frequently. Check payer-specific coverage (MolDx, LCDs/NCDs) and the lab’s billing guidance; Medicare payment for PLA codes may be determined through CLFS pricing or local contractor policies. Ensure only one PLA code is billed per unique assay and avoid duplicate billing for both PLA and different molecular codes for the same specimen/event.",
+  "documentation_requirements": "Order/physician note with clinical indication and relevant history (cancer type, stage, prior surgery/therapy, reason for test such as suspected recurrence or MRD), date/time of specimen collection and specimen type (plasma), CLIA-certified performing laboratory name, test method (qPCR) and report with result (qualitative/quantitative allele fraction) and interpretation, prior related imaging and tumor markers (e.g., CEA) when relevant, and any prior ctDNA test results for comparison to support serial testing frequency. For coverage, include documentation that the result will influence management (e.g., decision re: adjuvant therapy).",
+  "common_modifiers": [
+    "90 - Reference laboratory (used when an independent reference lab performed the test; payer-specific guidance applies)",
+    "91 - Repeat clinical diagnostic laboratory test (used when same test is repeated on same day for valid clinical reasons; document justification)",
+    "QW - CLIA waived test (rare for ctDNA qPCR; only used if the performing lab documents CLIA-waived status for that specific assay)"
+  ],
+  "frequency_limitations": "No universal Medicare frequency rule for 0453U; frequency/medical necessity is payer-specific. Many payers restrict use for routine population screening and limit surveillance testing to clinically appropriate intervals (e.g., testing triggered by clinical change or at defined surveillance time points such as post-operative baseline and then only if clinically indicated). Prior authorization is commonly required for serial testing; repetitive testing without documentation of change in clinical status or lack of management impact is a common denial reason.",
+  "typical_settings": [
+    "Independent/reference molecular diagnostic laboratory (send-out)",
+    "Hospital outpatient laboratory / cancer center pathology lab",
+    "Oncology clinic with phlebotomy and send-out to CLIA-certified lab",
+    "Academic medical center molecular diagnostics laboratory"
+  ]
+}

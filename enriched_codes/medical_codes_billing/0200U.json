@@ -1,0 +1,41 @@
+{
+  "code": "0200U",
+  "short_description": "Xk gnotyp xk exons 1-3",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0200U is a proprietary laboratory analysis (PLA) code describing genotyping of the XK gene targeting exons 1–3. The test detects variants (sequence changes, small insertions/deletions) in the specified exons of the XK gene to aid diagnosis, carrier detection, or family testing for disorders related to XK (for example McLeod syndrome).",
+  "clinical_context": "This molecular genetic test is ordered when there is clinical suspicion of an XK-related disorder (most notably McLeod neuroacanthocytosis phenotype) or to assess carrier status in relatives of an affected individual. Results inform diagnosis, transfusion compatibility considerations (Kell blood group interactions), prognosis, and genetic counseling for at-risk family members.",
+  "common_use_cases": [
+    "Adult male with chronic hemolytic anemia and acanthocytosis where McLeod phenotype is suspected",
+    "Neurology patient with progressive movement disorder (chorea, dystonia) and peripheral neuropathy with unclear etiology",
+    "Targeted family testing when a pathogenic XK variant has been identified in a proband (carrier or cascade testing)",
+    "Pre‑transfusion evaluation in a patient with unexplained weak or missing Kell antigen expression and transfusion compatibility concerns"
+  ],
+  "example_scenarios": [
+    "A 42-year-old man presents with chronic hemolytic anemia, peripheral neuropathy, and neuropsychiatric symptoms; peripheral smear shows acanthocytes. The ordering clinician requests XK exons 1–3 genotyping to confirm McLeod syndrome.",
+    "A 28-year-old female is referred for carrier testing after her brother was diagnosed with an XK pathogenic variant. The laboratory performs targeted genotyping of XK exons 1–3 to determine her carrier status.",
+    "A 55-year-old patient with transfusion dependence has serologic evidence of an unusual Kell phenotype. The blood bank requests XK genotyping (exons 1–3) to evaluate for McLeod phenotype affecting Kell antigen expression before further transfusions."
+  ],
+  "related_diagnoses": [
+    "D58.9 - Hereditary hemolytic anemia, unspecified",
+    "G71.8 - Other specified myopathies (used for neuromuscular presentations)",
+    "G23.8 - Other degenerative diseases of the basal ganglia / movement disorders (used for chorea/dystonia presentations)",
+    "Z84.81 - Family history of carrier of genetic disease (used for cascade/carrier testing orders)",
+    "Z13.79 - Encounter for other screening for genetic and chromosomal anomalies (used for genetic screening/referral)"
+  ],
+  "billing_considerations": "0200U is a PLA/FDA/AMA temporary molecular/genetic test code and payer coverage varies widely. Verify payer policies and prior authorization requirements before testing—many payers require documentation of clinical signs/symptoms or family history. Medicare/Medicaid local coverage determinations (LCDs) may not recognize proprietary PLA codes; some payers may require billing under an alternate molecular code or deny as investigational if clinical utility is not documented. Avoid duplicate billing with overlapping genetic tests; if separate technical and professional components are billed (rare for PLA), use modifier TC/26 appropriately. Common denials stem from lack of demonstrated medical necessity, absent prior authorization, incorrect/missing diagnosis codes, or bundling with broader sequencing panels without justification.",
+  "documentation_requirements": "Medical record must include: clinical indication and relevant signs/symptoms (e.g., hemolysis, acanthocytosis, movement disorder), family history or known XK variant (if applicable), prior related testing and why additional sequencing is indicated, the written test order (including specimen type and date), informed consent for genetic testing when required by state/payer, and post-test interpretive report with variant classification and recommendations. Documentation of pre- and post-test genetic counseling is recommended for compliance and payer review.",
+  "common_modifiers": [
+    "26 - Professional component (use only if laboratory splits professional interpretation from the technical assay and payer allows)",
+    "TC - Technical component (use only if billing the instrument/processing component separately)",
+    "59 (or XU/XR/XE per payer guidance) - Distinct procedural service when billing multiple molecular tests on same date/visit and clinical documentation supports distinct services",
+    "90 - Reference laboratory (rare; some payers require to indicate testing performed by an outside lab)",
+    "91 - Repeat clinical diagnostic laboratory test (if the same test is legitimately repeated on same patient and payer allows)"
+  ],
+  "frequency_limitations": "Frequency limits are payer-specific. Many payers allow one diagnostic germline genetic test per lifetime for a specific gene unless there is a new clinical indication or new variant interpretation; cascade testing of relatives is commonly allowed. Prior authorization may specify indications and limits; insurers commonly deny repeated testing without documentation of changed clinical status or additional diagnostic need.",
+  "typical_settings": [
+    "Reference molecular diagnostic laboratory (commercial or academic)",
+    "Hospital or health-system clinical laboratory (molecular genetics lab)",
+    "Specialized genetics clinic or academic medical center laboratory",
+    "Transfusion medicine/blood bank consultation sent to a reference lab"
+  ]
+}

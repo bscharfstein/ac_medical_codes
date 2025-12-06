@@ -1,0 +1,40 @@
+{
+  "code": "92227",
+  "short_description": "Img rta detcj/mntr ds staff",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 92227 describes remote imaging for detection and/or monitoring of retinal disease using stored or transmitted digital fundus images with subsequent review and interpretation by a qualified clinician. It applies to the initial imaging and interpretation service performed as part of a teleophthalmology or remote retinal screening/monitoring program.",
+  "clinical_context": "This service is performed to screen for, detect, or follow retinal conditions (for example diabetic retinopathy, retinopathy of prematurity, age-related macular degeneration, or suspected retinal detachment) when images are acquired remotely (often by non-ophthalmic staff or imaging technicians) and forwarded for clinician interpretation. It supports population-based screening, improves access in remote or primary care settings, and enables timely triage and referral to in-person ophthalmic care when pathology is identified.",
+  "common_use_cases": [
+    "Diabetic retinopathy screening program: fundus photos taken at a primary care clinic and transmitted to an ophthalmologist for interpretation.",
+    "Monitoring macular degeneration progression in an elderly patient via periodic remote fundus imaging with clinician review.",
+    "Retinopathy of prematurity (ROP) screening in a NICU where images are acquired by trained staff and interpreted remotely by an ophthalmologist.",
+    "Triage of a patient in a rural clinic with visual symptoms — images sent to an eye specialist to determine need for urgent referral for possible retinal detachment."
+  ],
+  "example_scenarios": [
+    "A 55-year-old patient with longstanding type 2 diabetes has non-mydriatic fundus photographs taken at a community health center; the images are transmitted to an ophthalmologist who reviews and documents findings of background diabetic retinopathy — CPT 92227 billed for the initial remote imaging review and interpretation.",
+    "A premature infant in the NICU undergoes scheduled retinal imaging performed by NICU-trained personnel; images are sent to a pediatric ophthalmologist who reviews and documents the ROP status remotely — the physician bills CPT 92227 for the initial interpretation service.",
+    "An established primary-care-based teleophthalmology program obtains fundus images for a 70-year-old patient with suspected macular changes; the ophthalmologist interprets and documents the findings and follow-up plan remotely and bills CPT 92227."
+  ],
+  "related_diagnoses": [
+    "E11.321 - Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema (example for diabetic screening/monitoring)",
+    "H35.31 - Nonexudative age-related macular degeneration (example for AMD monitoring)",
+    "H33.4 - Retinal detachment with retinal tear (example for suspected detachment triage)",
+    "H35.8 - Other specified retinal disorders (used when a retinal disorder not otherwise specified is identified)",
+    "P44.1 (or P91.0 series depending on country coding) - Retinopathy of prematurity (ROP screening context) (use appropriate neonatal/ROP ICD-10 codes as indicated)"
+  ],
+  "billing_considerations": "Payers differ in coverage and bundling: some consider this a complete interpretation service and may not permit separate billing for a technical component unless a distinct TC code is available or billed by a different entity. Often 92227 represents the first/initial imaging interpretation; subsequent images during the same encounter or additional images may require CPT 92228 (when applicable) or payer-specific reporting. Common denials arise from missing documentation of image acquisition/transmission, lack of a signed order/physician referral, absence of medical necessity (e.g., routine unsanctioned screening), or billing both acquisition and interpretation to the same claimant where the payer expects separate technical component billing. Verify with each payer whether remote retinal imaging is covered, whether it is payable as a telehealth service, and whether modifiers or place-of-service codes are required.",
+  "documentation_requirements": "Medical record must include: ordering clinician's request/indication for remote retinal imaging; date/time and location of image acquisition; identity of person acquiring images; number and laterality of images; statement that images were transmitted or stored and made available to interpreting clinician; the interpreting clinician's documented review, findings, impression, and recommended follow-up (including urgency/referral if applicable); comparison to prior images if used; signed report (electronic signature acceptable); patient consent for telemedicine/remote imaging if required by state or payer.",
+  "common_modifiers": [
+    "26 - Professional component: used if billing only the interpretation/professional component and payer requires separation from the technical component.",
+    "TC - Technical component: used if billing only the image acquisition/technical component and the payer recognizes separate TC billing.",
+    "59 or XS - Distinct procedural service: used selectively when the service is distinct from other services billed on the same date (use with caution and payer guidance).",
+    "25 - Significant, separately identifiable evaluation and management service: if a same-day E/M is performed for a separate issue in addition to the remote imaging service (document medical necessity)."
+  ],
+  "frequency_limitations": "Frequency restrictions vary by payer. Many programs bill per imaging session and/or per eye; some payers limit screening frequency (for example, annual diabetic retinopathy screening unless clinically indicated sooner). Medicare and commercial plans may require medical necessity documentation for more frequent monitoring. Check individual payer policies for limits on repeating imaging within a given time frame and whether 92228 (additional images) must be used for multiple images per eye.",
+  "typical_settings": [
+    "Primary care clinics and community health centers participating in teleophthalmology screening programs",
+    "Hospital-based NICUs for ROP screening",
+    "Ophthalmology or optometry offices that outsource image acquisition to technicians or that participate in store-and-forward programs",
+    "Rural outreach clinics or telemedicine hubs where images are sent to remote specialists"
+  ]
+}

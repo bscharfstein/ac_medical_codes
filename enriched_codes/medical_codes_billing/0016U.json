@@ -1,0 +1,39 @@
+{
+  "code": "0016U",
+  "short_description": "Onc hmtlmf neo rna bcr/abl1",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0016U is a proprietary/PLA laboratory test code that represents a targeted RNA-based molecular assay to detect BCR‑ABL1 fusion transcripts and related gene fusions in hematologic neoplasms. The code is used to bill a specialized oncology molecular diagnostic service (targeted RNA sequencing or fusion transcript assay) performed on bone marrow or peripheral blood to identify BCR‑ABL1 and inform diagnosis and targeted therapy decisions.",
+  "clinical_context": "This test is performed when a clinician suspects a BCR‑ABL1–positive hematologic malignancy (for example chronic myelogenous leukemia (CML) or Philadelphia‑chromosome–positive acute lymphoblastic leukemia (Ph+ ALL)) or when more sensitive/multiplexed fusion detection is needed (e.g., atypical transcripts, variant breakpoints, or comprehensive fusion profiling). Results guide diagnosis, selection and monitoring of tyrosine kinase inhibitor (TKI) therapy, assessment of response and detection of relapse or minimal residual disease when used serially.",
+  "common_use_cases": [
+    "Initial diagnostic evaluation of suspected CML or Ph+ ALL to confirm presence and type of BCR‑ABL1 fusion transcript",
+    "Characterization of atypical or variant BCR‑ABL1 fusion transcripts not detected or poorly characterized by RT‑PCR or cytogenetics",
+    "Therapy selection or modification when a fusion is identified that impacts choice of targeted TKI",
+    "Monitoring for residual disease or molecular relapse in patients on TKI therapy when a high‑sensitivity RNA fusion assay is required"
+  ],
+  "example_scenarios": [
+    "A 45‑year‑old with marked leukocytosis, basophilia and splenomegaly: clinician orders a targeted RNA fusion assay to confirm BCR‑ABL1 to establish a diagnosis of CML and begin TKI therapy.",
+    "A 12‑year‑old child with newly diagnosed B‑cell ALL and an ambiguous karyotype: oncologist orders the RNA fusion panel to detect a BCR‑ABL1 fusion that would change risk stratification and necessitate Ph‑positive protocol therapy.",
+    "A 60‑year‑old on imatinib with rising symptoms and increasing BCR‑ABL1 levels by quantitative PCR but discordant/negative standard assays: physician orders the NGS‑based RNA fusion test to detect variant transcripts or additional fusions explaining resistance."
+  ],
+  "related_diagnoses": [
+    "C92.1 - Chronic myelogenous leukemia (BCR/ABL‑positive)",
+    "C91.1 - Acute lymphoblastic leukemia (ALL) (including Ph+ ALL)",
+    "D47.1 - Other chronic myeloproliferative diseases (when evaluating atypical myeloproliferative presentations)",
+    "C92.0/C92.2 (other myeloid leukemias) or documentation of suspected hematologic malignancy when fusion testing is indicated"
+  ],
+  "billing_considerations": "Verify payer policies and local LCDs for molecular oncology/PLA codes; many payers require medical necessity documentation, may require prior authorization, and may deny when clinical indication is not documented. Do not duplicate-bill with other tests that fully overlap (e.g., traditional BCR‑ABL1 quantitative PCR codes) unless clearly clinically indicated and documented. Some payers reimburse PLA codes under the laboratory fee schedule; others require submission as miscellaneous or unlisted molecular pathology with supporting documentation. Common denial reasons: lack of documented indication, wrong specimen type or inadequate specimen, absence of prior authorization when required, and billing a redundant test already performed.",
+  "documentation_requirements": "Order must include clear clinical indication (suspected or known hematologic malignancy, reason for fusion testing), specimen type and collection date/time, ordering provider identity and signature, relevant prior test results (cytogenetics, FISH, prior PCR), any prior therapies (TKI use), and explanation of how results will affect management. Laboratory must retain assay method, report with transcript type detected, sensitivity/limits of detection, and interpretation correlated to clinical context.",
+  "common_modifiers": [
+    "90 - Reference laboratory (use when reporting lab testing performed by an outside/reference laboratory billing entity)",
+    "91 - Repeat clinical diagnostic laboratory test (when repeat testing on the same day is medically indicated and allowed by payer)",
+    "GA - Waiver of liability statement (use when ABN has been signed and service may be non‑covered by Medicare)",
+    "RT/LT not typically used for molecular assays, and 26/TC are generally not applicable because clinical laboratory tests are billed as global services"
+  ],
+  "frequency_limitations": "Frequency depends on clinical necessity: baseline testing at diagnosis, repeat testing at relapse, therapy change, or if molecular monitoring requires high sensitivity. Medicare and commercial payers often require justification for repeat testing (rising BCR‑ABL1 levels, change in therapy, clinical relapse) and may deny routine repeat testing without clinical documentation or prior authorization. Check payer‑specific molecular testing policies and any PLA‑specific LCDs for limits.",
+  "typical_settings": [
+    "Reference or specialty molecular pathology laboratory (commercial or academic)",
+    "Hospital outpatient laboratory (hematopathology/molecular diagnostics)",
+    "Large academic medical centers with integrated molecular oncology programs",
+    "Independent clinical diagnostic laboratories performing NGS/RNA fusion testing (ordered by physician offices or cancer centers)"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "0105U",
+  "short_description": "Neph ckd mult eclia tum nec",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0105U is a Proprietary Laboratory Analyses (PLA) code for a multi‑analyte immunoassay (electrochemiluminescence immunoassay, ECLIA) that quantitatively measures biomarkers associated with kidney injury and progression of chronic kidney disease (commonly soluble tumor necrosis factor receptors (sTNFR1 and sTNFR2) and kidney injury molecule‑1 (KIM‑1) in plasma/serum). It is used as a risk stratification/prognostic test to help predict CKD progression rather than as a diagnostic test for an acute condition.",
+  "clinical_context": "This test is performed to provide prognostic information about the likelihood of faster decline in kidney function in patients with chronic kidney disease (CKD) or at high risk for CKD progression (for example, patients with diabetes or hypertensive kidney disease). The biomarker panel (sTNFR1/2, KIM‑1) has been associated with inflammation and tubular injury and can complement traditional measures (eGFR, urine albumin) to inform monitoring frequency, referral to nephrology, and potential enrollment in clinical trials or consideration of therapies aimed at slowing progression.",
+  "common_use_cases": [
+    "Risk stratification in patients with established CKD (to predict rapid decline or progression to ESRD)",
+    "Prognostic assessment in patients with diabetic kidney disease to guide intensity of monitoring and specialist referral",
+    "Baseline risk assessment for CKD patients being considered for enrollment in clinical trials of disease‑modifying therapies",
+    "Adjunctive evaluation when eGFR and albuminuria provide uncertain prognostic information",
+    "Assessment in research or tertiary care settings for individualized care planning"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old patient with type 2 diabetes and stage 3a CKD (eGFR 52 mL/min/1.73 m2) and moderate albuminuria: clinician orders the multi‑biomarker ECLIA (0105U) to better estimate risk of progression and decide on timing of nephrology referral and follow‑up interval.",
+    "A 55‑year‑old hypertensive patient with declining eGFR over 12 months and equivocal urine albumin: provider orders the panel to determine whether the pattern suggests higher risk of rapid progression and to prioritize initiation/escalation of kidney‑protective therapies.",
+    "A CKD patient being screened for a clinical trial requiring evidence of elevated biomarker risk: lab performs the 0105U assay to document eligibility based on validated biomarker thresholds."
+  ],
+  "related_diagnoses": [
+    "N18.3 — Chronic kidney disease, stage 3 (moderate)",
+    "N18.4 — Chronic kidney disease, stage 4 (severe)",
+    "E11.22 — Type 2 diabetes mellitus with diabetic chronic kidney disease",
+    "I12.9 — Hypertensive chronic kidney disease without heart failure",
+    "N18.9 — Chronic kidney disease, unspecified"
+  ],
+  "billing_considerations": "0105U is a PLA/proprietary laboratory code and payer coverage/medical necessity rules vary; many commercial payers and Medicare contractors treat multi‑marker prognostic tests as investigational or require prior authorization — verify payer policy before billing. Do not duplicate-bill analytes that are already included in another panel submitted to the same payer for the same date of service; if the same analytes are measured by different methods, document why both were necessary. Common denials arise from lack of documented CKD diagnosis, absence of medical necessity (e.g., screening without risk factors), or payer policies labeling the test investigational. Reimbursement often goes to the performing laboratory; if services are subcontracted, use appropriate reference lab modifiers (see below) and include the performing lab’s CLIA and NPI as required. Ensure not to bill more than one unit per specimen unless repeat testing is clinically justified and documented.",
+  "documentation_requirements": "Order with clinical indication (CKD stage, diabetes, or other risk factor) and specific reason for prognostic testing; recent baseline kidney function (serum creatinine/eGFR) and urine albumin/creatinine ratio, when available; signed test order and specimen type (plasma vs serum with collection date/time); lab report with numeric results, reference ranges, and interpretation if provided; documentation of how results will affect management (e.g., referral, trial enrollment, change in monitoring or therapy) to support medical necessity for payers that require it.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory; used when the ordering/practicing provider bills but the test was performed by an outside reference lab",
+    "TC — Technical component, when a split professional/technical billing arrangement exists and only the technical portion is being billed (rare for routine lab reporting; verify payer rules)",
+    "91 — Repeat clinical diagnostic laboratory test; used when a repeat measurement of the same analyte(s) is performed on the same day to obtain subsequent values",
+    "GQ/GT/CR — Generally not applicable; verify payer policy before applying clinical trial or telehealth modifiers (included here only as items to check against specific payer rules)"
+  ],
+  "frequency_limitations": "No universally mandated Medicare frequency for PLA 0105U — frequency is determined by medical necessity. Many payers limit repeat testing to intervals supported by evidence (commonly no more than once every 3–12 months unless new clinical change justifies earlier repeat). Some payers consider the test investigational and will deny regardless of frequency. Always check the specific payer local coverage determination (LCD) or policy for limits and prior authorization requirements.",
+  "typical_settings": [
+    "Independent/reference clinical laboratories (majority of PLA testing)",
+    "Hospital outpatient laboratory / health system central lab",
+    "Nephrology clinics and academic medical centers (sample collection with send‑out testing)",
+    "Specialty diagnostic laboratories supporting clinical trials and translational research"
+  ]
+}

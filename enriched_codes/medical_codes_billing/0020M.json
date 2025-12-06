@@ -1,0 +1,41 @@
+{
+  "code": "0020M",
+  "short_description": "Onc cns alys 30000 dna loci",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0020M is a Proprietary Laboratory Analysis (PLA) code for a high‑complexity molecular oncology test that analyzes approximately 30,000 DNA loci from a tumor specimen (next‑generation sequencing panel) to detect somatic genomic alterations relevant to central nervous system (CNS) neoplasms. The code represents the complete analytic service (laboratory processing, sequencing, bioinformatics and clinical report) for this specific commercially marketed assay.",
+  "clinical_context": "This large NGS DNA panel is ordered to assist in the diagnosis, molecular classification, prognostic stratification and identification of actionable/targetable alterations in primary or metastatic CNS tumors. Results can guide tumor classification (WHO tumor subtyping), selection of targeted therapies or clinical trials, and inform therapeutic and surveillance decisions when histology alone is insufficient.",
+  "common_use_cases": [
+    "Molecular characterization of a newly diagnosed brain tumor (e.g., glioma) to identify diagnostic/prognostic markers and actionable mutations.",
+    "Reclassification or further workup of an indeterminate CNS tumor when immunohistochemistry and limited molecular testing are inconclusive.",
+    "Testing of recurrent or progressive CNS tumor to detect acquired resistance mutations or new targetable alterations for therapy selection.",
+    "Comprehensive genomic profiling of metastatic cancer involving the brain to identify tumor origin markers and therapeutic targets.",
+    "Enrollment workup for targeted therapy or precision‑medicine clinical trials that require broad genomic profiling."
+  ],
+  "example_scenarios": [
+    "A 52‑year‑old patient presents with a left frontal lobe mass. Surgical biopsy reveals an anaplastic astrocytic tumor; the oncologist orders a comprehensive CNS NGS panel (0020M) to assess IDH1/2, ATRX, TERT promoter, EGFR and other loci to refine WHO classification and guide targeted therapy choices.",
+    "A 38‑year‑old with prior melanoma develops a solitary brain lesion. A wide DNA panel (0020M) is requested on the excised lesion to detect actionable mutations (BRAF, NRAS, KIT) to determine systemic targeted therapy options.",
+    "A 7‑year‑old child with medulloblastoma where histopathology is ambiguous; the pediatric neuro‑oncology team orders the large DNA loci panel (0020M) to determine molecular subgrouping and prognosis to plan adjuvant treatment."
+  ],
+  "related_diagnoses": [
+    "C71.9 — Malignant neoplasm of brain, unspecified",
+    "C79.31 — Secondary malignant neoplasm of brain",
+    "D33.0 — Benign neoplasm of brain, supratentorial",
+    "D43.2 — Neoplasm of uncertain behavior of brain, other parts of nervous system",
+    "G93.4 — Encephalopathy, unspecified (when molecular testing sought for unexplained CNS lesions)"
+  ],
+  "billing_considerations": "0020M is a PLA/HCPCS‑type identifier for a proprietary comprehensive genomic test and should be billed as the single code representing the entire assay. Verify payer acceptance of PLA codes and the laboratory's specific billing instructions; some payers require use of the lab's PLA code rather than generic molecular CPT codes (e.g., 81479). Prior authorization and documentation of medical necessity are commonly required. Common denials arise from lack of documented clinical indication, duplicate testing (overlap with previously performed panels), insufficient specimen quality/quantity, or payer policies excluding laboratory‑developed tests (LDTs). Do not unbundle and bill component CPT molecular codes in addition to the PLA code for the same assay. Ensure CLIA certification of performing laboratory is recorded for payer compliance.",
+  "documentation_requirements": "The medical record must include: a signed diagnostic/therapeutic order with clinical indication and relevant history; pathology/histology report and specimen source and adequacy; reason why the specific comprehensive panel is clinically necessary (e.g., to guide targeted therapy or clarify diagnosis); informed consent for genetic testing when required by institution/payer; report of test methodology (NGS), loci/genes covered, analytic sensitivity, and interpreted results with clinical significance and recommendations. Include accession numbers, date of collection and testing, and name/CLIA ID of performing laboratory.",
+  "common_modifiers": [
+    "TC — Technical component (only if laboratory splits billing and the payer accepts separate TC billing for this assay; uncommon for PLA codes)",
+    "26 — Professional component (only when separate billing for professional interpretation is performed by a different billing entity)",
+    "90 — Reference laboratory (used by some payers when sending the specimen to an outside lab; check payer rules)",
+    "59 — Distinct procedural service (rare; only if a separate, unrelated lab procedure is performed on same day and documentation supports distinct service)"
+  ],
+  "frequency_limitations": "Coverage and frequency are payer‑specific. Medicare and many commercial payers require demonstration that results will impact management (medical necessity) and often limit repeat testing unless there is tumor progression, new primary tumor, or treatment decision change. Some local coverage determinations (LCDs) or MolDx policies restrict broad NGS panel coverage to advanced/metastatic solid tumors or specific tumor types; prior authorization is common. Check payer LCD/NCD and the performing lab's coverage guidelines before billing.",
+  "typical_settings": [
+    "Reference/commercial molecular diagnostics laboratory (CLIA‑certified)",
+    "Hospital or academic medical center molecular pathology laboratory",
+    "Hospital outpatient department (specimen collection and send‑out)",
+    "Specialty cancer clinics that order send‑out genomic profiling"
+  ]
+}

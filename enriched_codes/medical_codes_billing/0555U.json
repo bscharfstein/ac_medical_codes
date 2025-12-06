@@ -1,0 +1,38 @@
+{
+  "code": "0555U",
+  "short_description": "Repr med pga embryonic te qc",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0555U is a proprietary laboratory analyte (PLA) code describing a quality-control/verification procedure related to embryonic testing in the reproductive medicine/assisted reproduction setting (preimplantation embryo testing assay quality control). It is used to report non-routine laboratory QC/verification activities that ensure the analytical performance of an embryonic genetic/PGT assay prior to or concurrent with testing patient embryo specimens.",
+  "clinical_context": "This service is performed within in-vitro fertilization (IVF) and assisted reproductive technology (ART) programs to verify and assure the accuracy of preimplantation genetic testing (PGT/PGS/PGT-A/PGT-M) assays on embryonic material. Proper QC/verification reduces the risk of false results that could lead to inappropriate embryo selection or transfer decisions, and supports laboratory compliance with CLIA/college/agency requirements and internal validation protocols.",
+  "common_use_cases": [
+    "Run of an external or internal quality control/sample to verify NGS or microarray assay performance before patient embryo testing.",
+    "Validation/verification of a new test method, reagent lot, or instrument for preimplantation genetic testing.",
+    "Routine laboratory proficiency testing or periodic quality assurance checks on embryonic genetic testing workflows.",
+    "Lot-to-lot comparison or calibration prior to clinical embryo testing after maintenance, software upgrade, or staff training."
+  ],
+  "example_scenarios": [
+    "A fertility laboratory prepares to run patient embryo biopsies for PGT-A using an NGS platform. A control material (known euploid/aneuploid sample) is run first to confirm the assay is performing within validated limits before patient samples are processed, and the lab bills 0555U for that QC run.",
+    "After installing a new sequencer, a reference lab performs verification runs using embryonic control materials to document accuracy and reproducibility of the PGT assay before offering testing for clinical IVF cycles; the verification activity is reported with 0555U."
+  ],
+  "related_diagnoses": [
+    "Female infertility or subfertility conditions (e.g., N97.x - infertility of female)",
+    "Recurrent pregnancy loss or miscarriage evaluation (e.g., N96 - habitual aborter)",
+    "Indications for assisted reproductive procedures/IVF (clinical context rather than a disease code)",
+    "Advanced maternal age with need for embryo genetic testing (clinical indication)"
+  ],
+  "billing_considerations": "PLA/’U’ codes are often laboratory-specific and payers vary widely in coverage. QC and verification procedures are frequently considered laboratory operations (not patient-directed diagnostic testing) and payers may deny payment if billed to a patient’s insurer; many labs absorb QC costs. Verify payer policy before billing; if billed, include clear documentation that the sample was a control/verification specimen (not a patient specimen). Common denials occur when the test is billed under a patient encounter, when there is inadequate documentation of medical necessity, or when payer policies exclude reimbursement for QC/proficiency activities. Check for bundling with other lab services and whether the payer requires reporting under a different code or internal cost center. Some payers require prior authorization for novel or PLA tests.",
+  "documentation_requirements": "Record should include: the reason for the QC/verification run (validation, lot-change, routine QA), description of the control material used (source, lot number), date/time, instrument and assay lot numbers, technician/performer, raw and interpreted control results, comparison to acceptance criteria, corrective actions if out-of-range, and explicit statement that the specimen was a non-patient/control material. Maintain CLIA validation/verification protocols and results consistent with laboratory accreditation.",
+  "common_modifiers": [
+    "Modifier -90 (Reference laboratory) — when testing is performed by an outside/reference laboratory and payer requires identification (use per payer rules).",
+    "Modifier -91 (Repeat clinical diagnostic laboratory test) — when an identical test is repeated for verification or troubleshooting; use according to payer guidance.",
+    "Modifier -59 (Distinct procedural service) — rarely, if the QC/verification is billed on the same day as a patient test and payer requires explicit segregation of distinct services; use with caution and documentation.",
+    "Note: Many labs do not append professional/technical modifiers (26/TC) for PLA QC codes; follow payer/lab contract rules."
+  ],
+  "frequency_limitations": "There is no standard national Medicare frequency limit specific to QC codes; however, payers commonly consider QC/verification non-billable to the patient and may deny repeated submissions. Medical necessity must be documented (e.g., new lot, instrument maintenance, pre-analytic incident). Check individual payer policies for coverage of PLA/novel tests and any limits on frequency or circumstances under which they will reimburse.",
+  "typical_settings": [
+    "Reference/central molecular genetics laboratories",
+    "Hospital or health-system clinical laboratories with ART programs",
+    "Fertility clinic laboratories and IVF centers",
+    "Independent specialty reproductive medicine laboratory services"
+  ]
+}

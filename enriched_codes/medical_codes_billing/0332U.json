@@ -1,0 +1,56 @@
+{
+  "code": "0332U",
+  "short_description": "Onc pan tum gen prflg 8 dna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0332U is an AMA temporary (U-code) laboratory CPT descriptor for an oncology pan-tumor genomic profiling test that analyzes DNA sequence variants across a defined 8-gene panel. The code represents a targeted molecular diagnostic assay performed on tumor tissue (or validated plasma specimen) to detect somatic DNA alterations that may inform targeted therapy, prognosis, or clinical trial eligibility.",
+  "clinical_context": "This test is used in the management of patients with solid tumors to identify actionable or clinically relevant somatic mutations in a small focused gene set. Results can guide selection of targeted therapies or enrollment in genotype-driven clinical trials, assist in understanding mechanisms of resistance after therapy, and may be used when broader panels are not available or when specific limited testing is clinically indicated.",
+  "common_use_cases": [
+    "Newly diagnosed metastatic solid tumor where an 8-gene panel covers the most relevant actionable genes for initial therapy selection",
+    "Tumor progression after standard therapy to identify acquired resistance mutations in a limited gene set",
+    "When tissue quantity is limited and a focused DNA panel is preferable to larger panels or whole-exome testing",
+    "Companion diagnostic testing when payor or institutional pathway specifies an 8-gene panel for a particular tumor type or clinical trial screening"
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old patient with newly diagnosed metastatic non–small cell lung cancer has limited biopsy tissue; the oncologist orders the 8‑gene DNA pan‑tumor panel to rapidly identify common actionable mutations (e.g., EGFR) to guide first‑line therapy.",
+    "A 55‑year‑old patient with metastatic colorectal cancer progresses on anti‑EGFR therapy; the clinician orders the 8‑gene DNA panel to assess for known resistance mutations that can change systemic therapy choices.",
+    "A 47‑year‑old patient with recurrent melanoma and limited tissue undergoes focused 8‑gene DNA profiling because the institutional pathway specifies the panel for rapid triage to targeted agents or trial screening."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C50.9 - Malignant neoplasm of breast, unspecified",
+    "C79.9 - Secondary malignant neoplasm of unspecified site",
+    "C80.1 - Malignant (primary) neoplasm, unspecified"
+  ],
+  "billing_considerations": "0332U is a temporary U-code for a proprietary/innovative lab test and coverage/reimbursement are payer-specific. Many commercial payers and Medicare contractors require medical necessity documentation and may deny or request additional information if the test is considered investigational or if an FDA‑cleared companion diagnostic is expected. Common denial reasons include lack of documented indication, duplicate testing within a restricted timeframe, testing that duplicates prior results, or use when a payer requires a broader or different panel code. Some payers require submission of the test technical report and may expect claims to be processed as reference laboratory services (modifier 90) or under local coverage determinations (LCDs). Because U‑codes are temporary, crosswalks to established molecular pathology codes or use of unlisted molecular code (81479) may occur for some payers — verify payer-specific billing guidance and prior authorization requirements before billing.",
+  "documentation_requirements": "Medical record must support medical necessity: diagnosis and clinical indication for testing, prior treatment history when relevant, pathology/cytology report confirming tumor type, specimen source and collection date, test ordered and rationale, signed order from an authorized provider, consent if germline testing is possible or suspected, and the laboratory test report with methodology, genes analyzed, detected variants with clinical interpretation, and implications for therapy or trial eligibility.",
+  "common_modifiers": [
+    {
+      "modifier": "TC",
+      "when_to_use": "Technical component — used if billing entity is only providing the laboratory technical component (rare for most reference labs that bill global)"
+    },
+    {
+      "modifier": "26",
+      "when_to_use": "Professional component — used if billing entity is only providing the professional/interpretive component of the test"
+    },
+    {
+      "modifier": "90",
+      "when_to_use": "Reference laboratory — when the performing laboratory is different from the billing/ordering entity (used by some payers to indicate reference lab services)"
+    },
+    {
+      "modifier": "59",
+      "when_to_use": "Distinct procedural service — occasionally used if multiple molecular tests are billed on same date and payer requires separation (use with caution and only when supported by documentation)"
+    },
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic laboratory test — if an identical test is repeated on the same day for the same patient (rare for molecular panels)"
+    }
+  ],
+  "frequency_limitations": "There is no universal frequency rule for 0332U; coverage and frequency limits are determined by individual payer policies and LCDs for molecular diagnostic testing. Many payers limit repeat testing to when there is a change in clinical status (progression or change in therapy) or new primary tumor sampling; prior authorization may be required. Always check the payer's molecular diagnostic policy/LCD and any specific requirements for companion diagnostics or trial screening.",
+  "typical_settings": [
+    "Reference/commercial molecular diagnostic laboratory (testing performed offsite)",
+    "Hospital or academic pathology molecular laboratory",
+    "Hospital outpatient or ambulatory oncology clinic (specimen collection with testing sent to reference lab)",
+    "Specialty cancer centers running in‑house molecular assays"
+  ]
+}

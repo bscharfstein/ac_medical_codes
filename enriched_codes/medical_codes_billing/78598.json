@@ -1,0 +1,39 @@
+{
+  "code": "78598",
+  "short_description": "Lung perf&ventilat diferentl",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78598 describes a nuclear medicine lung perfusion and ventilation differential study — a quantitative radionuclide imaging exam that measures relative ventilation and/or perfusion between the right and left lung (and sometimes lobar/segmental distribution). The procedure uses inhaled and/or injected radiopharmaceuticals with image acquisition to calculate percent contribution of each lung or region, commonly used to document differential function prior to intervention or to evaluate suspected pulmonary vascular disease.",
+  "clinical_context": "This study is performed when clinicians need a noninvasive functional assessment of regional lung ventilation and perfusion. Typical indications include evaluation for pulmonary embolism when CT angiography is contraindicated or nondiagnostic, preoperative assessment of split lung function before lobectomy or pneumonectomy, and assessment of chronic thromboembolic disease or other causes of regional perfusion defects. The quantitative results directly influence surgical planning, risk stratification, and management decisions.",
+  "common_use_cases": [
+    "Suspected pulmonary embolism in a patient with contrast allergy or renal insufficiency where CT pulmonary angiography is contraindicated",
+    "Preoperative quantitative perfusion/ventilation mapping to determine percent function of the lung or lobe before lobectomy/pneumonectomy",
+    "Evaluation of chronic thromboembolic pulmonary disease or unexplained regional hypoperfusion when prior imaging is inconclusive",
+    "Assessment of regional lung function in patients being considered for lung volume reduction procedures or transplantation"
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient with acute onset dyspnea and hypoxia who has severe chronic kidney disease (eGFR 18) — CTA contraindicated; a V/Q perfusion and ventilation differential study is ordered to evaluate for pulmonary embolism.",
+    "A 55-year-old patient with a localized lung tumor scheduled for lobectomy — preoperative quantitative perfusion scan is performed to determine the percent contribution of the affected lobe to total lung function to predict postoperative pulmonary reserve.",
+    "A 45-year-old patient with chronic dyspnea and prior DVT with persistent perfusion defects on chest imaging — a V/Q differential is used to map perfusion for consideration of chronic thromboendarterectomy."
+  ],
+  "related_diagnoses": [
+    "I26.9 (Pulmonary embolism without acute cor pulmonale)",
+    "I27.20 (Pulmonary hypertension, unspecified)",
+    "J44.9 (Chronic obstructive pulmonary disease, unspecified) — used when evaluating regional function prior to surgery",
+    "R09.02 (Hypoxemia) — symptom prompting functional lung imaging"
+  ],
+  "billing_considerations": "78598 is a nuclear medicine imaging service; charges for the radiopharmaceutical and kit are billed separately (HCPCS/J‑codes or A‑codes per payer). Many payers require documentation of medical necessity (e.g., contraindication to CTA or preoperative planning) — absence of clear indication is a common denial reason. Report professional (26) and technical (TC) components appropriately when separated. Be aware some payers have distinct rules for SPECT or SPECT/CT ventilation/perfusion procedures — verify payer guidance to avoid miscoding. Common pitfalls: using 78598 when a different CPT better describes SPECT or single-component studies, failing to bill the radiopharmaceutical separately, and inadequate documentation of the quantitative results (percent function) when used for preoperative decision-making.",
+  "documentation_requirements": "Medical record must include: clinical indication and pertinent history (e.g., suspected PE, contrast allergy, preoperative planning), prior imaging and why alternative modalities are unsuitable (if applicable), the radiopharmaceutical(s) and dose(s) used, description of technique (ventilation agent, perfusion agent, imaging method, SPECT vs planar), images and quantitative results (percent contribution by lung/lobe if performed), the interpreting physician's signed report with impression and any recommendations, and date/time of service.",
+  "common_modifiers": [
+    "26 (Professional component) — when only the physician interpretation is billed",
+    "TC (Technical component) — when only the equipment/radiopharmaceutical/imaging is billed",
+    "RT / LT — laterality modifiers sometimes used when reporting side-specific procedures or when payer requires laterality for split function reporting",
+    "59 (Distinct procedural service) — rarely used; only when another distinct, separately identifiable procedure was performed the same day and supported by documentation"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require demonstration of medical necessity for each repeat study; routine or surveillance repeats without new or changed clinical indication are often denied. Preoperative mapping is typically allowed once in the preoperative period for surgical planning; repeat studies generally require change in clinical status or new indication. Always check individual payer policies for specific frequency limits and prior authorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient radiology / nuclear medicine department",
+    "Inpatient hospital nuclear medicine",
+    "Ambulatory imaging center (nuclear medicine capable)",
+    "Specialty clinics or physician offices equipped to perform nuclear medicine lung scans"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "A9561",
+  "short_description": "Tc99m oxidronate",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9561 is an HCPCS Level II code for the radiopharmaceutical Technetium Tc-99m oxidronate. It represents the drug/supply used to perform nuclear medicine bone scintigraphy (bone scan) and is billed for the radiopharmaceutical component of that diagnostic study.",
+  "clinical_context": "Tc-99m oxidronate is administered intravenously to localize to bone turnover and is imaged with a gamma camera to evaluate skeletal pathology. It is used to detect metastatic bone disease, occult or stress fractures, infection (osteomyelitis) and certain metabolic or degenerative bone disorders, providing physiologic information complementary to anatomic imaging.",
+  "common_use_cases": [
+    "Workup for suspected bone metastases in patients with known malignancy and new bone pain",
+    "Evaluation of persistent unexplained bone pain or suspected occult fracture when plain radiographs are inconclusive",
+    "Localization/extent assessment of osteomyelitis when MRI is contraindicated or non-diagnostic",
+    "Assessment of metabolic bone disease or multifocal bone pathology (e.g., Paget disease)"
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with prostate cancer presents with new, progressive lower back pain. The oncologist orders a Tc-99m bone scan to evaluate for possible osseous metastases — A9561 is billed for the radiopharmaceutical.",
+    "A 45-year-old woman with persistent foot pain after an ankle injury has normal initial X-rays; clinician orders a bone scan to look for occult or stress fracture — A9561 billed for Tc-99m oxidronate used in the study.",
+    "A diabetic patient with a non-healing foot ulcer and concern for underlying osteomyelitis but with contraindication to MRI undergoes a three-phase bone scan; A9561 is billed for the Tc-99m oxidronate dose."
+  ],
+  "related_diagnoses": [
+    "C79.51 — Secondary malignant neoplasm of bone (bone metastasis)",
+    "M86.9 — Osteomyelitis, unspecified",
+    "M88.9 — Paget disease of bone, unspecified (metabolic bone disease)",
+    "S22.0x, S32.x or other fracture codes — evaluation of suspected occult fracture",
+    "R52 — Pain, unspecified (when assessing unexplained bone pain)"
+  ],
+  "billing_considerations": "A9561 bills for the radiopharmaceutical only and should be submitted separately from the imaging procedure CPT codes and professional/technical component billing. Payers vary: some reimburse the radiopharmaceutical separately, others bundle it into the imaging payment — verify payer policy. Common denials occur for missing documentation of medical necessity, incorrect units (dose not supported), absence of NDC/lot number when required, or duplicate billing for the same dose. If part of a global bundled payment at a facility, do not bill A9561 separately. Use of JW (discarded drug) reporting may be required if partial dose discarded.",
+  "documentation_requirements": "Medical record must include the clinical indication/diagnosis supporting medical necessity, the written order for the bone scan, informed consent if applicable, dose administered (activity in mCi or MBq), date/time of administration, route (IV), lot number/manufacturer/NDC of the radiopharmaceutical if required by payer, name/title of administering clinician or technologist, imaging acquisition details and final interpretation/report. Retain source documentation for any discarded portion of the dose.",
+  "common_modifiers": [
+    "JW — To report discarded portion of single-use radiopharmaceutical when applicable (requires documentation of amount discarded)",
+    "JZ — To report that no amount of drug was discarded (payer permitting)",
+    "RT / LT — When payer requires laterality reporting for the associated imaging procedure (rare for whole-body scans)",
+    "26 / TC — Applicable to the imaging CPT codes to allow separation of professional (26) and technical (TC) components; not typically appended to A9561 itself"
+  ],
+  "frequency_limitations": "Frequency and coverage are payer-specific. Medicare and many commercial plans will require medical necessity for repeat bone scans (e.g., not indicated for routine surveillance without symptoms); prior authorization may be required for repeated studies in oncology surveillance. Check local coverage determinations (LCDs) and payer policies for limits on repeat imaging intervals and documentation required to justify repeat testing.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department",
+    "Freestanding outpatient nuclear medicine / imaging center",
+    "Physician office or clinic with certified nuclear medicine capability",
+    "Veterans Affairs or other institutional nuclear medicine facilities"
+  ]
+}

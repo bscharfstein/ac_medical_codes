@@ -1,0 +1,39 @@
+{
+  "code": "A9555",
+  "short_description": "Rb82 rubidium",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9555 is an HCPCS Level II code that identifies the radiopharmaceutical rubidium-82 (Rb-82) used for PET myocardial perfusion imaging. The code represents the drug/supply (the radioactive tracer) administered as part of an Rb-82 PET cardiac perfusion study and is billed in addition to the imaging service/procedure.",
+  "clinical_context": "Rb-82 PET myocardial perfusion imaging is performed to evaluate myocardial blood flow and perfusion, detect ischemia or infarction, and quantify myocardial blood flow and coronary flow reserve. It is commonly used when high-quality perfusion imaging is needed (for example in obese patients, patients with equivocal SPECT results, suspected multi-vessel or microvascular disease, or when absolute perfusion quantification is desired) and impacts decisions about revascularization and medical management.",
+  "common_use_cases": [
+    "Assessment of suspected or known coronary artery disease (CAD) to detect reversible ischemia",
+    "Evaluation of patients with chest pain and non-diagnostic or equivocal SPECT results",
+    "Quantification of myocardial blood flow/coronary flow reserve in patients with suspected multivessel or microvascular disease",
+    "Pre-operative cardiac risk assessment when high-accuracy perfusion imaging is required"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with exertional chest pain and multiple cardiac risk factors has an indeterminate SPECT MPI due to obesity; his cardiologist orders Rb-82 PET MPI to better evaluate for ischemia prior to medical management or invasive angiography.",
+    "A 58-year-old woman with prior CABG presents with new-onset angina and equivocal noninvasive testing; Rb-82 PET is performed to localize reversible perfusion defects and quantify flow to guide revascularization decisions."
+  ],
+  "related_diagnoses": [
+    "I20.9 - Angina pectoris, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I21.9 - Acute myocardial infarction, unspecified",
+    "R07.9 - Chest pain, unspecified",
+    "I50.9 - Heart failure, unspecified"
+  ],
+  "billing_considerations": "A9555 is a supply/drug code for the radiopharmaceutical and is typically billed in addition to the CPT code(s) for the associated PET imaging procedure (technical component). Payers may require the radiopharmaceutical to be billed on a separate line with appropriate revenue code (e.g., radiopharmaceutical revenue codes) and may request NDC, units/doses, lot number and manufacturer. Common denials occur when A9555 is billed without an associated imaging CPT, when the number of units/doses billed does not match documentation, or when prior authorization or medical necessity is not documented. Some payers have specific payment rules for radiopharmaceuticals (APC/pass-through, packaged payments) — check payer-specific policies and Medicare outpatient rules.",
+  "documentation_requirements": "Record of the treating clinician's order with indication and medical necessity, the exact radiopharmaceutical administered (Rb-82), dose administered (units/dose), date/time of administration, lot number and manufacturer (if required by payer), route of administration, patient weight if relevant for dosing, the imaging procedure CPT(s) performed, and the final PET imaging report documenting findings and interpretation. If a portion of the dose was discarded, documentation of the discarded amount and reason is required for JW/JZ modifiers where accepted.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/not administered (use when applicable and accepted by payer)",
+    "JZ - No drug administered (when applicable and accepted by payer)",
+    "TC / 26 - Technical (TC) and Professional (26) components apply to the imaging CPT(s); these typically do NOT get appended to the A9555 drug line",
+    "59 (or X{E,U,S}) - Distinct procedural service modifier on associated imaging CPT(s) when medically appropriate (e.g., multiple distinct studies same day)"
+  ],
+  "frequency_limitations": "Coverage and frequency are payer-specific. Medicare and many commercial payers require medical necessity documentation; multiple PET myocardial perfusion studies are generally allowed only for new symptoms, change in clinical status, or specific intervals defined by policy. Prior authorization is commonly required for repeat or screening studies; verify payer-specific frequency limits and documentation requirements before scheduling.",
+  "typical_settings": [
+    "Hospital outpatient imaging department / PET center",
+    "Freestanding nuclear cardiology or PET imaging center",
+    "Academic medical center cardiac imaging lab",
+    "Hospital inpatient (when clinically indicated and following inpatient radiopharmaceutical procedures)"
+  ]
+}

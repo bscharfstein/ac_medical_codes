@@ -1,0 +1,60 @@
+{
+  "code": "78300",
+  "short_description": "Bone imaging limited area",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78300 describes a nuclear medicine bone imaging study limited to a specific anatomic area (regional/limited bone scan) using a radiopharmaceutical (commonly Tc-99m labeled phosphonate) with planar/static imaging. It represents acquisition and interpretation of images focused on one or a few discrete areas rather than a whole-body bone scan.",
+  "clinical_context": "A limited bone scan is performed to evaluate focal skeletal pathology when the clinical problem is localized (for example focal pain, suspected occult fracture, suspected osteomyelitis in a discrete region, or concern for prosthetic loosening). It complements plain radiographs and other imaging modalities by assessing bone metabolism and blood flow, helping detect occult fractures, infection, or localized metastatic disease.",
+  "common_use_cases": [
+    "Localized acute or subacute focal bone pain after trauma where x-rays are inconclusive (to detect occult fracture)",
+    "Evaluation of suspected osteomyelitis in a specific limb or foot (e.g., diabetic foot) when infection is suspected in a limited area",
+    "Assessment of focal bone pain near a prosthesis to evaluate for loosening or local bony reaction",
+    "Targeted assessment of a single region when staging/whole-body survey is not indicated (e.g., single-site cancer symptoms)"
+  ],
+  "example_scenarios": [
+    "A 62-year-old woman with focal right wrist pain after a fall; wrist x-rays are inconclusive for fracture. A limited bone scan (78300) is ordered to evaluate for an occult distal radius fracture.",
+    "A 57-year-old diabetic man with a chronic plantar foot ulcer and focal deep heel pain; clinical exam suggests possible osteomyelitis localized to the hindfoot. A limited bone scan of the foot is ordered to evaluate for increased uptake consistent with infection.",
+    "A 70-year-old man with a painful left hip after total hip arthroplasty 2 years ago, with concern for prosthetic loosening localized to the left hip. A regional bone scan of the left hip/proximal femur is ordered."
+  ],
+  "related_diagnoses": [
+    "Localized bone pain or trauma (e.g., suspected occult fracture)",
+    "Suspected osteomyelitis or focal bone infection (e.g., diabetic foot infection)",
+    "Evaluation of focal bone pain near prosthetic joint (aseptic loosening vs infection)",
+    "Suspected focal bone metastasis from known primary malignancy",
+    "Unexplained focal bone tenderness or abnormal metabolic bone activity on other tests"
+  ],
+  "billing_considerations": "78300 is a nuclear medicine procedure and may be billed with separate technical (TC) and professional (26) components depending on who provides the radiopharmaceutical, equipment, and interpretation. Confirm payer policies for same-day or same-visit bundling with other nuclear medicine bone codes (e.g., whole-body scans or three-phase studies) — many payers will deny overlapping or duplicative bone imaging without clear medical necessity. Common denials occur for lack of documented localized indication, missing documentation that a limited (regional) rather than whole-body study was performed, incorrect use of TC/26 modifiers, or attempts to bill multiple bone scan codes for the same region on the same day without justification. Some payers require prior authorization for nuclear medicine bone imaging in oncology/staging situations.",
+  "documentation_requirements": "The medical record should document the precise clinical indication and targeted anatomic region, relevant history and exam findings supporting the test, prior imaging and why the limited scan is indicated, the radiopharmaceutical name and administered activity (dose and route), injection and imaging times, description of images obtained (areas imaged, views, planar/static vs dynamic if applicable), a signed interpretation by the reading physician with comparison to prior studies if available, and whether the report represents professional component only, technical component only, or global service.",
+  "common_modifiers": [
+    {
+      "modifier": "26",
+      "when_to_use": "Professional component — interpreting physician's service when technical component billed by another entity"
+    },
+    {
+      "modifier": "TC",
+      "when_to_use": "Technical component — equipment, technologist, and radiopharmaceutical when interpretation billed by another entity"
+    },
+    {
+      "modifier": "RT / LT",
+      "when_to_use": "Right/Left — when the service can be specifically attributed to a side (use per payer guidance)"
+    },
+    {
+      "modifier": "76 / 77",
+      "when_to_use": "Repeat procedure by same (76) or different (77) physician on same day — document medical necessity for repeat imaging"
+    },
+    {
+      "modifier": "59 / X{EPSU}",
+      "when_to_use": "Distinct procedural service — when required to indicate a separate/anatomic service; use cautiously and per payer rules"
+    },
+    {
+      "modifier": "52",
+      "when_to_use": "Reduced services — if a limited portion of the full procedure was performed (document reason and extent)"
+    }
+  ],
+  "frequency_limitations": "There is no single national Medicare frequency rule for 78300, but payers commonly require documented medical necessity for repeat scans and may limit repeat regional bone scans within short intervals (e.g., within 30–90 days) without clear change in clinical status. Some payers require prior authorization for repeated or surveillance bone scans, and many differentiate limited/regional studies from whole-body scans for coverage. Always check specific payer policies (commercial and Medicare Advantage) and local coverage determinations.",
+  "typical_settings": [
+    "Hospital-based nuclear medicine or radiology department (outpatient or inpatient)",
+    "Freestanding outpatient imaging centers / nuclear medicine clinics",
+    "Large multispecialty physician offices with nuclear medicine capability (less common)",
+    "Ambulatory surgery centers for pre/postoperative regional evaluation when available"
+  ]
+}

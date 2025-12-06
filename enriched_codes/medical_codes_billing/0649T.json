@@ -1,0 +1,40 @@
+{
+  "code": "0649T",
+  "short_description": "Quan mr alys tiss w/mri",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 0649T is a Category III (tracking) code describing quantitative magnetic resonance (MR) post‑processing analysis of tissue characteristics performed in conjunction with an MRI study. It represents the use of specialized software/algorithms to generate numeric/parametric maps or measurements (for example, T1/T2 mapping, ADC histogram metrics, volumetry or other quantitative tissue metrics) that supplement the standard MR image acquisition and interpretation.",
+  "clinical_context": "This service is performed when quantitative MR metrics add diagnostic, prognostic, or treatment‑planning information beyond conventional morphologic images. Examples include objective assessment of fibrosis or fat fraction (liver), tumor cellularity or response to therapy (oncology), myocardial tissue characterization (cardiac MR), or quantitative brain volumetry for neurodegenerative disease research/management. The quantitative output can influence staging, follow‑up decisions, biopsy planning, or therapeutic monitoring.",
+  "common_use_cases": [
+    "Quantitative liver MR (e.g., fat fraction or iron quantification, fibrosis assessment) adjunct to abdominal MRI",
+    "Tumor characterization and therapy response assessment using MR diffusion/perfusion metrics in oncologic MRI",
+    "Cardiac MR tissue characterization using T1/T2 mapping or extracellular volume (ECV) calculation for myocarditis or cardiomyopathy",
+    "Advanced brain MR quantitative analysis (volumetry, diffusion histogram analysis) for neurodegenerative or treatment‑response evaluations"
+  ],
+  "example_scenarios": [
+    "A 58‑year‑old patient with chronic hepatitis and elevated liver enzymes undergoes abdominal MRI with specialized post‑processing to quantify liver fat fraction and iron content to guide management; quantitative MR analysis is performed and reported (0649T billed in addition to the base abdominal MRI).",
+    "A 66‑year‑old with a known soft tissue sarcoma receives pelvic MRI before and after neoadjuvant chemotherapy; quantitative DWI/ADC histogram analysis is used to assess tumor cellularity change and treatment response (0649T billed as the post‑processing analysis).",
+    "A 45‑year‑old with new heart failure and suspected myocarditis undergoes cardiac MRI; T1 and T2 mapping with calculation of ECV is performed using dedicated software to help confirm diffuse myocardial involvement (0649T used for the quantitative analysis)"
+  ],
+  "related_diagnoses": [
+    "K76.0 — Fatty (change of) liver, not elsewhere classified",
+    "K74.60 — Unspecified cirrhosis of liver",
+    "C71.9 — Malignant neoplasm of brain, unspecified",
+    "I42.9 — Cardiomyopathy, unspecified",
+    "G31.84 — Mild cognitive impairment, so stated"
+  ],
+  "billing_considerations": "0649T is a Category III code (tracking); payer coverage and payment vary widely. Common considerations: this code is an add‑on/ancillary post‑processing service and should not substitute for primary MRI acquisition/interpretion CPT codes (those must be billed separately). Many payers consider advanced post‑processing bundled into the global MR service or the technical component and may deny if the documentation does not demonstrate medical necessity or use of FDA‑cleared/recognized software. Check Local Coverage Determinations (LCDs), payer policies, and Medicare contractor guidance — some payers require prior authorization or deny Category III codes as investigational. Avoid double‑billing for the same analytic work that is included in a bundled professional interpretation. Typical denials arise from lack of demonstration that the analysis changed management, missing software/version documentation, or billing 0649T without the parent MRI CPT(s).",
+  "documentation_requirements": "Medical record must include: clinical indication and reason why quantitative analysis is necessary; description of MRI sequences obtained; name/version of post‑processing software/algorithm and whether FDA‑cleared or cleared equivalent (if applicable); the quantitative metrics generated (values, maps, images) and how they were derived; signed interpretation by the performing/reading physician with statement of how results impact diagnosis/management; date/time of study; and image archive or attachable derived images to the study record.",
+  "common_modifiers": [
+    "26 — Professional component (if reporting only physician interpretation of the quantitative analysis when payer requires split billing)",
+    "TC — Technical component (if reporting only the technical/software processing without interpretation and payer permits split billing)",
+    "59 — Distinct procedural service (rare; use cautiously if the post‑processing is separate and distinct from another billed procedure and documentation supports it)",
+    "GA or GY — Use when payer requires ABN or when service is expected to be not covered (GA = ABN on file; GY = service statutorily non‑covered)"
+  ],
+  "frequency_limitations": "No universally applicable Medicare frequency edits specific to 0649T — frequency and medical necessity are payer dependent. Many payers will only approve quantitative analysis when there is a clear clinical indication (e.g., baseline and specific follow‑up timepoints) and may limit repeat billing unless there is documented change in clinical status or treatment monitoring need. Prior authorization is recommended if payer requires it for Category III or advanced imaging analytics.",
+  "typical_settings": [
+    "Hospital outpatient radiology/imaging departments",
+    "Independent outpatient imaging centers",
+    "Academic medical centers and specialty cardiac or oncology imaging programs",
+    "Large multispecialty radiology practices with advanced post‑processing software"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "0215U",
+  "short_description": "Rare ds xom dna alys ea comp",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0215U is a proprietary laboratory (PLA) code that represents a DNA analysis service used to evaluate rare genetic disease by high-throughput sequencing and bioinformatic analysis of exomic/genomic regions; the short descriptor indicates a ‘‘rare disease exome DNA analysis, each component’’ style test where reporting includes variant interpretation. This code typically bills for the laboratory analytical and interpretive service (per component/assay) performed in a CLIA-certified molecular laboratory.",
+  "clinical_context": "This test is performed when a patient is suspected of having a rare monogenic disorder that remains undiagnosed after initial workup (for example chromosomal microarray, single-gene testing or targeted panels). Exome-level DNA analysis can identify single nucleotide variants, small indels, and sometimes copy-number changes in coding regions that explain unexplained developmental delay, congenital anomalies, or progressive neurogenetic disease; results guide diagnosis, prognosis, management, and family counseling.",
+  "common_use_cases": [
+    "Child with global developmental delay and dysmorphic features after normal chromosomal microarray",
+    "Neonate or infant in the NICU with multiple congenital anomalies and unclear etiology where rapid diagnosis would change management",
+    "Patient with progressive unexplained neurodegenerative symptoms or ataxia after targeted panels were non-diagnostic",
+    "Familial presentation with suspected inherited monogenic disorder where cascade testing or reproductive counseling is needed"
+  ],
+  "example_scenarios": [
+    "A 2-year-old with intellectual disability, hypotonia, and multiple dysmorphic features: chromosomal microarray and metabolic screen were unrevealing; clinician orders exome-level DNA analysis to identify a possible pathogenic variant explaining the phenotype.",
+    "A newborn in the NICU with ambiguous genitalia, cardiac defect, and limb anomalies: rapid exome sequencing is requested to reach a timely diagnosis that may direct surgical or medical care and inform prognosis.",
+    "A 35-year-old with adult-onset progressive ataxia and a family history of similar symptoms: prior gene panel testing was negative, so exome analysis is ordered to evaluate a broader set of genes for a likely monogenic cause."
+  ],
+  "related_diagnoses": [
+    "R62.0 (Delayed milestone in childhood)",
+    "R62.51 (Failure to thrive)",
+    "Q87.8 (Other specified congenital malformation syndromes affecting multiple systems)",
+    "G31.9 (Degenerative disease of nervous system, unspecified)",
+    "Z83.7 (Family history of neurological disease or genetic disorder — when applicable for cascade testing)"
+  ],
+  "billing_considerations": "Verify payer coverage and prior authorization requirements before testing—many commercial and Medicare contractors require prior authorization and documentation of prior less-expansive testing (e.g., CMA, single-gene tests) and genetic counseling. Confirm whether the PLA/U-code is recognized by the payer; some payers require billing using molecular pathology CPT codes or have unique coverage/LCD policies for exome sequencing. Common denial reasons: lack of documented medical necessity, absence of prior authorization, use of an unrecognized PLA/U code by the payer, insufficient clinical documentation, or missing evidence that less-comprehensive tests were attempted. For claims where the lab performs only the technical work and a separate clinician provides interpretation, use TC/26 or modifier 90 per payer rules. Avoid double-billing overlapping services (interpretation already included in the PLA may not be billed separately).",
+  "documentation_requirements": "Medical record should include: (1) detailed clinical indication and phenotype (growth/developmental history, dysmorphic features, neurological findings), (2) documentation of prior relevant testing (e.g., CMA, targeted gene panels) and results, (3) explanation of why exome-level testing is clinically indicated, (4) pre-test genetic counseling note and informed consent (if required by payer), (5) specimen type and collection details, and (6) final laboratory report with methodology, variants found, classification (ACMG/AMP guidelines), and clinical interpretation/implications.",
+  "common_modifiers": [
+    "26 (Professional component) — when only the interpretation is billed by the ordering clinician and the laboratory bills the technical component separately",
+    "TC (Technical component) — when only the laboratory technical processing is billed by the performing lab",
+    "90 (Reference laboratory) — when a physician practice bills and the test was performed by a separate CLIA lab",
+    "91 (Repeat clinical diagnostic laboratory test) — when a repeat test is performed within a short time frame, if applicable and justified"
+  ],
+  "frequency_limitations": "Payers commonly limit exome sequencing to once per patient or once per lifetime unless there is new clinical information or a different testing indication; many commercial plans and Medicare contractors require prior authorization and specific documentation of medical necessity, prior relevant testing, and genetic counseling. Rapid (stat) exome requests may have additional payer scrutiny and may need justification for expedited processing.",
+  "typical_settings": [
+    "Reference/CLIA-certified molecular diagnostic laboratories (including academic medical center molecular labs)",
+    "Hospital outpatient laboratories and hospital-affiliated genetics labs",
+    "Specialized genetics clinics or centers where ordering and counseling occur (ordering is often in physician office but testing performed at external lab)",
+    "Neonatal/tertiary NICU programs that use rapid exome sequencing for critically ill infants"
+  ]
+}

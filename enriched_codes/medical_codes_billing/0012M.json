@@ -1,0 +1,39 @@
+{
+  "code": "0012M",
+  "short_description": "Onc mrna 5 gen rsk urthl ca",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0012M is a proprietary molecular diagnostic assay code for a 5-gene mRNA expression panel (Oncotype-like) that generates a risk score for urothelial (urothelial carcinoma) tumors. The test measures expression of a predefined set of genes from tumor tissue (typically FFPE surgical or biopsy specimen) and reports a numeric risk score used for prognostic risk stratification (recurrence/progression) to inform management decisions.",
+  "clinical_context": "This molecular assay is performed in patients with diagnosed urothelial carcinoma (for example, bladder cancer) to provide prognostic information about the likelihood of disease recurrence or progression. The result is used as an adjunct to standard histopathology and staging to help guide decisions such as intensity of surveillance, intravesical therapy, consideration of early radical therapy, or candidacy for systemic/adjuvant treatment. It is not a screening test but a tumor-based prognostic assay.",
+  "common_use_cases": [
+    "Risk stratification after transurethral resection of bladder tumor (TURBT) for non–muscle-invasive urothelial carcinoma to guide intravesical therapy vs observation",
+    "Prognostic assessment in newly diagnosed muscle-invasive or high‑risk non‑muscle-invasive urothelial carcinoma to inform consideration of neoadjuvant or early cystectomy",
+    "Assessing recurrence/progression risk in patients with prior urothelial carcinoma to personalize surveillance frequency",
+    "When pathology alone yields intermediate risk and additional molecular prognostic data may alter management"
+  ],
+  "example_scenarios": [
+    "A 68-year-old male undergoes TURBT for a high‑grade, non–muscle‑invasive bladder tumor. The clinician orders the 5‑gene mRNA risk score (0012M) on the FFPE specimen to help decide between intravesical BCG versus early cystectomy.",
+    "A 72-year-old female with newly diagnosed muscle‑invasive urothelial carcinoma has a molecular prognostic test (0012M) performed on biopsy tissue to inform discussions about neoadjuvant chemotherapy and surgical timing.",
+    "A 60-year-old male with recurrent low‑grade papillary tumors but mixed histologic features—physician orders the 5‑gene assay (0012M) to refine recurrence/progression risk and determine surveillance intervals."
+  ],
+  "related_diagnoses": [
+    "C67.9 - Malignant neoplasm of bladder, unspecified",
+    "C66.9 - Malignant neoplasm of ureter, unspecified",
+    "D09.0 - Carcinoma in situ of bladder",
+    "C67.2 - Malignant neoplasm of lateral wall of bladder",
+    "C67.7 - Malignant neoplasm of trigone of bladder"
+  ],
+  "billing_considerations": "0012M is billed as a proprietary molecular diagnostic (PLA/complex assay) and is subject to payer-specific coverage and reimbursement rules. Common considerations: 1) Many payers require prior authorization and documentation of medical necessity tied to specific diagnoses and how results will affect management. 2) Some payers may deem the test investigational or not medically necessary—denials for lack of coverage are common. 3) Do not bill this code in addition to other proprietary assays that provide the same algorithmic result for the same specimen (avoid duplicate reporting/unbundling). 4) Labs must bill under appropriate CLIA-certified provider NPI and may need to report as performed at a reference lab (modifier 90) when applicable. 5) Verify local coverage determinations (LCDs) or national policies that may impose limits, and confirm allowable billing under the Clinical Laboratory Fee Schedule or payer-specific fee schedules.",
+  "documentation_requirements": "Medical record should contain: 1) A signed physician order for the test with indication; 2) Histopathology/pathology report confirming urothelial carcinoma and specimen source (e.g., TURBT, biopsy) and date of collection; 3) Clinical rationale explaining how results will impact treatment or surveillance decisions (medical necessity); 4) Consent or documentation if required by payer or lab; 5) Final molecular lab report with methodology, numeric score, interpretation, and recommended clinical implications; 6) If prior authorization required, copy of approval or documentation of submission and decision.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory when the performing lab is different from billing provider (use per payer rules)",
+    "91 - Repeat clinical diagnostic laboratory test (used when an exact repeat test is performed to verify results within a specified time frame)",
+    "59 or XU/XP/XR - Rarely used; only when another distinct procedural service is furnished the same day and payer requires distinct procedural reporting (use with caution and with supporting documentation)"
+  ],
+  "frequency_limitations": "Frequency and repeat testing limits are payer-dependent; many payers will limit use to once per diagnostic episode or at times of new diagnosis/recurrence and may not allow routine repeat testing without new clinical justification. Prior authorization is commonly required. Medicare/local coverage may consider the test investigational unless an LCD specifically allows it—check payer policies for frequency rules and documentation expectations.",
+  "typical_settings": [
+    "Independent/reference molecular pathology laboratory (test performed off-site; specimen collected at ordering site)",
+    "Hospital or health‑system molecular pathology laboratory",
+    "Outpatient clinic / physician office (specimen collection and send‑out to reference lab)",
+    "Ambulatory surgery center (specimen collection during TURBT then sent to lab)"
+  ]
+}

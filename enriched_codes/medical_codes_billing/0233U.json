@@ -1,0 +1,40 @@
+{
+  "code": "0233U",
+  "short_description": "Fxn gene analysis",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT code 0233U is a proprietary laboratory analysis (PLA) code that describes a functional gene analysis — a laboratory test that measures the functional consequence or activity of a specific gene/gene product (for example, an in vitro functional assay or expression-based functional test performed by a commercial/reference laboratory). This PLA code is used to bill a defined laboratory-developed or commercial functional assay rather than a generic molecular sequencing code.",
+  "clinical_context": "Functional gene analyses are performed to determine whether a genetic variant or gene alteration affects gene/protein function, to aid variant classification (pathogenic vs benign), to inform therapeutic decision-making (predicting sensitivity or resistance to targeted therapies), or to clarify diagnosis in patients with hereditary or somatic genetic findings that are otherwise of uncertain significance. These tests complement sequence-based testing by providing experimental or expression-based evidence of biological effect and are often used when sequence results alone are insufficient for clinical decision-making.",
+  "common_use_cases": [
+    "Assessing the functional impact of a variant of uncertain significance (VUS) identified on prior germline or somatic sequencing to aid classification and patient management",
+    "Functional testing of a tumor-specific mutation to predict responsiveness or resistance to a targeted cancer therapy when clinical evidence is limited",
+    "Confirmatory functional assays in patients with suspected hereditary disorders (e.g., ion channel disorders, metabolic enzyme defects) to guide diagnosis and cascade testing",
+    "Pharmacogenomic functional assays to evaluate gene product activity that may alter drug selection or dosing"
+  ],
+  "example_scenarios": [
+    "A 42-year-old woman with a family history of breast cancer has multi-gene panel testing that returns a BRCA1 variant of uncertain significance. The ordering clinician requests a validated functional BRCA1 assay (0233U) to help determine if the variant disrupts homologous recombination and therefore should be considered likely pathogenic.",
+    "A 65-year-old man with non-small cell lung cancer harbors an uncommon EGFR missense alteration on tumor sequencing. The oncology team orders a functional assay (0233U) that evaluates kinase activity and drug sensitivity to guide whether an EGFR TKI is appropriate.",
+    "A pediatric patient with episodic muscle weakness has a novel variant in a sodium channel gene from genetic testing. A functional electrophysiology assay (0233U) is ordered to characterize channel behavior and direct targeted therapy and family counseling."
+  ],
+  "related_diagnoses": [
+    "Z15.01 (Genetic susceptibility to malignant neoplasm of breast)",
+    "Z15.09 (Genetic susceptibility to other malignant neoplasm)",
+    "Z80.3 (Family history of malignant neoplasm of breast)",
+    "C50.919 (Malignant neoplasm of unspecified site of breast, unspecified)",
+    "R94.8 (Abnormal results of function studies of other specified organs, not elsewhere classified) - used when abnormal functional studies are being investigated"
+  ],
+  "billing_considerations": "0233U is a PLA code describing a specific proprietary functional assay; coverage and payment are payer- and test-specific. Many payers (including Medicare contractors) review PLA codes for medical necessity and may deny when the assay is considered investigational or lacks published clinical utility. Labs typically bill the performing CLIA-certified laboratory; commercial carriers may require prior authorization or pre-test documentation of prior sequencing and why the functional test is needed. Avoid duplicate billing with sequence-based molecular codes for the same analyte/result; if no specific PLA exists for a needed functional test, CPT 81479 (unlisted molecular pathology) may be appropriate. Common denials arise from missing documentation of prior testing (to justify the functional assay), lack of medical necessity, or improper use of PLA when an existing CPT molecular code should be used.",
+  "documentation_requirements": "Order must document clinical indication and how the functional result will affect management; prior genetic or tumor sequencing reports demonstrating the variant(s) in question; patient identifiers and informed consent when required; signed lab report including method, genes/variants tested, functional assay description, results and interpretation, and limitations; documentation of pre-authorization when required by payer; notes of genetic counseling or provider discussion of results and management implications.",
+  "common_modifiers": [
+    "26 (Professional component) - used when only the interpretation/consultative component is billed separately by a physician or pathologist",
+    "TC (Technical component) - used when the laboratory bills only the technical component (less common for reference labs that bill global)",
+    "90 (Reference laboratory) - sometimes used when a physician/practice bills a test that was performed by a separate CLIA-certified reference lab (payer-specific; many payers disallow)",
+    "91 (Repeat clinical diagnostic laboratory test) - used when the exact same test is repeated on the same date of service for clinical reasons (use per payer rules)"
+  ],
+  "frequency_limitations": "Frequency limits are payer-specific. Many payers will cover a functional assay only once per unique variant or clinical episode and may require evidence of prior standard testing (e.g., sequencing) before approval. Medicare Administrative Contractors (MACs) and commercial carriers may require documentation of medical necessity and prior authorization; tests considered investigational or lacking demonstrated clinical utility are commonly denied. Check individual payer policies and local coverage determinations for limits and documentation expectations.",
+  "typical_settings": [
+    "Independent CLIA-certified reference laboratories and specialty molecular diagnostic labs",
+    "Academic medical center molecular/genetics laboratories",
+    "Hospital outpatient laboratory (when the hospital lab offers the proprietary assay)",
+    "Specialty clinics (e.g., genetics, oncology) ordering the test with the specimen sent to a reference lab"
+  ]
+}

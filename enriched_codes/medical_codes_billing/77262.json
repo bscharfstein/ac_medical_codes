@@ -1,0 +1,40 @@
+{
+  "code": "77262",
+  "short_description": "Radiation therapy planning",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77262 — Therapeutic radiology simulation-aided field setting; intermediate. This code describes physician (or physician-supervised) simulation activities used to localize and set radiation therapy fields using moderate complexity techniques (more than simple field setting but less than complex simulation/planning). It covers the work of determining field locations, beam parameters, patient positioning and immobilization, and generation/verification images necessary to begin an external beam radiation course.",
+  "clinical_context": "Simulation is performed to accurately localize the tumor target and critical normal structures, establish reproducible patient positioning, and define beam geometry before delivery of external beam radiation therapy. 77262 is used when the simulation requires intermediate complexity (for example multiple fields or beams, basic immobilization devices, and fluoroscopic or CT-simulation localization) and helps ensure accurate dose delivery, minimize toxicity to normal tissues, and meet standards for treatment reproducibility.",
+  "common_use_cases": [
+    "Pre-treatment simulation for a multi-field external beam plan (e.g., tangential breast fields plus supraclavicular field) that requires moderate complexity for localization and immobilization.",
+    "CT-simulation for a pelvic or abdominal malignancy requiring custom immobilization and multiple beam angles but not advanced conformal planning or extensive dosimetric manipulation.",
+    "Simulation for palliative radiotherapy to a painful bone metastasis involving more than a single simple field (multiple fields or special patient positioning).",
+    "Re-simulation when anatomic changes (weight loss, tumor shrinkage, wound changes) require a new intermediate-complexity field setup prior to continuation of the radiation course."
+  ],
+  "example_scenarios": [
+    "A 62-year-old woman with left breast invasive ductal carcinoma scheduled for whole-breast irradiation with tangential fields and a separate supraclavicular field; CT-simulation with immobilization and field localization is performed — 77262 is billed for the intermediate simulation.",
+    "A 70-year-old man with localized prostate cancer requires CT-based simulation with a custom immobilization device and multi-field localization for 3D-conformal treatment; the intermediate simulation service is billed using 77262.",
+    "A 59-year-old patient with painful lumbar vertebral metastasis needs palliative external beam therapy involving an oblique field arrangement and immobilization — CT/fluoroscopic localization of multiple fields consistent with intermediate complexity is billed as 77262."
+  ],
+  "related_diagnoses": [
+    "C50.911 - Malignant neoplasm of unspecified site of right female breast (breast cancer)",
+    "C61 - Malignant neoplasm of prostate (prostate cancer)",
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung (lung cancer)",
+    "C71.9 - Malignant neoplasm of brain, unspecified (brain tumor)",
+    "C79.51 - Secondary malignant neoplasm of bone (bone metastasis)"
+  ],
+  "billing_considerations": "77262 is a simulation code and is billed separately from treatment delivery codes (e.g., 77401–77416) and from complex treatment planning/dosimetry codes (e.g., 77301, 77306–77316) when those are also performed — ensure services are distinct and documented. Many payers and Medicare expect one simulation code per radiation ‘course’ unless there is a significant change in treatment approach (new course or major anatomical change). Avoid double-billing lower- and higher-complexity simulation codes for the same encounter; select the single appropriate complexity (77261 simple, 77262 intermediate, 77263 complex). Common denials arise from missing or inadequate documentation (no CT-sim images, no signed simulation report), bundling with global services, or lack of medical necessity/authorization for the simulation. Prior authorization requirements vary by payer, and some commercial carriers may require specific documentation of complexity to allow 77262 instead of 77261 or 77263.",
+  "documentation_requirements": "Record must include clinical indication/diagnosis, rationale for simulation, date of service, type of simulator used (CT-simulation, fluoroscopic simulator), images or documentation of image acquisition, detailed field set-up parameters (beam angles, field sizes, SSD/SSD or SAD, blocking/shielding), description of immobilization devices and reproducibility measures, any contrast or localization aids used, planar/port/verification images if obtained, signature and date by the supervising radiation oncologist, and explicit documentation if a new simulation is required due to change in anatomy or treatment plan.",
+  "common_modifiers": [
+    "26 — Professional component (use when billing only the physician professional portion of the simulation)",
+    "TC — Technical component (use when billing only the facility/technical portion, e.g., CT simulator time and staff/technologist work)",
+    "RT / LT — Right side / Left side (use when laterality is reported by payer policy; many simulation codes do not require laterality but some payers request it)",
+    "59 — Distinct procedural service (rare; only when two distinct simulation services of different anatomic regions are performed and payer allows—use with caution and appropriate documentation)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers typically allow billing of a simulation code once per course of radiation therapy; repeat simulation (and repeat billing) generally requires a documented significant change in patient anatomy, target, or treatment approach. Prior authorization may be required for some courses (especially complex or IMRT-related workflows). Local coverage determinations (LCDs) or payer policies may further define acceptable frequency and medical necessity criteria.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department (radiation oncology clinic)",
+    "Freestanding radiation oncology center",
+    "Academic medical center or cancer center",
+    "Inpatient hospital (for hospitalized patients requiring simulation for urgent/palliative therapy)"
+  ]
+}

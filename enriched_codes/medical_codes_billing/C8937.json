@@ -1,0 +1,40 @@
+{
+  "code": "C8937",
+  "short_description": "Cad breast mri",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "C8937 is a HCPCS/C-code that denotes use of computer-aided detection (CAD) software applied to breast magnetic resonance imaging (MRI) studies. It represents the ancillary CAD processing/analysis service that assists radiologists by highlighting areas of concern on breast MRI images to support interpretation and reporting.",
+  "clinical_context": "Breast MRI with CAD is used to improve detection, characterization, and extent-of-disease assessment for breast lesions. CAD algorithms can aid radiologists by flagging suspicious enhancement patterns or kinetic curves on contrast-enhanced breast MRI; the tool is used in both screening (high-risk patients) and diagnostic scenarios (problem-solving after abnormal mammography/ultrasound, staging, or treatment response assessment). CAD is an adjunct to — not a replacement for — the radiologist's interpretation.",
+  "common_use_cases": [
+    "Annual high‑risk screening MRI where CAD is used to assist interpretation (e.g., BRCA mutation carriers or strong family history)",
+    "Diagnostic breast MRI following an abnormal mammogram or ultrasound to further evaluate a suspicious finding",
+    "Pre-operative staging to determine extent of disease in a patient with known breast cancer",
+    "Assessment of response to neoadjuvant chemotherapy where MRI with CAD helps quantify residual enhancing tumor"
+  ],
+  "example_scenarios": [
+    "A 35‑year‑old woman with documented BRCA1 pathogenic variant presents for annual breast cancer screening; a contrast-enhanced breast MRI is performed and CAD processing (C8937) is used to highlight areas of suspicious enhancement for radiologist review.",
+    "A 52‑year‑old woman has an indeterminate 1.5 cm enhancing mass on diagnostic mammography; breast MRI with CAD is performed to better characterize the lesion and evaluate for multifocal disease prior to biopsy or surgery.",
+    "A 48‑year‑old patient undergoing neoadjuvant chemotherapy for known invasive ductal carcinoma receives serial breast MRIs with CAD to objectively compare enhancement patterns and help assess residual tumor."
+  ],
+  "related_diagnoses": [
+    "Z15.01 - Genetic susceptibility to malignant neoplasm of breast (high-risk screening)",
+    "Z80.3 - Family history of malignant neoplasm of breast",
+    "Z85.3 - Personal history of malignant neoplasm of breast",
+    "N63 - Unspecified lump in breast (clinical indication for diagnostic imaging)",
+    "R92.8 - Other abnormal and inconclusive findings on diagnostic imaging of breast"
+  ],
+  "billing_considerations": "C8937 is typically reported for the CAD processing portion of a breast MRI study and is most relevant on hospital outpatient (UB-04/OPPS) bills; payer policies vary. Many commercial payers and Medicare contractors consider CAD for breast imaging either separately payable in the outpatient hospital setting or bundled with the primary imaging service — verify local coverage and facility billing rules. Common denials arise when CAD is billed without documentation that CAD was performed or integrated into the final interpretation, when the primary MRI is not billed on the appropriate claim type (e.g., professional vs facility), or when prior authorization requirements for breast MRI (screening or diagnostic) are not met. Avoid double-billing the same service to professional and facility lines; bill the CAD on the appropriate form (UB-04 for facility/OPPS) per payer guidance.",
+  "documentation_requirements": "Medical record must include a documented imaging order with clinical indication, consent (if required), the MRI technical protocol (contrast used, sequences), name/version of the CAD software or system, evidence that CAD processing was completed, and that the radiologist reviewed and incorporated CAD findings into the final report. The final radiology report should state the CAD result(s) and how they influenced interpretation/management. Retain images and CAD output in the PACS and document any comparison studies and relevant clinical history to support medical necessity.",
+  "common_modifiers": [
+    "26 - Professional component (when a physician bills the interpretation separately)",
+    "TC - Technical component (when the facility bills only the technical portion)",
+    "RT / LT - Right/Left designations (when laterality reporting is required by payer)",
+    "59 - Distinct procedural service (rare; only when payer requires separation from an otherwise bundled service and documentation justifies distinctness)"
+  ],
+  "frequency_limitations": "Coverage and frequency limitations vary by payer. Screening breast MRI is often limited to patients meeting high‑risk criteria (e.g., documented genetic predisposition, strong family history, prior chest radiation) and may be authorized annually; diagnostic MRI frequency is determined by clinical need. Many payers require prior authorization or proof of medical necessity; check local coverage determinations (LCDs) and payer policies before billing.",
+  "typical_settings": [
+    "Hospital outpatient imaging center (OPPS/UB-04 billing)",
+    "Dedicated breast imaging center or breast MRI suite",
+    "Outpatient/ambulatory MRI center",
+    "Academic medical center or cancer center outpatient imaging"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "72084",
+  "short_description": "X-ray exam entire spi 6/> vw",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 72084 describes a plain radiographic (x‑ray) examination of the entire spine (cervical, thoracic and lumbar regions imaged as one series) consisting of six or more views. It is a non‑contrast diagnostic radiology service producing multi‑view skeletal images used to evaluate alignment, deformity, fracture, or degenerative change across the full spinal column.",
+  "clinical_context": "An entire‑spine x‑ray is performed when a global assessment of spinal alignment, curvature, or multi‑level injury is required rather than isolated regional imaging. Typical indications include evaluation of scoliosis/kyphosis, assessment of global sagittal/coronal balance, high‑energy trauma where multi‑level injury is suspected, and pre‑ or post‑operative planning/assessment that requires visualization of the whole spine. It complements clinical exam and may guide need for further imaging (CT/MRI) or intervention.",
+  "common_use_cases": [
+    "Initial and follow‑up imaging for scoliosis to document curvature and progression (entire‑spine study to assess global alignment).",
+    "Trauma evaluation when mechanism or exam suggests possible multi‑level or non‑localized spinal injury requiring whole‑spine screening.",
+    "Pre‑operative/planning imaging for spinal deformity or extensive fusion surgery requiring assessment of cervical through lumbar alignment.",
+    "Assessment of global sagittal/coronal balance in adults with degenerative deformity to plan corrective surgery."
+  ],
+  "example_scenarios": [
+    "A 14‑year‑old female with progressive right thoracic prominence on forward bend exam and documented curve progression on prior films — an entire spinal radiographic series (6+ views) is ordered to measure Cobb angles and document global alignment.",
+    "A 45‑year‑old motor vehicle collision patient with neck and low‑back pain but no clear focal fracture on regionally targeted films — provider orders an entire‑spine 6+ view series to screen for occult fractures and assess global alignment.",
+    "A 68‑year‑old with longstanding lumbar degenerative scoliosis scheduled for multilevel fusion — the surgeon requests an entire‑spine 6+ view series to evaluate sagittal vertical axis and plan levels of fusion."
+  ],
+  "related_diagnoses": [
+    "M41.9 — Scoliosis, unspecified",
+    "M54.5 — Low back pain",
+    "S12.000A / S12.x / S22.x / S32.x — Acute fractures of cervical/thoracic/lumbar spine (example: S32.0) [use appropriate specific fracture code]",
+    "M48.06 — Spinal stenosis, lumbar region (or other degenerative spinal disorders)",
+    "M45.9 — Ankylosing spondylitis"
+  ],
+  "billing_considerations": "This is a plain radiography code; it is distinct from CT/MRI and should not be billed with advanced imaging for the same clinical indication unless both are medically necessary. Bill the appropriate component: professional component with modifier -26 and technical component with modifier -TC if separated. Do not bill regional spine codes (e.g., cervical 72040/72050, thoracic 72070, lumbar 72020/72070 family) in addition to 72084 for the same encounter — many payers will consider those bundled or duplicate. Common denials arise from lack of documented medical necessity, billing multiple overlapping spine x‑ray codes, incorrect use of modifiers, or failing to supply radiology reports/images on audit. Prior authorization requirements may exist for scoliosis series or repeat radiographs for some commercial plans.",
+  "documentation_requirements": "Order requisition with clinical indication and relevant history (trauma, pain severity/location, neurologic findings, scoliosis monitoring, pre/post‑op planning), date/time of service, number of views performed, facing and positioning details if applicable, the radiologist's final report with findings and measurements (e.g., Cobb angles, sagittal vertical axis), images archived in PACS, and the interpreting physician’s signature. For repeat or frequent imaging, documentation must justify medical necessity and interval change.",
+  "common_modifiers": [
+    "-26 (Professional component) — when only the interpretation is billed by the physician.",
+    "-TC (Technical component) — when only the technical portion (facility/equipment/tech) is billed.",
+    "-76 (Repeat procedure same physician) / -77 (Repeat procedure different physician) — only when a repeat imaging is clinically necessary and documented (e.g., unacceptable initial exposure).",
+    "-CG/-GN not typically applicable to plain radiography (used for therapy/diagnostic testing) but check specific payer rules."
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require medical necessity for each study. There is no universal CPT frequency limit for 72084, but payers often limit routine surveillance imaging (e.g., scoliosis films) to intervals justified by growth/clinical change (commonly every 6–12 months in growing adolescents unless clinically indicated sooner). Repeats without documented change or justification are a frequent audit/denial reason. Check local Medicare LCDs and commercial prior authorization policies for specific frequency rules.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Emergency department / trauma center radiology",
+    "Freestanding imaging centers",
+    "Physician office or clinic with radiography capability (orthopedics, spine clinics)"
+  ]
+}

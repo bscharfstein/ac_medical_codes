@@ -1,0 +1,38 @@
+{
+  "code": "C2642",
+  "short_description": "\"Brachytx, stranded, C-131\"",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "C2642 is an OPPS HCPCS C-code that identifies stranded Cesium-131 (C-131) radioactive sources used for brachytherapy implants. It represents the supply/device component (the packaged stranded seeds) delivered for low‑dose‑rate (LDR) or permanent interstitial brachytherapy procedures where Cesium‑131 is the isotope employed.",
+  "clinical_context": "Cesium‑131 stranded sources are implanted directly into or adjacent to a tumor or tumor bed to deliver localized radiation over a defined period, minimizing dose to surrounding normal tissue. This service is performed as part of definitive or adjuvant treatment for localized malignancies (e.g., prostate, head and neck, resected metastases) and is coordinated with radiation oncology planning, physics, and surgical teams.",
+  "common_use_cases": [
+    "Permanent LDR brachytherapy for localized prostate cancer using stranded Cs‑131 seeds",
+    "Intraoperative implantation of stranded Cs‑131 seeds into a resection cavity for recurrent head and neck cancer",
+    "Permanent or targeted implantation of stranded Cs‑131 seeds into resected brain metastasis cavity for local control",
+    "Interstitial implantation of stranded Cs‑131 strands for small volume soft tissue or chest wall recurrences"
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old man with low‑risk localized prostate adenocarcinoma undergoes permanent LDR brachytherapy; the hospital supplies stranded Cesium‑131 seeds (C2642) which are implanted via a transperineal technique with a preoperative dosimetry plan.",
+    "A 59‑year‑old woman with a solitary recurrent parotid carcinoma has surgical resection and intraoperative placement of stranded Cs‑131 seeds into the tumor bed for adjuvant local control; the facility bills C2642 for the stranded source supply.",
+    "A 72‑year‑old patient with a single brain metastasis undergoes craniotomy and placement of stranded Cs‑131 seeds in the resection cavity; the hospital bills C2642 for the Cesium‑131 stranded source material used during the inpatient procedure."
+  ],
+  "related_diagnoses": [
+    "C61 — Malignant neoplasm of prostate",
+    "C71.9 — Malignant neoplasm of brain, unspecified",
+    "C07 — Malignant neoplasm of parotid gland (representative head & neck site)",
+    "C79.31 — Secondary malignant neoplasm of brain (metastatic lesion)"
+  ],
+  "billing_considerations": "C‑codes are reported on hospital outpatient (UB‑04) claims and often represent pass‑through device/supply payment under OPPS; verify whether the payer recognizes C2642 and if it qualifies for pass‑through status. The stranded source/device supply is typically billed by the facility separate from professional radiation oncology services (which are billed by the physician). Ensure the quantity reported equals the number of packaged stranded sources as supplied; mismatched quantities, missing device descriptors (isotope, lot number) or lack of correlation to a billed brachytherapy procedure often trigger denials. Be aware of payer coverage policies — some commercial plans or Medicare Administrative Contractors (MACs) may require prior authorization or may consider certain uses investigational (especially non‑FDA labeled indications). Also check bundling: many brachytherapy procedure CPTs and radiation physics/planning services are billed separately, but some payers bundle consumable supplies into global rates — confirm local policy.",
+  "documentation_requirements": "Operative or procedure note documenting indication, site of implantation, number of stranded seeds/strands implanted and isotope (Cesium‑131), lot/serial numbers and manufacturer if available; written, signed brachytherapy treatment plan and physics/dosimetry report (pre‑ and post‑implant dosimetry); informed consent that discusses radioactive implant; radiation safety and disposal documentation; itemized supply/inventory records showing units dispensed to the patient and correlation to billed quantity; physician documentation linking the implant to the diagnosis and medical necessity.",
+  "common_modifiers": [
+    "TC — Technical component (when facility is billing technical/facility portion; typically the C‑code is facility billed on UB‑04 rather than professional claim)",
+    "26 — Professional component (applies to physician billing for interpretation/planning components, not for the supply code itself)",
+    "59 — Distinct procedural service (rarely used, only if a separate, distinct brachytherapy supply/procedure must be indicated apart from other services and payer requires it)",
+    "LT/RT — Left/Right modifiers (used only if payer requires laterality reporting for the associated procedure; not commonly applied to source supply codes themselves)"
+  ],
+  "frequency_limitations": "There is no universal single‑unit frequency rule; coverage is payer specific. Medicare payment for C‑codes is subject to OPPS rules and any pass‑through period; repeated implants or additional stranded sources require clear medical necessity documentation (e.g., re‑implantation after insufficient dose or new lesion). Many payers require prior authorization for brachytherapy supplies or limit coverage to FDA‑cleared indications; implants for investigational uses may be denied. Always confirm local MAC and commercial policy for frequency and coverage criteria.",
+  "typical_settings": [
+    "Hospital outpatient department (radiation oncology or ambulatory surgery within hospital OPPS billing)",
+    "Inpatient operating room when brachytherapy is placed during a hospitalization",
+    "Hospital‑affiliated radiation oncology centers or hybrid ambulatory surgery centers (if the facility bills under hospital OPPS)"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "0470U",
+  "short_description": "Onc orop detcj mrd 8 dna hpv",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0470U is a PLA/U-code for a laboratory molecular assay that detects HPV-derived circulating tumor DNA (ctDNA) to identify minimal residual disease (MRD) or early recurrence in patients with HPV-related oropharyngeal (and other HPV-associated head and neck) cancers. The test is performed on a blood (cell-free DNA) specimen and reports presence/absence and often quantitative levels of HPV DNA fragments as a marker of residual tumor burden or molecular relapse.",
+  "clinical_context": "This assay is used in the oncology surveillance context for patients with known HPV-positive oropharyngeal squamous cell carcinoma (OPSCC) to monitor response to definitive therapy (surgery, radiation, chemoradiation) and to detect molecular recurrence earlier than imaging or clinical exam. It addresses clinical questions about treatment effectiveness, need for additional therapy, or prompt diagnostic workup for suspected relapse. Its results can influence follow-up intensity, imaging, biopsy decisions, and sometimes systemic therapy planning.",
+  "common_use_cases": [
+    "Post-treatment surveillance following definitive therapy for HPV-positive oropharyngeal carcinoma to detect MRD or early recurrence.",
+    "Monitoring response to systemic therapy or salvage therapy in HPV-related head and neck cancer.",
+    "Assessing rising or new symptoms (neck mass, throat pain, dysphagia) in a patient with prior HPV-positive OPSCC where imaging is inconclusive.",
+    "Baseline tumor-informed assay establishment prior to therapy (when assay platform supports baseline tumor sequencing) to enable later MRD surveillance."
+  ],
+  "example_scenarios": [
+    "A 58-year-old man with biopsy-proven HPV-positive oropharyngeal squamous cell carcinoma completed chemoradiation 8 weeks ago. The clinician orders the HPV ctDNA MRD assay to establish a post-treatment baseline for surveillance and to detect early molecular residual disease.",
+    "A 62-year-old woman treated surgically for HPV-positive tonsillar carcinoma 12 months prior develops a new ipsilateral neck lump. Imaging is indeterminate. The oncology team orders the HPV ctDNA MRD assay; a rising ctDNA level would prompt expedited PET/CT and consideration of biopsy or salvage therapy.",
+    "A 49-year-old patient with recurrent HPV-related oropharyngeal cancer is receiving systemic therapy. Serial HPV ctDNA MRD testing is used to monitor response; falling quantitative HPV ctDNA levels support continued therapy while rising levels prompt restaging."
+  ],
+  "related_diagnoses": [
+    "C10.9 - Malignant neoplasm of oropharynx, unspecified",
+    "C01.9 - Malignant neoplasm of base of tongue, unspecified (HPV-related site)",
+    "C09.9 - Malignant neoplasm of tonsil, unspecified (HPV-associated tonsillar cancer)",
+    "B97.7 - Human papillomavirus as the cause of diseases classified elsewhere (used to denote HPV etiology)",
+    "Z85.118 - Personal history of malignant neoplasm of other lip, oral cavity and pharynx (for surveillance contexts)"
+  ],
+  "billing_considerations": "0470U is a proprietary/PLA or temporary U-code and payer coverage is variable. Many commercial payers and Medicare contractors review MRD ctDNA use case-by-case; some consider routine surveillance investigational. Common denial reasons: lack of documented prior HPV-positive tumor, absence of clinical indication (screening of asymptomatic patients without history of HPV cancer), insufficient documentation of how results will change management, or testing more frequently than payer policy allows. Laboratories should verify payer-specific policy, submit linked ICD-10 diagnosis codes that justify oncology surveillance, and include the performing lab's CLIA certificate if requested. Avoid billing both this assay and other overlapping molecular tests on the same specimen without clinical justification—some payers may bundle or require modifier justification.",
+  "documentation_requirements": "Medical record must include: (1) documented prior diagnosis of HPV-positive head and neck cancer (pathology or molecular report), (2) the clinical reason for testing (post-treatment surveillance, rising symptoms, treatment monitoring), (3) ordering clinician’s notes describing how results will impact management, (4) specimen type and collection date/time, and (5) test method/assay name if required by payer. If baseline/tumor-informed assay was performed, include tumor sequencing report that links tumor HPV genotype to the plasma assay.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (used by some payers when testing is performed by a reference lab; payer-specific usage varies)",
+    "91 - Repeat clinical diagnostic laboratory test (used when repeating the same test on the same day for validation or rerun; use per payer rules)",
+    "RT/ LT - Anatomic modifiers are generally not applicable for blood-based assays but may appear in claims processes at some institutions (use only if payer requires)"
+  ],
+  "frequency_limitations": "There is no universal Medicare frequency rule for 0470U; many payers impose clinical-necessity-based limits (for example, testing only at defined surveillance intervals such as every 3 months for the first year or when clinically indicated). Some payers consider routine serial MRD testing investigational — prior authorization may be required. Labs and providers should confirm individual payer LCD/NCDs or policy statements and document medical necessity for each repeat test.",
+  "typical_settings": [
+    "Independent/commercial reference laboratory (via phlebotomy from oncology clinics)",
+    "Hospital outpatient laboratory or cancer center (specimen collection with testing by reference lab)",
+    "Oncology clinic/infusion center (blood draw performed onsite, sent to performing lab)",
+    "Academic medical center performing specialized molecular surveillance programs"
+  ]
+}

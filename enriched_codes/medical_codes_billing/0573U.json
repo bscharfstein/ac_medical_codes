@@ -1,0 +1,41 @@
+{
+  "code": "0573U",
+  "short_description": "Onc pancreas 3bmrk pclf alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0573U is a Proprietary Laboratory Analyses (PLA) code describing a laboratory-developed algorithmic molecular test marketed as an OncPancreas 3‑biomarker PCLF algorithm. The test analyzes a predefined 3‑biomarker panel from a patient specimen (commonly tissue or blood) and applies a proprietary post‑classification/likelihood (PCLF) algorithm to generate a report used for prognosis, risk stratification, or treatment‑selection support in pancreatic oncology.",
+  "clinical_context": "This assay is used in the clinical management of patients with suspected or confirmed pancreatic neoplasia to provide additional biologic information beyond histology — for example prognostic insight, prediction of treatment response, or to support differentiation of malignant versus benign pancreatic lesions. Results are intended to inform multidisciplinary treatment planning (surgery, chemotherapy, targeted therapy, or palliative care) and may be used when conventional diagnostic tests are inconclusive or when precision‑oncology information could change management.",
+  "common_use_cases": [
+    "Prognostic stratification in newly diagnosed pancreatic ductal adenocarcinoma to inform intensity of systemic therapy",
+    "Predictive assessment to help select or prioritize chemotherapy/targeted therapy options for advanced/metastatic pancreatic cancer",
+    "Adjunct testing for an indeterminate pancreatic mass or pancreatic cyst when imaging and cytology are inconclusive",
+    "Risk assessment in a patient with a prior history of pancreatic neoplasm (surveillance decision support)",
+    "Eligibility determination/supporting evidence for enrollment into clinical trials that require biomarker‑based selection"
+  ],
+  "example_scenarios": [
+    "A 64‑year‑old patient with a 3.5 cm pancreatic head mass and nondiagnostic fine needle aspiration: treating team orders the 3‑biomarker PCLF algorithm on FNA cell block to better estimate malignant risk and plan surgical versus neoadjuvant therapy.",
+    "A 58‑year‑old with metastatic pancreatic ductal adenocarcinoma who progressed on first‑line gemcitabine; oncologist orders the OncPancreas 3‑marker algorithm on archived tumor tissue to evaluate biomarker profile that may suggest sensitivity to a second‑line targeted regimen.",
+    "A 71‑year‑old post‑resection patient with early‑stage pancreatic cancer: clinician orders the algorithm on surgical specimen to obtain prognostic score to guide decisions about adjuvant chemotherapy intensity and surveillance frequency."
+  ],
+  "related_diagnoses": [
+    "C25.9 - Malignant neoplasm of pancreas, unspecified",
+    "C25.0 - Malignant neoplasm of head of pancreas",
+    "C25.1 - Malignant neoplasm of body of pancreas",
+    "K86.2 - Cyst of pancreas (for evaluation of indeterminate cystic lesions)",
+    "Z85.3 - Personal history of malignant neoplasm of pancreas"
+  ],
+  "billing_considerations": "0573U is a PLA (laboratory) code and is typically billed by the performing laboratory. Verify whether the payer recognizes PLA codes and the specific code descriptor — some payers require use of a miscellaneous code or local HCPCS instead. Common denial reasons include lack of documented medical necessity, missing prior authorization, performance by a non‑CLIA certified facility, or use in populations/purposes not supported by clinical evidence. Watch for bundling: molecular algorithm tests may be considered distinct from single‑gene assays but can be denied if payer policy bundles them into broader panel allowances. Always check payer‑specific LCDs/NCDs and prior‑authorization requirements before billing.",
+  "documentation_requirements": "Medical record must include: clinical indication and diagnosis, signed physician order including the specific test name, relevant prior pathology/imaging reports and treatment history demonstrating why the algorithm is needed, specimen type and collection details, informed consent if required by the lab, the lab final report with method, algorithm score/result and interpretation, and documentation that results were reviewed and used in clinical decision making. Retain proof of CLIA accreditation/certification and active test method validation for the performing laboratory if requested by payer.",
+  "common_modifiers": [
+    "TC — technical component (rare; only if billing facility separates technical component; most reference labs bill the full service)",
+    "26 — professional component (use only if a separate physician interpretation/report is billed apart from the laboratory report)",
+    "91 — repeat clinical diagnostic laboratory test (only when a true repeat of the identical test is performed within a short interval and payer allows)",
+    "59 or XS — distinct procedural service (used cautiously and only when payer guidance supports separate billing for co‑performed assays on the same specimen)"
+  ],
+  "frequency_limitations": "Many payers require clear medical necessity for repeat testing and may limit coverage to a single baseline test per diagnostic episode or one repeat only when results are indeterminate or when a new management decision depends on re‑testing. Medicare and commercial payers vary widely; some have local coverage determinations (LCDs) restricting use to certain clinical scenarios. Prior authorization is commonly required. Always verify current payer policies for frequency limits and acceptable indications.",
+  "typical_settings": [
+    "Reference/central laboratory or specialty molecular diagnostics laboratory (most common)",
+    "Hospital outpatient laboratory (send‑out testing)",
+    "Academic medical center molecular pathology lab",
+    "Oncology clinic or physician office as a send‑out test"
+  ]
+}

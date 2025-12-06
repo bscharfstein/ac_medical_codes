@@ -1,0 +1,52 @@
+{
+  "code": "77387",
+  "short_description": "Guidance for radj tx dlvr",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77387 describes physician or authorized provider guidance for localization of the target volume for delivery of radiation therapy when complex image guidance is required. It covers the professional interpretation, decision-making, and target localization steps using advanced imaging (for example, volumetric CT, MR, PET, cone-beam CT, or other 3D imaging techniques) to position or adapt the radiation treatment plan prior to or during a treatment session.",
+  "clinical_context": "This service is performed to ensure accurate targeting of a tumor or target volume for radiation delivery, reducing dose to adjacent normal tissues and improving therapeutic precision. It is used when simple localization is insufficient (e.g., moving targets, stereotactic treatments, adaptive therapy, or when volumetric imaging is required) and plays a critical role in planning shifts, verifying setup, and documenting that the planned target is where the beam will be delivered.",
+  "common_use_cases": [
+    "Pre-treatment volumetric image verification and adjustment for stereotactic radiosurgery (SRS) or stereotactic body radiation therapy (SBRT)",
+    "Daily or periodic cone-beam CT (CBCT)–based localization for head/neck, thoracic, or abdominal tumors requiring 3D alignment and assessment of internal anatomy",
+    "Adaptive radiation therapy workflows where intrafraction or interfraction anatomy changes necessitate re-localization and potential plan modification",
+    "Complex setup verification for IMRT or VMAT treatments when 2D portal images are inadequate and volumetric imaging with expert review/interpretation is used"
+  ],
+  "example_scenarios": [
+    "A 67-year-old male with a 2.5 cm solitary lung metastasis scheduled for SBRT. Before the first fraction and intermittently during the course, volumetric cone-beam CT images are obtained, reviewed by the radiation oncologist, and shifts are applied to ensure the lesion is centered within the planned target volume — 77387 billed for the complex localization guidance.",
+    "A 54-year-old female receiving stereotactic radiosurgery for a 1.8 cm brain metastasis. On each treatment day, high-resolution volumetric imaging (CBCT or on-board CT) is performed and the physician reviews and documents 3D alignment and correction vectors prior to beam-on — 77387 billed for the physician’s complex localization guidance.",
+    "A 72-year-old male with locally advanced pancreatic cancer undergoing adaptive IMRT. Daily volumetric imaging shows substantial inter-fraction organ motion and the physician performs image review and documents modifications to patient positioning and target localization prior to delivery — 77387 reported for the complex guidance service."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "C71.9 - Malignant neoplasm of brain, unspecified",
+    "C50.919 - Malignant neoplasm of unspecified site of unspecified female breast",
+    "C61 - Malignant neoplasm of prostate",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct"
+  ],
+  "billing_considerations": "77387 is an image-guidance/localization code for complex 3D guidance and may be billed only when required documentation shows complex volumetric guidance and physician review/decision-making. Payers differ on whether guidance codes are separate from or bundled into radiation treatment delivery (CPT 77401–77499); many commercial and Medicare contractors have specific IGRT policies—always verify local payer policy. Common denials occur when documentation is insufficient to prove complexity (e.g., only 2D portal imaging performed), when the service is included in a global package (simulation or treatment delivery), or when the technical and professional components are incorrectly billed (facility vs physician). If a practice bills both technical and professional components separately, use modifier TC for technical and modifier 26 for professional when allowed. Avoid double-billing image guidance already included in linear accelerator treatment delivery fees or bundled into other codes per payer rules.",
+  "documentation_requirements": "The medical record must document the clinical indication for image guidance, description of imaging modality and acquisition parameters, date/time of imaging, physician review and interpretation, specific localization actions taken (e.g., measured shift vectors in mm, couch shifts, gating adjustments), comparison to reference images/planned target, any adaptive or replanning actions, staff performing imaging, equipment used, and physician signature. For split-billing (professional vs technical) documentation should clearly separate what work was performed by the physician vs facility/equipment. For repeat or daily guidance, record each session's images and physician review.",
+  "common_modifiers": [
+    {
+      "modifier": "26",
+      "when_to_use": "Professional component — when billing for the physician's interpretation/decision-making separate from the facility/equipment."
+    },
+    {
+      "modifier": "TC",
+      "when_to_use": "Technical component — when billing for facility/equipment/image acquisition separate from the physician interpretation."
+    },
+    {
+      "modifier": "59",
+      "when_to_use": "Distinct procedural service — rarely used; may apply if guidance is a distinct service from other services on the same day and payer allows; use cautiously and support separation in documentation."
+    },
+    {
+      "modifier": "RT/LT",
+      "when_to_use": "Laterality — rarely applicable for many radiation localization services but may be used when documentation and payer policy require laterality reporting (e.g., single-lung vs other)."
+    }
+  ],
+  "frequency_limitations": "Frequency and coverage vary by payer. Some payers and Medicare contractors limit 77387 to specific fractions (e.g., once per course, first fraction only, or once per day) or require that it be used only when volumetric/complex localization is performed and documented. Other payers consider certain imaging (e.g., routine portal imaging or included CBCT) part of the treatment delivery fee. Always check local Medicare Administrative Contractor (MAC) and commercial payer IGRT policies and document medical necessity for repeated complex localization.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation therapy centers (radiation oncology clinics)",
+    "Academic medical centers / tertiary cancer centers",
+    "Specialized stereotactic radiosurgery suites (including centers using linac-based or dedicated SRS platforms)"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "0455U",
+  "short_description": "Nfct agt sti mult amp prb ur",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0455U is a proprietary (HCPCS/CPT U-code) clinical laboratory test that reports a multiplex amplified probe nucleic acid amplification test (NAAT) performed on urine to detect multiple sexually transmitted infectious agents. The code represents the technical laboratory service of performing a multi-target amplified probe assay (urine specimen) for STI pathogens rather than a single-organism test.",
+  "clinical_context": "This multiplex urine NAAT is used to screen for and diagnose sexually transmitted infections (STIs) in symptomatic and asymptomatic patients where noninvasive urine collection is appropriate (commonly males and some females). It addresses timely detection of common urogenital pathogens (e.g., Chlamydia, gonorrhea, trichomonas or other organisms included in the panel) and guides therapy, partner notification, and public health reporting. It is commonly ordered for urethritis, suspected STI exposure, prenatal screening in some circumstances, or routine STI screening per guidelines.",
+  "common_use_cases": [
+    "Male patient with dysuria and urethral discharge where urine NAAT is preferred for detection of multiple STI pathogens",
+    "Asymptomatic sexually active individual presenting for STI screening after a known exposure or high-risk behavior",
+    "Pregnant patient screening for urogenital STIs using noninvasive urine sampling when the laboratory’s panel is validated for urine",
+    "Urgent care/ED evaluation of a patient with urinary symptoms and suspected STI where rapid multiplex testing is ordered"
+  ],
+  "example_scenarios": [
+    "A 22-year-old man presents with urethral discharge and painful urination. The clinician orders a urine-based multiplex amplified probe NAAT (0455U) to detect Chlamydia trachomatis, Neisseria gonorrhoeae, and Trichomonas vaginalis in a single assay to guide immediate treatment.",
+    "A 27-year-old woman reports a recent partner diagnosed with an STI. She is asymptomatic but requests testing; clinician orders the urine multiplex amplified probe NAAT (0455U) for comprehensive screening of common urogenital pathogens.",
+    "A pregnant patient in the first trimester with no symptoms but documented high-risk exposure; clinician orders the multiplex urine NAAT where the laboratory supports urine specimen testing for the panel organisms."
+  ],
+  "related_diagnoses": [
+    "A54.00 - Gonococcal infection of lower genitourinary tract, unspecified",
+    "A56.00 - Chlamydia trachomatis infection of lower genitourinary tract, unspecified",
+    "A59.0 - Trichomoniasis",
+    "N34.1 - Non-gonococcal urethritis",
+    "Z11.3 - Encounter for screening for infections with a predominantly sexual mode of transmission"
+  ],
+  "billing_considerations": "0455U is a proprietary laboratory code and may not be recognized or reimbursed by all payers; many payers require mapping to established CPT NAAT codes (e.g., 87491/87591/87661) or will deny U-codes if they consider them investigational. Do not bill separate single-organism NAAT CPT codes in addition to a multiplex U-code if the panel includes those analytes — that is a common cause of denials (unbundling/duplicate billing). Medicare/local coverage determinations (LCDs) and commercial payers may have medical necessity rules (symptoms, exposure, or screening criteria); check payer-specific policies. Common denials occur for lack of medical necessity, improper specimen type (not first-catch urine when required), missing documentation, or when the panel is considered experimental/ not covered. If testing is sent to a reference lab, use modifier 90 per payer rules where appropriate.",
+  "documentation_requirements": "Order with clinical indication (symptoms, exposure, or screening rationale), signed clinician order, specimen type and collection details (first-catch/first-void urine vs midstream), date/time of collection, laboratory report/results, documented treatment plan if positive, and CLIA certification documentation for performing laboratory if billed by performing facility. For screening claims, document risk factors or pregnancy status when required by payer policy.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory; use when the performing laboratory is different from billing provider",
+    "91 - Repeat clinical diagnostic laboratory test; use if repeat test performed during the same episode and payer allows",
+    "26/TC - Professional/technical components; typically labs bill the technical component (TC) only, but 26 may apply when a physician bills for professional interpretation",
+    "59 - Distinct procedural service; used rarely to indicate separate service when payer requires (use with caution for lab panels to avoid incorrect bundling claims)"
+  ],
+  "frequency_limitations": "Frequency and coverage depend on payer policies and medical necessity criteria. Many payers cover annual STI screening for sexually active women under age 25 and for persons at increased risk, and may limit coverage for asymptomatic testing outside guideline indications. Medicare and some commercial payers may require documentation of symptoms or exposure for repeat testing within a short interval; consult payer LCD/NCD and policy manuals for specific limits.",
+  "typical_settings": [
+    "Hospital or independent clinical laboratory (reference lab)",
+    "Outpatient physician office with specimen collection and send-out testing",
+    "Public health clinics / sexual health clinics",
+    "Urgent care or emergency department (specimen collected and sent to lab)"
+  ]
+}

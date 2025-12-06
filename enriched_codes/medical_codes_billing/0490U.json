@@ -1,0 +1,39 @@
+{
+  "code": "0490U",
+  "short_description": "Onc cutan/uveal mlnma cd146",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0490U is a Proprietary Laboratory Analyses (PLA) code for a laboratory test that measures CD146 (also called MCAM/MUC18) expression associated with cutaneous and uveal melanoma. The code represents a specific, marketed laboratory assay (IHC, molecular, or flow-based depending on the provider) used to detect or quantify CD146 on tumor tissue or circulating tumor cells to aid in diagnosis, prognostication, or disease monitoring.",
+  "clinical_context": "CD146 is a cell‑adhesion molecule frequently expressed in melanoma and can help distinguish malignant melanocytic proliferations from benign lesions, inform prognostic risk, and support detection of melanoma cells in blood. The assay is ordered when conventional histopathology is ambiguous, when additional biomarker information is needed for staging or prognosis, or when monitoring for recurrence/metastasis. Results may influence surveillance intensity, need for additional staging studies, or eligibility for investigational therapies.",
+  "common_use_cases": [
+    "Adjunctive testing on an excised skin lesion or biopsy when routine H&E and standard melanoma markers are inconclusive",
+    "Immunophenotyping of a suspicious ocular (uveal) lesion to support a diagnosis of uveal melanoma",
+    "Detection/quantification of circulating melanoma cells (CTCs) during follow-up of patients with known cutaneous melanoma to evaluate for early metastatic disease",
+    "Prognostic assessment as part of a multi-marker panel to stratify risk of metastasis in primary melanoma"
+  ],
+  "example_scenarios": [
+    "A 58-year-old patient has a pigmented eyelid/choroidal lesion biopsy with atypical melanocytic proliferation; pathology is equivocal between benign nevus and melanoma — the pathologist orders the CD146 assay to support a definitive diagnosis.",
+    "A 45-year-old patient with a prior Stage II cutaneous melanoma presents with rising serum markers and nonspecific symptoms; the treating oncologist orders a CD146-based circulating tumor cell assay to assess for occult metastasis and guide further imaging.",
+    "A dermatologist submits a wide local excision specimen of an ambiguous cutaneous lesion where standard melanoma immunostains (S100, HMB-45, Melan-A) are discordant; CD146 is requested as an additional marker to help clarify malignant behavior."
+  ],
+  "related_diagnoses": [
+    "C43.9 - Malignant melanoma of skin, unspecified",
+    "D03.9 - Melanoma in situ, unspecified",
+    "C69.3 - Malignant melanoma of choroid (uveal melanoma)",
+    "C69.4 - Malignant melanoma of ciliary body/iris (uveal melanoma)",
+    "Z85.820 - Personal history of malignant melanoma of skin (for surveillance/monitoring claims)"
+  ],
+  "billing_considerations": "0490U is a PLA (unique laboratory) code and should be billed only for the specific proprietary test it represents. Payers vary: some accept PLA codes and pay per the lab fee schedule, others consider the test investigational/experimental and deny coverage without medical necessity documentation or prior authorization. Do not report a separate generic molecular pathology or immunohistochemistry CPT code for the same analyte when billing the PLA code. If the laboratory separates professional (interpretation) and technical components, check payer rules for use of TC/26 modifiers (many labs bill a single global charge). Common denials arise from lack of documented medical necessity, missing prior authorization, use for screening without clinical indication, incorrect specimen type, or billing a PLA plus a component code for the same assay.",
+  "documentation_requirements": "The medical record must include a clear clinical indication for testing (e.g., diagnostic uncertainty, surveillance, staging), source and type of specimen (tissue block, fresh tissue, or blood), pathology request form and relevant pathology report, ordering provider's signature and rationale, and the laboratory result with interpretation. If used to guide therapy or surveillance, document how results would change management. Keep CLIA certificate and test method validation on file (for audits) and supply test methodology if payer requests evidence of analytic/clinical validity.",
+  "common_modifiers": [
+    "TC (Technical component) - if payer requires separate billing for the lab's technical portion (rare for PLA codes)",
+    "26 (Professional component) - if the interpreting physician bills separately for the report/interpretation",
+    "59 or X{EPSU} - only if a distinct procedural service unrelated to the test is also billed on same date and documentation supports distinct service (use with caution and payer rules)"
+  ],
+  "frequency_limitations": "Coverage and frequency vary by payer. Many payers will cover once at initial diagnostic work-up and for clinically justified repeat testing when results would alter management (e.g., suspected recurrence or new lesion). Medicare/local coverage determinations for lab-developed tests/PLA codes may require demonstration of medical necessity and may treat repeat testing as not reasonable without new clinical indication. Preauthorization is recommended when payer policy is unclear.",
+  "typical_settings": [
+    "Independent reference clinical laboratories / specialty molecular labs",
+    "Academic medical center pathology or molecular diagnostic labs",
+    "Hospital outpatient laboratory / hospital-based pathology service",
+    "Ocular oncology or dermatology specialty clinics that send specimens to reference labs"
+  ]
+}

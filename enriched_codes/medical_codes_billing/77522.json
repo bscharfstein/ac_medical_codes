@@ -1,0 +1,39 @@
+{
+  "code": "77522",
+  "short_description": "Proton trmt simple w/comp",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77522 describes delivery of proton beam radiation therapy using a simple treatment technique that employs compensators or range-modifying devices to shape the distal dose distribution. This code is reported for each treatment fraction/session in which a proton beam is delivered using the simple/compensator approach (technical and/or professional component as appropriate).",
+  "clinical_context": "Proton beam therapy is a form of external beam radiotherapy that uses charged particles (protons) to deliver therapeutic radiation with a distinct depth-dose advantage (Bragg peak), allowing high dose to the target while sparing surrounding normal tissue. The simple/compensator technique is typically used when beam shaping requires compensators/range shifters but does not require complex delivery, adaptive planning, or sophisticated intensity modulation; it is chosen for tumors where conformality can be achieved with simpler beam arrangement and compensators.",
+  "common_use_cases": [
+    "Fractionated treatment of localized brain tumors (e.g., low- to mid-complexity tumors where compensators adequately shape distal dose)",
+    "Prostate cancer when a simple beam arrangement with compensators is appropriate",
+    "Certain pediatric tumors (e.g., medulloblastoma boost or other focal targets) where normal-tissue sparing is needed and compensators suffice",
+    "Skull base or ocular tumors where depth modulation with a compensator is required but complex intensity-modulated proton therapy (IMPT) is not used"
+  ],
+  "example_scenarios": [
+    "A 58-year-old male with a localized prostate adenocarcinoma receives daily proton beam therapy fractions using a simple two-field arrangement and custom compensators to shape the distal dose; the center bills CPT 77522 for each treatment fraction.",
+    "A 7-year-old child with a small focal posterior fossa tumor receives conformal proton therapy where compensators are used to protect adjacent brainstem structures; each daily fraction is reported with 77522.",
+    "A 45-year-old patient with an isolated choroidal melanoma is treated with proton beam therapy using a simple single-field technique and compensator to optimize depth; the treating facility bills 77522 per fraction."
+  ],
+  "related_diagnoses": [
+    "C71.9 — Malignant neoplasm of brain, unspecified",
+    "C61 — Malignant neoplasm of prostate",
+    "C69.3 — Malignant neoplasm of choroid",
+    "C41.0-C41.9 — Malignant neoplasms of bone and articular cartilage (e.g., sacral chordoma)",
+    "D46.9 or other marrow disorders (selected cases where proton therapy considered) (note: use the specific ICD-10 appropriate to the clinical indication)"
+  ],
+  "billing_considerations": "77522 is typically billed per fraction (per treatment session). Verify payer-specific definitions for \"simple\" vs \"intermediate\" vs \"complex\" proton techniques — payers may have specific CPT-to-technology mapping (e.g., some payers expect more complex techniques to be billed under different CPTs or require modifier/descriptor). Distinguish and correctly report technical (‑TC) and professional (‑26) components if applicable; many proton centers bill the technical component while physicians bill the professional component. Common denials arise from lack of prior authorization (many payers require pre-authorization for proton therapy), insufficient documentation of medical necessity or technique, incorrect unbundling of planning/simulation (planning codes and physics QA may be billed separately if supported), and incorrect use of multiple radiation codes on the same day without appropriate modifiers. Confirm whether the payer recognizes proton-specific codes and whether provider enrollment or facility-specific agreements are required.",
+  "documentation_requirements": "Medical record must contain: a physician radiation prescription (site, total dose, dose per fraction, number of fractions), documented simulation and immobilization details, treatment planning documentation (beam geometry, compensator/range shifter use, dose distribution and contours), daily treatment records/logs showing fractions delivered, image-guidance/verification records (when used), physics quality assurance and machine/calibration checks relevant to the fraction, and documentation of medical necessity (oncology consult, staging, rationale for proton vs photon therapy). Retain prior authorization approvals and any peer-to-peer review correspondence.",
+  "common_modifiers": [
+    "26 — Professional component (when physician professional interpretation/supervision is billed separately from the technical component)",
+    "TC — Technical component (use when facility or center bills equipment, technologist, and delivery services)",
+    "RT / LT — Laterality modifiers when applicable (use payer guidance; many proton treatments are not lateralized but may apply for paired organs)",
+    "59 or XS — Distinct procedural service modifiers may be used rarely when reporting separate, unrelated procedures on the same day; use with caution and payer guidance"
+  ],
+  "frequency_limitations": "Most payers, including Medicare Advantage and commercial insurers, require prior authorization and review of medical necessity (proton therapy is often limited to indications with documented benefit or when normal-tissue sparing is critical). CPT 77522 is reported per fraction — ensure fractions billed match documented delivered fractions; duplicate billing for the same fraction commonly triggers denials. Check individual payer policies for maximum allowed fractions for a given diagnosis or for bundled episode-of-care rules.",
+  "typical_settings": [
+    "Freestanding proton therapy centers (hospital-owned or independent)",
+    "Hospital outpatient radiation oncology departments (comprehensive cancer centers)",
+    "Academic medical centers with proton therapy facilities"
+  ]
+}

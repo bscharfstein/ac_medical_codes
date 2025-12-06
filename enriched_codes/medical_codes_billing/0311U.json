@@ -1,0 +1,38 @@
+{
+  "code": "0311U",
+  "short_description": "Nfct ds bct quan antmcrb sc",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0311U is a Proprietary Laboratory Analysis (PLA) code (U-code) that describes a specific, manufacturer‑defined molecular or molecular/sequence-based laboratory assay that performs quantitative detection of bacterial pathogens and/or quantifies antimicrobial resistance markers to inform antimicrobial susceptibility. The code covers the analytic test (including laboratory processing and reporting) as defined by the submitting laboratory/manufacturer rather than a generic culture or susceptibility method.",
+  "clinical_context": "This test is used when rapid or more sensitive molecular detection and quantification of bacterial pathogens and resistance determinants is needed to guide antimicrobial therapy, especially in serious infections (e.g., sepsis, complicated UTI, pneumonia, prosthetic device infections). It supplements or accelerates information from conventional culture/phenotypic susceptibility testing by identifying organisms and resistance genes or markers that affect therapy and infection control decisions.",
+  "common_use_cases": [
+    "Hospitalized patient with suspected bloodstream infection/sepsis where rapid identification of pathogen and resistance markers is needed to tailor empiric antibiotics",
+    "Complicated urinary tract infection or pyelonephritis with suspicion for multidrug-resistant organisms where molecular resistance markers can guide therapy",
+    "Respiratory infection (community-acquired or hospital-acquired pneumonia) with need to detect bacterial pathogens and key resistance genes quickly",
+    "Infection of an implanted prosthesis or device where cultures are negative or slow and molecular tests help detect organisms and resistance determinants"
+  ],
+  "example_scenarios": [
+    "An adult in the ICU develops fever and hypotension; blood cultures are pending. A molecular quantitative test billed with 0311U is ordered to rapidly detect gram-negative bacterial DNA and common carbapenemase genes to guide empiric therapy escalation or de‑escalation.",
+    "A patient with an infected prosthetic knee and negative culture after prior antibiotic exposure: the surgeon orders the proprietary molecular assay to quantify bacterial burden and detect resistance markers to decide on targeted antibiotic therapy and surgical management."
+  ],
+  "related_diagnoses": [
+    "A41.9 - Sepsis, unspecified organism",
+    "J15.9 - Unspecified bacterial pneumonia",
+    "N39.0 - Urinary tract infection, site not specified",
+    "T84.5XXA - Infection and inflammatory reaction due to internal joint prosthesis, initial encounter",
+    "L03.90 - Cellulitis, unspecified"
+  ],
+  "billing_considerations": "0311U is a PLA/U-code representing a proprietary laboratory assay; payers vary widely on coverage and reimbursement. Common considerations: ensure correct PLA code and manufacturer/test name are submitted; check payer-specific reimbursement policies and Local Coverage Determinations (LCDs)/National Coverage Determinations (NCDs) for medical necessity rules; some payers may require conventional culture results or restrict molecular testing to select clinical scenarios. Potential denials arise from lack of documented medical necessity, missing test/manufacturer details on claim, duplicate testing (billing both molecular assay and a bundled organism-identification/susceptibility test), or failure to bill the performing/reference lab appropriately (use of modifier 90 when applicable).",
+  "documentation_requirements": "Medical record should include: clinical indication and symptoms supporting infection (e.g., sepsis criteria, focal signs), specimen type and collection time, ordering clinician’s rationale for molecular testing versus/alongside culture, prior antibiotic exposure if relevant, copy of laboratory report with quantitative results and interpretation, and documentation of how results influenced treatment (antibiotic start/change, de‑escalation, infection control actions). Also document CLIA-certification status of performing lab if requested by payer.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory; use when the performing laboratory is different from the billing provider",
+    "91 - Repeat clinical diagnostic laboratory test; use when a repeat of the same test is clinically indicated and meets payer rules",
+    "25/59 - Generally not applicable to lab PLA codes but may be used for separate identifiable services on same day if payer requires (use with caution and clear documentation)"
+  ],
+  "frequency_limitations": "No universal Medicare frequency limit for PLA codes — frequency and medical necessity are payer specific. Many payers and LCDs limit repeat testing unless there is new/worsening clinical status or treatment change; prior authorization may be required for high‑cost proprietary assays. Document clinical need for repeats (e.g., to monitor therapy, new symptoms, or discrepant culture results).",
+  "typical_settings": [
+    "Hospital clinical laboratory (hospital inpatient/outpatient)",
+    "Large reference laboratory or commercial molecular lab",
+    "Academic medical center or specialty infectious disease laboratory",
+    "Outpatient clinic or emergency department when specimen is sent to a reference lab"
+  ]
+}

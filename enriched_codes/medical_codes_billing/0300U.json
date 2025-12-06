@@ -1,0 +1,41 @@
+{
+  "code": "0300U",
+  "short_description": "Onc pan tum whl gen seq&opt",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0300U is a Category III CPT code that describes a comprehensive next‑generation sequencing (NGS) based pan‑tumor whole genome sequencing assay (often including tumor and optional matched normal) with accompanying bioinformatics analysis and reporting of single nucleotide variants, insertions/deletions, copy number changes, structural variants and genomic signatures. The code is intended to capture the laboratory analytic and informatics service that generates an integrated genomic profile to support precision oncology decision making.",
+  "clinical_context": "This service is used in oncology to comprehensively characterize the genomic landscape of a patient’s tumor when broader genomic information is needed beyond single‑gene or targeted panels. It is typically employed for advanced, metastatic, recurrent or diagnostically challenging tumors (including cancer of unknown primary) to identify actionable alterations, resistance mechanisms, tumor mutational burden or genomic signatures that inform targeted therapy selection, clinical trial eligibility, or prognosis.",
+  "common_use_cases": [
+    "Comprehensive genomic profiling for a patient with metastatic solid tumor to identify targeted therapy or clinical trial options",
+    "Workup of a cancer of unknown primary (CUP) to identify tissue of origin signals and actionable mutations",
+    "Evaluation of tumor after progression on standard therapies to identify resistance mechanisms or new targets",
+    "When prior limited/targeted molecular testing was non‑informative and broader sequencing is needed to guide care"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old with metastatic adenocarcinoma of unknown primary after negative immunohistochemistry and limited gene panels — provider orders pan‑tumor whole genome sequencing to search for tissue‑of‑origin signals and actionable genomic alterations for trial enrollment.",
+    "A 55‑year‑old with metastatic non‑small cell lung cancer who progressed on first‑line targeted therapy — ordering physician requests whole genome sequencing (tumor +/- matched normal) to identify secondary resistance mutations and potential off‑label targets.",
+    "A 47‑year‑old with recurrent high‑grade sarcoma and no actionable findings on a 50‑gene panel — whole genome sequencing is ordered to look for structural variants, gene fusions, or copy number events not covered by the prior panel."
+  ],
+  "related_diagnoses": [
+    "C80.1 - Malignant neoplasm, unspecified (when site not specified or CUP)",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct (metastatic disease)",
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung",
+    "C50.919 - Malignant neoplasm of unspecified site of female breast",
+    "C79.9 - Secondary malignant neoplasm, unspecified"
+  ],
+  "billing_considerations": "0300U is a temporary/Category III code for an advanced molecular test; commercial payers and Medicare may have limited or variable coverage. Key considerations: (1) Many payers require prior authorization and explicit medical necessity documentation tying results to treatment decisions. (2) Some payers treat comprehensive WGS as investigational or will only cover FDA‑cleared/recognized panels or NGS tests meeting local coverage policy criteria — check payer/NCD/LCD policies (e.g., MolDx) before billing. (3) Do not duplicate bill for the same genomic content — overlapping targeted or panel tests that generate the same variant calls may be denied as unbundled/duplicate. (4) The performing CLIA laboratory typically bills the test; if professional/technical components are split, use appropriate modifiers and placings. (5) Common denials: lack of documented clinical indication, prior authorization, insufficient tumor content/invalid specimen, or use outside payer NGS coverage criteria.",
+  "documentation_requirements": "Medical record should include: (1) clear clinical indication and how results will affect treatment or trial eligibility (medical necessity), (2) pathology report confirming malignancy and specimen type/adequacy (tumor cell percentage), (3) documentation of prior relevant molecular testing and why broader testing is indicated, (4) signed informed consent for genomic testing (if required by institution/payer), (5) test requisition and specimen tracking, and (6) final laboratory report with methods, gene/variant list, clinically actionable findings, interpretation, and recommended next steps or trial matches.",
+  "common_modifiers": [
+    "26 — Professional component: when reporting physician interpretation is billed separately from the performing laboratory (rare for centralized genomic labs)",
+    "TC — Technical component: when the performing laboratory bills only the technical portion and a separate professional component is billed by another provider",
+    "90 — Reference laboratory: used when testing is performed by an outside/reference lab (payer‑specific use)",
+    "91 — Repeat clinical diagnostic laboratory test: when a repeat test is performed on the same day for confirmatory purposes (use per payer rules)",
+    "59 — Distinct procedural service: infrequently used; may be applicable when billing distinct unrelated services on the same day (use cautiously and follow payer rules)"
+  ],
+  "frequency_limitations": "Many payers impose frequency limits or restrict coverage to a single comprehensive genomic profiling event per new primary or per course of disease; others require demonstration that results will change management (e.g., recurrent/metastatic setting). Medicare and commercial NGS policies vary — some cover broad genomic profiling only for advanced/metastatic solid tumors when performed in a CLIA lab and when results are used to direct therapy or trial enrollment. Always verify current payer LCD/NCD and prior authorization requirements.",
+  "typical_settings": [
+    "Independent/reference molecular genomics laboratories (commercial labs)",
+    "Academic medical center molecular pathology laboratories",
+    "Hospital outpatient laboratory or pathology department (testing performed in‑house or sent out)",
+    "Specialty oncology centers ordering the test (specimen collection) with analysis by a CLIA‑certified lab"
+  ]
+}

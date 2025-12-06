@@ -1,0 +1,42 @@
+{
+  "code": "0880T",
+  "short_description": "Augmnt alys ch ct ild i&r",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "0880T is a Category III (temporary) CPT code describing augmented (computer-assisted/artificial intelligence) analysis of chest CT images specifically for interstitial lung disease (ILD), including generation of quantitative metrics and a formal interpretation/report. The service represents the application of advanced image analysis software to already-acquired CT data to characterize extent, pattern, and progression of fibrotic or inflammatory lung disease.",
+  "clinical_context": "This service is performed to quantify and characterize ILD features (fibrosis, ground-glass opacities, honeycombing, emphysema) on chest CT when precise measurement can influence diagnosis, prognosis, treatment decisions or clinical trial endpoints. It supports baseline disease assessment, objective monitoring for progression or response to therapy, and multidisciplinary ILD team decision-making.",
+  "common_use_cases": [
+    "Baseline quantitative assessment of suspected or confirmed idiopathic pulmonary fibrosis (IPF) to document extent and distribution of fibrosis.",
+    "Objective monitoring of disease progression or response to antifibrotic or immunomodulatory therapy during follow‑up CT scans.",
+    "Standardized quantification for patients enrolled in ILD clinical trials as an imaging endpoint.",
+    "Triage/assessment of persistent post‑infectious (e.g., post‑COVID) parenchymal abnormalities to determine fibrotic change vs reversible inflammation.",
+    "Pre‑transplant evaluation or transplant listing follow-up when reproducible quantification is required."
+  ],
+  "example_scenarios": [
+    "A 68-year-old with progressive exertional dyspnea undergoes high‑resolution chest CT; the pulmonologist orders augmented CT analysis to quantify extent of fibrosis and provide objective baseline metrics prior to initiating antifibrotic therapy.",
+    "A 55-year-old with biopsy‑proven connective tissue disease–associated ILD has repeat CT at 6 months; augmented analysis is used to compare percent fibrosis and lung volumes versus prior study to assess treatment response.",
+    "A 60-year-old recovering from severe COVID-19 has persistent CT abnormalities; the multidisciplinary team requests AI‑based quantification to distinguish likely irreversible fibrotic change from potentially reversible ground‑glass disease and guide rehabilitation and therapy."
+  ],
+  "related_diagnoses": [
+    "J84.112 - Idiopathic pulmonary fibrosis (IPF)",
+    "J84.10 - Pulmonary fibrosis, unspecified",
+    "J84.89 - Other specified interstitial pulmonary diseases",
+    "J84.9 - Interstitial pulmonary disease, unspecified",
+    "J99.1 / M35.0 (when ILD is associated with systemic disease such as connective tissue disorders) - use the underlying connective tissue disease code as appropriate"
+  ],
+  "billing_considerations": "0880T is a Category III (temporary) CPT code—many commercial payers and Medicare may not separately reimburse Category III codes or may consider them investigational; always verify payer policy before submission. The augmented analysis is distinct from the CT acquisition (e.g., CPT 71250/71260/71270) and the radiologist's standard interpretation; some payers will bundle the analysis into the technical or professional components of the original CT. If the analysis is performed by a vendor or as part of a software service separate from the CT facility/interpretation, reimbursement and billing ownership (facility vs interpreting physician vs vendor) must be clarified. Common denials occur for lack of documented medical necessity, billing the analysis when payer policy bundles it with the CT, or when the software/algorithm is not FDA‑cleared/recognized by the payer.",
+  "documentation_requirements": "Medical record must include: clinical indication and medical necessity (symptoms, diagnosis, or reason for quantitative analysis); identification of the CT study (date, accession number) used for analysis; software name, vendor, and version and whether the algorithm is FDA‑cleared or investigational; specific quantitative outputs (e.g., percent fibrosis, lung volumes, regional scores), comparison to prior studies when applicable, and an interpretation tying results to patient management. Signature and credentials of the physician or qualified professional performing/interpreting the analysis should be present.",
+  "common_modifiers": [
+    "26 - Professional component: when reporting only the interpretation/professional portion.",
+    "TC - Technical component: when the facility/software vendor bills for the technical processing component.",
+    "59 or XS - Distinct procedural service: infrequently used; may apply if analysis is separate and distinct from other services on same date—use with caution and payer guidance.",
+    "77 - Repeat procedure by another physician: if a second physician repeats the analysis independently (rare)."
+  ],
+  "frequency_limitations": "There is no uniform national Medicare coverage policy for Category III codes; many payers will require documentation of medical necessity and may limit frequency to clinically appropriate intervals (for example, baseline and then only with interval change in symptoms or at predefined follow‑up intervals such as 3–12 months). For clinical trials, frequency should follow trial protocol and be documented. Always check individual payer policies for coverage, allowed frequency, and preauthorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient radiology or imaging departments",
+    "Freestanding diagnostic imaging centers",
+    "Academic medical centers and specialty ILD clinics",
+    "Pulmonary practice groups that contract for advanced image analysis",
+    "Clinical trial imaging core labs or vendor services"
+  ]
+}

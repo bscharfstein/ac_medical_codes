@@ -1,0 +1,39 @@
+{
+  "code": "0548U",
+  "short_description": "Gfap cleia plasma",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT PLA code 0548U describes a quantitative laboratory assay for glial fibrillary acidic protein (GFAP) performed on plasma using a chemiluminescent enzyme immunoassay (CLEIA) platform. It identifies and measures GFAP concentration in plasma to provide a biomarker result reported as a numeric value with reference ranges and interpretation when applicable.",
+  "clinical_context": "GFAP is an astrocyte-specific intermediate filament protein released into blood after astrocytic injury or blood–brain barrier disruption. Plasma GFAP testing is used in the acute neurologic/trauma setting to help identify patients with intracranial injury (including intracranial hemorrhage) after head trauma, and it may support evaluation of neurodegenerative conditions where astroglial activation is relevant. Results are interpreted alongside clinical exam and neuroimaging to inform triage, imaging decisions, and clinical management.",
+  "common_use_cases": [
+    "Emergency department evaluation of patients after head trauma to help triage need for head CT for suspected intracranial injury.",
+    "Triage tool in mild traumatic brain injury (mTBI) to rule out intracranial lesions in patients with low-to-moderate clinical risk.",
+    "Adjunctive testing when neurologic symptoms (acute confusion, focal deficit) raise concern for acute brain injury and initial imaging is equivocal or delayed.",
+    "Research or specialty neurology use to monitor astroglial injury in selected neurodegenerative or inflammatory CNS disorders (use varies by payer)."
+  ],
+  "example_scenarios": [
+    "A 28-year-old male pedestrian struck by a vehicle presents to the ED with headache and brief loss of consciousness 2 hours earlier; treating team orders plasma GFAP (0548U) to assist in decision-making about immediate head CT imaging.",
+    "A 62-year-old female slips at home, presents with mild headache and no focal deficits; clinician considers CT but uses GFAP CLEIA (0548U) to help rule out intracranial hemorrhage and avoid unnecessary imaging if the result is low and clinical exam remains reassuring.",
+    "A patient with progressive cognitive decline is being evaluated by neurology; GFAP testing (0548U) is ordered as part of a biomarker panel to assess astrocytic activation as part of the differential diagnosis (note: payer coverage for neurodegenerative indications may be limited)."
+  ],
+  "related_diagnoses": [
+    "S06.0X0A - Concussion without loss of consciousness, initial encounter",
+    "S06.2X0A - Diffuse traumatic brain injury, initial encounter",
+    "S06.5X0A - Traumatic subdural hemorrhage without loss of consciousness, initial encounter",
+    "I61.9 - Intracerebral hemorrhage, unspecified",
+    "G30.9 - Alzheimer's disease, unspecified (biomarker/neurodegenerative evaluation)"
+  ],
+  "billing_considerations": "0548U is a Proprietary Laboratory Analyses (PLA) code (U-code) and should be billed by the performing laboratory with its CLIA number as required. Many payers consider novel biomarker assays investigational or have specific medical necessity criteria—verify payer policy prior to billing. Common denial reasons include: lack of documented medical necessity (no appropriate acute neurologic indication), testing outside allowable timeframe (e.g., long after injury when assay not indicated), use of incorrect specimen type (test specified for plasma), billing without CLIA certification, and duplicate testing without documentation. Venipuncture (e.g., CPT 36415) is frequently bundled and not separately payable when performed by the same lab; check payer rules for separate collection charges. Also confirm whether the payer requires use of the performing laboratory's billing (some payers deny when billed by the ordering provider instead of the reference lab).",
+  "documentation_requirements": "Medical record must include: ordering provider's signed order, clinical indication and signs/symptoms supporting medical necessity (e.g., mechanism of injury, time since injury, focal neurologic findings), specimen type (plasma), date/time of collection, assay name and result with numeric value and reference range, interpretation/comments if provided, and any subsequent imaging or disposition decisions linked to the result. Retain CLIA certification/documentation for the performing laboratory. If test is repeated, document the reason and clinical necessity for repeat testing.",
+  "common_modifiers": [
+    "90 - Reference laboratory (use when the service was performed by an outside/reference lab and payer accepts modifier 90)",
+    "91 - Repeat clinical diagnostic laboratory test (use when a repeat test is performed on the same patient and ordered to confirm or follow up a prior result; document rationale)",
+    "QW - CLIA waived test (only applicable if the specific GFAP assay is CLIA-waived; most CLEIA platforms are not waived, so QW usually does not apply)"
+  ],
+  "frequency_limitations": "Specific frequency limitations vary by payer; many payers limit use to a single acute test per head-injury event or per ED visit and may restrict testing to a defined time window after injury (commonly within 12–24 hours for acute TBI evaluation). Several commercial payers may consider routine or serial GFAP testing investigational; prior authorization is often recommended. Always check the individual payer's laboratory and biomarker policies and document medical necessity for repeats.",
+  "typical_settings": [
+    "Hospital emergency department (acute TBI/trauma evaluation)",
+    "Hospital outpatient laboratory and inpatient clinical laboratory",
+    "Reference or specialty clinical laboratory (performed by CLIA-certified external lab)",
+    "Neurology clinic or memory disorder center (when used as adjunctive biomarker in select cases)"
+  ]
+}

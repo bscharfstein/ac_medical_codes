@@ -1,0 +1,47 @@
+{
+  "code": "98971",
+  "short_description": "Nqhp ol dig assmt&mgmt 11-20",
+  "category": "Physical/Occupational Therapy & Speech-Language Pathology",
+  "detailed_description": "CPT 98971 is an asynchronous online digital evaluation and management service provided by a qualified nonphysician health care professional (NQHP), representing cumulative 11-20 minutes of review, assessment, and management activities over a 7-day period. It covers patient-initiated electronic communications (secure portal/messages) in which the NQHP provides clinical assessment, decision making, and management without a synchronous (real-time) interaction.",
+  "clinical_context": "This service is used to manage ongoing therapy, monitor symptoms or functional progress, and adjust home exercise programs or therapy plans remotely for patients receiving physical therapy, occupational therapy, or speech-language pathology services. It is intended to support continuity of care between in-person visits, triage problems, provide therapeutic guidance, and avoid unnecessary office or ED visits when clinically appropriate.",
+  "common_use_cases": [
+    "A physical therapist reviews patient-submitted video of gait and provides adjustments to a home exercise program and mobility precautions via secure portal over several messages totaling 11–20 minutes in one 7-day period.",
+    "An occupational therapist triages hand therapy progress — assessing pain, wound status, and range-of-motion updates sent by the patient and modifies splinting/care instructions over asynchronous communications.",
+    "A speech-language pathologist evaluates recorded swallowing or speech samples submitted by a caregiver and provides compensatory strategies and follow-up recommendations through secure messages.",
+    "Follow-up communication to monitor response to a recent change in therapeutic plan (e.g., progression of strengthening exercises) that requires review and clinical decision-making but not an immediate in-person visit."
+  ],
+  "example_scenarios": [
+    "A 58-year-old post-rotator-cuff repair patient texts two videos and symptom updates over five messages during a 7-day period. The physical therapist spends a total of 15 minutes across those messages assessing technique, altering exercise progression, and documenting instructions — bill 98971.",
+    "A 72-year-old stroke patient’s caregiver uploads audio and video samples of the patient’s speech over 3 days. The speech-language pathologist spends 12 minutes cumulatively evaluating and recommends modifications to therapy tasks and home practice — bill 98971."
+  ],
+  "related_diagnoses": [
+    "M54.5 - Low back pain",
+    "M25.5- (e.g., M25.561) - Pain in joint / knee pain",
+    "R47.01 - Aphasia",
+    "M62.81 - Muscle weakness (generalized)",
+    "I69.398 - Other sequelae of cerebrovascular disease (speech/language deficits)"
+  ],
+  "billing_considerations": "98971 is time-based and represents cumulative time over a 7-day period; it should not be billed for synchronous telehealth (do not append modifier 95). Many payers require the communication to be patient-initiated and will deny if the issue was addressed in an in-person/telehealth E/M within the previous 7 days or if the asynchronous service leads directly to an in-person/telehealth E/M within 24 hours or the next available appointment. Coverage and payment vary: commercial payers are likelier to reimburse than Medicare (payer policies differ), and some payers require documented patient consent and use of a secure platform. Common denials arise from lacking documentation of cumulative time, billing too frequently (outside the 7-day period rules), or billing when an in-person visit occurred for the same problem in the restricted timeframe.",
+  "documentation_requirements": "Document the date(s) of the digital communications, cumulative time spent by the NQHP during the 7-day period, nature of the patient’s complaints and submitted materials (e.g., video/audio/images), clinical assessment and medical decision-making, specific management actions (instructions, changes to plan of care, orders/referrals), confirmation that the service was patient-initiated (if required by payer), statement that the issue was not addressed in an E/M in the prior 7 days and did not lead to an in-person/telehealth E/M within 24 hours, and patient consent for electronic communications if required by payer or state law.",
+  "common_modifiers": [
+    {
+      "modifier": "None typical",
+      "when_to_apply": "These asynchronous digital E/M codes generally do not require a telehealth modifier (e.g., 95) because they are non‑synchronous. Do not routinely append 95."
+    },
+    {
+      "modifier": "25",
+      "when_to_apply": "Rarely used; only if a significant, separately identifiable E/M service was performed on the same day that is unrelated to the digital service — verify payer rules because the codes have restrictions relative to related E/Ms."
+    },
+    {
+      "modifier": "59 or X{EPSU}",
+      "when_to_apply": "Use only when necessary to indicate a distinct procedural service per payer guidance; avoid inappropriate use and follow payer-specific rules for distinctness."
+    }
+  ],
+  "frequency_limitations": "These CPT codes are time-based and intended to be reported once per 7-day period per patient per provider relationship for the cumulative time described; if cumulative time across a 7-day window reaches a higher code threshold, bill the appropriate code (e.g., 98970 for 5–10 minutes, 98971 for 11–20 minutes, 98972 for 21+ minutes). Payer medical necessity rules and coverage policies vary; verify commercial and Medicare policies (some payers may not cover these codes or may require preauthorization or documentation of patient consent).",
+  "typical_settings": [
+    "Outpatient rehabilitation clinic (PT/OT/SLP private practice)",
+    "Home health / home-based therapy programs (asynchronous follow-up communications)",
+    "Hospital outpatient therapy departments",
+    "Skilled nursing facility programs when allowed by payer policy and state scope-of-practice rules"
+  ]
+}

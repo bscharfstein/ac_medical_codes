@@ -1,0 +1,42 @@
+{
+  "code": "75563",
+  "short_description": "Card MRI w/stress img & dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 75563 describes a cardiac magnetic resonance imaging (MRI) study that includes pharmacologic stress perfusion imaging and rest perfusion imaging with use of intravenous contrast (gadolinium-based agent) plus interpretation and report. The service evaluates myocardial perfusion and ventricular morphology/function under stress and at rest, typically including cine imaging, perfusion sequences, and delayed enhancement when performed as part of the stress protocol.",
+  "clinical_context": "This exam is used to detect and localize myocardial ischemia and infarction, to assess myocardial viability, and to evaluate ventricular function under physiologic stress. It is commonly used when noninvasive ischemia testing (eg, exercise ECG, nuclear stress test, or stress echo) is inconclusive or contraindicated, or when superior anatomic/functional detail is needed for revascularization planning or complex cardiomyopathy assessment.",
+  "common_use_cases": [
+    "Evaluation of suspected ischemic heart disease in patients with chest pain and nondiagnostic prior stress testing",
+    "Assessment of myocardial viability and extent of infarction before coronary revascularization",
+    "Investigation of exertional symptoms in patients unable to exercise (pharmacologic stress)",
+    "Characterization of ischemia in patients with prior coronary artery disease and new/worsening symptoms",
+    "Differentiation of ischemic versus non-ischemic cardiomyopathy when perfusion/viability information will change management"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with atypical chest pain and an inconclusive nuclear stress test. The cardiologist orders a pharmacologic stress cardiac MRI with contrast to evaluate for inducible ischemia and scar.",
+    "A 70-year-old woman with prior inferior MI and multi-vessel CAD being evaluated for possible CABG. A stress/rest contrast cardiac MRI is ordered to determine viable myocardium and guide revascularization planning.",
+    "A 55-year-old patient with exertional dyspnea who cannot perform an exercise treadmill test due to severe osteoarthritis; pharmacologic stress cardiac MRI with contrast is requested to assess for ischemia and ventricular function."
+  ],
+  "related_diagnoses": [
+    "I20.9 - Angina pectoris, unspecified",
+    "I21.3 - ST elevation (STEMI) myocardial infarction of inferior wall",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I50.9 - Heart failure, unspecified",
+    "R07.9 - Chest pain, unspecified"
+  ],
+  "billing_considerations": "75563 is a comprehensive code that represents stress (pharmacologic) and rest cardiac MRI perfusion imaging with contrast and includes interpretation; do not bill lower-level cardiac MRI codes for the same encounter (check payer coding edits to avoid bundling denials). Gadolinium contrast agents are typically billed separately (HCPCS J-codes or as part of the hospital drug billing) and may require documentation of agent and dose. Monitor for payer-specific requirements such as prior authorization, LCDs that govern indications for advanced cardiac imaging, or limitations on repeated studies. Common denial reasons include lack of documented medical necessity (no symptoms or prior equivocal testing), failure to document the pharmacologic stress agent and monitoring, duplicate billing with other cardiac imaging codes, and missing consent/monitoring records. If performed in two components, use -26 (professional) and -TC (technical) appropriately per payer rules; many payers expect a single global billing by the performing facility when facility performs both technical and professional components.",
+  "documentation_requirements": "Medical record must include the clinical indication and relevant cardiac history, prior test results leading to need for stress MRI (eg, nondiagnostic stress ECG/nuclear test), informed consent for pharmacologic stress and contrast, type and dose of pharmacologic stress agent (eg, adenosine, regadenoson) with hemodynamic/ECG monitoring notes, name and amount of contrast agent administered, description of imaging sequences obtained (stress and rest perfusion, cine, delayed enhancement if performed), comparison studies if available, complete interpretive report with findings and impression relating to ischemia/scar/viability, and documentation of any complications or adverse reactions.",
+  "common_modifiers": [
+    "26 - Professional component (when only physician interpretation billed separately)",
+    "TC - Technical component (when facility bills only technical portion)",
+    "59 - Distinct procedural service (use cautiously; only when another separate, unrelated procedure is performed same day)",
+    "52 - Reduced services (if a limited or incomplete study is performed)",
+    "76/77 - Repeat procedure by same/another physician on same day (if a repeat is medically necessary)"
+  ],
+  "frequency_limitations": "There is no universal CPT-specified frequency limit, but payers (especially Medicare via local coverage determinations) often require documented medical necessity for repeats and may require prior authorization. Repeating stress perfusion imaging shortly after a prior adequate study is commonly denied unless there is a new clinical change (eg, new or worsening symptoms, new ECG changes, or post-intervention assessment). Many payers expect reasonable intervals (eg, generally not repeated for routine surveillance within 90 days) unless clinically justified.",
+  "typical_settings": [
+    "Hospital outpatient radiology or cardiac imaging center",
+    "Specialized outpatient MRI facility with cardiac capability",
+    "Academic medical center or tertiary care hospital",
+    "Cardiology practice with onsite MRI and appropriate monitoring capabilities"
+  ]
+}

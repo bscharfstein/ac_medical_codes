@@ -1,0 +1,41 @@
+{
+  "code": "78226",
+  "short_description": "Hepatobiliary system imaging",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78226 describes hepatobiliary scintigraphic imaging performed with pharmacologic intervention (for example, cholecystokinin [CCK] stimulation or morphine provocation). It covers a nuclear medicine HIDA (hepatobiliary iminodiacetic acid) study in which a radiotracer is administered and a drug is given during the exam to assess gallbladder function (e.g., ejection fraction) or to evaluate cystic duct patency.",
+  "clinical_context": "This service is used to evaluate gallbladder physiology and biliary tract function when structural imaging (ultrasound, CT) is nondiagnostic or when functional information is required—commonly to assess suspected biliary dyskinesia, to measure gallbladder ejection fraction after CCK stimulation, or to determine cystic duct obstruction using morphine provocation. The results help guide management decisions such as conservative therapy, further diagnostic testing, or cholecystectomy.",
+  "common_use_cases": [
+    "Suspected biliary dyskinesia after RUQ pain with nondiagnostic ultrasound — CCK-stimulated HIDA to measure gallbladder ejection fraction.",
+    "Non-visualization of the gallbladder on baseline HIDA study — morphine provocation to assess cystic duct patency (differentiate acute cholecystitis from cystic duct obstruction).",
+    "Functional assessment pre- or post-cholecystectomy in patients with ongoing biliary-type pain when functional cause is suspected.",
+    "Evaluation of intermittent biliary colic when other imaging modalities are normal but symptomatic history suggests functional gallbladder disorder."
+  ],
+  "example_scenarios": [
+    "A 35-year-old woman with recurrent post-prandial right upper quadrant pain and normal RUQ ultrasound is referred for a CCK-stimulated HIDA scan to measure gallbladder ejection fraction and assess for biliary dyskinesia.",
+    "A 48-year-old man presents with acute RUQ pain; an initial HIDA fails to visualize the gallbladder after standard imaging time. Morphine is administered during the study to determine whether the cystic duct is obstructed (to help confirm acute cholecystitis).",
+    "A patient with intermittent biliary-type pain after fatty meals and nondiagnostic ultrasound undergoes pharmacologic-stimulated hepatobiliary imaging to assess gallbladder emptying before surgical referral."
+  ],
+  "related_diagnoses": [
+    "R10.11 — Right upper quadrant pain",
+    "K81.0 — Acute cholecystitis",
+    "K81.1 — Chronic cholecystitis",
+    "K80.2x — Cholelithiasis (gallstones) with/without complications (example: symptomatic cholelithiasis)",
+    "K82.8 / biliary dyskinesia / functional gallbladder disorder (use payer-preferred code for functional biliary disorder)"
+  ],
+  "billing_considerations": "78226 is a nuclear medicine procedure code and may be reported with professional (26) and technical (TC) component modifiers when services are split. Payers may require documentation of prior ultrasound or clinical history supporting medical necessity (e.g., biliary colic, nondiagnostic ultrasound). Common denials arise from lack of sufficient clinical indication (billing for HIDA with CCK for nonspecific abdominal pain without prior imaging or documentation), incorrect use of modifiers (double-billing 26/TC without appropriate split billing), or inappropriate unbundling with other nuclear medicine hepatic or abdominal studies. Prior authorization is often required for functional hepatobiliary studies for elective indications (biliary dyskinesia) by some commercial plans.",
+  "documentation_requirements": "Medical record must include: specific clinical indication and symptoms (onset, pattern, relation to meals), prior relevant imaging results (e.g., ultrasound), reason for pharmacologic intervention (CCK vs morphine) and protocol used, radiopharmaceutical name and dose, administration times, infusion or bolus details, imaging acquisition times and sequence, measured gallbladder ejection fraction (if CCK used) with method of calculation, interpreting physician report and signature, and if applicable, split billing documentation (TC vs 26) and any prior authorization/approval.",
+  "common_modifiers": [
+    "26 — Professional component: when billing only the interpreting physician's service",
+    "TC — Technical component: when billing the facility or equipment/staff portion",
+    "59 — Distinct procedural service (used rarely when another unrelated procedure is performed on same day; use with caution and follow payer guidance)",
+    "52 — Reduced services (if test is partially completed or limited due to patient factors)",
+    "76 / 77 — Repeat procedure by same/another physician (for repeat HIDA studies when clinically necessary)"
+  ],
+  "frequency_limitations": "Frequency limits vary by payer. Medicare and many commercial plans consider CCK-stimulated HIDA medically necessary for biliary dyskinesia but may limit repeat testing without new/worsening symptoms or interval clinical change; prior authorization may be required for elective repeat studies. Routine repeat HIDA within a short interval (e.g., <3 months) is often denied absent clear clinical justification.",
+  "typical_settings": [
+    "Hospital outpatient imaging / nuclear medicine department",
+    "Freestanding nuclear medicine or outpatient imaging center",
+    "Inpatient hospital (nuclear medicine service for urgent evaluation of suspected acute cholecystitis)",
+    "Emergency department with available nuclear medicine capability"
+  ]
+}

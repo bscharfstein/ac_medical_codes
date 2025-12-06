@@ -1,0 +1,47 @@
+{
+  "code": "0469U",
+  "short_description": "Rare ds whl gen seq ftl samp",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0469U is a proprietary laboratory analysis (PLA) code that describes whole genome sequencing (WGS) performed on a fetal sample for evaluation of suspected rare genetic disorders. The code covers sequencing, bioinformatic analysis, and clinical interpretation/reporting of genomic variants from fetal-derived specimens (for example amniotic fluid, chorionic villus sampling, or fetal tissue).",
+  "clinical_context": "This test is used in the prenatal diagnostic setting when a fetus has structural anomalies on ultrasound, non‑diagnostic prior genetic testing (e.g., karyotype and chromosomal microarray), a strong family history of a genetic disorder, or other clinical indications suggesting an underlying monogenic or complex rare disorder. WGS can detect single nucleotide variants, small indels, and—depending on the laboratory pipeline—some structural variants and copy number changes, and therefore plays a role when broader genomic analysis is needed to establish a diagnosis, guide pregnancy management, and inform recurrence risk counseling.",
+  "common_use_cases": [
+    "Fetal structural anomalies on ultrasound (multiple anomalies or complex anomalies) after non-diagnostic karyotype and chromosomal microarray",
+    "Unexplained fetal hydrops or severe growth restriction without an identified chromosomal abnormality",
+    "Positive family history of a known or suspected rare monogenic disorder with concern for fetal involvement",
+    "Fetus with non-specific but severe phenotype where targeted panels were non-diagnostic and broader genomic analysis is needed"
+  ],
+  "example_scenarios": [
+    "28-year-old G2P1 with 20-week ultrasound demonstrating ventriculomegaly and cardiac defect; karyotype and CMA were normal — clinician orders fetal whole genome sequencing (0469U) on amniotic fluid to search for monogenic causes.",
+    "Pregnant patient presents with fetal non-immune hydrops at 22 weeks; prior targeted metabolic and infectious testing negative — fetal WGS (0469U) is requested on chorionic villus sample to evaluate for genetic etiologies.",
+    "Family with a previously affected child with a presumed genetic syndrome but no molecular diagnosis; prenatal ultrasound in current pregnancy shows limb anomalies — fetal WGS (0469U) ordered to attempt definitive diagnosis and guide counseling."
+  ],
+  "related_diagnoses": [
+    "Fetal structural anomalies identified on prenatal ultrasound (e.g., multiple congenital anomalies)",
+    "Unexplained fetal hydrops or intrauterine growth restriction suspected to have genetic etiology",
+    "Strong family history of a genetic disorder or known pathogenic variant in a parent",
+    "Non-diagnostic prior genetic testing such as normal karyotype and chromosomal microarray with ongoing diagnostic uncertainty"
+  ],
+  "billing_considerations": "0469U is a PLA/U-code for a specific laboratory's whole genome sequencing test. Payers vary widely in coverage; many require prior authorization and documentation of medical necessity (often after karyotype/CMA and sometimes targeted panels are non-diagnostic). Common denial reasons include lack of prior authorization, insufficient documentation of prenatal ultrasound or prior negative testing, use of an incorrect specimen type, and testing for screening rather than diagnostic intent. Because this is a lab test, modifier 26/TC are generally not applicable; when the ordering provider bills but an external reference lab performs the test, some payers require modifier 90 or billing by the performing lab. Confirm payer policy for PLA/U‑codes—some payers map proprietary tests to molecular pathology CPT codes or deny PLA codes if policy does not recognize them.",
+  "documentation_requirements": "Medical record should include: clinical indication and reason for WGS (detailed ultrasound findings or clinical summary), prior genetic test results (karyotype, CMA, targeted panels) showing non-diagnostic results, signed informed consent for genomic testing (including discussion of incidental/secondary findings if applicable), evidence of genetic counseling, specimen type and collection date, maternal cell contamination assessment (if relevant), and the laboratory report with variant classification, interpretation, and recommended follow-up.",
+  "common_modifiers": [
+    {
+      "modifier": "90",
+      "when_to_use": "Reference (outside) laboratory — used when the billing provider is different from the performing lab and payer requires indication of reference lab testing."
+    },
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic test — used in limited situations when an immediate repeat of the same test is clinically necessary; check payer policy as many molecular tests do not accept 91 for sequencing."
+    },
+    {
+      "modifier": "59",
+      "when_to_use": "Distinct procedural service — rarely applicable for lab molecular tests; only used when another procedure or service is legitimately distinct and payer allows modifier for that scenario."
+    }
+  ],
+  "frequency_limitations": "Many payers restrict WGS to a single diagnostic episode and require that less comprehensive tests (karyotype, chromosomal microarray, targeted gene panels) were performed and non-diagnostic first. Prior authorization is commonly required; repeat WGS on the same fetus is typically not covered unless there is new, documented clinical justification. Medicare coverage is limited and varies by Medicare Administrative Contractor and local policy—verify prior to billing.",
+  "typical_settings": [
+    "Maternal-fetal medicine / prenatal diagnostic clinics (ordering and specimen collection)",
+    "Reference CLIA-certified molecular/genomics laboratories (performing and reporting the test)",
+    "Academic medical centers with prenatal genetics programs",
+    "Genetics counseling clinics involved in prenatal diagnostic workup"
+  ]
+}

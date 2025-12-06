@@ -1,0 +1,40 @@
+{
+  "code": "32553",
+  "short_description": "Ins mark thor for rt perq",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 32553 describes percutaneous insertion of one or more thoracic fiducial markers or localization devices placed to mark a thoracic lesion (right side) to guide radiation therapy. The procedure is performed under imaging guidance (CT/fluoroscopy/ultrasound) and may be used to facilitate image-guided or stereotactic radiation delivery.",
+  "clinical_context": "Fiducial/marker placement in the chest is performed to improve target localization for image-guided radiation therapy (IGRT) or stereotactic body radiotherapy (SBRT) for lung tumors, metastatic nodules, or other thoracic lesions that move with respiration. Accurate marker placement reduces setup uncertainty, allows smaller planning target volume (PTV) margins, and can improve tumor dose delivery while sparing normal tissue.",
+  "common_use_cases": [
+    "Pre-radiation placement of fiducial markers for SBRT to a peripheral or central lung primary tumor",
+    "Marker placement for image-guided treatment of a solitary pulmonary metastasis prior to stereotactic ablative radiotherapy",
+    "Localization markers placed in/near a mediastinal or hilar lesion to facilitate daily image guidance for conformal RT",
+    "Placement of markers when tumor motion is significant and internal fiducials will be used for respiratory gating or tracking"
+  ],
+  "example_scenarios": [
+    "A 72-year-old with a 2.5 cm right upper lobe primary lung tumor deemed medically inoperable is scheduled for SBRT. Under CT guidance, the interventional radiologist places three percutaneous fiducial markers around the lesion to allow respiratory motion tracking during radiation delivery; CPT 32553 (right side) is reported.",
+    "A 58-year-old with a solitary 1.8 cm right lower lobe pulmonary metastasis from colorectal cancer is planned for stereotactic radiotherapy. Percutaneous marker placement is performed to localize the lesion for daily image guidance before simulation and treatment.",
+    "A patient with a right-sided hilar mass with significant respiratory motion undergoes percutaneous insertion of thoracic markers to assist with gating and reduce PTV margins during definitive radiotherapy."
+  ],
+  "related_diagnoses": [
+    "C34.11 - Malignant neoplasm of upper lobe, right bronchus or lung",
+    "C34.31 - Malignant neoplasm of lower lobe, right bronchus or lung",
+    "C78.01 - Secondary malignant neoplasm of right lung",
+    "Z94.89 - Transplanted organ and tissue status (if relevant to planning) / or R91.8 for other nonspecific abnormal results of lung imaging when biopsy not performed",
+    "D49.1 - Neoplasm of unspecified behavior of respiratory system"
+  ],
+  "billing_considerations": "Confirm payer policy: some payers consider percutaneous fiducial/marker placement part of the radiation therapy planning/simulation global package and may not pay separately; others allow separate billing. Imaging guidance (e.g., CT guidance) and conscious sedation/analgesia may be billed separately if documentation supports and payer allows (use proper imaging guidance CPT codes). Watch for bundling with radiation simulation (CPT 77280-77295 or facility-based simulation codes) and with subsequent radiation delivery codes; verify whether the marker placement is considered a separate, medically necessary procedure. Common denials occur for lack of medical necessity documentation, lack of distinct procedure documentation from simulation, missing imaging guidance documentation, or for claims submitted without appropriate modifiers or for noncovered indications.",
+  "documentation_requirements": "Procedure note specifying indication and medical necessity (why markers are required), informed consent, number and precise location of markers placed, laterality (right), imaging modality used for guidance, name(s) of devices placed (type/size/lot if required), anesthesia/sedation used, any immediate complications and management, post-procedure imaging confirming marker position, and correlation to upcoming radiation treatment plan/simulation. If separate imaging guidance or sedation codes are billed, include explicit documentation supporting those services.",
+  "common_modifiers": [
+    "RT (Right) — to indicate right-sided procedure when payer requires laterality modifier",
+    "59 or XS — to indicate a distinct procedural service when the fiducial placement is separate from other procedures performed same day (use carefully per payer guidance)",
+    "26/TC — if components of imaging or interpretation are separated into professional (26) and technical (TC) components (rare for interventional placement but may apply to billed imaging services)",
+    "GA/GZ/GB — when there is specific payer preauthorization or reason for waiver of liability (use when applicable)"
+  ],
+  "frequency_limitations": "No universal CPT frequency limit, but payers often require documentation of medical necessity for initial and repeat placements. Repeat marker placement may be denied unless there is documented marker migration, loss, infection, or placement for a new target lesion. Medicare/local coverage determinations (LCDs) or private payer policies may limit payment if the service is considered part of the radiation therapy global package.",
+  "typical_settings": [
+    "Hospital outpatient interventional radiology suite",
+    "Ambulatory surgery center (ASC) with imaging capability",
+    "Radiology department with CT/fluoroscopy guidance",
+    "Cancer center or facility performing image-guided radiation therapy planning"
+  ]
+}

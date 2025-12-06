@@ -1,0 +1,39 @@
+{
+  "code": "A9532",
+  "short_description": "\"I125 serum albumin, dx\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS code A9532 is a HCPCS A‑code for the diagnostic radiopharmaceutical I‑125 labeled human serum albumin (I‑125 serum albumin) supplied for diagnostic nuclear medicine procedures. It specifically represents the radiolabeled albumin material used to measure plasma or blood volume and other physiologic blood‐pool studies, billed separately from the imaging or interpretation service.",
+  "clinical_context": "I‑125 serum albumin is used in nuclear medicine to measure plasma volume, total blood volume (when combined with red cell labeling), and to assess intravascular protein distribution in conditions that affect intravascular volume or protein loss. These studies help guide management in patients with suspected hypovolemia/dehydration, polycythemia or anemia evaluation, severe edema/nephrotic syndrome, or complex fluid management in heart failure and burn/trauma patients.",
+  "common_use_cases": [
+    "Plasma volume study to quantify intravascular volume in a patient with suspected dehydration or hypovolemia prior to major surgery.",
+    "Assessment of plasma volume in a patient with polycythemia to determine whether increased hemoglobin/hematocrit is due to true red cell mass increase versus reduced plasma volume.",
+    "Evaluation of protein/albumin distribution in nephrotic syndrome or protein‑losing enteropathy when hypoalbuminemia and edema are present.",
+    "Research studies or specialized physiologic testing that require a radiolabeled plasma protein tracer to measure vascular compartment size."
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old male with heart failure and worsening peripheral edema—physician orders a plasma volume determination using I‑125 serum albumin to help distinguish fluid overload from hypoalbuminemia‑driven edema before adjusting diuretics.",
+    "A 45‑year‑old female with elevated hematocrit is referred for differentiation of true polycythemia vs. relative hemoconcentration; an I‑125 serum albumin plasma volume study is performed to quantify plasma volume.",
+    "A 30‑year‑old patient with nephrotic syndrome and severe hypoalbuminemia undergoes an I‑125 serum albumin study to assess intravascular protein loss and guide albumin replacement strategy."
+  ],
+  "related_diagnoses": [
+    "E86.0 - Dehydration",
+    "D45 - Polycythemia vera (or use D50/D60 series for anemia depending on context)",
+    "I50.9 - Heart failure, unspecified",
+    "N04.9 - Nephrotic syndrome with unspecified morphologic changes",
+    "R60.0/R60.9 - Localized/generalized edema"
+  ],
+  "billing_considerations": "A9532 is a supply/radiopharmaceutical code billed in addition to the diagnostic procedure CPT for the nuclear medicine study; the radiopharmaceutical is usually billed separately from the CPT code for image acquisition and interpretation. Payers vary in coverage — some Medicare Administrative Contractors and commercial payers require demonstration of medical necessity for plasma/blood volume studies and may deny if the indication is vague or duplicative. Common denials occur for lack of documented indication, failure to link the A‑code to the corresponding procedure or diagnosis, or when the radiopharmaceutical is incorrectly billed with bundled services (e.g., when the provider bills the imaging CPT that already includes the radiopharmaceutical under a global payment). Check payer policies for whether A‑codes for radiopharmaceuticals are payable in the setting billed (office vs. facility) and whether preauthorization is required.",
+  "documentation_requirements": "Record must include a physician order with clinical indication and relevant diagnosis, consent if required, radiopharmaceutical administration record (dose, activity in MBq or mCi, lot/batch number, expiration, route/site, date/time of administration), patient weight/height if required for volume calculations, procedure report with methodology and results, and correlation of findings to the diagnosis. If used for research/investigational purposes, documentation of IRB/consent and Q0/Q1 assignment (if applicable) is required.",
+  "common_modifiers": [
+    "26 (Professional component) - applies to the interpretation CPT when rendering physician bills separately for interpretation; not applied to the A‑code itself but commonly used on the associated CPT.",
+    "TC (Technical component) - applies to the technical portion of the nuclear medicine procedure when billed separately by a facility; again, typically used on the CPT for the study rather than A9532.",
+    "59 or XE/XS (Distinct procedural service) - rarely used if two unrelated procedures are performed the same day and payer requires distinction; must be supported by documentation showing distinct services."
+  ],
+  "frequency_limitations": "There is no universally published numeric frequency limit for A9532, but Medicare and commercial payers expect studies to be medically necessary and reasonably spaced; repeated plasma volume studies are frequently reviewed for necessity. Some payers require prior authorization for repeat or surveillance studies and may consider serial measurements investigational without clear clinical indications.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department",
+    "Freestanding nuclear medicine or imaging center",
+    "Physician office (when nuclear medicine services are provided in‑office and payer allows billing of radiopharmaceuticals)",
+    "Academic/research institutions performing physiologic blood‑pool studies"
+  ]
+}

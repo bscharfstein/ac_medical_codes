@@ -1,0 +1,41 @@
+{
+  "code": "0393U",
+  "short_description": "Neu prksn msfl a-syncln prtn",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0393U is a proprietary laboratory (PLA/U) code for an assay that detects misfolded alpha-synuclein protein associated with synucleinopathies. The test typically uses a seed-amplification platform (for example, RT-QuIC or similar) on cerebrospinal fluid or other validated biospecimens to identify abnormal alpha-synuclein aggregates that support a diagnosis of Parkinson disease spectrum disorders.",
+  "clinical_context": "This assay is performed when a clinician suspects a synucleinopathy (Parkinson disease, dementia with Lewy bodies, multiple system atrophy) and needs objective biomarker evidence to increase diagnostic confidence or to differentiate synucleinopathies from other neurodegenerative disorders (for example, tauopathies). It is used as an adjunct to clinical examination, imaging, and other laboratory testing to guide diagnosis, prognosis, and in some settings, enrollment in clinical trials.",
+  "common_use_cases": [
+    "Evaluation of a patient with progressive parkinsonism to support a diagnosis of Parkinson disease versus an alternative cause",
+    "Assessment of a patient with early cognitive impairment and visual hallucinations when dementia with Lewy bodies is in the differential",
+    "Workup of REM sleep behavior disorder (prodromal synucleinopathy) to identify early alpha-synuclein pathology",
+    "Differentiation between synucleinopathies (PD, DLB, MSA) and non-synuclein neurodegenerative disorders such as progressive supranuclear palsy or Alzheimer disease"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with 2 years of unilateral resting tremor, bradykinesia and rigidity where clinical features are indeterminate; physician orders the alpha-synuclein seed-amplification assay on CSF to support Parkinson disease diagnosis.",
+    "A 70-year-old patient with rapidly progressive dementia, visual hallucinations and parkinsonism; clinician orders the assay to help distinguish dementia with Lewy bodies from Alzheimer disease.",
+    "A 58-year-old patient with longstanding REM sleep behavior disorder and subtle motor slowing — the clinician orders the alpha-synuclein assay for prodromal marker information and potential clinical trial eligibility."
+  ],
+  "related_diagnoses": [
+    "G20 - Parkinson disease",
+    "G31.83 - Dementia with Lewy bodies",
+    "G23.2 - Multiple system atrophy",
+    "G21.9 - Secondary parkinsonism, unspecified",
+    "R40.2* or R41.* (when cognitive changes/delirium are primary concerns) — use appropriate cognitive impairment codes as indicated"
+  ],
+  "billing_considerations": "0393U is a PLA (U) code and payer recognition/coverage varies. Some payers (including Medicare contractors) may consider it investigational or have local coverage determinations; prior authorization or medical necessity documentation may be required. Because PLA codes are newer, some commercial payers may require the lab to bill as an HCPCS code or via claims routing specific to reference labs. Common denial reasons include: test billed without appropriate diagnosis or indication, lack of CLIA certification for performing lab, submitting the code for an unsupported specimen type, or billing too frequently. Verify whether the payer requires submission of genetic/molecular testing documentation or special billing instructions, and confirm if the payer permits separation of professional/technical components (26/TC) for this specific PLA code.",
+  "documentation_requirements": "Medical record must include: specific clinical indication and signs/symptoms (e.g., parkinsonism, REM sleep behavior disorder, dementia with visual hallucinations), relevant neurologic exam findings, results of prior diagnostic studies (brain imaging, DAT-SPECT if done), the ordering provider's rationale for the test, specimen source and collection details (CSF vs. other validated sample), CLIA-certified lab performing the assay, and the lab report including methodology, result interpretation, and limitations. For payer audits, retain pre-authorization/coverage decision documentation when obtained.",
+  "common_modifiers": [
+    "26 - Professional component (only if payer requires separation of professional component and accepts modifier for this PLA code)",
+    "TC - Technical component (same guidance as modifier 26; many labs submit the full service without 26/TC split)",
+    "59 - Distinct procedural service (rare; use only if test is truly distinct and payer requires it)",
+    "91 - Repeat clinical diagnostic laboratory test (use when clinically necessary repeat testing is performed within a short time frame)",
+    "QW - CLIA waived test (unlikely to apply for this complex molecular assay, included for completeness if a specific implementation is CLIA-waived)"
+  ],
+  "frequency_limitations": "There is no universal CMS national coverage frequency for 0393U; payers set their own frequency/medical necessity policies. Common practice: one baseline diagnostic test per diagnostic episode; repeat testing usually only when clinically indicated (change in presentation, treatment decision, or research enrollment). Because many payers view the assay as specialized, prior authorization or demonstration of medical necessity (documented progressive symptoms or equivocal diagnosis) is often required to avoid denial.",
+  "typical_settings": [
+    "Reference laboratory / specialized molecular diagnostic laboratory",
+    "Hospital outpatient laboratory (academic medical center)",
+    "Neurology clinic affiliated with a CLIA-certified lab",
+    "Tertiary care centers participating in neurodegenerative disease research or clinical trials"
+  ]
+}

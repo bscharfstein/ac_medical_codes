@@ -1,0 +1,40 @@
+{
+  "code": "71111",
+  "short_description": "X-ray exam of ribs/chest",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 71111 is a radiographic (X-ray) procedure code used to report diagnostic imaging of the ribs (and adjacent chest structures as clinically indicated). The code represents a plain film study obtained to visualize rib anatomy for fracture, malalignment, lytic/blastic lesions, or other osseous and adjacent chest pathology; the exact number of views and laterality should be verified in the CPT descriptor and the radiology report.",
+  "clinical_context": "Rib radiographs are ordered when there is focal chest wall pain, trauma, suspected rib fracture, or localized bony abnormality identified on physical exam or other imaging. This exam helps confirm or exclude rib fractures, evaluate for complications (e.g., pneumothorax), assess healing, and guide further management (immobilization, analgesia, or additional imaging such as chest radiograph, CT, or bone scan). It is commonly used in emergency, urgent care, and outpatient settings.",
+  "common_use_cases": [
+    "Acute chest wall trauma with focal point tenderness after a fall or blunt force (suspected rib fracture)",
+    "Localized rib pain after coughing or minor injury where fracture or costochondral injury is suspected",
+    "Evaluation of focal bony lesion or chronic localized rib pain to look for lytic or sclerotic changes",
+    "Follow-up radiograph to document healing or alignment of previously diagnosed rib fracture (with documentation of medical necessity)"
+  ],
+  "example_scenarios": [
+    "A 45-year-old male presents to the ED after a motor vehicle collision with left-sided chest wall tenderness; clinician orders a rib radiograph to evaluate for fractures and associated complications.",
+    "A 70-year-old female with osteoporosis reports acute onset right-sided rib pain after coughing; a focused rib X-ray is performed to assess for a possible stress fracture.",
+    "A 55-year-old patient with known lung malignancy has new focal rib pain; a rib series is obtained to evaluate for metastatic bony lesion versus pathologic fracture."
+  ],
+  "related_diagnoses": [
+    "Rib fracture / traumatic injury to the ribs (e.g., S22.3-- fracture of one or more ribs) — specify laterality and encounter (initial/follow-up)",
+    "Chest wall contusion or strain (e.g., S20.2xx) / costochondral injury",
+    "Unspecified chest pain (e.g., R07.9) when localized to the rib/chest wall",
+    "Pathologic fracture or osseous lesion (e.g., M84.- for pathologic fracture, or C79.5 for secondary malignant neoplasm of bone if metastasis suspected)"
+  ],
+  "billing_considerations": "Verify payer-specific CPT descriptor for exact view/laterality requirements. Radiology codes commonly have separate professional (26) and technical (TC) components; bill appropriately if only one component is furnished. Many payers will bundle rib radiographs with a chest radiograph (CPT 71045/71046/71010) if performed at the same encounter — check payer bundling rules. Common denials arise from lack of documented medical necessity, missing physician order, duplicate imaging, or billing both rib series and chest films without justification. When repeat imaging is performed (e.g., repeat study for technical failure), use proper modifiers (76/77) and document reason. Some commercial payers require prior authorization or limit frequency — check payer policies and local coverage determinations.",
+  "documentation_requirements": "Must include a dated/legible written or electronic order with clinical indication, signs/symptoms, and suspected diagnosis; provider documentation of focal exam findings (tenderness, mechanism of injury); laterality and number of views obtained; comparison films if used; radiology technologist log of images acquired; official radiologist report signed/electronically authenticated; and documentation supporting medical necessity for repeats or follow-up imaging.",
+  "common_modifiers": [
+    "26 — Professional component (use when billing only the interpreting physician portion)",
+    "TC — Technical component (use when billing only the facility/technical portion)",
+    "RT / LT — Right or Left (use when laterality applies and payer requires laterality reporting)",
+    "76 / 77 — Repeat procedure by same provider (76) or another provider (77) when repeat imaging is necessary and documented",
+    "59 or X{EPSU} — Distinct procedural service (rare; only when another distinct radiographic service is performed and clinical documentation supports that it is separate and not bundled)"
+  ],
+  "frequency_limitations": "No universal Medicare frequency edit specific to this code, but payers commonly deny repetitive imaging without clear new clinical indication; repeats within a short interval (24–72 hours) require documentation of change in clinical status or technical failure. Some commercial insurers or imaging networks may require prior authorization for multiple imaging studies or for imaging for chronic, non-acute complaints; check local coverage determinations and payer medical necessity guidelines.",
+  "typical_settings": [
+    "Hospital emergency department / hospital outpatient radiology",
+    "Freestanding outpatient radiology or imaging center",
+    "Physician office / clinic with on-site radiography (urgent care, orthopedic or primary care offices)",
+    "Ambulatory surgery center (if pre/post-operative evaluation of chest wall is indicated)"
+  ]
+}

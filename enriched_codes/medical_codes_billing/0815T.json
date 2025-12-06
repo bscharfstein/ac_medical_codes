@@ -1,0 +1,40 @@
+{
+  "code": "0815T",
+  "short_description": "Us rems b1 dns hips plvs/spi",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "Category III CPT 0815T describes an ultrasound-based REMS (Radiofrequency Echographic Multi‑Spectrometry) examination performed to assess skeletal status/bone density of the hip, pelvis and/or spine with real‑time image acquisition and generation of quantitative bone health metrics (e.g., T‑score/Z‑score or device‑specific indices). This is a temporary tracking code for a specific ultrasound densitometry procedure distinct from DXA and requires specialized REMS equipment and software for acquisition and analysis.",
+  "clinical_context": "REMS ultrasound bone status testing is used to evaluate bone quality and estimate fracture risk in patients being screened for osteoporosis or monitored during osteoporosis therapy, particularly when DXA is unavailable, contraindicated, or when a radiation‑free alternative is preferred. It plays a role in diagnosis, therapeutic monitoring, and fracture‑risk assessment alongside clinical risk factors and other imaging/lab data.",
+  "common_use_cases": [
+    "Osteoporosis screening in older adults or postmenopausal women when a radiation‑free alternative is requested or DXA is not accessible",
+    "Monitoring response to osteoporosis pharmacotherapy when baseline REMS or alternative imaging was used",
+    "Assessment of patients with contraindications to DXA (e.g., pregnancy or inability to tolerate DXA positioning)",
+    "Adjunctive evaluation of bone status in patients with previous inconclusive or technically limited DXA studies (e.g., spinal artifacts)",
+    "Research or clinical registry use to collect performance data for new bone imaging technologies"
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old postmenopausal woman with vertebral compression fracture history requires baseline bone density assessment but has spinal hardware causing unreliable DXA readings; provider orders REMS ultrasound of the lumbar spine and hips (0815T) to quantify bone status.",
+    "A 55‑year‑old woman starting bisphosphonate therapy needs baseline and follow‑up bone density monitoring; facility performs REMS examination of hips/pelvis/spine as an alternative to DXA due to equipment availability.",
+    "A 30‑year‑old pregnant patient with risk factors for low bone mass presents for evaluation; clinician chooses REMS ultrasound (no ionizing radiation) to assess hip and spine bone status."
+  ],
+  "related_diagnoses": [
+    "M81.0 — Age‑related osteoporosis without current pathological fracture",
+    "M80.* — Osteoporosis with current pathological fracture (use appropriate 4th/5th character for site and laterality)",
+    "Z13.820 — Encounter for screening for osteoporosis",
+    "M85.8 — Other disorders of bone density and structure (e.g., secondary low bone mass)"
+  ],
+  "billing_considerations": "0815T is a Category III (temporary) CPT code intended for technology tracking; reimbursement and coverage vary widely. Many commercial payers and Medicare may consider REMS investigational or not medically necessary; verify payer policy before billing. Do not bill 0815T in addition to a DXA (77080/77081) for the same anatomical site on the same date unless payer allows separate payment — this is often considered duplicative. Common denials are for lack of medical necessity, using the code as a routine replacement for covered DXA without policy support, or missing required documentation. If the facility and provider split professional and technical components, check whether the payer accepts 0815T with 26/TC or requires single claim submission.",
+  "documentation_requirements": "Medical record should include: clinical indication and relevant risk factors; ordering provider’s signed order; site(s) imaged (hip, pelvis, spine); device/manufacturer and software version (REMS system); date/time and performer; image documentation and numeric output results (T‑score/Z‑score or device index); comparison with prior bone studies if available; explicit interpretation and clinical impression relating results to management (e.g., diagnosis, treatment recommendation). If performed as investigational or under protocol, include signed informed consent and study/protocol identifiers.",
+  "common_modifiers": [
+    "26 — Professional component (use if billing only the physician interpretation when technical component billed separately)",
+    "TC — Technical component (use if facility bills only equipment/technologist portion)",
+    "59 or XU — Distinct procedural service (rare; only when REMS is a separate and distinct service from other imaging on same date and meets modifier policy)",
+    "GY — Item or service statutorily excluded, does not meet definition of any Medicare benefit (use only per payer guidance if denials expected)"
+  ],
+  "frequency_limitations": "There is no universally accepted REMS frequency policy equivalent to DXA; many payers will apply DXA frequency rules (commonly every 24 months for routine screening, more frequent testing allowed for monitoring when medically necessary). Because 0815T is Category III, some payers will deny as experimental; obtain prior authorization and document medical necessity for testing intervals shorter than typical screening intervals.",
+  "typical_settings": [
+    "Hospital outpatient imaging center",
+    "Physician office with specialized REMS equipment",
+    "Ambulatory imaging center / freestanding bone densitometry clinic",
+    "Research institutions or clinical trial sites using REMS for investigational purposes"
+  ]
+}

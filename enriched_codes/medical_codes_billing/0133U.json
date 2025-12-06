@@ -1,0 +1,40 @@
+{
+  "code": "0133U",
+  "short_description": "Hered prst8 ca rltd do 11",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0133U is a Proprietary Laboratory Analysis (PLA) code that describes a multi-gene germline genetic test panel for hereditary prostate cancer risk covering 11 genes. The assay analyzes a specified set of genes associated with inherited predisposition to prostate cancer to detect pathogenic or likely pathogenic variants (and usually clinically significant copy-number changes) used for risk assessment and clinical decision-making.",
+  "clinical_context": "This test is used when there is suspicion of an inherited predisposition to prostate cancer — for example, in men with early-onset disease, strong family history of prostate or related cancers (breast, ovarian, pancreatic), or metastatic/advanced disease where germline results may affect therapy (e.g., PARP inhibitor eligibility). Results inform genetic counseling, cascade testing of family members, enhanced screening/surveillance, and sometimes treatment selection.",
+  "common_use_cases": [
+    "Men diagnosed with prostate cancer at a young age (commonly <55 years) to evaluate hereditary risk",
+    "Patients with metastatic or castration‑resistant prostate cancer to identify germline variants that may influence targeted therapy eligibility",
+    "Individuals with multiple family members affected by prostate, breast, ovarian, or pancreatic cancer to determine familial cancer risk",
+    "Unaffected individuals from a family with a known pathogenic prostate-cancer–associated variant for cascade testing and preventive planning"
+  ],
+  "example_scenarios": [
+    "A 48-year-old man with newly diagnosed prostate adenocarcinoma and a family history of prostate cancer in his father and paternal uncle — the clinician orders an 11-gene hereditary prostate cancer panel to identify germline variants that may explain familial clustering and inform relatives.",
+    "A 67-year-old man with metastatic castration-resistant prostate cancer who is being evaluated for targeted therapy; germline testing with the 11-gene panel is ordered to identify pathogenic variants (e.g., BRCA2) that could support use of PARP inhibitors and prompt family testing.",
+    "An unaffected 40-year-old male whose brother was found to carry a known pathogenic variant in a prostate-cancer–associated gene; the brother’s clinician orders the 11-gene germline test for cascade testing to determine the patient’s risk and need for earlier surveillance."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "Z80.42 - Family history of malignant neoplasm of prostate",
+    "Z85.46 - Personal history of malignant neoplasm of prostate",
+    "R97.2 - Elevated prostate specific antigen [PSA]",
+    "Z15.09 - Genetic susceptibility to other malignant neoplasms (used when genetic predisposition is being assessed)"
+  ],
+  "billing_considerations": "0133U is a PLA code for a specific proprietary laboratory panel; payers frequently require prior authorization and evidence of medical necessity (family history, early onset, metastatic disease). Common denials arise from lack of documented indication, prior testing that already included the same genes, or billing the panel when only single‑gene testing is medically necessary. Avoid double-billing: if another genetic test reporting the same analytes was already performed, payers may deny as duplicate. Many payers (including Medicare contractors) evaluate coverage on a local basis — check MolDx/Lab‑specific policies and payer policy for hereditary cancer panels and any requirements for genetic counseling documentation.",
+  "documentation_requirements": "Order with clear clinical indication and relevant history (age at diagnosis, cancer stage, family history specifying relatives and ages at diagnosis), informed consent for genetic testing, documentation of genetic counseling (pre- or post-test), source of specimen (blood/saliva), prior genetic testing results if any, and the laboratory report with method and genes analyzed. For therapy-related testing, include treatment rationale (e.g., consideration of PARP inhibitor) when applicable.",
+  "common_modifiers": [
+    "26 - Professional component (use only if separate professional interpretation is billed separately from the performing lab)",
+    "TC - Technical component (used when billing the technical component separately)",
+    "59 - Distinct procedural service (rare; only if another separately identifiable service is performed on same date that meets modifier 59 criteria)",
+    "91 - Repeat clinical diagnostic laboratory test (when a repeat test is medically necessary and meets payer policies)"
+  ],
+  "frequency_limitations": "Many payers consider hereditary germline testing as a one-time diagnostic evaluation for a given indication; repeat testing is typically not covered unless there is a new clinical indication (e.g., new genes added to a panel not included previously) or technical failure. Prior authorization and documentation of medical necessity are commonly required. Check specific payer and Medicare contractor (MolDx) policies for frequency rules and coverage criteria.",
+  "typical_settings": [
+    "Clinical/reference molecular diagnostic laboratories (send-out testing)",
+    "Hospital outpatient laboratory or pathology service",
+    "Specialty/genetic counseling clinics and cancer centers",
+    "Physician offices (as a send-out test ordered by urologists, oncologists, or genetic counselors)"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "0464U",
+  "short_description": "Onc clrct scr qrtsa dna mrk",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0464U is a Proprietary Laboratory Analysis (PLA) code that describes a specific molecular oncology laboratory assay — a circulating tumor DNA (ctDNA)–based colorectal cancer screening/marker test that detects tumor-derived DNA markers in a patient specimen (typically plasma) using a targeted DNA amplification or sequencing method. The code represents the full laboratory procedure (analytic process and reporting) for that proprietary test rather than a generic CPT molecular pathology code.",
+  "clinical_context": "This test is used in oncology for noninvasive detection or surveillance of colorectal cancer by identifying tumor-associated DNA markers in circulation. It can be used for early detection/screening in selected populations, for surveillance after treatment to detect minimal residual disease or early recurrence, or to help triage symptomatic patients; its role depends on clinical validation and payer coverage and it is frequently an adjunct to standard screening (colonoscopy, FIT/mt-sDNA) and imaging.",
+  "common_use_cases": [
+    "Noninvasive colorectal cancer screening in patients who decline or are unable to undergo colonoscopy (used as an adjunctive screening tool).",
+    "Postoperative surveillance to detect minimal residual disease (MRD) after colorectal cancer resection.",
+    "Monitoring for recurrence in patients with prior colorectal cancer during follow-up.",
+    "Triage of symptomatic patients (e.g., unexplained iron-deficiency anemia or change in bowel habits) when initial noninvasive tests are equivocal."
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with a positive fecal immunochemical test (FIT) who declines immediate colonoscopy — the clinician orders the ctDNA colorectal screening assay (0464U) to further risk-stratify prior to invasive evaluation.",
+    "A 55-year-old patient treated six months earlier for stage II colon cancer undergoes surveillance blood testing; the clinician orders the ctDNA assay (0464U) to evaluate for molecular evidence of residual disease.",
+    "A 68-year-old patient with a family history of colorectal cancer but who is overdue for colonoscopy and prefers less invasive testing — the provider orders the proprietary ctDNA colorectal screening test (0464U) as an alternative screening approach, with documentation of counseling about limitations."
+  ],
+  "related_diagnoses": [
+    "Z12.11 (Encounter for screening for malignant neoplasm of colon)",
+    "C18.9 (Malignant neoplasm of colon, unspecified)",
+    "Z85.038 (Personal history of malignant neoplasm of large intestine)",
+    "R19.4 (Change in bowel habit)",
+    "D50.9 (Iron deficiency anemia, unspecified) — when ordered to evaluate possible occult GI blood loss"
+  ],
+  "billing_considerations": "0464U is a PLA code for a proprietary laboratory test — payer coverage varies widely. Many commercial payers consider novel molecular screening tests investigational and may require prior authorization or deny as not medically necessary for screening indications. Do not bill this PLA along with other molecular pathology codes that represent the same analytic service for the same specimen/date (check CCI edits and payer bundling rules). Some payers require the use of a specific CPT/PLA code supplied by the performing lab; reimbursement may be provider- or lab-specific (often billed by the performing laboratory as a global service). Common denials arise from: (1) use for routine screening without documented high-risk indication or prior authorization, (2) missing or incorrect ICD-10 linkage (must support medical necessity), (3) billing the test with other duplicate molecular assays for the same condition, and (4) lack of documentation of specimen source and collection date. Verify each payer’s policy and the performing laboratory’s billing practice (physician billing versus lab billing).",
+  "documentation_requirements": "Medical record must include: a signed laboratory order specifying the test and specimen type; an explicit clinical indication that supports medical necessity (screening with justification if not routine, surveillance, symptoms, or history of prior cancer); relevant prior pathology/imaging reports when used for surveillance; specimen collection date/time and type (e.g., plasma); test result and interpretive report uploaded to chart; and proof of prior authorization when required. For genomic content, include patient counseling/consent per institutional and payer requirements when applicable.",
+  "common_modifiers": [
+    "TC — Technical component (if the lab and the ordering provider split technical/professional components and payer allows reporting separate components)",
+    "26 — Professional component (when only the interpretive/professional portion is reported separately)",
+    "59 — Distinct procedural service (rarely used; only when the service is separate and distinct from other services provided same day and supported by documentation)",
+    "91 — Repeat clinical diagnostic laboratory test (used when the same test is repeated on the same day for subsequent result verification; follow payer rules)"
+  ],
+  "frequency_limitations": "There is no universal frequency rule — coverage and medical necessity criteria vary by payer. Some payers will limit use to specific clinical scenarios (e.g., post-treatment surveillance at defined intervals) or decline routine population screening. Many insurers require prior authorization and will approve testing episodically (for example, annually for surveillance in high‑risk patients) or disallow repeated testing without new clinical indication. Check individual payer medical policy and the performing laboratory’s guidance for frequency and indication requirements.",
+  "typical_settings": [
+    "Independent/Reference diagnostic laboratory (send-out testing)",
+    "Hospital outpatient laboratory (when the hospital system offers the proprietary assay)",
+    "Oncology clinic or cancer center (sample collected in clinic, testing performed by a reference lab)",
+    "Outpatient physician office (phlebotomy collection with send-out to performing laboratory)"
+  ]
+}

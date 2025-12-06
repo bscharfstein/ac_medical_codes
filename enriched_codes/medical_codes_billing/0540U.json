@@ -1,0 +1,40 @@
+{
+  "code": "0540U",
+  "short_description": "Trnsplj med quan dd-cfdna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0540U is a Proprietary Laboratory Analyses (PLA) code describing a quantitative assay for donor-derived cell-free DNA (dd-cfDNA) in the recipient's plasma, typically performed using next-generation sequencing or other molecular methods. The test reports the fraction or amount of donor DNA relative to total cell-free DNA and is used as a noninvasive molecular marker of allograft injury or rejection.",
+  "clinical_context": "dd-cfDNA testing is used in transplant medicine to detect and monitor injury to a transplanted organ (allograft) such as kidney, heart, lung or liver. Rising dd-cfDNA levels can indicate increased donor-derived DNA release from graft injury (including acute rejection), and the assay is used to support clinical decision-making (e.g., need for biopsy, adjustment of immunosuppression, or closer monitoring). Its role is largely adjunctive — to complement clinical assessment, laboratory tests (creatinine, LFTs), imaging and, when indicated, histologic biopsy.",
+  "common_use_cases": [
+    "Evaluation of a transplant recipient with unexplained rise in serum creatinine or other evidence of allograft dysfunction (suspected acute rejection).",
+    "Noninvasive surveillance of graft integrity in post-transplant follow-up when there is clinical concern for injury (used to reduce unnecessary biopsies).",
+    "Monitoring response to anti-rejection therapy after treatment of clinically or biopsy-proven rejection.",
+    "Differentiating graft injury from other causes of dysfunction (e.g., infection, drug toxicity) as part of the diagnostic workup."
+  ],
+  "example_scenarios": [
+    "A 45-year-old kidney transplant recipient 3 months post-transplant has a persistent rise in serum creatinine over two clinic visits. The transplant clinician orders dd-cfDNA testing (0540U) to evaluate for possible acute rejection prior to deciding on an invasive biopsy.",
+    "A 60-year-old heart transplant patient presents with increasing dyspnea and elevated BNP. The clinician orders dd-cfDNA to assess for possible allograft injury/rejection alongside echocardiography and endomyocardial biopsy consideration.",
+    "A liver transplant recipient with fluctuating liver enzymes after recent change in immunosuppression has dd-cfDNA measured to help distinguish rejection from medication-related hepatotoxicity and to guide next steps."
+  ],
+  "related_diagnoses": [
+    "Z94.0 — Kidney transplant status",
+    "Z94.1 — Heart transplant status",
+    "T86.11 — Kidney transplant rejection (or other T86.x codes indicating transplant complications/rejection depending on organ)",
+    "Suspected acute allograft rejection (clinical condition)",
+    "Allograft dysfunction/acute graft injury (clinical condition)"
+  ],
+  "billing_considerations": "0540U is a PLA (U-code) typically billed by the performing laboratory. Coverage and payment vary by payer; many commercial plans and some Medicare contractors cover dd-cfDNA for specific indications (commonly for evaluation of suspected kidney transplant rejection) but may deny for routine screening without documented medical necessity. Prior authorization is commonly required. Ensure the performing lab's CLIA certification and ordering provider information are present. Venipuncture/collection CPT (e.g., 36415) may be separately billable depending on payer/policy, but many payers consider collection included or only payable when performed by a different provider/setting; check payer rules. Common denials arise from lack of medical necessity documentation, use for unsupported surveillance intervals, or incorrect diagnosis coding for transplant status.",
+  "documentation_requirements": "Order must include clinical indication and transplant organ type, date of transplant (if available), signs or symptoms prompting the test (e.g., rising creatinine, abnormal imaging), prior relevant labs or biopsy results when applicable, ordering provider signature and NPI, and the laboratory report with the numeric dd-cfDNA result and interpretation. For coverage, document why the test is medically necessary (e.g., suspected rejection, change in clinical status) and retain contemporaneous clinic notes describing the decision-making that led to ordering the test.",
+  "common_modifiers": [
+    "26 — Professional component (use if separate interpretation component is billed by physician/other provider)",
+    "TC — Technical component (use if the lab bills only the technical component and another entity bills interpretation)",
+    "90 — Reference (outside) laboratory (sometimes used when specimen is sent to an outside lab; payer-specific usage varies)",
+    "91 — Repeat clinical diagnostic laboratory test (used when the same test is repeated within a short period and payer requires modifier to indicate repeat testing)"
+  ],
+  "frequency_limitations": "Frequency/follow-up testing limits are payer-dependent. Many payers require medical necessity documentation for each test instance and may restrict routine asymptomatic surveillance; some allow surveillance testing at defined post-transplant intervals (per their policy) or permit testing only when there is a change in clinical status. Prior authorization is commonly required. Repetitive testing without new clinical indication is a frequent cause of denial.",
+  "typical_settings": [
+    "Reference/central clinical laboratory (most common performing site)",
+    "Transplant center outpatient clinic (specimen collected and sent to reference lab)",
+    "Hospital outpatient laboratory",
+    "Specialty physician office (ordering and specimen collection, with testing performed off-site)"
+  ]
+}

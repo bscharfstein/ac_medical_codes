@@ -1,0 +1,40 @@
+{
+  "code": "C2634",
+  "short_description": "\"Brachytx, non-str, HA, I-125\"",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "HCPCS code C2634 identifies a brachytherapy source: non‑stranded (loose) I‑125 radioactive seeds used as a therapeutic implant for permanent low‑dose‑rate (LDR) brachytherapy. The code is used to report the radioactive material supply (the I‑125 sources) distinct from the implantation procedure and dosimetry services, when payers allow separate reporting and payment.",
+  "clinical_context": "I‑125 LDR brachytherapy seeds deliver localized radiation over weeks to months and are commonly used for definitive or adjuvant treatment of small, localized tumors — most classically prostate cancer and select ocular or head/neck tumors. The seeds are implanted into or adjacent to the tumor to maximize dose to neoplastic tissue while limiting exposure to surrounding normal structures; the service complements pre‑implant planning and post‑implant dosimetric verification.",
+  "common_use_cases": [
+    "Permanent LDR brachytherapy for localized prostate adenocarcinoma (seed implantation using loose/non‑stranded I‑125 sources).",
+    "Ocular plaque brachytherapy for small choroidal melanoma where I‑125 seeds are used in a plaque (loose seeds may be handled/loaded into a plaque).",
+    "Brachytherapy for small, localized soft tissue or recurrent head/neck lesions where permanent or temporary placement of I‑125 sources is indicated.",
+    "Cases where the radiation source (I‑125 seeds) is supplied separately from the physician’s implantation service and the payer allows separate HCPCS reporting."
+  ],
+  "example_scenarios": [
+    "A 66‑year‑old man with clinically localized, intermediate‑risk prostate adenocarcinoma elects permanent LDR brachytherapy. The radiation oncology team implants loose I‑125 seeds; the hospital bills C2634 to report the cost of the I‑125 sources in addition to the procedural charges for implantation and dosimetry.",
+    "A 52‑year‑old patient with a small choroidal melanoma undergoes placement of an I‑125 plaque loaded with loose seeds. The facility documents the isotope, seed count, and activity per seed and bills C2634 for the I‑125 sources as part of the outpatient radiation therapy encounter.",
+    "A patient with a small recurrent soft‑tissue lesion in the head and neck receives permanent I‑125 seed implantation after multidisciplinary review; the implanting facility furnishes the non‑stranded I‑125 sources and bills C2634 to report the device supply."
+  ],
+  "related_diagnoses": [
+    "C61 — Malignant neoplasm of prostate",
+    "C69.3 — Malignant neoplasm of choroid (ocular melanoma)",
+    "C71.x — Malignant neoplasm of brain (selected small or localized indications where brachytherapy is used)",
+    "C44.x — Other and unspecified malignant neoplasm of skin (select localized lesions)",
+    "D49.2 — Neoplasm of uncertain behavior of bone, soft tissue and skin (select cases)"
+  ],
+  "billing_considerations": "C2634 is a HCPCS Level II code for the radioactive source supply; whether it is reimbursable separately depends on the payer and the setting (OPPS pass‑through status, ASC/hospital rules). Common issues: payers may consider the source bundled into the brachytherapy implantation CPT procedure or into a packaged outpatient service; documentation must clearly link the supply to the billed procedure and show quantity/activity. Ensure correct billing units per payer (some expect one unit per seed or per mCi; verify payer/unit definition). Watch for requirements to bill under the hospital outpatient claim (UB‑04) with appropriate revenue codes if facility is charging the source. Common denials arise from lack of linkage to an appropriate procedure, missing quantity/activity information, or billing when the payer bundles the supply with the technical component of brachytherapy.",
+  "documentation_requirements": "Medical record should include: definitive diagnosis and indication for brachytherapy; pre‑implant treatment plan and dosimetry (e.g., treatment plan with target dose and seed distribution); number of seeds used and activity per seed (mCi), total activity implanted; lot numbers and manufacturer of seeds (for device tracking); date/time of implant, operative/procedure note describing implant technique and guidance used (ultrasound/CT), name of implanting physician; post‑implant dosimetry/report verifying delivered dose; informed consent mentioning radioactive implant and risks. For billing and regulatory compliance, retain device identifiers and lot numbers for recall/tracking.",
+  "common_modifiers": [
+    "59 or XS — when reporting a distinct procedural service in addition to other services on the same date (used cautiously and only when supported by documentation)",
+    "LT/RT — when laterality reporting is applicable and required by payer rules (less commonly used for centrally located implants like prostate)",
+    "26/TC — professional (26) or technical (TC) component modifiers may apply to associated radiation oncology services (planning, dosimetry, imaging) but typically not to the HCPCS device code itself; bill source supply as instructed by payer.",
+    "GA/GY — payer‑specific modifiers for waived charges or services not covered/expected to be denied (use per payer policy)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers expect C2634 (radioactive sources) to be reported only when the payer’s policy allows separate payment; many payers limit payment to one implant episode and will not pay repeatedly for the same condition without documentation of medical necessity for re‑implantation. Some payers have specific timeframes (one per episode of care) or require prior authorization. Always check current payer LCD/NCD/OPPS packaging and pass‑through lists; C‑codes may change in pass‑through status over time.",
+  "typical_settings": [
+    "Hospital outpatient department (OPPS) — common when seeds are supplied by the hospital and billed on UB‑04",
+    "Ambulatory surgery center (ASC) — some ASCs performing brachytherapy may bill for device supplies if allowed",
+    "Radiation oncology free‑standing centers or specialty clinics — when supply is billed separately under payer rules",
+    "Operating room or interventional suite for ocular plaque placement (hospital OR with outpatient or inpatient billing depending on patient status)"
+  ]
+}

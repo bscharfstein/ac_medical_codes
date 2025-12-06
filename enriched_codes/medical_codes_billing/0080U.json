@@ -1,0 +1,39 @@
+{
+  "code": "0080U",
+  "short_description": "Onc lng 5 clin rsk factr alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0080U is a PLA/Category III style clinical laboratory code that describes a proprietary Oncologic Lung risk algorithm that combines five clinical risk factors to produce a quantitative or categorical estimate of a patient’s risk for lung cancer (typically in the evaluation of a pulmonary nodule). The service represents performance of the algorithmic analysis and reporting by a CLIA-certified laboratory based on submitted clinical data/specimen rather than a simple analytic chemistry or pathology slide interpretation.",
+  "clinical_context": "This test is used in the diagnostic workup and risk stratification of patients with indeterminate pulmonary nodules or other imaging findings suspicious for lung malignancy. By integrating five predefined clinical risk factors (for example: age, smoking history, nodule size, spiculation, and prior malignancy — actual factors depend on the specific proprietary algorithm), the result helps clinicians decide surveillance versus additional imaging, PET, biopsy, or referral for surgery. It is intended to reduce unnecessary invasive procedures in low-risk patients and to expedite workup in higher-risk patients.",
+  "common_use_cases": [
+    "Evaluation of an incidentally discovered solitary pulmonary nodule on CT to help determine need for biopsy versus serial CT surveillance",
+    "Adjunct risk stratification when PET/CT is indeterminate or cannot be performed",
+    "Pre-biopsy or pre-operative assessment to inform shared decision-making in patients with comorbidities",
+    "Triage tool in multidisciplinary lung nodule clinics to prioritize further diagnostic procedures"
+  ],
+  "example_scenarios": [
+    "A 68-year-old current smoker with a newly discovered 9 mm solitary pulmonary nodule on low-dose CT: ordering clinician requests the 5-factor algorithm to estimate malignancy probability and decide between surveillance and CT-guided biopsy.",
+    "A 56-year-old former smoker with a 6 mm stable nodule but concerning features on contrast CT (border irregularity): the algorithm is run to refine risk and determine whether PET/CT or biopsy is indicated.",
+    "A 72-year-old patient with multiple comorbidities and a 12 mm spiculated nodule: the algorithm result is used in multidisciplinary discussion to weigh operative risk against likely malignancy."
+  ],
+  "related_diagnoses": [
+    "R91.1 - Solitary pulmonary nodule",
+    "R91.8 - Other nonspecific abnormal findings of lung field",
+    "Z12.2 - Encounter for screening for malignant neoplasm of respiratory organs",
+    "Z87.891 - Personal history of nicotine dependence (or other tobacco use history code)",
+    "R91.9 - Abnormal finding of lung field, unspecified"
+  ],
+  "billing_considerations": "0080U is a proprietary/PLA-style laboratory algorithm code that may have limited or variable payer coverage. Verify payer policy before billing; many commercial and Medicare contractors consider novel algorithmic tests investigational and may deny as not medically necessary. The performing CLIA-certified laboratory generally bills the code; if testing is performed by a reference lab, use modifier 90 per payer rules where required. Do not bill other laboratory CPT codes for the algorithmic score; avoid bundling with imaging services (imaging CPTs are reported separately). Common denials occur for lack of documented medical necessity (missing supporting ICD-10), for tests performed outside acceptable CLIA settings, or when the payer requires different coding (e.g., lab may require a PLA code specific to the manufacturer).",
+  "documentation_requirements": "Order and signed request specifying the test name, indication, and relevant clinical question; clear documentation of the clinical risk factors used by the algorithm (e.g., age, smoking history, nodule size and imaging descriptors) in the medical record; the laboratory report including methodology, algorithm output (numeric score or risk category), interpretation and recommended next steps; evidence of CLIA certification for the performing laboratory. Include supporting imaging reports and progress notes that justify medical necessity and the selected ICD-10 diagnosis code(s).",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (when the ordering/provider bills and a reference lab performed the test and payer requires this modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (use only when an exact repeat test is ordered and payer allows)",
+    "None/Not typically used - 26/TC are generally not used with clinical laboratory/PLA algorithm codes; check payer-specific modifier guidance"
+  ],
+  "frequency_limitations": "There is no universally published Medicare frequency limit for PLA/algorithm codes; frequency is payer-dependent. Many payers will allow one baseline algorithm evaluation per diagnostic episode (e.g., per new nodule) and may deny repeated testing as not reasonable/necessary without documentation of significant clinical change. Because coverage policies vary and some payers deem such tests investigational, obtain prior authorization when possible and submit strong supporting documentation of medical necessity.",
+  "typical_settings": [
+    "CLIA-certified independent diagnostic/reference laboratory",
+    "Hospital outpatient clinical laboratory",
+    "Specialty lung nodule or multidisciplinary clinics (ordering location — specimen sent to reference lab)",
+    "Large physician practice groups that send specimens to an external lab"
+  ]
+}

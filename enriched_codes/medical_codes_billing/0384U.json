@@ -1,0 +1,42 @@
+{
+  "code": "0384U",
+  "short_description": "Neph ckd rsk hi stg kdn ds",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT code 0384U is a Category III (temporary) clinical laboratory test code that describes a laboratory-developed or proprietary assay used to generate a risk score for progression of chronic kidney disease (CKD) to more advanced/high-stage kidney disease. The code represents the analytic/interpretive laboratory service that measures and combines one or more biomarkers (often with clinical variables) to provide a prognostic estimate of near- to intermediate-term kidney function decline or progression risk.",
+  "clinical_context": "This test is ordered to risk-stratify patients with established CKD (frequently in the setting of diabetes or other CKD etiologies) to identify those at higher risk for progression to advanced stages (higher CKD stage or kidney failure). The result can influence monitoring frequency, nephrology referral, medication selection/intensification (e.g., RAAS blockade, SGLT2 inhibitors), preparation for renal replacement planning, or enrollment in care management programs.",
+  "common_use_cases": [
+    "Risk stratification of a patient with CKD (e.g., eGFR 30–60 mL/min/1.73 m2) to decide on earlier nephrology referral or care intensification",
+    "Prognostic testing in patients with diabetic kidney disease to guide frequency of follow-up and therapy escalation",
+    "Triage of CKD patients into high‑ vs low‑intensity chronic kidney disease management pathways or CKD care programs",
+    "Pre‑enrollment assessment for disease management programs or clinical trials requiring an elevated risk of progression",
+    "Clarifying prognosis for shared decision‑making around late‑stage planning (access placement, transplant evaluation) in patients with progressive decline"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old patient with type 2 diabetes, urine albumin‑to‑creatinine ratio 250 mg/g and eGFR 48 mL/min/1.73 m2 where the clinician orders the assay to determine risk of progression over the next 2–5 years to decide on earlier nephrology referral and tighter therapeutic targets.",
+    "A 55‑year‑old patient with non‑diabetic CKD and a recent accelerated fall in eGFR (from 55 to 40 over 9 months). The primary care physician orders the prognostic biomarker test to help decide whether to expedite vascular access planning and nephrology co‑management.",
+    "A 68‑year‑old with CKD stage 3b and multiple comorbidities being considered for enrollment in an intensive CKD management program; the program requires evidence of elevated progression risk based on a validated risk score before acceptance."
+  ],
+  "related_diagnoses": [
+    "N18.3 - Chronic kidney disease, stage 3 (moderate)",
+    "N18.4 - Chronic kidney disease, stage 4 (severe)",
+    "E11.22 - Type 2 diabetes mellitus with diabetic chronic kidney disease",
+    "N18.5 - Chronic kidney disease, stage 5",
+    "N18.9 - Chronic kidney disease, unspecified"
+  ],
+  "billing_considerations": "0384U is a Category III temporary code used primarily by clinical/reference labs; reimbursement is highly variable and often payer‑specific. Many commercial payers and Medicare contractors require documented medical necessity (see payer/local coverage determinations) and may deny as investigational if no local policy exists. Because this is a lab/service code billed by the performing CLIA‑certified lab, modifier use and billing entity matters: the performing lab typically bills globally. Common denial reasons include lack of supporting documentation of CKD or relevant clinical indication, use for routine screening in low‑risk patients, or billing when the test is considered experimental by the payer. Prior authorization or pre‑billing verification with the payer is often advisable. Check for any bundling rules with other laboratory tests or panels—some payers may restrict payment if similar biomarker assays were recently performed.",
+  "documentation_requirements": "Medical record must include: (1) Specific clinical indication for the test (e.g., CKD stage, albuminuria/eGFR values, progressive decline), (2) relevant baseline labs (eGFR, urine albumin/protein) and prior trend documentation, (3) ordering provider signature and date, (4) specimen type/source and collection date/time, (5) test result and interpretive risk category/score, and (6) evidence that the result was reviewed and used in clinical decision‑making (e.g., referral placed, medication change, follow‑up interval altered). If required by payer, include documentation justifying medical necessity and any prior authorization approvals or notices (ABN/GA) for Medicare/non‑covered services.",
+  "common_modifiers": [
+    "TC — technical component (only when the ordering facility/lab separates and bills technical component separately; usually not used if performing lab bills globally)",
+    "26 — professional component (only if separate billing for interpretation/reporting occurs and payer permits split billing)",
+    "90 — reference laboratory (used when specimen is sent to a reference lab and payer requires this modifier)",
+    "91 — repeated clinical diagnostic laboratory test (used if same test is repeated on the same date of service for clinical reasons; verify payer policy)",
+    "GA — used when an Advance Beneficiary Notice (ABN) is on file for Medicare patients for anticipated non‑coverage (if applicable)"
+  ],
+  "frequency_limitations": "There is no universal Medicare national coverage for Category III codes—frequency and medical necessity rules are payer specific. Many payers may limit performance to once per defined interval (e.g., annually) or require documentation of clinically meaningful change to justify repeat testing. Prior authorization or individualized review is common for repeat testing; document clinical change or impact on management to support repeats.",
+  "typical_settings": [
+    "CLIA‑certified reference laboratory (commercial molecular/biomarker lab)",
+    "Hospital outpatient laboratory that sends specimens to a reference lab",
+    "Large health system clinical laboratory with validated proprietary assays",
+    "Nephrology clinics or academic medical centers that order reference lab testing for risk stratification"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "78428",
+  "short_description": "Cardiac shunt imaging",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78428 is a nuclear medicine cardiac shunt imaging study used to detect and quantify intracardiac or intrapulmonary shunting (e.g., right-to-left or left-to-right shunts) by administering a radiopharmaceutical and performing dynamic or equilibrium radionuclide imaging to calculate pulmonary-to-systemic flow ratios (Qp/Qs) or shunt fraction. The procedure includes radiopharmaceutical administration, acquisition of counts/images, region-of-interest analysis, calculation of shunt metrics, and a physician interpretation/report.",
+  "clinical_context": "This test is performed when there is clinical suspicion of an abnormal communication between cardiac chambers or vessels (for example atrial septal defect, ventricular septal defect, patent foramen ovale or intrapulmonary shunt) that produces abnormal blood flow patterns or hypoxemia. It helps quantify the magnitude of shunting to guide decisions about medical management, need for catheter or surgical closure, and to evaluate unexplained hypoxemia or paradoxical embolism.",
+  "common_use_cases": [
+    "Quantification of left-to-right shunt (Qp/Qs) in patients with suspected or known congenital septal defects (ASD, VSD) prior to intervention",
+    "Evaluation of unexplained arterial hypoxemia or desaturation to detect right-to-left shunting (including suspected pulmonary arteriovenous malformations)",
+    "Assessment for paradoxical embolic source (e.g., suspected PFO) in patients with cryptogenic stroke or systemic emboli",
+    "Follow-up assessment after surgical or device closure of a shunt to document persistence or residual shunting"
+  ],
+  "example_scenarios": [
+    "A 6-year-old child with a newly detected wide fixed split S2 and echocardiographic suspicion of an atrial septal defect. The cardiologist orders a radionuclide shunt study to quantify the left-to-right shunt (Qp/Qs) to decide whether closure is indicated.",
+    "A 45-year-old patient with recurrent transient ischemic attacks and negative vascular workup; a bubble study is inconclusive. A nuclear shunt study is ordered to evaluate for a right-to-left shunt (PFO) as a potential source of paradoxical embolism.",
+    "A 30-year-old patient with chronic unexplained hypoxemia and suspected pulmonary arteriovenous malformations. A radionuclide cardiac shunt study is performed to detect and estimate the degree of right-to-left intrapulmonary shunting."
+  ],
+  "related_diagnoses": [
+    "Q21.1 - Atrial septal defect",
+    "Q21.0 - Ventricular septal defect",
+    "Q25.4 - Patent ductus arteriosus (if clinically relevant)",
+    "R09.02 - Hypoxemia",
+    "I82.9 or G45.9 - Workup for embolic/stroke evaluation (cryptogenic stroke/potential paradoxical embolus)"
+  ],
+  "billing_considerations": "78428 is a nuclear medicine procedure that may be billed with a technical (TC) and/or professional (26) component; submit the appropriate modifier to reflect who provided the equipment/technologist (TC) and who provided the interpretation (26). Verify payer-specific bundling rules—some payers may bundle shunt studies with other cardiac nuclear procedures or deny when performed the same day as other nuclear cardiac studies without clear separate medical necessity. Common denials occur for: lack of documented medical necessity, missing Qp/Qs calculation or numeric result in the report, inadequate documentation of radiopharmaceutical/dose, or attempting to bill when a similar study was recently performed without justification. Prior authorization may be required by some commercial plans.",
+  "documentation_requirements": "Medical record must include: clinical indication and relevant history (e.g., suspected ASD/VSD, unexplained hypoxemia, cryptogenic stroke), date/time of procedure, radiopharmaceutical name, dose (mCi), lot number and route of administration, imaging technique (first-pass vs equilibrium, planar/SPECT as applicable), acquisition parameters, regions of interest and method of calculation, numeric shunt fraction or Qp/Qs result, comparison to prior studies if available, physician interpretation and signed report. Documentation of who provided technical services and interpretation is required for TC/26 splits.",
+  "common_modifiers": [
+    "26 - Professional component (use when billing only the physician interpretation)",
+    "TC - Technical component (use when billing only the equipment/technologist portion)",
+    "59 - Distinct procedural service (use with caution; to indicate separate and distinct service when billed with another procedure same day and criteria are met)",
+    "76/77 - Repeat procedure by same/another physician (if study is repeated for clinical reasons)",
+    "52 - Reduced services (if the test was partially completed)"
+  ],
+  "frequency_limitations": "There is no universal CPT-defined frequency limit; Medicare and commercial payers expect repeat studies only when medically necessary (significant change in clinical status, pre/post intervention). Some payers require prior authorization for repeat imaging within a short interval; document the specific clinical rationale for repeats. Check individual payer policies for defined intervals or restrictions.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine or cardiology lab",
+    "Freestanding ambulatory imaging center / nuclear medicine center",
+    "Inpatient hospital (when performed for acute diagnostic workup)",
+    "Tertiary care pediatric or adult congenital heart disease centers"
+  ]
+}

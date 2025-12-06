@@ -1,0 +1,51 @@
+{
+  "code": "0291U",
+  "short_description": "Psyc mood do mrna 144 genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0291U is an FDA/CPT Emerging Technology style molecular diagnostic code for a psychiatric/mood-disorder related mRNA expression assay that interrogates 144 genes and returns an algorithmic report intended to inform medication selection or risk stratification in mood disorders. The code represents the clinical laboratory test (analytic and interpretive reporting) performed by a CLIA-certified laboratory that measures gene expression (mRNA) and provides a composite score or actionable interpretive guidance to the ordering clinician.",
+  "clinical_context": "This test is ordered in psychiatric practice to support precision medicine approaches in major depressive disorder, treatment-resistant depression, or other mood-spectrum conditions where prediction of treatment response, side-effect risk, or differential diagnosis (e.g., unipolar versus bipolar depression) could alter pharmacotherapy. The result is intended to supplement clinical assessment and past treatment history to improve medication selection and avoid lengthy trial-and-error approaches.",
+  "common_use_cases": [
+    "Patient with major depressive disorder who has failed 1–2 adequate medication trials and clinician seeks biologic guidance to choose next antidepressant.",
+    "Initial treatment planning for a patient newly diagnosed with moderate-to-severe depression where the clinician wants to personalize medication choice to maximize likelihood of response.",
+    "Assessment in a patient with mood symptoms where distinguishing likely response patterns may help differentiate unipolar vs bipolar spectrum or guide use of adjunctive agents.",
+    "Supporting decisions about risk of poor response or side effects to specific medication classes in complex psychiatric comorbidity (e.g., depression with anxiety)."
+  ],
+  "example_scenarios": [
+    "A 38-year-old female with recurrent major depressive disorder (F33.1) who has not responded to two SSRIs: the psychiatrist orders 0291U to obtain a gene-expression–based report to guide selection of an antidepressant with a higher predicted response probability.",
+    "A 25-year-old male presenting with first major depressive episode (F32.9) and prominent anergic symptoms; clinician orders the 144-gene mRNA panel to help tailor initial pharmacotherapy and reduce expected trial duration.",
+    "A 46-year-old patient with chronic depressive symptoms and prior hypomanic episode concerns (possible bipolar spectrum, F31.3) — test ordered to support differential diagnosis and to inform whether standard antidepressant monotherapy or mood-stabilizing strategies are preferred."
+  ],
+  "related_diagnoses": [
+    "F33.1 - Major depressive disorder, recurrent, moderate",
+    "F32.9 - Depressive episode, unspecified",
+    "F31.3 - Bipolar disorder, current episode depressed",
+    "F41.1 - Generalized anxiety disorder (often comorbid with mood disorders)"
+  ],
+  "billing_considerations": "0291U is an FDA/Category U molecular diagnostics code and payer coverage is highly variable; many commercial payers and Medicare contractors treat similar tests as experimental/investigational and deny without strong medical necessity documentation. Labs must be CLIA-certified and billers should confirm whether the payer accepts Category III/‘U’ codes or requires submission under an unlisted molecular pathology code (e.g., CPT 81479/81599) or a specific HCPCS/G-code. Common denial reasons: lack of documentation that results will change management (medical necessity), test considered investigational by the payer, missing signed physician order, or prior authorization not obtained when required. Avoid double-billing for substantially overlapping molecular tests—do not bill additional gene-expression panels that include the same analytes without clear documentation of different methodology or clinical rationale.",
+  "documentation_requirements": "Medical record must include: (1) a signed physician order for the 0291U test; (2) relevant clinical history and indication (symptoms, diagnosis codes, prior medication trials and outcomes); (3) clear statement of how test results are expected to influence treatment decisions (medical necessity); (4) informed consent if required by state law or payer policy (and any genetic counseling notes if applicable); and (5) lab report with assay methodology, gene list/targets, algorithm description, and interpretive guidance retained in the chart.",
+  "common_modifiers": [
+    {
+      "modifier": "TC",
+      "when_to_use": "Technical component when billing is split and the laboratory bills only the technical portion (rare for reference labs that bill global)."
+    },
+    {
+      "modifier": "26",
+      "when_to_use": "Professional component when a physician bills only the interpretive/professional component of the test separate from the performing lab."
+    },
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic test for same patient on the same day (reporting duplicate tests) — use cautiously and only when repeat testing is clinically indicated."
+    },
+    {
+      "modifier": "GA / GZ",
+      "when_to_use": "GA to indicate advance beneficiary notice (ABN) signed for Medicare when the provider expects denial; GZ when no ABN was obtained and the service is expected to be denied as not reasonable and necessary."
+    }
+  ],
+  "frequency_limitations": "There is no widely accepted standardized frequency rule for this specific 144-gene mRNA assay; many payers limit molecular psychiatric testing to one baseline test per episode or lifetime or will require documentation of clinical change to justify repeat testing. Medicare and many commercial carriers may deem the test investigational — either denying payment or requiring prior authorization and detailed documentation of failed medication trials and how results will alter management.",
+  "typical_settings": [
+    "Reference/advanced molecular diagnostics laboratory (performing lab)",
+    "Hospital outpatient laboratory or pathology department",
+    "Psychiatry clinic or behavioral health practice (ordering clinician)",
+    "Integrated health system specialty clinics managing complex mood disorders"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "code": "70471",
+  "short_description": "Cta h&n c+ w/noncontrast img",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 70471 describes computed tomography angiography (CTA) of the head and neck performed with intravenous contrast, and includes any noncontrast images obtained as part of the study. The service includes image acquisition, contrast administration documentation, and the technical components needed to evaluate cerebral and neck vasculature for vascular pathology.",
+  "clinical_context": "CTA head and neck is used to visualize arterial and venous anatomy of the brain and extracranial carotid/vertebral systems to detect large-vessel occlusion, stenosis, dissection, aneurysm, vascular malformation, or traumatic vascular injury. It plays a critical role in acute stroke triage (identifying large vessel occlusion for thrombectomy), trauma evaluation, preoperative or endovascular procedural planning, and follow-up of known vascular lesions.",
+  "common_use_cases": [
+    "Acute stroke evaluation to identify large vessel occlusion and guide thrombectomy decisions",
+    "Suspected carotid or vertebral artery dissection after trauma or neck manipulation",
+    "Evaluation of suspected intracranial or extracranial aneurysm or arteriovenous malformation for surgical/endovascular planning",
+    "Assessment of carotid artery stenosis in symptomatic patients (e.g., transient ischemic attack or stroke)",
+    "Traumatic neck injury with concern for vascular injury (pseudoaneurysm, active extravasation)"
+  ],
+  "example_scenarios": [
+    "An 72-year-old male with sudden right-sided weakness and aphasia arrives to the ED; CTA head and neck (70471) is ordered emergently to look for large vessel occlusion and to define vascular anatomy for possible thrombectomy.",
+    "A 35-year-old female involved in a motor vehicle collision with neck pain and focal neurological complaints; CTA head and neck (70471) is performed to evaluate for carotid/vertebral dissection or traumatic vascular injury.",
+    "A 58-year-old patient with known intracranial aneurysm scheduled for endovascular coiling; CTA head and neck (70471) is obtained to map the aneurysm and parent vessel anatomy pre-procedure."
+  ],
+  "related_diagnoses": [
+    "I63.9 - Cerebral infarction, unspecified (ischemic stroke)",
+    "G45.9 - Transient cerebral ischemic attack, unspecified",
+    "I67.1 - Cerebral aneurysm (nonruptured)",
+    "Carotid artery stenosis (symptomatic) - e.g., I65.x series",
+    "Cervical/cranial arterial dissection (clinical condition - see corresponding I codes or trauma codes as appropriate)"
+  ],
+  "billing_considerations": "70471 is an inclusive CTA code for head and neck that generally includes acquisition, contrast, and routine post-processing; do not separately bill noncontrast head CT (70450/70460) or component imaging when those images are part of 70471. Separate billing for professional (26) and technical (TC) components may be appropriate if the components are split between providers/facilities. Common denials occur for lack of medical necessity, absence of a documented order or clinical indication, attempting to bill noncontrast CT codes in addition to this CTA, missing documentation of contrast administration/renal function, and failure to follow payer prior authorization requirements. Some payers require prior authorization or restrict repeat studies; Medicare/other payers require consultation of Appropriate Use Criteria (AUC) for advanced imaging.",
+  "documentation_requirements": "Documented imaging order with clinical indication and relevant symptoms, date/time and justification for emergent imaging if applicable, contrast consent and allergy screening, recent renal function (eGFR/creatinine) per facility/payer policy, contrast agent type/volume/lot, IV access documentation and site, technique description (CTA head & neck, phases acquired, any noncontrast images), complete radiologist interpretation with impressions and comparison to prior studies, and any premedication or post-procedure instructions. If professional/technical split is billed, documentation must support each component.",
+  "common_modifiers": [
+    "26 - Professional component (use when billing radiologist interpretation separately from facility/technical component)",
+    "TC - Technical component (use when facility bills study and radiologist bills 26 separately)",
+    "59 (or X{E,P,S,U} modifiers) - Distinct procedural service (rare; only when another unrelated procedure is performed at same session and documentation supports separateness)",
+    "76/77 - Repeat procedure by same/another physician (use when an identical study is repeated during same encounter and medically necessary)",
+    "52 - Reduced services (if procedure performed with reduced service relative to full protocol; document reason)"
+  ],
+  "frequency_limitations": "Payers commonly require demonstration of medical necessity for each CTA; Medicare requires consultation of Appropriate Use Criteria (AUC) via a qualified Clinical Decision Support Mechanism for advanced diagnostic imaging. Prior authorization may be required by some commercial plans. Repeated CTA imaging shortly after a technically adequate study may be denied unless clear clinical change or complication is documented. Contrast-related contraindications (renal insufficiency, contrast allergy) may affect approval.",
+  "typical_settings": [
+    "Hospital emergency department / hospital inpatient radiology",
+    "Hospital outpatient radiology department",
+    "Dedicated outpatient imaging centers (ambulatory imaging centers)",
+    "Comprehensive stroke centers and tertiary referral centers"
+  ]
+}

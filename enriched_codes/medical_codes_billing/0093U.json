@@ -1,0 +1,50 @@
+{
+  "code": "0093U",
+  "short_description": "Rx mntr 65 com drugs urine",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0093U is a Proprietary Laboratory Analysis (PLA) code for a definitive urine drug monitoring assay that detects and reports on 65 prescription medications (multiple drug classes) in a single urine specimen. The test is typically performed by a clinical laboratory using definitive methodology (eg, chromatography with mass spectrometry) to identify and/or quantify prescription drugs and their metabolites for medication monitoring and toxicology purposes.",
+  "clinical_context": "This assay is used to monitor patient adherence to prescribed medications, detect non-prescribed or illicit drug use, and identify potential drug interactions or diversion in settings such as chronic pain management, addiction treatment, and behavioral health. The result helps clinicians make informed treatment decisions (dose adjustments, continued therapy, or treatment discontinuation) and supports risk mitigation for controlled substance prescribing.",
+  "common_use_cases": [
+    "Monitoring adherence and illicit drug use in patients on chronic opioid therapy for pain management",
+    "Urine drug monitoring for patients enrolled in medication-assisted treatment (eg, buprenorphine programs)",
+    "Evaluation of polypharmacy or suspected drug interactions in patients taking multiple prescription medications",
+    "Toxicology testing in emergency or inpatient settings when comprehensive prescription drug information is required",
+    "Pre-treatment or periodic testing where a comprehensive prescription drug panel is needed to establish a baseline"
+  ],
+  "example_scenarios": [
+    "A 52-year-old patient with chronic low back pain on long-term opioid therapy presents for a scheduled visit. The prescriber orders comprehensive urine drug monitoring to verify presence of prescribed opioids and absence of non-prescribed controlled substances.",
+    "A 34-year-old patient enrolled in an opioid use disorder program is on buprenorphine. The clinic orders a multi-drug urine definitive test to confirm buprenorphine and screen for other prescribed and non-prescribed opioids and benzodiazepines prior to dose continuation.",
+    "A 68-year-old patient with multiple chronic conditions is taking several prescription psychotropic and cardiovascular drugs. The physician orders a comprehensive urine panel to check for unexpected drug metabolites and potential toxic combinations before adjusting therapy."
+  ],
+  "related_diagnoses": [
+    "F11.20 - Opioid dependence, uncomplicated",
+    "M54.5 - Low back pain (represents chronic pain syndromes managed with controlled substances)",
+    "F13.20 - Sedative, hypnotic or anxiolytic dependence, uncomplicated (eg, benzodiazepine monitoring)",
+    "Z79.899 - Other long term (current) drug therapy (used to justify long-term medication monitoring)",
+    "R78.89 - Other specified abnormal findings of blood chemistry (used when abnormal screening/toxicology findings are present)"
+  ],
+  "billing_considerations": "0093U is a PLA (proprietary) test code; coverage and reimbursement are payer-specific. Many payers require documentation of medical necessity and may limit frequency or require use of specified definitive-testing codes or panels. Do not unbundle or duplicate-bill other definitive drug testing CPT/PLA codes that report the same analytes; payers often deny duplicate testing for the same specimen/encounter. Medicare contractors and commercial payers may have Local Coverage Determinations (LCDs) or policies that restrict multi-analyte toxicology testing to specific clinical indications — verify payer policies in advance. Labs performing the test must have appropriate CLIA certification for high-complexity testing; claims should include performing lab NPI and CLIA number when required. Common denials arise from lack of medical necessity documentation, incorrect/unsupported diagnosis codes, testing too frequently without justification, or billing both a presumptive and definitive test for the same analytes without appropriate justification.",
+  "documentation_requirements": "Medical record must include: a signed order for the test with clinical indication, diagnosis code(s) supporting medical necessity, medication list (prescriptions patient is expected to be taking), controlled substance agreement or treatment plan when applicable, date/time of specimen collection and source (urine), chain-of-custody documentation if forensic/medicolegal, laboratory report with method and results, and clinician interpretation/action taken based on results. Retain documentation justifying frequency of repeat testing and any confirmatory testing performed.",
+  "common_modifiers": [
+    {
+      "modifier": "90",
+      "when_to_use": "When the performing or billing lab is a reference laboratory (tests performed by another laboratory) and payer requires reference lab modifier."
+    },
+    {
+      "modifier": "91",
+      "when_to_use": "When a repeat clinical diagnostic laboratory test on the same patient is performed to obtain subsequent (eg, serial) test results; use only when payer allows and documentation supports necessity for repeat testing."
+    },
+    {
+      "modifier": "GQ/GT/95",
+      "when_to_use": "Not generally applicable to lab analytic codes; included only to note that telehealth modifiers are not relevant for the lab analysis itself. (Do not routinely append these to 0093U.)"
+    }
+  ],
+  "frequency_limitations": "Frequency and coverage vary by payer and local coverage determinations. Many payers require clinical justification for repeat multi-analyte definitive testing and may limit routine panels to defined intervals (eg, no more often than monthly) or to specific clinical events (initiation, suspected diversion, unexpected clinical signs). Always check the payer's LCD/MAC guidance and medical necessity criteria prior to billing; provide documentation for any testing done outside usual intervals.",
+  "typical_settings": [
+    "Clinical reference laboratories (high-complexity labs performing LC-MS/MS)",
+    "Hospital outpatient laboratories for definitive toxicology",
+    "Pain management clinics and specialty practices (specimen collection; testing often performed by reference lab)",
+    "Addiction treatment centers and medication-assisted treatment (MAT) programs (collection and monitoring)",
+    "Emergency departments (when comprehensive prescription drug identification is required)"
+  ]
+}

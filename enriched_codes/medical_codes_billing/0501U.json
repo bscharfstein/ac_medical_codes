@@ -1,0 +1,39 @@
+{
+  "code": "0501U",
+  "short_description": "Onc clrc bld quan meas cfdna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0501U is a Proprietary Laboratory Analyses (PLA) code for a quantitative circulating cell-free DNA (cfDNA) assay used in oncology to measure tumor-derived cfDNA in blood. The code represents a laboratory test that quantifies cfDNA levels (and often tumor-specific variants) to assess tumor burden, molecular response, or minimal residual disease (MRD).",
+  "clinical_context": "This cfDNA quantitative assay is performed to noninvasively monitor cancer patients for treatment response, disease progression, or recurrence by measuring tumor-derived DNA fragments in plasma. It is most often used in patients with known solid tumors or hematologic malignancies when tissue biopsy is impractical or to provide dynamic molecular information between imaging studies. Results can support therapeutic decisions (e.g., change of targeted therapy) or trigger additional diagnostic workup.",
+  "common_use_cases": [
+    "Serial monitoring of metastatic cancer patients to assess response to systemic therapy (e.g., targeted therapy or immunotherapy).",
+    "Detection of minimal residual disease (MRD) after definitive surgery or chemoradiation when surveillance for recurrence is required.",
+    "Assessment of molecular tumor burden in patients with progressive disease to guide next-line therapy choices.",
+    "When tissue biopsy is unsafe or not feasible and a blood-based molecular profile is needed to detect actionable mutations or track known variants."
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with metastatic non–small cell lung cancer on an EGFR inhibitor has rising symptoms but equivocal CT imaging; the oncologist orders a quantitative cfDNA test to determine molecular progression and EGFR T790M emergence.",
+    "A 55-year-old patient with stage II colon cancer who completed surgery and adjuvant chemotherapy undergoes periodic MRD monitoring using a plasma cfDNA quantitative assay to detect early molecular recurrence before radiographic changes.",
+    "A 68-year-old patient with advanced breast cancer receiving targeted therapy has decreases in tumor markers but persistent symptoms; the clinician orders cfDNA quantification to evaluate molecular response and guide whether to continue current therapy."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung",
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C50.912 - Malignant neoplasm of unspecified site of right female breast (or other breast cancer codes)",
+    "C61 - Malignant neoplasm of prostate",
+    "C77.9 - Secondary and unspecified malignant neoplasm of lymph node (metastatic disease)"
+  ],
+  "billing_considerations": "0501U is a PLA (proprietary) molecular pathology code; payers may have specific medical necessity and prior authorization requirements. Common denial reasons include lack of documented indication, failure to link the test to an appropriate cancer diagnosis, or use too frequently without demonstrated clinical rationale. Some payers may bundle this test with other molecular panels or deny if similar testing was performed recently; if the lab is a reference lab, use of modifier 90 or provider billing rules may be required. Reimbursement may vary widely by payer and the lab performing the test — verify coverage and fee schedules prior to billing.",
+  "documentation_requirements": "The medical record should include a written order with the specific clinical indication, relevant cancer diagnosis and staging, recent imaging or pathology supporting the need for the test, prior therapies and dates, specimen source and collection date/time, informed consent when required, and a documented interpretation of the cfDNA result with how it impacts patient management. For repeat testing, document the clinical rationale and interval since prior test.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: use if the provider bills but testing was performed by an outside/reference laboratory.",
+    "91 - Repeat clinical diagnostic laboratory test: use when the same test is repeated on the same day and clinically indicated.",
+    "59 - Distinct procedural service: rarely used, may apply if billing alongside a distinct unrelated service — document separate and distinct medical necessity."
+  ],
+  "frequency_limitations": "Many Medicare and commercial payers require medical necessity documentation for each test and may limit frequency (for example, only when there is a change in management or at defined surveillance intervals). There is often no flat national frequency rule for PLA codes — coverage policies vary by payer and indication (e.g., MRD vs. progression monitoring); prior authorization is commonly required for routine surveillance.",
+  "typical_settings": [
+    "Independent/reference molecular diagnostic laboratories",
+    "Hospital outpatient laboratory or hospital-based molecular pathology service",
+    "Oncology clinic or infusion center (specimen collection with send-out testing)",
+    "Academic medical center molecular diagnostics lab"
+  ]
+}

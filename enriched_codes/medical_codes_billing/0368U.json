@@ -1,0 +1,39 @@
+{
+  "code": "0368U",
+  "short_description": "Onc clrct ca mut&mthyltn mrk",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0368U is a Proprietary Laboratory Analysis (PLA) level alphanumeric code used to report a laboratory assay that detects colorectal cancer–associated somatic mutations and DNA methylation markers. The code generally represents a multi-analyte molecular test (mutation + methylation) performed on a patient specimen (blood, stool, or tissue depending on the specific kit) to assist in detection, surveillance, or molecular characterization of colorectal cancer-related signals.",
+  "clinical_context": "These assays are ordered when clinicians need molecular information about colorectal neoplasia — for example to help detect residual disease or recurrence after treatment, to further evaluate a patient with a positive noninvasive screen, or to provide complementary molecular data when tissue is limited. The test does not by itself establish a definitive diagnosis in all contexts; results are interpreted alongside clinical evaluation, imaging and other diagnostic tests and used to inform clinical decision-making (surveillance, further diagnostic procedures, or treatment planning).",
+  "common_use_cases": [
+    "Post-treatment surveillance for minimal residual disease (MRD) or early recurrence monitoring in a patient with prior colorectal cancer",
+    "Triage or reflex testing after a positive noninvasive colorectal screening test (for example abnormal FIT/FOBT) when additional molecular information is requested",
+    "Molecular characterization when tissue biopsy is inadequate or unobtainable (to provide adjunctive mutation/methylation status)",
+    "As part of a diagnostic workup when clinical suspicion for colorectal cancer remains despite inconclusive imaging or colonoscopy"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with a history of stage II colon cancer completed surgical resection 6 months ago. The oncologist orders the mutation + methylation assay to evaluate for molecular evidence of minimal residual disease to guide the intensity of surveillance.",
+    "A 55-year-old patient has a positive fecal immunochemical test (FIT) but an incomplete colonoscopy. The clinician orders the multi-analyte mutation and methylation assay on a stool sample to obtain additional molecular evidence before repeating invasive evaluation.",
+    "A patient presents with new rectal bleeding and imaging suspicious for a colonic lesion but biopsy samples were nondiagnostic due to insufficient tissue. The provider orders the assay on a blood/plasma or stool specimen to provide adjunctive molecular data to support further diagnostic steps."
+  ],
+  "related_diagnoses": [
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C20 - Malignant neoplasm of rectum",
+    "Z85.038 - Personal history of malignant neoplasm of large intestine",
+    "Z80.0 - Family history of malignant neoplasm of digestive organs",
+    "R97.2 - Elevated tumor markers"
+  ],
+  "billing_considerations": "0368U is a PLA (proprietary) molecular test code; payers vary widely on coverage. Confirm payer-specific policy and whether prior authorization is required. Common denials stem from use for screening indications when the payer considers the test investigational, incomplete or missing documentation of medical necessity, or duplicate/subsumed testing when a laboratory bills overlapping molecular panels. Do not duplicate-bill if the same analytes are included in another paid panel; check for bundling/mutually exclusive policies. Some payers require the performing laboratory to bill directly (do not append modifier 90), while others accept the ordering provider billing with a reference-lab modifier — follow payer rules. If a payer uses stacking CPT molecular codes instead of the PLA, verify which codes/policy to use. Reimbursement often requires submitting the full test report, method, analytes, and clinical indication.",
+  "documentation_requirements": "Medical record must include: (1) clear clinical indication/medical necessity (symptoms, prior cancer history, surveillance intent, or inconclusive prior testing), (2) ordering provider name and signature, (3) specimen type, collection date/time and handling documentation, (4) laboratory report with method, analytes tested, and results interpretation, and (5) documentation of how results will affect clinical management or decision-making. Retain any prior authorization/coverage determination and correspondence with payer.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — used by some payers when an outside lab performs the test; verify payer acceptance (Medicare often requires the performing lab to bill).",
+    "91 (Repeat clinical diagnostic laboratory test) — when an identical test is repeated on the same day for verification; use only when clinically necessary and documented.",
+    "59 (Distinct procedural service) — rarely applicable; only use if a separate, distinct service is performed on same day and documentation supports distinctness."
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer. Many commercial and Medicare Advantage policies consider multi-analyte proprietary colorectal molecular assays experimental for general population screening and will limit repeat testing to clinically justified intervals (for example: when new signs/symptoms arise, after therapy when MRD surveillance is indicated, or per specific policy timeframe). Prior authorization is commonly required; routine screening without symptoms or history is often non-covered.",
+  "typical_settings": [
+    "Reference or independent clinical molecular diagnostic laboratories (commercial lab)",
+    "Hospital outpatient laboratory molecular pathology departments",
+    "Large academic medical centers with molecular diagnostics labs",
+    "Ambulatory clinic or physician office for specimen collection with testing performed at a reference lab"
+  ]
+}

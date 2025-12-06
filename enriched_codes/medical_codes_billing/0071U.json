@@ -1,0 +1,41 @@
+{
+  "code": "0071U",
+  "short_description": "Cyp2d6 full gene sequence",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0071U is a Proprietary Laboratory Analysis (PLA) code that describes full-gene sequencing of the CYP2D6 gene, including detection of single nucleotide variants and usually structural variants (duplications, deletions, hybrid alleles) needed to determine CYP2D6 genotype. The service produces a genotype-to-phenotype interpretation (e.g., poor, intermediate, normal/normal, ultrarapid metabolizer) used for drug metabolism prediction and pharmacogenomic-guided prescribing decisions.",
+  "clinical_context": "CYP2D6 pharmacogenomic testing is performed to predict a patient’s ability to metabolize many commonly prescribed medications (opioids, certain antidepressants, tamoxifen, antiemetics, some beta-blockers and antipsychotics). The test is used when drug selection or dosing could be affected by CYP2D6 status, when a patient has experienced unexpected toxicity or lack of response, or when initiating therapy with medications with clinically actionable CPIC/DPWG guidelines tied to CYP2D6 phenotype.",
+  "common_use_cases": [
+    "Pre-therapy pharmacogenomic testing before initiating tamoxifen in ER+ breast cancer to assess activation via CYP2D6.",
+    "Guiding opioid selection/dosing (e.g., codeine, tramadol) in patients with acute or chronic pain management.",
+    "Evaluating antidepressant therapy (SSRIs, TCAs) in patients with major depressive disorder or history of adverse reactions or treatment failures.",
+    "Investigation after unexpected severe adverse drug reaction or therapeutic failure suspected to be CYP2D6-mediated.",
+    "Polypharmacy review in psychiatry or primary care where multiple CYP2D6 substrates or inhibitors are present."
+  ],
+  "example_scenarios": [
+    "A 52-year-old woman with newly diagnosed ER+ breast cancer is scheduled to start tamoxifen; the oncologist orders full CYP2D6 sequencing to determine whether she will effectively convert tamoxifen to its active metabolite.",
+    "A 35-year-old man with chronic low-back pain and poor response to codeine-containing medications is tested for CYP2D6 genotype to determine if he is an ultrarapid or poor metabolizer guiding an alternative analgesic choice.",
+    "A 28-year-old patient with recurrent major depressive episodes has failed two SSRIs and experienced side effects on others; the psychiatrist orders CYP2D6 full gene sequencing to inform selection and dosing of next-line antidepressant therapy."
+  ],
+  "related_diagnoses": [
+    "F32.9 - Major depressive disorder, single episode, unspecified",
+    "F33.1 - Major depressive disorder, recurrent, moderate",
+    "C50.9 - Malignant neoplasm of breast, unspecified",
+    "G89.29 - Other chronic pain",
+    "Z13.79 - Encounter for screening for other genetic and metabolic disorders (pharmacogenomic testing)"
+  ],
+  "billing_considerations": "0071U is a PLA (proprietary laboratory) code; payer coverage and reimbursement vary widely. Verify each payer’s policy—many commercial plans require prior authorization or specific medical necessity documentation, and Medicare contractors may not have national coverage for PLA tests. Do not bill duplicate tests (e.g., a targeted CYP2D6 genotyping and a full-gene sequencing that includes the same analytes) and avoid billing a full-gene sequencing code in addition to other CYP2D6 panels that include overlapping analyses. Common denials arise from missing medical necessity documentation (no indication that results will affect management), lack of prior authorization, or when the submitted test lacks appropriate CLIA accreditation evidence. Confirm whether the payer accepts the PLA code or requires mapping to an alternate code or company-specific billing identifier.",
+  "documentation_requirements": "Record a clear clinical indication in the chart that explains how the CYP2D6 result will influence management (e.g., planned therapy that is a CYP2D6 substrate or prior adverse reaction), relevant medication history, and prior treatment failures if applicable. Include the ordering clinician’s signed order, informed consent for genetic testing if required by state law, specimen source, test method (e.g., NGS with CNV analysis, if applicable), CLIA-certified performing laboratory name and CLIA number, and the lab report with genotype, interpreted phenotype, and actionable recommendations or guideline references (e.g., CPIC). Maintain prior authorization approvals and any communications about medical necessity in the record.",
+  "common_modifiers": [
+    "90 – Reference (outside) laboratory (use when another laboratory performed the test and you bill for it)",
+    "91 – Repeat clinical diagnostic laboratory test (use when an identical test is repeated on the same day for the same patient for confirmation, per payer policy)",
+    "59 – Distinct procedural service (rare; use cautiously if payer requires demonstration that the service is separate and distinct from another billed service)"
+  ],
+  "frequency_limitations": "Many payers limit pharmacogenomic testing to once per lifetime or only when there is a direct change in therapy that would be influenced by results; repeat testing is generally denied unless there is a new clinical indication, technical failure, or a change in testing methodology requiring reanalysis. Prior authorization and documented medical necessity (showing how results will change management) are commonly required. Check individual insurer policies for specific frequency rules and coverage criteria.",
+  "typical_settings": [
+    "Clinical reference laboratory (commercial molecular diagnostics lab)",
+    "Hospital outpatient laboratory / molecular pathology lab",
+    "Oncology clinic ordering through a specialty lab",
+    "Psychiatry or pain management clinic ordering pharmacogenomic testing",
+    "Academic medical centers with molecular diagnostic services"
+  ]
+}

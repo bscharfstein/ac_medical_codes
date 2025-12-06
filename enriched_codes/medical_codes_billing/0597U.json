@@ -1,0 +1,38 @@
+{
+  "code": "0597U",
+  "short_description": "Onc breast rna xprsn 329gens",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0597U is a Proprietary Laboratory Analysis (PLA) code for a laboratory-performed RNA expression profiling assay that measures the expression of a 329-gene panel from a breast cancer tumor specimen. The test produces a genomic profile used to assess tumor biology (e.g., recurrence risk and potential treatment benefit) and is reported by a CLIA-certified laboratory as a single-reference molecular diagnostic result.",
+  "clinical_context": "This genomic RNA expression assay is performed on breast tumor tissue (typically formalin-fixed, paraffin-embedded [FFPE]) to help stratify risk of recurrence and to inform adjuvant systemic therapy decisions in patients with early-stage breast cancer. It is most often used when traditional clinicopathologic features (tumor size, grade, node status, ER/PR/HER2 status) leave uncertainty about the expected benefit of adjuvant chemotherapy; results can influence whether a clinician recommends endocrine therapy alone or combined chemo-endocrine therapy.",
+  "common_use_cases": [
+    "Newly diagnosed invasive breast carcinoma (ER-positive/HER2-negative) to estimate recurrence risk and help decide on adjuvant chemotherapy.",
+    "Intermediate clinicopathologic risk (e.g., T1–T2, grade 2, node-negative or limited node-positive) where test results will change management.",
+    "When guideline-directed precision medicine testing is required by oncology team or payer to justify systemic therapy choice.",
+    "Clinical scenarios where prior test results are equivocal and a broader genomic signature is requested to refine risk stratification."
+  ],
+  "example_scenarios": [
+    "55-year-old woman with a 1.8 cm, ER+/PR+, HER2- invasive ductal carcinoma, node-negative, grade 2: oncologist orders 0597U to determine recurrence risk and whether to recommend adjuvant chemotherapy in addition to endocrine therapy.",
+    "48-year-old premenopausal patient with a 2.5 cm ER+/HER2- breast tumor and one sentinel lymph node with micrometastasis: multidisciplinary team requests the 329-gene expression test to clarify the expected chemo benefit for this borderline node-positive case.",
+    "67-year-old woman with a newly diagnosed ER+/HER2- tumor and conflicting clinicopathologic risk factors (small but high-grade tumor): clinician orders the assay to guide shared decision-making about chemotherapy."
+  ],
+  "related_diagnoses": [
+    "C50.9 (Malignant neoplasm of breast, unspecified)",
+    "C50.911 / C50.912 (Malignant neoplasm of right/left female breast — invasive breast carcinoma examples)",
+    "D05.90 (Carcinoma in situ of breast, unspecified) — when in situ components are reported and influence testing decisions",
+    "Z85.3 (Personal history of malignant neoplasm of breast) — for testing to evaluate new primary vs. recurrence"
+  ],
+  "billing_considerations": "0597U is a PLA (proprietary) molecular pathology code and must be billed by the performing laboratory (billing NPI/CLIA). Pay attention to payer-specific policies (LCDs/NCDs) for genomic tests — many payers restrict coverage to defined indications (e.g., ER+/HER2- early-stage, node-negative or limited node-positive) and require documentation that the result will influence treatment. Common denials arise from lack of medical necessity documentation, duplicate testing when another genomic assay has already been performed (e.g., Oncotype, MammaPrint, Prosigna), insufficient specimen (quantity/quality), or failure to obtain required prior authorization. Verify that the test-specific PLA code is used (not a generic molecular CPT) and that appropriate diagnosis codes match the payer’s coverage criteria.",
+  "documentation_requirements": "Order or signed request from the treating physician specifying clinical indication; pathology report confirming invasive breast carcinoma and tumor site/size/grade; ER/PR/HER2 status and nodal status; specimen accession and description (FFPE block/cassette), date of biopsy or surgery and sufficiency of tumor cellularity; documentation that test results will affect adjuvant therapy decisions (medical necessity); laboratory report with methodology, gene list or panel description, numeric score or risk category, interpretation, and the performing lab’s CLIA certification and NPI.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory: used when a billing provider bills the test but the test was performed by an outside laboratory (check payer rules).",
+    "91 — Repeat clinical diagnostic laboratory test: used if an immediate repeat of the same test is clinically required (e.g., rerun due to technical issue), with documentation.",
+    "59 (or XU/XS/XE where accepted) — Distinct procedural service: applied when billing multiple different tests/services on the same day that would otherwise be considered bundled; use cautiously and support distinctness in documentation."
+  ],
+  "frequency_limitations": "Most payers (including Medicare LCDs for genomic assays) consider this testing reasonable once per primary tumor; repeat testing is rarely covered unless there is a new primary tumor, tumor recurrence with a different lesion, or demonstrable change in clinical circumstances. Preauthorization is commonly required; coverage is typically limited to specific clinical indications (e.g., ER+/HER2- early-stage disease; some payers exclude node-positive disease beyond 1–3 nodes or metastatic disease).",
+  "typical_settings": [
+    "Reference/central molecular pathology laboratory (CLIA-certified)",
+    "Hospital outpatient laboratory / pathology department",
+    "Comprehensive cancer centers and academic medical centers (sent-out testing)",
+    "Physician office or oncology clinic specimen collection with send-out to performing lab"
+  ]
+}

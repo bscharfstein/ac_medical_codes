@@ -1,0 +1,40 @@
+{
+  "code": "0108U",
+  "short_description": "Gi barrett esoph 9 prtn bmrk",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0108U is a Proprietary Laboratory Analyses (PLA) code for a multi‑analyte clinical laboratory test that measures a panel of nine protein biomarkers and applies an algorithm to aid in detection/assessment of Barrett's esophagus (including risk stratification for dysplasia). The code represents the analytic and interpretive services for the test performed on a patient specimen (typically blood/plasma) and reported as a result used to guide further diagnostic or surveillance decisions.",
+  "clinical_context": "This assay is used in patients with reflux symptoms or prior esophageal findings to help identify those at increased likelihood of harboring Barrett's esophagus or advanced neoplasia, and to triage patients for endoscopy or closer surveillance. It is an adjunctive, non‑invasive laboratory tool — not a replacement for diagnostic endoscopy with biopsy — and is intended to improve risk‑stratified decision making in the evaluation and management of esophageal disease.",
+  "common_use_cases": [
+    "Triage of patients with chronic GERD symptoms to determine need for diagnostic upper endoscopy",
+    "Adjunctive risk stratification in patients with previously diagnosed nondysplastic Barrett's esophagus to inform surveillance interval decisions",
+    "Evaluation of patients with alarm symptoms (progressive dysphagia or weight loss) when used together with clinical assessment to prioritize endoscopy",
+    "When endoscopic biopsy was inconclusive or sampling was inadequate and a noninvasive adjunct is sought",
+    "Use in clinical studies or validated clinical pathways for population screening/risk assessment where supported by payer policy"
+  ],
+  "example_scenarios": [
+    "A 58‑year‑old man with long‑standing GERD and new intermittent dysphagia: provider orders the 9‑protein biomarker assay to help determine urgency of upper endoscopy referral.",
+    "A 52‑year‑old woman with previously diagnosed nondysplastic Barrett's esophagus undergoing routine surveillance: clinician orders the biomarker panel to further risk‑stratify progression risk and potentially extend surveillance interval if low risk.",
+    "A 64‑year‑old patient with persistent reflux and an endoscopy that showed equivocal squamocolumnar junction changes but nondiagnostic biopsy: the test is ordered as an adjunct to guide whether repeat endoscopy with targeted biopsies is needed."
+  ],
+  "related_diagnoses": [
+    "K22.7 — Barrett's esophagus",
+    "K21.9 — Gastroesophageal reflux disease without esophagitis",
+    "R13.10 — Dysphagia, unspecified",
+    "R12 — Heartburn",
+    "K22.8 — Other specified diseases of esophagus (e.g., esophageal intestinal metaplasia)"
+  ],
+  "billing_considerations": "0108U is a laboratory PLA (U) code and should be billed by the performing laboratory or entity that furnishes the test. Coverage and payment are payer‑specific: many payers may consider PLA tests investigational or non‑covered unless policy specifically authorizes. Ensure CLIA certification of the performing lab; Medicare payment follows the Clinical Laboratory Fee Schedule if covered, but some contractors may require prior authorization or consider the test screening rather than medically necessary. Common denials arise from lack of documented medical necessity, use for screening without symptoms or relevant history, missing or inadequate order documentation, or bundling/conflict with payer‑defined panels. Because this is a discrete panel test, typical CPT TC/26 split billing is not applicable in most cases; however, check payer rules for reference lab reporting and whether modifier 90 or other lab modifiers are required by that payer.",
+  "documentation_requirements": "Order must include clinical indication and relevant history (symptoms such as chronic GERD, dysphagia, prior endoscopy/biopsy findings, or surveillance needs), specimen type and collection date/time, identity of ordering and performing providers/lab, lab report with numeric/algorithm result and interpretive commentary, and clinician note documenting how the result influenced management. Retain CLIA certificate and laboratory test method documentation (analytic validity) as part of compliance records. For payers requiring prior authorization, retain approval documentation in the chart.",
+  "common_modifiers": [
+    "90 — Reference laboratory (used by some payers to indicate testing performed by an outside/reference lab) — verify payer acceptance before applying",
+    "91 — Repeat clinical diagnostic laboratory test (used when a repeat test is medically necessary within a short interval and payer allows)",
+    "59 — Distinct procedural service (rare for standalone lab tests; may be used if payer requires distinction from other services billed same date) ; use cautiously and only when documentation supports separate service"
+  ],
+  "frequency_limitations": "No universal Medicare frequency limit is encoded for 0108U; frequency and coverage depend on payer medical‑policy. Many payers will limit use to specific clinical circumstances and may deny repetitive testing without new clinical indications. Prior authorization policies may require demonstration of symptoms, prior endoscopy findings, or time intervals since last testing. Treat this test as subject to medical necessity review; verify payer policy before routine or repeated use.",
+  "typical_settings": [
+    "Hospital outpatient laboratory (reference lab processing specimens)",
+    "Independent/reference clinical laboratory",
+    "Physician office or clinic (specimen collection) with testing sent to reference lab",
+    "Ambulatory surgery center or endoscopy suite (specimen collection in context of procedural evaluation)"
+  ]
+}

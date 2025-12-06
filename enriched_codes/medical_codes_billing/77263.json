@@ -1,0 +1,41 @@
+{
+  "code": "77263",
+  "short_description": "Radiation therapy planning",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77263 is the code for complex therapeutic radiology simulation. It represents a comprehensive simulation session used to localize target volumes, determine beam geometry, and establish immobilization and setup parameters for a complex external beam radiation therapy course (typically including CT/virtual simulation, multi-plane localization, and quantitative measurements required for treatment planning).",
+  "clinical_context": "This service is performed when radiation therapy requires detailed localization and complex setup — for example when target geometry is irregular, multiple target volumes are present, or advanced techniques such as IMRT/VMAT, SBRT, or stereotactic cranial treatments are planned. Simulation establishes reproducible patient positioning, reference marks, and coordinates that are essential to safe and accurate delivery of radiation therapy and to creating a definitive treatment plan.",
+  "common_use_cases": [
+    "CT-based simulation for head and neck cancer requiring custom immobilization (thermoplastic mask) and multi-field IMRT planning",
+    "Simulation for thoracic malignancy with tumor motion assessment and complex beam arrangements for VMAT or respiratory-gated treatment",
+    "SBRT/SRS simulation for small, high-dose target(s) (lung, liver, spine or brain) requiring stereotactic localization and high-precision immobilization",
+    "Re-simulation when significant anatomic change (tumor shrinkage, weight loss, surgical changes) requires creation of a new setup and reference marks"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with locally advanced non–small cell lung cancer scheduled for IMRT/VMAT. A CT-based complex simulation is performed with 4D-CT to assess tumor motion, custom immobilization, and multiple beam arrangements documented for planning — CPT 77263 is reported.",
+    "A 55-year-old woman with oropharyngeal squamous cell carcinoma requires definitive chemoradiation. She undergoes a complex simulation with a thermoplastic mask, bite block, and multiple radiographic localizing images to set target coordinates for IMRT — CPT 77263 applies.",
+    "A patient with a solitary spinal metastasis is planned for stereotactic body radiation therapy (high-dose, few fractions). A stereotactic simulation with frameless immobilization and CT-based target localization is performed — CPT 77263 is appropriate."
+  ],
+  "related_diagnoses": [
+    "C34.90 (Malignant neoplasm of unspecified part of unspecified bronchus or lung)",
+    "C50.912 (Malignant neoplasm of unspecified site of left female breast)",
+    "C61 (Malignant neoplasm of prostate)",
+    "C71.9 (Malignant neoplasm of brain, unspecified)",
+    "C79.51 (Secondary malignant neoplasm of bone)"
+  ],
+  "billing_considerations": "77263 is a simulation code for complex cases (do not report 77261/77262 for the same course). It is separate from treatment delivery and separate from dosimetry/planning codes, but payer bundling rules vary — some payers may bundle certain imaging or CT technical components into the technical component of simulation. Only one simulation code is typically allowed per course of radiation therapy; repeat simulations require clear medical necessity and are often billed with repeat-procedure modifiers (e.g., 76/77) and justification. Common denial reasons include insufficient documentation of complexity (billing 77263 when a simple simulation was performed), lack of physician signature/plan prescription, unbundling of imaging that payers consider inclusive, and duplicate billing for CT imaging without showing distinct diagnostic vs simulation use. Always check LCD/NCD and private payer policies for specific bundling and coverage rules.",
+  "documentation_requirements": "Medical record must include: clinical indication and written radiation prescription (site, total dose, fractionation), reason for complex simulation (anatomic/technical complexity), description of immobilization devices and setup, imaging performed (CT/4D-CT, radiographs) with images or references to storage, coordinate/reference marks and measurements, description of target localization and beam geometry decisions, time/date of simulation, name/signature of performing radiation oncologist (or supervising physician) and therapist/technician notes, and any notes supporting re-simulation if applicable (e.g., change in anatomy or setup).",
+  "common_modifiers": [
+    "26 (Professional component) — when reporting only the physician's interpretation/planning portion if the technical component is billed separately",
+    "TC (Technical component) — when reporting only the technical component (equipment/personnel) if the professional component is billed separately",
+    "RT / LT — to designate laterality when applicable (e.g., unilateral treatments where laterality matters)",
+    "76 (Repeat procedure by same physician) / 77 (Repeat procedure by another physician) — when a repeat simulation is medically necessary during the course of therapy",
+    "59 (Distinct procedural service) — rarely used; only if payer requires to indicate a distinct service not normally bundled (use cautiously and per payer guidance)"
+  ],
+  "frequency_limitations": "Generally billed once per course of radiation therapy. Repeat simulations are permitted when medically necessary (e.g., significant anatomic change, new immobilization or target change) but require documentation; use repeat-procedure modifiers (76/77) as appropriate. Medicare and commercial payers may limit payment to a single simulation per course and deny duplicate claims without clear clinical justification — consult local Medicare LCDs and payer-specific policy for hard limits.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology departments",
+    "Freestanding radiation oncology centers / cancer centers",
+    "Physician office-based radiation oncology practices (where permitted)",
+    "Academic medical center radiation oncology departments"
+  ]
+}

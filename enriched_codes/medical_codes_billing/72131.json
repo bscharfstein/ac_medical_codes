@@ -1,0 +1,41 @@
+{
+  "code": "72131",
+  "short_description": "Ct lumbar spine w/o dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 72131 describes a computed tomography (CT) scan of the lumbar spine performed without intravenous contrast material. It covers image acquisition, post-processing, and generation of a radiology report for evaluation of the lumbar vertebrae, intervertebral discs and adjacent bony structures.",
+  "clinical_context": "CT lumbar spine without contrast is used to evaluate bony anatomy and acute osseous pathology (fracture, destructive lesions), to assess degenerative changes and to provide an alternative to MRI when MRI is contraindicated or not available. It plays a role in trauma assessment, preoperative planning for spinal surgery, and evaluation of suspected osseous metastatic disease or hardware complications.",
+  "common_use_cases": [
+    "Acute trauma with suspected lumbar vertebral fracture in a patient who cannot undergo MRI",
+    "Evaluation of severe degenerative changes or facet arthropathy when bony detail is required",
+    "Assessment of postoperative spinal hardware alignment or suspected hardware complication",
+    "Workup for suspected osseous metastasis in the lumbar spine when CT is preferred for bone detail"
+  ],
+  "example_scenarios": [
+    "Elderly patient falls and presents with focal lumbar spine tenderness and focal neurologic findings; MRI contraindicated due to pacemaker — CT lumbar spine w/o contrast ordered to evaluate for vertebral fracture.",
+    "Middle-aged patient with progressive low back pain and radiculopathy who has severe claustrophobia and a failed MRI attempt; CT lumbar spine w/o contrast obtained to assess disc space narrowing and osteophytes.",
+    "Postoperative patient with new onset worsening pain and concern for screw loosening; CT lumbar spine w/o contrast performed to evaluate hardware position and adjacent bony structures."
+  ],
+  "related_diagnoses": [
+    "M54.5 - Low back pain",
+    "M51.16 - Intervertebral disc disorders with radiculopathy, lumbar region",
+    "M48.06 - Spinal stenosis, lumbar region",
+    "M43.16 - Spondylolisthesis, lumbar region",
+    "S32.0XA - Fracture of lumbar vertebra, initial encounter (trauma)"
+  ],
+  "billing_considerations": "Report 72131 for a CT of the lumbar spine without contrast; do not report 72131 and a contrast-inclusive lumbar CT code for the same encounter. Use modifier -TC when billing the technical component only (facility or imaging center) and -26 for the professional (interpretation) component when separated. Common denials arise from insufficient documentation of medical necessity (e.g., imaging for uncomplicated low back pain prior to meeting conservative therapy or without red flags), missing signed order, or billing a repeat scan without justification. CT myelography and intrathecal contrast procedures are reported with different codes and should not be billed under 72131. Check payer-specific bundling rules and LCDs — some payers limit advanced imaging frequency and require documentation of prior conservative treatment or red-flag indications.",
+  "documentation_requirements": "A valid diagnostic order (physician signature), clear clinical indication and relevant history (symptoms, duration, red flags), physical exam findings or neurologic deficits if present, prior imaging studies and reason for CT instead of MRI (if applicable), informed consent when required, any contraindications to contrast or MRI, radiologist final report with comparison studies and technical details (scanner type, slices, reconstructions), and retention of images in PACS.",
+  "common_modifiers": [
+    "26 - Professional component (radiologist interpretation) when billed separately",
+    "TC - Technical component when the facility bills for image acquisition only",
+    "76 - Repeat procedure by same physician (when same exam repeated)",
+    "77 - Repeat procedure by different physician",
+    "59 or X{E,P,S} modifiers - seldom used; may be applied only when distinct procedural service rules are met and supported in documentation"
+  ],
+  "frequency_limitations": "There is no universal CPT-based frequency limit, but Medicare LCDs and many commercial payers require medical necessity (e.g., presence of red flags or failure of conservative therapy, often ~6 weeks for uncomplicated low back pain) for advanced imaging. Repeat CT imaging may be limited due to radiation exposure; repeat studies typically require new clinical change or interval event (worsening neurologic deficit, new trauma, surgical follow-up). Always verify payer-specific policies for surveillance imaging or cancer staging intervals.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "ED/trauma department (hospital-based CT)",
+    "Freestanding imaging center/diagnostic center",
+    "Inpatient hospital radiology (for admitted patients)"
+  ]
+}

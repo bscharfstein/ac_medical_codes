@@ -1,0 +1,41 @@
+{
+  "code": "78701",
+  "short_description": "Kidney imaging with flow",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT code 78701 represents a nuclear medicine renal (kidney) imaging study that includes dynamic flow (perfusion) imaging of one or both kidneys. The study typically evaluates renal perfusion, function and drainage using a radiopharmaceutical and dynamic image acquisition, and yields qualitative and often quantitative information (for example, split renal function and drainage curves).",
+  "clinical_context": "This test is performed when assessment of renal perfusion, differential renal function and excretory drainage is needed — for example to evaluate suspected obstructive uropathy, to quantify function prior to nephron-sparing surgery or nephrectomy, or to assess renovascular disease (often as part of captopril renography). It plays a role in diagnosis, treatment planning (surgical vs conservative) and monitoring response to interventions such as stent placement or decompression.",
+  "common_use_cases": [
+    "Evaluation of suspected ureteral obstruction/hydronephrosis to distinguish obstructive vs nonobstructive dilation",
+    "Measurement of differential renal function prior to partial or total nephrectomy or before renal-sparing procedures",
+    "Assessment of renal perfusion and drainage in suspected renovascular hypertension (captopril renogram protocol when indicated)",
+    "Investigation of recurrent flank pain or impaired drainage after urinary tract surgery or stent placement"
+  ],
+  "example_scenarios": [
+    "A 45-year-old patient with flank pain and ultrasound showing hydronephrosis: a renal scan with flow (78701) is ordered to determine if the dilation is obstructive and to measure each kidney's function before deciding on surgical decompression.",
+    "A 60-year-old patient with a small renal mass scheduled for partial nephrectomy: a preoperative renal scintigraphy is obtained to document baseline split renal function to guide extent of resection and postoperative expectations.",
+    "A 50-year-old patient with refractory hypertension and suspected renovascular disease: a captopril-enhanced renogram (protocol involving flow imaging) is performed to evaluate differential perfusion and function suggestive of renal artery stenosis."
+  ],
+  "related_diagnoses": [
+    "N13.2 - Hydronephrosis",
+    "N20.0 - Calculus of kidney",
+    "I15.0 - Renovascular hypertension",
+    "N11.9 - Chronic tubulointerstitial nephritis (or chronic pyelonephritis)",
+    "R31.0/R31.9 - Hematuria (gross or unspecified) when used to justify evaluation for obstructive process"
+  ],
+  "billing_considerations": "Ensure proper separation of professional (interpretation) and technical (equipment, radiopharmaceutical, acquisition) components; bill 26 (professional) and TC (technical) appropriately per payer when only one component is performed. Radiopharmaceutical supply costs may be billed separately according to payer rules. Many payers require documentation of clinical necessity (symptoms, prior imaging) and may require prior authorization for some renal nuclear studies or for repeat studies within a short interval. Common denials are for lack of medical necessity (no supporting history or prior imaging), duplicate testing within payer-specified timeframes, or incorrect attribution of technical vs professional components. Use of modifier 59 (distinct procedural service) should be supported by documentation if multiple imaging procedures are billed the same day.",
+  "documentation_requirements": "Indication/clinical history and reason for the study (symptoms, prior imaging results, or preoperative planning), date/time of radiopharmaceutical administration and agent used, laterality (unilateral/bilateral), detailed description of imaging protocol (flow, uptake, drainage phases, any pharmacologic intervention such as captopril), images and time-activity curves, quantitative results (split renal function, T1/2 when applicable), interpretation/diagnostic impression, and the interpreting physician's signature and credentials. For captopril renography, documentation of blood pressure and medication withholding per protocol is also required.",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when separate from technical",
+    "TC - Technical component when facility/equipment/radiopharmaceutical billed separately",
+    "59 - Distinct procedural service (when another unrelated procedure is performed same day) but must be medically supported",
+    "76/77 - Repeat procedure by same/different physician if the study is legitimately repeated the same day",
+    "78/79 - Use if an unplanned/unrelated procedure occurs during global/postoperative period (rare for imaging but applicable to billing rules)"
+  ],
+  "frequency_limitations": "There is no universal CPT-mandated frequency; Medicare and commercial payers require medical necessity for repeat renal scintigraphy and may limit repeat studies without documented change in clinical status. Specific protocols (e.g., captopril renogram) may require prior authorization. Repeats for surveillance after intervention should be supported by documentation of clinical change or follow-up interval consistent with payer policies.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department",
+    "Freestanding imaging/ambulatory nuclear medicine center",
+    "Inpatient hospital (nuclear medicine service for hospitalized patients)",
+    "Large multispecialty clinics with nuclear medicine capability"
+  ]
+}

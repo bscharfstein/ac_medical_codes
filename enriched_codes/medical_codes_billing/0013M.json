@@ -1,0 +1,39 @@
+{
+  "code": "0013M",
+  "short_description": "Onc mrna 5 gen recr urthl ca",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0013M is a proprietary molecular diagnostic (PLA) code that describes a 5‑gene mRNA expression assay developed to evaluate recurrence risk in urothelial (bladder/urothelial tract) carcinoma. The test measures expression of a defined 5‑gene signature in tumor tissue (typically FFPE) and reports a score used to stratify patients for recurrence risk and inform surveillance or treatment decisions.",
+  "clinical_context": "This assay is used in the management of non‑muscle invasive and other urothelial carcinomas to provide prognostic information about the likelihood of recurrence (and sometimes progression) beyond standard clinicopathologic features. It is ordered after pathological confirmation of urothelial carcinoma to help personalize surveillance intervals or decisions about intravesical therapy, early cystectomy, or intensified follow‑up in higher‑risk patients.",
+  "common_use_cases": [
+    "Post‑TURBT pathology showing non‑muscle invasive urothelial carcinoma where clinician needs molecular risk stratification to guide surveillance intensity.",
+    "Decision support when considering escalation to intravesical therapy (e.g., BCG) versus more conservative management in recurrent superficial bladder cancer.",
+    "Risk stratification prior to definitive surgery or additional local therapy in cases where pathology and clinical features yield uncertain recurrence risk.",
+    "When a urologist or multidisciplinary tumor board needs molecular prognostic data to recommend frequency of cystoscopic surveillance."
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old male with a new diagnosis of high‑grade Ta urothelial carcinoma after TURBT; clinician orders the 5‑gene mRNA recurrence assay to determine if the patient should receive more aggressive intravesical therapy and closer cystoscopic surveillance.",
+    "A 55‑year‑old female with recurrent low‑grade Ta bladder cancer: despite indeterminate risk by pathology alone, the oncologic team orders the 5‑gene assay to assess recurrence risk and guide whether to pursue intensified follow‑up or continue routine surveillance."
+  ],
+  "related_diagnoses": [
+    "C67.9 Malignant neoplasm of bladder, unspecified",
+    "C67.2 Malignant neoplasm of lateral wall of bladder",
+    "C67.3 Malignant neoplasm of posterior wall of bladder",
+    "D41.4 Neoplasm of uncertain behavior of bladder (used when pathology indeterminate)",
+    "C65.9 Malignant neoplasm of renal pelvis, unspecified (when relevant urothelial origin)"
+  ],
+  "billing_considerations": "0013M is a proprietary/PLA molecular pathology code and is typically billed by the performing/referral laboratory. Payers may treat it as a high‑cost molecular test and require prior authorization and strict medical necessity documentation. Common denials occur for lack of appropriate ICD‑10 linkage, absence of pathology confirmation, duplicate testing, or when the payer does not recognize the PLA code (in which case labs sometimes submit an unlisted molecular pathology code such as 81479). Do not separately bill other molecular test codes for the same analyte or specimen; check payer policies for bundling with other molecular assays. Medicare/local coverage may vary — prior authorization and established clinical utility documentation are frequently required by private payers.",
+  "documentation_requirements": "Order documentation must include the clinical indication, relevant pathology report confirming urothelial carcinoma and specimen source (e.g., TURBT FFPE block), date of specimen collection, treating physician name and NPI, and how results are expected to influence management. The lab report should include assay methodology, gene panel and score, interpretation, specimen accession, and test limitations. Maintain records of prior therapies and prior molecular tests to justify lack of duplication.",
+  "common_modifiers": [
+    "TC (Technical component) — if billing only the lab technical portion and payer accepts split billing",
+    "26 (Professional component) — if a physician pathologist bills only for professional interpretation separate from the performing lab",
+    "90 (Reference laboratory) — when the test is performed by a reference lab and billing rules require this modifier",
+    "59 (Distinct procedural service) — rarely used; only when another separately reportable service performed on the same day meets distinct procedural criteria (use with caution and payer guidance)"
+  ],
+  "frequency_limitations": "There is no universal Medicare national coverage determination for this specific PLA code; frequency limits are payer dependent. Many payers permit one baseline assay per primary tumor diagnosis and may require documentation to justify repeat testing (e.g., new primary, recurrence with different tumor biology). Prior authorization and demonstrated change in management are commonly required for coverage.",
+  "typical_settings": [
+    "Commercial/reference molecular diagnostic laboratories",
+    "Hospital or academic pathology laboratories that offer specialized molecular testing",
+    "Outpatient urology clinics that send tissue to reference labs",
+    "Independent clinical laboratories performing tumor gene expression assays"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "78597",
+  "short_description": "Lung perfusion differential",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78597 is a nuclear medicine quantitative lung perfusion study that measures the relative distribution of pulmonary blood flow between the right and left lung (differential perfusion), typically using radiolabeled macroaggregated albumin (MAA) and planar or SPECT imaging. The service yields percentage perfusion values for each lung or region and a formal interpretive report documenting technique and results.",
+  "clinical_context": "This study is performed to evaluate regional pulmonary perfusion for suspected or confirmed pulmonary embolism, to quantify the contribution of each lung prior to lung resection or other thoracic surgery, and to assess chronic thromboembolic disease or other causes of perfusion mismatch. Quantitative perfusion data guide clinical decisions such as operability, selection of surgical side, and monitoring of treatment response.",
+  "common_use_cases": [
+    "Triage and evaluation for suspected pulmonary embolism when V/Q imaging is indicated (often when CTA is contraindicated due to contrast allergy or renal impairment)",
+    "Preoperative quantification of perfusion prior to lung resection or pneumonectomy to estimate postoperative pulmonary reserve",
+    "Assessment of chronic thromboembolic pulmonary hypertension (CTEPH) or persistent perfusion defects after prior pulmonary embolism",
+    "Follow-up perfusion comparison after thrombolysis, embolectomy, or pulmonary endarterectomy to document change in perfusion"
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient with chronic kidney disease and acute hypoxemia; CTA pulmonary angiogram is contraindicated, so a V/Q scan including a quantitative perfusion (78597) is ordered to assess for pulmonary embolism.",
+    "A 55-year-old patient with non-small-cell lung cancer is scheduled for lobectomy; the surgeon requests preoperative quantitative lung perfusion (78597) to determine the percentage function contributed by the lobe to be removed.",
+    "A 47-year-old patient with history of prior PE and persistent dyspnea undergoes quantitative perfusion imaging to evaluate for chronic thromboembolic disease and to document regional perfusion deficits."
+  ],
+  "related_diagnoses": [
+    "Pulmonary embolism (I26.-)",
+    "Chronic thromboembolic pulmonary hypertension / chronic thromboembolic disease (CTEPH)",
+    "Preoperative evaluation for lung resection (assessment of pulmonary reserve)",
+    "Unexplained hypoxemia or ventilation-perfusion mismatch",
+    "Follow-up after pulmonary embolectomy or thrombolysis"
+  ],
+  "billing_considerations": "78597 is a nuclear medicine perfusion quantification code and may be billed with ventilation or other perfusion imaging codes when both studies are performed — check payer rules for bundling; many payers consider perfusion quantification integral to a complete V/Q study if performed at the same session, so use correct separate code only when appropriate. Report the technical (TC) and professional (26) components correctly or use global billing depending on who performs/owns equipment. Common denials arise from lack of medical necessity (no documented indication), missing documentation tying the study to a relevant diagnosis, duplicate billing when ventilation and perfusion components are not coded/substantiated properly, or incorrect use of laterality modifiers. Verify local coverage determinations (LCDs) and payer policies for V/Q imaging versus CTA for PE evaluation.",
+  "documentation_requirements": "Indication for the study (clinical symptoms, contraindication to CTA, preoperative evaluation, follow-up rationale), description of radiopharmaceutical used (e.g., Tc-99m MAA), imaging technique (planar vs SPECT, views obtained), quantitative method and results (percent perfusion by lung and/or segments), comparison to prior studies if applicable, formal interpretation and impression signed by the interpreting physician, date/time of service, and technical performance notes (technologist, equipment). For preoperative studies, documentation that results were used to support surgical planning should be present.",
+  "common_modifiers": [
+    "26 — Professional component (use when reporting only the physician interpretation)",
+    "TC — Technical component (use when reporting only the technical component/equipment and technologist services)",
+    "59 — Distinct procedural service (use cautiously if separate non-overlapping procedures are performed same day and payer requires evidence of distinct service)",
+    "RT / LT — Typically not used because 78597 reports differential perfusion for both lungs, but may be used per payer guidance if laterality billing is specifically requested"
+  ],
+  "frequency_limitations": "Payers, including Medicare LCDs, require medical necessity for each performance; repeated quantitative perfusion studies should be justified by change in clinical status, pre/postoperative planning, or therapeutic monitoring. There is no universal time-based frequency limit, but routine repeat imaging without documented clinical change is commonly denied. Check local coverage and facility-specific policies for limits and prior authorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine or radiology department",
+    "Freestanding outpatient imaging center with nuclear medicine capability",
+    "Inpatient hospital (for hospitalized patients with contraindication to CTA)",
+    "Specialized thoracic surgery or transplant centers for preoperative assessment"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "78606",
+  "short_description": "Brain image w/flow 4 + views",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78606 describes a nuclear medicine brain perfusion/scan procedure that includes flow-phase imaging with four or more views. The service documents cerebral blood flow using a radiopharmaceutical (commonly technetium-labeled agents such as Tc-99m HMPAO or ECD) with acquisition of multiple flow images and usually subsequent static or delayed images for interpretation.",
+  "clinical_context": "This study is performed to assess cerebral perfusion and blood flow patterns. It is used in evaluation of acute ischemia/infarction, determination of brain death (cerebral circulatory arrest), localization of epileptic foci prior to surgery, and assessment of regional perfusion abnormalities from trauma, AVM or other vascular disorders. The results guide acute management decisions, surgical planning, and prognosis.",
+  "common_use_cases": [
+    "Acute stroke evaluation to help assess regional cerebral perfusion and viability",
+    "Brain death determination when confirming absent cerebral blood flow",
+    "Localization of seizure focus in refractory epilepsy prior to surgical evaluation",
+    "Assessment of cerebral perfusion after head trauma or in suspected vascular malformations"
+  ],
+  "example_scenarios": [
+    "A 72-year-old patient presents with sudden right-sided weakness and aphasia. The stroke team orders a cerebral perfusion study (78606) to evaluate regional blood flow and assist in determining tissue viability.",
+    "A 54-year-old patient remains comatose after cardiac arrest. To confirm suspected brain death, the team requests a nuclear medicine cerebral blood flow study (78606) demonstrating absence of intracranial perfusion.",
+    "A 29-year-old with medically refractory focal seizures is being evaluated for epilepsy surgery. A pre-surgical localization study including perfusion imaging (78606) is performed to help identify the epileptogenic zone."
+  ],
+  "related_diagnoses": [
+    "I63.9 - Cerebral infarction, unspecified",
+    "I61.9 - Intracerebral hemorrhage, unspecified",
+    "G40.909 - Epilepsy, unspecified, not intractable, without status epilepticus",
+    "G45.9 - Transient cerebral ischemic attack, unspecified",
+    "R40.24 - Coma (for brain death/altered consciousness evaluations)"
+  ],
+  "billing_considerations": "78606 is a nuclear medicine imaging CPT; many payers expect professional (26) and technical (TC) component modifiers when split billing. Radiopharmaceuticals may be billed separately under HCPCS; verify payer-specific HCPCS codes and rules. Common denials occur for lack of documented medical necessity, failure to document flow-phase images or radiopharmaceutical/dose, or when an alternate modality (CT/MRI) is preferred per payer policy. Avoid using RT/LT modifiers for central nervous system studies unless payer requires them; inappropriate use can trigger denials. If additional distinct imaging procedures are performed the same day, use appropriate distinct-procedure modifiers (e.g., 59, XU) per payer guidance and with supporting documentation.",
+  "documentation_requirements": "Indication and clinical history supporting medical necessity (symptoms, onset time, neurologic findings), ordering provider, consent if required, radiopharmaceutical name and dose, time of injection, description and number of flow images obtained (confirm 4+ views), acquisition parameters, any delayed/static images, comparison to prior studies if available, detailed written interpretation by the nuclear medicine physician including perfusion findings and impression, and provider signature with date/time.",
+  "common_modifiers": [
+    "26 - Professional component (when provider bills interpretation only)",
+    "TC - Technical component (when facility bills equipment and technologist portion)",
+    "59 or -X{EPSU} - Distinct procedural service (when multiple imaging procedures on same day meet criteria; document distinct service)",
+    "76/77 - Repeat procedure (when a repeated study is performed the same day by same/different physician and medically necessary)"
+  ],
+  "frequency_limitations": "No universal CPT frequency limit, but payers and Medicare require clear medical necessity for repeat studies; repeat imaging shortly after a prior study may be denied without documented change in clinical status or new indication. Brain death studies often have specific documentation requirements and may be subject to stricter review. Check payer-specific policies for prior authorization requirements and coverage criteria (especially for elective or dementia workups).",
+  "typical_settings": [
+    "Hospital inpatient or hospital outpatient nuclear medicine department",
+    "Freestanding outpatient imaging center/nuclear medicine facility",
+    "Academic medical center (pre-surgical epilepsy programs)",
+    "Emergency department setting when performed by hospital nuclear medicine services"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "code": "74712",
+  "short_description": "Mri fetal sngl/1st gestation",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 74712 describes a magnetic resonance imaging (MRI) examination of a single fetus (single gestation) performed without intravenous contrast. It represents the imaging service used to acquire and interpret MRI sequences focused on fetal anatomy and pathology when ultrasound is inconclusive or further evaluation is required.",
+  "clinical_context": "Fetal MRI is used as an adjunct to prenatal ultrasound to further characterize suspected congenital anomalies (especially central nervous system, thoracic, and abdominal malformations), evaluate complex or equivocal ultrasound findings, and assist perinatal counseling and delivery planning. MRI provides superior soft-tissue contrast and multiplanar imaging without ionizing radiation; gadolinium contrast is typically avoided in pregnancy, so most fetal MRIs are performed without contrast.",
+  "common_use_cases": [
+    "Further characterization of suspected fetal central nervous system anomalies (e.g., ventriculomegaly, cortical malformations) after abnormal or unclear ultrasound",
+    "Assessment of thoracic or pulmonary lesions (e.g., congenital diaphragmatic hernia, lung masses) to estimate lung volumes and organ position",
+    "Evaluation of complex abdominal or genitourinary anomalies when ultrasound is limited (e.g., bowel obstruction, renal agenesis, bladder outlet obstruction)",
+    "Clarification of placental-fetal relationships or fetal tumors when additional soft-tissue detail is needed and ultrasound is nondiagnostic",
+    "Pre-delivery anatomic mapping to guide perinatal management, neonatal surgery planning, or maternal transfer to a tertiary care center"
+  ],
+  "example_scenarios": [
+    "28-week gestation patient: Level II ultrasound identifies moderate ventriculomegaly and possible agenesis of the corpus callosum. A fetal MRI without contrast (CPT 74712) is ordered to define brain structures, cortical development, and posterior fossa anatomy for counseling and delivery planning.",
+    "24-week gestation patient: Detailed obstetric ultrasound shows a left diaphragmatic hernia with concern for liver herniation. Fetal MRI without contrast is performed to better estimate lung volumes and liver position to inform prognosis and need for neonatal ECMO-ready delivery.",
+    "26-week gestation patient: Ultrasound demonstrates complex abdominal cystic mass and polyhydramnios; fetal MRI without contrast is used to distinguish bowel atresia from cystic lung or mesenteric duplication and to help plan neonatal surgical care."
+  ],
+  "related_diagnoses": [
+    "O35.* — Maternal care for known or suspected fetal abnormality (use specific fifth/character elements as required)",
+    "O36.* — Maternal care for other fetal problems (e.g., decreased fetal movements, fetal hydrops workup)",
+    "Z36 — Encounter for antenatal screening of mother (when imaging is part of screening/follow-up)",
+    "Q00–Q04, Q05–Q07 — Congenital malformations of the central nervous system or other fetal structural anomalies (use specific codes per finding)",
+    "Q79.* / Q89.* — Specific congenital anomalies/tumors detected in the fetus (use specific codes per diagnosis)"
+  ],
+  "billing_considerations": "74712 is the CPT code for fetal MRI in a single gestation performed without intravenous contrast. Key considerations: verify whether the payer requires prior ultrasound documentation or preauthorization; many payers require demonstration that ultrasound was nondiagnostic or additional detail is necessary. Do not bill 74712 if gadolinium contrast was administered — use the appropriate code for MRI with contrast if available. Distinguish single versus multiple gestation; multiple gestations typically have a separate CPT code (billing the multiple-gestation code when appropriate). Be aware of global vs professional/technical component billing — use 26 and TC modifiers appropriately. Common denials occur for lack of medical necessity documentation, missing gestational age or specific fetal indication, or use of the wrong code (e.g., using a non-fetal MRI code). Some payers limit frequency and may deny repeat MRIs without clear interval change or new indication.",
+  "documentation_requirements": "Supporting documentation should include: referring clinician order with clinical indication; gestational age; prior ultrasound report and why ultrasound was inadequate or inconclusive; specific fetal finding(s) prompting MRI (anatomical region and suspected abnormality); informed consent discussion if applicable; MRI technique notes (sequences performed, statement that no gadolinium was used); comparison studies if available; radiologist interpretation with detailed anatomic findings and impression; and any recommendations for follow-up or perinatal management. Document whether single or multiple gestation to justify correct CPT selection.",
+  "common_modifiers": [
+    "26 — Professional component: when billing only the interpreting radiologist’s service",
+    "TC — Technical component: when billing only equipment/technologist portion",
+    "59 or XS — Distinct procedural service: rare, used when a separate, distinct imaging service is performed on the same day and documentation supports distinct service (use with caution and payer guidance)",
+    "76/77 — Repeat procedure by same/another physician: if MRI is legitimately repeated for new indication or inadequate prior study",
+    "52/53 — Reduced or discontinued service: when the exam was partially completed or discontinued for documented reason"
+  ],
+  "frequency_limitations": "There is no universally mandated CPT frequency limit for fetal MRI, but payers commonly require medical necessity and may limit repeat exams to situations with new/worsening findings or surgical planning needs. Many commercial plans and some Medicaid programs require prior authorization; Medicare coverage may be limited and typically covered only when medically necessary. Reimbursement may be denied if ultrasound documentation is absent or if multiple identical studies are billed without interval change.",
+  "typical_settings": [
+    "Hospital outpatient radiology or imaging department (including specialized fetal MRI centers)",
+    "Academic medical centers or tertiary perinatal referral centers",
+    "Independent outpatient imaging centers equipped and credentialed for fetal MRI",
+    "Large obstetric practices or maternal–fetal medicine (MFM) clinics affiliated with hospital imaging services"
+  ]
+}

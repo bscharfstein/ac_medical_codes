@@ -1,0 +1,40 @@
+{
+  "code": "0195U",
+  "short_description": "Klf1 targeted sequencing",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0195U is a proprietary (PLA) CPT code that reports targeted sequencing of the KLF1 (Krüppel-like factor 1) gene to detect single nucleotide variants, small insertions, and deletions within the targeted regions. The service covers laboratory-based molecular sequencing and analytic interpretation to identify pathogenic or likely pathogenic variants that may explain or modify red blood cell disorders.",
+  "clinical_context": "KLF1 sequencing is performed when evaluation of unexplained hemolytic anemia, elevated fetal hemoglobin (HbF), or other red cell phenotype suggests a genetic etiology or modifying variant in KLF1; KLF1 variants are implicated in congenital dyserythropoietic anemias, hereditary persistence of fetal hemoglobin and can modify thalassemia/sickle cell disease phenotypes. Identifying KLF1 variants can guide diagnosis, family counseling, prognosis, and in some cases therapeutic decisions (e.g., transfusion planning, genetic counseling).",
+  "common_use_cases": [
+    "Evaluation of unexplained hemolytic anemia or congenital anemia after first-line testing (CBC, peripheral smear, hemoglobin electrophoresis) is inconclusive",
+    "Investigation of persistently elevated fetal hemoglobin (HbF) in a patient without known HBB/HBA gene mutations to identify modifiers such as KLF1",
+    "Genetic workup for neonates or infants with hemolysis, jaundice, or transfusion-dependent anemia to identify causative variants",
+    "Familial testing/segregation analysis when a pathogenic KLF1 variant has been previously identified in a family member",
+    "As a component of targeted gene testing when a clinician suspects a red-cell disorder modifier rather than a broad multi-gene panel"
+  ],
+  "example_scenarios": [
+    "A 3-month-old infant presents with unconjugated hyperbilirubinemia, anemia (low hemoglobin), and reticulocytosis. Hemoglobin electrophoresis is unrevealing; the pediatric hematologist orders targeted KLF1 sequencing (0195U) to evaluate for a congenital cause of hemolysis.",
+    "A 28-year-old woman is found to have persistently elevated HbF (6–8%) on routine testing with no HBB mutation detected. Her hematologist orders KLF1 targeted sequencing (0195U) to look for modifier variants explaining the phenotype.",
+    "An adult with mild microcytic anemia and borderline indices negative for iron deficiency and thalassemia mutations; clinician orders KLF1 sequencing to evaluate for less common genetic contributors to red cell indices."
+  ],
+  "related_diagnoses": [
+    "D58.0 - Hereditary spherocytosis",
+    "D59.9 - Hemolytic anemia, unspecified",
+    "D56.9 - Thalassemia, unspecified (used when testing modifiers or atypical presentations)",
+    "D64.9 - Anemia, unspecified",
+    "R71.8 - Other abnormality of red blood cells (useful as supporting symptom code when indicated)"
+  ],
+  "billing_considerations": "0195U is a PLA/proprietary molecular test code and payer policies vary widely; many commercial payers and Medicare contractors require documented medical necessity, prior authorization, or restrict payment to specific indications. Common denial reasons include lack of phenotype documentation, ordering as part of an unapproved screening panel, or testing already covered within a broader panel billed with overlapping codes. If the KLF1 test is included within a multi-gene panel, payers may deny duplicate billing if panel codes or other gene-specific codes are billed concurrently. Reference-lab billing rules may require use of modifier 90 (reference lab) depending on payer; do not split professional/technical components with 26/TC unless payer specifically allows. Ensure proper use of PLA code — some payers require the lab’s CLIA certificate, test methodology, and FDA status or validation documentation on file.",
+  "documentation_requirements": "Medical record must include: clinical indication and signs/symptoms (e.g., hemolysis, elevated HbF), relevant prior testing and results (CBC, reticulocyte count, hemoglobin electrophoresis, iron studies), family history of hemoglobinopathy or anemia, the specific test ordered and rationale, informed consent for genetic testing where required, documentation of genetic counseling if applicable, and the laboratory report with methodology, variant(s) identified, interpretation (ACMG classification when applicable), and recommended follow-up or confirmatory testing.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (when the performing laboratory bills the payer via reference lab rules; payer-specific)",
+    "91 - Repeat clinical diagnostic laboratory test (to indicate repeat testing when appropriate and allowed by payer)",
+    "59 - Distinct procedural service (rarely used; only if billing a separate distinct service on same day that meets modifier 59 criteria; use sparingly and with documentation)"
+  ],
+  "frequency_limitations": "Many payers restrict genetic testing frequency to one diagnostic test per clinical episode and will only approve repeats if there is new clinical information or testing of a different specimen or family member; targeted testing for a known familial variant is often allowed even if full sequencing was previously performed. Prior authorization is commonly required; absence of documented clinical necessity or prior auth is a frequent cause of denial. Check payer-specific molecular testing LCDs/MEDICARE local coverage for guidelines on genetic testing of red cell disorders.",
+  "typical_settings": [
+    "Reference or specialty molecular diagnostic laboratories (outside labs)",
+    "Academic medical center molecular pathology/clinical genetics laboratories",
+    "Hospital outpatient laboratory associated with hematology/genetics clinics",
+    "Pediatric hematology clinics or tertiary care centers managing congenital anemias"
+  ]
+}

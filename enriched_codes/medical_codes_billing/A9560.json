@@ -1,0 +1,40 @@
+{
+  "code": "A9560",
+  "short_description": "Tc99m labeled rbc",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9560 is an HCPCS Level II code that identifies technetium-99m (Tc-99m) labeled red blood cells supplied for diagnostic nuclear medicine procedures. It represents the radiopharmaceutical agent only (the labeled RBC product) and does not represent the imaging procedure, image interpretation, or administration service.",
+  "clinical_context": "Tc-99m labeled RBCs are used to label a patient’s erythrocytes for nuclear medicine studies such as GI bleeding localization (tagged RBC bleed scan), red cell survival studies, and blood-pool imaging (e.g., MUGA scans to evaluate ventricular ejection fraction). The radiopharmaceutical enables visualization of blood distribution and active bleeding sites and supports clinical decisions such as localization of hemorrhage or assessment of cardiac function.",
+  "common_use_cases": [
+    "Tagged RBC scintigraphy to localize occult or intermittent gastrointestinal bleeding",
+    "Multigated acquisition (MUGA) scan or equilibrium radionuclide angiography to measure left ventricular ejection fraction (pre-chemotherapy or for heart failure assessment)",
+    "Red blood cell survival or sequestration studies in hematology (less common)",
+    "Repeat labeled RBC study when prior imaging was inconclusive or bleeding recurs (when medically necessary)"
+  ],
+  "example_scenarios": [
+    "An 68-year-old man presents with recurrent melena and a drop in hemoglobin; a tagged RBC scan is ordered to localize intermittent lower GI bleeding. A9560 is billed for the Tc-99m labeled RBC product used during the study.",
+    "A 55-year-old woman scheduled to start doxorubicin-based chemotherapy needs a baseline assessment of left ventricular ejection fraction. A MUGA scan is ordered; the imaging CPT(s) are billed by the nuclear medicine department and A9560 is billed for the Tc-99m labeled RBC agent.",
+    "A hospitalized patient with cirrhosis and worsening anemia has intermittent GI bleeding not localized by endoscopy; a labeled RBC scan is performed to assist with localization prior to angiography or surgery — A9560 is used for the radiopharmaceutical."
+  ],
+  "related_diagnoses": [
+    "K92.1 - Melena",
+    "K92.2 - Gastrointestinal hemorrhage, unspecified",
+    "K92.0 - Hematemesis",
+    "I50.9 - Heart failure, unspecified (indication for cardiac blood pool imaging/MUGA)",
+    "D62 - Acute posthemorrhagic anemia (complication of bleeding)"
+  ],
+  "billing_considerations": "A9560 bills only the radiopharmaceutical supply; the nuclear medicine procedure(s) and interpretation are billed separately (CPT codes). Payer policies vary: some payers reimburse the radiopharmaceutical separately while others may bundle the agent into the global payment for the imaging study—verify local Medicare MAC and private payer rules. Common denial reasons include lack of a documented, medically necessary diagnosis; missing NDC, lot number, or dose information; billing the radiopharmaceutical under the same provider when the supplier is different; and failing to report discarded drug amount when required. When a partial vial is wasted, use the JW modifier to report discarded quantity per payer rules. Check for any specific prior authorization requirements (especially for repeat or pre-chemotherapy imaging) and for hospital outpatient vs. supplier billing rules.",
+  "documentation_requirements": "Order/indication for the study (clinical reason and relevant symptoms), signed physician order, date/time of radiopharmaceutical preparation and administration, lot number and NDC of the Tc-99m labeled RBC product, amount (activity in mCi) administered and route, name/credentials of preparer/administrator, patient consent (if required by facility/payer), radiology/nuclear medicine report with imaging findings and interpretation, and documentation of any adverse reaction. If a portion of drug is wasted, document amount wasted and reason, and retain pharmacy preparation records.",
+  "common_modifiers": [
+    "JW - Drug amount discarded (used when portion of single-use vial is discarded) applied to the HCPCS code for the discarded portion per payer rules",
+    "JZ - (if accepted by payer) indicates zero discarded amount (use per payer guidance) — confirm payer acceptance before use",
+    "26 - Professional component (applies to the imaging CPT/interpretation, not to A9560 itself; include when physician bills interpretation separately)",
+    "TC - Technical component (applies to the imaging CPT when the facility bills the technical portion; A9560 is typically billed by the supplier/facility that provides the radiopharmaceutical)"
+  ],
+  "frequency_limitations": "There are no universal CMS frequency edits specific to A9560, but many payers require medical necessity for repeated studies (e.g., repeat tagged RBC scans) and may limit frequency; preauthorization may be required for repeat or surveillance scans. For MUGA scans (Tc-99m RBC blood pool studies), payers may require documentation showing change in clinical status to justify repeat ejection fraction assessment. Always check local Medicare LCDs and private payer policies for specific frequency and medical necessity requirements.",
+  "typical_settings": [
+    "Hospital nuclear medicine department (inpatient and outpatient)",
+    "Freestanding imaging or nuclear medicine centers",
+    "Hospital outpatient departments",
+    "Physician offices with nuclear medicine capability (where permitted and credentialed)"
+  ]
+}

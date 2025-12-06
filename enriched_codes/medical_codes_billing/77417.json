@@ -1,0 +1,40 @@
+{
+  "code": "77417",
+  "short_description": "Radiology port film(s)",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77417 describes radiotherapy port films — plain radiographic or portal verification images obtained to confirm and document the position and geometry of radiation treatment fields before or during a course of external beam radiation therapy. These images are used to verify patient setup, field placement, and immobilization relative to simulation/treatment plans and may be reported as technical and/or professional components when applicable.",
+  "clinical_context": "Port films are obtained in radiation oncology to ensure that radiation is being delivered to the planned target and that critical structures are avoided, reducing geographic miss and minimizing toxicity. They are performed at initial setup and periodically during a treatment course (or when there is a change in setup or anatomy) as part of quality assurance and treatment verification for malignancies and other conditions treated with external beam radiation.",
+  "common_use_cases": [
+    "Initial setup verification after simulation to confirm field placement prior to first fraction",
+    "Periodic or repeat verification when patient positioning, immobilization device, or anatomy changes (weight loss, tumor shrinkage)",
+    "Verification of ports for palliative treatments (e.g., single or short-course radiation to bone metastasis)",
+    "Verification after machine or collimator changes or when new bolus/field modifications are introduced"
+  ],
+  "example_scenarios": [
+    "A 58-year-old woman with left breast cancer is simulated for whole-breast irradiation. Before the first fraction the radiation therapist obtains AP/PA port films to confirm field borders and immobilization; 77417 is documented and reported for the verification images.",
+    "A 67-year-old man undergoing daily pelvic radiation for prostate cancer loses weight mid-course causing shifts in positioning. The radiation oncologist orders repeat port films to re-verify field placement and adjust immobilization; 77417 is reported for the additional verification imaging.",
+    "A patient receiving a 1‑fraction palliative treatment to a painful femoral metastasis has a set of portal images taken to confirm field placement immediately before treatment; these verification images are reported under 77417."
+  ],
+  "related_diagnoses": [
+    "C50.912 — Malignant neoplasm of right female breast, unspecified site",
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung",
+    "C71.9 — Malignant neoplasm of brain, unspecified",
+    "C79.51 — Secondary malignant neoplasm of bone",
+    "C61 — Malignant neoplasm of prostate"
+  ],
+  "billing_considerations": "Check payer-specific edits and NCCI bundling: many payers consider port films included with simulation (CPT 77261-77263) or with certain treatment planning/dosimetry services (CPT 77301‑77338) or bundled into radiation delivery codes depending on circumstance. 77417 can have professional (26) and technical (TC) components; some payers require only one component claim depending on site of service. Common denials arise when port films are billed but documentation does not support that the images were separate from simulation or routine daily setup, when they are billed on the same date as simulation without distinct medical necessity, or when frequency exceeds payer limits. Always verify local coverage determinations and Medicare Administrative Contractor guidance for bundling and payment rules.",
+  "documentation_requirements": "Medical record should include reason for the port film (initial setup, repositioning, verification after change), date/time of images, number and view(s) obtained, imaging modality and technique, immobilization devices used, comparison to the simulation or planning images, interpretation or confirmation by the treating radiation oncologist (or documenting therapist per facility policy), and any actions taken (e.g., field adjustment). Keep saved images in the chart or PACS retrievable for audit.",
+  "common_modifiers": [
+    "26 — Professional component: used when reporting physician interpretation/oversight separate from technical imaging",
+    "TC — Technical component: used when the facility or imaging service provider bills for the equipment/technologist portion",
+    "RT/LT — Right/Left modifier when applicable to anatomically lateralized fields",
+    "59 (or XU/XR) — Distinct procedural service modifier when port films are separate and distinct from other billed services on the same day (use per payer guidance)"
+  ],
+  "frequency_limitations": "There is no universally fixed CPT frequency for 77417; payers commonly limit payment to initial setup verification and medically necessary repeats. Medicare and many commercial payers may consider routine daily imaging as part of treatment delivery or included in other codes—therefore additional port films require documentation of medical necessity (e.g., change in anatomy, new immobilization). Always review payer-specific frequency edits and local coverage determinations.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Free-standing radiation oncology center / freestanding imaging center",
+    "Physician office-based radiation oncology clinic",
+    "Ambulatory surgical center (when radiation therapy services are provided there, less common)"
+  ]
+}

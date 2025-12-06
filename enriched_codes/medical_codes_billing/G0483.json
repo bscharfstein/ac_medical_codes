@@ -1,0 +1,39 @@
+{
+  "code": "G0483",
+  "short_description": "Drug test def 22+ classes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "G0483 is a HCPCS code for a definitive (confirmatory) drug test performed by a clinical laboratory that identifies and reports 22 or more drug classes per specimen. This test typically uses definitive analytic methods (eg, chromatography with mass spectrometry) to confirm and quantify multiple drug classes in a single specimen and is reported per specimen.",
+  "clinical_context": "Definitive multi-class drug testing is used when a precise identification and confirmation of specific drugs/metabolites is required (rather than a presumptive immunoassay screen). It supports clinical decision-making in pain-management monitoring, substance use disorder treatment, emergency/overdose evaluation, and certain forensic or pre-employment contexts where analytic specificity, sensitivity, and defensible results are required.",
+  "common_use_cases": [
+    "Routine monitoring of patients on chronic opioid or controlled substance therapy (pain clinic urine drug testing panels that require confirmation)",
+    "Monitoring and treatment in substance use disorder (SUD) programs to confirm abstinence or detect relapse",
+    "Emergency department evaluation of an unexplained altered mental status or suspected overdose when identification of multiple drug classes is clinically necessary",
+    "Pre‑procedural or occupational testing where a comprehensive definitive panel is required by policy or contract"
+  ],
+  "example_scenarios": [
+    "A 54-year-old patient on long-term opioid therapy for chronic back pain has a urine specimen submitted for a comprehensive confirmatory panel to verify compliance with prescribed medications and to check for undisclosed illicit or non-prescribed substances; the lab performs a definitive test covering 22+ drug classes and bills G0483.",
+    "A patient enrolled in an intensive outpatient opioid use disorder treatment program provides a urine specimen as part of random monitoring; the provider orders a definitive multi-class confirmatory test (22+ classes) to document abstinence vs relapse for the treatment record and program compliance.",
+    "A patient arrives to the ED with altered mental status and an unclear history; the clinician orders a broad confirmatory toxicology panel to identify multiple possible intoxicants (22+ classes) to guide acute management and documents medical necessity for definitive testing."
+  ],
+  "related_diagnoses": [
+    "F11.20 (Opioid dependence, uncomplicated)",
+    "F10.20 (Alcohol dependence, uncomplicated)",
+    "F19.20 (Other psychoactive substance dependence, uncomplicated)",
+    "Z79.891 (Long term (current) use of opiate analgesic)",
+    "T40.2X5A (Accidental poisoning by other opioids, initial encounter) — when testing after overdose"
+  ],
+  "billing_considerations": "Bill G0483 once per specimen; ensure the number of drug classes performed matches the billed service. Do not bill a presumptive immunoassay screen and a definitive confirmatory test for the same specimen as separate definitive services for the same drug classes without payer allowance. Payer policies vary: many payers (including some Medicare LCDs) require documentation of medical necessity (eg, positive presumptive screen, monitoring plan, clinical indication) and may deny if documentation is absent. Confirm payer-specific requirements for coverage, frequency limits, and whether the test must be ordered by certain provider types. Common denials arise from lack of medical necessity, incorrect use of definitive vs presumptive codes, miscoding the number of classes, missing ordering/authorization documentation, and failing to use appropriate billing modifiers when another lab performed the test.",
+  "documentation_requirements": "Include a signed provider order specifying the test and clinical indication, clinical notes documenting medical necessity (eg, pain contract, SUD monitoring plan, ED presentation/concern for overdose), specimen accession and collection details (date/time, collector, chain-of-custody if forensic), laboratory report with analytic method and list of drug classes/substances tested and results, and any prior presumptive screen results if used to justify confirmatory testing. Maintain documentation of payer authorizations or prior authorizations if required.",
+  "common_modifiers": [
+    "90 — Reference laboratory: when the performing/reference laboratory conducts the test but a different entity bills (use per payer policy)",
+    "91 — Repeat clinical diagnostic laboratory test: for repeat testing on the same specimen or to obtain multiple readings when payer allows (document reason)",
+    "59, XU, or XS — Rarely used; only when another service on the same day is distinct and payer allows (use cautiously and document distinct service rationale)"
+  ],
+  "frequency_limitations": "Frequency limits are payer-specific. Many commercial and government payers require medical necessity documentation for each specimen and may limit routine definitive testing frequency (for example, only when indicated by change in clinical status, random monitoring policy, or a positive presumptive screen). Medicare contractors/LCDs may have specific policies (eg, require prior positive screen or documentation of monitoring program); check local LCD/NCD and individual commercial payer policies for limits and prior authorization requirements.",
+  "typical_settings": [
+    "Independent clinical reference laboratories (testing performed and billed by the lab)",
+    "Hospital outpatient laboratories (ED/inpatient specimens sent to hospital lab or reference lab)",
+    "Physician offices or pain management clinics that collect specimens and send to reference labs",
+    "Substance use disorder treatment programs and behavioral health clinics"
+  ]
+}

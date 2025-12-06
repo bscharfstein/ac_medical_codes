@@ -1,0 +1,40 @@
+{
+  "code": "R0075",
+  "short_description": "Transport port x-ray multipl",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "R0075 is billed for bedside/portable radiographic service transport when a radiology technologist brings portable X‑ray equipment to the patient and obtains multiple radiographic images (multiple views or multiple anatomic sites) during that visit. The code captures the transport/portable radiography service component (multiple images) distinct from the technical capture and/or physician interpretation—payers may require linkage to the specific radiographic CPT/HCPCS study codes performed.",
+  "clinical_context": "Portable X‑ray transport is performed when the patient cannot be safely or reasonably be moved to the radiology department (critically ill, isolation, immobile, infection control, or procedural recovery). Typical goals are to confirm device/line placement (eg, port/port‑a‑cath, central venous catheter), evaluate acute cardiopulmonary status (eg, portable chest X‑ray in ICU), or obtain urgent imaging post‑procedure or when transport risk is high. The transport service enables acquisition of diagnostic images that guide immediate clinical management.",
+  "common_use_cases": [
+    "Bedside chest radiographs in ICU patients to confirm central line/port or endotracheal tube placement",
+    "Portable post‑procedure radiographs after placement of an implanted port (port‑a‑cath) or other vascular access when patient cannot be transported",
+    "Multiple‑view portable musculoskeletal or chest imaging in an immobile inpatient (eg, multiple chest views or chest + abdomen) during the same technologist visit",
+    "Radiographs for patients in isolation or with infectious precautions where moving the patient to radiology is contraindicated"
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old ICU patient with new port‑a‑cath placement; the patient remains unstable and cannot be transported. A technologist performs bedside portable radiographs (AP chest and port site view) to confirm catheter tip position and rule out pneumothorax. R0075 is reported for the transport/portable multiple‑image visit, linked to the appropriate chest x‑ray CPT(s).",
+    "An elderly nursing home resident with worsening shortness of breath and inability to transfer safely to hospital radiology. Radiology performs a portable two‑view chest exam at the bedside to evaluate for consolidation or effusion. R0075 may be used to indicate the transport/portable multiple image service.",
+    "A post‑operative orthopedics patient who cannot be moved for multiple radiographic views of an extremity fracture. Portable X‑ray tech performs two or three views at the bedside; the facility bills R0075 for the multiple‑image transport component along with the specific radiographic procedure codes."
+  ],
+  "related_diagnoses": [
+    "Z45.2 — Encounter for attention to vascular access device (eg, port/central line) placement/check",
+    "T82.7XXA — Complications of other cardiac and vascular devices, implants and grafts (when imaging is for suspected complication)",
+    "J96.0x — Acute respiratory failure (portable chest imaging in critically ill patients)",
+    "S72.xxxA / S42.xxxxA — Fractures requiring bedside radiographs when patient non‑ambulatory",
+    "Z99.1 — Dependence on respirator (ventilator) status often necessitating bedside imaging"
+  ],
+  "billing_considerations": "Payers vary: some treat R0075 as a separate charge for portable transport while others bundle transport into facility radiology rates. R0075 is typically submitted on the UB‑04 (institutional) claim; when billed, it should be linked to the specific radiographic procedure(s) performed (CPT/HCPCS) and the inpatient/room location. Common denials occur when documentation does not justify inability to transport, when transport is billed in addition to a bundled technical component, or when multiple separate charges represent duplicate services. Verify payer-specific rules (Medicare Administrative Contractor and commercial payers) for whether transport fees are payable and whether multiple portable charges per day are allowed. Do not duplicate-bill R0075 with professional/interpretive charges—those belong on the carrier claim (physician) and are separately reported (eg, CPT 71045/71046 with modifier 26 for interpretation).",
+  "documentation_requirements": "Medical record must include: a dated physician order for the radiographic exam, clear clinical indication and reason patient cannot be transported (eg, hemodynamic instability, isolation precautions), location of service (room/bed/unit), number and type of views/images taken, technologist procedure note confirming images obtained, and final radiologist interpretation report. Time stamps for request, arrival, and completion are helpful for audit support. If multiple portable visits occur, document distinct clinical justifications for each.",
+  "common_modifiers": [
+    "26 — Professional component (when billing the radiologist interpretation separately from facility/technical charges)",
+    "TC — Technical component (when facility bills only the technical portion of a radiographic study; ensure not to double bill with R0075 if payer bundles transport/technical component)",
+    "59 or XE/XU/XS — Distinct procedural service modifiers when multiple unrelated procedures performed at the same encounter require separation (use cautiously and per payer guidance)",
+    "GF/GY — Payer‑specific modifiers for outpatient/therapy/non‑covered situations as applicable (check payer policy)"
+  ],
+  "frequency_limitations": "Medicare and other payers may limit payment for portable radiography transport to instances where transport is medically contraindicated; repeated portable studies require separate documented clinical justification (eg, change in status). Some payers restrict payment to one portable transport charge per patient per day or bundle transport into facility prospective payment amounts—check local LCDs/NCDs and commercial policies for specific frequency/medical necessity criteria.",
+  "typical_settings": [
+    "Hospital inpatient wards and intensive care units (inpatient/acute care)",
+    "Emergency department (bedside portable imaging for unstable patients)",
+    "Skilled nursing facilities and long‑term care (mobile radiography services)",
+    "Home health or assisted living settings (mobile radiography vendors contracted to provide bedside imaging)"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "78600",
+  "short_description": "Brain image < 4 views",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78600 describes a nuclear medicine brain imaging study performed with planar techniques using fewer than four views. It reports the imaging component of a diagnostic brain scan performed after administration of a radiopharmaceutical to evaluate cerebral perfusion, structure, or cerebrospinal fluid (CSF) flow when the exam is limited in number of views.",
+  "clinical_context": "This planar nuclear medicine brain study is used to assess cerebral blood flow, localize functional abnormalities (eg, seizure focus), evaluate shunt function/CSF flow, or assist in brain death evaluation when appropriate. It is one tool among others (CT, MRI, SPECT) and is chosen when a planar radionuclide approach is clinically indicated or when SPECT is not available/necessary.",
+  "common_use_cases": [
+    "Evaluation of CSF shunt patency with limited planar imaging (eg, shunt study)",
+    "Initial limited planar assessment of cerebral perfusion when SPECT is not indicated or available",
+    "Localization or functional assessment in seizure workup when a limited planar study suffices",
+    "Ancillary imaging in suspected brain death protocols when planar images are employed"
+  ],
+  "example_scenarios": [
+    "A 7-year-old child with ventriculoperitoneal shunt presents with increasing headaches and vomiting. A radionuclide shunt study is ordered and a limited planar brain imaging series (<4 views) is performed to assess CSF flow and shunt patency.",
+    "An adult patient with recurrent unprovoked seizures undergoes a limited planar brain perfusion study to look for focal perfusion defects to aid localization prior to further workup.",
+    "An ICU patient with catastrophic brain injury undergoes nuclear medicine imaging as part of a brain death evaluation; a limited planar study is used according to the institution's protocol."
+  ],
+  "related_diagnoses": [
+    "I63.9 – Cerebral infarction, unspecified",
+    "G40.909 – Epilepsy, unspecified, not intractable, without status epilepticus",
+    "G91.2 – Normal pressure hydrocephalus",
+    "Z43.2 – Encounter for attention to other indwelling catheter, e.g., ventriculoperitoneal shunt",
+    "R40.0 – Somnolence and stupor"
+  ],
+  "billing_considerations": "Determine professional (26) vs technical (TC) components; many facilities bill the technical component and interpreting physicians bill the professional component. Verify whether the radiopharmaceutical is separately payable by the payer (some HCPCS A- or J- codes exist) or included in the CPT; payer policies vary. Ensure correct use of planar versus SPECT codes — billing 78600 when SPECT is performed can result in denial. Common denials occur for lack of documented medical necessity, missing radiopharmaceutical documentation (agent/dose), or when payer requires SPECT/CT or other imaging modality instead. Check local Medicare LCDs and private payer policies for prior authorization or coverage restrictions.",
+  "documentation_requirements": "Medical record must document clinical indication/medical necessity, relevant history and physical exam findings, informed consent (if required), radiopharmaceutical name, dose, lot number, route, and administration time, imaging technique (planar, number of views), images retained in PACS, findings and impression, name and signature (or electronic authentication) of interpreting physician, and date/time of service.",
+  "common_modifiers": [
+    "26 – Professional component (when physician interpretation reported separately)",
+    "TC – Technical component (when facility/equipment/technologist billing only)",
+    "59 – Distinct procedural service (if another distinct non-overlapping procedure is performed same day)",
+    "76/77 – Repeat procedure by same/different physician on same day (if a repeat study is medically necessary)"
+  ],
+  "frequency_limitations": "Coverage and frequency rules vary by payer; Medicare and many commercial plans require clear medical necessity for repeat studies and may deny routine repeated imaging without new indications. Prior authorization may be required for some indications or for repeat/serial studies. Institutional protocols for brain death or shunt evaluation may dictate acceptable intervals; always check LCD or payer-specific policy for limits.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department",
+    "Inpatient hospital (nuclear medicine service or ICU bedside protocols with portable imaging when available)",
+    "Freestanding radiology or nuclear medicine imaging center",
+    "Ambulatory/physician office with nuclear medicine capability"
+  ]
+}

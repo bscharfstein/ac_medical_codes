@@ -1,0 +1,41 @@
+{
+  "code": "77520",
+  "short_description": "Proton trmt simple w/o comp",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77520 describes the per-fraction delivery of proton beam radiation therapy of simple complexity, reported for a single treatment session (fraction). \"Simple, without compensation\" indicates a straightforward proton treatment delivery that does not require range compensators, complex beam modifiers, or advanced field shaping; it represents the technical delivery portion of the service.",
+  "clinical_context": "Proton beam therapy is used when a high degree of dose conformity and normal-tissue sparing are desired (for example, tumors adjacent to critical structures or in pediatric patients). The simple/procedural designation applies when the planned fields and delivery do not require compensators or complex hardware; it supports curative or palliative intent depending on the tumor and treatment plan. Proton delivery complements physician-directed treatment planning, daily image guidance, and weekly radiation management.",
+  "common_use_cases": [
+    "Single-field proton fraction for a small, well-localized tumor where no range compensator or complex modulation is required",
+    "Palliative proton fraction to relieve symptoms from a superficial or limited-volume lesion with a simple field arrangement",
+    "Routine fraction in a multi-fraction course when the delivered field matches the simple treatment planning parameters (no compensators)",
+    "Treatment of a localized prostate lesion using a straightforward anterior–posterior or lateral field arrangement without compensator use"
+  ],
+  "example_scenarios": [
+    "A 65-year-old man with a small, localized prostate adenocarcinoma receives daily proton fractions; a particular session uses a simple lateral field arrangement with no compensator — 77520 billed for that fraction.",
+    "A 9-year-old child with a small orbital rhabdomyosarcoma undergoes proton therapy; several daily fractions are delivered using a single-field setup without range compensators — each such session is reported with 77520.",
+    "An adult with a localized ocular melanoma receives proton beam treatment using a simple beam arrangement without compensators for a given fraction; that treatment session is coded with 77520."
+  ],
+  "related_diagnoses": [
+    "C71.9 - Malignant neoplasm of brain, unspecified",
+    "C69.3 - Malignant neoplasm of choroid (ocular melanoma)",
+    "C61 - Malignant neoplasm of prostate",
+    "D33.3 - Benign neoplasm of pituitary gland or craniopharyngeal duct (select benign intracranial tumors treated with proton therapy)",
+    "C41.4 / C41.2 - Malignant neoplasms of pelvic bones/sacrum and coccyx (e.g., chordoma)"
+  ],
+  "billing_considerations": "77520 is a per-fraction treatment delivery code and should be reported only when the delivered fraction matches the 'simple' service definition (no compensators or complex modifiers). Do not report 77520 if compensators or complex delivery/modulation are used; use the appropriate intermediate/complex proton delivery code instead. Treatment planning, dosimetry, and management services (e.g., simulation and planning CPTs, weekly management 77427) are billed separately and may be subject to professional (26) vs technical (TC) component reporting rules. Common denials occur for lack of documentation of fractionation, evidence that compensators/modifiers were used, missing treatment plan or daily treatment record, or when the payer requires prior authorization for proton therapy. Verify payer-specific policy: some carriers restrict proton therapy coverage to specific diagnoses or centers of excellence and require detailed justification comparing photon vs proton benefit.",
+  "documentation_requirements": "Medical record must include: the radiation oncology consultation and indication for proton therapy; signed treatment prescription (dose, fractionation, fields); simulation records and immobilization details; the approved treatment plan and dosimetry calculations; daily treatment delivery records/record-and-verify entries showing fraction delivered; verification imaging reports if used; notes on field setup and confirmation that no compensator or complex beam-shaping device was used for that fraction; documentation of informed consent and any prior authorization/coverage determination.",
+  "common_modifiers": [
+    "TC - technical component, used when billing the facility/equipment portion (if payer requires separate reporting)",
+    "26 - professional component, used when billing the physician interpretation/supervision component (if applicable)",
+    "RT / LT (right/left) or 50 (bilateral) - when laterality reporting is relevant for the treatment site per payer rules",
+    "76 / 77 - repeat procedure by same/different physician (e.g., if a fraction is repeated)",
+    "59 - distinct procedural service (rare; only when documentation supports a distinct procedure separate from other reported radiation services)"
+  ],
+  "frequency_limitations": "77520 is reported per fraction (per treatment session). Payers, especially Medicare and many commercial carriers, often require prior authorization and documentation of medical necessity; some payers limit proton therapy coverage to specified diagnoses or to certain clinical settings. Ensure the number of fractions billed matches the treatment prescription and daily records; duplicate billing for the same fraction or billing photon and proton delivery for the same session will be denied.",
+  "typical_settings": [
+    "Freestanding proton therapy center (hospital-owned or independent)",
+    "Hospital outpatient radiation oncology department",
+    "Academic medical center with proton capability",
+    "Specialized cancer center with indicated proton equipment (not typical in ASC or standard physician office)"
+  ]
+}

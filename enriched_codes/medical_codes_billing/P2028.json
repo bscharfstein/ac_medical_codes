@@ -1,0 +1,41 @@
+{
+  "code": "P2028",
+  "short_description": "Cephalin floculation test",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "P2028 (Cephalin flocculation test) describes a non-treponemal serologic laboratory assay that detects reagin-type antibodies (flocculating antibodies) in patient serum using a cephalin (phospholipid) suspension. It is a screening and monitoring test commonly used in the diagnosis and treatment follow-up of syphilis and is functionally similar to other non-treponemal tests such as RPR or VDRL.",
+  "clinical_context": "This test is performed to screen for or aid in the diagnosis of syphilis by detecting non-specific reagin antibodies produced in response to Treponema pallidum infection. It is used both for initial screening (often followed by a confirmatory treponemal-specific test) and for monitoring disease activity and serologic response to therapy because titers typically decline with effective treatment. Non-treponemal tests can yield false positives in certain infections, autoimmune disease, pregnancy, and other conditions, so confirmatory treponemal testing and clinical correlation are required.",
+  "common_use_cases": [
+    "Initial syphilis screening in symptomatic patients with genital ulcers, rashes, or other signs suggestive of syphilis",
+    "Routine prenatal syphilis screening during early pregnancy and repeat screening later in pregnancy for high‑risk patients",
+    "STD clinic or public health screening programs for sexually active individuals",
+    "Monitoring serologic response after treatment of syphilis (titer decline over time)",
+    "Pre-operative or blood-donor screening where non-treponemal screening is indicated"
+  ],
+  "example_scenarios": [
+    "A 26-year-old pregnant woman at her first prenatal visit has routine infectious disease screening; provider orders cephalin flocculation testing to screen for syphilis.",
+    "A 34-year-old patient presents with a painless genital ulcer and a generalized rash; clinician orders a cephalin flocculation test as part of an STD panel to screen for syphilis and plans a confirmatory treponemal test if positive.",
+    "A 45-year-old patient treated for secondary syphilis 3 months earlier returns for follow-up; provider orders a quantitative cephalin flocculation test to assess decline in non-treponemal antibody titers and treatment response."
+  ],
+  "related_diagnoses": [
+    "A53.9 - Syphilis, unspecified",
+    "A53.0 - Primary syphilis",
+    "Z11.3 - Encounter for screening for infections with a predominantly sexual mode of transmission",
+    "P35.0 - Congenital syphilis",
+    "O98.11 - Syphilis complicating pregnancy, childbirth and the puerperium"
+  ],
+  "billing_considerations": "P2028 is an HCPCS descriptor for a non-treponemal syphilis assay; many payers expect billing to use the equivalent CPT laboratory code (commonly CPT 86592 for qualitative non-treponemal syphilis tests) or will map P2028 to a CPT for adjudication. Verify payer-specific fee schedules and whether P-codes are accepted. Common denials occur when confirmatory testing documentation is missing after a positive screen, when the test is billed without medical necessity (screening not indicated per payer rules), or when CLIA requirements are not met. Avoid duplicate billing when the syphilis test is included in a bundled panel; check bundling rules for STD panels. Public health or state-mandated screening may have special coverage rules—document purpose (screening vs diagnostic vs monitoring).",
+  "documentation_requirements": "Medical record must include the clinical indication (screening, symptoms, prenatal care, treatment follow-up), specimen source and date/time of collection, ordering provider signature or electronic order, test performed with method (cephalin flocculation/non-treponemal), quantitative result if applicable (titer) and interpretation, any confirmatory treponemal test ordered/performed if initial test is reactive, and lab performing the test with CLIA certification level. For monitoring, documentation should reference prior titers and treatment dates.",
+  "common_modifiers": [
+    "QW - CLIA-waived test (use when the specific assay performed is CLIA-waived and payer accepts this modifier)",
+    "90 - Reference (outside) laboratory (when the performing lab is different from the billing entity)",
+    "91 - Repeat clinical diagnostic laboratory test (when a repeat test is performed to confirm result and payer requires a repeat modifier)",
+    "RT/LT - Not typically applicable to lab tests (included only if payer requires specimen laterality for special circumstances)"
+  ],
+  "frequency_limitations": "Coverage and frequency vary by payer. Prenatal screening is commonly covered once at the first prenatal visit and repeated in the third trimester or at delivery for high‑risk patients per state/public health guidelines. For treatment monitoring, tests are typically captured at follow-up intervals (e.g., 3, 6, 12 months) as clinically indicated; payers may require documentation of medical necessity for repeated testing. Medicare and many commercial plans require that tests be medically necessary and CLIA-compliant—check local coverage determinations for limits.",
+  "typical_settings": [
+    "Hospital outpatient laboratory",
+    "Physician office or clinic laboratory (including prenatal clinics and STD clinics)",
+    "Public health department or community health screening sites",
+    "Independent/Reference clinical laboratory performing diagnostic testing"
+  ]
+}

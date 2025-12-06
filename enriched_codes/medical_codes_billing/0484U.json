@@ -1,0 +1,40 @@
+{
+  "code": "0484U",
+  "short_description": "Nfct ds mgen 23s rrna pt mut",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0484U is a Proprietary Laboratory Analyses (PLA) code that describes a molecular assay to detect point mutations in the 23S rRNA gene of Mycoplasma genitalium that are associated with macrolide (azithromycin) resistance. The test uses nucleic acid amplification and/or targeted sequencing to identify specific 23S rRNA mutations and reports mutation status to guide antimicrobial therapy.",
+  "clinical_context": "This assay is performed when a patient has laboratory-confirmed or suspected Mycoplasma genitalium infection and there is a need to determine macrolide resistance to guide therapy. Identifying 23S rRNA mutations informs selection of effective antibiotics (e.g., avoiding macrolides when resistance mutations are present) and supports management of persistent or recurrent urethritis, cervicitis, or pelvic inflammatory disease suspected to be due to M. genitalium.",
+  "common_use_cases": [
+    "A patient with urethritis or cervicitis who tests positive for M. genitalium by NAAT and requires resistance testing to guide initial therapy or change therapy after treatment failure",
+    "A patient with persistent or recurrent symptoms after standard azithromycin therapy where macrolide resistance needs to be assessed",
+    "Test-of-cure or follow-up when treatment response is inadequate and clinicians need to determine whether resistance explains persistent infection",
+    "Public health or epidemiologic investigations where resistance prevalence surveillance for M. genitalium is performed"
+  ],
+  "example_scenarios": [
+    "A 28-year-old man presents with urethral discharge. NAAT returns positive for M. genitalium. He received azithromycin empirically but symptoms persist; the clinician orders 0484U to detect 23S rRNA mutations prior to switching to a non-macrolide regimen (e.g., moxifloxacin).",
+    "A 24-year-old woman with cervicitis had a positive M. genitalium NAAT. Because resistance rates in the community are high, the clinician orders the 23S rRNA mutation assay (0484U) to inform whether macrolide therapy would be appropriate.",
+    "A patient treated for M. genitalium infection returns with recurrent symptoms; prior documentation shows azithromycin was used. The laboratory assay 0484U is ordered to confirm macrolide-resistance mutations before prescribing alternative antibiotics."
+  ],
+  "related_diagnoses": [
+    "N34.1 – Nonspecific urethritis (including nongonococcal urethritis)",
+    "N72 – Inflammatory disease of cervix (cervicitis)",
+    "N76.0 – Acute vaginitis and vulvitis (when cervicitis/vaginal symptoms present)",
+    "A74.89 / Other specified sexually transmitted infections (use when a specific M. genitalium code not available)",
+    "Z11.3 – Encounter for screening for infections with a predominantly sexual mode of transmission (screening contexts)"
+  ],
+  "billing_considerations": "0484U is a PLA laboratory code and should be billed as the specific molecular resistance test in addition to any M. genitalium detection NAAT (if performed separately). Coverage and reimbursement vary by payer; many payers require prior documentation of a positive M. genitalium NAAT or clinical evidence of treatment failure before authorizing resistance testing. Common denials arise from lack of medical necessity (no positive NAAT or no documentation of persistent symptoms/treatment failure), incorrect specimen type, or billing the resistance assay when an equivalent bundled test was already billed. Verify payer policy for PLA codes, as some insurers have special requirements for PLA code acceptance, claim form submission, or prior authorization. Do not duplicate-bill the same assay under a generic or miscellaneous code without payer agreement.",
+  "documentation_requirements": "Medical record must support medical necessity: reason for testing (positive NAAT, persistent symptoms, treatment failure, or screening rationale), prior antibiotic therapy details (drug, dose, dates), specimen type and collection date, laboratory report showing method and specific mutations detected (or not detected), and clinician interpretation/plan documenting how results impacted treatment. If payer requires, include prior NAAT result verifying M. genitalium presence. Maintain CLIA certification documentation for performing laboratory if requested by payer or auditor.",
+  "common_modifiers": [
+    "26 (Professional component) – Rarely used for lab molecular assays; apply only if a separate professional interpretation is billed by a physician and payer requires split billing.",
+    "TC (Technical component) – Use when the billing party is only charging the technical component (e.g., when a hospital performs the assay and a reference lab bills interpretation separately); most labs bill globally without TC/26 split.",
+    "59 (Distinct procedural service) – Use cautiously if payer requires separation of closely related lab services performed the same day; documentation must support distinct service.",
+    "91 (Repeat clinical diagnostic lab test) – Use when a repeat test is performed on the same day for clinical reasons (confirmatory/repeat testing); follow payer guidance."
+  ],
+  "frequency_limitations": "Payer policies differ. Many payers limit resistance testing to once per infection episode or require prior documentation of a positive M. genitalium NAAT and either initial treatment failure or persistent symptoms; some payers may authorize testing at initial diagnosis in areas with high resistance prevalence. Medicare and commercial plans may require prior authorization or deny when testing is ordered without evidence of infection. Check individual payer and local coverage determinations for specific frequency and medical necessity rules.",
+  "typical_settings": [
+    "Reference and commercial molecular laboratories",
+    "Hospital clinical laboratories (inpatient and outpatient/hospital outpatient departments)",
+    "Sexual health and STI clinics",
+    "Large physician-group practices or public health labs with molecular testing capability"
+  ]
+}

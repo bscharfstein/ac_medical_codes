@@ -1,0 +1,38 @@
+{
+  "code": "0083U",
+  "short_description": "Onc rspse chemo cntrst tomog",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0083U is a proprietary laboratory/diagnostic analysis code used to report a quantitative image‑analysis service that assesses oncologic response to systemic chemotherapy using contrast‑enhanced computed tomography (CT) scans. In practice this code denotes a software or lab‑performed algorithmic measurement and report (often a laboratory‑developed test or commercial software service) that compares baseline and follow‑up contrast CTs to produce objective tumor burden/response metrics.",
+  "clinical_context": "This service is performed to objectively evaluate tumor size and characteristics after chemotherapy (or other systemic therapy) to determine response (e.g., partial response, stable disease, progression), guide treatment decisions, and support staging/clinical trial endpoints. It is used in oncology follow‑up where serial contrast CT imaging is performed and a quantitative, reproducible assessment is required beyond routine radiologist interpretation.",
+  "common_use_cases": [
+    "Baseline and post‑treatment comparison to quantify change in target lesion size for patients receiving cytotoxic chemotherapy or targeted therapy.",
+    "Serial monitoring of metastatic solid tumors (lung, colorectal, breast, liver metastases) to document objective response for clinical management or payer review.",
+    "Objective tumor burden measurement for enrollment/assessment in clinical trials where standardized, algorithmic RECIST‑type metrics are required.",
+    "Second‑opinion quantitative analysis when radiology interpretation is equivocal or when a multidisciplinary tumor board requests standardized measurements."
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old with metastatic colorectal cancer receives FOLFOX; baseline contrast CT of chest/abdomen/pelvis and a 3‑month follow‑up contrast CT are sent to a reference lab running the tumor‑response algorithm; the lab returns quantitative change in sum of target lesions to support the oncologist's decision to continue therapy.",
+    "A 55‑year‑old with stage IV non‑small cell lung cancer on targeted therapy has ambiguous changes on radiologist read; an algorithmic contrast CT response analysis is ordered to differentiate true progression from treatment‑related changes to guide change of systemic therapy."
+  ],
+  "related_diagnoses": [
+    "C34.9 - Malignant neoplasm of bronchus and lung, unspecified",
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C50.9 - Malignant neoplasm of breast, unspecified",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct",
+    "C77.9 - Secondary and unspecified malignant neoplasm of lymph nodes"
+  ],
+  "billing_considerations": "Payers vary in coverage for PLA/algorithmic imaging analysis. Common issues include denial if the analysis is considered part of the radiologist's interpretive service (bundled) or not medically necessary. Document whether the analysis was a separate laboratory service (performed by a CLIA‑certified lab or reference lab) vs part of the routine radiology read — many payers will not pay both a CT interpretation (e.g., CPT 71260/74177/73206) and a separate algorithm analysis unless the algorithm is distinct and not duplicative. Prior authorization may be required by some commercial carriers. Common denials: lack of documentation of how results altered management, service billed by performing facility when not CLIA‑certified, or billed too frequently without demonstrated medical necessity.",
+  "documentation_requirements": "Document indication for the test, the date and type of contrast‑enhanced CT exams used (including accession numbers), comparison imaging dates, ordering clinician's request specifying the need for algorithmic/quantitative response assessment, the lab/vendor name and test version (if applicable), final algorithm report with quantitative measurements and interpretation, and clinician notes demonstrating how the result impacted patient management (e.g., continuation/change of therapy). Include CLIA/certification details if the performing entity is a laboratory.",
+  "common_modifiers": [
+    "90 - Reference laboratory (when the analysis is performed by a separate/reference lab and payer requires this modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (when an immediate repeat is medically necessary and payer requires clarity)",
+    "59 - Distinct procedural service (rare; use only when payer requires separation from another service billed on same date and documentation supports distinct service)"
+  ],
+  "frequency_limitations": "No universal Medicare national limitation specific to this PLA code; frequency is governed by medical necessity. Payers commonly expect testing only at clinically appropriate intervals (e.g., at baseline and at defined post‑treatment time points such as after 2–3 cycles or when progression is suspected). Repeated use without documentation of medical necessity or lack of change in management is a frequent reason for denial.",
+  "typical_settings": [
+    "Reference/central clinical laboratory or commercial diagnostic lab performing software analysis",
+    "Hospital outpatient imaging center or radiology department (if billing as a separate lab/algorithm service and CLIA‑certified)",
+    "Independent diagnostic testing facility (IDTF) or specialty oncology center",
+    "Academic medical center or cancer center offering advanced imaging analytics"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "code": "70330",
+  "short_description": "X-ray exam of jaw joints",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 70330 represents a radiologic examination of the temporomandibular joints (TMJ) — an X‑ray study obtained to visualize the jaw joints and their relationship (may be performed with dedicated TMJ views/tomography or equivalent radiographic techniques). The code is used to bill for the imaging procedure itself (technical component) and/or the professional interpretation (professional component) as appropriate.",
+  "clinical_context": "This exam is performed to evaluate pain, dysfunction, trauma, deformity or degenerative change of the temporomandibular joints. It helps confirm suspected TMJ internal derangement, osteoarthritis, ankylosis, congenital/developmental abnormalities, or to assess fractures after facial trauma and to guide dental/oral surgery planning.",
+  "common_use_cases": [
+    "Evaluation of acute jaw trauma/suspected mandibular condyle fracture following facial injury",
+    "Workup of chronic jaw pain, clicking, locking or limited mouth opening suggestive of TMJ disorder",
+    "Preoperative imaging for oral/maxillofacial surgery or orthodontic planning involving the TMJ",
+    "Assessment of suspected degenerative disease/osteoarthritis of the TMJ",
+    "Postoperative or serial follow‑up imaging to document healing or progression after treatment"
+  ],
+  "example_scenarios": [
+    "A 28‑year‑old female presents with unilateral jaw pain and audible clicking with jaw movement after months of progressive discomfort; the clinician orders TMJ radiographs to evaluate for internal derangement and degenerative change.",
+    "A 45‑year‑old male involved in a motor vehicle collision with facial trauma and malocclusion; TMJ X‑rays are ordered to assess for condylar fracture prior to definitive management.",
+    "A patient scheduled for corrective jaw surgery undergoes TMJ imaging for preoperative planning to define joint anatomy and any arthritic changes."
+  ],
+  "related_diagnoses": [
+    "Temporomandibular joint disorder / TMJ dysfunction (e.g., M26.60 - TMJ disorder, unspecified)",
+    "Mandibular/condylar fracture (e.g., S02.6x series - fracture of mandible)",
+    "Osteoarthritis or degenerative joint disease of TMJ (degenerative arthropathy of jaw joints)",
+    "Jaw pain/arthralgia (TMJ arthralgia / M25.5x when specified)",
+    "Congenital or developmental jaw abnormalities affecting the TMJ"
+  ],
+  "billing_considerations": "70330 is an imaging procedure subject to technical (TC) and professional (26) component billing — verify whether the facility bills the TC and the interpreting clinician bills the 26. Check payer policy for whether the code covers unilateral vs bilateral imaging or if separate modifiers are required for laterality; some payers require RT/LT or modifier 50 for bilateral services. TMJ radiographs can be considered dental vs medical imaging by some payers — dental plans often deny when billed to medical carriers and Medicare might deny when primarily dental in nature. Common denials arise from lack of documented medical necessity (no symptoms or abnormal exam), missing ordering/provider signature, or billing both a panoramic dental study (D0330) and TMJ X‑ray to medical payers (potential bundling/conflict). Prior authorization may be required by some commercial carriers for advanced or repeat imaging.",
+  "documentation_requirements": "Medical record must include: (1) clear clinical indication/medical necessity (symptoms, onset, trauma history); (2) relevant exam findings (limited opening, tenderness, malocclusion, deformity); (3) ordering provider name and signature/date; (4) side(s) imaged (RT/LT or bilateral) and number/type of views obtained; (5) radiology report with findings and impression signed by interpreting provider; (6) comparison images if available and justification for repeat imaging when applicable.",
+  "common_modifiers": [
+    {
+      "modifier": "26",
+      "when_to_use": "Professional component — interpreting physician bills for interpretation only when facility bills the technical component."
+    },
+    {
+      "modifier": "TC",
+      "when_to_use": "Technical component — facility bills for equipment, technologist and supplies when the interpreting physician bills 26 separately."
+    },
+    {
+      "modifier": "RT / LT",
+      "when_to_use": "Use to indicate right or left side when payer requires laterality modifiers for unilateral imaging."
+    },
+    {
+      "modifier": "50",
+      "when_to_use": "Bilateral procedure modifier — use when payer requires modifier 50 instead of separate RT/LT codes (verify payer rule)."
+    },
+    {
+      "modifier": "59 / XS / XE",
+      "when_to_use": "Distinct procedural service modifiers — occasionally used when a separate, unrelated imaging service is performed the same day; apply only when documentation supports distinctness and per payer guidance."
+    }
+  ],
+  "frequency_limitations": "No universal Medicare global frequency limit, but payers commonly require documentation of new or worsening symptoms for repeat imaging within short intervals. Re‑imaging without documented change in clinical status is frequently denied as not medically necessary. Some commercial carriers or Medicare Advantage plans may require prior authorization for repeat or advanced TMJ imaging — check individual payer policy.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding imaging center / diagnostic radiology center",
+    "Oral and maxillofacial surgery clinic",
+    "Emergency department (acute facial trauma evaluation)",
+    "Dental office with radiology capability or ENT/OMFS office"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "code": "70546",
+  "short_description": "Mr angiograph head w/o&w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 70546 describes magnetic resonance imaging (MRI) of the brain performed both without and then with intravenous contrast material (gadolinium-based agent). The code represents the complete imaging study including acquisition of pre- and post-contrast sequences and the interpreting physician's diagnostic report.",
+  "clinical_context": "MRI brain with and without contrast is performed to evaluate intracranial pathology where both non-contrast tissue characterization and contrast enhancement patterns are clinically important — for example to detect or stage tumors, evaluate inflammatory or infectious processes, assess blood–brain barrier disruption, or further characterize an indeterminate lesion seen on non-contrast study. The study guides diagnosis, treatment planning (surgery/radiation), and follow-up.",
+  "common_use_cases": [
+    "Evaluation and staging of a suspected brain tumor or metastasis where enhancement pattern is necessary",
+    "New focal neurologic deficit or seizure where lesion characterization requires contrast to differentiate tumor, abscess, or encephalitis",
+    "Assessment of known demyelinating disease (e.g., multiple sclerosis) to detect active enhancing plaques",
+    "Workup of unexplained persistent or progressive headache with focal findings or red flags after initial non‑contrast imaging",
+    "Characterization of an indeterminate lesion seen on prior non-contrast MRI or CT"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with progressive headaches and new left-sided weakness; CT shows a suspicious mass and the clinician orders MRI brain with and without contrast to better delineate tumor margins and enhancement.",
+    "A 35-year-old patient with new-onset focal seizures and a prior non-contrast MRI demonstrating a small cortical lesion; MRI with and without contrast is ordered to evaluate for neoplasm versus cortical dysplasia versus post-inflammatory change.",
+    "A 48-year-old patient with relapsing neurologic symptoms and known multiple sclerosis; MRI brain with and without contrast requested to determine presence of active (enhancing) plaques to guide disease-modifying therapy decisions."
+  ],
+  "related_diagnoses": [
+    "C71.9 – Malignant neoplasm of brain, unspecified",
+    "C79.31 – Secondary malignant neoplasm of brain",
+    "G35 – Multiple sclerosis",
+    "R56.9 – Unspecified convulsions / seizure",
+    "I63.9 – Cerebral infarction (ischemic stroke), unspecified"
+  ],
+  "billing_considerations": "70546 is for a single MRI brain study performed both without and with contrast; do not separately report the without-contrast brain MRI (70551) or with-contrast only code for the same study. Report technical (TC) and professional (26) components appropriately if billed separately (e.g., facility bills TC, radiologist bills 26). Contrast drug costs are often billed separately by facility using appropriate HCPCS/J-codes or supply codes; verify payer requirements. Common denials occur for lack of documented medical necessity (especially for routine headache), missing prior authorization, duplicate imaging (insufficient interval or justification), or no documentation of contrast contraindications/renal function. When multiple anatomic MRI studies are performed the correct multiple-procedure coding rules and NCCI edits must be followed; append modifier 59 (or X{E,P,S,U} equivalents per payer) only when truly separate and distinct services are performed and well-documented.",
+  "documentation_requirements": "Written order with clinical indication and pertinent history; prior imaging comparisons when available; documentation of why contrast is medically necessary (if used) and informed consent if required by facility/payer; IV access and details of contrast agent (name, dose, route), and relevant renal function (e.g., eGFR/creatinine) when clinically indicated for gadolinium safety. Final radiology report must include technique (pre/post contrast sequences), findings, impression, date/time, and interpreting physician signature. Image retention and availability for review should be documented.",
+  "common_modifiers": [
+    "26 – Professional component: used when billing the radiologist's interpretation separately from the facility's technical component",
+    "TC – Technical component: used when the facility bills for performing the study (scanner, technologist, supplies) separate from interpretation",
+    "59 (or XU/XE/XR/XS per payer) – Distinct procedural service: when another distinct imaging procedure is performed same day on a different anatomic region and documentation justifies separate reporting",
+    "52 – Reduced services: when the study is partially completed or limited and payer allows reduced service reporting",
+    "53 – Discontinued procedure: if study is terminated prior to completion for documented patient or clinical reasons"
+  ],
+  "frequency_limitations": "No universal CPT-based frequency limit, but many payers (including Medicare LCDs) require clear medical necessity for repeat MRI brain studies and may require prior authorization for initial or repeat studies; payers may limit routine imaging for uncomplicated headaches or require longer clinical intervals for surveillance imaging of stable lesions. Repeated use of contrast in patients with impaired renal function should follow institutional and payer policies; document medical necessity for repeat contrast-enhanced studies.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding outpatient imaging center / independent diagnostic testing facility (IDTF)",
+    "Inpatient hospital (for admitted patients)",
+    "Physician office with onsite MRI capability (where available)"
+  ]
+}

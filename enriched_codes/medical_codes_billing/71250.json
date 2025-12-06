@@ -1,0 +1,40 @@
+{
+  "code": "71250",
+  "short_description": "Ct thorax dx c-",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 71250 describes a computed tomography (CT) scan of the thorax performed without intravenous contrast material. It represents the global service (technical and professional components unless reported with modifiers) for acquisition and interpretation of non-contrast CT images of the chest, typically using axial imaging with or without reformats.",
+  "clinical_context": "Non-contrast CT of the chest is used to evaluate pulmonary parenchyma, lung nodules, interstitial lung disease, and osseous or pleuro-pulmonary abnormalities where vascular enhancement is not required. It plays a role in diagnostic workup after abnormal chest x-ray findings, characterization/follow-up of known lung nodules, and assessment of certain chest trauma or chronic lung disease where contrast would not add clinically necessary information.",
+  "common_use_cases": [
+    "Characterization or follow-up measurement of a solitary pulmonary nodule seen on chest radiograph or prior CT",
+    "High-resolution assessment for interstitial lung disease or diffuse parenchymal lung disease when obtained without IV contrast",
+    "Evaluation of suspected pneumothorax, lung contusion, or rib fractures in trauma when contrast is not indicated",
+    "Assessment of emphysema/COPD distribution for preoperative planning or clinical management"
+  ],
+  "example_scenarios": [
+    "A 62-year-old smoker with a 1.2 cm solitary pulmonary nodule identified on chest x-ray; the clinician orders a non-contrast chest CT to better characterize size, margins, and calcification.",
+    "A 55-year-old patient with progressive exertional dyspnea and restrictive pattern on PFTs; the pulmonologist requests a non-contrast CT chest (high-resolution technique) to evaluate for interstitial lung disease.",
+    "A 40-year-old after a motor vehicle collision with localized chest pain and normal initial chest x-ray; ED requests a non-contrast chest CT to detect occult rib fractures and pulmonary contusion."
+  ],
+  "related_diagnoses": [
+    "R91.1 (Solitary pulmonary nodule)",
+    "R91.8 (Other nonspecific abnormal finding of lung field)",
+    "J84.10 (Pulmonary fibrosis, unspecified / interstitial lung disease)",
+    "C34.90 (Malignant neoplasm of unspecified part of bronchus or lung)",
+    "J44.9 (Chronic obstructive pulmonary disease, unspecified)"
+  ],
+  "billing_considerations": "71250 is the CPT code for CT thorax without contrast; do not bill this code when IV contrast was administered (use 71260 for with contrast or 71270 for both). The code is global — report modifier 26 (professional) or TC (technical) only if separating components. Do not use 71250 for lung cancer screening low-dose CT exams (Medicare requires G0297 for annual LDCT screening). Common denials occur for lack of documented medical necessity, incorrect contrast coding, duplicate imaging on the same date without justification, or billing a screening code instead of the diagnostic code. Some payers require prior authorization for diagnostic CT chest; check payer-specific policies for frequency and coverage criteria. If advanced post-processing (3-D rendering) is performed, append appropriate codes (e.g., 76376/76377) per payer rules — verify bundling rules.",
+  "documentation_requirements": "The medical record must include a signed order/indication justifying the CT (symptoms, abnormal prior imaging, surveillance interval), relevant history and physical exam findings, prior imaging for comparison (or note that none available), documentation of technique (non-contrast), any contraindications to contrast if applicable, the radiology report with clear description of findings and impression, measurements of nodules/masses, name and signature of interpreting radiologist, and date/time of service. If professional and technical components are split, documentation should support which entity performed each component.",
+  "common_modifiers": [
+    "26 — Professional component (interpretation) when only the physician interpretation is billed separately",
+    "TC — Technical component when only the facility/equipment portion is billed",
+    "59 or XU/XS/XE — Distinct procedural service modifiers to indicate a separate and distinct CT service on the same day (use cautiously and follow payer rules)",
+    "77 — Repeat procedure by another physician (if appropriate and documented)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require documentation of medical necessity for repeat CT chest exams; routine annual surveillance without guideline-based interval may be denied. For lung cancer screening, do not substitute 71250 — Medicare covers annual LDCT screening under G0297 with specific eligibility criteria. Prior authorization may be required by some payers for diagnostic CT chest; check individual plan frequency and pre-authorization policies. Re-scans within a short interval may be denied unless clinically justified (e.g., change in clinical status or inadequate prior study).",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Independent or hospital-affiliated ambulatory imaging center",
+    "Emergency department / inpatient hospital (CT scanner located in hospital)",
+    "Outpatient physician-referred imaging clinic"
+  ]
+}

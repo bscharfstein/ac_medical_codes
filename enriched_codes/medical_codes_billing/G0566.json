@@ -1,0 +1,40 @@
+{
+  "code": "G0566",
+  "short_description": "3d bn img algor drvd fr mri",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "G0566 is an HCPCS G‑code that describes advanced post‑processing to generate a three‑dimensional (3D) bone image algorithm derived from an MRI data set. The service represents the use of specialized software/algorithms to create 3D bone-rendered images from MRI sequences (rather than CT) for interpretation and clinical decision making, typically billed in addition to the primary MRI study when the processing is not included in the base MRI service.",
+  "clinical_context": "This service is performed when MRI data must be transformed into bone‑focused 3D visualizations to aid in diagnosis, surgical planning, templating, or assessment of complex anatomy where CT is unavailable, contraindicated, or where MRI provides critical soft‑tissue information in conjunction with bone mapping. It is commonly used in orthopedics, spine surgery, trauma reconstruction, and oncologic resection planning to improve spatial understanding of bony anatomy and relationships to adjacent soft tissues.",
+  "common_use_cases": [
+    "Preoperative surgical planning/templating for complex fractures or joint arthroplasty when CT is contraindicated or MRI offers superior soft tissue detail",
+    "Detailed 3D assessment of deformity (e.g., scoliosis, congenital limb differences) to plan corrective osteotomies",
+    "Preoperative mapping for musculoskeletal tumor resections to evaluate bone involvement and relation to neurovascular structures",
+    "Evaluation of complex periarticular fractures where MRI bone rendering supplements soft tissue and marrow assessment"
+  ],
+  "example_scenarios": [
+    "An elderly patient on anticoagulation presents with a comminuted distal femur fracture and MRI is performed because CT interpretation is limited by hardware artifact; G0566 is used to create a 3D bone model from the MRI to help the orthopedic surgeon plan fixation.",
+    "A 14‑year‑old with progressive thoracolumbar scoliosis undergoes MRI to evaluate spinal cord and soft tissue; the radiologist generates a 3D bone reconstruction from the MRI to assist the spine surgeon in preoperative deformity correction planning.",
+    "A patient with a pelvic bone tumor undergoes MRI for local staging; G0566 is used to create 3D bone renderings from the MRI to delineate tumor margins relative to pelvic osseous anatomy prior to resection."
+  ],
+  "related_diagnoses": [
+    "S72.401A — Unspecified fracture of shaft of femur, initial encounter for closed fracture",
+    "M16.11 — Unilateral primary osteoarthritis, right hip",
+    "M41.13 — Scoliosis, thoracolumbar region",
+    "C41.4 — Malignant neoplasm of pelvic bones and sacrum",
+    "M84.4 — Pathologic fracture, multiple or unspecified"
+  ],
+  "billing_considerations": "G0566 is an advanced image post‑processing code and many payers treat it as a separately payable service only when specifically documented and not included in the base MRI. Common payer issues include denials as an integral part of the MRI (bundled) or as duplicate billing when other 3D rendering codes (e.g., CPT codes 76376/76377) or vendor‑specific processing are billed for the same work. Verify payer policy: some carriers require preauthorization or limit payment to one post‑processing code per study/region. Also confirm whether the facility bills the technical component (TC) and the reading physician bills the professional component (26) separately; some payers expect a single entity to bill and may reject split billing if not supported.",
+  "documentation_requirements": "Medical record must support medical necessity for advanced 3D bone rendering (clinical indication, problem list, and reason CT is not used if relevant), identify the specific MRI study and sequences used, describe the post‑processing software/algorithm used (vendor and version if required by payer), include the generated images as part of the record, provide a signed radiologist/clinician report describing findings and how the 3D renderings impacted care/decision making, and note date/time and responsible interpreting physician or technologist when applicable.",
+  "common_modifiers": [
+    "26 — Professional component (use when the interpreting physician bills separately for interpretation)",
+    "TC — Technical component (use when the facility bills for the technical work/processing)",
+    "RT / LT — Right or left side (if payer requires laterality when service is lateralized; confirm policy)",
+    "59 or XE/XU — Distinct procedural service (rare; use only if documentation supports a separate and distinct service and payer allows modifier for post‑processing)"
+  ],
+  "frequency_limitations": "Frequency limits vary by payer. Medicare and some commercial carriers may allow the post‑processing once per imaging study/region and require clear medical necessity for repeat studies; repetitive or routine use without demonstrated impact on management is often denied. Prior authorization may be required for complex surgical planning or repeat renderings. Always check local payer LCD/NCDs and vendor policies.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding imaging centers (MRI centers)",
+    "Tertiary academic centers with advanced imaging/post‑processing capabilities",
+    "Orthopedic or spine specialty clinics that perform advanced imaging workflows (if licensed and supported)"
+  ]
+}

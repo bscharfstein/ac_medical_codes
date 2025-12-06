@@ -1,0 +1,41 @@
+{
+  "code": "78483",
+  "short_description": "Heart first pass multiple",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78483 refers to radionuclide first-pass cardiac imaging performed as multiple studies during the same encounter. It documents acquisition of rapid-sequence nuclear images immediately after IV bolus injection of a radiopharmaceutical to evaluate cardiac chamber transit, ventricular ejection fraction, wall motion and/or intracardiac shunt(s) when more than one study (for example rest and post-stress or repeat injections) is performed.",
+  "clinical_context": "First-pass radionuclide imaging is used to assess global and regional ventricular function, calculate ejection fraction, detect intracardiac or intrapulmonary shunts, and evaluate hemodynamic response to stress or maneuvers. It complements other cardiac tests (ECG, echo, SPECT/PET perfusion) when rapid dynamic assessment of bolus transit or serial measurements (multiple studies) is required for diagnosis or management.",
+  "common_use_cases": [
+    "Assessment of left and right ventricular ejection fraction and transit immediately after bolus radiotracer injection (e.g., pre- and post-intervention or pre/post-therapy comparisons).",
+    "Detection and quantification of intracardiac shunts (right-to-left or left-to-right) using repeated first-pass injections with different maneuvers (rest and Valsalva).",
+    "Serial first-pass studies performed at rest and after pharmacologic or exercise stress to evaluate immediate functional changes.",
+    "Repeat first-pass imaging when initial injection was technically inadequate (motion, poor bolus) and a second acquisition is medically necessary within the same session."
+  ],
+  "example_scenarios": [
+    "A 72-year-old man with new dyspnea and suspected reduced systolic function undergoes first-pass radionuclide imaging at rest and immediately after low-level exercise (two separate bolus studies) to quantify ejection fraction and detect dynamic changes.",
+    "A 34-year-old woman with cryptogenic stroke is evaluated for a right-to-left intracardiac shunt; first-pass studies are performed at baseline and during Valsalva maneuver (multiple injections) to demonstrate shunting.",
+    "A patient post-myocardial infarction requires serial assessments of ventricular performance before and after initiation of inotropic therapy; two first-pass studies are performed during the same clinical visit to document change in ejection fraction."
+  ],
+  "related_diagnoses": [
+    "I50.9 - Heart failure, unspecified",
+    "I21.9 - Acute myocardial infarction, unspecified",
+    "I20.9 - Angina pectoris, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "Q21.1 - Ventricular septal defect (congenital intracardiac shunt)"
+  ],
+  "billing_considerations": "78483 is a nuclear medicine first-pass multiple-study code and payers often separate technical (TC) and professional (26) components. Radiopharmaceuticals may be billed separately with appropriate HCPCS codes or may be bundled depending on payer. Common denials occur when clinical indications are not documented, when units are billed inappropriately (billing multiple units when code already describes multiple studies), or when a repeat study lacks documentation of medical necessity (e.g., initial poor quality). Check payer-specific bundling rules between first-pass studies and gated equilibrium (MUGA) or perfusion SPECT/PET codes; some carriers limit reporting both modalities for the same clinical indication. When services are repeated on the same day for a separate clinical reason, use the appropriate repeat modifiers (76/77) per payer rules rather than billing additional primary code units unless policy allows.",
+  "documentation_requirements": "Medical record must include: clinical indication and justification for first-pass multiple studies; description of radiopharmaceutical (agent, dose, lot if required), route and time of injection; number and timing of injections/studies and any maneuvers performed (exercise, Valsalva, pharmacologic); imaging acquisition parameters; quantitative measurements (e.g., left/right ejection fraction, transit times, shunt quantification) and method used; comparison studies if applicable; interpretation and signed report by the interpreting physician; and any technical issues that required repeat injections.",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when billing separately from the technical component",
+    "TC - Technical component when the facility/equipment is billing separately from physician interpretation",
+    "76 - Repeat procedure by same physician (same day) when a repeat first-pass study is performed for a valid reason and payer allows",
+    "77 - Repeat procedure by another physician (same day) when applicable",
+    "59 - Distinct procedural service if another unrelated procedure is performed the same day and documentation supports separate and distinct service (use per payer guidance)"
+  ],
+  "frequency_limitations": "Frequency limits vary by payer; Medicare and many commercial carriers require documented medical necessity for repeated first-pass studies and may limit routine surveillance to specific intervals. Repeats within a short timeframe are generally allowable only with clear clinical justification (e.g., technical failure, change in clinical status). Always check local coverage determinations (LCDs) and payer policies for limitations on repeat/immediate multiple studies and for bundling with other cardiac imaging modalities.",
+  "typical_settings": [
+    "Hospital outpatient radiology or nuclear medicine department",
+    "Inpatient hospital (as part of cardiac workup or monitoring)",
+    "Ambulatory imaging center with nuclear medicine capability",
+    "Cardiac catheterization or cardiology department (if nuclear lab component available)"
+  ]
+}

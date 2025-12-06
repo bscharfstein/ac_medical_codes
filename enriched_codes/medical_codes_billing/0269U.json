@@ -1,0 +1,41 @@
+{
+  "code": "0269U",
+  "short_description": "Hem aut dm cgen trmbctpna 22",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0269U is a Category III clinical laboratory/service code that identifies a proprietary laboratory or cell-product–related assay associated with autologous hematopoietic (cell-based) product generation and characterization for patients with thrombocytopenia. The code is used to report laboratory testing, manufacturing release testing, or potency/characterization assays specific to an autologous cell therapy program intended to treat thrombocytopenia (the short descriptor abbreviates hematologic/autologous cell generation for thrombocytopenia).",
+  "clinical_context": "This service is performed in the context of developing, manufacturing, or monitoring autologous cell-based therapies for low platelet counts (for example immune thrombocytopenia, chemotherapy-induced thrombocytopenia, or bone-marrow failure states). It supports patient care by providing product release criteria, potency/identity/stability data, or predictive information about likelihood of response to autologous cell therapy, and is commonly used in clinical trials and specialized treatment programs.",
+  "common_use_cases": [
+    "Release/potency and characterization testing of an autologous hematopoietic/cell therapy product manufactured for treatment of thrombocytopenia prior to patient infusion.",
+    "Pre-therapy assay to evaluate whether a patient’s harvested autologous cells meet criteria to proceed with a cell-based thrombopoietic treatment.",
+    "Laboratory monitoring or post-manufacture quality control (sterility, viability, potency) required as part of an investigational cell therapy protocol.",
+    "Baseline or predictive biomarker testing performed as part of a clinical trial of an autologous therapy for refractory immune thrombocytopenia."
+  ],
+  "example_scenarios": [
+    "A 42-year-old patient with chronic immune thrombocytopenic purpura refractory to steroids is enrolled in a clinical trial of an autologous cell therapy; the manufacturing laboratory performs product characterization and potency testing and bills 0269U for the release assay prior to infusion.",
+    "A 60-year-old patient with severe chemotherapy-induced thrombocytopenia undergoes peripheral blood collection for autologous cell enrichment; the specialized CLIA laboratory runs viability and identity assays on the manufactured product and reports the test under 0269U as part of protocol-specified release testing.",
+    "A patient with aplastic anemia undergoes autologous hematopoietic cell processing; QC sterility and functional platelet-generating assays required by the investigational protocol are billed using 0269U."
+  ],
+  "related_diagnoses": [
+    "D69.3 — Immune thrombocytopenic purpura (ITP)",
+    "D69.5 — Secondary thrombocytopenia (drug-induced or disease-associated)",
+    "D69.6 — Thrombocytopenia, unspecified",
+    "D61.9 — Aplastic anemia, unspecified (bone marrow failure states)",
+    "C92.0 — Acute myelogenous leukemia (AML) or other hematologic malignancy with treatment-related thrombocytopenia"
+  ],
+  "billing_considerations": "0269U is a temporary/Category III-type lab/product-specific code commonly associated with investigational or newly introduced tests/products. Payers often treat these services as experimental or require prior authorization and supporting clinical documentation; many commercial payers and Medicare contractors may deny payment unless part of an approved coverage policy or clinical trial with appropriate modifiers. Check whether the test is billable under the Clinical Laboratory Fee Schedule (CLFS) or requires contract/pricing with the manufacturer. Common denial reasons: lack of medical necessity documentation, failure to indicate investigational status (if required), missing CLIA certification or manufacturer billing agreement, or billing when the test is bundled within a panel/home product fee. If the lab also bills a separate technical component, ensure correct use of TC/26 when applicable and avoid double-billing for services included in product manufacturing fees.",
+  "documentation_requirements": "Medical record must include: the specific test order and clinical indication for testing; documentation of thrombocytopenia diagnosis and prior therapies tried; informed consent if the test/product is investigational; CLIA certificate or accreditation of performing lab; manufacturing/release records if applicable (lot numbers, release criteria, potency/viability results); clinical trial identifiers (e.g., NCT number) when performed under protocol; and physician notes documenting medical necessity and intended use of test results in patient management.",
+  "common_modifiers": [
+    "TC — Technical component (if the reporting laboratory separates technical/professional components and payer accepts split billing).",
+    "26 — Professional component (for interpretation portion if billed separately by a physician/pathologist).",
+    "59 — Distinct procedural service (use sparingly when another unrelated service is billed same day and distinct).",
+    "91 — Repeat clinical diagnostic laboratory test (when the same test is repeated within a short timeframe for validity/verification).",
+    "Q0 / Q1 — Investigational clinical service modifiers (Q0 = investigational device clinical study; Q1 = routine clinical service in a clinical study) when payer guidelines require these for clinical trial services."
+  ],
+  "frequency_limitations": "There is no universal frequency rule — utilization is typically limited by protocol/manufacturing needs (often once per product manufacturing run or per patient treatment cycle). Medicare and many commercial payers may restrict frequency to that documented as medically necessary, and may deny repetitive routine use without clear justification. For investigational uses, payment may be contingent on trial rules or coverage with evidence development policies.",
+  "typical_settings": [
+    "Academic medical center cell-processing laboratory (hospital-based or independent CLIA-certified lab)",
+    "Hospital outpatient infusion center associated with an investigational cell-therapy program",
+    "Specialty commercial reference laboratory contracted to manufacture or test autologous cell products",
+    "Clinical trial sites conducting investigational autologous cell therapy studies"
+  ]
+}

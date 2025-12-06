@@ -1,0 +1,41 @@
+{
+  "code": "G2251",
+  "short_description": "\"Brief chkin, 5-10, non-e/m\"",
+  "category": "Physical/Occupational Therapy & Speech-Language Pathology",
+  "detailed_description": "G2251 is an HCPCS/G‑code used to report a very brief skilled check‑in or contact (approximately 5–10 minutes) that does not meet criteria for an Evaluation & Management (E/M) service. It is intended to capture short, focused clinician contact (often therapy-related) to assess progress or provide brief clinical advice without a full visit-level E/M.",
+  "clinical_context": "This service is used when a therapist or other qualified clinician performs a short, focused clinical check (telephonic, synchronous telehealth, or brief in‑person contact) to assess status, answer specific clinical questions, or provide rapid management decisions related to an ongoing therapy plan. It addresses issues such as minor changes in function, brief wound checks, short progress checks between formal therapy visits, and troubleshooting home program adherence, and serves to support continuity of care without replacing formal evaluation or visit-level services.",
+  "common_use_cases": [
+    "Clinician telephone or synchronous video check with a patient to review progress on a home exercise program and make a brief adjustment (5–10 minutes).",
+    "Brief clinician contact to assess and advise on a minor wound or dressing issue between scheduled therapy visits.",
+    "Short follow‑up to confirm tolerance of a new assistive device or orthosis and provide immediate guidance.",
+    "Quick medication- or pain‑management check related to an active therapy plan that does not require an E/M visit."
+  ],
+  "example_scenarios": [
+    "A physical therapist calls a patient 3 days after a total knee arthroplasty discharge to review pain control and ability to perform prescribed home exercises; the call lasts 7 minutes and results in a minor exercise modification — G2251 may be reported.",
+    "An occupational therapist conducts a 6‑minute video check with a stroke patient to confirm correct use of an adaptive feeding device and provides brief coaching; no new problems requiring an E/M are identified — G2251 may be appropriate."
+  ],
+  "related_diagnoses": [
+    "M17.11 - Unilateral primary osteoarthritis, right knee (knee osteoarthritis / post‑op knee rehab)",
+    "M54.5 - Low back pain (musculoskeletal pain managed with therapy)",
+    "S83.511A - Sprain of medial meniscus, current injury, right knee (post‑injury therapy follow‑up)",
+    "I69.351 - Hemiplegia and hemiparesis following cerebral infarction affecting right dominant side (post‑stroke therapy)",
+    "L89.152 - Pressure ulcer of sacral region, stage 2 (wound care check between visits)"
+  ],
+  "billing_considerations": "Payer acceptance and guidance for G2251 vary widely. Common issues: many commercial payers and some Medicare contractors may not recognize or separately reimburse this G‑code; others may bundle such brief contacts into the global episode or into therapy time‑based services. Do not bill G2251 on the same day as a billable E/M visit for the same reason (to avoid inappropriate separate payment) unless payer policy explicitly allows both and documentation supports distinct services. Ensure correct therapy discipline modifiers (see modifiers below) when required. Common denials arise from insufficient documentation of time/duration, billing for non‑skilled administrative calls, or when the contact exceeds the allowed time threshold for this brief code. Check payer policy for frequency/units, telehealth acceptance, and provider type eligibility (some payers restrict to specific provider types).",
+  "documentation_requirements": "Document the date and exact duration of the contact (must be within the 5–10 minute range to justify G2251), the reason for the brief check, the clinician performing the service and their credentials, clinical findings, any clinical decision or instruction given, how the contact related to the current therapy plan, and the follow‑up plan (including if a full visit/E/M was scheduled). If telephone or telehealth, document patient consent for the encounter mode and technology used. Clearly distinguish the contact from routine administrative or scheduling communications.",
+  "common_modifiers": [
+    "GP (Physical Therapy services) - when billed for PT discipline",
+    "GO (Occupational Therapy services) - when billed for OT discipline",
+    "GN (Speech-Language Pathology services) - when billed for SLP discipline",
+    "95 (Synchronous telemedicine service) - when payer accepts telehealth modifier for synchronous telecommunication (confirm payer rules before use)",
+    "59 (Distinct procedural service) - rarely appropriate; use cautiously and only when documentation supports a distinct service from other billed procedures"
+  ],
+  "frequency_limitations": "Frequency and coverage are payer‑specific. Some Medicare contractors and commercial plans may limit payment to a single brief check per day or may not reimburse G2251 at all, considering it bundled into global therapy services. Others may allow limited units per week/month. Always verify medical necessity and payer policy prior to billing; absent specific payer guidance, avoid repetitive daily billing without clear documentation of separate clinically necessary contacts.",
+  "typical_settings": [
+    "Outpatient therapy clinics (physical therapy, occupational therapy, speech‑language pathology)",
+    "Home health / home‑based therapy visits (as a brief telephonic or in‑person check between scheduled visits)",
+    "Skilled nursing facilities (brief therapist check‑ins)",
+    "Physician office or hospital outpatient department when provided by a qualified therapy clinician",
+    "Telehealth or telephone service (if payer permits billing for this G‑code via telecommunication)"
+  ]
+}

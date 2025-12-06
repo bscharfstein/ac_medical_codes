@@ -1,0 +1,40 @@
+{
+  "code": "A9586",
+  "short_description": "Florbetapir F18",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS A9586 represents the diagnostic radiopharmaceutical florbetapir F-18 (Amyvid) supplied for use in PET imaging of the brain to detect beta-amyloid plaque. The code is reported for the radiopharmaceutical dose supplied for a single PET amyloid imaging study; the PET acquisition and interpretation are billed separately with appropriate imaging CPT codes.",
+  "clinical_context": "Florbetapir F-18 PET imaging is performed to detect the presence of cerebral beta-amyloid plaques, a core pathologic feature of Alzheimer disease (AD). It is used as an adjunct to clinical assessment when the presence or absence of amyloid pathology would meaningfully affect diagnosis or management of cognitive impairment or dementia, particularly in atypical presentations or early-onset cases.",
+  "common_use_cases": [
+    "Evaluation of a patient with progressive cognitive decline where differentiation between Alzheimer disease and non-amyloid causes (e.g., frontotemporal dementia) is unclear",
+    "Assessment of early-onset cognitive impairment (onset <65 years) where underlying Alzheimer pathology is suspected but not established",
+    "Diagnostic clarification in atypical clinical presentations (e.g., primary progressive aphasia, parkinsonism with dementia) when knowledge of amyloid status will change management",
+    "When results will influence decisions about further diagnostic testing, therapies, or enrollment in clinical trials requiring documented amyloid status"
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient with 2 years of progressive memory loss, MoCA 20, unclear whether symptoms represent Alzheimer disease versus frontotemporal dementia; neurologist orders florbetapir PET to determine presence of amyloid plaques prior to initiating AD-specific management.",
+    "A 59-year-old with rapidly progressive language impairment (possible primary progressive aphasia) and inconclusive MRI; PET amyloid imaging with florbetapir is requested to establish whether Alzheimer pathology is present to guide prognosis and trial eligibility.",
+    "A 75-year-old with parkinsonian features and cognitive decline where differentiating dementia with Lewy bodies from Alzheimer disease is clinically important — florbetapir PET ordered to detect amyloid burden as an adjunct to clinical and other imaging data."
+  ],
+  "related_diagnoses": [
+    "G30.9 - Alzheimer's disease, unspecified",
+    "G30.0 - Alzheimer's disease with early onset",
+    "G31.84 - Mild cognitive impairment, so stated",
+    "F02.80 - Dementia in other diseases classified elsewhere without behavioral disturbance",
+    "G31.83 - Dementia with Lewy bodies (when amyloid status is being evaluated)"
+  ],
+  "billing_considerations": "A9586 bills only for the radiopharmaceutical supply; the PET imaging procedure and interpretation must be billed separately (using the appropriate CPT PET codes) and are subject to their own technical/professional component billing rules. Many commercial payers and Medicare contractors have restrictive coverage policies for amyloid PET — prior authorization is commonly required and some payers limit coverage to specific indications or clinical trial participation. Common denials arise from missing documentation of cognitive impairment, lack of documented impact on management, absence of required cognitive testing (e.g., MMSE/MoCA), billing the radiopharmaceutical without a corresponding PET procedure, or requesting repeat studies without clear medical necessity. Ensure appropriate mapping of dose and units per payer requirements and be aware that different payers may require submission of provider specialty or facility type documentation.",
+  "documentation_requirements": "Medical record must include: (1) indication and clinical rationale stating why amyloid PET is needed and how results will impact management; (2) history of cognitive symptoms and neurological evaluation; (3) objective cognitive testing results (e.g., MMSE, MoCA) and date; (4) prior relevant imaging/lab results and reason why those were inconclusive; (5) pre-authorization or payer-specific approval when required; (6) radiopharmacy documentation: agent name (florbetapir F-18), lot number, date/time of dose, administered activity (mCi), route, administering clinician/technologist, and any discarded portion documentation if required by payer; and (7) final imaging report with interpretation and comparison to prior studies if available.",
+  "common_modifiers": [
+    "26 - Professional component: used on the interpretation/reporting CPT code to indicate the professional component when billed separately from the technical component (note: not applied to the A9586 supply code itself in typical billing workflows)",
+    "TC - Technical component: used on the imaging CPT code when the facility/technical portion is billed separately (again, the A9586 supply is billed in addition to TC but TC is applied to the imaging CPT)",
+    "JW - Drug amount discarded: may be used per payer policy to report discarded portion of a single-use radiopharmaceutical dose when allowed; follow payer-specific rules for reporting wastage",
+    "GA/GX/GB - Coverage-related modifiers: may be used when applicable for payer-required advance beneficiary notice, no-coverage waiver, or when the service is related to a clinical research protocol, depending on payer rules"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer. Many payers allow a single baseline amyloid PET for diagnostic clarification and generally do not routinely cover repeat amyloid PET scans unless there is a new, documented clinical indication; some payers restrict coverage to participation in approved clinical trials or require registry enrollment. Prior authorization and demonstration of medical necessity are commonly required; check local coverage determinations (LCDs) and commercial payer policies for precise limits and interval requirements.",
+  "typical_settings": [
+    "Hospital outpatient radiology/nuclear medicine departments",
+    "Freestanding PET/CT imaging centers",
+    "Academic medical centers and memory disorder clinics",
+    "Specialty neurology or dementia evaluation centers with PET capability"
+  ]
+}

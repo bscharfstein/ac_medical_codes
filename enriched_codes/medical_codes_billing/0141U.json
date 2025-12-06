@@ -1,0 +1,40 @@
+{
+  "code": "0141U",
+  "short_description": "Nfct ds bact&fng gram pos",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0141U is a proprietary (PLA/U-code) clinical laboratory test code used to report a targeted infectious-disease molecular assay that detects and differentiates bacterial and fungal pathogens with emphasis on gram-positive organisms (typically by nucleic-acid based methods such as PCR or next-generation sequencing). The code represents a lab-performed, send-out or reference laboratory diagnostic test designed to identify pathogens from clinical specimens to guide antimicrobial therapy and patient management.",
+  "clinical_context": "This test is performed when rapid and sensitive identification of bacterial and fungal pathogens is needed — for example in suspected bloodstream infection, culture-negative infection, prosthetic device–associated infection, central nervous system infection, or in immunocompromised patients with atypical presentations. Results can shorten time to directed therapy, inform antimicrobial stewardship decisions, and help manage severe or hard-to-culture infections.",
+  "common_use_cases": [
+    "Patient with suspected sepsis or bacteremia where blood cultures are negative or pending and rapid identification is needed",
+    "Evaluation of prosthetic joint or device-associated infection when conventional cultures are inconclusive",
+    "Immunocompromised patient (e.g., transplant recipient) with unexplained fever and imaging suggesting invasive fungal or bacterial infection",
+    "CNS infection (e.g., meningitis/encephalitis) when Gram stain/culture are non-diagnostic and broad molecular testing is indicated"
+  ],
+  "example_scenarios": [
+    "A 62-year-old hospitalized patient develops hypotension and fever. Blood cultures at 24 hours remain negative; the clinician orders the targeted bacterial/fungal nucleic-acid assay (0141U) on blood to rapidly detect gram-positive pathogens and resistance markers to adjust empiric antibiotics.",
+    "A 45-year-old patient with a painful, swollen total knee arthroplasty has prior negative cultures after antibiotics were given. Synovial fluid is sent for molecular pathogen detection (0141U) to identify potential gram-positive organisms (e.g., Staphylococcus species) not recovered on culture.",
+    "A 30-year-old bone marrow transplant recipient with pulmonary infiltrates and persistent fevers has bronchoalveolar lavage sent for a comprehensive bacterial/fungal molecular panel (0141U) because conventional microbiology has been nondiagnostic and rapid identification would change antifungal/antibacterial therapy."
+  ],
+  "related_diagnoses": [
+    "A41.9 - Sepsis, unspecified organism",
+    "M00.9 - Pyogenic arthritis, unspecified",
+    "G00.9 - Bacterial meningitis, unspecified",
+    "J15.9 - Bacterial pneumonia, unspecified",
+    "A49.9 - Bacterial infection, unspecified"
+  ],
+  "billing_considerations": "0141U is a PLA/U-code reported by the performing laboratory; it is typically billed by the reference lab that performs the test. Payers vary in coverage—many require documentation of medical necessity or prior authorization. Common denial reasons include lack of documentation proving medical necessity, ordering for routine screening rather than diagnostic use, failure to use the correct PLA code, duplicate billing when both sending and performing labs bill, and inadequate specimen type/handling. Some payers may bundle testing if other infectious panels or culture-based tests are performed on the same specimen or during the same encounter—check payer policies and local coverage determinations. Reimbursement rates and coverage policies for PLA/U-codes can be different from standard CPT codes and may be payer- or contract-specific.",
+  "documentation_requirements": "Order specifying suspected infection or clinical indication, relevant signs/symptoms (fever, hypotension, focal findings), prior microbiology/culture results and antibiotic use, specimen type and collection date/time, ordering clinician identity, and interpretation of the laboratory report with how results affected patient care. For payer audits, include justification of why conventional testing was insufficient and how the test results informed treatment decisions. Maintain CLIA certification documentation for the performing lab when required by payer.",
+  "common_modifiers": [
+    "90 - Reference (Outside) Laboratory: when the ordering provider bills and the test was performed by an outside/reference lab (use per payer rules)",
+    "91 - Repeat clinical diagnostic laboratory test: when an identical test is repeated on the same day and payer allows repeated testing",
+    "59 - Distinct procedural service: rarely used if bundling issues arise and payer requires demonstration the service is separate and distinct",
+    "RT/LT - Not typically applicable for these lab tests but may appear on orders/specimens for laterality when relevant to the clinical record"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer; many commercial payers and Medicare contractors require medical necessity for each occurrence and may restrict repeat testing within a defined timeframe (e.g., only repeat if clinical status changes). Prior authorization may be required. Keep contemporaneous clinical justification for repeats to avoid denials.",
+  "typical_settings": [
+    "Reference / commercial clinical laboratory (sent-out testing)",
+    "Hospital outpatient laboratory (specimen collected in outpatient clinic and sent to reference lab)",
+    "Inpatient hospital (specimens sent out from hospital acute care or ICU)",
+    "Academic medical center specialized infectious disease/microbiology lab (if performing test in-house)"
+  ]
+}

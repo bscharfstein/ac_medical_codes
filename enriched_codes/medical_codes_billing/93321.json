@@ -1,0 +1,42 @@
+{
+  "code": "93321",
+  "short_description": "\"Doppler echo exam heart [if used in conjunction with 93303, 93304, 93308]\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 93321 is an add-on code that reports pulsed-wave and/or continuous-wave Doppler echocardiography performed in conjunction with a transthoracic echocardiographic study. It documents spectral Doppler velocity measurements used to quantify blood flow velocities and pressure gradients across valves or intracardiac structures and is not reported as a standalone service.",
+  "clinical_context": "Spectral Doppler (pulsed and/or continuous wave) complements 2-D and/or M-mode echocardiography to measure flow velocities, estimate transvalvular gradients, calculate valve areas, assess regurgitant severity and estimate pulmonary pressures. It is used when flow quantification is required for diagnosis, management, or surveillance of valvular heart disease, congenital shunts, suspected pulmonary hypertension, or ventricular dysfunction.",
+  "common_use_cases": [
+    "Quantification of aortic stenosis severity by measuring peak/mean gradients and calculating valve area using continuous-wave Doppler",
+    "Assessment of mitral regurgitation and calculation of regurgitant velocities/volumes using pulsed/continuous wave Doppler",
+    "Estimation of pulmonary artery systolic pressure from tricuspid regurgitation jet velocity when pulmonary hypertension is suspected",
+    "Evaluation of intracardiac shunts (e.g., VSD/ASD) and flow direction/velocity",
+    "Serial surveillance of known valvular disease to document hemodynamic progression"
+  ],
+  "example_scenarios": [
+    "An adult with progressive dyspnea and a new harsh systolic murmur: a complete transthoracic echo (93303/93304) including 93321 continuous-wave Doppler is performed to measure peak aortic velocity and calculate mean gradient to stage aortic stenosis.",
+    "A patient with known pulmonary hypertension returns with worsening exertional dyspnea: a transthoracic echo with spectral Doppler (93321 billed with the appropriate base echo code) is used to measure the tricuspid regurgitation jet and estimate right ventricular systolic pressure.",
+    "Post–valve repair patient presents for follow-up: an echocardiogram with pulsed-wave Doppler (93321 in conjunction with the complete study) is used to assess valve function and detect residual/regurgitant jets."
+  ],
+  "related_diagnoses": [
+    "I50.9 - Heart failure, unspecified",
+    "I35.0 - Nonrheumatic aortic (valve) stenosis",
+    "I48.91 - Unspecified atrial fibrillation",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I27.20 - Pulmonary hypertension, unspecified"
+  ],
+  "billing_considerations": "93321 is an add-on code and must be reported only in conjunction with an appropriate primary echocardiography code (e.g., 93303, 93304, 93308 per payer/CPT guidance); it should not be billed alone. Verify payer-specific bundling edits — some comprehensive echo codes already include Doppler depending on the level of service reported. Use of professional (26) and technical (TC) components may be required; split billing rules vary by payer. Common denials arise from billing 93321 without a primary echo code, insufficient documentation of Doppler tracings/measurements, or lack of medical necessity for repeat studies. Check local Medicare LCDs and commercial policy for frequency and prior authorization requirements.",
+  "documentation_requirements": "Medical record must document the clinical indication for Doppler, the specific type(s) performed (pulsed and/or continuous wave), measured velocities and derived calculations (e.g., peak/mean gradients, valve area, VTI, estimated RVSP), correlation with 2-D/M-mode images, interpreter's impression and signature, comparison with prior studies when available, time/date of service, and whether the charge is technical, professional, or global.",
+  "common_modifiers": [
+    "26 - Professional component when only physician interpretation/report is billed",
+    "TC - Technical component when only the facility/technical portion is billed",
+    "59 - Distinct procedural service (rare; use only if separate, distinct service and supported by documentation)",
+    "76/77 - Repeat procedure by same/another physician if study is repeated on same date for technical reasons",
+    "91 - Repeat clinical diagnostic laboratory test (occasionally used in some payer policies for repeat echo studies — verify payer rules)"
+  ],
+  "frequency_limitations": "There is no single national frequency limit for 93321, but Medicare LCDs and commercial payers may require documentation of changed clinical status to justify repeats within short intervals (commonly scrutinize repeats within 30–90 days). Routine surveillance intervals (for stable disease) should follow guideline-based intervals (e.g., valve disease surveillance every 6–12 months as clinically appropriate). Prior authorization may be required by some payers for repeated or routine surveillance imaging.",
+  "typical_settings": [
+    "Hospital outpatient echocardiography laboratory",
+    "Physician office/clinic with echocardiography capability",
+    "Ambulatory imaging center / independent diagnostic testing facility (IDTF)",
+    "Inpatient hospital (ordered during admission) with reporting in hospital record"
+  ]
+}

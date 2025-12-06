@@ -1,0 +1,39 @@
+{
+  "code": "A9539",
+  "short_description": "Tc99m pentetate",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9539 is an HCPCS Level II code that identifies technetium Tc-99m pentetate (DTPA) as a radiopharmaceutical supplied for a diagnostic nuclear medicine study, reported per study dose. It represents the radiopharmaceutical agent used to image physiologic processes (most commonly renal function/renography, CSF flow/cisternography, or inhaled ventilation studies) rather than the imaging procedure itself.",
+  "clinical_context": "Tc-99m pentetate (DTPA) is used as a tracer because it can be administered by different routes (intravenous for renal studies, intrathecal for cisternography, or inhaled aerosol for ventilation scans) and its distribution and clearance provide physiologic information. In patient care it helps evaluate renal perfusion, filtration and obstruction, determine split renal function before surgery, detect cerebrospinal fluid leaks or abnormal CSF flow, and quantify pulmonary ventilation as part of V/Q imaging. The radiopharmaceutical is an essential supply item for the associated nuclear medicine procedure and is billed separately from the imaging service in many cases.",
+  "common_use_cases": [
+    "Dynamic renal scintigraphy/renogram to assess renal perfusion, uptake, and drainage in suspected obstruction or hydronephrosis",
+    "Split renal function measurement pre-nephrectomy or for living kidney donor evaluation",
+    "Radionuclide cisternography/CSF leak localization or evaluation of CSF flow dynamics (intrathecal administration)",
+    "Ventilation portion of a ventilation-perfusion (V/Q) lung scan when Tc-99m DTPA aerosol is used"
+  ],
+  "example_scenarios": [
+    "A 45-year-old with flank pain and ultrasound showing hydronephrosis: the clinician orders a Tc-99m DTPA renal scan to evaluate for obstructive uropathy and differential renal function; A9539 is reported to supply the radiopharmaceutical used for the study.",
+    "An 80-year-old with progressive gait disturbance and ventriculomegaly on CT: the neurosurgeon requests radionuclide cisternography (intrathecal Tc-99m pentetate) to assess CSF flow and help determine candidacy for shunting — A9539 is used to bill the radiopharmaceutical dose.",
+    "A patient with suspected pulmonary embolism undergoes a V/Q scan; the ventilation portion uses inhaled Tc-99m DTPA aerosol. The imaging facility bills A9539 for the radiopharmaceutical used in the ventilation study."
+  ],
+  "related_diagnoses": [
+    "N13.30 Hydronephrosis, unspecified",
+    "N20.0 Calculus of kidney",
+    "N18.9 Chronic kidney disease, unspecified (when assessing renal function)",
+    "G91.2 Normal-pressure hydrocephalus (when performing radionuclide cisternography)",
+    "R07.9 Chest pain (as part of evaluation for suspected pulmonary embolism using V/Q study)"
+  ],
+  "billing_considerations": "A9539 is a radiopharmaceutical HCPCS code and is typically billed separately from the nuclear medicine procedure CPT code that reports the imaging study (check payer rules). Some payers bundle radiopharmaceuticals into the global procedure payment — verify whether the payer allows separate reporting of A-codes. Do not report A9539 together with another HCPCS code that already includes the radiopharmaceutical expense for the same service (bundling edits). Common denials arise from missing documentation of medical necessity (no supporting clinical indication), incorrect pairing with the procedure code (e.g., procedure code implies a different radiopharmaceutical), missing or incorrect dose/route details, or failure to follow payer-specific prior authorization or frequency edits. When portions of multi-dose vials are discarded, use applicable drug-discard modifiers/payer rules (for example JW when allowed) and follow local payer guidance on billing discarded radiopharmaceuticals.",
+  "documentation_requirements": "Medical record must include a signed physician order with clinical indication and planned procedure; documentation of route of administration (IV, intrathecal, inhalation), actual administered dose and units, date/time of administration, lot number and manufacturer of the radiopharmaceutical (and NDC if required by payer), patient consent if applicable (especially intrathecal), the associated nuclear medicine procedure report with findings and interpretation, and any pre-authorization or medical necessity documentation required by the payer.",
+  "common_modifiers": [
+    "JW — Drug amount discarded/not administered (when applicable and allowed by payer) (use only if payer permits reporting discarded portion of radiopharmaceutical)",
+    "LR — Left upper quadrant (example anatomic modifiers are rarely used for A-codes but may be required by some payers to indicate site when applicable)",
+    "59 or XS — Distinct procedural service modifiers only when the radiopharmaceutical is legitimately separate/unbundled from another billed service and supported by documentation (use with caution and payer guidelines)"
+  ],
+  "frequency_limitations": "Medicare and other payers may impose frequency or medical necessity limits on nuclear medicine studies that use Tc-99m pentetate — e.g., renal scans or V/Q studies are approved only when clinically necessary and may be limited in frequency unless change in clinical status; intrathecal cisternography often requires stronger justification and may not be routinely covered without prior authorization. Always check local Medicare LCDs, payer policy, and any national coverage determination for specific frequency limits and prior authorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine/radiology departments",
+    "Freestanding imaging centers and nuclear medicine clinics",
+    "Inpatient hospital nuclear medicine services",
+    "Some physician offices with certified nuclear medicine capability (where permitted)"
+  ]
+}

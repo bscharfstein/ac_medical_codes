@@ -1,0 +1,42 @@
+{
+  "code": "70190",
+  "short_description": "X-ray exam of eye sockets",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 70190 is the code used to report a plain radiographic (x‑ray) examination of the orbital region (the bony eye socket/orbit). It represents a diagnostic 2‑dimensional radiograph study of the orbits performed to evaluate bony anatomy, suspected fractures, radiopaque foreign bodies, or gross anatomic changes, with the interpretation/report by a qualified provider.",
+  "clinical_context": "Orbital x‑rays are performed when there is clinical suspicion of orbital fracture, radiopaque intraorbital foreign body, gross bone abnormality or when initial, rapid, low‑cost imaging is needed in evaluation of periorbital trauma or abnormal eye position. While CT of the orbits is generally preferred for detailed evaluation (especially for complex fractures or globe/soft‑tissue injury), plain films can be useful in triage, when CT is not immediately available, or to document presence/position of metallic foreign bodies prior to MRI.",
+  "common_use_cases": [
+    "Initial imaging in blunt periorbital trauma when suspicion for simple orbital fracture exists and CT is not immediately available",
+    "Localization/detection of radiopaque intraorbital or intraocular foreign bodies (e.g., metal) prior to MRI",
+    "Low‑cost or bedside radiographic assessment in emergency/urgent care settings for suspected isolated orbital bone injury",
+    "Follow‑up radiographs to document healing or displacement of a previously diagnosed simple orbital fracture when clinically indicated"
+  ],
+  "example_scenarios": [
+    "A 28‑year‑old male presents to the ED after an altercation with periorbital swelling and diplopia on upward gaze; provider orders orbital x‑rays to evaluate for an orbital floor (blowout) fracture prior to further imaging.",
+    "A 45‑year‑old mechanic reports a metallic fragment to the eye; plain orbital films are ordered to detect and localize a radiopaque foreign body before performing MRI or surgical removal.",
+    "A 70‑year‑old female with progressive unilateral proptosis is evaluated with plain orbital radiographs in the clinic as an initial imaging study to identify bony changes before referral for advanced imaging."
+  ],
+  "related_diagnoses": [
+    "S02.4xxA — Fracture of orbital bones (orbital fracture) (initial encounter) (use appropriate 7th character)",
+    "S05.89xA — Other specified injuries of eye and orbit (traumatic orbital injury, adjust for specific injury)",
+    "H05.0x — Orbital cellulitis/acute inflammation of orbit (when radiograph obtained as part of evaluation)",
+    "T15.0x‑T15.9x — Foreign body in eye and adnexa (radiopaque foreign body localization)",
+    "H05.2x — Exophthalmos/proptosis (when imaging used to evaluate bony cause)"
+  ],
+  "billing_considerations": "Report 70190 only for plain radiographic imaging of the orbit per CPT definitions. Common payer issues: many payers and LCDs prefer CT for suspected orbital fractures and may deny x‑ray as not medically necessary if CT is clinically indicated; lack of documented medical necessity is a frequent denial reason. Radiology professional component (26) and technical component (TC) billing conventions apply — the facility typically bills TC; the interpreting physician bills 26 or a global radiology group bills full code. Be careful of bundling/billing duplications: if skull, facial bones, or sinus x‑rays are performed, check CPT definitions and payer policies to avoid billing overlapping codes for the same radiographic session; some payers consider multiple views/regions as part of a single study. Use of laterality modifiers (RT/LT) or bilateral modifier (50) may be required by some payers if the service is performed on one vs both orbits. Common denials: insufficient documentation (no indication/history), billing x‑ray when CT is standard of care, incorrect component billing (billing both 26 and TC to same payer), and improper use of modifiers.",
+  "documentation_requirements": "Medical record should include: clear clinical indication/history (trauma, foreign body, symptoms), ordering provider name and date/time of order, specific time/date of exam, number and type of views obtained, comparison studies if used, signed radiology interpretation/report with findings and impressions, correlation with clinical exam, and any recommendations for further imaging. To support medical necessity include signs/symptoms (e.g., blunt trauma, diplopia, palpable step off, foreign body exposure) and CPT‑level detail if payer requires demonstration of particular views or limited vs complete series.",
+  "common_modifiers": [
+    "26 — Professional component (use when billing only the physician interpretation/report)",
+    "TC — Technical component (use when billing only the facility/technical portion)",
+    "RT / LT — Right or Left side modifiers (used if payer requires lateralization for unilateral studies)",
+    "50 — Bilateral modifier (if radiographs are billed as bilateral and payer accepts 50 instead of two sided modifiers)",
+    "77 — Repeat procedure by another physician or other provider (use when study is legitimately repeated for quality issues)",
+    "59 — Distinct procedural service (rare for radiographs; use only when another distinctly separate procedure is performed the same day and documentation supports distinct services)"
+  ],
+  "frequency_limitations": "There is no universal CPT frequency limit, but Medicare LCDs and private payers may restrict use of plain orbital x‑rays when CT is the more appropriate study, or limit repeat radiographs unless there is documented change in clinical status. Prior authorization may be required by some payers for imaging studies in non‑acute settings. Documented clinical necessity must justify repeat imaging or multiple sessions.",
+  "typical_settings": [
+    "Hospital emergency department / hospital outpatient radiology",
+    "Ambulatory imaging center / freestanding radiology facility",
+    "Physician office or clinic (ophthalmology/ENT) with x‑ray capability",
+    "Urgent care centers"
+  ]
+}

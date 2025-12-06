@@ -1,0 +1,41 @@
+{
+  "code": "91321",
+  "short_description": "Sarscov2 vac 25 mcg/.25ml im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 91321 is the vaccine product code for a SARS‑CoV‑2 (COVID‑19) vaccine supplied as 25 mcg per 0.25 mL for intramuscular injection. This code represents the vaccine product itself (the drug/vaccine) and is reported in addition to the appropriate immunization administration CPT code when the provider bills for the vaccine product.",
+  "clinical_context": "This vaccine product is administered to provide active immunization against SARS‑CoV‑2 according to CDC/ACIP age and clinical indication guidance. It is used as a primary series dose, booster dose, or updated formulation per public health recommendations to reduce the risk of symptomatic COVID‑19, severe disease, hospitalization, and death.",
+  "common_use_cases": [
+    "Administering an age‑ or indication‑appropriate COVID‑19 vaccine dose at a primary care or pediatric visit (product billed with administration code).",
+    "Providing a recommended booster/updated bivalent formulation during a preventive care or vaccine clinic visit.",
+    "Vaccinating an eligible patient in a pharmacy, public health clinic, or long‑term care facility where the clinic bills for the vaccine product and administration.",
+    "Giving an additional/third dose for an immunocompromised patient per current ACIP guidance (when clinically indicated and documented)."
+  ],
+  "example_scenarios": [
+    "A 6‑month‑old child presents for well‑child immunizations and receives the age‑appropriate 25 mcg/0.25 mL COVID‑19 vaccine; the clinic bills CPT 91321 for the product and 90460 (or 90471 depending on counseling) for administration.",
+    "An adult eligible for an updated booster receives the 25 mcg/0.25 mL COVID‑19 vaccine in a primary care office; the office bills CPT 91321 for the vaccine product and 90471 for intramuscular administration.",
+    "A resident of a skilled nursing facility receives the COVID‑19 booster; the facility documents lot number, manufacturer and observation time and bills CPT 91321 plus the appropriate administration code."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization",
+    "Z00.129 - Encounter for routine child health exam without abnormal findings (common when vaccinating during well checks)",
+    "Z20.828 - Contact with and (suspected) exposure to other viral communicable diseases (when vaccination is given after exposure evaluation)",
+    "U07.1 - COVID-19 (relevant when documenting recent or prior infection; vaccination may be deferred or documented after recovery)",
+    "Z86.16 - Personal history of COVID-19 (relevant for vaccine history and scheduling)"
+  ],
+  "billing_considerations": "CPT 91321 describes the vaccine product and should be billed in addition to the appropriate immunization administration CPT (commonly 90471 for the first intramuscular vaccine administration and 90472 for each additional vaccine given at the same encounter; 90460/90461 apply when counseling is provided for patients <18 years per CPT instructions). Verify payer rules: some payers (or federal purchase programs) supply COVID‑19 vaccine product at no cost to providers — in those cases do not bill the product code, only bill the administration code and follow payer guidance for reporting. Report NDC and vaccine manufacturer information per payer or state immunization registry requirements. Common denials arise from billing the product when vaccine was supplied by a federal/state program, incorrect pairing of administration code (e.g., using 90471 and 90460 together incorrectly), missing NDC/lot number, or age/dose mismatch (billing adult dose for a pediatric patient). If an E/M service is separately billable on the same day, append modifier 25 to the E/M when documentation supports a significant, separately identifiable service; do not append 25 to administration codes. For discarded vaccine portions, some payers require JW modifier for discarded amount if reporting drug waste, per payer policy.",
+  "documentation_requirements": "Medical record must document date of administration, vaccine name/manufacturer, lot number, expiration date, NDC (if required by payer), dose/strength (25 mcg/0.25 mL), route (intramuscular), anatomical site (e.g., right deltoid), name and title of the person who administered the vaccine, informed consent or counseling (if provided), vaccine information statement (VIS) given and date, observation instructions and any immediate adverse reaction. For off‑label dosing, boosters outside standard intervals, or additional doses for immunocompromised patients, document medical necessity and referencing current ACIP guidance.",
+  "common_modifiers": [
+    "25 (Significant, separately identifiable E/M service on same day) - appended to the E/M code, not to the vaccine administration code, when applicable",
+    "JW (Drug amount discarded/not administered) - when reporting discarded portion of single‑use vial per payer policy",
+    "59 or X{ESLT} (Distinct procedural service) - rarely used; only when documentation supports a distinct service that is not normally bundled with vaccination",
+    "GT/95/CR - telemedicine/virtual care modifiers are not applied to in‑person vaccine administration but may apply to an E/M visit when counseling occurred virtually prior to an in‑person administration per payer rules"
+  ],
+  "frequency_limitations": "Coverage and frequency follow CDC/ACIP recommendations and payer policies: there may be limits on timing and number of booster doses, and age‑specific dosing rules (ensure patient falls into age/indication for 25 mcg/0.25 mL formulation). Medicare and many commercial plans cover CDC‑recommended COVID‑19 vaccines; however, policies differ on coverage for additional/extra doses outside ACIP guidance and prior authorization may be required for non‑standard dosing. Always check payer bulletins for temporary program rules (e.g., federal supply periods) that affect billing of product vs. administration.",
+  "typical_settings": [
+    "Physician office / primary care and pediatrics",
+    "Pharmacies and community vaccine clinics",
+    "Public health clinics and mass vaccination sites",
+    "Long‑term care facilities / skilled nursing facilities",
+    "Hospital outpatient departments and urgent care centers"
+  ]
+}

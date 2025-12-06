@@ -1,0 +1,38 @@
+{
+  "code": "77372",
+  "short_description": "Srs linear based",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77372 is the code for linear accelerator–based stereotactic radiosurgery (SRS) billed per treatment course. It represents the delivery of highly conformal, stereotactically localized radiation (usually single-session or a few high-dose fractions) using a LINAC platform with the required image guidance and localization techniques for precise target ablation.",
+  "clinical_context": "SRS is used to deliver a very high radiation dose to a small intracranial or skull-base target with steep dose falloff to spare surrounding normal tissue. It is commonly performed for small brain metastases, primary intracranial tumors, vascular malformations (e.g., AVMs), and selected functional indications (e.g., trigeminal neuralgia), often when surgery is not feasible or as an adjunct to other therapies.",
+  "common_use_cases": [
+    "Single-session treatment of a solitary brain metastasis (LINAC-based SRS)",
+    "Definitive radiosurgical management of a small benign intracranial tumor (e.g., meningioma)",
+    "Stereotactic treatment of a cerebral arteriovenous malformation (AVM) to reduce hemorrhage risk",
+    "Functional radiosurgery for trigeminal neuralgia in patients who are poor surgical candidates"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with a 1.8 cm solitary metastatic lesion in the right parietal lobe; neurosurgery deferred — patient undergoes single-session LINAC-based SRS and 77372 is billed for the course.",
+    "A 47-year-old patient with a 2.0 cm petroclival meningioma causing cranial nerve symptoms; multidisciplinary team chooses stereotactic radiosurgery delivered on a LINAC over one to three fractions — 77372 billed per the treatment course if payer requires per-course reporting.",
+    "A 35-year-old patient with a small cerebral AVM deemed appropriate for radiosurgical obliteration; LINAC-based SRS planned and delivered as a stereotactic course — 77372 reported for the course"
+  ],
+  "related_diagnoses": [
+    "C79.31 — Secondary malignant neoplasm of brain and cerebral meninges (brain metastasis)",
+    "C71.9 — Malignant neoplasm of brain, unspecified",
+    "D33.3 — Benign neoplasm of brain (e.g., meningioma)",
+    "G50.0 — Trigeminal neuralgia (when SRS is used for functional control)"
+  ],
+  "billing_considerations": "Confirm payer policy: some payers consider 77372 a per-course code while others require per-fraction reporting or use different SBRT/SRS codes; prior authorization is often required. Distinguish 77372 from SBRT/SRS delivery codes that are billed per fraction (e.g., other payer-specific or CPT adjunct codes). Do not double-bill services that are bundled by payer policy (treatment planning, simulation, immobilization devices, and daily image guidance may be separately billable or bundled depending on payer rules). Common denials arise from lack of prior authorization, incomplete documentation of stereotactic targeting/immobilization, or billing 77372 when the payer expects fraction-based SBRT codes. Verify whether physics consults, treatment planning (e.g., 77263/77301/77334) and image guidance (e.g., 77387/77435 when applicable) can be billed in addition to 77372 under the payer's rules.",
+  "documentation_requirements": "Record of treating provider’s history and physical, indication and medical necessity for SRS, informed consent specific to stereotactic radiosurgery, pretreatment imaging (MRI/CT fusion) and target delineation, detailed radiation treatment plan (dose, number of fractions, isocenter(s), dose-volume constraints), immobilization device and stereotactic localization method, image-guidance verification records for each session, physics documentation and machine parameters, and final treatment delivery record. Include prior authorization/coverage determination in the chart if required.",
+  "common_modifiers": [
+    "26 — Professional component (when the physician provides the professional portion and technical component is billed separately)",
+    "TC — Technical component (when the facility or center bills only the technical portion)",
+    "59 — Distinct procedural service (if another separate and distinct procedure is performed the same day and documentation supports separateness; use with caution per NCCI guidance)",
+    "RT / LT — Right or left side designators where applicable (use site modifiers if required by payer for laterality)"
+  ],
+  "frequency_limitations": "SRS is typically delivered as a single session or an established small number of fractions; payers commonly require documentation of medical necessity and prior authorization for fractionation and total dose. Medicare and many commercial payers treat SRS as a per-course service—confirm individual payer policies for limits on repeat courses, intervals between courses, and bundling rules. Re-treatment to the same target often requires special justification and prior approval.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology centers (LINAC-based SRS centers)",
+    "Academic medical centers and tertiary referral centers with radiosurgery capability"
+  ]
+}

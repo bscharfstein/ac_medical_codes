@@ -1,0 +1,42 @@
+{
+  "code": "G0306",
+  "short_description": "CBC/diffwbc w/o platelet",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "HCPCS G0306 denotes a laboratory service for performing a complete blood count (CBC) differential of white blood cells that does not include a platelet count. It represents the laboratory analysis and reporting of the WBC differential (percentages/absolute values or morphologic differential) performed by the performing laboratory or qualified testing personnel.",
+  "clinical_context": "A WBC differential is used to characterize the types of white blood cells present (neutrophils, lymphocytes, monocytes, eosinophils, basophils) and helps diagnose and monitor infections, inflammatory conditions, hematologic disorders and response to therapies that affect white cells. Reporting a differential without platelet count may occur when the clinical question is focused on WBC distribution or morphology and a platelet result is not required or is being reported separately.",
+  "common_use_cases": [
+    "Evaluation of suspected infection or sepsis where leukocyte differential is required to help direct diagnosis and therapy",
+    "Workup of abnormal WBC count flagged by an automated instrument (reflex/manual differential) when platelet measurement is not being reported with this specific service",
+    "Monitoring of hematologic conditions or drug effects that primarily affect white cell lines (e.g., monitoring neutrophil counts or differential changes during immunomodulatory therapy)",
+    "Follow-up morphology review (manual peripheral smear differential) after an automated analyzer flags an abnormal white cell parameter"
+  ],
+  "example_scenarios": [
+    "Patient presents with fever and leukocytosis on automated CBC; clinician orders a manual WBC differential to evaluate the presence of immature granulocytes and left shift. The lab performs a differential only and bills G0306.",
+    "Outpatient oncology patient on immunotherapy has an abnormal automated WBC result. A targeted peripheral smear review/differential is performed to assess neutrophil and lymphocyte percentages; platelet testing is not repeated by the performing lab, so G0306 is reported.",
+    "Primary care provider orders a reflex differential after an automated analyzer flags abnormal WBC morphology. The lab performs a differential without repeating platelet count and documents the manual differential result, billing G0306."
+  ],
+  "related_diagnoses": [
+    "R50.9 (Fever, unspecified)",
+    "D64.9 (Anemia, unspecified)",
+    "D70.9 (Neutropenia, unspecified)",
+    "Z51.11 (Encounter for antineoplastic chemotherapy)",
+    "D72.8 (Other specified disorders of white blood cells)"
+  ],
+  "billing_considerations": "G0306 is an HCPCS code commonly used in Medicare lab reporting; payer acceptance varies and many commercial payers prefer CPT lab codes. Determine whether the performing entity (facility/lab) or the ordering provider bills the test—labs typically bill for clinical laboratory services. Common denial reasons include lack of medical necessity documentation, reporting G0306 when a different CPT/CPT-equivalent code is required, duplicate billing (service already included in a panel), failure to apply appropriate modifiers (TC/26/90/91 as required), or billing when the performing lab is not CLIA-certified for that test. Check local coverage determinations (LCDs) and payer-specific rules for bundling with other hematology tests and for reimbursement differences between G-codes and CPT codes.",
+  "documentation_requirements": "Medical record must include the ordering provider's signed order, clinical indication or reason for the test, date/time of specimen collection, identity of the performing laboratory and CLIA certificate number (when required), test method (if relevant), the test result/report, and interpretation if applicable. If the differential is a reflex/manual review, documentation should show the trigger (automated flag or clinical reason) and the rationale for not including a platelet count in the billed service.",
+  "common_modifiers": [
+    "TC — Technical component (used when billing only the technical portion by the performing laboratory)",
+    "26 — Professional component (used when billing only the professional/interpretive portion of the test)",
+    "90 — Reference (outside) laboratory (used when an outside/reference lab performed the test)",
+    "91 — Repeat clinical diagnostic laboratory test (used when the same test is repeated on the same day for monitoring or to confirm a result); document medical necessity",
+    "QW — CLIA-waived test (only if the specific test/method is CLIA-waived and payer accepts QW for the service)"
+  ],
+  "frequency_limitations": "There is no universal numeric frequency limit for CBC differentials, but Medicare and other payers require medical necessity for repeated testing. Local Coverage Determinations (LCDs) or payer policies may limit frequency (e.g., routine repeats without new clinical indication may be denied). For settings like chemotherapy monitoring, more frequent testing is often considered medically necessary and should be documented. Verify payer-specific rules and LCDs for laboratory services before billing.",
+  "typical_settings": [
+    "Hospital outpatient laboratory",
+    "Freestanding clinical laboratory (reference lab)",
+    "Physician office/laboratory (CLIA-waived or certified provider-based lab)",
+    "Urgent care/ambulatory care clinic",
+    "Dialysis center or oncology clinic when in-house lab testing is performed"
+  ]
+}

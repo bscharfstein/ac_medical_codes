@@ -1,0 +1,40 @@
+{
+  "code": "0489U",
+  "short_description": "Ob sgnipt cfdna seq alys 1+",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0489U is a Proprietary Laboratory Analysis (PLA) code that describes an obstetric cell-free DNA (cfDNA) sequencing analysis performed on maternal plasma to screen for fetal chromosomal abnormalities. The code represents the complete laboratory assay (sequencing and bioinformatic analysis) used to detect aneuploidies and/or other targeted fetal genetic events from circulating cfDNA.",
+  "clinical_context": "This cfDNA sequencing assay is used in prenatal care as a noninvasive prenatal test (NIPT) to screen for common fetal chromosomal abnormalities (for example trisomy 21, 18, 13), sex chromosome aneuploidies, and in some versions selected microdeletions or other targeted conditions. It is performed during pregnancy (typically after the minimum gestational age established by the lab, commonly ≥9–10 weeks) to inform risk assessment and guide need for diagnostic testing (chorionic villus sampling or amniocentesis) and obstetric management.",
+  "common_use_cases": [
+    "Screening for fetal aneuploidy in a pregnant patient with advanced maternal age (≥35 at delivery)",
+    "Follow-up testing after a positive or high-risk traditional prenatal screening (first- or second-trimester serum screen)",
+    "Investigation after an ultrasound finding suspicious for aneuploidy (e.g., increased nuchal translucency or structural anomaly)",
+    "Routine NIPT offered as first-tier screening per maternal request or institutional protocol (where payer permits)"
+  ],
+  "example_scenarios": [
+    "A 37-year-old woman at 12 weeks' gestation requests noninvasive prenatal screening for trisomy 21; clinician orders cfDNA sequencing (0489U) to provide fetal aneuploidy risk assessment.",
+    "A 29-year-old woman has an abnormal first-trimester combined screen (elevated risk for trisomy 18); clinician orders maternal plasma cfDNA sequencing (0489U) to clarify risk prior to offering invasive diagnostic testing.",
+    "A patient at 13 weeks' gestation has ultrasound-detected increased nuchal translucency; cfDNA sequencing (0489U) is ordered to screen for common chromosomal abnormalities and inform counseling."
+  ],
+  "related_diagnoses": [
+    "Z36 - Encounter for antenatal screening of mother (use as general screening encounter)",
+    "Z34.90 - Encounter for supervision of normal pregnancy, unspecified trimester (routine prenatal care context)",
+    "O09 - Supervision of pregnancy because of advanced maternal age (category for maternal age risk)",
+    "O28.3 - Pregnancy care for suspected fetal abnormality (ultrasound or prior screening abnormality)",
+    "Z31.89 - Encounter for other procreative management (maternal request for screening may be coded here)"
+  ],
+  "billing_considerations": "0489U is a PLA laboratory code and is billed by the performing laboratory as the complete test. Reimbursement and medical necessity rules vary by payer: many commercial payers cover cfDNA/NIPT when specific criteria are met (advanced maternal age, abnormal serum screen, fetal ultrasound abnormality, prior affected pregnancy) but may deny routine screening without documented indication. Prior authorization may be required. Do not duplicate bill with other proprietary PLA codes that describe the same test; billing both maternal serum multiple marker panels and cfDNA for the same targets can result in denials or bundling adjustments. Medicare coverage for routine NIPT is generally limited; verify Medicare Advantage and local carrier policy. Common denials arise from missing clinical indications, gestational age outside the laboratory-specified window, lack of documentation of prior abnormal screens, or incorrect linkage between the ICD-10 diagnosis and the test ordered.",
+  "documentation_requirements": "Order must include indication/medical necessity (e.g., advanced maternal age, abnormal serum screen, abnormal ultrasound, prior affected pregnancy or patient request where covered); gestational age at time of draw; maternal identifiers and collection date/time; informed consent when required by the lab or payer; lab report with results and interpretation retained in the chart; linkage of the appropriate ICD-10 diagnosis to the test on the claim. Maintain documentation of any prior screening results that justify cfDNA when required by payer policy.",
+  "common_modifiers": [
+    "TC - Technical component (if the performing lab bills only the technical component and provider bills professional interpretation separately; uncommon because PLA is typically billed by the performing lab as a single entity)",
+    "26 - Professional component (only when a separate physician interpretation is billed by the ordering/practicing clinician; verify payer rules)",
+    "91 - Repeat clinical diagnostic laboratory test (use cautiously for repeat testing on same specimen or immediate repeat; many payers require justification)",
+    "GA/GY - Medicare/Medicare Advantage specific denial or advance beneficiary notice situations (GA = ABN on file, GY = statutorily non-covered)"
+  ],
+  "frequency_limitations": "Most payers allow NIPT once per pregnancy and will require additional clinical justification for repeat testing (e.g., new abnormal ultrasound or discordant prior results). Labs set a minimum gestational age for valid cfDNA (commonly ≥9–10 weeks); some payers require testing within a specified gestational window. Prior authorization and documented medical necessity are increasingly required for coverage decisions.",
+  "typical_settings": [
+    "Reference/central clinical laboratory (primary performing location)",
+    "Hospital outpatient laboratory (specimen processing or send-out)",
+    "Obstetrics/gynecology clinics or prenatal offices (specimen collection site)",
+    "Maternal-fetal medicine (MFM) clinics (ordering and counseling setting)"
+  ]
+}

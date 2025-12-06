@@ -1,0 +1,41 @@
+{
+  "code": "72120",
+  "short_description": "X-ray exam of lower spine",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 72120 describes a radiologic examination of the lumbosacral spine consisting of 2 or 3 views. It covers the acquisition and interpretation (when billed as the global code) of standard 2-3 view x-ray images of the lower spine (lumbar and sacral regions) to evaluate bony alignment, fractures, degenerative change, or other osseous abnormalities.",
+  "clinical_context": "This service is performed to evaluate patients with lower back pain, trauma, suspected fracture, suspected degenerative disease, or follow-up of known spinal pathology. Plain radiographs are commonly the first-line imaging for osseous assessment, scoliosis screening, or to look for acute bony injury, and they often guide further imaging (CT or MRI) or immediate clinical management.",
+  "common_use_cases": [
+    "Acute low back pain after a fall or direct trauma to evaluate for fracture or displacement",
+    "Initial imaging for new or worsening lower back pain to assess for degenerative changes or spondylosis",
+    "Preoperative or postoperative radiographic check of alignment/hardware in the lumbosacral region",
+    "Follow-up of known lumbar vertebral fracture to assess healing or alignment"
+  ],
+  "example_scenarios": [
+    "A 68-year-old woman presents after a ground-level fall with focal lumbar tenderness. The clinician orders lumbosacral x-rays (2-3 views) to evaluate for acute vertebral compression fracture — CPT 72120 is billed.",
+    "A 45-year-old man with sudden onset low back pain after lifting heavy objects; no neurologic deficits but persistent pain — clinician orders 2-3 view lumbosacral radiographs to assess for acute bony injury or significant degenerative changes (CPT 72120).",
+    "A 60-year-old patient with known lumbar spondylosis returns for worsening pain; provider obtains 2-3 view lumbosacral radiographs to compare with prior films and document progression — billed as CPT 72120 with documented comparison."
+  ],
+  "related_diagnoses": [
+    "M54.5 — Low back pain",
+    "M54.16 — Radiculopathy, lumbar region",
+    "S32.0XXA — Fracture of lumbar vertebra, initial encounter for closed fracture (trauma)",
+    "M47.26 — Other spondylosis with radiculopathy, lumbar region",
+    "M48.06 — Spinal stenosis, lumbar region"
+  ],
+  "billing_considerations": "CPT 72120 specifically represents 2–3 views; ensure number of views documented matches the code billed. Radiology services can be billed globally or split into professional (-26) and technical (-TC) components; billers must choose the correct component. Check CCI edits and payer rules for bundling with other spine imaging (e.g., multiple region spine x-rays may be mutually exclusive or require distinct service justification). Common denials arise from: lack of medical necessity (no documented indication/red flags), mismatch between number of views performed and code billed, missing radiology report or unsigned report, and inappropriate unbundling (billing separate codes for services that are inclusive). Prior authorization may be required by some payers for repeat imaging or for certain indications; check local coverage determinations (LCDs) and payer policies. If an E/M visit is billed the same day, document a separately identifiable E/M and consider modifier -25 when appropriate.",
+  "documentation_requirements": "Key documentation should include: clinical indication/history (symptoms, duration, trauma or red flags), referring provider and reason for imaging, number of views taken and the anatomic area imaged, comparison films if used, signed radiologist interpretation/report including findings and impression, date/time of service, and any relevant exam limitations. If billing a component (26 or TC) document whether interpretation only or technical only. For repeat imaging or concurrent advanced imaging, document the medical necessity for additional studies.",
+  "common_modifiers": [
+    "-26 (professional component): use when only the radiologist interpretation/report is billed",
+    "-TC (technical component): use when only the imaging equipment/technologist component is billed",
+    "-25 (significant, separately identifiable E/M): when an E/M is provided same day for a separate reason",
+    "-59 (distinct procedural service): rarely used — only when another procedure on the same day is truly separate and not bundled (use with caution and proper justification)",
+    "-76 / -77 (repeat procedure): -76 for repeat by same provider the same day, -77 for repeat by different provider (when clinically indicated)"
+  ],
+  "frequency_limitations": "Payer policies vary. Many Medicare contractors and commercial payers follow imaging guidelines that discourage routine spine x-rays for uncomplicated acute low back pain within the first 6 weeks unless red flags are present; repeated radiographs without new clinical change may be denied. Some payers limit repeat plain radiographs to defined intervals (e.g., only when clinically justified or after a specified period); always check the local coverage determination (LCD) or payer-specific medical policy for frequency and medical necessity rules.",
+  "typical_settings": [
+    "Hospital emergency department / hospital outpatient radiology",
+    "Physician office with on-site radiography",
+    "Independent/imaging center (radiology clinic)",
+    "Urgent care centers with x-ray capability"
+  ]
+}

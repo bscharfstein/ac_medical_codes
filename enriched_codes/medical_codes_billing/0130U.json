@@ -1,0 +1,57 @@
+{
+  "code": "0130U",
+  "short_description": "Hered colon ca do mrna pnl",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0130U is a Category III proprietary laboratory test code for a targeted hereditary colorectal cancer panel that analyzes both DNA (germline sequence and structural variants) and complementary mRNA (transcript) data from patient specimens to detect pathogenic variants and abnormal splicing events in genes associated with inherited colorectal cancer syndromes. The assay combines nucleotide-level DNA sequencing with RNA-based analysis to improve detection of splice-altering variants and thereby refine interpretation of variants of uncertain significance for hereditary colon cancer evaluation.",
+  "clinical_context": "This test is used in the genetic evaluation of patients with personal or family history suggestive of hereditary colorectal cancer (for example Lynch syndrome, familial adenomatous polyposis, or other polyposis syndromes) or in cases where prior DNA-only testing was inconclusive. RNA analysis can clarify the functional consequence of DNA variants (especially intronic or splice-region variants) and therefore plays a role in risk assessment, clinical management decisions (surveillance, prophylactic surgery), and cascade testing of relatives.",
+  "common_use_cases": [
+    "Evaluation of a patient with early-onset colorectal cancer (<50 years) to assess for hereditary predisposition",
+    "Clarification of an intronic or splice-region germline variant found on prior DNA testing where mRNA analysis is needed to determine pathogenicity",
+    "Workup of a patient with strong family history of colorectal cancer or multiple colorectal adenomas/polyps",
+    "Follow-up testing after tumor mismatch repair deficiency (abnormal IHC/MSI) when germline testing is indicated",
+    "Pre-test when comprehensive hereditary colorectal cancer panel including RNA analysis is requested by a genetics clinician"
+  ],
+  "example_scenarios": [
+    "A 38-year-old man diagnosed with adenocarcinoma of the sigmoid colon undergoes germline testing. A novel intronic variant near the MLH1 splice site is detected on DNA sequencing; the clinician orders the DNA+mRNA panel (0130U) to determine whether the variant disrupts splicing and is pathogenic.",
+    "A 45-year-old woman with multiple (>20) adenomatous polyps and a first-degree relative with colon cancer has prior negative single-gene testing. Her clinician orders the comprehensive hereditary colorectal cancer DNA+mRNA panel to evaluate for APC, MUTYH, and mismatch repair gene alterations that might explain the polyposis phenotype.",
+    "A patient’s colorectal tumor shows loss of MSH2/MSH6 by immunohistochemistry but no MLH1 promoter methylation; germline testing with RNA analysis (0130U) is used to detect a cryptic splice-altering germline mutation not identified on standard DNA-only panels."
+  ],
+  "related_diagnoses": [
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "Z80.0 - Family history of malignant neoplasm of digestive organs",
+    "Z15.09 - Genetic susceptibility to other malignant neoplasms",
+    "K63.5 - Polyp of colon",
+    "Z84.81 - Family history of genetic disease"
+  ],
+  "billing_considerations": "0130U is a Category III (temporary) CPT code for a proprietary laboratory assay; payer acceptance varies. Some payers, including Medicare contractors, may not recognize Category III codes for payment or may require mapping to a PLA/PLU/HCPCS code or an earlier effective PLA code. Common denials occur when the test is considered investigational, when medical necessity is not documented, or when preauthorization is required but not obtained. Labs must bill in accordance with payer policy regarding multi-gene panel reimbursement and should avoid duplicate billing for overlapping molecular tests; if both DNA-only and DNA+mRNA testing are performed, document why each was necessary. Check payer-specific laboratory fee schedules and prior authorization or molecular testing policies before billing.",
+  "documentation_requirements": "Medical record must include: (1) a clear clinical indication and medical necessity (personal/family history, tumor testing results, age at diagnosis), (2) prior genetic testing results if applicable and rationale for additional RNA testing, (3) signed test order, (4) informed consent for genetic testing or counseling note when required by payer, (5) specimen source and collection details, and (6) final laboratory report with methodology, genes analyzed, results with interpretation (pathogenic/likely pathogenic/VUS), and recommended clinical implications. Retain documentation of preauthorization when obtained.",
+  "common_modifiers": [
+    {
+      "modifier": "26",
+      "when_to_use": "When billing only the professional component (interpretation) separate from the technical component; rarely used because labs typically bill global."
+    },
+    {
+      "modifier": "TC",
+      "when_to_use": "When billing only the technical component (laboratory processing) separate from professional interpretation."
+    },
+    {
+      "modifier": "90",
+      "when_to_use": "Reference laboratory; used when a performing laboratory submits to a billing provider—usage varies by payer."
+    },
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic lab test; used when a repeat test is medically necessary on the same day or within a payer-defined interval."
+    },
+    {
+      "modifier": "59",
+      "when_to_use": "Distinct procedural service; rarely appropriate for genetic panels and should be used cautiously per payer guidance to avoid improper unbundling."
+    }
+  ],
+  "frequency_limitations": "No universal CMS frequency limit specific to 0130U, but many payers consider germline hereditary testing a one-time or rare-event test per lifetime unless there is a new clinical indication or previously inconclusive results. Repeat or reflex testing (e.g., adding RNA analysis after DNA testing) should be justified in the chart. Obtain prior authorization when required; some payers require step edits or limit reimbursement to specific scenarios (e.g., age thresholds, family history, tumor IHC/MSI findings).",
+  "typical_settings": [
+    "Reference or commercial molecular diagnostic laboratories (CLIA-certified)",
+    "Hospital outpatient laboratories",
+    "Genetics clinics and academic medical centers",
+    "Oncology or gastroenterology outpatient practices that send specimens to specialty labs"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "73723",
+  "short_description": "Mri joint lwr extr w/o&w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 73723 describes magnetic resonance imaging (MRI) of any lower extremity joint performed both without and with intravenous contrast material during the same session. The code represents a single MRI study in which non-contrast sequences are obtained first followed by administration of contrast (typically gadolinium) and additional post-contrast sequences to better evaluate intra-articular or periarticular pathology.",
+  "clinical_context": "This service is used to evaluate internal derangement, inflammatory or infectious processes, neoplasm, postoperative changes, and occult lesions of lower extremity joints (knee, hip, ankle, foot). Combining non-contrast and contrast sequences improves sensitivity and specificity for synovitis, enhancing detection of active inflammation, subtle marrow or soft tissue lesions, tumor extent, and postsurgical complications, and it can alter management and surgical planning.",
+  "common_use_cases": [
+    "Evaluation of suspected complex internal derangement (e.g., meniscal/ligament injury) where contrast is added to assess synovitis or postoperative scarring",
+    "Assessment of suspected joint infection or septic arthritis when both anatomy and enhancement patterns are required",
+    "Characterization of an intra-articular mass, tumor, or bone marrow lesion to define extent and enhancement",
+    "Postoperative evaluation of persistent pain after joint repair to differentiate recurrent tear from granulation/scar tissue"
+  ],
+  "example_scenarios": [
+    "A 28-year-old soccer player with acute twisting injury to the knee and mechanical locking. Non-contrast MRI sequences show possible meniscal tear; contrast sequences are added to evaluate for associated synovitis and to help differentiate postoperative scar vs recurrent tear.",
+    "A 62-year-old patient with progressive hip pain and an indeterminate lesion on x-ray. MRI without and with contrast is ordered to characterize a suspected chondroid tumor and to determine soft-tissue and marrow involvement for surgical planning.",
+    "A 45-year-old with a painful, swollen ankle and elevated inflammatory markers after prior arthroscopy. Non-contrast plus contrast MRI is ordered to evaluate for septic arthritis, osteomyelitis, and to localize areas of active synovitis."
+  ],
+  "related_diagnoses": [
+    "S83.2x (Tear of meniscus of knee) — e.g., S83.241A",
+    "S83.5x (Sprain/tear of cruciate ligaments of knee) — e.g., S83.511A",
+    "M25.56 / M25.56x (Pain in joint — knee/hip/ankle) — e.g., M25.561 (right knee pain)",
+    "M17.x (Osteoarthritis of knee) — e.g., M17.11 (right knee)",
+    "M65.x / M71.x (Synovitis/tenosynovitis or other inflammatory joint conditions)"
+  ],
+  "billing_considerations": "Use 73723 only when both non-contrast and contrast sequences are performed; if only non-contrast or only contrast sequences are done, code 73721 or 73722 should be used respectively. Separate billing of the technical component (TC) and professional component (26) is supported — use modifiers appropriately. Contrast material/injection supplies and administration may be billed per payer policy; some payers bundle contrast into the global imaging payment. MR arthrography that includes an intra-articular injection may require separate procedure codes for the injection (check payer rules) and documentation to support separate billing. Common denials arise from lack of documented medical necessity, missing authorization, failure to document renal function before gadolinium in patients at risk for NSF, or billing 73723 when contrast was not actually administered.",
+  "documentation_requirements": "Written order with specific clinical indication and site/laterality, prior imaging and rationale for MRI with and without contrast, informed consent for contrast administration (if required), recent renal function (eGFR/creatinine) when indicated, description of MRI technique (non-contrast and post-contrast sequences), contrast agent type and dose, comparison studies, complete radiologist interpretation including findings and impression, and signature/date of interpreting physician. If an intra-articular injection (arthrogram) is performed, document the injection procedure, site, guidance modality, and related supplies/agents.",
+  "common_modifiers": [
+    "26 — professional component (interpretation) when reporting physician's fee only",
+    "TC — technical component when facility/clinic bills imaging equipment/staff only",
+    "RT / LT — right or left side when laterality is reportable",
+    "59 (or X{EPSU} modifiers) — when a distinct and separate service is performed the same day (use with caution and payer guidance)",
+    "GC / GE — if applicable for teaching physician services (per payer rules)"
+  ],
+  "frequency_limitations": "No universal national numeric frequency restriction, but Medicare and many commercial payers require documented medical necessity and may require prior authorization. Repeat MRI of the same joint without new or worsening clinical indications is commonly denied; check local coverage determinations (LCDs) and payer policies for specific look-back periods and prior authorization requirements. Gadolinium administration requires assessment of renal function per facility/payer protocols.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Independent outpatient imaging center / freestanding MRI center",
+    "Large multispecialty physician offices with MRI capability",
+    "Academic medical centers and specialty orthopedic clinics with MRI services"
+  ]
+}

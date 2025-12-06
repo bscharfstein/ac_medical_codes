@@ -1,0 +1,40 @@
+{
+  "code": "C2699",
+  "short_description": "\"Brachytx, non-stranded, NOS\"",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "C2699 is an HCPCS/C‑code used on facility (UB‑04) claims to identify non‑stranded (loose) brachytherapy radioactive sources/devices, NOS. It represents supply/implantation of loose/individual radioactive seeds or sources used for brachytherapy treatment rather than sources that are embedded/stranded together.",
+  "clinical_context": "Brachytherapy places radioactive sources inside or next to a tumor to deliver high local radiation doses while sparing surrounding tissues. Non‑stranded (loose) sources are used in permanent or temporary interstitial implants (e.g., some prostate, head & neck, or soft tissue implants) or intraoperative placements where individual seeds or pellets are used. The facility bills supply/device charges with a C‑code while professional procedures (implant placement, planning, dosimetry) are billed separately by the physician.",
+  "common_use_cases": [
+    "Permanent prostate seed implantation using loose/non‑stranded radioactive seeds (e.g., I‑125 loose seeds)",
+    "Interstitial implantation of individual seeds for head and neck or soft tissue tumors when loose sources are used",
+    "Temporary placement of loose seeds/pellets for intraoperative or short‑term brachytherapy when stranded sources are not used",
+    "When a facility must report an implantable brachytherapy supply on an outpatient claim and the product is supplied as non‑stranded sources"
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old man with localized prostate adenocarcinoma undergoes permanent low‑dose‑rate brachytherapy using multiple loose I‑125 seeds placed interstitially; the hospital outpatient claim lists the non‑stranded source supply as C2699 while the physician bills the implant procedure separately.",
+    "A 55‑year‑old patient with recurrent soft tissue sarcoma has intraoperative placement of individual radioactive pellets (non‑stranded) into the surgical bed for adjuvant brachytherapy; the radiation oncology facility bills the device with C2699 in addition to treatment planning services.",
+    "A patient with an oral cavity tumor receives interstitial brachytherapy using loose seeds because stranded sources are not appropriate due to tissue geometry; the facility reports C2699 for the non‑stranded sources used."
+  ],
+  "related_diagnoses": [
+    "C61 (Malignant neoplasm of prostate)",
+    "C53.9 (Malignant neoplasm of cervix uteri, unspecified)",
+    "C50.911 (Malignant neoplasm of unspecified site of right female breast)",
+    "C49.9 (Malignant neoplasm of connective and soft tissue, unspecified)",
+    "C69.3 (Malignant neoplasm of choroid)"
+  ],
+  "billing_considerations": "C‑codes like C2699 are facility-level device/drug/supply codes used on UB‑04 outpatient claims (OPPS) and often represent pass‑through or separately payable items—check current OPPS and payer policies. Do not report C2699 on a professional (CMS‑1500) claim; professional services (physician implant, planning, dosimetry) should be billed with appropriate CPT codes. Verify whether the payer treats non‑stranded sources as a separate payable item or bundles them into the brachytherapy procedure package—many payers have specific packaging or pass‑through periods. Common denials occur when documentation does not show non‑stranded product use, when the supplier invoice/charge description is missing, or when the facility incorrectly bills a C‑code on a professional claim. Also confirm correct revenue code (radiation therapy revenue codes, commonly in the 270‑279 series) and that units match the number of sources/devices invoiced.",
+  "documentation_requirements": "The medical record should include: (1) operative/procedure note describing the brachytherapy implant and explicitly stating that non‑stranded (loose) sources were used; (2) treatment plan and dosimetry showing source type, activity (mCi), number of seeds/sources, and placement; (3) manufacturer/supplier invoice or implant log with lot numbers and counts to support charge units; (4) informed consent addressing brachytherapy; (5) post‑implant imaging/verification and dose summary. For reimbursement and audit, clearly identify isotope type, single vs stranded configuration, and whether the supply was disposable/consumable.",
+  "common_modifiers": [
+    "RT/LT — laterality modifiers are rarely applicable for seed supplies but may be used on associated procedure codes when applicable",
+    "59 (Distinct procedural service) — when a separate brachytherapy supply charge must be shown distinct from another bundled service (use per NCCI guidance)",
+    "XE/XS/XU (Modifier‑P4 series) — to indicate a distinct service or separate encounter when payer policy requires one of the P4 modifiers for unbundling",
+    "Q0/Q2 — clinical trial modifiers may apply to the associated professional services if the implant is part of a qualifying trial (check payer rules)"
+  ],
+  "frequency_limitations": "There is no universal numeric frequency limit for C2699, but Medicare and other payers may restrict separate payment to items within their pass‑through period or may bundle supply costs into a global procedure payment. Medical necessity for repeat implants must be documented; payer policies may require justification for multiple implants or replacements. Always check the current OPPS status, payer specific durable medical equipment/drug/supply policies, and any pass‑through payment expiration dates.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department (OPPS/ASC‑affiliated outpatient)",
+    "Free‑standing radiation oncology center (hospital outpatient clinic billing C‑codes when applicable)",
+    "Operating room (hospital inpatient or outpatient) for intraoperative brachytherapy implants",
+    "Ambulatory surgery center only if the ASC and payer permit reporting of supply/device C‑codes (rare)"
+  ]
+}

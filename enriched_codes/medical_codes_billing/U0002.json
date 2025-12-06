@@ -1,0 +1,39 @@
+{
+  "code": "U0002",
+  "short_description": "Covid-19 lab test non-cdc",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "U0002 is a HCPCS temporary code used to report a non-CDC laboratory molecular diagnostic test for detection of SARS‑CoV‑2 (COVID‑19) RNA, typically using real‑time RT‑PCR or other nucleic acid amplification methods. It identifies the performing laboratory's non‑CDC assay (technical component) used to detect current infection with the SARS‑CoV‑2 virus.",
+  "clinical_context": "This test is performed to diagnose active COVID‑19 infection in patients with compatible symptoms, to evaluate exposed or high‑risk individuals, and to guide infection control and treatment decisions. It plays a central role in case identification, triage, decisions about isolation, admission/discharge, treatment initiation, and public health reporting during the pandemic.",
+  "common_use_cases": [
+    "Symptomatic patient presenting with fever, cough, shortness of breath or other COVID‑19 symptoms where diagnosis of active infection is required.",
+    "Pre‑admission, pre‑operative or pre‑procedural screening for SARS‑CoV‑2 prior to hospitalization or an aerosol‑generating procedure.",
+    "Testing of known contacts or exposure investigations (occupational or public health contact tracing).",
+    "Testing in congregate or institutional settings during outbreak investigations or surveillance of asymptomatic individuals."
+  ],
+  "example_scenarios": [
+    "A 55‑year‑old patient presents to the ED with fever, cough and hypoxia. The ED orders a SARS‑CoV‑2 molecular test; the hospital lab performs a non‑CDC RT‑PCR assay and bills U0002.",
+    "A patient scheduled for elective surgery is asymptomatic but requires pre‑operative COVID‑19 screening. An independent clinical laboratory performs a non‑CDC nucleic acid test on the nasal swab specimen and bills U0002.",
+    "During a nursing home outbreak, exposed residents (some asymptomatic) are tested using a commercial lab's molecular assay; the performing lab bills U0002 for each test."
+  ],
+  "related_diagnoses": [
+    "U07.1 - COVID-19",
+    "Z20.822 - Contact with and (suspected) exposure to COVID-19",
+    "J12.82 - Pneumonia due to coronavirus",
+    "R05 - Cough (symptom)",
+    "Z11.59 - Encounter for screening for other viral diseases"
+  ],
+  "billing_considerations": "U0002 is billed by the performing laboratory (technical component). Ensure you bill the correct code for a non‑CDC assay — U0001 was for CDC tests; using the wrong U‑code can cause denials. Some payers may prefer or require CPT codes (e.g., CPT molecular test codes such as 87635) or updated laboratory CPT/HCPCS codes issued after the public health emergency; check payer/vendor guidance. Typical denials arise from lack of documented medical necessity, billing by the ordering physician instead of the performing lab, missing CLIA certification details, or submitting U0002 when the payer requires a different code. For some payers, specimen collection or additional handling codes may be paid separately; for others these are bundled. Reimbursement policies and rates varied during the PHE — verify current payer fee schedules and any retroactive policy changes.",
+  "documentation_requirements": "Order/authorization showing clinical indication for testing (symptoms, exposure, pre‑op screening, surveillance), date/time of specimen collection, specimen type (e.g., nasopharyngeal swab), performing laboratory name and CLIA certification, method used (PCR or NAAT) and test result, date/time performed, and lab report signed/attested. If testing is done for screening (asymptomatic) or surveillance, document the public health or employer requirement per payer policy. Retain EUA/FDA authorization status of the assay if requested by audit.",
+  "common_modifiers": [
+    "90 - Reference laboratory (use only if the ordering/performing billing rules require marking the service as performed by a reference lab; many payers do not require or accept 90 for laboratory claims).",
+    "91 - Repeat clinical diagnostic laboratory test (use when an immediate repeat of the same test is medically necessary and payer allows reporting of repeats; document reason).",
+    "QW - CLIA waived test indicator (NOT appropriate for U0002, which represents a high‑complexity molecular assay; included here as a common mistaken modifier to avoid)."
+  ],
+  "frequency_limitations": "Frequency limits vary by payer. During many phases of the PHE, Medicare and many commercial payers covered medically necessary testing without strict per‑patient limits; however payers may impose limits (for example one test per day, or limits on routine asymptomatic screening) or require prior authorization for repeated testing. Always check current payer medical necessity and frequency policies and document clinical justification for repeat testing.",
+  "typical_settings": [
+    "Hospital clinical laboratories (inpatient and hospital outpatient departments)",
+    "Independent commercial/reference laboratories",
+    "Public health and state laboratory facilities",
+    "Urgent care and some physician office laboratories that perform high‑complexity molecular testing or send to a reference lab"
+  ]
+}

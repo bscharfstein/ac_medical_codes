@@ -1,0 +1,40 @@
+{
+  "code": "0331T",
+  "short_description": "Heart symp image plnr",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 0331T is a Category III (temporary) code describing heart sympathetic imaging performed with planar nuclear medicine techniques. It covers the technical acquisition and interpretation of planar images that assess cardiac sympathetic innervation (commonly performed using radiolabeled metaiodobenzylguanidine [mIBG] or equivalent radiopharmaceuticals).",
+  "clinical_context": "This study evaluates myocardial sympathetic nerve activity and regional denervation, which can aid in risk stratification for heart failure progression and arrhythmic events, guide management decisions (for example ICD therapy consideration), and contribute to evaluation of cardiac autonomic dysfunction. It is most commonly used when conventional testing (echocardiography, ECG, Holter) is insufficient to determine prognosis or guide therapy.",
+  "common_use_cases": [
+    "Risk stratification in chronic heart failure to assess sympathetic denervation and estimate risk of sudden cardiac death or arrhythmia",
+    "Assessment of myocardial sympathetic innervation in patients with cardiomyopathy (e.g., dilated cardiomyopathy) when considering advanced therapies (ICD, CRT)",
+    "Evaluation of suspected cardiac autonomic dysfunction in patients with unexplained syncope or refractory arrhythmias",
+    "Follow-up assessment in clinical trials or advanced therapies where changes in myocardial innervation are an endpoint (often under investigational/coverage rules)"
+  ],
+  "example_scenarios": [
+    "A 62-year-old male with ischemic cardiomyopathy (LVEF 28%), NYHA class II symptoms and non-sustained ventricular tachycardia on Holter — clinician orders cardiac sympathetic imaging to help determine arrhythmic risk and whether ICD implantation is indicated.",
+    "A 48-year-old female with progressive dilated cardiomyopathy and discordant findings between symptoms and LVEF; the cardiologist orders planar mIBG imaging to evaluate regional sympathetic denervation to help prioritize heart failure therapies.",
+    "A 35-year-old patient with recurrent unexplained syncope and normal structural heart testing; cardiac sympathetic imaging is obtained to evaluate for autonomic denervation as part of a comprehensive workup."
+  ],
+  "related_diagnoses": [
+    "I50.22 - Chronic systolic (congestive) heart failure",
+    "I42.0 - Dilated cardiomyopathy",
+    "I49.01 - Ventricular tachycardia",
+    "I50.9 - Heart failure, unspecified",
+    "R55 - Syncope and collapse (when evaluating unexplained syncope for autonomic causes)"
+  ],
+  "billing_considerations": "0331T is a Category III code and payer recognition varies; many commercial and government payers may consider the procedure investigational or require prior authorization. Radiopharmaceuticals, their cost and administration, are typically billed separately under HCPCS codes and/or pharmacy claims per payer rules. Do not double-bill planar and SPECT for the same acquisition—planar (0331T) and SPECT (e.g., 0332T) are distinct services; billing both without medical justification can be denied. Common denials arise from lack of documented medical necessity, missing preauthorization, or submission of incorrect component billing (e.g., billing for radiopharmaceutical twice or billing both technical and professional components to the same party incorrectly). Check payer policy for whether the injection/administration is included in the procedure code or requires separate administration codes.",
+  "documentation_requirements": "Medical record should contain: (1) clear clinical indication and relevant history (heart failure class, LVEF, arrhythmia history, prior testing), (2) ordering provider’s rationale and documentation of medical necessity, (3) informed consent when required, (4) radiopharmaceutical name, dose, lot number, route and time of administration, (5) imaging protocol (planar views acquired, timing of early/delayed images), (6) complete interpreted report with quantitative/qualitative findings and comparison to prior studies if available, (7) name and credentials of performing/supervising physician and technologist, and (8) image retention accessible for payer review.",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when only the physician interpretation is billed separately",
+    "TC - Technical component when only equipment, technologist and image acquisition are billed",
+    "59 - Distinct procedural service if a separate, unrelated procedure was performed the same day (use cautiously and document distinctness)",
+    "76/77 - Repeat procedure by same/different physician when a repeat acquisition is medically necessary (document reason for repeat)"
+  ],
+  "frequency_limitations": "No universal Medicare national frequency limit exists; however, many payers consider the test episodic and may deny repeat studies unless there is documented change in clinical status or specific medical necessity. Commercial payers commonly require prior authorization and may limit coverage to specific indications (e.g., certain heart failure populations). For repeat imaging, document interval and clinical justification (e.g., change in symptoms, therapy assessment).",
+  "typical_settings": [
+    "Hospital outpatient imaging/Nuclear Medicine department",
+    "Freestanding nuclear cardiology or imaging centers",
+    "Tertiary care or academic medical centers (particularly when used for advanced heart failure/arrhythmia assessment)",
+    "Specialized cardiology clinics with access to nuclear imaging"
+  ]
+}

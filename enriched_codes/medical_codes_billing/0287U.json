@@ -1,0 +1,39 @@
+{
+  "code": "0287U",
+  "short_description": "Onc thyr dna&mrna 112 genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT-0287U is a proprietary laboratory analysis code that describes a multi-gene molecular assay analyzing both DNA and mRNA across 112 genes related to thyroid neoplasia. It is a comprehensive genomic test performed on thyroid fine needle aspiration (FNA) material or other thyroid tissue to detect point mutations, insertions/deletions, copy number changes and gene fusions/expressed transcripts that inform diagnosis, risk of malignancy, and potential targeted therapy options.",
+  "clinical_context": "This assay is used to improve diagnostic accuracy for thyroid nodules with indeterminate cytology and to characterize molecular drivers in known or suspected thyroid cancer. Results can help stratify malignancy risk for nodules with Bethesda III–V cytology, guide the extent of surgical management (e.g., surveillance vs lobectomy vs total thyroidectomy), and identify actionable alterations in advanced or recurrent disease for targeted systemic therapies.",
+  "common_use_cases": [
+    "Thyroid nodule with indeterminate FNA cytology (Bethesda III or IV) to help decide whether diagnostic surgery is needed",
+    "Preoperative molecular risk stratification for a patient with a suspicious thyroid nodule to inform extent of thyroidectomy",
+    "Molecular profiling of known or recurrent thyroid carcinoma to identify actionable mutations or gene fusions for targeted therapy selection",
+    "When cytology sample is limited but molecular testing on residual FNA material is needed to refine diagnosis"
+  ],
+  "example_scenarios": [
+    "A 47-year-old female with a 1.8 cm thyroid nodule, FNA reported as Bethesda III (AUS/FLUS). The clinician orders the 112-gene DNA/mRNA panel on FNA material to determine malignancy probability and avoid an unnecessary diagnostic lobectomy if the molecular profile is low-risk.",
+    "A 62-year-old male with a 2.5 cm thyroid nodule described as Bethesda V (suspicious for malignancy). The surgeon requests the molecular panel to identify mutations/fusions that would support total thyroidectomy and central neck dissection versus a more conservative approach.",
+    "A 55-year-old patient with metastatic thyroid carcinoma but limited tissue available from a small biopsy; the comprehensive DNA/mRNA panel is run to identify targetable alterations for systemic therapy."
+  ],
+  "related_diagnoses": [
+    "D34 - Benign neoplasm of thyroid gland",
+    "C73 - Malignant neoplasm of thyroid gland",
+    "R22.1 - Localized swelling, mass and lump of neck (thyroid nodule)",
+    "E04.1 - Nontoxic single thyroid nodule",
+    "R94.31 - Abnormal thyroid function studies (when abnormal labs trigger further evaluation)"
+  ],
+  "billing_considerations": "0287U is a Proprietary Laboratory Analysis (PLA) CPT code and must be billed by the performing laboratory. Coverage and payment are payer-specific; many payers (including Medicare contractors) apply local coverage determinations or medical necessity criteria for molecular testing of thyroid nodules. Prior authorization is commonly required. Avoid billing duplicate molecular assays for the same indication (payers often deny as redundant). Do not concurrently bill molecular testing that the lab states is included in the panel (check manufacturer/lab billing guidance). If the payer does not recognize the PLA code, some providers improperly re-code to 81479 (unlisted molecular pathology) — this increases denial risk. Also ensure correct facility/provider billing entity: hospital billing of off-site reference lab tests can be denied if not consistent with payer rules.",
+  "documentation_requirements": "Medical record must show clinical indication and medical necessity: thyroid nodule description, ultrasound characteristics (size, composition, suspicious features), FNA cytology report including Bethesda category, prior relevant imaging or pathology, ordering clinician signature, and specimen source/date. Document how results will impact management (e.g., planned surgery vs surveillance). Keep the molecular laboratory report and chain-of-custody/specimen documentation in the chart. For payer audits include prior authorization, informed consent (if required by payer), and any prior molecular testing results.",
+  "common_modifiers": [
+    "No routine use of 26 (professional) or TC (technical) — PLA lab tests are typically billed by the performing CLIA-certified lab as a single global service",
+    "91 (repeat clinical diagnostic laboratory test) — used only when an exact repeat of the same test is clinically indicated and payer allows",
+    "GK or GQ not applicable specifically to this test; use of 59 (distinct procedural service) is rarely appropriate for PLA tests and may trigger audit"
+  ],
+  "frequency_limitations": "Many payers require testing only once per nodule or clinical episode; repeat testing is generally not covered unless there is new clinical information (e.g., new lesion or recurrence). Medicare/Medicaid and commercial payers commonly require documentation of indeterminate FNA cytology (Bethesda III/IV) or other supporting criteria to establish medical necessity; coverage policies vary by contractor and commercial plan — obtain prior authorization when required. Payers may deny testing if a substantially equivalent molecular test was recently performed.",
+  "typical_settings": [
+    "Reference/central molecular diagnostic laboratory (performing lab bills)",
+    "Hospital outpatient or hospital-based pathology laboratory (when performed in-house)",
+    "Endocrinology, otolaryngology/head & neck surgery, or surgical oncology clinics (ordering location)",
+    "Specialized thyroid or cytopathology laboratories that accept FNA specimens or cytology slides"
+  ]
+}

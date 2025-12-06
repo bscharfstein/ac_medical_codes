@@ -1,0 +1,41 @@
+{
+  "code": "49411",
+  "short_description": "Ins mark abd/pel for rt perq",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 49411 is not listed as a valid AMA CPT or HCPCS code in the standard code set as of June 2024. The submitted short description (“Ins mark abd/pel for rt perq”) suggests the clinical service intended is percutaneous insertion/placement of radiopaque or fiducial markers in the abdominal or pelvic region to assist radiation therapy targeting and patient setup (image-guided radiation therapy). This analysis treats the entry as a description of that procedure rather than a confirmed CPT code.",
+  "clinical_context": "Percutaneous placement of radiopaque or fiducial markers in the abdomen or pelvis is performed so that external-beam radiation therapy (especially SBRT/IMRT/IGRT) can accurately locate and track a tumor or organ at risk during planning and daily treatment. Markers improve target localization, allow margin reduction, and enable motion management (respiratory gating/tracking) for tumors in liver, pancreas, pelvis, prostate bed, or metastatic lesions. The procedure is typically image-guided (CT, ultrasound or fluoroscopy) and may be done by interventional radiology or radiation oncology teams.",
+  "common_use_cases": [
+    "Placement of hepatic fiducials for stereotactic body radiation therapy (SBRT) for a solitary liver metastasis",
+    "Percutaneous placement of pelvic or prostate bed markers to support daily image-guided radiotherapy (IGRT) for prostate or recurrent pelvic malignancy",
+    "Placement of pancreatic fiducials to allow respiratory-gated SBRT for pancreatic adenocarcinoma",
+    "Insertion of markers adjacent to a pelvic nodal metastasis to allow precise targeting with hypofractionated radiotherapy"
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient with a single 3-cm liver metastasis from colorectal cancer is planned for SBRT; an interventional radiologist places three CT-visible fiducial markers in and around the lesion under CT guidance to aid planning and daily IGRT.",
+    "A 62-year-old man with localized prostate cancer scheduled for IMRT has three transperineal gold fiducials placed in the prostate under ultrasound guidance to permit daily image guidance and reduce treatment margins.",
+    "A 59-year-old patient with locally advanced pancreatic cancer will receive SBRT with respiratory gating; percutaneous CT-guided placement of two fiducials into the pancreatic head is performed to enable tumor tracking during treatment."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "C22.0 - Liver cell carcinoma (or C78.7 secondary malignant neoplasm of liver) to represent liver primary/metastasis",
+    "C25.9 - Malignant neoplasm of pancreas, unspecified",
+    "C79.1 - Secondary malignant neoplasm of lymph nodes (for pelvic nodal markers)",
+    "C53.9 or C54.9 - Cervical/uterine malignancies where pelvic marker placement may be used"
+  ],
+  "billing_considerations": "Because 49411 is not an established CPT/HCPCS code, billers must identify the correct, payer-accepted CPT code(s) for marker or fiducial placement and any image-guidance services. Typical associated codes: percutaneous placement/implantation procedure codes (radiology/interventional codes) and image-guidance codes (CT/fluoroscopy guidance). Do not double-bill the same imaging service (professional vs technical components) and check whether the marker placement is considered bundled into another radiation treatment or brachytherapy service by the payer. Common denials occur for incorrect/missing CPT code selection, lack of documented medical necessity, missing image guidance documentation, or duplicate billing of global imaging services. Many payers require preauthorization for fiducial placement for SBRT/IGRT and may limit payment if placement is considered part of the radiation planning global package.",
+  "documentation_requirements": "Medical record must document: indication and medical necessity for marker placement (tumor location, planned radiation technique), informed consent, exact number and type of markers placed, precise anatomic locations, image-guidance modality and imaging records (pre- and post-placement verification images), technique (percutaneous approach, sedation/anesthesia used), procedural complications (if any), performing practitioner and credentials, and correlation with the radiation oncology treatment plan (i.e., that markers will be used for IGRT/SBRT). Preauthorization paperwork or clinical justification letters (if required by payer) should be retained.",
+  "common_modifiers": [
+    "26 - Professional component (use if only the physician interpretation/technical component billed separately by facility)",
+    "TC - Technical component (use when facility bills only the technical portion of imaging/procedure)",
+    "59 or X{E,P,S,T} modifiers - Distinct procedural service modifier when marker placement is separate from another procedure on the same day (use with caution and payer rules)",
+    "GA/GN/GQ - When general anesthesia or distinct service indicators apply and are required by payer documentation",
+    "52 - Reduced services (if a partial or limited placement is performed and supported by documentation)"
+  ],
+  "frequency_limitations": "Payers may limit placement to once per treatment course unless clinical documentation supports repeat placement (e.g., marker migration or loss). Many Medicare Administrative Contractors and commercial plans expect marker placement to be a one-time preparatory procedure for a single radiation course; prior authorization may be required. Always check payer policies for frequency edits and medical necessity criteria specific to SBRT/IGRT.",
+  "typical_settings": [
+    "Hospital outpatient interventional radiology suite",
+    "Freestanding outpatient radiology or imaging center with interventional capability",
+    "Ambulatory surgery center (ASC) when anesthesia or more complex sedation is used",
+    "Radiation oncology department (if service provided by radiation oncology under image guidance)"
+  ]
+}

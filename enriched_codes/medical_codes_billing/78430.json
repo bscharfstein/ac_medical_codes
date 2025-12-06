@@ -1,0 +1,40 @@
+{
+  "code": "78430",
+  "short_description": "Myocrd img pet rst/strs w/ct",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78430 describes myocardial positron emission tomography (PET) imaging performed with both rest and stress studies, including image acquisition, attenuation correction (commonly CT-based), image reconstruction, and physician interpretation with reporting. The code is used when PET is performed to evaluate myocardial perfusion and/or viability under resting and pharmacologic or exercise-induced stress conditions in a single combined examination.",
+  "clinical_context": "Myocardial PET rest/stress imaging is performed to detect and quantify myocardial ischemia, infarction, and viability in patients with known or suspected coronary artery disease (CAD). It provides high-resolution quantitative perfusion data and is particularly useful when SPECT is nondiagnostic (e.g., obesity, large body habitus, or equivocal prior testing), when precise quantification of myocardial blood flow is needed, or for assessment of myocardial viability prior to revascularization decisions.",
+  "common_use_cases": [
+    "Evaluation of suspected or known CAD in a patient with equivocal or nondiagnostic SPECT imaging (e.g., obese patients, attenuation artifacts).",
+    "Assessment of myocardial ischemia in patients with chest pain and intermediate pre-test probability of obstructive CAD when coronary CT angiography or SPECT are unsuitable.",
+    "Quantitative myocardial blood flow and flow reserve measurement when there is suspected microvascular disease or multi-vessel CAD.",
+    "Viability assessment in patients with prior myocardial infarction and reduced left ventricular function being considered for revascularization."
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with exertional angina and prior nondiagnostic SPECT due to large body habitus undergoes pharmacologic stress and rest cardiac PET using rubidium-82 to evaluate for reversible ischemia prior to decision about coronary angiography.",
+    "A 58-year-old woman with prior anterior myocardial infarction and reduced LVEF (30%) is referred for PET rest/stress perfusion and metabolic evaluation to determine myocardial viability before consideration of coronary bypass surgery.",
+    "A 70-year-old diabetic patient with atypical chest pain and equivocal ECG stress test undergoes a combined PET rest/stress perfusion study with CT attenuation correction to quantify myocardial blood flow and assess multi-vessel ischemia."
+  ],
+  "related_diagnoses": [
+    "I20.9 - Angina pectoris, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I21.9 - Acute myocardial infarction, unspecified",
+    "I50.9 - Heart failure, unspecified",
+    "R07.9 - Chest pain, unspecified"
+  ],
+  "billing_considerations": "78430 is a comprehensive PET myocardial rest and stress code that includes image acquisition, attenuation correction (CT for attenuation is generally included), reconstruction, and interpretation. Do not separately bill for the attenuation CT unless a diagnostic CT (with a separate clinical indication) was performed in addition to attenuation correction; if so, bill the diagnostic CT with the appropriate CT code and document the separate medical necessity (and consider using modifiers per payer rules). Bill professional (26) and technical (TC) components separately only if facility and interpreting physician bill different entities. Common denials arise from lack of medical necessity documentation, missing prior authorization, billing both PET and SPECT for the same clinical encounter without justification, or trying to bill the attenuation CT separately without documented diagnostic purpose. Payers vary on coverage criteria—many require documentation of prior noninvasive testing or specific indications for PET versus SPECT.",
+  "documentation_requirements": "Order with clinical indication and relevant history (symptoms, prior tests), pre-test probability or reason PET preferred over other modalities; documentation of radiopharmaceutical and dose (e.g., Rubidium-82, N-13 ammonia); stress protocol details (pharmacologic agent, dose, start/stop times, hemodynamic response, contraindications); description of CT attenuation correction (and separate diagnostic CT if performed) and technical parameters; image acquisition and reconstruction notes; quantitative results (perfusion defects, myocardial blood flow if measured, ejection fraction/contractile data if derived); comparison to prior imaging when available; and a signed, dated interpretation/report by the reading physician tying findings to clinical management.",
+  "common_modifiers": [
+    "26 - Professional component: use when only the physician interpretation is billed by a separate entity.",
+    "TC - Technical component: use when only the facility/technical portion (scanner, radiopharmaceutical) is billed.",
+    "59 or XS - Distinct procedural service: rarely used to indicate a separately identifiable CT diagnostic study performed in addition to attenuation correction (use only per payer guidance and with documentation).",
+    "Q0/Q1 (if applicable for clinical trials) - Use Q0/Q1 when the service is part of a clinical trial and payer requires these modifiers (check payer policy)."
+  ],
+  "frequency_limitations": "No universal CPT frequency limit—coverage is payer-specific. Medicare and many commercial payers require demonstration of medical necessity (e.g., prior noninvasive testing nondiagnostic, specific clinical scenarios) and may limit repeat studies unless there is a new clinical change. Prior authorization is commonly required. Quantitative MBF studies may have separate coverage criteria. Document new symptoms or clinical changes to justify repeat exams.",
+  "typical_settings": [
+    "Hospital outpatient imaging center (PET/CT suite)",
+    "Independent outpatient PET or nuclear cardiology laboratory",
+    "Academic medical center or tertiary care hospital",
+    "Inpatient setting when clinically indicated (billing/site-of-service rules apply)"
+  ]
+}

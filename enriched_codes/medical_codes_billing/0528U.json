@@ -1,0 +1,40 @@
+{
+  "code": "0528U",
+  "short_description": "Lrt iad 18bct/8vir&7arg rna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0528U describes a targeted molecular diagnostic assay performed on a lower respiratory tract specimen that detects a predefined panel of RNA targets: 18 bacterial species, 8 viral agents, and 7 antimicrobial resistance gene targets (ARGs). The test uses nucleic-acid–based methods (RNA-based amplification/sequencing) to identify infectious agents and selected resistance markers to inform diagnosis and antimicrobial management of lower respiratory infections.",
+  "clinical_context": "This multiplex RNA-based panel is used when clinicians need rapid, comprehensive pathogen identification from lower respiratory tract samples (e.g., sputum, endotracheal aspirate, BAL) to diagnose pneumonia, ventilator-associated pneumonia (VAP), or other lower respiratory infections. Results can guide targeted antimicrobial therapy, de-escalation or escalation of antibiotics/antivirals, and infection control decisions, particularly in critically ill or immunocompromised patients where culture results may be slow or limited.",
+  "common_use_cases": [
+    "Patient in the ICU with suspected ventilator‑associated pneumonia where rapid identification of bacterial and viral pathogens and resistance genes is needed to tailor therapy.",
+    "Hospitalized patient with severe community‑acquired pneumonia not responding to empiric antibiotics, to look for atypical RNA viral pathogens or resistance markers.",
+    "Immunocompromised patient (e.g., transplant recipient) with new lower respiratory symptoms to comprehensively screen for viral and bacterial etiologies when conventional tests are negative or slow.",
+    "Outbreak investigation in a hospital unit to rapidly identify causative organisms and resistance markers from lower respiratory specimens."
+  ],
+  "example_scenarios": [
+    "A 68-year-old mechanically ventilated patient develops fever, increased secretions, and new infiltrates on chest x‑ray on day 7 of hospitalization. A bronchoalveolar lavage (BAL) is sent for the 0528U panel to detect bacterial and viral pathogens and resistance genes to guide empiric antibiotic escalation or de‑escalation.",
+    "A 55-year-old bone marrow transplant recipient presents with progressive hypoxia and cough. Sputum and BAL testing with the 0528U assay is ordered because rapid detection of viral pathogens and resistance markers will impact antiviral therapy and isolation precautions.",
+    "A 43-year-old with severe community-acquired pneumonia failing first-line therapy. The clinician orders the 0528U lower respiratory panel to identify possible atypical viral agents and resistance genes that could explain treatment failure and to optimize antimicrobial selection."
+  ],
+  "related_diagnoses": [
+    "J18.9 - Pneumonia, unspecified organism",
+    "J15.9 - Bacterial pneumonia, unspecified",
+    "J12.89 - Other viral pneumonia (or J12.9 - Viral pneumonia, unspecified)",
+    "J95.851 - Ventilator-associated pneumonia (if applicable)",
+    "A41.9 - Sepsis, unspecified organism (when results are used to direct sepsis management)"
+  ],
+  "billing_considerations": "0528U is a proprietary/multiplex laboratory test (U-code) and payers may handle it differently than standard CPT molecular codes. Verify payer-specific policies: many commercial payers and Medicare contractors may require prior authorization or consider the assay investigational unless local coverage is in place. Be careful not to double-bill components of the panel (do not separately bill standard PCR or culture CPTs for the same specimen unless those separate services were actually performed and documented). Common denials occur for lack of documented medical necessity, incorrect specimen source (code is defined for lower respiratory tract specimens), or use when an equivalent covered test code should be used. Ensure CLIA certification and, when applicable, that the performing lab is contracted/credentialed with the payer.",
+  "documentation_requirements": "Must include a signed clinician order specifying the test and specimen type (e.g., BAL, endotracheal aspirate, sputum), clinical indication (e.g., suspected VAP, pneumonia not responding to empiric therapy, immunocompromised host), date/time of specimen collection, test result report with interpretation, and how results were used in clinical decision‑making (eg, antimicrobial change). Retain laboratory CLIA certification/capability documentation and any preauthorization or medical necessity documentation required by the payer.",
+  "common_modifiers": [
+    "TC - Technical component (if only the laboratory technical component is billed separately; many labs bill the global test and do not use TC/26)",
+    "26 - Professional component (if only interpretation/consultation is billed separately by a physician)",
+    "90 - Reference laboratory (use when the service is performed by a lab other than the billing provider, per payer rules)",
+    "91 - Repeat clinical diagnostic laboratory test (when a repeat test is indicated and payer requires documentation for repeats)"
+  ],
+  "frequency_limitations": "Frequency limits are payer-specific. Many payers require documentation of medical necessity for repeat testing and may limit routine repeat testing to clinically justified situations (e.g., clinical deterioration or new exposure). Medicare and some commercial plans may consider novel multiplex or proprietary panels investigational without explicit coverage policy; obtain prior authorization when required. Do not routinely repeat the panel within a short time frame unless clinical status changes warrant re‑testing.",
+  "typical_settings": [
+    "Hospital inpatient (ICU) laboratory (including hospital-based molecular labs)",
+    "Hospital outpatient or emergency department when a lower respiratory specimen is collected",
+    "Reference or commercial molecular diagnostic laboratory",
+    "Specialized infectious disease or transplant center laboratories"
+  ]
+}

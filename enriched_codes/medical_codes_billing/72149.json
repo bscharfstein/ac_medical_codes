@@ -1,0 +1,41 @@
+{
+  "code": "72149",
+  "short_description": "Mri lumbar spine w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 72149 represents magnetic resonance imaging (MRI) of the lumbar spine performed with intravenous contrast material. It specifically describes an MRI study of the lumbar spine where contrast enhancement is used to better delineate pathology such as infection, tumor, active inflammation, or postoperative scar versus recurrent disc disease.",
+  "clinical_context": "This service is performed when non-contrast imaging is insufficient to answer the clinical question or when contrast enhancement is required to characterize lesions, evaluate suspected epidural abscess, neoplasm, dural enhancement, or to distinguish scar tissue from recurrent herniation after surgery. MRI with contrast provides improved soft-tissue contrast and vascular/perfusion information that can directly affect diagnosis, staging, and surgical or medical management.",
+  "common_use_cases": [
+    "Evaluation of suspected spinal infection or epidural abscess when contrast is needed to detect enhancement patterns",
+    "Characterization of a spinal or paraspinal mass / neoplasm or staging of known malignancy",
+    "Differentiation of postoperative scar tissue from recurrent disc herniation in patients with prior lumbar surgery",
+    "When a prior non-contrast MRI was inconclusive and additional contrast-enhanced imaging is required for diagnosis"
+  ],
+  "example_scenarios": [
+    "A 62-year-old diabetic patient presents with worsening low back pain, fever, and elevated inflammatory markers; prior non-contrast MRI was nondiagnostic—MRI lumbar with contrast (72149) is ordered to evaluate for epidural abscess.",
+    "A 48-year-old patient with a history of lumbar discectomy has recurrent radicular pain; the surgeon requests an MRI lumbar with contrast to distinguish scar tissue from recurrent disc herniation prior to revision surgery.",
+    "A 55-year-old patient with a history of prostate cancer presents with new severe back pain and focal neurologic deficits; MRI lumbar with contrast is requested to evaluate for metastatic disease to the spine."
+  ],
+  "related_diagnoses": [
+    "M54.5 - Low back pain",
+    "M54.16 - Radiculopathy, lumbar region",
+    "M51.26 - Other intervertebral disc displacement, lumbar region",
+    "M48.06 - Spinal stenosis, lumbar region",
+    "M47.26 - Spondylosis with radiculopathy, lumbar region"
+  ],
+  "billing_considerations": "CPT 72149 is an imaging code that typically includes the interpretation and reporting (professional component) and the technical component (scanner use, technologist) unless billed with modifier 26 (professional) or TC (technical) as appropriate. Contrast agent administration is generally included in the MRI code; separate billing for contrast material, IV placement, or injection supplies is often denied unless payer-specific rules allow separate HCPCS reporting. If both non-contrast and contrast sequences are performed in the same encounter, report the appropriate CPT that represents 'with and without contrast' per CPT guidance rather than reporting separate non-contrast and contrast-only codes for the same anatomic region. Common denial reasons include lack of documented medical necessity, failure to obtain prior authorization when required, missing clinical indications or prior conservative treatment documentation for uncomplicated low back pain, and incomplete contrast safety documentation (e.g., missing renal function when indicated).",
+  "documentation_requirements": "Medical record must document: indication and clinical symptoms (e.g., neurologic deficits, red flags), relevant history and prior imaging results, reason why contrast is necessary, pre-procedure screening for contrast safety (allergy history, renal function/GFR when indicated), informed consent for contrast if required by facility, date/time of study, type and dose of contrast agent (including lot numbers if institutional policy requires), technique (sequences, use of contrast), name of performing technologist, signed radiologist interpretation and report, and any prior authorization/approval when required by payer.",
+  "common_modifiers": [
+    "26 - Professional component (report when only the interpretation is being billed by the radiologist)",
+    "TC - Technical component (report when only the technical component is billed, e.g., facility bills for scanner/technologist)",
+    "76 - Repeat procedure by same physician (if the MRI is legitimately repeated by the same provider on the same day)",
+    "77 - Repeat procedure by another physician (if repeated by another physician on the same day and payer rules allow)",
+    "59/XS - Distinct procedural service (rare; only when another separately identifiable service to a different anatomic area or session is documented and meets payer rules)"
+  ],
+  "frequency_limitations": "There is no single national numeric frequency limit for 72149, but Medicare LCDs and commercial payers frequently require documented medical necessity; for uncomplicated low back pain many payers expect a trial of conservative care (commonly 4–6 weeks) before advanced imaging unless red-flag features are present (neurologic deficit, trauma, infection signs, suspected malignancy). Prior authorization is commonly required for MRI with contrast by many payers and imaging benefits managers; repeat MRIs are scrutinized and require documentation of new or worsening signs/symptoms to justify frequency.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding imaging center / MRI center",
+    "Large physician clinics or multi-specialty practices with MRI capability",
+    "Ambulatory surgical centers with advanced imaging (less common)"
+  ]
+}

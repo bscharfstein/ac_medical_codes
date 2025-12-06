@@ -1,0 +1,36 @@
+{
+  "code": "A9563",
+  "short_description": "P32 Na phosphate",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "A9563 is a HCPCS Level II code for the radiotherapeutic agent phosphorus-32 (P-32) in the form of sodium phosphate. It represents the billed supply of the therapeutic radiopharmaceutical (the drug/drug dose) used to deliver systemic beta radiation for therapeutic/palliative purposes, distinct from the procedural administration of that agent.",
+  "clinical_context": "P-32 sodium phosphate is a beta-emitting radiopharmaceutical used chiefly for systemic radiotherapy—most commonly for palliation of painful osteoblastic bone metastases and historically for certain myeloproliferative disorders (for example, polycythemia vera) when other treatments are inadequate. Its role is to deliver targeted radiation via bloodstream uptake in bone or other target tissues to reduce pain or disease activity when indicated.",
+  "common_use_cases": [
+    "Palliative systemic therapy for diffuse osteoblastic bone metastases causing pain (e.g., metastatic prostate or breast cancer with widespread bone pain).",
+    "Therapeutic treatment of polycythemia vera when cytoreductive measures are contraindicated or ineffective.",
+    "Selected clinical or investigational uses where systemic beta-emitter therapy is indicated and documented in the treatment plan."
+  ],
+  "example_scenarios": [
+    "A 72-year-old man with metastatic prostate cancer and diffuse osteoblastic bone metastases with refractory, multifocal bone pain despite opioid therapy; the radiation oncology/nuclear medicine team administers P-32 sodium phosphate for palliation.",
+    "A 58-year-old patient with symptomatic, treatment-refractory polycythemia vera (D45) who is not a candidate for standard cytoreductive therapy and receives a therapeutic dose of P-32 sodium phosphate after hematology review and informed consent."
+  ],
+  "related_diagnoses": [
+    "D45 — Polycythemia vera",
+    "C79.51 — Secondary malignant neoplasm of bone (metastatic bone disease / bone metastases)",
+    "C61 — Malignant neoplasm of prostate (commonly associated primary producing osteoblastic metastases)",
+    "C50.xx — Malignant neoplasm of breast (when associated with bone metastases and bone pain)"
+  ],
+  "billing_considerations": "A9563 bills the radiopharmaceutical supply only; administration of the drug (infusion/injection) must be reported separately with the appropriate therapy/administration CPT codes per payer rules. Verify payer policy whether the radiopharmaceutical is bundled with radiation oncology services or payable separately; many payers expect documentation of medical necessity and dose (mCi). Common denial reasons include missing medical necessity documentation, absence of dose/lot/route details, billing the drug without a paired administration code, or using the wrong HCPCS/J-code when the payer requires a different descriptor. Some payers require NDC and single-use vial wastage reporting; use modifier JW when discarding part of a single-use vial if the payer accepts that modifier for this A-code.",
+  "documentation_requirements": "Medical record should include: indication/diagnosis supporting medical necessity, signed informed consent explaining radiopharmaceutical therapy and risks, ordering physician and specialty, exact administered dose in mCi, route and date/time of administration, lot/lot number and expiration, site of administration, supervising physician/proceduralist notes, prior therapies and rationale for P-32, pre- and post-procedure assessments, and documentation of any drug wastage (amount discarded) if billing wastage.",
+  "common_modifiers": [
+    "JW — Drug amount discarded/not administered (use if part of a single-use vial is wasted and the payer accepts JW for A-codes)",
+    "GA — Waiver of liability statement on file (use with Medicare/non-covered when ABN on file and services expected to be denied)",
+    "GY — Item or service statutorily excluded or does not meet definition of any Medicare benefit (payer-specific use to indicate non-coverage)"
+  ],
+  "frequency_limitations": "Frequency and coverage are payer-specific. Medicare and many commercial payers expect clear justification for repeat dosing; typical practice is limited to a single therapeutic dose with repeat dosing requiring documented benefit and an appropriate interval (often several weeks to months). Check Local Coverage Determinations (LCDs) and individual payer radiopharmaceutical policies for maximum allowed frequency, dose limits, and precertification/authorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient department (radiation oncology / nuclear medicine)",
+    "Free-standing radiation oncology or nuclear medicine clinic",
+    "Specialty infusion centers with nuclear medicine capability",
+    "Inpatient setting (rarely), when inpatient therapeutic radiopharmaceutical administration is clinically necessary"
+  ]
+}

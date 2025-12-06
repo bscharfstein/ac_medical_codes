@@ -1,0 +1,39 @@
+{
+  "code": "0011U",
+  "short_description": "Rx mntr lc-ms/ms oral fluid",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0011U is a proprietary laboratory analysis (PLA) code that identifies an LC-MS/MS–based assay performed on oral fluid (saliva) for therapeutic drug monitoring (Rx monitoring). The code represents a quantitative laboratory test using liquid chromatography–tandem mass spectrometry to measure one or more specified drug(s) or drug metabolites in oral fluid for clinical management.",
+  "clinical_context": "This test is used to monitor drug exposure, adherence, and therapeutic levels when an oral fluid matrix has been validated for the specific analyte(s). It supports medication dose adjustments, assessment of adherence, and safety monitoring for medications where saliva concentrations correlate with clinical effect or exposure. Oral fluid testing is often used when blood draws are impractical, for point-in-time adherence checks, or when noninvasive specimen collection is preferred.",
+  "common_use_cases": [
+    "Therapeutic drug monitoring and adherence assessment for outpatient medications when a validated oral fluid assay exists (e.g., certain psychotropics, opioids, or anticonvulsants validated for saliva).",
+    "Monitoring patients in substance-use treatment programs or pain-management programs to verify presence/absence of prescribed opioids or illicit substances using an LC-MS/MS oral fluid panel.",
+    "Follow-up testing for medication adjustments in patients who cannot have venous blood draws (e.g., difficult venous access, home collection).",
+    "Occupational health or monitoring programs where noninvasive, observed collection is preferred."
+  ],
+  "example_scenarios": [
+    "A patient on a monitored opioid therapy program presents for a follow-up visit; the provider orders an LC-MS/MS oral fluid test to confirm the presence of the prescribed opioid and screen for non-prescribed or illicit drugs prior to continuing the prescription.",
+    "An outpatient with a history of medication nonadherence who is receiving a psychotropic medication that has a validated saliva assay has an oral fluid LC-MS/MS test ordered to quantify drug exposure and guide dose adjustment.",
+    "A homebound transplant patient (if a validated saliva assay exists for the immunosuppressant in question) has an oral fluid specimen collected by a visiting nurse for LC-MS/MS quantification to assess adherence and guide therapy."
+  ],
+  "related_diagnoses": [
+    "F11.20 - Opioid dependence, uncomplicated (used when monitoring opioid therapy or misuse)",
+    "G40.909 - Epilepsy, unspecified, not intractable, without status epilepticus (when monitoring anticonvulsant therapy)",
+    "Z79.899 - Other long term (current) drug therapy (used to indicate ongoing medication therapy that requires monitoring)",
+    "F17.200 - Nicotine dependence, unspecified, uncomplicated (example when monitoring tobacco-related biomarkers or cessation therapy by oral fluid where applicable)",
+    "Z51.89 - Encounter for other specified aftercare (used when monitoring medication levels as part of ongoing care)"
+  ],
+  "billing_considerations": "0011U is a PLA (proprietary) lab code and typically billed by the performing (reference) laboratory. Payers vary in coverage; many private payers and Medicare contractors may consider novel PLA tests experimental or require documentation of medical necessity and validation. Common denial reasons include lack of medical necessity, insufficient documentation linking the test to patient management, use of an unvalidated specimen type for the analyte, missing CLIA certification or provider NPI/CLIA number on the claim, or coding the wrong specimen/source. When testing is performed by a reference lab, include appropriate ordering provider information and, where applicable, use modifier 90 (reference lab) per payer rules. Check payer policy for bundling rules with other panels or reflex tests — some payers deny duplicative testing if equivalent serum/plasma tests were performed in the same encounter. Always verify payer-specific coverage, prior authorization, and any required lab contract/networking rules.",
+  "documentation_requirements": "Medical record must include: clinical indication/diagnosis supporting medical necessity for drug monitoring; the ordering provider’s signed test order; documented informed consent if required by facility/payer; specimen type (oral fluid/saliva), collection date/time and relation to dosing (pre-dose/trough or timed post-dose, if relevant); laboratory report with method (LC-MS/MS), analyte(s) measured, quantitative results with units, reference ranges or interpretive guidance, and the performing laboratory’s CLIA certification and contact information; documentation of how test result influenced clinical management (dose change, adherence counseling, treatment continuation/cessation).",
+  "common_modifiers": [
+    "90 - Reference laboratory: used when another laboratory performs the test and the billing entity is different (verify payer acceptance).",
+    "91 - Repeat clinical diagnostic laboratory test: used when repeat testing of the same analyte(s) is clinically indicated within a short interval (use per payer rules).",
+    "QW - CLIA waived test modifier: NOT applicable for LC-MS/MS high-complexity assays (listed here to remind billers not to apply QW incorrectly)."
+  ],
+  "frequency_limitations": "No universal Medicare frequency limit exists for proprietary PLA tests; frequency is determined by medical necessity and payer-specific policies. Many payers will require justification for repeated testing (e.g., change in dose, suspected nonadherence, toxicity monitoring) and may deny routine repeated screening as not medically necessary. Prior authorization may be required for some payers or for specific analytes/panels. Maintain documentation showing clinical need for each repeat test.",
+  "typical_settings": [
+    "Reference clinical laboratory (commercial lab) performing LC-MS/MS testing",
+    "Hospital outpatient laboratory sending specimens to a reference lab",
+    "Physician office or clinic that collects oral fluid specimens and sends to an external testing laboratory",
+    "Substance-use treatment centers, pain-management clinics, or ambulatory care settings that require noninvasive monitoring"
+  ]
+}

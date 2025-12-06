@@ -1,0 +1,39 @@
+{
+  "code": "0138U",
+  "short_description": "Brca1 brca2 mrna seq alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0138U is a Proprietary Laboratory Analyses (PLA) code for a targeted mRNA sequencing analysis of the BRCA1 and BRCA2 genes. The assay sequences and analyzes BRCA1/BRCA2 messenger RNA to detect splice-altering variants, aberrant transcripts, and expression patterns that clarify the functional impact of DNA variants or explain clinical phenotypes.",
+  "clinical_context": "BRCA1/BRCA2 mRNA sequencing is performed when DNA sequencing results are ambiguous (for example, variants of uncertain significance near splice sites) or when there is clinical suspicion of a pathogenic splice-altering variant not detected by DNA testing. It is used to assess variant effect on transcript structure/abundance to guide variant classification, patient risk assessment, and management decisions (surveillance, prophylactic surgery, targeted therapies).",
+  "common_use_cases": [
+    "Clarifying the effect of a BRCA1/BRCA2 intronic or exonic variant suspected to alter splicing (VUS near splice sites) found on germline DNA testing.",
+    "Evaluating a patient with strong personal or family history of hereditary breast/ovarian cancer when prior DNA testing was negative or inconclusive.",
+    "Functional follow-up for reclassification of previously reported BRCA VUS to pathogenic/likely pathogenic or benign/likely benign.",
+    "Tumor-normal discordant findings where RNA analysis is needed to determine whether a BRCA variant produces an abnormal transcript."
+  ],
+  "example_scenarios": [
+    "A 35-year-old woman with early-onset breast cancer underwent germline BRCA1/BRCA2 DNA sequencing; results showed a deep intronic variant of uncertain significance near a canonical splice donor site. The clinician orders BRCA mRNA sequencing (0138U) to determine whether the variant causes exon skipping or aberrant splicing.",
+    "A 42-year-old woman with a strong family history of ovarian cancer had prior negative DNA testing but persistent clinical suspicion. The lab performs BRCA1/BRCA2 mRNA sequencing to detect cryptic splice alterations or expression abnormalities not identified on standard DNA panels.",
+    "A patient’s tumor sequencing report identifies a BRCA2 alteration of unclear significance. Germline testing showed a matching variant; BRCA mRNA sequencing is ordered to evaluate transcript consequences prior to recommending PARP inhibitor therapy or risk-reducing surgery."
+  ],
+  "related_diagnoses": [
+    "Z15.01 — Genetic susceptibility to malignant neoplasm of breast (BRCA1/BRCA2)",
+    "Z80.3 — Family history of malignant neoplasm of breast",
+    "C50.912 — Malignant neoplasm of unspecified site of right female breast (example: breast cancer)",
+    "Z84.81 — Family history of genetic disease (used when documenting family history prompting testing)",
+    "D05.10 — Lobular carcinoma in situ of breast (history/concern prompting genetic evaluation)"
+  ],
+  "billing_considerations": "0138U is a PLA/laboratory-specific molecular pathology code: payment, coverage, and required documentation vary widely by payer. Check for payer-specific prior authorization requirements and local coverage determinations (LCDs) relating to molecular/genetic testing. Common denials occur for lack of medical necessity documentation (no relevant family/personal history or prior DNA results), incorrect or missing ICD-10 supporting the indication, duplicate billing with other BRCA tests (DNA-based BRCA sequencing billed separately), and submitting to a non-CLIA lab. Because many payers treat RNA-based functional testing as a separate service from DNA sequencing, avoid bundling DNA and RNA tests incorrectly; consult payer rules. Some payers require that RNA testing be performed only as reflex/confirmatory to a specific DNA result—document prior DNA findings.",
+  "documentation_requirements": "Order with clear clinical indication and relevant ICD-10, signed informed consent for genetic testing per payer requirements, prior DNA testing reports when RNA analysis is reflexive, detailed family and personal cancer history (age at diagnosis, relationship), specimen type and collection date (RNA-specific tubes or FFPE details), laboratory report with methodology (RNA-seq platform, assay limitations), CLIA certification number of performing lab, interpreted results and clinical significance, and counseling notes (genetic counselor or ordering clinician) addressing impact on management.",
+  "common_modifiers": [
+    "90 — Reference (Outside) Laboratory (used by some payers when the performing lab is different from billing provider; note: Medicare typically does not accept modifier 90)",
+    "91 — Repeat clinical diagnostic laboratory test (used when an immediate repeat is clinically warranted; check payer rules, and document reason and timing)",
+    "TC / 26 — Technical/Professional component (rare for standalone lab PLA codes; use only if payer allows splitting components and the billing entity provided only one component)"
+  ],
+  "frequency_limitations": "Frequency limits vary by payer; many payers will authorize BRCA mRNA analysis only once per distinct clinical indication or as a reflex to a specific DNA result. Medicare/private payers may require documentation of prior DNA testing and medical necessity and may apply LCDs for molecular pathology testing. Prior authorization is commonly required; repeat testing without documented new indication is frequently denied.",
+  "typical_settings": [
+    "Reference/central molecular diagnostic laboratories (commercial genetic testing labs)",
+    "Hospital or academic medical center molecular pathology/genetics laboratories",
+    "Outpatient oncology or gynecologic oncology clinics ordering send-out testing",
+    "Genetic counseling clinics/medical genetics departments"
+  ]
+}

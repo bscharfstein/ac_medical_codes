@@ -1,0 +1,40 @@
+{
+  "code": "78469",
+  "short_description": "Heart infarct image (3D)",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78469 describes a tomographic (three-dimensional) nuclear imaging study of the myocardium performed specifically to evaluate myocardial infarction (infarct) or infarct size/viability. The service typically uses radionuclide perfusion or metabolic imaging (tomographic SPECT or PET techniques) to localize and quantify infarcted myocardium and assess viability in three dimensions.",
+  "clinical_context": "This study is performed when clinicians need to determine the presence, extent, and viability of infarcted myocardium — information that guides acute management, risk stratification after myocardial infarction, and decisions about revascularization or medical therapy. It is commonly used when ischemic heart disease, prior MI, ventricular dysfunction, or persistent symptoms raise concern about irreversible myocardial damage versus hibernating/viable myocardium.",
+  "common_use_cases": [
+    "Assessment of myocardial viability after an acute or prior myocardial infarction to guide revascularization decisions",
+    "Quantification of infarct size and location in patients with ischemic cardiomyopathy or heart failure evaluation",
+    "Evaluation of persistent chest pain or dyspnea when prior tests suggest prior infarct and viability assessment is needed",
+    "Preoperative assessment before coronary artery bypass grafting (CABG) or percutaneous coronary intervention (PCI) when viability information will alter management",
+    "Follow-up imaging to document progression or improvement in perfusion/viability after treatment"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with a history of STEMI 6 months prior and reduced left ventricular ejection fraction (LVEF 30%) is referred for a 3D myocardial viability study to determine whether viable myocardium exists in the territory of a chronic occlusion prior to consideration of CABG.",
+    "A 55-year-old woman with recurrent angina and an indeterminate stress test undergoes tomographic nuclear imaging focused on infarct imaging to quantify infarct size and differentiate scar from ischemia before referring for coronary angiography."
+  ],
+  "related_diagnoses": [
+    "I21.3 - ST elevation (STEMI) myocardial infarction of unspecified site",
+    "I25.2 - Old myocardial infarction",
+    "I50.9 - Heart failure, unspecified (used when assessing ischemic cardiomyopathy)",
+    "I20.9 - Angina pectoris, unspecified",
+    "R07.9 - Chest pain, unspecified (as an presenting symptom prompting imaging)"
+  ],
+  "billing_considerations": "Verify payer policy whether 78469 includes the radiopharmaceutical or whether that must be billed separately (radiopharmaceuticals often have separate HCPCS codes). Determine if the payer requires a specific single-day or two-day protocol and whether SPECT vs PET is distinguished for reimbursement. Bill technical (TC) and professional (26) components appropriately or use global billing if the facility bundles services. Watch for bundling edits with other myocardial perfusion or cardiac imaging CPT codes (avoid billing multiple overlapping perfusion studies unless clearly distinct and documented). Common denials arise from lack of documented medical necessity, missing prior authorization when required, incorrect component billing (billing both TC and global), or billing a non-covered modality (e.g., PET myocardial perfusion without coverage).",
+  "documentation_requirements": "Record clinical indication and pertinent history (e.g., date/type of prior MI, symptoms, prior test results), the specific imaging protocol used (SPECT vs PET, rest/stress, tracer and dose), consent if required, comparison to prior imaging when available, image acquisition details, quantitative measurements (infarct size/percent, ejection fraction if measured), interpretation by a qualified physician, and how results impact management. Note supervising and interpreting physician signatures and timestamps to support professional component billing.",
+  "common_modifiers": [
+    "26 - Professional component (use when billing only the physician interpretation/report)",
+    "TC - Technical component (use when billing only the facility/equipment/technologist portion)",
+    "59 or XS - Distinct procedural service (rarely used when two separate cardiac imaging procedures are legitimately performed same day; require clear documentation)",
+    "76/77 - Repeat procedure by same or different physician (use when study is repeated during the same encounter for technical reasons or study repetition)"
+  ],
+  "frequency_limitations": "Payers, including Medicare, generally require medical necessity for repeat infarct/viability imaging; routine or surveillance imaging without clinical change may be denied. Some payers may require waiting periods between studies unless there is a clear clinical indication (acute change, pre/post intervention). Prior authorization may be required depending on the payer and modality (especially for PET-based myocardial viability studies).",
+  "typical_settings": [
+    "Hospital outpatient radiology or nuclear medicine department",
+    "Hospital inpatient (when clinically indicated for inpatient management)",
+    "Freestanding nuclear cardiology or imaging center/ambulatory imaging center",
+    "Cardiology clinic with dedicated nuclear medicine capability"
+  ]
+}

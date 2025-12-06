@@ -1,0 +1,40 @@
+{
+  "code": "0040U",
+  "short_description": "Bcr/abl1 gene major bp quan",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0040U is a Category III (temporary) clinical laboratory code that describes a quantitative assay for BCR-ABL1 gene major breakpoint (p210) transcripts, typically reported as an international scale (IS) percentage or ratio using a molecular method (eg, quantitative real-time RT-PCR). It is used to measure the amount of BCR-ABL1 fusion transcript in a patient specimen (usually peripheral blood) to monitor disease burden in patients with BCR-ABL1–positive leukemias.",
+  "clinical_context": "This test is performed primarily to diagnose and, more commonly, to monitor minimal residual disease and treatment response in Philadelphia chromosome–positive leukemias (most frequently chronic myeloid leukemia [CML], and in some cases BCR-ABL–positive acute lymphoblastic leukemia). Quantitative BCR-ABL1 testing guides therapeutic decisions (eg, initiation, change, or discontinuation of tyrosine kinase inhibitors) and helps detect molecular relapse earlier than hematologic or cytogenetic methods.",
+  "common_use_cases": [
+    "Baseline quantitation of BCR-ABL1 transcripts at diagnosis of CML prior to initiating tyrosine kinase inhibitor (TKI) therapy",
+    "Periodic monitoring of molecular response to TKI therapy (eg, 3-, 6-, 12-month checks and ongoing surveillance)",
+    "Evaluation of suspected loss of molecular response or rising BCR-ABL1 levels to determine treatment failure or need to change therapy",
+    "Surveillance after achieving deep molecular response to assess eligibility for TKI discontinuation trials or management",
+    "Monitoring for molecular relapse after hematopoietic stem cell transplant or other definitive therapy"
+  ],
+  "example_scenarios": [
+    "A 48-year-old patient with newly diagnosed CML has a peripheral blood sample sent for quantitative BCR-ABL1 testing to establish baseline transcript level before starting imatinib.",
+    "A 62-year-old patient on second-line dasatinib therapy has increasing BCR-ABL1 IS% on consecutive tests; the clinician orders quantitative assay to confirm rising molecular burden and guide change in treatment.",
+    "A 35-year-old patient in molecular remission for 2 years is being evaluated for possible TKI discontinuation; serial quantitative BCR-ABL1 tests are ordered to document sustained deep molecular response (MR4 or better)."
+  ],
+  "related_diagnoses": [
+    "C92.1 — Chronic myeloid (myelogenous) leukemia [CML]",
+    "C91.0 — Acute lymphoblastic leukemia (Philadelphia chromosome–positive ALL often monitored with BCR‑ABL testing)",
+    "D47.1 — Chronic myeloproliferative disease (used for related myeloproliferative disorders in differential monitoring)",
+    "Z85.79 — Personal history of other malignant neoplasm of lymphoid, hematopoietic and related tissue (follow-up surveillance)"
+  ],
+  "billing_considerations": "0040U is a temporary/Category III code and many payers treat U‑codes differently; some payers may deny or require special submission processes or prior authorization. Confirm payer policy/LCD/NCD before billing. Common issues: lack of medical necessity documentation, billing a Category III code when an established CPT code is required by payer, duplicate billing if reflex or panel testing already billed, and incorrect facility vs professional component billing. For reference-lab testing, some payers require modifier 90 or submission through the performing laboratory. Expect more frequent payer review/audit of U‑code claims.",
+  "documentation_requirements": "Medical record must include: ordering clinician’s rationale/indication for testing (eg, diagnosis, monitoring plan), specimen type and date/time of collection, assay method (eg, quantitative RT‑PCR) and laboratory performing test (including CLIA number if applicable), numeric result reported (BCR-ABL1 value and denominator/IS percentage) with reference/reference range and interpretation (eg, MR status), comparison to prior results when available, and clinician signature/ordering provider. For claim support include corresponding ICD-10 diagnosis that justifies medical necessity.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory: when the test is performed by an independent/reference lab and the billing provider is different",
+    "91 — Repeat clinical diagnostic laboratory test: when the same test is repeated on the same date for verification/serial monitoring (use per payer rules)",
+    "TC/26 — Technical component/professional component: used only if the test’s billing is split between technical and professional components and the payer recognizes split billing (many labs bill global)",
+    "59 — Distinct procedural service: rarely used for lab codes, but may apply if payer requires separation of distinct services (use with caution and documentation)"
+  ],
+  "frequency_limitations": "No universal national Medicare frequency limit specific to 0040U; however, clinical guidelines recommend testing at baseline, 3, 6, 12 months and thereafter every 3–6 months depending on response. Payers often require documentation of medical necessity for more frequent testing and may deny repetitive same-day/duplicate testing without clear justification. Check payer-specific LCDs, prior‑auth requirements, and coverage policies for investigational/experimental assessments of Category III tests.",
+  "typical_settings": [
+    "Independent/reference molecular diagnostic laboratories",
+    "Hospital clinical laboratories (inpatient and outpatient/hospital outpatient department)",
+    "Specialty oncology clinics that send specimens to centralized labs",
+    "Academic medical center molecular pathology labs"
+  ]
+}

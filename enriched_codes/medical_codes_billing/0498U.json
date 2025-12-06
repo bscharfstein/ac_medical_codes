@@ -1,0 +1,39 @@
+{
+  "code": "0498U",
+  "short_description": "Onc clrct ngs mut detc 43gen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0498U is a Proprietary Laboratory Analysis (PLA) code describing a next-generation sequencing (NGS)–based panel designed to detect somatic mutations across 43 genes relevant to colorectal oncology. The code represents a single laboratory test that sequences multiple genes to identify actionable, prognostic, or diagnostic variants from a tumor specimen (commonly FFPE tissue) to guide therapy selection and clinical trial eligibility.",
+  "clinical_context": "This assay is performed for patients with known or suspected colorectal cancer to identify driver mutations (for example in KRAS, NRAS, BRAF and other relevant genes), assess eligibility for targeted therapies or immunotherapy, and assist in prognosis and clinical trial matching. It is used when broader molecular profiling is required beyond single‑gene testing, particularly at initial diagnosis of advanced disease, at recurrence/progression, or when tissue is limited and multiplex testing is preferred.",
+  "common_use_cases": [
+    "Advanced or metastatic colorectal adenocarcinoma at initial systemic therapy planning to identify actionable mutations (e.g., RAS or BRAF) that affect anti-EGFR therapy decisions",
+    "Recurrent or progressive colorectal cancer when tumor profiling is needed for second‑line targeted therapy selection or clinical trial enrollment",
+    "Cases with limited tissue where a single multiplex NGS assay is preferred over multiple single‑gene tests",
+    "Patients with discordant pathology or atypical presentations where broader genomic profiling may clarify diagnosis or suggest alternate therapies"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with metastatic colon adenocarcinoma (liver lesions) requires molecular profiling before initiating first-line systemic therapy to determine RAS/BRAF status and other actionable alterations—0498U billed for tumor NGS panel on FFPE specimen.",
+    "A 56-year-old patient with recurrent rectal cancer after chemoradiation where prior single‑gene testing was inconclusive; the oncologist orders a comprehensive 43‑gene NGS panel to identify potential targeted therapy or trial options—0498U billed on new biopsy specimen."
+  ],
+  "related_diagnoses": [
+    "C18.0–C18.9 (Malignant neoplasm of colon)",
+    "C19 (Malignant neoplasm of rectosigmoid junction)",
+    "C20 (Malignant neoplasm of rectum)",
+    "C78.7/C78.5 (Secondary malignant neoplasm of liver or lung) — when metastatic site is tested",
+    "Z85.038 (Personal history of malignant neoplasm of large intestine) — surveillance/recurrence work-up"
+  ],
+  "billing_considerations": "0498U is a PLA code meant to represent a specific multiplex NGS laboratory test; do not bill separately for the individual gene assays that are encompassed by the panel. Verify payer policy — some commercial payers and Medicare contractors have Local Coverage Determinations (LCDs) or policy rules governing NGS panels, medical necessity documentation, and frequency limits. Common denial reasons include lack of supporting diagnosis/indication in the chart, billing another overlapping molecular test for the same specimen/date (duplicate testing), absence of CLIA certification on the performing lab claim, and incorrect use of professional/technical modifiers when the PLA code is intended to represent the global service. Prior authorization may be required by some payers.",
+  "documentation_requirements": "Order with clinical indication and relevant history (diagnosis, stage, prior therapies); specimen source, collection date, and accession number; pathology/cytology report confirming tumor content and suitability for NGS (tumor percentage and adequacy); signed test requisition and informed consent if germline implications possible; final laboratory report including methodology (NGS platform, gene list or clear statement of 43 genes), analytic sensitivity, detected variants with classification (pathogenic/likely pathogenic/VUS), clinical interpretation, and recommended clinical action. Maintain CLIA certification/documentation for the performing lab.",
+  "common_modifiers": [
+    "26 — Professional component (use only if payer allows separate billing of interpretation distinct from the performing lab; many PLA tests are billed as global and modifier 26 is not applicable)",
+    "TC — Technical component (rare for PLA codes unless payer requires split billing and lab/patient location split responsibilities)",
+    "59 — Distinct procedural service (use cautiously if another distinct test is billed on same day for a different specimen or clinically distinct indication)",
+    "91 — Repeat clinical diagnostic laboratory test (only when a repeat test of the same analyte is clinically justified and payer allows)"
+  ],
+  "frequency_limitations": "Payers may restrict repeat testing unless there is documented disease progression, a new primary tumor, significant time interval with new clinical indications, or prior results were inadequate/failed. Medicare and commercial LCDs often require documentation of medical necessity for initial testing and for repeats; prior authorization may be required. Check specific payer LCDs/policies for colorectal NGS panels and for limitations on repeat testing intervals.",
+  "typical_settings": [
+    "Independent/reference clinical molecular laboratories (CLIA-certified)",
+    "Hospital outpatient laboratories or hospital-based molecular pathology labs",
+    "Academic medical center molecular diagnostic laboratories",
+    "Specialized oncology laboratory services used by oncologists in outpatient infusion centers (specimen sent to reference lab)"
+  ]
+}

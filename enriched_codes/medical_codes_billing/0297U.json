@@ -1,0 +1,41 @@
+{
+  "code": "0297U",
+  "short_description": "Onc pan tum whl gen seq dna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0297U is a temporary HCPCS (U-code) for a laboratory service performing comprehensive pan‑tumor whole genome DNA sequencing of a tumor specimen. The assay sequences the tumor genome broadly to detect single nucleotide variants, small insertions/deletions, copy number alterations, and structural variants across the genome to inform oncologic diagnosis, prognosis, and therapy selection.",
+  "clinical_context": "This whole‑genome tumor sequencing service is used in oncology to identify actionable genomic alterations, characterize tumor biology (e.g., mutational burden, structural rearrangements), and guide targeted therapy or immunotherapy decisions, especially in advanced, refractory, or rare cancers. It is also used to identify patients eligible for genomically driven clinical trials and to resolve diagnostic uncertainty when limited targeted testing is non‑informative.",
+  "common_use_cases": [
+    "Advanced/metastatic solid tumor patient after progression on standard therapy to identify actionable targets for subsequent lines of therapy or clinical trials",
+    "Rare or undifferentiated malignancy where broad genomic profiling may reveal a diagnostic or therapeutic target not covered by panel tests",
+    "Patients with multiple prior sequential single‑gene or small panel tests that were non‑informative, where comprehensive genomic profiling is indicated",
+    "Evaluation of tumor mutational burden (TMB) and structural variants (e.g., gene fusions, complex rearrangements) to consider immunotherapy or targeted agents",
+    "When tumor and matched normal sequencing are required to distinguish somatic from germline events (if the assay includes matched normal analysis)"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old patient with metastatic non‑small cell lung cancer who progressed on platinum doublet and PD‑1 inhibitor therapy; comprehensive tumor whole‑genome sequencing is ordered to search for rare targetable alterations and to assess tumor mutational burden for clinical trial eligibility.",
+    "A 45‑year‑old with an undifferentiated abdominal mass and inconclusive immunohistochemistry who has exhausted standard diagnostic tests; pan‑tumor whole genome sequencing is performed to help identify a tumor lineage or actionable genomic driver.",
+    "A 55‑year‑old colorectal cancer patient with rapid progression after standard therapy where prior hotspot testing (KRAS/NRAS/BRAF) was unremarkable; whole genome sequencing is requested to detect structural variants or gene fusions not captured by prior tests."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified bronchus or lung",
+    "C50.919 — Malignant neoplasm of unspecified site of breast",
+    "C18.9 — Malignant neoplasm of colon, unspecified",
+    "C71.9 — Malignant neoplasm of brain, unspecified",
+    "C79.9 — Secondary malignant neoplasm of unspecified site (metastatic disease)"
+  ],
+  "billing_considerations": "0297U is a PLA/U‑code lab test and must be submitted by a CLIA‑certified laboratory under the performing lab's billing ID. Payers vary widely: many commercial payers require prior authorization and documentation of medical necessity (e.g., progression after standard therapy, expectation test will affect management); some payers and Medicare contractors may consider broad whole genome sequencing investigational for certain indications and deny coverage. Avoid billing overlapping molecular tests for the same purpose on the same specimen without clinical justification — payers may bundle or deny as duplicate testing. Ensure correct use of U‑code rather than CPT molecular panel codes; submitting an incorrect or legacy CPT molecular code is a common cause of denial. Also verify whether the test report includes both technical and professional components and bill accordingly per payer rules.",
+  "documentation_requirements": "Medical record must include: 1) indication/clinical rationale (diagnosis, previous therapies, why broader testing is needed), 2) pathology report confirming tumor specimen and tumor cellularity, 3) specimen source, date of collection, and specimen adequacy, 4) documentation that results will or did influence treatment or trial eligibility (treatment plan, prior authorization notes), 5) signed test requisition/consent if required by the performing lab, and 6) final lab report with methods, analytes reported, variant classifications, and interpretation.",
+  "common_modifiers": [
+    "26 — Professional component (if payer requires separate billing for interpretation when billed by a physician rather than the performing lab)",
+    "TC — Technical component (if applicable when the technical portion is billed separately)",
+    "59 — Distinct procedural service (rare; only when clinically justified and payer allows separate billing of another distinct test on the same date)",
+    "GA/GX — Advance beneficiary notice or Medicare/self‑pay exceptions as required by payer policy (if applicable)"
+  ],
+  "frequency_limitations": "Many payers limit comprehensive genomic profiling to once per disease course or once per a specified period (e.g., once per lifetime for the same primary malignancy) unless there is new disease progression or change in histology. Medicare administrative contractor (MAC) and commercial policies differ; prior authorization and documentation of change in clinical status (e.g., progression, new primary) are commonly required to support repeat testing. Because coverage is variable, confirm payer‑specific policy before ordering.",
+  "typical_settings": [
+    "Reference/clinical molecular pathology laboratories (sent out by physician offices or hospitals)",
+    "Hospital outpatient departments / hospital‑based pathology labs",
+    "Academic medical centers or comprehensive cancer centers",
+    "Specialty oncology clinics that send specimens to commercial genomic labs"
+  ]
+}

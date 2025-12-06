@@ -1,0 +1,41 @@
+{
+  "code": "0722T",
+  "short_description": "Quan ct tiss charac w/ct",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 0722T is a Category III (temporary) code that describes quantitative tissue characterization using computed tomography (CT) with image acquisition, specific post-processing (mapping/quantitative analysis), and interpretation. It is most commonly applied to CT-based myocardial tissue characterization (for example, CT-derived extracellular volume or CT-based attenuation mapping) rather than routine diagnostic CT imaging of the chest.",
+  "clinical_context": "This service is performed to assess myocardial tissue composition (fibrosis, infiltration, edema, or scar) when cardiac magnetic resonance (CMR) is contraindicated, unavailable, or when CT-specific parameters are clinically preferred. It can aid diagnosis and management of cardiomyopathies, infiltrative diseases (e.g., amyloidosis), myocarditis, or to quantify scar burden after myocardial infarction and to guide therapy decisions such as device implantation or ablation planning.",
+  "common_use_cases": [
+    "Assessment of suspected cardiac amyloidosis or other infiltrative cardiomyopathies when CMR is contraindicated (e.g., non-MRI compatible devices).",
+    "Quantification of myocardial fibrosis/scar in patients with ischemic heart disease or prior myocardial infarction to inform revascularization or arrhythmia ablation planning.",
+    "Evaluation of myocarditis or diffuse myocardial disease when clinical situation requires CT-based tissue characterization.",
+    "Pre-procedural mapping/planning for ventricular tachycardia ablation where CT-derived scar maps complement electroanatomic mapping."
+  ],
+  "example_scenarios": [
+    "A 75-year-old patient with heart failure with preserved ejection fraction and increased wall thickness and a pacemaker incompatible with MRI — ordering CT tissue characterization (0722T) to evaluate for cardiac amyloidosis.",
+    "A 62-year-old post-MI patient with recurrent ventricular arrhythmias — CT tissue characterization performed to quantify transmural scar and assist VT ablation planning.",
+    "A 45-year-old patient with chest pain and elevated troponin but non-diagnostic coronary angiography where myocarditis is suspected and CMR is not feasible — CT tissue characterization used to help detect myocardial edema/scar."
+  ],
+  "related_diagnoses": [
+    "I42.0 - Dilated cardiomyopathy",
+    "I42.8 - Other cardiomyopathies",
+    "I40.9 - Acute myocarditis, unspecified",
+    "I50.9 - Heart failure, unspecified",
+    "E85.4 / E85.9 - Cardiac amyloidosis / Amyloidosis, unspecified"
+  ],
+  "billing_considerations": "0722T is a Category III temporary code and payer policies vary widely; many commercial payers and Medicare contractors may consider it investigational or require prior authorization. Determine whether the post-processing and interpretation are included or should be billed separately; many practices report TC and 26 components if applicable. Watch for bundling with other CT chest/heart codes — do not double-bill image acquisition or contrast injection if those services are reported by other codes that include those components. Common denials stem from lack of documented medical necessity, missing evidence of advanced CT post-processing, or use in indications not covered by a payer's policy.",
+  "documentation_requirements": "Medical record should include: clinical indication and relevant history, rationale why CT tissue characterization is needed (and why CMR is not used if applicable), informed consent (especially if IV contrast is used), detailed description of CT acquisition parameters and phases, description of post-processing algorithms and software used (e.g., mapping technique or ECV calculation), quantitative results (numeric mapping values, ECV % or attenuation metrics), comparison to prior studies when available, and an interpretation linking findings to clinical impression and recommended next steps.",
+  "common_modifiers": [
+    "26 - Professional component (when separate reporting of interpretation/report is appropriate)",
+    "TC - Technical component (if facility/practice is billing only the technical portion)",
+    "59 or XE/XU - Distinct procedural service (when performed on same date as another unrelated CT service and documentation supports separate service)",
+    "77 - Repeat procedure by same physician (for technical repeats)",
+    "91 - Repeat clinical diagnostic laboratory test (occasionally used when a repeat quantitative study is performed for comparison)"
+  ],
+  "frequency_limitations": "No universal Medicare frequency limit exists for this Category III code, but many payers have strict medical necessity requirements and may limit frequency (e.g., only when clinical status changes or for baseline and post-therapy assessment). Prior authorization is commonly required; routine or screening use without clear clinical indication is frequently denied.",
+  "typical_settings": [
+    "Hospital outpatient radiology/cardiac CT suite",
+    "Ambulatory imaging centers with cardiac CT capability",
+    "Tertiary/quaternary care centers or academic hospitals with advanced post-processing software",
+    "Cardiology clinics that offer in-house cardiac CT services"
+  ]
+}

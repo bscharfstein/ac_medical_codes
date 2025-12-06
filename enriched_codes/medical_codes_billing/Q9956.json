@@ -1,0 +1,39 @@
+{
+  "code": "Q9956",
+  "short_description": "\"Inj octafluoropropane mic,ml\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "Q9956 is an HCPCS Level II Q-code that describes injection of octafluoropropane microbubbles (perflutren/octafluoropropane) supplied by volume (per mL) used as an ultrasound contrast agent. It represents the drug/supply line item for administration of an intravascular microbubble contrast agent used to enhance ultrasound imaging (eg, contrast echocardiography or contrast-enhanced ultrasound of abdominal organs).",
+  "clinical_context": "Octafluoropropane microbubble contrast agents are administered intravenously to improve endocardial border definition, left ventricular opacification, detection of intracardiac shunts, assessment of regional wall motion, and characterization of vascularity in focal liver or other organ lesions during ultrasound studies. They are used when standard noncontrast ultrasound is inadequate or when additional diagnostic information from opacification/perfusion is needed to guide management.",
+  "common_use_cases": [
+    "Transthoracic echocardiography in a patient with suboptimal acoustic windows to delineate endocardial borders and assess left ventricular function.",
+    "Contrast-enhanced ultrasound to evaluate a focal liver lesion identified on CT/MRI for real-time vascularity and washout patterns.",
+    "Detection of intracardiac shunt or confirmation of right-to-left shunt during bubble study when saline contrast is insufficient or when targeted microbubble contrast is indicated.",
+    "Improved visualization of regional wall motion abnormalities in acute chest pain or post-MI evaluation when standard echocardiography is nondiagnostic."
+  ],
+  "example_scenarios": [
+    "A 72-year-old with known heart failure and technically limited transthoracic echocardiogram due to obesity and lung disease. Contrast with octafluoropropane microbubbles is administered to obtain reliable left ventricular ejection fraction and wall motion assessment.",
+    "A 58-year-old with an indeterminate 2.5 cm liver lesion on CT. Contrast-enhanced ultrasound with octafluoropropane microbubbles is performed to assess arterial enhancement and washout to aid lesion characterization.",
+    "A 63-year-old post-MI patient with suspected apical thrombus where standard echocardiography cannot clearly delineate the cavity; microbubble contrast is used to improve visualization and rule in/out thrombus."
+  ],
+  "related_diagnoses": [
+    "I50.9 - Heart failure, unspecified",
+    "I21.9 - Acute myocardial infarction, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "R07.89 - Other chest pain (evaluation of chest pain with suspected ischemia and nondiagnostic baseline imaging)",
+    "K76.9 - Liver disease, unspecified (used when performing contrast-enhanced ultrasound for focal liver lesions)"
+  ],
+  "billing_considerations": "Q9956 bills for the contrast agent by volume (units = mL administered); the imaging procedure CPT code (eg, transthoracic echocardiography CPTs or CPTs for abdominal ultrasound) must be billed separately. Verify payer policy: some payers require prior authorization or limit coverage to specific indications (eg, poor acoustic windows, suspected thrombus, lesion characterization). Common denials occur for lack of documented medical necessity, missing drug dose/lot/NDC, billing units that do not match documented volume administered, or when the payer bundles contrast into the technical component of the imaging service. If any portion of a vial is wasted, follow payer rules for reporting discarded drug (see modifier guidance) and document waste. Ensure single-use vial policy and billing of multiple vials is supported by documentation.",
+  "documentation_requirements": "Medical record must include: clear clinical indication and medical necessity for contrast-enhanced ultrasound; pre- and post-contrast imaging interpretation describing how contrast changed interpretation; name of agent (octafluoropropane/perflutren), amount administered (mL) and number of vials, lot number and NDC if available, route of administration, date/time, administering clinician, patient consent (if required), and any adverse reactions or interventions. Correlate the contrast administration with the specific ultrasound CPT performed and retain stored images/clips demonstrating enhancement.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/not administered (use if part of the drug vial is wasted; document wastage and reason).",
+    "JZ - No drug was discarded (use when entire content billed was administered; some payers prefer JZ when applicable).",
+    "GA/GX/GY - Prior authorization-related modifiers (GA = ABN on file for Medicare when expecting denial; GX/GY per payer policy for advance notice or statutorily excluded services) — use per payer guidance when coverage/preauthorization issues apply."
+  ],
+  "frequency_limitations": "Medicare and many commercial payers do not list a fixed universal frequency limit but require medical necessity for each use; repeated contrast-enhanced studies should be justified in the chart (eg, change in clinical status, monitoring therapy). Some payers require prior authorization or limit use to specified indications (eg, inadequate baseline windows, suspected thrombus, lesion characterization). Check individual payer policies for frequency and coverage limitations.",
+  "typical_settings": [
+    "Hospital outpatient imaging/echocardiography laboratory",
+    "Cardiology office/practice echo lab",
+    "Ambulatory imaging centers/diagnostic ultrasound centers",
+    "Inpatient hospital (cardiology service or radiology) when performed for acute diagnostic needs"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "0273U",
+  "short_description": "Hem gen hyprfibrnlysis 8 gen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0273U is a Proprietary Laboratory Analyses (PLA) code describing a targeted genetic panel (next-generation sequencing or equivalent) that analyzes eight genes associated with pathologic hyperfibrinolysis or disorders of the fibrinolytic pathway. The test is used to detect sequence variants that may predispose to excessive fibrinolysis and bleeding risk and typically returns a lab report listing detected pathogenic/likely pathogenic variants, variants of uncertain significance, and interpretive comments.",
+  "clinical_context": "This test is ordered when a clinician suspects an inherited or familial disorder affecting the fibrinolytic system that could explain unexplained bleeding, severe surgical/postpartum hemorrhage, or abnormal laboratory evidence of excessive fibrinolysis. Results can guide diagnosis, bleeding-risk stratification, perioperative planning (including use of antifibrinolytic agents), family counseling, and additional targeted testing.",
+  "common_use_cases": [
+    "Evaluation of unexplained bleeding with laboratory evidence of increased fibrinolysis or rapid clot lysis on viscoelastic testing (e.g., TEG/ROTEM) where an inherited cause is suspected",
+    "Recurrent or severe postpartum hemorrhage or surgical hemorrhage without alternative explanation, to assess hereditary fibrinolytic defects pre- or post-event",
+    "Work-up of patients with a family history of bleeding disorders suspicious for a fibrinolysis pathway defect",
+    "Preoperative assessment in a patient with prior excessive bleeding and abnormal fibrinolysis tests to inform perioperative management and antifibrinolytic therapy"
+  ],
+  "example_scenarios": [
+    "A 28-year-old woman with a history of heavy menstrual bleeding since adolescence and a family history of bleeding disorders has normal platelet count and coagulation factor levels but shows accelerated clot lysis on TEG; the hematologist orders 0273U to evaluate for inherited fibrinolysis pathway defects.",
+    "A 35-year-old woman experienced life-threatening postpartum hemorrhage after a vaginal delivery with low plasmin inhibitor levels; after acute stabilization, the clinician orders the 8-gene fibrinolysis panel (0273U) to evaluate for an underlying genetic predisposition that may affect future pregnancy management and family counseling.",
+    "A patient undergoing evaluation for recurrent bleeding after minor trauma shows abnormal fibrinolytic assays; the surgeon requests 0273U preoperatively to confirm a hereditary hyperfibrinolysis diagnosis and plan perioperative use of tranexamic acid."
+  ],
+  "related_diagnoses": [
+    "D68.9 Hemorrhagic disorder, unspecified",
+    "D68.4 Acquired coagulation factor deficiency (when acquired fibrinolytic imbalance suspected)",
+    "R58 Hemorrhage, not elsewhere classified (e.g., acute bleeding event prompting testing)",
+    "D69.5 Secondary thrombocytopenia and bleeding disorders (as a differential diagnosis / coexisting condition)",
+    "O72.0 Postpartum hemorrhage (clinical scenario prompting evaluation)"
+  ],
+  "billing_considerations": "0273U is a PLA/U-code for a proprietary multi-gene laboratory test; payers may have specific policies for PLA/LDTs. Verify payer coverage and prior authorization requirements before ordering—many commercial and public payers require demonstration of medical necessity and may deny as experimental if clinical indications are not documented. Avoid billing duplicate molecular codes (do not bill both this U-code and separate single-gene CPT codes for the same service). If the ordering/practicing clinician bills while another lab performed the test, use modifier 90 (reference lab) per payer rules. Common denials arise from lack of medical necessity documentation, missing genetic counseling when required by payer policy, incorrect or absent ICD-10 linkage, or using an incorrect test code when a similar FDA-cleared test has a different code. Ensure CLIA certification of the performing laboratory is documented; some payers limit payment to CLIA-certified labs.",
+  "documentation_requirements": "Order with clear clinical indication and corresponding ICD-10 diagnosis; signed test order. Relevant clinical data such as personal/family bleeding history, prior coagulation and fibrinolysis laboratory results (e.g., TEG/ROTEM, plasminogen/plasmin inhibitor levels), and reason for genetic testing. Evidence of informed consent for genetic testing when required by jurisdiction or payer. Documentation of pre- or post-test genetic counseling if required by payer policy. Final laboratory report with methodology, genes tested, detected variants with classification (pathogenic/likely pathogenic/VUS), interpretation, and recommended follow-up or referral.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — when the ordering/physician's billing entity bills but testing performed by an outside reference lab",
+    "91 (Repeat clinical diagnostic laboratory test) — when a repeat test is performed for clinical reasons and payer allows use",
+    "59 / X{EPSU} modifiers are generally NOT appropriate to unbundle molecular panel components; apply only if payer specifically instructs distinct procedural service separation"
+  ],
+  "frequency_limitations": "Most payers consider genetic panel testing to be condition-based rather than time-based; repeat testing is rarely covered unless there is a documented clinical change (e.g., new phenotype, expanded panel required, or technological change yielding new reportable content). Prior authorization is commonly required; Medicare/local coverage determinations (LCDs) may restrict coverage to specific indications. Check individual payer policies for limits on repeat testing and requirements for pre-test counseling.",
+  "typical_settings": [
+    "Hospital-based molecular pathology or coagulation laboratories (inpatient/outpatient)",
+    "Commercial/reference genetic testing laboratories",
+    "Academic medical centers / specialty hematology clinics",
+    "Outpatient specialty clinics (hematology, obstetrics high-risk clinics) ordering send-out testing"
+  ]
+}

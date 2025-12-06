@@ -1,0 +1,40 @@
+{
+  "code": "0304U",
+  "short_description": "Hem rbc ads whl bld normoxic",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0304U is a Proprietary Laboratory Analyses (PLA, 'U'-code) clinical laboratory test code describing an assay performed on whole blood in which hemoglobin associated with red blood cells (RBC-adsorbed hemoglobin) is measured under normoxic conditions. The code is used to report the specific laboratory analytic service (test method and result reporting) rather than routine CBC hemoglobin measurement and is typically used by a reference or specialty laboratory offering that named proprietary test.",
+  "clinical_context": "This assay is performed when a more specialized measurement of RBC-associated hemoglobin under normal oxygenation is required — for example to evaluate hemoglobin function/abnormalities, to characterize hemoglobinopathies or RBC disorders, or to guide transfusion/therapeutic decisions when standard hemoglobin measures are insufficient. It supplements routine hematology testing and can be used in diagnostic workups, treatment monitoring, or pre-transfusion evaluation when test results will directly affect patient management.",
+  "common_use_cases": [
+    "Evaluation of suspected hemoglobinopathies or structural hemoglobin variants when routine hemoglobin electrophoresis/standard assays are inconclusive",
+    "Assessment of RBC-bound hemoglobin in patients with discrepant oxygen saturation/hemoglobin measurements or unexplained hypoxemia",
+    "Pre-transfusion or specialist hematology workup when precise measurement of RBC-adsorbed hemoglobin under normoxic conditions is required",
+    "Monitoring response to disease‑specific therapies (for example certain hemoglobinopathy treatments) where changes in RBC-bound hemoglobin are clinically relevant"
+  ],
+  "example_scenarios": [
+    "A 27-year-old with persistent fatigue and a family history of thalassemia has standard CBC and Hgb electrophoresis that show atypical results; the hematologist orders 0304U to quantify RBC-adsorbed hemoglobin under normoxic conditions to clarify the hemoglobinopathy subtype.",
+    "A 62-year-old chronic lung disease patient has low pulse oximetry readings discordant with arterial blood gas and routine Hgb; the clinician orders the specialized RBC-adsorbed hemoglobin assay to investigate whether altered RBC hemoglobin binding is contributing to the discrepancy.",
+    "A patient with previously diagnosed sickle cell disease undergoing a new disease-modifying therapy requires specialized lab monitoring; the treating specialist requests 0304U to track changes in RBC-associated hemoglobin characteristics that guide treatment adjustments."
+  ],
+  "related_diagnoses": [
+    "D50.9 - Iron deficiency anemia, unspecified",
+    "D64.9 - Anemia, unspecified",
+    "D56.9 - Thalassemia, unspecified",
+    "D57.0 - Sickle-cell anemia with crisis",
+    "R94.5 - Abnormal results of other cardiovascular function studies (used when oxygenation/hemoglobin binding abnormalities are being worked up)"
+  ],
+  "billing_considerations": "0304U is a PLA ('U') code and many payers treat PLA codes differently from standard CPT codes; check each payer's laboratory reimbursement policies and the laboratory's contract fee schedule. Common denial reasons include: (1) lack of documented medical necessity (payer may view test as investigational or unnecessary if routine hemoglobin testing would suffice), (2) incorrect or missing ordering provider information, (3) submission without required reference lab or test method identifiers, and (4) duplication/bundling with routine CBC/hemoglobin (CPT 85014/85018) or other hemoglobin assays. Verify CLIA certification and whether the performing lab is enrolled as a reference laboratory for Medicare; some payers require prior authorization or have LCDs that restrict payment to specific indications. Reimbursement amount is often determined by the payer-specific fee schedule and may require the lab to supply a crosswalk to a proprietary price.",
+  "documentation_requirements": "The record should contain: a signed clinician order specifying the test and clinical indication; pertinent history and symptoms that justify the specialized assay (e.g., unexplained discrepant oxygenation, suspected hemoglobinopathy, transfusion decision-making); date/time of specimen collection and specimen type (whole blood); copy of final laboratory report including method, units, reference ranges, and interpretive comments; and any prior or concurrent test results (CBC, electrophoresis, hemoglobin A1c, ABG) that demonstrate why the proprietary assay was necessary. If required by payer policy, include documentation of prior conservative testing and results that prompted referral to the specialized assay.",
+  "common_modifiers": [
+    "90 - Reference laboratory: when the test is performed by an outside/reference laboratory on behalf of the ordering or billing provider",
+    "91 - Repeat clinical diagnostic laboratory test: when the identical test is repeated on the same day and payer allows repeat reporting",
+    "59 - Distinct procedural service: rarely used but may apply if performed with another non-bundled, unrelated service and documentation supports separate and distinct testing",
+    "QW - CLIA waived test indicator: only applicable if the specific assay is CLIA-waived (verify applicability; most specialized PLA assays are NOT CLIA‑waived)"
+  ],
+  "frequency_limitations": "There is no universal national Medicare frequency limitation for PLA codes, but many commercial and Medicare contractors will limit coverage based on medical necessity or LCD criteria. Because this is a specialized/proprietary assay, payers commonly require documentation that routine tests were insufficient and may limit repeats to medically necessary intervals. Always check the applicable Local Coverage Determination (LCD) or payer policy for test-specific frequency limits and prior authorization requirements.",
+  "typical_settings": [
+    "Independent/reference clinical laboratories (most common)",
+    "Hospital outpatient laboratory or specialty hospital lab",
+    "Academic medical centers / tertiary care hematology labs",
+    "Large physician group practices or specialty clinics that send specimens to a reference lab"
+  ]
+}

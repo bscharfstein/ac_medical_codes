@@ -1,0 +1,40 @@
+{
+  "code": "C1717",
+  "short_description": "\"Brachytx, non-str,HDR Ir-192\"",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "HCPCS code C1717 describes a non‑stranded high dose rate (HDR) Iridium‑192 (Ir‑192) brachytherapy source used with afterloading HDR brachytherapy systems. This code is reported for the radioactive source supply (the Ir‑192 source or source cartridge) employed during HDR brachytherapy treatments, not for the professional radiation oncology delivery service itself.",
+  "clinical_context": "HDR Ir‑192 brachytherapy is an internal radiation therapy technique in which a high‑activity Ir‑192 source is temporarily placed within or next to a tumor using applicators or needles and an afterloader to deliver a prescribed dose to a targeted volume while minimizing dose to surrounding tissue. It is used for definitive, boost, adjuvant, or palliative treatment of malignancies (for example gynecologic, prostate, breast, and certain head & neck or soft tissue tumors) as part of a multimodality cancer treatment plan.",
+  "common_use_cases": [
+    "Intracavitary HDR brachytherapy for cervical cancer (vaginal applicator intracavitary treatment, after EBRT boost).",
+    "Vaginal cuff HDR brachytherapy as adjuvant treatment for endometrial cancer.",
+    "Interstitial HDR brachytherapy for soft tissue or head and neck tumors using needle implants and an Ir‑192 afterloader.",
+    "HDR boost to the prostate or breast tumor bed in combination with external beam radiation therapy.",
+    "Palliative HDR brachytherapy to control bleeding or pain from an accessible tumor site."
+  ],
+  "example_scenarios": [
+    "A 58‑year‑old woman with stage IIB cervical cancer completes external beam radiation and is scheduled for intracavitary HDR brachytherapy; the facility bills C1717 for the Ir‑192 source cartridge used during the HDR afterloading fractions.",
+    "A 67‑year‑old man with intermediate‑risk prostate cancer receives an HDR interstitial implant (multiple fractions delivered via an afterloader) — the hospital bills C1717 for the non‑stranded Ir‑192 source(s) supplied for the treatment course.",
+    "A 72‑year‑old patient with recurrent vaginal cuff disease following hysterectomy receives adjuvant HDR vaginal cuff brachytherapy; the facility documents and bills C1717 for the Ir‑192 source material used for the treatment sessions."
+  ],
+  "related_diagnoses": [
+    "C53.9 Malignant neoplasm of cervix uteri, unspecified",
+    "C54.1 Malignant neoplasm of endometrium",
+    "C61 Malignant neoplasm of prostate",
+    "C50.919 Malignant neoplasm of unspecified site of breast",
+    "C76.2 Malignant neoplasm of other and ill‑defined sites of trunk (for soft tissue primaries)"
+  ],
+  "billing_considerations": "C‑codes are often used in outpatient/hospital billing and payment under OPPS; payers may treat brachytherapy sources as separately payable supply items, bundled items, or pass‑through items depending on current payer policy and APC assignment. Verify whether the Ir‑192 source is payable separately or packaged with procedure or treatment delivery codes for your payer and date of service. Common denials occur when the documentation does not demonstrate use of an afterloader/Ir‑192 source, when the service is billed by the wrong provider type, when the service is incorrectly billed in duplicate, or when the payer requires prior authorization. Inventory and serial number documentation is frequently requested during audits. Check for local coverage determinations and facility-specific packaging rules that can affect reimbursement.",
+  "documentation_requirements": "Medical record must include: prescription/order for brachytherapy from the radiation oncologist specifying target, dose and fractionation; signed and dated treatment plan and dose calculation; documentation of source type (Ir‑192), source activity and lot/serial number or cartridge identifier; HDR afterloader device used; number of fractions and dates of treatment; informed consent; procedure note detailing applicator/needle placement; radiation safety/source inventory logs and physicist verification/QA checks; attending physician and physicist signatures where required.",
+  "common_modifiers": [
+    "59 (Distinct procedural service) — when the supply is billed separately and payer requires demonstration of distinct service from other billed procedures (use carefully and per payer guidance).",
+    "RT / LT — rarely applicable; use only if payer requires laterality reporting for a related procedure or supply entry.",
+    "GA / GR — use when payer requires documentation of prior authorization/coverage exceptions (GA = ABN signed; GR = VA)"
+  ],
+  "frequency_limitations": "There is no universal per‑patient numeric frequency limit for this HCPCS device code; reimbursement frequency (per source, per cartridge, per replacement, or per treatment course) varies by payer. Medicare and commercial payers may require medical necessity documentation correlating number of sources/ cartridges to fractions delivered; source replacement may be limited to documented changeout/decay/expiration. Verify payer medical policies and local coverage determinations for prior authorization, billing intervals, and whether multiple source charges are allowable within a course of therapy.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department (HOPD)",
+    "Freestanding radiation oncology centers/ambulatory radiation clinics",
+    "Inpatient hospital (rare, for urgent or special cases)",
+    "Ambulatory surgery center (if the center is equipped and payer allows HDR brachytherapy in that setting)"
+  ]
+}

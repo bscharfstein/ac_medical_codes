@@ -1,0 +1,41 @@
+{
+  "code": "73560",
+  "short_description": "X-ray exam of knee 1 or 2",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 73560 describes a radiologic (x-ray) examination of the knee consisting of one or two radiographic views. It covers acquisition of the images (technical component) and, if billed with modifier 26, the professional component for interpretation, and is used to evaluate bony and some joint pathology of a single knee.",
+  "clinical_context": "Knee x-rays are a first‑line imaging test to evaluate acute trauma (suspected fracture or dislocation), degenerative disease (osteoarthritis), acute inflammatory/infectious processes, or to assess alignment and hardware. Plain radiography helps triage patients, guide further imaging (MRI/CT) when soft tissue injury is suspected, and monitor progression or post‑operative status.",
+  "common_use_cases": [
+    "Acute knee injury with suspected fracture or dislocation following fall or direct blow.",
+    "Evaluation of localized knee pain or swelling to assess for degenerative joint disease (osteoarthritis) or joint space narrowing.",
+    "Post‑operative or post‑reduction check to confirm hardware position or fracture alignment.",
+    "Initial workup of focal bony tenderness, suspected osteomyelitis, or foreign body."
+  ],
+  "example_scenarios": [
+    "A 45‑year‑old patient presents after twisting the knee during sports with acute medial joint line pain and swelling; the ED orders 1–2 view knee x‑rays (73560) to evaluate for fracture versus meniscal injury before considering MRI.",
+    "A 70‑year‑old patient with chronic progressive knee pain and reduced range of motion; primary care orders bilateral knee radiographs (separate sides documented) with 1–2 views each to assess for osteoarthritic joint space narrowing and osteophytes.",
+    "A patient seen in urgent care after a low‑energy fall with focal patellar tenderness; a 2‑view knee x‑ray (73560) is obtained to exclude patellar or distal femur fracture."
+  ],
+  "related_diagnoses": [
+    "M25.561 - Pain in right knee",
+    "M25.562 - Pain in left knee",
+    "M17.11 - Unilateral primary osteoarthritis, right knee (or M17.12 left)",
+    "S83.2xxA - Meniscal tear of knee (acute injury codes vary by laterality and encounter)",
+    "S82.xxx - Fractures involving knee region (e.g., patella, distal femur or proximal tibia/fractures)"
+  ],
+  "billing_considerations": "73560 is for 1–2 views of a single knee; if more views are obtained, use the appropriate CPT code for 3 or more views (do not bill 73560 and a higher‑view code for the same study). Use TC and 26 modifiers to split technical and professional components when billed separately. For bilateral imaging, follow payer-specific rules: some payers accept modifier 50, others require two units with RT and LT modifiers — check payer policy. Common denials occur for lack of supporting clinical indication, incorrect number of views billed (under/overcoding), missing order/consent, or failure to apply appropriate laterality/bilateral modifiers. Radiology global vs split billing differences exist between facility and physician claims — facility bills the technical component, the interpreting physician bills the professional component.",
+  "documentation_requirements": "Written physician order/indication for the exam, clinical history and reason for imaging, laterality (right/left/bilateral) if applicable, number of views obtained, technologist record (date/time, images taken), formal radiology report with findings and impression, interpreting physician signature and date. If billing only professional or technical component, documentation must support separation (facility charge ticket, report, or invoice).",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when billed separate from technical component",
+    "TC - Technical component (equipment, technologist) when billed separate from professional component",
+    "RT / LT - Right or left side to indicate laterality",
+    "50 - Bilateral modifier (payer‑specific; verify payer preference)",
+    "76 / 77 - Repeat procedure by same/different physician if the x‑ray is repeated the same day or later (document reason)"
+  ],
+  "frequency_limitations": "No universal CPT frequency limit for knee x‑rays, but Medicare and many payers require medical necessity for repeat imaging; routine repeat x‑rays without change in clinical status may be denied. Advanced imaging (MRI/CT) often requires x‑ray first per many payer clinical guidelines. Check payer/local coverage determinations for any specific preauthorization or step‑therapy rules.",
+  "typical_settings": [
+    "Emergency department / hospital outpatient radiology",
+    "Physician office (office‑based x‑ray)",
+    "Urgent care or community imaging center",
+    "Ambulatory imaging center / freestanding radiology facility"
+  ]
+}

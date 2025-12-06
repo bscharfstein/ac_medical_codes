@@ -1,0 +1,39 @@
+{
+  "code": "A9593",
+  "short_description": "Gallium ga-68 psma-11 ucsf",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS A9593 represents the radiopharmaceutical gallium Ga-68 PSMA-11 supplied for a diagnostic PET imaging study (per study dose). It covers the supply of the Ga-68 PSMA-11 tracer used to image prostate-specific membrane antigen (PSMA)-expressing lesions, and is billed separately from the PET/CT or PET/MRI imaging procedure and professional interpretation.",
+  "clinical_context": "Ga-68 PSMA-11 PET imaging is used to localize and stage prostate cancer by targeting PSMA expression on tumor cells. It is commonly performed for initial staging of high-risk disease, detection of recurrent or metastatic disease in patients with rising PSA, and to determine eligibility/select patients for PSMA-targeted therapies or directed metastasis-directed treatments. The radiopharmaceutical itself is the injectable tracer that enables PET visualization of PSMA-avid lesions.",
+  "common_use_cases": [
+    "Detection/localization of prostate cancer recurrence in a patient with biochemical recurrence (rising PSA) after prostatectomy or radiation",
+    "Initial staging of newly diagnosed high-risk prostate cancer (e.g., high PSA, high Gleason score) to assess nodal or distant metastases",
+    "Restaging of castration-resistant or progressive prostate cancer to define extent of disease and guide systemic or targeted therapy",
+    "Assessment of PSMA expression prior to administration of PSMA-targeted radioligand therapy (to confirm target presence)"
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with prior radical prostatectomy has a rising PSA of 0.6 ng/mL; the clinician orders Ga-68 PSMA-11 PET/CT to localize possible recurrent disease for salvage therapy planning.",
+    "A 62-year-old man newly diagnosed with prostate adenocarcinoma, Gleason 9 and PSA 35 ng/mL, is referred for Ga-68 PSMA-11 PET/CT for initial staging to evaluate for pelvic nodal and distant metastases.",
+    "A 74-year-old man with metastatic castration-resistant prostate cancer is being considered for lutetium-177 PSMA therapy; Ga-68 PSMA-11 PET/CT is ordered to confirm PSMA-avid lesions prior to treatment selection."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "R97.2 - Elevated prostate specific antigen (PSA)",
+    "Z85.46 - Personal history of malignant neoplasm of prostate",
+    "C79.51 - Secondary malignant neoplasm of bone (common metastatic site)",
+    "C77.9 - Secondary and unspecified malignant neoplasm of lymph nodes"
+  ],
+  "billing_considerations": "A9593 is a HCPCS radiopharmaceutical supply code and should be billed separately from the PET imaging procedure CPT codes and the interpreting physician's professional component. Confirm payer-specific rules about whether the radiopharmaceutical is billed by the hospital, imaging center, or radiopharmacy supplying the dose. Common denial reasons include lack of medical necessity documentation (e.g., missing PSA trend or prior imaging), wrong radiopharmaceutical code (using A9593 when a different agent was used), or missing prior authorization when required. Verify local coverage determinations (LCDs) and commercial payer policies for specific clinical criteria and coverage rules; some payers restrict use to certain PSA thresholds or prior therapy requirements. Ensure proper reporting of dose quantity and any wasted portion (see modifiers).",
+  "documentation_requirements": "Order and clinical indication (reason for study), relevant PSA values and trend, prior imaging results if applicable, staging or treatment planning rationale, signed order by the authorized provider, documentation of informed consent when required, record of radiopharmaceutical administration details (agent name, lot number, activity/dose administered, date/time, route, administering technologist), imaging acquisition details, and final interpretive report by an appropriately credentialed nuclear medicine or radiology physician. If used to determine therapy eligibility, document how results affect treatment decisions.",
+  "common_modifiers": [
+    "JW - Separate reporting if portion of the radiopharmaceutical dose was discarded (report discarded amount appropriately) ; verify payer acceptance for HCPCS A-codes",
+    "XE/XU/XP/XR - (Modifier usage is typically for distinct procedural services; rarely applied to the supply code itself but may be used on imaging/professional claims as applicable)",
+    "26 / TC - Applicable to the imaging CPT codes (professional component 26 for physician interpretation, technical component TC for facility/technical portion); not typically applied to A9593 itself but important when splitting components on claims"
+  ],
+  "frequency_limitations": "There is no universal national frequency limit for A9593, but many payers (including Medicare LCDs and commercial plans) impose medical necessity criteria and may limit repeat Ga-68 PSMA PET imaging to situations with a change in clinical status (e.g., new rise in PSA, progression) or after a defined interval. Prior authorization is commonly required; frequent repeat studies without documented change in management are likely to be denied.",
+  "typical_settings": [
+    "Hospital outpatient radiology or nuclear medicine department",
+    "Freestanding PET/CT or PET/MRI imaging centers",
+    "Academic medical centers and specialty cancer centers",
+    "Ambulatory surgery centers or clinics that provide outpatient nuclear medicine imaging in coordination with a licensed radiopharmacy"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "0487U",
+  "short_description": "Onc sol tum cfcdna tgsap 84",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0487U is a proprietary molecular laboratory (PLA/U-code) billing code for a plasma-based targeted next-generation sequencing (NGS) assay that analyzes circulating cell-free tumor DNA (cfDNA) from a blood (plasma) specimen to detect genomic alterations across a defined 84-gene solid tumor panel. The service includes extraction of cfDNA, targeted library preparation/sequencing (targeted genomic sequencing assay, TGS), bioinformatic analysis, and a clinical report identifying single nucleotide variants, indels, copy number alterations, and select fusions relevant to solid tumor management.",
+  "clinical_context": "This cfDNA NGS panel is performed when clinicians need a minimally invasive tumor genomic profile for advanced or metastatic solid tumors to identify actionable alterations for targeted therapy selection, to investigate mechanisms of acquired resistance during therapy, or when tissue biopsy is unavailable or inadequate. It can guide systemic therapy decisions, clinical trial enrollment, and sometimes disease monitoring, but its use and interpretation must consider tumor fraction limitations and analytic/clinical validation for specific indications.",
+  "common_use_cases": [
+    "Patient with suspected or confirmed metastatic solid tumor (e.g., NSCLC, colorectal, breast) when tissue biopsy is insufficient or not feasible and molecular profiling is required to select targeted therapy.",
+    "Assessment of acquired resistance after progression on targeted therapy (e.g., testing for EGFR T790M or other resistance mutations) to guide next-line treatment.",
+    "Comprehensive genomic profiling to identify actionable mutations or biomarker-driven clinical trial eligibility when rapid turnaround is needed.",
+    "When monitoring molecular response or emergence of resistance mutations during systemic therapy (used adjunctively, not always as a validated MRD assay)."
+  ],
+  "example_scenarios": [
+    "A 67-year-old patient with metastatic non–small cell lung cancer and limited tissue from bronchoscopy: clinician orders 0487U plasma cfDNA NGS to identify EGFR, ALK, ROS1, BRAF and other actionable mutations to inform first-line targeted therapy selection.",
+    "A 58-year-old patient with metastatic colorectal cancer who progressed on anti-EGFR therapy: plasma cfDNA NGS (0487U) is ordered to detect RAS/RAF pathway mutations and emerging resistance mechanisms that would change systemic therapy.",
+    "A 62-year-old breast cancer patient with new visceral metastases and no recent tissue biopsy: provider orders the 84-gene cfDNA panel to determine PIK3CA, ESR1, or other therapeutically relevant alterations for targeted treatment or trial options."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung",
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C50.919 - Malignant neoplasm of unspecified site of right female breast",
+    "C61 - Malignant neoplasm of prostate",
+    "C43.9 - Malignant melanoma of skin, unspecified"
+  ],
+  "billing_considerations": "0487U is a proprietary/plausible PLA/U laboratory test code and is typically billed by the performing (CLIA-certified) laboratory. Coverage, payment, and bundling vary widely by payer. Common considerations: prior authorization is often required; Medicare and commercial payers may restrict payment if tissue-based testing is available or if the clinical indication is not documented; some payers limit duplicate broad NGS testing within a defined time window or consider plasma NGS investigational for certain indications. Denials often arise from lack of documented medical necessity (no metastatic disease or no attempt/justification when tissue available), incorrect specimen type (requires plasma), duplicate/subsequent testing without justification, or use of an unrecognized/unsupported PLA code by the payer. Check payer policy (MolDx, LCDs) for plasma ctDNA testing rules and allowable CPT/PLA codes and reimbursement rates.",
+  "documentation_requirements": "Medical record should include: (1) signed test order with the specific clinical question; (2) relevant diagnosis and clinical stage (e.g., metastatic disease); (3) justification for plasma testing (e.g., tissue unavailable/inadequate or patient too frail for biopsy) when applicable; (4) prior/current systemic therapies and reason for testing (baseline profiling vs progression); (5) specimen type, collection time, and chain-of-custody; (6) final laboratory report with variant interpretations and clinical significance; (7) documentation of how results were used to guide therapy or clinical trial enrollment. CLIA/CAP laboratory certification and test validation status should be available in the lab’s records.",
+  "common_modifiers": [
+    "26 (Professional component) - rarely used for commercial/plasma NGS PLA codes but may be used if the billing practice separates interpretation from the performing lab and payer allows splitting.",
+    "TC (Technical component) - analogous to 26, used when the technical portion is billed separately by the performing laboratory and permitted by payer.",
+    "59 (Distinct procedural service) - used with caution; generally not appropriate to unbundle multiple molecular tests unless documentation clearly supports distinct services.",
+    "91 (Repeat clinical diagnostic laboratory test) - used when repeat testing is performed on the same day for quality/control reasons, if payer accepts modifier 91."
+  ],
+  "frequency_limitations": "Frequency is payer-dependent. Many payers require medical necessity for repeat plasma NGS and may limit broad panel testing to one baseline test per new metastatic diagnosis or additional testing only at progression or when therapy change is being considered. Medicare/MolDx/local coverage determinations may have explicit limits or criteria (e.g., must meet NCD/LCD clinical criteria); prior authorization and documentation are commonly required.",
+  "typical_settings": [
+    "Reference commercial molecular diagnostic laboratories (send-out)",
+    "Hospital outpatient laboratory with molecular oncology services",
+    "Academic medical center molecular pathology lab",
+    "Oncology clinic or practice that sends plasma specimens to a CLIA-certified commercial lab"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "0264U",
+  "short_description": "Rare ds id opt genome mapg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0264U is a Proprietary Laboratory Analyses (PLA) code describing an optical genome mapping (OGM)–based laboratory test performed to detect structural genomic variation for rare disease identification. The service includes laboratory processing, genome mapping analysis, and interpretation/reporting of structural variants (large insertions/deletions, inversions, translocations, and copy number variants) across the genome that are relevant to constitutional (germline) rare disorders.",
+  "clinical_context": "This test is used when patients are suspected of having a genetic/constitutional disorder driven by structural genomic rearrangements that may be missed by standard sequencing (exome/genome), karyotype, or chromosomal microarray (CMA). It is typically employed in the diagnostic workup of congenital anomalies, unexplained developmental delay/intellectual disability, multiple congenital anomalies, stillbirth or recurrent pregnancy loss with suspected chromosomal rearrangement, and in cases where prior testing was non-diagnostic but clinical suspicion remains high. Results can guide diagnosis, prognosis, management, and genetic counseling for patients and families.",
+  "common_use_cases": [
+    "Pediatric patient with global developmental delay and multiple dysmorphic features after non-diagnostic CMA and exome sequencing.",
+    "Prenatal or postnatal evaluation for fetal structural anomalies (abnormal ultrasound) where chromosomal rearrangement is suspected.",
+    "Adult or couple evaluation after recurrent pregnancy loss when balanced translocations or other structural rearrangements are suspected.",
+    "Evaluation of congenital syndromic presentations with prior negative routine cytogenetic and molecular testing but persistent suspicion for a structural variant."
+  ],
+  "example_scenarios": [
+    "A 3-year-old male with global developmental delay, speech delay, hypotonia and multiple minor dysmorphic features — CMA and clinical exome sequencing were unrevealing. The clinician orders OGM (0264U) to identify potential structural rearrangements (e.g., balanced translocation) explaining the phenotype.",
+    "A pregnant patient with a second trimester ultrasound identifying complex cardiac and renal anomalies. Standard noninvasive prenatal testing (NIPT) and karyotype are normal. The maternal-fetal medicine team orders OGM (0264U) on fetal DNA or appropriate specimen to look for submicroscopic structural variants.",
+    "A couple with two unexplained miscarriages; routine parental karyotypes were reported normal. OGM (0264U) is ordered on parental samples to detect cryptic balanced rearrangements not seen on standard cytogenetics."
+  ],
+  "related_diagnoses": [
+    "R62.0 — Delayed milestone (global developmental delay)",
+    "F79.0 — Intellectual developmental disorder, unspecified",
+    "Q87.8 — Other specified congenital malformation syndromes (syndromic presentations)",
+    "Q99.9 — Chromosomal abnormality, unspecified",
+    "Z13.79 — Encounter for screening for other genetic and metabolic disorders"
+  ],
+  "billing_considerations": "0264U is a PLA code and reimbursement is highly payer-dependent. Many payers consider OGM investigational/experimental and may deny coverage without prior authorization and strong documentation of medical necessity. There is no universal MAC/LCD coverage; check individual Medicare Administrative Contractor (MAC) and commercial payer policies. PLA codes are billed directly by the performing laboratory; verify whether the ordering provider or reference lab bills. Common denials arise from lack of prior testing documentation (e.g., no prior CMA/exome when required by payer), missing prior authorization, or inadequate clinical justification. Avoid double-billing with other genomic tests—document why OGM is needed in addition to or instead of karyotype, CMA, or sequencing. CPT 26/TC split modifiers are typically not applicable since PLA lab services are billed as a single laboratory code; however, payer rules vary.",
+  "documentation_requirements": "Medical record must include: (1) a clear clinical indication and signs/symptoms warranting structural variant analysis; (2) results and dates of prior relevant testing (karyotype, CMA, exome/genome, FISH) and rationale why OGM is needed now; (3) test order specifying specimen type and indication; (4) informed consent where required by lab/payer for genetic testing; (5) laboratory report with methods, findings, and interpretive commentary; and (6) documentation of pre- and/or post-test genetic counseling when applicable.",
+  "common_modifiers": [
+    "90 — Reference laboratory: used when the service is sent to another laboratory (check payer rules before applying).",
+    "91 — Repeat clinical diagnostic laboratory test: used when a repeat test is required on the same patient for verification (use only when clinical rationale documented).",
+    "59 — Distinct procedural service: rarely applicable; may be used if a payer requires distinction from another billed genomic service but must be well justified and documented.",
+    "26/TC — Not typically applicable: PLA laboratory codes are usually billed as a single laboratory service (technical and professional bundled) so 26/TC generally does not apply unless payer specifically instructs."
+  ],
+  "frequency_limitations": "Frequency limits and medical necessity requirements are payer-specific. Many payers will limit coverage to once per diagnostic episode or may require documentation that prior standard testing (karyotype, CMA, exome/genome) was non-diagnostic before authorizing OGM. Medicare and commercial payers may deny as investigational; prior authorization is strongly recommended. Repeat testing usually requires new clinical justification.",
+  "typical_settings": [
+    "Reference or specialty genetic testing laboratories (commercial molecular labs)",
+    "Academic medical center molecular/genetics laboratories",
+    "Hospital outpatient laboratory service (when hospital has capability or outsources to reference lab)",
+    "Tertiary care genetics clinics or fetal medicine centers ordering send-out testing"
+  ]
+}

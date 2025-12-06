@@ -1,0 +1,40 @@
+{
+  "code": "78610",
+  "short_description": "Brain flow imaging only",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78610 describes a nuclear medicine brain perfusion/flow imaging study (commonly SPECT) performed to evaluate cerebral blood flow. The code covers acquisition and interpretation of the primary brain perfusion study using an appropriate radiopharmaceutical (for example Tc-99m HMPAO or Tc-99m ECD) and includes the professional interpretation unless reported with modifier 26 or the technical component with modifier TC.",
+  "clinical_context": "Brain perfusion imaging is used to assess regional cerebral blood flow for diagnosis and management of conditions such as acute and chronic cerebrovascular disease, seizure focus localization, assessment in dementia, and in some protocols as a confirmatory test for brain death. It provides physiologic information about perfusion that complements anatomic imaging (CT/MRI) and can influence acute treatment decisions (e.g., stroke workup), surgical planning (epilepsy surgery), or end-of-life determinations.",
+  "common_use_cases": [
+    "Evaluation of cerebral perfusion after suspected ischemic stroke or transient ischemic attack to complement CT/MRI findings",
+    "Localization of epileptogenic focus pre-surgical evaluation in patients with refractory partial seizures",
+    "Differentiation of dementia subtypes (eg, Alzheimer disease vs frontotemporal dementia) when clinically indicated",
+    "Ancillary test for cerebral circulatory arrest/brain death confirmation when local protocol accepts nuclear medicine flow studies"
+  ],
+  "example_scenarios": [
+    "An 68-year-old patient presents with acute left-sided weakness and CT is non-diagnostic; a brain perfusion SPECT (78610) is ordered to assess for regions of hypoperfusion consistent with ischemia.",
+    "A 32-year-old with medically refractory focal seizures undergoes pre-surgical localization studies; ictal and interictal brain perfusion imaging is performed to identify the seizure focus, billing 78610 for the primary perfusion study.",
+    "An intubated ICU patient with no brainstem reflexes is being evaluated for brain death; the team requests a cerebral blood flow study using nuclear medicine to document absence of intracranial perfusion (78610) per hospital policy."
+  ],
+  "related_diagnoses": [
+    "I63.9 - Cerebral infarction, unspecified (ischemic stroke)",
+    "G40.909 - Epilepsy, unspecified, not intractable, without status epilepticus",
+    "G30.9 - Alzheimer disease, unspecified",
+    "G45.9 - Transient cerebral ischemic attack and related syndrome, unspecified (TIA)",
+    "I61.9 - Intracerebral hemorrhage, unspecified"
+  ],
+  "billing_considerations": "78610 is a nuclear medicine perfusion study and may be reported with modifier 26 (professional component) or TC (technical component) when only part of the service is provided. If additional separate perfusion studies are performed the add-on code 78611 (each additional study) may apply. Do not duplicate-report structural imaging codes (CT/MRI) unless separate medically necessary anatomic studies are performed and properly documented; use modifiers (eg, 59, XE/XR/XS) per payer policy only when distinct procedural services exist. Common denials arise from insufficient medical necessity documentation, missing radiopharmaceutical/dose records, lack of prior authorization when required, or reporting the wrong modality code (PET vs SPECT). Verify payer-specific rules for brain-death testing and preauthorization requirements—some payers restrict coverage or require specific protocols.",
+  "documentation_requirements": "Record of clinical indication and relevant history (eg, stroke symptoms, seizure semiology, dementia evaluation), referring physician order, date/time of radiopharmaceutical administration with agent name, dosage, lot/control numbers and route, injection time, imaging acquisition parameters and views, comparison studies if available, detailed written interpretation including findings and impression, name and signature of interpreting physician, and for inpatient/brain-death cases documentation that the study followed an accepted institutional/payer protocol. Retain raw images and device logs per facility and payer retention policies.",
+  "common_modifiers": [
+    "26 (professional component) - when only the physician interpretation/report is billed",
+    "TC (technical component) - when only the facility/technical portion (scanner, tech, radiopharmaceutical) is billed",
+    "59 (distinct procedural service) or appropriate X{E,S,U} modifiers - when a separate, distinct service is performed the same day (use payer-preferred modifier guidance)",
+    "76 / 77 (repeat procedure by same or different physician) - when study is repeated the same day due to technical or clinical reasons"
+  ],
+  "frequency_limitations": "There is no universal numeric frequency limit for 78610; coverage is determined by medical necessity and payer policy. Many payers require justification for repeat studies within short intervals (eg, repeat perfusion imaging within 30–90 days) and prior authorization for elective or non-acute indications. For brain-death confirmation or urgent stroke evaluation, clinical indication supports immediate testing. Check Medicare Local Coverage Determinations (LCDs) and individual commercial payer policies for specific frequency and preauthorization rules.",
+  "typical_settings": [
+    "Hospital inpatient (nuclear medicine/bedside imaging for critically ill patients)",
+    "Hospital outpatient imaging center / radiology department",
+    "Freestanding nuclear medicine or SPECT imaging center",
+    "Academic medical center pre-surgical epilepsy program"
+  ]
+}

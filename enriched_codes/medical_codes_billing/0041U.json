@@ -1,0 +1,39 @@
+{
+  "code": "0041U",
+  "short_description": "B brgdrferi antb 5 prtn igm",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0041U is a Proprietary Laboratory Analyses (PLA) code that describes a multiplex serologic assay for detection of IgM antibodies directed against five Borrelia burgdorferi proteins. The test is used to identify evidence of recent/early immune response to B. burgdorferi (the agent of Lyme disease) by reporting IgM reactivity to multiple specific antigens in a single assay format.",
+  "clinical_context": "This assay is performed when Lyme disease is suspected (tick exposure, erythema migrans, flu-like symptoms, neurologic or rheumatologic manifestations) and when serologic evidence of early infection is needed. It is used to support clinical diagnosis, guide need for treatment, or as part of serologic testing algorithms (single-step multiplex assays or as a component of modified two-tier testing). Results must be interpreted in the context of symptom timing because IgM appears early and can give false positives outside the appropriate clinical window.",
+  "common_use_cases": [
+    "Patient presents with recent tick bite and compatible early symptoms (fever, malaise, erythema migrans) and clinician orders serology to confirm early Lyme infection.",
+    "Evaluation of patients with acute neurologic signs (e.g., facial palsy, meningitis) where early Lyme infection is in the differential and serologic IgM testing may support diagnosis.",
+    "When a laboratory offers a manufacturer-specific multiplex IgM assay as an alternative to traditional two-tier testing (e.g., used in a modified two-tier algorithm).",
+    "Assessment of suspected early Lyme arthritis when IgM serology may still be relevant in the appropriate clinical timeframe."
+  ],
+  "example_scenarios": [
+    "A 32-year-old hiker with a known tick bite 2 weeks earlier presents with an expanding targetoid rash and fever. The clinician orders 0041U (Borrelia burgdorferi 5-protein IgM multiplex assay) to detect early IgM antibodies to support initiation of antibiotic therapy.",
+    "A 45-year-old patient presents with acute unilateral facial paralysis and recent outdoor exposure. Provider orders 0041U in addition to neurologic workup to evaluate for early Lyme neuroborreliosis as part of the diagnostic evaluation.",
+    "A 10-year-old with migratory joint pain and low-grade fever of 3 weeks’ duration has 0041U ordered by the pediatrician when initial rapid tests are inconclusive and Lyme is a consideration."
+  ],
+  "related_diagnoses": [
+    "A69.20 Lyme disease, unspecified",
+    "A69.21 Meningitis due to Lyme disease",
+    "A69.22 Arthritis due to Lyme disease",
+    "A69.23 Neurological disorders of Lyme disease",
+    "Z20.820 Contact/exposure to Lyme disease (suspected exposure)"
+  ],
+  "billing_considerations": "0041U is a PLA code tied to a specific manufacturer/test; payers may treat PLA codes differently than standard CPT codes. Verify payer recognition of the PLA code and any enrollment or preauthorization requirements. Do not duplicate-bill with a standard Lyme serology CPT (e.g., 86617/86618 for borrelia antibody assays) unless payer guidance permits — many payers will deny duplicate serology claims as bundled or non-covered. Common denials occur for lack of medical necessity, wrong/insufficient diagnosis code, using the PLA code when the payer does not recognize it, or failure to indicate that testing was performed in a CLIA-certified lab. Reference lab billing may require modifier 90; if repeat testing is performed, modifier 91 may be applicable. Confirm local Medicare/Medicaid/Commercial policies for coverage, reimbursement rates, and whether test must be ordered by a licensed provider.",
+  "documentation_requirements": "Medical record must document clinical indication (symptoms, date of onset), history of tick exposure if present, ordering clinician's signed test order, specimen type and collection date/time, the specific test name/manufacturer (especially for PLA codes), laboratory performing the test (including CLIA certification), and the result with interpretation and follow-up plan. If testing is used within a specific two-tier algorithm, documentation should state how this assay fits into the algorithm and any confirmatory testing performed.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — when the service is provided by a lab different from the billing provider",
+    "91 (Repeat clinical diagnostic laboratory test) — when repeat testing of the same analyte on the same date is clinically indicated",
+    "QW (CLIA-waived test) — NOT APPLICABLE unless the specific assay is CLIA-waived (most multiplex serologic assays are NOT waived)"
+  ],
+  "frequency_limitations": "There is no universal frequency limit, but many payers require demonstration of medical necessity for repeat IgM testing within short intervals (e.g., within 7–14 days). Repeat serology is generally not useful within the first week of illness; payers may deny frequent/serial testing without clear change in clinical status. Check local Medicare/Medicaid and commercial policies for specific coverage rules for PLA codes.",
+  "typical_settings": [
+    "Independent/reference clinical laboratory",
+    "Hospital outpatient laboratory (inpatient/outpatient specimen processing)",
+    "Physician office with specimen collection (testing performed at a CLIA-certified reference lab)",
+    "Public health laboratory (for surveillance or confirmatory purposes)"
+  ]
+}

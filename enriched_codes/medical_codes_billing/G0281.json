@@ -1,0 +1,40 @@
+{
+  "code": "G0281",
+  "short_description": "Elec stim unattend for press",
+  "category": "Physical/Occupational Therapy & Speech-Language Pathology",
+  "detailed_description": "G0281 is an HCPCS G-code that describes unattended electrical stimulation specifically for treatment of wounds (for example, to promote healing of pressure ulcers, diabetic foot ulcers, venous stasis ulcers). It is reported per session when an electrical stimulation device is applied for wound healing and operates without continuous one-on-one attendance by clinical staff. This code is distinct from attended e-stim codes and is intended to identify wound-directed, unattended electrotherapy services on claims.",
+  "clinical_context": "Unattended electrical stimulation for wounds is used as an adjunctive therapy to promote wound healing by delivering low-level electrical currents to stimulate cellular activity and blood flow in chronic, non-healing wounds. Typical clinical indications include chronic pressure ulcers, diabetic foot ulcers, and venous stasis ulcers that have failed to progress with standard wound-care measures (debridement, dressings, off-loading/compression, infection control). Its role is adjunctive — used when conventional measures have not produced adequate healing and documentation supports medical necessity.",
+  "common_use_cases": [
+    "Stage III or IV pressure ulcer that has not decreased in size after an adequate trial of standard wound care",
+    "Chronic diabetic foot ulcer refractory to off-loading, sharp debridement and appropriate topical therapy",
+    "Venous stasis ulcer that is not responding to compression therapy and local wound care",
+    "Chronic postoperative or traumatic wound with stalled healing despite standard therapies"
+  ],
+  "example_scenarios": [
+    "Elderly patient with a Stage III sacral pressure ulcer present for 8 weeks despite regular repositioning, local wound care and dressings; provider prescribes a program of unattended electrical stimulation to be applied to the wound 5 times per week and documents baseline wound measurements and rationale.",
+    "Middle-aged patient with a diabetic plantar foot ulcer present for 10 weeks that has not reduced in area after off-loading and topical agents; clinician documents failure of conservative care, orders unattended e-stim sessions, and records wound size, stage, and treatment plan in the medical record.",
+    "Patient with a chronic venous stasis ulcer unresponsive to 6 weeks of compression and topical care; the wound specialist documents the lack of progress, obtains a physician order for unattended electrical stimulation, and documents expected goals and monitoring plan."
+  ],
+  "related_diagnoses": [
+    "L89.153 - Pressure ulcer of sacral region, stage 3 (example pressure ulcer codes vary by site and stage)",
+    "E11.621 - Type 2 diabetes mellitus with foot ulcer",
+    "L97.421 - Non-pressure chronic ulcer of left lower leg with fat layer exposed (example chronic lower-extremity ulcer)",
+    "I83.011 - Varicose veins of right lower extremity with ulcer (venous stasis ulcer)"
+  ],
+  "billing_considerations": "Use G0281 for unattended electrical stimulation when the primary purpose is wound healing; do not substitute CPT 97014 for wound-directed unattended e-stim on Medicare claims. Do not bill attended e-stim (CPT 97032) for the same wound area and time as G0281 on the same date of service — payers may deny duplicate modalities. Coverage and medical necessity criteria vary by payer and local coverage determinations (LCDs): many require documentation of an adequate trial of standard wound care and measurable baseline wound data plus reassessment showing response to therapy. Prior authorization may be required by some payers. Supplies or device rental may be bundled or separately payable depending on payer policy; check local rules. Common denials arise from missing physician orders, lack of documentation that conservative care failed, absence of wound staging/measurements, or use of the wrong code (97014 vs G0281).",
+  "documentation_requirements": "Physician or qualified provider order specifying G0281 and treatment plan; baseline wound description including location, stage, measurements (length x width x depth), and presence/absence of infection or exposed structures; documentation of prior conservative wound care and timeframe (dressings, debridement, off-loading/compression); rationale for e-stim (why needed now); device parameters and session details (dates, duration, settings if available), patient tolerance and response to therapy, periodic wound measurements showing progress or lack thereof, and plan for continuation or discontinuation. Photo documentation and multidisciplinary notes strengthen medical necessity support.",
+  "common_modifiers": [
+    "GP - Physical therapy services (used when the service is delivered as part of outpatient PT under Medicare Part B)",
+    "GO - Occupational therapy services (if delivered as OT)",
+    "59 or XU - Distinct procedural service modifier (when billing for a distinct service on same date for a different anatomic site; use cautiously and only if documentation supports separate service)",
+    "KX - Used on Medicare claims when therapy thresholds are exceeded and documentation supports medical necessity (as required by payer rules)",
+    "GA - Used to indicate an Advance Beneficiary Notice (ABN) on file when the provider expects Medicare may deny as not reasonable and necessary"
+  ],
+  "frequency_limitations": "Frequency and duration are payer-specific. Many Medicare LCDs and commercial payers require evidence of an adequate trial of conservative measures before starting e-stim and expect objective improvement within a defined re-evaluation period (often 2–6 weeks) or they will deny continued therapy as not medically necessary. Some payers require prior authorization for a block of sessions or limit the number of sessions per week. Verify local coverage determination or payer policy before prolonged therapy.",
+  "typical_settings": [
+    "Outpatient wound clinic/center",
+    "Physician office (wound care specialist or podiatry)",
+    "Hospital outpatient department",
+    "Home health or skilled nursing facility when a device can be applied and monitored per payer rules"
+  ]
+}

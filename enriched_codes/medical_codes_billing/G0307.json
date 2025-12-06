@@ -1,0 +1,41 @@
+{
+  "code": "G0307",
+  "short_description": "Cbc without platelet",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "G0307 is reported for a complete blood count (CBC) service that specifically excludes a platelet count; it represents a discrete laboratory assay measuring the red blood cell and white blood cell parameters and hemoglobin/hematocrit components without reporting platelet results. This code is used to identify and bill the singular laboratory analyte/profile as defined by the payer (in practice, many payers require CPT lab codes from the 85000-series or their own HCPCS mapping for CBC components).",
+  "clinical_context": "A CBC without platelet count is ordered when evaluation of erythrocyte and leukocyte indices or hemoglobin/hematocrit is required but platelet information is either not necessary or is being obtained separately. It addresses conditions such as monitoring anemia, assessing infection/inflammation via WBC changes, or following up on chronic hematologic conditions where platelets are not relevant to the clinical question. In patient care, it guides diagnosis, treatment decisions (for example iron therapy), and disease monitoring.",
+  "common_use_cases": [
+    "Monitoring hemoglobin/hematocrit for known anemia where platelet data are not clinically required",
+    "Routine assessment of WBC and RBC indices for infection or inflammatory workup when platelet count is unnecessary",
+    "Follow-up of specific hematologic parameters after therapy (e.g., iron supplementation) where only RBC indices and Hgb/Hct are needed",
+    "Pre-procedural focused testing where institutional protocol requires hemoglobin/hematocrit but not platelet count",
+    "Point-of-care testing in settings that use a limited CBC panel without platelets"
+  ],
+  "example_scenarios": [
+    "An adult patient with iron-deficiency anemia returning to clinic for follow-up evaluation of hemoglobin and hematocrit after starting oral iron. The clinician only needs RBC indices and Hgb/Hct to assess response; the platelet count is not needed.",
+    "A patient with a mild upper respiratory infection where the clinician wants to check WBC and differential for signs of bacterial infection but the platelet count is irrelevant to immediate management.",
+    "A same-day surgical clearance visit where the facility protocol calls for a focused hemoglobin/hematocrit check to assess anemia risk prior to a minor procedure and platelet testing will not change perioperative management."
+  ],
+  "related_diagnoses": [
+    "D50.9 - Iron deficiency anemia, unspecified",
+    "D64.9 - Anemia, unspecified",
+    "R53.1 - Weakness",
+    "R50.9 - Fever, unspecified",
+    "Z51.11 - Encounter for antineoplastic chemotherapy (monitoring labs; note: platelet results are often required for chemo — ensure appropriate test ordered)"
+  ],
+  "billing_considerations": "Verify payer policy: many payers require CPT lab codes rather than G-codes and may map G-codes differently; using an incorrect code can cause denials. Do not bill component codes separately if a panel that includes those components was performed and billed (panels typically bundle CBC components). Common denials occur for lack of medical necessity, duplicate testing on the same date without modifier -91 justification, or when the lab is outside allowable billing rules (e.g., outpatient clinic vs reference lab billing restrictions). For Medicare, ensure the test is reasonable and necessary; Medicare typically pays laboratory tests when they are ordered by an authorized practitioner and supported by the record. If a platelet count was performed but not reported, ensure the documentation explains why the platelet result was withheld to avoid payer inquiry.",
+  "documentation_requirements": "Must include a signed/verified provider order (date/time), clinical reason/indication in the medical record, specimen collection date/time and collector ID, laboratory results and reference ranges, test methodology (if required by payer), CLIA certificate number for performing lab, and interpretation or clinician note when results affected management. For repeat tests or tests billed on the same day, include rationale for repeat testing and any modifier justification (e.g., -91).",
+  "common_modifiers": [
+    "91 - Repeat clinical diagnostic laboratory test (used when the same lab test is repeated for medical necessity on the same day)",
+    "90 - Reference (outside) laboratory (used when the service is performed by an outside reference laboratory and payer requires identification)",
+    "QW - CLIA waived test (used for certain waived tests when payer/policy requires this modifier); applicability depends on payer rules"
+  ],
+  "frequency_limitations": "There is no universal frequency cap for CBC testing, but Medicare and commercial payers require medical necessity. Some payers limit routine lab testing frequency (for example preoperative or screening labs) or expect documentation for repeated testing within short intervals. Repeated same-day tests are frequently scrutinized; use modifier -91 with justification when appropriate. Institutional or payer-specific pre-op rules may limit how close to surgery labs are considered valid.",
+  "typical_settings": [
+    "Physician office/clinic laboratory",
+    "Hospital outpatient laboratory",
+    "Inpatient hospital laboratory (if ordered during admission)",
+    "Ambulatory surgery center (pre-op testing)",
+    "Point-of-care testing locations (urgent care, ED)"
+  ]
+}

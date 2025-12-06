@@ -1,0 +1,40 @@
+{
+  "code": "0244U",
+  "short_description": "Onc solid orgn dna 257 genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0244U is a Proprietary Laboratory Analyses (PLA) code for a next‑generation sequencing (NGS) DNA panel that sequences 257 cancer‑related genes from a solid tumor specimen to detect somatic variants (single nucleotide variants, small indels, selected copy number alterations and selected gene fusions if DNA‑detectable). The test is used to identify actionable mutations, resistance mechanisms, and potential enrollment opportunities for targeted therapies or clinical trials.",
+  "clinical_context": "This comprehensive tumor genomic profiling is performed in patients with known or suspected solid malignancies to guide targeted therapy selection, prognostication, and clinical trial matching. It is typically ordered when single‑gene tests are insufficient, in advanced/metastatic disease, at progression on prior therapy, or when broader molecular information may change management. Results can impact systemic therapy choice, eligibility for biomarker‑driven trials, and identification of resistance mutations.",
+  "common_use_cases": [
+    "Initial molecular profiling of advanced/metastatic solid tumors (e.g., lung, colorectal, ovarian) to identify actionable somatic alterations",
+    "Evaluation of tumor at progression to detect acquired resistance mutations after targeted therapy",
+    "Comprehensive profiling to determine eligibility for biomarker‑driven clinical trials",
+    "When prior single‑gene tests were negative or inconclusive and broader genomic interrogation is required"
+  ],
+  "example_scenarios": [
+    "A 64‑year‑old patient with newly diagnosed metastatic non‑small cell lung cancer (adenocarcinoma) where broad NGS is ordered to assess for EGFR, ALK, ROS1, BRAF, MET alterations and other actionable targets to guide frontline therapy.",
+    "A 58‑year‑old patient with metastatic colorectal cancer whose tumor is progressing on first‑line chemotherapy; broad NGS is ordered to evaluate RAS/RAF status and other alterations that could suggest targeted therapy or trial options.",
+    "A 45‑year‑old patient with recurrent high‑grade serous ovarian carcinoma being evaluated for PARP inhibitor sensitivity and other targetable alterations after multiple lines of therapy."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung",
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C56.9 - Malignant neoplasm of ovary, unspecified",
+    "C50.912 - Malignant neoplasm of unspecified site of right female breast",
+    "C43.9 - Malignant melanoma of skin, unspecified"
+  ],
+  "billing_considerations": "PLA codes (U‑codes) are payer‑specific in coverage and reimbursement—verify each payer's policy before billing. Common issues: payers may deny as experimental if documentation of medical necessity is lacking; duplicate testing denials if overlapping panels or previously performed equivalent NGS tests exist; coordination with other molecular test codes (avoid billing multiple panels that materially duplicate content). Prior authorization is often required. For Medicare, local coverage determinations (LCDs) apply and some Medicare contractors require specific indications; check whether the panel content overlaps with existing covered molecular tests. Be cautious about billing both this panel and single‑gene tests for the same specimen/episode (may be considered unbundling).",
+  "documentation_requirements": "Order must include clinical indication, relevant diagnosis, and specific reason (e.g., therapy selection, progression). Include pathology report with tumor type, site and percent tumor cellularity, specimen source and accessioning details, prior molecular testing results (if any), and informed consent when germline implications are possible. The record should document how results will or did influence management (treatment change, trial referral) to support medical necessity.",
+  "common_modifiers": [
+    "26 – Professional component: use only if the laboratory separates and bills the professional interpretation component separately (uncommon for PLA panels which are usually all‑inclusive)",
+    "TC – Technical component: use if billing only the technical portion separately (rare for PLA panels)",
+    "59 – Distinct procedural service: rarely appropriate but may be used if another independently documented non‑overlapping diagnostic service was performed on the same date and meets criteria",
+    "Q0/QW – Not typical: Q0 (investigational clinical service) or QW (clinical laboratory improvement amendments (CLIA) waived test) are generally not applicable to high‑complexity NGS panels; include only if payer specifically requires such modifiers"
+  ],
+  "frequency_limitations": "Many payers limit broad NGS testing to once per primary tumor diagnosis or once at initial metastatic workup and once at clinical progression; repeated testing often requires documentation of new primaries, histologic transformation, or change in clinical status. Medicare LCDs and commercial policies vary—obtain prior authorization and follow payer‑specific frequency/medical necessity criteria.",
+  "typical_settings": [
+    "Reference/central molecular pathology laboratories",
+    "Hospital outpatient laboratories and academic medical center molecular labs",
+    "Oncology clinics/physician offices (specimen collection and ordering; testing sent out)",
+    "Comprehensive cancer centers / specialty clinics coordinating genomic profiling"
+  ]
+}

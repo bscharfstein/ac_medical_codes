@@ -1,0 +1,40 @@
+{
+  "code": "0121U",
+  "short_description": "Sc dis vcam-1 whole blood",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0121U is a temporary CPT (Category III/PLA-style) code that represents a proprietary laboratory assay for measurement of soluble vascular cell adhesion molecule‑1 (sVCAM‑1) in whole blood. The code is used to report the performance of the specific sVCAM‑1 whole‑blood test as a discrete clinical laboratory service provided by a CLIA‑certified laboratory.",
+  "clinical_context": "sVCAM‑1 is an endothelial adhesion molecule whose soluble form is a biomarker of endothelial activation and inflammation. Measurement of sVCAM‑1 in whole blood is primarily studied as an adjunctive marker in conditions with endothelial dysfunction (for example, sickle cell disease, sepsis, and certain inflammatory or cardiovascular disorders) to help assess disease activity, risk stratification, or response to therapy. Use and coverage are often limited to specific clinical indications or research contexts, and many payers consider such proprietary biomarker tests investigational unless clear clinical utility is documented.",
+  "common_use_cases": [
+    "Assessment of endothelial activation or inflammation in patients with sickle cell disease to assist in risk stratification for vaso‑occlusive events.",
+    "Adjunctive biomarker testing for hospitalized patients with suspected sepsis or systemic inflammatory response to monitor endothelial injury.",
+    "Evaluation of patients with unexplained thrombotic or microvascular complications where endothelial dysfunction is suspected.",
+    "Research or tertiary‑care monitoring where sVCAM‑1 is part of a biomarker panel to guide experimental therapies or clinical trials."
+  ],
+  "example_scenarios": [
+    "A 22‑year‑old patient with known sickle cell disease presents for a clinic visit; the hematologist orders sVCAM‑1 whole blood testing to evaluate current endothelial activation as part of a baseline risk assessment prior to starting a novel therapy.",
+    "A 55‑year‑old admitted with severe sepsis has escalating inflammatory markers; the critical care team orders sVCAM‑1 to supplement other biomarkers to assess endothelial injury and guide supportive management.",
+    "A patient with recurrent unexplained vaso‑occlusive episodes and evidence of microvascular ischemia is evaluated in a tertiary center where sVCAM‑1 testing is used as part of a diagnostic biomarker panel."
+  ],
+  "related_diagnoses": [
+    "D57.0 - Sickle‑cell anemia with crisis (sickle cell vaso‑occlusive crisis)",
+    "D57.1 - Sickle‑cell disease without crisis",
+    "R65.20 - Severe sepsis without septic shock (or R65.21 with septic shock) as an example of systemic inflammatory states",
+    "I74.9 - Embolism and thrombosis of unspecified artery (when endothelial activation suspected)",
+    "M35.9 - Systemic involvement of connective tissue disorder, unspecified (representing inflammatory autoimmune conditions)"
+  ],
+  "billing_considerations": "0121U is a test‑specific PLA/U‑code and must be reported exactly as specified by the performing laboratory. Many commercial and government payers may categorize this assay as investigational or not MEDICARE‑covered; verify payer policy and obtain prior authorization when required. Do not bundle this code with unrelated panel codes unless payer policy allows; labs should not unbundledly bill if the payer expects the test to be included in a panel. Common denials arise from lack of documented medical necessity, use of the wrong specimen type (code specifies whole blood), missing CLIA certification on the performing lab, or submitting the test under incorrect CPT/LOINC identifiers. For Medicare, PLA/U‑codes may not have established pricing and may be subject to local coverage decisions; check local MAC guidance.",
+  "documentation_requirements": "Medical record must include a clear clinician order specifying the sVCAM‑1 whole blood test, the clinical indication or reason for testing, date/time of specimen collection and that the specimen type was whole blood, test result report with numeric value and units, interpretation or clinical correlation when applicable, and evidence that the performing laboratory is CLIA‑certified for the test complexity. For payer medical necessity reviews, include prior testing/results, treatment plan that could be influenced by the result, and any prior authorization approval if obtained.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — if the specimen is sent to an outside reference lab, some payers request modifier 90 on the claim.",
+    "91 (Repeat clinical diagnostic laboratory test) — when the exact same test is repeated on the same day and payer requires this modifier to indicate repeat testing.",
+    "59 (Distinct procedural service) — rarely used; only when documentation supports that the test is distinct from other services and payer requires modifier 59 for separate billing.",
+    "RT/LT not typically applicable — laterality modifiers are not relevant for this whole‑blood laboratory test."
+  ],
+  "frequency_limitations": "There is no universal Medicare national frequency limit established for this PLA/U‑code; frequency and medical necessity will be determined by payer policy. Many payers limit repeat testing to clinically justified intervals (for example, only when change in clinical status or to monitor therapy). Because this is often considered an investigational biomarker, payers commonly deny routine or screening use; obtain prior authorization and document clinical rationale for repeat measurements.",
+  "typical_settings": [
+    "Clinical reference laboratory (centralized facility) performing proprietary biomarker assays",
+    "Hospital outpatient laboratory or inpatient hospital laboratory (specimen collected in hospital, sent to performing lab)",
+    "Specialty clinics/hematology or rheumatology clinics where specimens are drawn and sent out to the performing lab",
+    "Academic medical centers conducting clinical testing or research in conjunction with patient care"
+  ]
+}

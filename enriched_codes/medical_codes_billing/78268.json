@@ -1,0 +1,40 @@
+{
+  "code": "78268",
+  "short_description": "Breath test analysis c-14",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 78268 describes analysis of a carbon-14 (C-14) breath test used to detect urease-producing Helicobacter pylori in the stomach by measuring labeled carbon dioxide in exhaled breath after administration of a C-14–labeled urea substrate. The service covers the laboratory analysis/measurement portion of the breath test (quantifying radio-labeled CO2 in breath samples) and reporting of results.",
+  "clinical_context": "The C-14 urea breath test is a noninvasive diagnostic tool to identify active H. pylori infection, which is associated with peptic ulcer disease, gastritis, and dyspepsia. It is used both for initial diagnosis when H. pylori infection is suspected and for confirmation of eradication after therapy; results are interpreted in the context of recent antibiotics, bismuth, or proton pump inhibitor (PPI) use which can produce false negatives.",
+  "common_use_cases": [
+    "Patient with dyspepsia or epigastric pain to evaluate for H. pylori as a cause of symptoms",
+    "Confirming eradication of H. pylori after completion of antibiotic therapy (test-of-cure)",
+    "Evaluation of patients with peptic ulcer disease or gastritis to guide eradication therapy",
+    "When a noninvasive test is preferred over endoscopy with biopsy (e.g., outpatient setting or low pretest probability for alarm features)"
+  ],
+  "example_scenarios": [
+    "A 42-year-old patient presents with several months of epigastric burning. The clinician orders a C-14 urea breath test (78268 billed for analysis) to evaluate for H. pylori before initiating eradication therapy.",
+    "A 58-year-old treated 8 weeks earlier for H. pylori infection now returns for a test-of-cure. The provider orders a C-14 breath test analysis to confirm eradication; documentation notes the patient discontinued PPIs two weeks ago and antibiotics four weeks ago.",
+    "A patient with a history of peptic ulcer disease and new dyspepsia has contraindications to endoscopy; clinician orders a noninvasive C-14 breath test for active H. pylori infection and sends breath samples for analysis using 78268."
+  ],
+  "related_diagnoses": [
+    "K29.70 (Gastritis and gastroduodenitis, unspecified)",
+    "K29.50 (Chronic gastritis, unspecified)",
+    "K25.9 (Gastric ulcer, unspecified)",
+    "K27.9 (Peptic ulcer, unspecified site, unspecified) or K27.0/K25.x as appropriate",
+    "B96.81 (Helicobacter pylori [H. pylori] as the cause of diseases classified elsewhere) — commonly as a secondary diagnosis"
+  ],
+  "billing_considerations": "78268 is a laboratory analysis code and is typically billed by the performing laboratory (check CLIA status). Determine whether the payer requires separate reporting for collection or specimen handling — some labs bill a collection or handling code separately while others include it. Common denial reasons: testing performed too soon after antibiotic/bismuth/PPI therapy (leading to false negatives), missing documentation of medical necessity, duplicate testing within payer-specified frequency limits, or using C-14 in pregnant patients (radiation concerns). Some payers prefer or require a stool antigen or serology in certain populations; verify local coverage determinations and medical necessity rules. If the lab uses an outside/reference lab, use modifier 90 where required by payer rules.",
+  "documentation_requirements": "The medical record must include the clinical indication for the test (symptoms or management question), the order and ordering provider, documentation of timing relative to recent antibiotics/bismuth/PPI (dates of discontinuation), informed consent or counseling about the test (radiation exposure for C-14), the lab result with numeric/qualitative interpretation, and the final interpretation and plan. For test-of-cure claims, documentation that appropriate time interval elapsed since therapy (commonly ≥4 weeks after antibiotics/bismuth and ≥2 weeks after PPI) should be present.",
+  "common_modifiers": [
+    "TC (Technical component) — when billing only the technical component if facility/lab separates components",
+    "26 (Professional component) — if a physician provides interpretation and the payer allows billing the professional component separately",
+    "90 (Reference laboratory) — when an outside/reference lab performed the analysis and payer requires this modifier",
+    "91 (Repeat clinical diagnostic laboratory test) — when an immediate repeat of the same test is performed the same day, if payer allows and documentation supports clinically necessary repeat testing"
+  ],
+  "frequency_limitations": "Payers often will deny or question tests done before recommended intervals after therapy (commonly <4 weeks after antibiotics or bismuth and <2 weeks after PPIs). Some payers limit frequency to one test per episode of care for diagnosis and one test-of-cure after therapy; local coverage determinations (LCDs) may define exact limits. Check Medicare and commercial payer policies for specific frequency edits.",
+  "typical_settings": [
+    "Outpatient clinical laboratory (reference lab)",
+    "Physician office or clinic (if onsite lab capability/POC testing available)",
+    "Gastroenterology clinic",
+    "Hospital outpatient department (ambulatory) where noninvasive testing is performed"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "0422U",
+  "short_description": "Onc pan solid tum alys dna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0422U is a PLA (proprietary laboratory analyte) code used to report a DNA‑based comprehensive pan‑solid tumor molecular analysis. It represents a broad next‑generation sequencing (NGS) style panel or equivalent laboratory assay that interrogates multiple cancer‑related genes/alterations in DNA from a solid tumor specimen to identify somatic variants, copy number changes, and/or select structural events relevant to oncology care.",
+  "clinical_context": "This test is performed to molecularly profile solid tumors to identify actionable somatic genomic alterations that can guide targeted therapy selection, predict prognosis, and determine eligibility for clinical trials. It is typically ordered for patients with advanced, recurrent, metastatic, or otherwise clinically significant solid tumors where genomic information will affect treatment decisions or where single‑gene assays are insufficient.",
+  "common_use_cases": [
+    "Molecular profiling of a newly diagnosed advanced or metastatic solid tumor to identify targeted therapy options",
+    "Re‑profiling at disease progression to detect acquired resistance mutations or new actionable alterations",
+    "Characterization of an unknown primary tumor to help identify tissue of origin or guide therapy",
+    "Screening patient tumor tissue for eligibility in genotype‑driven clinical trials"
+  ],
+  "example_scenarios": [
+    "A 64‑year‑old patient with metastatic non‑small cell lung cancer (NSCLC) after platinum chemotherapy is referred for comprehensive DNA tumor profiling to detect EGFR, ALK (if DNA detectable), MET exon 14, BRAF, ROS1, RET, NTRK fusions (if DNA assay includes intronic coverage), and other actionable alterations to guide next‑line targeted therapy or trial enrollment.",
+    "A 58‑year‑old patient with recurrent colorectal adenocarcinoma following standard therapy undergoes pan‑tumor DNA NGS testing to identify KRAS/NRAS/BRAF mutations and other molecular alterations that will inform targeted treatment options and clinical trial selection.",
+    "A 71‑year‑old patient presents with metastatic carcinoma of unknown primary; comprehensive DNA profiling of a metastatic lymph node is ordered to look for tumor‑defining genomic signatures and actionable mutations to aid diagnosis and therapy."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung",
+    "C18.9 — Malignant neoplasm of colon, unspecified",
+    "C50.912 — Malignant neoplasm of unspecified site of right female breast",
+    "C61 — Malignant neoplasm of prostate",
+    "C80.1 — Malignant (primary) neoplasm, unspecified; or C79.89 for secondary/metastatic sites depending on case"
+  ],
+  "billing_considerations": "0422U is a PLA/unique molecular test code and reimbursement is subject to payer‑specific coverage (many payers evaluate NGS and panel testing via local coverage determinations). Common pitfalls include: billing 0422U in addition to overlapping single‑gene CPT molecular tests without clinical justification (may be denied as duplicate/bundled); failing to submit medical necessity documentation or prior authorization when required; incorrect provider/lab billing (the performing laboratory typically bills; if a reference lab performs the test, use appropriate reference lab modifier as required by payer). Medicare and some commercial payers may not immediately recognize PLA codes and may require claims adjustment or crosswalk to CPT molecular pathology codes (e.g., 81445–81455 range or 81479) or deny without local coverage supporting comprehensive genomic profiling. Verify whether the payer requires use of an unlisted molecular pathology code (81479) or a specific CPT/PLA crosswalk and obtain prior authorization where required.",
+  "documentation_requirements": "Medical record must include: clinical indication/diagnosis and reason the broad panel is required (e.g., advanced/metastatic disease, impact on management), prior molecular testing results (if any) and why repeat/comprehensive testing is indicated, specimen source and adequacy (type of tumor tissue, biopsy date, tumor cellularity), signed pathology report, written order for the test, and the laboratory report with methods, genes/regions assayed, detected variants with clinical interpretation, and evidence that results were reviewed and used to guide treatment (progress notes showing treatment decisions or trial enrollment). If there is potential for germline findings, documentation of counseling or consent may be required by some payers or institutions.",
+  "common_modifiers": [
+    "90 — Reference laboratory; used when another laboratory performs the test and the billing entity is different (check payer rules)",
+    "26 — Professional component; when the professional interpretation is billed separately from the technical component (rare for most commercial labs that bill global, but applicable in hospital billing situations)",
+    "TC — Technical component; when facility bills only the technical processing of the test",
+    "59 — Distinct procedural service; only if a separate, unrelated service is performed and fully documented (use with caution to avoid improper unbundling)",
+    "91 — Repeat clinical diagnostic laboratory test; when an identical test is repeated on the same patient during a short interval and payer allows repeat testing (document medical necessity)"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer and LCD. Medicare contractors and many commercial payers often limit comprehensive tumor profiling to once per primary tumor or once at diagnosis of metastatic disease and may authorize repeat testing only at disease progression, emergence of new primary tumors, or if new clinically actionable targets are sought and documented. Prior authorization is commonly required; denial reasons frequently include lack of documented impact on management, testing performed too frequently, or ordering for screening/diagnostic indications without advanced or recurrent disease.",
+  "typical_settings": [
+    "Reference commercial molecular diagnostic laboratories",
+    "Hospital or academic medical center molecular pathology laboratories",
+    "Outpatient oncology clinics (ordering site) with samples sent to specialized labs",
+    "Major cancer centers and research institutions performing clinical NGS panels"
+  ]
+}

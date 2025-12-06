@@ -1,0 +1,40 @@
+{
+  "code": "0389U",
+  "short_description": "Ped fbrl kd ifi27&mcemp1 rna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT Category III code 0389U describes a clinical laboratory molecular host-response assay that measures RNA expression levels of the host genes IFI27 and MCEMP1 to help differentiate bacterial from non-bacterial (typically viral or inflammatory) causes of febrile illness in pediatric patients. The code covers the analytic test performed in a CLIA-certified laboratory that reports a gene-expression–based score or interpretation intended to inform diagnostic decision-making for febrile children.",
+  "clinical_context": "This assay is used when the etiology of fever in a child is uncertain and clinicians need additional objective data to support decisions about initiating or withholding antibiotics, admission, or further diagnostic workup. It addresses the common clinical problem of distinguishing bacterial infection (which may require antibiotics or more aggressive management) from viral or noninfectious causes of fever, and may play a role in antimicrobial stewardship and triage in emergency departments, urgent care, and inpatient pediatric settings.",
+  "common_use_cases": [
+    "Evaluation of a febrile infant or child in the emergency department with non-localizing symptoms where the need for immediate antibiotics is unclear",
+    "Triage decision support for pediatric patients with fever and ambiguous inflammatory markers (e.g., borderline CRP/ESR, equivocal white blood cell count)",
+    "Support for clinicians aiming to reduce unnecessary antibiotic prescribing in ambulatory pediatrics when viral infection is suspected but not proven",
+    "Adjunct to sepsis workup in hospitalized children when culture results are pending and host-response data could influence early management"
+  ],
+  "example_scenarios": [
+    "A 6-month-old presents to the ED with fever 39.0°C, poor feeding, and no localizing signs; blood and urine cultures are obtained. The clinician orders the IFI27/MCEMP1 RNA host-response assay to help determine the likelihood of bacterial infection before deciding on empiric antibiotics.",
+    "A 4-year-old with two days of fever, cough, and mild nasal congestion has borderline elevated CRP and a normal chest X-ray. To avoid unnecessary antibiotic therapy and support discharge from the ED, the provider orders the host-response RNA assay to help distinguish viral versus bacterial etiology.",
+    "A hospitalized 10-year-old with fever and systemic inflammatory signs but negative rapid viral testing — the team orders the host-response assay as part of the diagnostic workup to guide escalation of antibiotics versus continued observation while cultures remain pending."
+  ],
+  "related_diagnoses": [
+    "R50.9 - Fever, unspecified",
+    "A41.9 - Sepsis, unspecified organism (when sepsis is suspected)",
+    "J06.9 - Acute upper respiratory infection, unspecified (common presentation leading to testing)",
+    "B34.9 - Viral infection, unspecified (viral differential)",
+    "R65.20 - Severe sepsis without septic shock (when higher acuity infection is in differential)"
+  ],
+  "billing_considerations": "0389U is a Category III (temporary) CPT code used for emerging or experimental technology; payers frequently treat Category III codes as investigational and may deny reimbursement or require additional documentation. Coverage is highly variable—many commercial payers and Medicare contractors may not provide separate payment unless there is explicit policy support. The performing laboratory must be CLIA-certified for high-complexity testing; the test should not be billed using organism-specific CPT codes (which are for direct pathogen detection) or bundled into panels that already include equivalent molecular host-response testing. Common denial reasons include lack of documented medical necessity (no documented fever or lack of clinical rationale), inappropriate patient age (non-pediatric cases), or using the code in a non-CLIA-certified setting. If the test is performed by a reference lab, use of modifier -90 (reference lab) may be required by some payers; however, payer policies differ on modifier use. Because this is a standalone molecular test, avoid billing overlapping molecular pathology codes for the same analytes.",
+  "documentation_requirements": "Order with indication that documents clinical suspicion of infection (e.g., fever, vital signs, relevant exam findings) and how the result is expected to influence management; patient age demonstrating pediatric status; signed laboratory requisition and specimen source/type; CLIA number of performing laboratory if billed by a reference lab; lab report with method description (RNA expression assay), results and interpretation, and date/time of collection and result; contemporaneous progress note or ED note showing clinical decision-making tied to the test (for medical necessity). Keep culture/diagnostic test results and any antibiotic start/stop decisions in the record to demonstrate impact.",
+  "common_modifiers": [
+    "TC - Technical component (when billing only the laboratory/performing site portion separately)",
+    "26 - Professional component (if a physician or qualified practitioner separately bills for interpretation/reporting of the test)",
+    "90 - Reference laboratory (used by some payers to indicate testing performed by an outside lab; payer-specific)",
+    "91 - Repeat clinical diagnostic laboratory test (used when repeat testing is performed within a short timeframe per payer rules)"
+  ],
+  "frequency_limitations": "There is no widely established Medicare national frequency limit for this Category III code, but payers often limit use to one test per febrile episode or until an intervening clinical change; repeated testing is frequently scrutinized and may require justification. Many payers consider the test investigational without documented medical necessity (documentation of fever, uncertainty of source, and how results will change management). Always check individual payer policies for coverage, prior authorization requirements, and allowable frequency.",
+  "typical_settings": [
+    "Hospital emergency department (ED) / ED laboratory",
+    "Hospital inpatient laboratory (pediatric ward/medicine)",
+    "Reference / commercial clinical molecular laboratory (off-site)",
+    "Outpatient pediatric clinic or urgent care with specimen sent to a CLIA-certified lab"
+  ]
+}

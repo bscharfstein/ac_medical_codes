@@ -1,0 +1,38 @@
+{
+  "code": "0005U",
+  "short_description": "Onco prst8 3 gene ur alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0005U is a PLA/Proprietary Laboratory Analysis code for a urine‑based, 3‑gene molecular algorithm marketed under an Oncotype/Onco‑brand name variant for prostate cancer risk stratification. The code describes a laboratory-developed molecular diagnostic assay that analyzes expression of three urinary gene markers to inform the probability of clinically significant prostate cancer and guide biopsy or surveillance decisions.",
+  "clinical_context": "This assay is used in men being evaluated for possible prostate cancer (for example, elevated PSA or abnormal DRE) to help refine risk assessment and aid decisions about proceeding to prostate biopsy or selecting active surveillance vs definitive treatment. It addresses diagnostic uncertainty by providing genomic information beyond PSA and clinical parameters and is intended to improve patient selection for invasive procedures and reduce unnecessary biopsies.",
+  "common_use_cases": [
+    "A man with persistently elevated PSA and prior negative prostate biopsy to decide whether repeat biopsy is needed.",
+    "A man with borderline PSA and equivocal DRE to further stratify risk before recommending biopsy.",
+    "Risk stratification at diagnosis to support active surveillance versus immediate treatment planning.",
+    "Adjunctive testing when prostate MRI findings are indeterminate (PI‑RADS 3) to help guide management."
+  ],
+  "example_scenarios": [
+    "Patient A: 62-year-old man with PSA 6.0 ng/mL and prior negative biopsy; urologist orders the 3‑gene urine assay to determine whether a repeat biopsy is likely to detect clinically significant prostate cancer.",
+    "Patient B: 58-year-old man with rising PSA (4.8 → 6.2 ng/mL over 6 months) and a suspicious but non‑definitive DRE; the urologist uses the urine gene algorithm to inform shared decision-making about proceeding to biopsy."
+  ],
+  "related_diagnoses": [
+    "R97.2 — Elevated prostate specific antigen [PSA]",
+    "C61 — Malignant neoplasm of prostate",
+    "N40 — Benign prostatic hyperplasia",
+    "Z12.5 — Encounter for screening for malignant neoplasm of prostate"
+  ],
+  "billing_considerations": "0005U is a PLA/proprietary molecular pathology code; payer coverage is highly variable and many commercial and government payers may consider it investigational or require prior authorization. Verify payer policy before billing; some payers require specific ICD‑10 linkage (e.g., elevated PSA, prior negative biopsy) and documentation of how results will impact management. This code describes the lab test result (technical component) — often billed only by the performing laboratory as a clinical laboratory service; adding professional (26) or technical (TC) modifiers is generally unnecessary when billed by the performing reference lab but may be used in specific billing arrangements. Common denials arise from lack of medical necessity documentation, use for routine screening without indication, or when payer considers the test experimental. Do not bundle this test with other molecular tests on the same tissue/urine specimen unless payer policy allows multiple molecular assays; follow molecular pathology CPT/PLA billing guidance for unlisted or multiple tests.",
+  "documentation_requirements": "A signed physician order specifying the test and clinical indication (e.g., rising PSA, prior negative biopsy, indeterminate MRI); relevant clinical data in the chart (PSA values, DRE findings, prior biopsy results, imaging reports); documentation of how results will influence patient management (decision to biopsy, surveillance plan, or treatment selection); CLIA certification of the performing lab and final lab report with gene expression results and interpretive comments. Retain specimen collection details (date/time, urine collection method) and consent if required by institution/payer.",
+  "common_modifiers": [
+    "TC — Technical component (rare when the performing reference lab bills the entire service; may be used in split billing arrangements)",
+    "26 — Professional component (rare; used only if physician bills interpretation separate from lab billing)",
+    "91 — Repeat clinical diagnostic laboratory test (used when test is legitimately repeated on same day/episode and payer allows)",
+    "59 — Distinct procedural service (rare; only if separate unrelated service is provided and documentation supports separate reporting)"
+  ],
+  "frequency_limitations": "Coverage and frequency limits are payer‑dependent. Many payers require documentation of clinical necessity and may limit repeat testing (commonly not reimbursed more than once per 6–12 months unless there is a new clinical indication). Medicare/local coverage determinations may consider the test investigational; confirm Medicare/Medicaid local coverage and commercial policies and obtain prior authorization when required.",
+  "typical_settings": [
+    "Reference/central clinical molecular laboratory (outside commercial lab)",
+    "Urology clinic (specimen collection and send‑out to reference lab)",
+    "Hospital outpatient laboratory sending specimen to reference lab",
+    "Academic medical center molecular diagnostic laboratory"
+  ]
+}

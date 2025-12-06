@@ -1,0 +1,40 @@
+{
+  "code": "0262U",
+  "short_description": "Onc sld tum rtpcr 7 gen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0262U is a Proprietary Laboratory Analyses (PLA) molecular pathology code that describes an RT-PCR–based gene expression assay measuring a 7-gene panel performed on solid tumor tissue. The test quantifies expression of seven specific genes to provide diagnostic, prognostic, or predictive information about a patient’s solid tumor and yields a laboratory report with an interpreted result used by the treating clinician.",
+  "clinical_context": "This service is performed to profile gene expression in solid malignancies when additional molecular information may inform diagnosis, prognosis, or therapeutic decision-making (for example, risk stratification or selection of targeted/systemic therapies). It is used as an adjunct to histopathology and other molecular tests (mutation, fusion, IHC) to refine clinical management of cancer patients. Use is dependent on demonstrated clinical validity/utility of the specific 7-gene signature for the tumor type in question.",
+  "common_use_cases": [
+    "Molecular profiling of a resected or biopsy solid tumor specimen to provide prognostic information or guide adjuvant therapy decisions.",
+    "Assessment of gene expression in advanced/metastatic solid tumors to aid in selection of targeted systemic therapy or clinical trial eligibility.",
+    "Clarification of tumor origin/lineage or differential diagnosis when histology and standard markers are inconclusive and an expression signature can help classify the tumor.",
+    "Repeat testing to evaluate progression or treatment resistance where gene expression changes may influence subsequent therapy choice."
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with resected stage II colorectal adenocarcinoma: clinician orders the 7-gene RT-PCR panel to estimate recurrence risk and inform the decision about adjuvant chemotherapy.",
+    "A 58-year-old patient with metastatic non–small cell lung cancer that is negative for driver mutations: clinician orders the 7-gene expression assay on a core biopsy to provide additional predictive information to support selection of systemic therapy or clinical trial enrollment.",
+    "A 47-year-old patient with a poorly differentiated pelvic mass of uncertain primary: the 7-gene RT-PCR tumor panel is ordered to help classify tumor type when routine immunohistochemistry is non-diagnostic."
+  ],
+  "related_diagnoses": [
+    "C50.9 – Malignant neoplasm of breast, unspecified",
+    "C34.90 – Malignant neoplasm of bronchus and lung, unspecified, unspecified side",
+    "C18.9 – Malignant neoplasm of colon, unspecified",
+    "C61 – Malignant neoplasm of prostate",
+    "C71.9 – Malignant neoplasm of brain, unspecified"
+  ],
+  "billing_considerations": "0262U is a PLA/proprietary molecular oncology lab code; coverage and payment are payer-specific and often require demonstration of medical necessity and supportive clinical evidence. Medicare coverage may be limited to situations supported by local coverage determinations (LCDs) or may be denied as experimental/investigational if not in an LCD; always check payer/MolDx policies. The test must be billed by the performing laboratory; payers may require prior authorization. Do not bundle with other lab tests unless policy allows—molecular lab panels can be separately payable, but identical/overlapping assays or reflex testing may be denied as duplicate. Common denials occur for lack of documented medical necessity, unapproved indications, improper specimen type/quantity, or when billing an incorrect/unlisted code instead of the PLA code.",
+  "documentation_requirements": "Medical record must include a signed test order with clinical indication/diagnosis and specific reason for testing, relevant history and prior test results (e.g., IHC, mutation testing), specimen source and collection date/time, CLIA-certified performing laboratory name and test method (RT‑PCR, 7-gene panel), the laboratory report including numeric and interpreted results, and documentation of how results were used in clinical decision-making (treatment plan or enrollment in clinical trial). For germline/genetic implications, include documented patient consent if required by payer or institution.",
+  "common_modifiers": [
+    "90 – Reference (outside) laboratory: use when the performing laboratory is an outside/reference lab billing through the ordering provider (payer-specific acceptance varies).",
+    "91 – Repeat clinical diagnostic laboratory test: use when an exact repeat test is performed on the same patient during the acceptable repeat interval (document reason for repeat).",
+    "59 / X{EPSU} (XE, XP, XS, XU) – Distinct procedural service: rarely appropriate for lab panels; use only when two separately identifiable services are provided and supported by documentation (use newer X modifiers per payer guidance).",
+    "QW – CLIA waived test: not applicable for this high complexity molecular assay; should not be reported unless test is actually CLIA-waived."
+  ],
+  "frequency_limitations": "No universal Medicare national frequency limit exists for PLA molecular assays; frequency and medical necessity are payer-specific. Many payers limit repetitive testing (e.g., once per disease episode or per year) unless a new clinical change justifies retesting. Prior authorization is commonly required. For Medicare, check relevant LCDs (MolDx or contractor-specific) for coverage criteria and documented indications before billing.",
+  "typical_settings": [
+    "Independent clinical molecular/reference laboratory (majority of testing occurs here)",
+    "Hospital outpatient laboratory (specimen sent to in-house or reference molecular lab)",
+    "Academic medical center or specialized cancer center molecular pathology lab",
+    "Physician office or outpatient clinic for specimen collection (actual testing performed in CLIA-certified lab)"
+  ]
+}

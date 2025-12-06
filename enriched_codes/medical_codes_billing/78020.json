@@ -1,0 +1,40 @@
+{
+  "code": "78020",
+  "short_description": "Thyroid met uptake",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78020 describes a nuclear medicine thyroid uptake and scan — a functional study that measures thyroid radiopharmaceutical uptake and produces planar images of the thyroid gland. The service typically consists of administration of an appropriate radiotracer (commonly I-123, I-131 or Tc‑99m pertechnetate), timed uptake measurements (for example at specified hours after administration) and acquisition of static images for interpretation.",
+  "clinical_context": "Thyroid uptake and imaging is performed to evaluate thyroid function and the functional status of focal thyroid lesions when biochemical tests or ultrasound are inconclusive. It helps distinguish hyperfunctioning (“hot”) nodules from nonfunctioning (“cold”) nodules, assess causes of thyrotoxicosis (e.g., Graves’ disease vs toxic nodular disease), and guide therapy planning such as radioiodine treatment.",
+  "common_use_cases": [
+    "New-onset thyrotoxicosis with suppressed TSH to help distinguish Graves’ disease from toxic nodular disease",
+    "Functional characterization of a thyroid nodule discovered on ultrasound (determine hot vs cold nodule)",
+    "Pre-therapeutic evaluation and dosimetry planning prior to radioiodine ablation",
+    "Evaluation of ectopic thyroid tissue or congenital thyroid anomalies when anatomic imaging is inconclusive"
+  ],
+  "example_scenarios": [
+    "A 45-year-old woman presents with weight loss, palpitations and a suppressed TSH. The clinician orders a thyroid uptake and scan to differentiate Graves’ disease from a toxic multinodular goiter before initiating radioiodine therapy.",
+    "A 52-year-old man has a 1.5 cm thyroid nodule on ultrasound and nondiagnostic FNA. A thyroid uptake and scan is ordered to determine whether the nodule is hyperfunctioning (would often not require FNA) or nonfunctioning (may need further evaluation).",
+    "A 60-year-old patient with prior partial thyroidectomy has persistent thyrotoxicosis; a thyroid uptake and imaging study is ordered to evaluate residual thyroid tissue and plan definitive radioiodine treatment."
+  ],
+  "related_diagnoses": [
+    "E05.00 – Thyrotoxicosis with diffuse goiter (Graves’ disease)",
+    "E05.10 – Thyrotoxicosis with toxic single thyroid nodule",
+    "E04.1 – Nontoxic single thyroid nodule",
+    "E04.2 – Nontoxic multinodular goiter",
+    "R94.5 – Abnormal results of thyroid function studies"
+  ],
+  "billing_considerations": "Confirm payer policy for coverage and medical necessity (many payers require abnormal TSH or documented clinical indication). Nuclear medicine procedures are commonly split into professional (interpretation) and technical (facility, radiopharmaceutical, camera time) components — bill with modifier 26 or TC as applicable. Radiopharmaceuticals may be billed separately by some payers (check HCPCS/J‑codes and hospital billing rules) or may be considered included in the technical component; verify local payer rules. Common denials occur for absent documentation of abnormal thyroid function tests, lack of indication, missing radiopharmaceutical administration record, or billing both uptake and a separate imaging code when payer considers them inclusive — review CPT descriptors and payer bundling edits.",
+  "documentation_requirements": "Medical record must document clinical indication (symptoms, exam findings), relevant lab tests (TSH, free T4, T3 if available) or reason why labs are not available, prior imaging/FNA if applicable, radiopharmaceutical used, dose and lot number, times of administration and imaging, uptake percentage measurements and time points, images stored in PACS, written interpretation with impressions and recommendations, and the performing provider’s signature. For women of childbearing potential, pregnancy status or informed refusal should be documented.",
+  "common_modifiers": [
+    "26 — Professional component (use when billing interpretation only)",
+    "TC — Technical component (use when billing facility/imaging and radiopharmaceutical costs only)",
+    "59 — Distinct procedural service (rare; only when an unrelated procedure/same-day service meets definition of distinct)",
+    "RT/LT — Right or left side (uncommon for thyroid studies but used if payer requires laterality reporting)"
+  ],
+  "frequency_limitations": "There is no universal CPT frequency limit, but Medicare and many commercial payers require medical necessity for repeat scans and may limit coverage to situations with change in clinical status, pre/post therapy planning, or a specified interval after prior study. Some payers require recent abnormal TSH or documentation that prior testing is insufficient; check local LCDs and payer policies for specified timeframes and coverage criteria.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine or radiology department",
+    "Freestanding imaging center or clinic with nuclear medicine capability",
+    "Physician office with appropriate credentialed nuclear medicine services",
+    "Ambulatory surgery centers only if equipped and credentialed for outpatient nuclear medicine (less common)"
+  ]
+}

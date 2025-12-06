@@ -1,0 +1,38 @@
+{
+  "code": "0360U",
+  "short_description": "Onc lung elisa 7 autoant alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0360U is a Proprietary Laboratory Analysis (PLA) code that reports a multiplex ELISA-based 7-autoantibody algorithmic assay developed for aiding in the detection/risk assessment of lung cancer (commonly marketed as a 7-autoantibody lung cancer panel). The code represents the complete laboratory service for measurement of a panel of tumor-associated autoantibodies run on serum, analyzed by a validated algorithm and reported as a combined result (risk/positive/negative/profile).",
+  "clinical_context": "This assay is used as an adjunctive blood-based test to help identify patients at higher probability of having or developing lung malignancy by detecting an immune response to tumor-associated antigens. It is typically applied in the context of evaluation of patients at elevated risk for lung cancer (for example those with smoking history or indeterminate pulmonary nodules) and is not a stand-alone diagnostic test — results are used together with imaging, clinical risk factors, and diagnostic procedures to guide further workup.",
+  "common_use_cases": [
+    "Risk stratification of patients with indeterminate pulmonary nodules on CT (to inform need for surveillance vs invasive testing)",
+    "Adjunctive testing in symptomatic/high-risk individuals (e.g., heavy smokers) when further risk assessment is needed",
+    "Triage tool in specialty clinics (thoracic oncology/pulmonology) to prioritize diagnostic procedures for patients with intermediate pre-test probability",
+    "Adjunct to surveillance/monitoring strategy in conjunction with imaging for selected patients (institution- or payer-dependent)"
+  ],
+  "example_scenarios": [
+    "A 67-year-old current smoker with a 10-pack-year history has a 9 mm solitary pulmonary nodule found on low-dose CT. The clinician orders the 7-autoantibody ELISA (0360U) to help decide whether to pursue PET/biopsy versus short-interval CT surveillance.",
+    "A 60-year-old ex-smoker with chronic cough and an indeterminate 12 mm spiculated nodule on chest CT undergoes the 7-autoantibody panel to provide additional risk information prior to referral for invasive diagnostic procedures."
+  ],
+  "related_diagnoses": [
+    "R91.1 - Solitary pulmonary nodule",
+    "R91.8 - Other nonspecific abnormal finding of lung field",
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung (used when cancer confirmed or strongly suspected)",
+    "Z87.891 - Personal history of nicotine dependence (documents high-risk status)",
+    "Z12.2 - Encounter for screening for malignant neoplasm of respiratory organs (used cautiously; many payers do not cover this test for routine population screening)"
+  ],
+  "billing_considerations": "0360U is a PLA (proprietary) laboratory code; billing policies and payment are payer-specific. Many commercial payers and Medicare contractors consider such autoantibody panels experimental/investigational for population screening and may deny as not medically necessary if documentation does not support use for specific high-risk or nodule-evaluation indications. Ensure the performing laboratory is CLIA-certified and that the lab's billing entity/TIN is used. Do not duplicate-bill with other autoantibody or immunoassay codes for the same service—report only the PLA code for the full panel. Common denials arise from lack of medical necessity (insufficient clinical indication, missing smoking history or imaging correlates), incorrect ordering provider specialty, or billing under an incorrect specimen source. Check individual payer coverage policies and any local coverage determinations (LCDs) for explicit coverage criteria or prior-authorization requirements.",
+  "documentation_requirements": "Order requisition with: clinical indication clearly stated (e.g., indeterminate pulmonary nodule, symptoms, high-risk screening justification), relevant history (smoking history in pack-years, prior malignancy, exposures), supporting imaging report (CT/PET) when used for nodule assessment, signed physician order, specimen type and collection date/time, CLIA certificate of performing laboratory on file, test result report with numeric/algorithm output and interpretation, and documentation of how results influenced management (e.g., decision for surveillance vs biopsy) to support medical necessity.",
+  "common_modifiers": [
+    "91 - Repeat clinical diagnostic laboratory test (when an identical test is repeated within a short time frame and payer allows)",
+    "90 - Reference laboratory (payer-specific; some payers require reporting the performing/reference lab; CMS generally does not require modifier 90)",
+    "None of the standard professional/technical split modifiers (26/TC) are typically applicable since most PLA lab tests are billed as a single laboratory service"
+  ],
+  "frequency_limitations": "There is no universal Medicare frequency rule published for this PLA code; frequency and coverage are payer-dependent. Many payers restrict use to specific clinical scenarios (e.g., once per evaluation of an indeterminate pulmonary nodule) and will deny routine annual screening. Prior authorization may be required by some commercial plans. Repeated testing usually requires new clinical justification (e.g., new nodule or change in clinical status).",
+  "typical_settings": [
+    "Commercial/reference clinical laboratory (sent-out testing)",
+    "Hospital outpatient laboratory (when performed in-house)",
+    "Pulmonology or thoracic oncology clinics (ordering provider site; specimen collection)",
+    "Academic medical centers with molecular/serology diagnostic labs"
+  ]
+}

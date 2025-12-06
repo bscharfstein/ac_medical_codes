@@ -1,0 +1,39 @@
+{
+  "code": "G0145",
+  "short_description": "\"Scr c/v cyto,thinlayer,rescr\"",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "G0145 is a HCPCS G‑code that describes a rescreening (secondary review) of a cervical or vaginal cytology specimen prepared using a thin‑layer (liquid‑based) technique (e.g., ThinPrep or SurePath). It is reported when an additional cytologic rescreen of the same thin‑layer specimen is performed after the initial cytologic interpretation (for quality control, atypical/discordant findings, or physician/pathologist request).",
+  "clinical_context": "Thin‑layer (liquid‑based) Pap tests are performed as screening for cervical cancer and precancerous lesions by evaluating cervical/vaginal cells. A rescreen (G0145) is performed when the initial screen requires a second review because of borderline/atypical findings, quality control/peer review requirements, or a specific clinical request — helping to ensure accurate detection of dysplasia and guide follow‑up (colposcopy, repeat testing, HPV testing).",
+  "common_use_cases": [
+    "Laboratory quality control/peer‑review rescreening of a random subset of thin‑layer Pap specimens (internal QC program).",
+    "Rescreen after an initial interpretation identifies atypical or suspicious cells that warrant a second cytotechnologist/pathologist review.",
+    "Clinician or pathologist requests a focused rescreen of the thin‑layer slide because of equivocal/discordant findings or to resolve specimen adequacy issues.",
+    "Rescreening of a thin‑layer preparation during reflex review when additional scrutiny is required before reporting (e.g., borderline atypia)."
+  ],
+  "example_scenarios": [
+    "A 38‑year‑old woman has a routine screening thin‑prep Pap reported as 'atypical squamous cells of undetermined significance (ASC‑US)'. The laboratory protocols require a secondary review by a pathologist before finalizing the report; the lab performs and documents the rescreen and bills G0145.",
+    "A thin‑layer cervical cytology specimen was initially read as 'satisfactory but rare atypical cells'; due to discordance between the cytotechnologist and supervising pathologist, a rescreen is performed and billed using G0145.",
+    "As part of the lab’s random quality assurance program, 10% of negative thin‑layer Pap specimens are rescreened each month. The lab documents the QC rescreen for a specimen from a 45‑year‑old and reports G0145 for the rescreen service."
+  ],
+  "related_diagnoses": [
+    "Z12.4 - Encounter for screening for malignant neoplasm of cervix",
+    "N87.0 - Mild cervical dysplasia (CIN I)",
+    "N87.1 - Moderate cervical dysplasia (CIN II)",
+    "N87.2 - Severe cervical dysplasia (CIN III)"
+  ],
+  "billing_considerations": "G0145 is a laboratory service typically billed by the performing laboratory (not the ordering physician) and should be supported by the lab report and documentation of the reason for rescreen. Payers (including Medicare) may have specific rules about when rescreens are separately payable; routine rescreens solely for internal QA may be subject to payer policy. Common denials arise from lack of documentation showing necessity for rescreen, failure to submit the original cytology result, billing both the initial screening code and a rescreen improperly, or billing by an entity that did not perform the service. Ensure CLIA certification is appropriate for the testing level; verify Medicare local coverage determinations (LCDs) and private payer policies for coverage and payment rules.",
+  "documentation_requirements": "Medical record and laboratory file must include: specimen source and type, collection date/time, thin‑layer preparation method (e.g., ThinPrep/SurePath), original cytology report and result, documented reason for rescreen (QC, atypical/discordant finding, clinician/pathologist request), identity and signature of reviewing cytotechnologist/pathologist, date of rescreen, and final cytology result. Maintain retention of slides/images per lab and payer requirements.",
+  "common_modifiers": [
+    "TC (technical component) — if the technical component is being billed separately by the laboratory (rare; most labs bill the full service).",
+    "26 (professional component) — if only the professional interpretive component is billed separately (use only if payer permits split billing).",
+    "90 (reference laboratory) — if the specimen was referred to another laboratory for rescreening.",
+    "91 (repeat clinical diagnostic laboratory test) — may be used if a true repeat test is performed on the same day per payer rules (use cautiously and per payer guidance)."
+  ],
+  "frequency_limitations": "Coverage and frequency depend on payer policy. Medicare covers screening Pap tests generally every 24 months for average‑risk women (or annually for women at high risk); rescreens are typically payable only when clinically or technically indicated or per lab QC policies — check Medicare LCDs and private payer policies for limits, documentation expectations, and whether routine QC rescreens are bundled into global payment.",
+  "typical_settings": [
+    "Clinical/cytology laboratory (hospital or independent reference lab)",
+    "Hospital outpatient laboratory",
+    "Hospital pathology department",
+    "Freestanding ambulatory clinic or physician office when the lab associated with the office performs the cytology"
+  ]
+}

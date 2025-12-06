@@ -1,0 +1,42 @@
+{
+  "code": "75561",
+  "short_description": "Cardiac MRI for morph w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 75561 describes a magnetic resonance imaging (MRI) study of the heart performed to evaluate cardiac morphology using intravenous contrast (gadolinium-based agent). The service includes cardiac gating, the morphologic imaging sequences needed to assess cardiac structure (chambers, valves, myocardium, pericardium) and the use of contrast to enhance tissue characterization and detect scar, inflammation, masses or vascular detail.",
+  "clinical_context": "Cardiac MRI with contrast is performed when high-resolution assessment of cardiac anatomy and tissue characterization is required — for example to evaluate cardiomyopathy, myocardial viability/scar, intracardiac masses, myocarditis, complex congenital heart disease, or pericardial disease. It plays a central role when echocardiography is inadequate or inconclusive, when precise volumetric and ejection fraction measurements are needed, or when late gadolinium enhancement (LGE) is used to detect fibrosis/viability that affects management.",
+  "common_use_cases": [
+    "Assessment of cardiomyopathy (dilated, hypertrophic, restrictive) to quantify chamber volumes, mass and ejection fraction and to identify fibrosis/scar with late gadolinium enhancement",
+    "Evaluation of suspected myocarditis or myocardial inflammation with contrast to demonstrate edema and LGE patterns",
+    "Pre-operative or pre-procedural anatomic mapping in complex congenital heart disease or for planning cardiac surgery/interventions",
+    "Characterization of an intracardiac or pericardial mass (distinguish thrombus from tumor) using contrast enhancement patterns",
+    "Assessment of myocardial viability and scar in ischemic heart disease to guide revascularization decisions"
+  ],
+  "example_scenarios": [
+    "A 58-year-old man with ischemic cardiomyopathy and persistently reduced LVEF on echo undergoes cardiac MRI with contrast to evaluate extent of myocardial scar and determine myocardial viability prior to revascularization.",
+    "A 34-year-old woman with new heart failure symptoms and nondiagnostic echocardiogram has cardiac MRI with gadolinium to distinguish hypertrophic cardiomyopathy from myocarditis and to quantify ventricular volumes and ejection fraction.",
+    "A 7-year-old patient with repaired congenital heart disease requires detailed anatomic mapping with contrast-enhanced cardiac MRI to plan a catheter-based intervention."
+  ],
+  "related_diagnoses": [
+    "I42.0 Dilated cardiomyopathy",
+    "I42.1 Obstructive hypertrophic cardiomyopathy",
+    "I50.9 Heart failure, unspecified",
+    "I25.10 Atherosclerotic heart disease of native coronary artery without angina pectoris (used with ischemic scar/viability evaluation)",
+    "I40.0 Infective myocarditis (or I51.4 Myocarditis, unspecified)"
+  ],
+  "billing_considerations": "75561 generally includes the contrast-enhanced morphologic MRI sequences and the contrast material charge is often bundled in the global charge for the procedure per many payers; check individual payer policy about separate billing for contrast agent (some payers require HCPCS A4641/A4642 or pass-through reporting). Verify whether the study is reported as professional (26) and/or technical (TC) components when radiology group and facility bill separately. Common denials arise from lack of documented medical necessity (no prior imaging or indication), incorrect sequencing/reporting of multiple cardiac MRI CPTs (avoid duplicative billing for overlapping services), missing order or pre-procedure MR safety/contrast allergy documentation, and billing both an MRI heart and MRI chest for the same anatomic study. Review local coverage determinations (LCDs) for specific indications, prior authorization requirements, and potential bundling with other imaging or injection codes.",
+  "documentation_requirements": "Indication for the exam and relevant symptoms/history, referring provider order, prior imaging reports for comparison (e.g., echo, nuclear study), MR safety screening and contrast consent/renal function documentation (eGFR/creatinine when required by facility/payer), description of sequences performed (morphology, cine imaging, LGE, perfusion if done), type and amount of contrast used, gating/technical parameters if relevant, measurements (ventricular volumes, ejection fraction, wall thickness), comparison to prior studies, and a signed radiology/cardiology report with interpretation and conclusions linking findings to clinical management.",
+  "common_modifiers": [
+    "26 — Professional component (use when the interpreting physician bills separately from the facility)",
+    "TC — Technical component (use when the facility bills for equipment/technologist and the physician does not provide the professional component)",
+    "59 — Distinct procedural service (rare; use only if a separately identifiable, separate MRI procedure was performed at a different anatomic area and documentation supports distinct service)",
+    "76/77 — Repeat procedure by same/another physician on same day (use if study is repeated for valid clinical reasons)",
+    "GZ/GY (payer-specific) — Use per payer guidance for non-coverage or statutorily non-covered services when applicable"
+  ],
+  "frequency_limitations": "Payers commonly require documentation of medical necessity for repeat cardiac MRI; many LCDs or commercial policies limit routine repeat studies to intervals such as 3–12 months depending on indication (e.g., earlier for acute myocarditis/clinical change). Prior authorization may be required for initial or repeat exams, and use for routine screening without change in clinical status is frequently denied. Check local payer policies for specific permissible intervals and indications.",
+  "typical_settings": [
+    "Hospital outpatient imaging center (radiology/cardiac MRI suite)",
+    "Freestanding outpatient imaging center with cardiac MRI capability",
+    "Academic medical center (cardiac MRI performed by radiology or cardiology imaging service)",
+    "Inpatient hospital (for acute indications when clinically necessary)"
+  ]
+}

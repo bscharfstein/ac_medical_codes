@@ -1,0 +1,40 @@
+{
+  "code": "93308",
+  "short_description": "Tte f-up or lmtd",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 93308 represents a transthoracic echocardiogram (TTE) that is limited or performed as a follow-up study: a real‑time 2D echocardiographic study with image documentation (and M‑mode when performed) that is restricted in scope to a specific question or portion of the heart rather than a complete comprehensive exam. It is used when only a focused assessment is needed (for example, to evaluate a previously identified abnormality, to reassess a single valve or pericardial effusion, or to document interval change) and produces fewer images/measurements than a complete TTE (93306).",
+  "clinical_context": "A limited/follow-up TTE is performed when clinicians need targeted information about cardiac structure or function—for instance, to follow a known valvular lesion, reassess left ventricular function after an acute event, or monitor a pericardial effusion—without repeating the full comprehensive study. It plays a role in ongoing management decisions (medication adjustment, timing of repeat imaging, or planning interventions) when comparison to prior imaging or focused reassessment is clinically indicated.",
+  "common_use_cases": [
+    "Reassessment of a known small-to-moderate pericardial effusion to document stability or change",
+    "Focused follow-up to evaluate left ventricular systolic function after acute decompensated heart failure or treatment change",
+    "Targeted reassessment of a single valve lesion (e.g., increased regurgitation or stenosis noted on prior complete study)",
+    "Immediate limited study at bedside for a new acute issue (e.g., new murmur or hypotension) when a full TTE is not required or feasible"
+  ],
+  "example_scenarios": [
+    "An inpatient with known moderate mitral regurgitation had a complete TTE two months earlier; now the patient reports increased dyspnea and murmur intensity—provider orders a limited TTE (93308) to assess interval change in regurgitation severity.",
+    "A patient admitted for heart failure exacerbation had baseline EF documented two weeks ago. After therapy, a bedside limited TTE (93308) is performed to document improvement in left ventricular function before discharge.",
+    "A patient with a small pericardial effusion on prior imaging develops chest pain; clinician orders a focused follow-up TTE (93308) to evaluate for effusion enlargement or hemodynamic compromise."
+  ],
+  "related_diagnoses": [
+    "I50.9 - Heart failure, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I48.91 - Unspecified atrial fibrillation",
+    "I34.1 - Nonrheumatic mitral (valve) insufficiency (regurgitation)",
+    "I31.9 - Disease of pericardium, unspecified (e.g., pericardial effusion)"
+  ],
+  "billing_considerations": "93308 is a limited/follow-up transthoracic echocardiogram and should not be billed in place of a complete study (93306) when a full evaluation is medically necessary. Payers often deny or downcode if documentation supports a complete rather than limited exam. Do not bill 93308 and 93306 for the same patient, same date, and same indication unless there are distinct, separate clinical indications documented; if both are performed for clearly separate reasons, use appropriate modifiers (see below) and document medical necessity. If Doppler or color flow imaging is performed and reported separately, bill the appropriate additional codes (e.g., Doppler codes) rather than expecting 93308 to cover them. Common denials arise from inadequate documentation of the limited scope, missing comparison or indication, or lack of physician interpretation/signature.",
+  "documentation_requirements": "Medical record must state the indication for the limited/follow-up study and why a limited exam was appropriate (e.g., focused question or interval assessment). Include comparison to prior imaging when available, description of views obtained, specific structures evaluated, key measurements (e.g., EF estimate, valve gradients or regurgitation assessment if performed), images stored in the PACS, the interpreting physician's signed report with findings and impression, and the date/time and performer of the technical portion. If the limited study was performed because of patient factors (e.g., inability to tolerate full study), document those limitations.",
+  "common_modifiers": [
+    "26 - Professional component (when only the physician interpretation is billed separately)",
+    "TC - Technical component (when only the sonographer/equipment portion is billed)",
+    "59 - Distinct procedural service (rare; when a separate unrelated procedure was performed the same day – must be well supported by documentation)",
+    "XU/XS - Payer-specific modifiers used to indicate services distinct from other services on the same day (use only as payer rules allow)"
+  ],
+  "frequency_limitations": "There is no single universal numeric frequency limit, but Medicare and commercial payers require medical necessity for repeat imaging; serial echos without new/worsening symptoms or a change in management are commonly denied. Repeat echos shortly after a complete study require clear documentation of new indications. Local coverage determinations (LCDs) and payer policies may specify acceptable timeframes (for example, routine surveillance intervals for valve disease or heart failure), so check payer-specific rules.",
+  "typical_settings": [
+    "Hospital inpatient (portable/bedside echocardiography)",
+    "Hospital outpatient imaging department / echocardiography lab",
+    "Cardiology clinic or physician office with echo capability",
+    "Ambulatory diagnostic imaging centers"
+  ]
+}

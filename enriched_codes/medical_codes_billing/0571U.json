@@ -1,0 +1,39 @@
+{
+  "code": "0571U",
+  "short_description": "Onc sol tum dna80&rna10g ngs",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0571U is a laboratory proprietary (PLA) code that describes a next-generation sequencing (NGS) oncology assay performed on solid tumor tissue that sequences a targeted panel of approximately 80 DNA genes and a 10-gene RNA fusion/transcriptome component. The service provides comprehensive somatic variant detection (single nucleotide variants, indels, copy number alterations) from the DNA panel and fusion/transcript detection from the RNA panel to inform targeted therapy, prognostic assessment, and clinical trial eligibility.",
+  "clinical_context": "This test is ordered for patients with advanced, recurrent, metastatic, or otherwise clinically significant solid tumors where comprehensive genomic profiling can identify actionable somatic alterations or gene fusions that guide targeted therapy, immunotherapy selection, or enrollment in genotype-directed clinical trials. It complements histopathology and immunohistochemistry, and can be used when single-gene testing is insufficient or when broad molecular profiling is required to optimize precision oncology care.",
+  "common_use_cases": [
+    "Initial molecular profiling of newly diagnosed advanced/metastatic solid tumors (e.g., non–small cell lung cancer) to identify actionable drivers and fusions.",
+    "Evaluation of progressive disease to identify resistance mutations after targeted therapy (e.g., EGFR T790M or MET amplification).",
+    "Workup of cancers of unknown primary or sarcomas where RNA fusion detection can establish diagnosis or suggest therapy.",
+    "Selecting patients for enrollment in genotype-selected clinical trials where comprehensive DNA and RNA profiling are required."
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient with newly diagnosed stage IV non–small cell lung adenocarcinoma — ordering 0571U to detect EGFR, KRAS, BRAF mutations and ALK/ROS1/NTRK fusions to determine targeted therapy eligibility.",
+    "A 55-year-old patient with metastatic colorectal cancer who progressed on first-line therapy — ordering 0571U to search for emergent actionable alterations (e.g., HER2 amplification, MSI status via surrogate markers, or rare fusions) to guide second-line options or trial entry.",
+    "A 40-year-old with an undifferentiated sarcoma where RNA fusion detection (included in 0571U) is required to establish a specific sarcoma subtype and direct therapy."
+  ],
+  "related_diagnoses": [
+    "C34.90 Malignant neoplasm of unspecified part of bronchus or lung",
+    "C18.9 Malignant neoplasm of colon, unspecified",
+    "C50.912 Malignant neoplasm of left female breast, unspecified stage",
+    "C79.9 Secondary malignant neoplasm of unspecified site (metastatic disease)",
+    "C80.1 Malignant (primary) neoplasm, unspecified, metastatic"
+  ],
+  "billing_considerations": "Verify payer coverage and preauthorization requirements prior to testing; many payers (including Medicare under its NCD) limit broad-panel NGS coverage to patients with advanced/metastatic disease and when results will guide therapy. 0571U is a single PLA code representing a bundled, proprietary NGS assay—do not separately bill individual gene codes for the same test. Modifier 26/TC generally do not apply to PLA codes because they describe a complete service. Common denial reasons include lack of documented medical necessity (e.g., early-stage disease), duplicate testing without clinical change, missing preauthorization, incorrect use of PC/TC modifiers, or billing another molecular code in addition to the PLA code. Check payer-specific MolDx or policy local coverage determinations for additional rules and required documentation.",
+  "documentation_requirements": "Medical record must include: treating physician’s signed order specifying the test and clinical question; clinical indication (diagnosis, stage, prior therapies and why NGS is indicated); pathology report confirming tumor type and specimen source; specimen accession/collection date and adequacy (tumor cellularity and fixation details such as FFPE block ID); prior molecular testing results if applicable; informed consent when germline implications are possible (if required by policy); and the laboratory’s final report with methods, variants detected, clinical interpretation, and recommended actionability/therapeutic implications.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — when the test is performed by an outside/reference lab on behalf of the ordering provider and payer requires this modifier.",
+    "91 (Repeat clinical diagnostic laboratory test) — when a repeat test is performed on the same patient to confirm a result within payer-defined timeframes (use according to payer rules).",
+    "59 (Distinct procedural service) — rarely used; may be applied sparingly when a distinct, separate molecular assay is performed on a separate specimen during the same encounter (document clearly)."
+  ],
+  "frequency_limitations": "Coverage often limited to once per course of disease or when results will change management; Medicare NCDs and many private payers restrict broad NGS to advanced/metastatic cancers and require documentation that results will inform therapy — repeat testing typically allowed only for new clinical events (progression, new primary, lack of prior coverage) or when a new specimen is obtained. Always check payer-specific frequency and medical necessity policies and obtain prior authorization if required.",
+  "typical_settings": [
+    "Reference/central molecular pathology laboratory (commercial or academic)",
+    "Hospital outpatient laboratory or hospital-based molecular diagnostics",
+    "Comprehensive cancer centers and academic oncology practices",
+    "Large physician practice groups or specialty oncology clinics that send specimens to a reference lab"
+  ]
+}

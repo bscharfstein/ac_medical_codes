@@ -1,0 +1,39 @@
+{
+  "code": "0418U",
+  "short_description": "Onc brst aug alg aly whl sl8",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0418U is a PLA (proprietary laboratory analysis) code that identifies a manufacturer-specific, algorithm-driven breast cancer test that performs an augmented algorithm analysis on whole-slide tumor images (digital pathology) to generate prognostic/therapeutic information for breast cancer management. The service covers the laboratory processing, digital whole-slide image analysis, and generation of the algorithm output report used to inform adjuvant therapy decisions.",
+  "clinical_context": "This test is used in the management of primary breast cancer (most commonly early-stage, ER-positive/HER2-negative disease) to provide prognostic information and help guide adjuvant systemic therapy decisions (for example, whether to add chemotherapy). It complements histopathology and receptor testing by applying a proprietary analytic algorithm to whole-slide images or digital pathology data to stratify risk or predict benefit from therapies.",
+  "common_use_cases": [
+    "Post-surgical or post-biopsy assessment of early-stage, ER+/HER2- invasive breast cancer to inform adjuvant chemotherapy decisions",
+    "Cases with intermediate clinicopathologic risk where additional genomic/image-based risk stratification would change management",
+    "When tissue-based genomic testing is desired but the lab uses a whole-slide image–based augmented algorithm rather than or in addition to nucleic-acid based assays",
+    "Clinical scenarios where payer policy or tumor board requests an assay report to support treatment planning or clinical trial eligibility"
+  ],
+  "example_scenarios": [
+    "A 55-year-old woman with a 1.8 cm, grade 2, ER-positive, HER2-negative, node-negative invasive ductal carcinoma after lumpectomy — the oncologist orders the proprietary whole-slide augmented analysis (0418U) to determine recurrence risk and whether to recommend adjuvant chemotherapy.",
+    "A 62-year-old patient with a 2.4 cm ER+/HER2- tumor with intermediate histologic features where standard clinical-pathologic features leave uncertainty regarding chemotherapy benefit — the clinician orders the algorithmic whole-slide image analysis to refine risk stratification.",
+    "A multidisciplinary tumor board requests the proprietary augmented algorithm analysis for a 48-year-old with an equivocal biopsy where the additional digital pathology–based report could support neoadjuvant therapy planning or trial enrollment."
+  ],
+  "related_diagnoses": [
+    "C50.911 – Malignant neoplasm of unspecified site of right female breast",
+    "C50.912 – Malignant neoplasm of unspecified site of left female breast",
+    "C50.919 – Malignant neoplasm of unspecified site of female breast, unspecified",
+    "Z85.3 – Personal history of malignant neoplasm of breast"
+  ],
+  "billing_considerations": "0418U is a PLA code and must be billed by the performing laboratory (CLIA-certified). Payers vary widely in coverage and reimbursement for PLA codes; many require prior authorization and documentation of clinical criteria (e.g., ER+/HER2- early-stage disease). Common denials arise from lack of medical necessity (doesn't meet payer's clinical criteria), missing prior authorization, duplicate testing on the same primary tumor, or insufficient documentation linking the diagnosis to the test. PLA codes are typically paid as standalone lab claims (not bundled into pathology services), but local coverage determinations, Medicare Administrative Contractor (MAC) policies, or private payer rules may treat the test differently — check payer-specific guidance and fee schedules. When submitting claims include the performing lab's CLIA number and follow payer instructions for reporting PLA codes/name/manufacturer if required.",
+  "documentation_requirements": "Medical record must include: clinician's signed order specifying the test and indication; pathology/cytology report confirming invasive breast carcinoma (or other indicated pathology); tumor characteristics (size, grade, ER/PR/HER2 status, node status); operative or biopsy report and specimen identification; rationale for testing (how result will impact management); CLIA-certified performing lab details. Retain the report from the performing lab in the chart. If prior authorization was required, maintain authorization documentation and any payer correspondence.",
+  "common_modifiers": [
+    "90 – Reference laboratory: used on physician/supplier claims to indicate testing performed by a reference laboratory (check payer rules)",
+    "91 – Repeat clinical diagnostic laboratory test: when the exact test is repeated for monitoring/verification (use only when clinically justified and payer allows)",
+    "RT/LT – Not typically applicable to laboratory PLA codes but may be used on related specimen-level billing where laterality is required by payer (rare)",
+    "GA/GF – Where applicable for payer-specific ABN/waiver or facility billing situations (use per payer rules)"
+  ],
+  "frequency_limitations": "Most payers consider one result per primary tumor as medically reasonable; repeated testing on the same tumor is frequently denied unless there is a documented clinical reason (e.g., technical failure, new separate primary). Medicare/private payer medical necessity criteria vary — many limit use to specific stages and receptor status (commonly early-stage, ER+/HER2-) and require documentation that result will affect treatment decisions. Always verify prior authorization, coverage criteria, and any payer-specific frequency rules before ordering.",
+  "typical_settings": [
+    "Reference/molecular diagnostic laboratories (centralized commercial labs)",
+    "Hospital outpatient pathology or molecular labs",
+    "Oncology clinics that send specimens to a reference lab (specimen collected/processed in office and sent out)",
+    "Academic medical center molecular diagnostic facilities"
+  ]
+}

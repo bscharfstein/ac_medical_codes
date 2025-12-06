@@ -1,0 +1,41 @@
+{
+  "code": "0070U",
+  "short_description": "Cyp2d6 gen com&slct rar vrnt",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0070U is a Proprietary Laboratory Analyses (PLA) code that represents a comprehensive CYP2D6 gene analysis including detection of common and selected rare variants (including copy number variants) used to predict CYP2D6 metabolizer phenotype. The test identifies specific alleles and structural variations that affect enzyme activity and provides an interpreted result (e.g., poor, intermediate, normal/normal, ultrarapid metabolizer) to guide drug selection and dosing.",
+  "clinical_context": "CYP2D6 pharmacogenomic testing is performed to predict how a patient metabolizes drugs that are substrates of the CYP2D6 enzyme (opioids, many antidepressants, tamoxifen, certain antipsychotics, and other medications). Results inform medication choice and dosing to improve efficacy and reduce adverse effects or toxicity; it is frequently used when initiating therapy with drugs with significant CYP2D6-dependent activation/inactivation, when patients have unexpected adverse reactions or nonresponse, or when drug–drug interactions complicate therapy.",
+  "common_use_cases": [
+    "Pre-therapy testing before prescribing codeine, tramadol, or other opioids that require CYP2D6 activation to assess risk of nonresponse or toxicity.",
+    "Pharmacogenomic guidance for selection/dosing of antidepressants (SSRIs, TCAs) or antipsychotics in patients with depression, anxiety, or other psychiatric disorders.",
+    "Guiding endocrine therapy decisions (e.g., tamoxifen) in breast cancer patients where CYP2D6 activity affects prodrug activation.",
+    "Evaluation of patients with unexplained adverse drug reactions or therapeutic failures on CYP2D6-metabolized medications.",
+    "Polypharmacy reviews in pain management or psychiatry clinics to identify phenotype that could explain interactions or variable response."
+  ],
+  "example_scenarios": [
+    "A 42-year-old woman with ER+ breast cancer being considered for tamoxifen therapy: testing ordered to determine CYP2D6 activity to assess likelihood of adequate conversion to active metabolite (endoxifen) and to guide choice of endocrine therapy.",
+    "A 28-year-old man with major depressive disorder who has failed two SSRI trials and experienced intolerable side effects: clinician orders CYP2D6 genotyping to determine if altered metabolism contributed to poor response or adverse events and to guide selection/dosing of next agent.",
+    "A pediatric patient prescribed codeine for postoperative pain experienced severe respiratory depression: retrospective CYP2D6 testing ordered to determine if ultrarapid metabolism caused excessive conversion to morphine."
+  ],
+  "related_diagnoses": [
+    "F32.9 - Major depressive disorder, single episode, unspecified",
+    "F33.1 - Major depressive disorder, recurrent, moderate",
+    "C50.919 - Malignant neoplasm of unspecified site of unspecified female breast",
+    "G89.4 - Chronic pain syndrome",
+    "Z13.79 - Encounter for screening for other genetic and chromosomal anomalies (used when documenting pharmacogenomic screening)"
+  ],
+  "billing_considerations": "0070U is a PLA (proprietary) laboratory code and reimbursement/policy varies by payer. Many commercial payers and Medicare contractors require documented medical necessity and may have specific coverage policies or prior authorization; some payers consider CYP2D6 testing investigational for broad preemptive screening and deny without specific indication. Typical denials occur for lack of documented clinical indication, duplicate testing (genotype already on record), use for routine screening without medication-specific justification, or bundling with other genetic tests if payer policy requires a single multiplex panel code. Do not append technical/ professional modifiers (26/TC) as the performing laboratory usually bills the complete test; use modifier 90 when a non-billing provider refers testing to an outside lab and local payer rules require it. Confirm payer-specific coding guidelines for PLA codes and laboratory billing (some payers require use of test-specific billing or may map to molecular pathology codes for reimbursement).",
+  "documentation_requirements": "Medical record must include a signed test order with clinical indication describing how results will affect medication selection/dosing (e.g., specific drug being considered or prior adverse event), relevant medication history and prior therapies, patient consent for genetic testing when required by state or institutional policy, specimen source and collection information, and the laboratory report documenting methodology, detected alleles (including copy number), interpreted phenotype, and clear clinical interpretation/recommendations. Retain documentation of any preauthorization and the ordering clinician's plan for using results in care.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory; used when another laboratory performs the test and payer requires identification of the performing lab.",
+    "91 - Repeat clinical diagnostic laboratory test; used rarely if the test is legitimately repeated on the same day for documented reason (check payer rules).",
+    "59 - Distinct procedural service; infrequently used and only when another service on same day is separate and independent (use cautiously and with documentation).",
+    "Note: 26/TC are generally not appropriate for laboratory PLA codes because the performing laboratory bills a global charge."
+  ],
+  "frequency_limitations": "Genotype testing for CYP2D6 is generally considered a once-in-a-lifetime test because germline genotype is stable; many payers will deny repeat testing unless there is documentation of new clinical justification (e.g., prior test inconclusive, testing for additional rare variants not covered previously, or evidence of sample/patient mismatch). Prior authorization may be required; coverage often limited to cases where results will impact active medication therapy or explain an adverse event.",
+  "typical_settings": [
+    "Reference/clinical molecular diagnostic laboratories (testing performed centrally)",
+    "Hospital outpatient laboratories (sample collection and send-out testing)",
+    "Physician offices and specialty clinics (psychiatry, pain management, oncology) for sample collection and ordering",
+    "Ambulatory surgical centers (sample collection) and integrated health-system labs"
+  ]
+}

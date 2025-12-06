@@ -1,0 +1,40 @@
+{
+  "code": "0865T",
+  "short_description": "Quan mri alys brn w/o dx mri",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "0865T is a temporary (Category III) CPT code describing quantitative post-processing analysis of brain MRI data (volumetric/segmentation/quantitative metrics) performed to generate measurements and a separate analytic report. This code covers only the specialized image processing and reporting service (the computer-assisted quantification and interpretation) rather than acquisition of the diagnostic MRI images themselves.",
+  "clinical_context": "Quantitative brain MRI analysis is performed to measure brain structure volumes, tissue segmentation, atrophy rates, or lesion volumes to aid diagnosis, baseline assessment, or longitudinal monitoring of neurologic conditions. It supports clinical decision-making in neurodegenerative disease (e.g., Alzheimer disease), epilepsy surgical planning, tumor response monitoring, and evaluation of brain injury or demyelinating disease by providing objective numeric data beyond the routine radiology interpretation.",
+  "common_use_cases": [
+    "Volumetric hippocampal/whole-brain atrophy measurement for evaluation or tracking of suspected Alzheimer disease or mild cognitive impairment",
+    "Quantitative lesion or tumor volume measurement to assess treatment response in brain neoplasm follow-up",
+    "Pre-surgical morphometric analysis and lesion localization for medically refractory epilepsy",
+    "Quantitative assessment of global or regional brain atrophy after traumatic brain injury or in multiple sclerosis monitoring"
+  ],
+  "example_scenarios": [
+    "An 72-year-old patient with progressive memory loss undergoes brain MRI; the neurologist orders quantitative hippocampal and whole-brain volumetry to support a diagnosis of neurodegenerative disease and to compare against age-normative databases — 0865T billed for the specialized volumetric analysis and report.",
+    "A 45-year-old with a recently resected glioma has serial MRI studies; the radiation oncologist requests volumetric tumor measurements to document response to chemoradiation — 0865T billed for the post-processing measurement of tumor volume on the MR images.",
+    "A 28-year-old with focal seizures being evaluated for epilepsy surgery receives high-resolution MRI; quantitative cortical thickness and lesion segmentation are performed for surgical planning — 0865T billed for the advanced image post-processing and analysis."
+  ],
+  "related_diagnoses": [
+    "G30.9 - Alzheimer's disease, unspecified",
+    "G31.84 - Mild cognitive impairment, so stated",
+    "G40.909 - Epilepsy, unspecified, not intractable, without status epilepticus",
+    "C71.9 - Malignant neoplasm of brain, unspecified",
+    "I63.9 - Cerebral infarction, unspecified"
+  ],
+  "billing_considerations": "0865T is a Category III (temporary) code and many payers treat it as investigational or non-covered unless clearly justified; prior authorization is commonly required. Payers may bundle quantitative post-processing into the primary MRI technical/professional components if the analysis is considered routine or inherent to the diagnostic service — reimbursement is more likely when a separate order, separate report, and distinct medical necessity are documented. Common denials arise from: lack of documentation of separate medical necessity, failure to supply a separate report, billing the analysis when only screening (no clinical indication), or billing in duplicate with the MRI interpretation. Confirm payer policy for Category III codes and check local coverage determinations.",
+  "documentation_requirements": "Order specifying the clinical indication and reason for quantitative analysis, clinical history and relevant symptoms, identification of the MRI study and images used (date and accession), description of the post-processing software/algorithm and version, quantitative results (measurements, volumes, percentiles vs normative database), comparative statements (baseline vs prior when applicable), interpretation/clinical implications by the performing physician (radiologist/qualified specialist), date/time and signature. If billing separately from MRI acquisition, documentation must support that the analysis is distinct from routine interpretation.",
+  "common_modifiers": [
+    "26 - Professional component: use when billing only the physician interpretation/report portion (if payer requires separation)",
+    "TC - Technical component: use when billing only the technical/software processing without physician interpretation (rare)",
+    "59 - Distinct procedural service: use when necessary to indicate the quantitative analysis is distinct from another billed service (use carefully and per payer rules)",
+    "76 or 77 - Repeat procedure by same or different physician: use if the quantitative analysis is repeated and payer allows repeat billing"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer; many commercial and Medicare contractors require prior authorization and may limit reimbursement to medically necessary baseline and infrequent follow-up (e.g., annually or as clinically indicated). Some payers consider quantitative post-processing investigational and will not pay regardless of frequency. Always check the payer-specific policy and supporting documentation requirements.",
+  "typical_settings": [
+    "Hospital outpatient radiology/imaging department",
+    "Freestanding radiology or MRI imaging centers",
+    "Academic medical centers and specialty (epilepsy, neurodegenerative disease) centers",
+    "Large multispecialty clinics or teleradiology providers offering advanced post-processing services"
+  ]
+}

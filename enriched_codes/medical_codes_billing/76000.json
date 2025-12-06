@@ -1,0 +1,38 @@
+{
+  "code": "76000",
+  "short_description": "Fluoroscopy <1 hr phys/qhp",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 76000 describes physician or other qualified health care professional time for fluoroscopy (real‑time x‑ray imaging) for up to one hour, including supervision and interpretation when reported separately from the technical component. It is intended to report the professional component/time spent providing continuous or intermittent fluoroscopic guidance/interpretation when that service is not bundled into another procedure code.",
+  "clinical_context": "Fluoroscopy provides real‑time imaging to guide procedures, evaluate dynamic physiology, or visualize instruments/devices in motion. It is used when live imaging is required for safe device placement, manipulation, or assessment (for example catheter placements, certain interventional procedures, or intraoperative imaging) and plays a role in reducing complications by allowing immediate visualization of relevant anatomy and device position.",
+  "common_use_cases": [
+    "Physician time providing continuous or intermittent fluoroscopic guidance during placement of vascular or enteric catheters when no other CPT code specifically includes fluoroscopy",
+    "Intraoperative fluoroscopic imaging to confirm reduction and hardware placement during certain orthopedic procedures where fluoroscopy is not considered inherent to the primary surgical code",
+    "Real‑time fluoroscopic assessment during non‑routine endoscopic or interventional cases where the fluoroscopy component is not bundled into the primary procedure"
+  ],
+  "example_scenarios": [
+    "A patient undergoing placement of a long‑term enteric tube in an outpatient radiology suite where the physician provides live fluoroscopic guidance for 35 minutes and the facility does not bill the technical component separately.",
+    "An orthopedic surgeon uses fluoroscopy intermittently for 40 minutes intraoperatively to confirm alignment and hardware positioning for a distal radius fracture in a facility where the primary surgical CPT does not include fluoroscopy as a bundled service.",
+    "Interventional radiologist performs complex catheter manipulation for port revision requiring 50 minutes of fluoroscopic guidance and documents start/stop times for the physician fluoroscopy time."
+  ],
+  "related_diagnoses": [
+    "S72.001A — Fracture of unspecified part of neck of right femur (example: fracture requiring fluoroscopic guidance during fixation)",
+    "N20.0 — Calculus of kidney (example: ureteral stent or stone extraction under fluoroscopic guidance)",
+    "M54.16 — Radiculopathy, lumbar region (example: fluoroscopic guidance for epidural steroid injection)",
+    "K56.60 — Unspecified intestinal obstruction (example: fluoroscopic evaluation/manipulation during decompression or stent placement)"
+  ],
+  "billing_considerations": "Many CPT codes (operative, interventional, and some image‑guided procedures) bundle fluoroscopy into the primary procedure; reporting 76000 separately in those cases can lead to denials. Verify payer policies—some payers allow separate reporting only when fluoroscopy is truly distinct and not included in the primary code. Distinguish professional (26) vs technical (TC) components appropriately. Lack of documented start/stop times or failure to show that fluoroscopy was not included in the primary procedure are common denial reasons. Some payers may require use of more specific fluoroscopic guidance codes (e.g., codes for needle guidance) instead of 76000.",
+  "documentation_requirements": "Document clinical indication and medical necessity for fluoroscopy, detailed procedure note describing what fluoroscopy was used to accomplish, and the physician's role. Record precise start and stop times for fluoroscopy time and total minutes (or unit calculation if the payer requires). Save representative fluoroscopic images/clips and include an interpretation/supervision statement signed by the reporting physician. If fluoroscopy is reported separately, document why the service is distinct from and not included in the primary procedure.",
+  "common_modifiers": [
+    "26 — Professional component: when billing only the physician interpretation/supervision",
+    "TC — Technical component: when the facility bills for equipment, technologist, and supplies associated with fluoroscopy",
+    "59 or XS — Distinct procedural service: when fluoroscopy is separate and distinct from another procedure (use cautiously and per payer guidance)",
+    "76 — Repeat procedure by same physician (when same service is repeated during the same session) "
+  ],
+  "frequency_limitations": "There is no universal CPT frequency limit; however Medicare and commercial payers commonly deny separate payment for fluoroscopy when it is bundled into another procedure. Payers may require documentation that fluoroscopy was medically necessary and not included in the primary procedure; some payers may limit payment to one unit per operative episode unless clear documentation supports additional time. Always check payer‑specific policy for allowable reporting and unit/time increment rules.",
+  "typical_settings": [
+    "Hospital outpatient radiology or interventional suite",
+    "Operating room (intraoperative fluoroscopy)",
+    "Ambulatory surgery center (ASC)",
+    "Physician office or pain clinic with fluoroscopic capability (when allowed by payer)"
+  ]
+}

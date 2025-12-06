@@ -1,0 +1,41 @@
+{
+  "code": "0533U",
+  "short_description": "Rx metab advrs gnotyp 16gens",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0533U is a proprietary laboratory (PLA) code that represents a multi-gene pharmacogenomic panel that genotypes 16 genes associated with drug metabolism and adverse drug reactions to inform medication selection and dosing. The test analyzes inherited genetic variants (germline) across the specified genes and provides an interpretive report mapping genotype to predicted phenotype and prescribing recommendations.",
+  "clinical_context": "Pharmacogenomic panels are ordered to help clinicians predict how a patient will metabolize or respond to commonly prescribed medications (e.g., antidepressants, anticoagulants, oncology agents, statins, analgesics). Results can reduce adverse drug reactions, guide initial drug/dose selection, and optimize therapy in patients with polypharmacy or prior drug intolerance. Many individual genes on panels have well-established clinical utility (e.g., CYP2C19, CYP2D6, DPYD, TPMT), while broad multi-gene panels may have variable payer coverage and clinical indications.",
+  "common_use_cases": [
+    "Pre-treatment medication optimization in patients with history of adverse drug reactions or multiple medication failures (polypharmacy)",
+    "Guiding antidepressant or antipsychotic selection and dosing (CYP2D6/CYP2C19-related) in major depressive disorder or other psychiatric conditions",
+    "Antiplatelet/anticoagulant management (e.g., clopidogrel/CYP2C19 or warfarin/CYP2C9 and VKORC1) to inform choice/dose",
+    "Oncology supportive-care and chemotherapy toxicity risk assessment (e.g., DPYD for fluoropyrimidines, TPMT/NUDT15 for thiopurines)",
+    "Statin-associated myopathy risk assessment (e.g., SLCO1B1) or other drug-specific adverse reaction risk"
+  ],
+  "example_scenarios": [
+    "A 54-year-old patient with recurrent major depressive disorder who has failed two SSRIs — clinician orders the 16-gene pharmacogenomic panel (0533U) to identify CYP2D6 and CYP2C19 variants to guide next-line antidepressant and dosing.",
+    "A 68-year-old patient with newly diagnosed atrial fibrillation being considered for warfarin; clinician orders genotyping for CYP2C9 and VKORC1 as part of the multi-gene panel to inform initial warfarin dosing and bleeding risk management.",
+    "A 60-year-old patient with stage III colon cancer scheduled to receive 5-FU–based chemotherapy; the oncologist orders pharmacogenomic testing (including DPYD) to assess risk of severe fluoropyrimidine toxicity prior to therapy initiation."
+  ],
+  "related_diagnoses": [
+    "F32.9 - Major depressive disorder, single episode, unspecified (used when PGx guides antidepressant choice)",
+    "I48.91 - Unspecified atrial fibrillation (used when warfarin/anticoagulant management is guided by genotype)",
+    "C18.9 - Malignant neoplasm of colon, unspecified (used when DPYD/chemotherapy toxicity risk is assessed)",
+    "Z79.899 - Other long term (current) drug therapy (used to document ongoing medication management / polypharmacy)",
+    "T88.7XXA - Unspecified adverse effect of drug or medicament, initial encounter (used when testing performed after prior adverse drug reaction)"
+  ],
+  "billing_considerations": "Many commercial payers and Medicare contractors have limited or conditional coverage for multi-gene pharmacogenomic panels; some will cover single-gene tests with established utility but consider broad panels investigational. Use the PLA code 0533U when it exactly describes the test performed; do not duplicate-bill single-gene CPTs for the same included genes. Common denial reasons: lack of documented medical necessity, billing a panel when only single-gene coverage is allowed, missing prior authorization, or submitting the wrong code (e.g., using a generic molecular CPT instead of the lab's PLA code). If the lab performs the test through a reference lab, modifier 90 (or reporting under the performing lab’s NPI) may be required by some payers. Check payer-specific LCDs/Memos (MolDx, Palmetto, etc.) and commercial policy for coverage criteria.",
+  "documentation_requirements": "Records must include: clinical indication and rationale for testing (e.g., prior ADR, failed therapies, planned specific drug therapy), relevant medication list, provider order and informed consent for genetic testing where required, specimen source and collection date, lab report with genotype, predicted phenotype and interpretive guidance, and the treating clinician’s plan showing how results will be used in management. For payer audits, include prior authorization documentation when required.",
+  "common_modifiers": [
+    "TC - Technical component (if the performing entity bills only the lab/technical portion and payer accepts component billing)",
+    "26 - Professional component (if billing for interpretation/consultation separate from the performing lab)",
+    "90 - Reference laboratory (used when another laboratory performs the test and payer requires this modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (used if the exact same test is repeated on the same day for the same patient when payer permits)"
+  ],
+  "frequency_limitations": "Many payers restrict pharmacogenomic testing frequency (commonly once per lifetime or only when there is a change in clinical status or new medication that would alter management). Prior authorization is frequently required for panels; medical necessity must be clearly documented. Some Medicare contractors consider broad panels not reasonable and necessary and will only allow testing of specific genes under defined conditions.",
+  "typical_settings": [
+    "Independent/contract clinical reference laboratories (specimen collected in physician office or clinic and sent out)",
+    "Hospital outpatient laboratories or hospital-employed specialty clinics",
+    "Ambulatory specialty clinics (psychiatry, cardiology, oncology, pain management) where pharmacogenomic guidance informs prescribing",
+    "Integrated health systems with in-house molecular diagnostics or genomics programs"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "98972",
+  "short_description": "Nqhp ol dig assmt&mgmt 21+",
+  "category": "Physical/Occupational Therapy & Speech-Language Pathology",
+  "detailed_description": "CPT 98972 represents an online digital evaluation and management service furnished by a qualified nonphysician health care professional (QNHP) for an established patient, consisting of 21 or more cumulative minutes of review and management of patient-submitted health information within a 7-day period. This is an asynchronous (store-and-forward or secure messaging/app-based) patient-initiated service distinct from a synchronous telehealth visit and documents clinical assessment, medical decision making, and management delivered remotely by the QNHP.",
+  "clinical_context": "This code is used when a nonphysician clinician (examples: physician assistant, nurse practitioner, or other QNHP authorized by payer/CMS policy) provides ongoing remote assessment and management based on patient-generated digital communications (messages, photos, uploaded data) to manage a condition, adjust therapy or exercise programs, triage symptoms, or provide education. It supports continuity of care for chronic disease management, therapy progression, wound monitoring, or post‑procedure follow-up without an in-person visit.",
+  "common_use_cases": [
+    "Physical therapy remote management: patient sends videos/photos and messages over several days; therapist reviews and adjusts home exercise program (total QNHP time ≥21 minutes over 7 days).",
+    "Speech-language pathology follow-up: patient/caregiver uploads swallowing exercises and progress notes; SLP reviews and modifies therapy plan across several asynchronous interactions totaling ≥21 minutes.",
+    "Chronic condition symptom triage/management: NP reviews patient-submitted symptom logs and messages for COPD/exacerbation concerns and provides treatment adjustments and self-care instructions.",
+    "Wound or incision monitoring: patient uploads serial wound photos and messages; clinician assesses healing and provides dressing changes/plan remotely over multiple reviews.",
+    "Medication or device troubleshooting by a nonphysician clinician using secure messaging and written guidance accumulated to ≥21 minutes."
+  ],
+  "example_scenarios": [
+    "A 55-year-old with knee osteoarthritis sends video of gait and pain messages over five days; a physical therapist reviews videos and messages, documents clinical assessment and modifies the home exercise progression. Total QNHP time spent reviewing and responding = 28 minutes → bill 98972.",
+    "A 67-year-old post-stroke patient’s caregiver uploads swallowing practice videos and asks questions across three days. The SLP reviews videos, documents recommended technique adjustments and safety instructions, spending 24 cumulative minutes → bill 98972.",
+    "A 72-year-old with COPD messages about increased cough and shortness of breath and uploads peak flow readings across 4 days; a nurse practitioner (as QNHP) reviews data, provides plan for bronchodilator use and monitoring, cumulative documented time 30 minutes → bill 98972."
+  ],
+  "related_diagnoses": [
+    "M17.9 - Osteoarthritis of knee, unspecified",
+    "I69.391 - Dysphagia following cerebral infarction",
+    "J44.9 - Chronic obstructive pulmonary disease, unspecified",
+    "M54.5 - Low back pain",
+    "S81.811A - Laceration with foreign body of right lower leg, initial encounter (wound follow-up)"
+  ],
+  "billing_considerations": "Key rules: 98972 is time‑based and reflects cumulative non‑face‑to‑face time over a 7‑day period. The service is generally patient-initiated and cannot be reported if the digital interactions are related to an E/M service within the previous 7 days or if they result in a related E/M visit within 24 hours or the next available appointment. Payer coverage varies: some commercial payers accept 98970–98972, Medicare historically did not pay for these CPT codes (check current CMS guidance and local Medicare Administrative Contractor policy), and some payers require enrollment, prior agreement, or specific platform security standards. Common denial reasons: failure to document cumulative time, lack of evidence that the interaction was patient-initiated, billing by an unauthorized provider type, or billing when a related face-to-face E/M occurred within the restricted timeframe.",
+  "documentation_requirements": "Document patient initiation (message timestamps or patient portal record), the platform used, dates and time spent by the QNHP (cumulative minutes over the 7-day period), clinical content of each review/response (assessment, medical decision making, treatment/plan or instructions), any educational materials or orders given, the clinician’s identity and credentials, and evidence that the service did not result in an in-person visit within 24 hours for the same problem. If billed incident-to a physician, include supervising physician documentation and meet incident-to requirements (supervision, plan of care, etc.).",
+  "common_modifiers": [
+    "None universally required for asynchronous digital E/M; however payers may require specific modifiers or place-of-service codes—check payer guidance.",
+    "Modifier -25 (significant, separately identifiable E/M on the same day) — use only if strict payer rules allow and documentation supports a separate face-to-face E/M unrelated to the digital service.",
+    "Modifier -59 or XS (distinct procedural service) — rarely applicable; only when payer requires a distinct modifier to indicate separate service and documentation supports distinctness.",
+    "Modifier -24 (unrelated E/M during postoperative period) — when applicable to indicate unrelated service per payer rules."
+  ],
+  "frequency_limitations": "The CPT definitions tie reporting to cumulative time over a 7-day period (98970 = 5–10 min, 98971 = 11–20 min, 98972 = 21+ min). Do not bill 98972 for interactions that fall within the 7-day window of an E/M visit for the same problem or that lead to an in-person E/M within 24 hours. Some payers limit frequency (for example, only one such code per 7‑day period per patient per clinician or per clinician type) or require medical necessity documentation for ongoing use. Always verify each payer’s current policy; Medicare local contractors may have different rules or noncoverage.",
+  "typical_settings": [
+    "Outpatient therapy clinics (physical therapy, occupational therapy, speech-language pathology) using secure messaging/portal platforms",
+    "Physician office or advanced practice provider offices managing chronic disease remotely",
+    "Home health agencies or telehealth vendor platforms that facilitate asynchronous patient-provider communications",
+    "Outpatient specialty clinics (wound care, pulmonary, neurology) conducting remote follow-up and monitoring"
+  ]
+}

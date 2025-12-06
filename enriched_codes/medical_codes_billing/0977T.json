@@ -1,0 +1,56 @@
+{
+  "code": "0977T",
+  "short_description": "Upr gi bld detcj snr capsule",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "0977T is a CPT Category III (temporary) code describing the use of a swallowable/ingestible sensor capsule system intended to detect and signal the presence of blood in the upper gastrointestinal tract. The reported service generally includes patient preparation and ingestion of the device, activation and data capture (wireless monitoring or external receiver), clinical review/interpretation of the capsule output by a qualified clinician, and generation of a diagnostic report.",
+  "clinical_context": "This technology is used when there is clinical concern for active or occult upper GI bleeding (for example hematemesis, melena, or unexplained acute drop in hemoglobin) and a rapid, non‑endoscopic screen is desired to help triage the need for urgent endoscopic evaluation. It can provide adjunctive information to physical exam and laboratory data, inform level-of-care decisions (admit versus observe versus discharge), and potentially avoid or prioritize invasive procedures.",
+  "common_use_cases": [
+    "Emergency department evaluation of a patient with suspected upper GI bleeding (hematemesis or melena) to determine need for urgent endoscopy.",
+    "Hospital or observation-unit triage of hemodynamically stable patients with suspected upper GI bleeding when immediate endoscopy is not available.",
+    "Outpatient assessment of intermittent melena or unexplained iron deficiency anemia when localizing upper GI source is needed prior to scheduling invasive procedures.",
+    "Monitoring/assessment in anticoagulated patients with suspected occult upper GI blood loss where noninvasive triage is preferred."
+  ],
+  "example_scenarios": [
+    "An elderly patient on warfarin arrives to the ED with melena and a drop in hemoglobin of 2 g/dL overnight. The clinician orders a swallowable blood-detecting capsule to quickly assess for active upper GI blood to decide whether immediate endoscopy is necessary.",
+    "A 45-year-old patient with recurrent, intermittent black stools but stable vitals and borderline anemia undergoes capsule testing in an outpatient GI clinic to determine whether the bleeding source is likely in the upper GI tract prior to scheduling invasive diagnostics.",
+    "A hospitalized patient with chronic liver disease and new-onset coffee-ground emesis is hemodynamically stable; the capsule is used as a rapid, noninvasive adjunct to help prioritize endoscopy timing and level of monitoring."
+  ],
+  "related_diagnoses": [
+    "K92.0 Hematemesis",
+    "K92.1 Melena",
+    "K92.2 Gastrointestinal hemorrhage, unspecified",
+    "D50.9 Iron deficiency anemia, unspecified",
+    "K25.0 Gastric ulcer, acute with hemorrhage"
+  ],
+  "billing_considerations": "0977T is a Category III (temporary) code; payer recognition varies widely. Many commercial payers and Medicare contractors may consider capsule blood-detection technology investigational or non-covered—expect prior authorization or denial for medical necessity. Verify whether the device manufacturer bills a separate HCPCS/device supply code and whether interpretation/physician review is reported separately or included; some payers require using TC/26 split-billing if facility and professional components are reported separately. Common denial reasons include absence of documented signs/symptoms of GI bleeding, use for routine screening without clear indication, billing when an immediate endoscopic procedure was performed rendering the test redundant, or lack of prior authorization where required. Check local LCD/NCD and commercial policy before billing.",
+  "documentation_requirements": "Medical record must document: clinical indication (symptoms such as hematemesis, melena, syncope, acute drop in hemoglobin), vital signs and hemodynamic stability, pertinent lab values (hemoglobin/hematocrit), informed consent for use of the device, device lot/serial if available, time of ingestion/activation, monitoring/receiver logs if applicable, physician review and interpretation of results, and a clearly documented plan of care tied to the test result (e.g., proceed to urgent EGD, observe, or discharge). Include prior authorization documentation when required by payer.",
+  "common_modifiers": [
+    {
+      "modifier": "26",
+      "when_to_use": "Professional component (interpretation) when payer requires separation of professional and technical components."
+    },
+    {
+      "modifier": "TC",
+      "when_to_use": "Technical component (device, monitoring) when separated from physician interpretation by payer policy."
+    },
+    {
+      "modifier": "59",
+      "when_to_use": "Distinct procedural service when a separate service on the same day is unrelated and documentation supports distinctness (use cautiously; follow payer guidance)."
+    },
+    {
+      "modifier": "GA",
+      "when_to_use": "Use when an ABN/waiver of liability was signed and the service is expected to be non-covered by Medicare (payer-specific)."
+    },
+    {
+      "modifier": "GY",
+      "when_to_use": "Advisory to indicate item or service statutorily excluded or does not meet the definition of any Medicare benefit (payer-specific)."
+    }
+  ],
+  "frequency_limitations": "There is no universally adopted Medicare national frequency limit for 0977T; many payers will restrict repeat use to separate clinical episodes or when medically necessary documentation shows new/worsening signs of bleeding. Commercial payers may limit frequency or require prior authorization. Treat as a procedure that should not be performed repeatedly within a short interval without clear new indication.",
+  "typical_settings": [
+    "Emergency department",
+    "Hospital inpatient / observation unit",
+    "Hospital outpatient imaging or GI clinic",
+    "Ambulatory (office-based) gastroenterology practice"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "0283U",
+  "short_description": "Vw factor type 2b eval plsm",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0283U is a laboratory PLA (proprietary laboratory analysis) code describing a plasma-based assay to evaluate von Willebrand factor (VWF) Type 2B disease/abnormality. The test typically assesses abnormal VWF–platelet interaction or variant VWF behavior (functional and/or molecular features) in a plasma specimen to help confirm or characterize VWD Type 2B.",
+  "clinical_context": "This assay is used when there is clinical suspicion of von Willebrand disease Type 2B, a qualitative VWF defect characterized by increased VWF affinity for platelet GPIb causing platelet aggregation, thrombocytopenia, and loss of high‑molecular‑weight multimers. It plays a role in diagnosis after abnormal screening VWF tests (e.g., low platelet count with abnormal VWF activity/antigen ratio), in distinguishing Type 2B from other VWD subtypes and platelet disorders, and in guiding treatment decisions (DDAVP use, VWF concentrate selection, perioperative planning).",
+  "common_use_cases": [
+    "Confirmatory testing after abnormal initial VWD screening (low VWF activity to antigen ratio, abnormal multimer pattern) with thrombocytopenia or enhanced platelet clearance",
+    "Evaluation of a patient with mucocutaneous bleeding and abnormal platelet counts where Type 2B VWD is in the differential",
+    "Characterization of known VWD to determine subtype for treatment planning (e.g., to avoid DDAVP in some Type 2B patients)",
+    "Workup of unexplained thrombocytopenia with bleeding and suspected VWF‑mediated platelet aggregation"
+  ],
+  "example_scenarios": [
+    "A 25‑year‑old woman with menorrhagia and easy bruising has low VWF activity to antigen ratio and mild thrombocytopenia; 0283U is ordered to evaluate for VWD Type 2B.",
+    "A 60‑year‑old man with new postoperative bleeding and a drop in platelets after transfusion has abnormal ristocetin platelet aggregation; 0283U is used to assess pathological VWF–platelet interaction.",
+    "A pediatric patient with family history of VWD presents with mucosal bleeding and abnormal multimer analysis; the clinician orders 0283U to subtype VWD and guide long‑term management."
+  ],
+  "related_diagnoses": [
+    "D68.0 — von Willebrand disease",
+    "D69.5 — Secondary thrombocytopenia (when platelet loss or consumption suspected)",
+    "D69.6 — Thrombocytopenia, unspecified",
+    "R79.89 — Other specified abnormal findings of blood chemistry (used with abnormal lab findings)",
+    "Z13.6 — Encounter for screening for cardiovascular disorders (less common; for pre‑op/coagulation screening workups)"
+  ],
+  "billing_considerations": "0283U is a PLA/proprietary lab test and many payers treat it as a specialized laboratory service. Check payer coverage — some payers consider such tests investigational/experimental without prior authorization or documented medical necessity. It is generally billed by the performing laboratory (not as a global physician service). Common denials arise from lack of prior authorization, absence of documentation showing abnormal screening tests or bleeding symptoms, or incorrect specimen type/value. Verify CLIA classification and whether the test must be billed to the reference laboratory (modifier 90) for physician office claims. Be aware that certain routine coagulation tests (PT/INR, aPTT, platelet count, VWF:Ag, VWF activity) may be expected to precede this test; payers may deny if preliminary testing is not documented.",
+  "documentation_requirements": "Medical record must document: clinical indication (bleeding symptoms, family history, thrombocytopenia, abnormal screening VWF tests), prior relevant lab results (VWF antigen, VWF activity/ristocetin cofactor or GPIb assays, platelet count, multimer analysis if done), specimen type (plasma) and collection details, ordering clinician rationale, and how results will affect management. If required by payer, include prior authorization approval and notes on why routine testing was insufficient.",
+  "common_modifiers": [
+    "90 — Reference laboratory (used when the performing outside/reference lab bills separately for a physician office claim)",
+    "26 — Professional component (rare; only if separate professional interpretation/report component billed by practitioner)",
+    "TC — Technical component (rare; used when billing the lab technical portion separately)",
+    "91 — Repeat clinical diagnostic laboratory test (used when same test is repeated on same day for control/verification; check payer rules)"
+  ],
+  "frequency_limitations": "Frequency and medical‑necessity limits vary by payer. Many payers require evidence of abnormal initial screening (VWF:Ag, VWF activity, platelet count) before authorizing specialized VWF subtype testing; repeat testing is generally limited to changes in clinical status, preoperative reassessment, or new unexplained bleeding. Prior authorization may be required for initial or repeated testing. Check local Medicare Administrative Contractor (MAC) and commercial payer policies for specific limits.",
+  "typical_settings": [
+    "Reference/coagulation specialty laboratory",
+    "Hospital outpatient laboratory or hospital coagulation service",
+    "Specialty hematology clinic (ordered by hematologist)",
+    "Academic medical center laboratory performing specialized hemostasis testing"
+  ]
+}

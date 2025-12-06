@@ -1,0 +1,37 @@
+{
+  "code": "C2635",
+  "short_description": "\"Brachytx, non-str, HA, P-103\"",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "HCPCS code C2635 describes a brachytherapy radioactive source supply: non‑stranded (loose) Palladium‑103 (Pd‑103) brachytherapy seed, reported per individual source. It is used when the treatment facility supplies the Pd‑103 seeds for permanent interstitial brachytherapy (commonly prostate seed implantation) and is billed in addition to the procedural code for implantation.",
+  "clinical_context": "Permanent interstitial brachytherapy with low‑energy radionuclides such as Pd‑103 is performed to deliver a high, localized radiation dose to a tumor while sparing surrounding normal tissues. The service is used primarily for localized prostate cancer and occasionally for small, discrete tumors in other anatomic sites where permanent seed implantation is appropriate. The facility supplies the radioactive sources while the radiation oncologist/urologist performs the placement and documents dosimetry and treatment planning.",
+  "common_use_cases": [
+    "Transperineal permanent seed implantation for localized prostate adenocarcinoma using Pd‑103 loose (non‑stranded) seeds.",
+    "Small ocular or peri‑ocular tumor (e.g., choroidal melanoma) where Pd‑103 seeds are chosen for dosimetric reasons and supplied as loose sources.",
+    "Interstitial seed implantation for limited soft‑tissue or head/neck lesions when Pd‑103 is the selected isotope and loose seeds are used."
+  ],
+  "example_scenarios": [
+    "A 65‑year‑old man with low‑risk, localized prostate adenocarcinoma (Gleason 6, PSA 6.5 ng/mL) undergoes transperineal permanent seed brachytherapy. The hospital supplies 80 Pd‑103 non‑stranded seeds; C2635 is billed per seed supplied in addition to the implantation CPT code.",
+    "A 58‑year‑old patient with a small choroidal melanoma undergoes plaque/seed placement using Pd‑103 loose seeds selected for their energy characteristics. The radiation center bills C2635 for each loose Pd‑103 source provided to the operating suite.",
+    "A 70‑year‑old with a solitary recurrent soft‑tissue tumor of the head and neck is treated with interstitial permanent seed implantation; Pd‑103 loose sources are used and inventory/lot details are documented and billed using C2635 per source."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate (most common indication)",
+    "C69.3 - Malignant neoplasm of choroid (ocular tumors where plaque/seeds may be used)",
+    "C44._ - Selected malignant neoplasms of skin (small localized lesions sometimes treated with brachytherapy)",
+    "C01‑C14 / site‑specific head and neck malignancies (selected small lesions suitable for interstitial brachytherapy)"
+  ],
+  "billing_considerations": "C2635 is typically billed per individual source supplied — verify payer guidance whether the code is billed per seed or per package. The radioactive source supply is generally billed separately from the physician procedure CPT (e.g., 55873 for prostate seed implantation) and may be payable under OPPS or carrier-specific rules. Common pitfalls: failing to report the number of sources (units), not documenting isotope and activity, billing seeds without a corresponding documented implantation procedure (may be denied as not medically necessary), or attempting to bundle the device/supply into the procedure when the payer requires separate reporting. Some payers require prior authorization or limit reimbursement to specific radionuclides or settings. If the facility discards unused portion of a multi‑unit supply, check payer rules about reporting discarded units (e.g., JW) — not all payers allow JW for radioactive sources. Also confirm current Medicare pass‑through or APC status as this can change and affects payment.",
+  "documentation_requirements": "Medical record must include: diagnosis supporting medical necessity; written treatment plan and dosimetry (pre‑implant planning), signed consent; operative/procedure note documenting seed implantation and number of seeds implanted; radioactive source details — isotope (Pd‑103), activity per source (mCi), total activity, lot/serial numbers and manufacturer, inventory log (receipt and disposal if applicable), radiation safety documentation and license, and billing record showing number of units billed. For payer audits include correspondence with radiation safety officer and justification for isotope choice if nonstandard.",
+  "common_modifiers": [
+    "59 - Distinct procedural service: may be used on a related procedure when payer requires separate identification that the source supply/service is distinct from other billed services (use sparingly and per payer guidance).",
+    "TC/26 - For associated radiation therapy CPTs, TC (technical) and 26 (professional) modifiers may be used on CPT procedure components; C2635 itself typically represents a supply and is reported without 26/TC, but documentation must align with which component is billed.",
+    "JW - Drug/biological amount discarded: some facilities attempt to report discarded radioactive sources or unused activity under JW; verify payer policy — many payers do not accept JW for radioactive sources.",
+    "GA/GY - Use when an item/service requires prior authorization and an exception or denial or when service is expected to be non‑covered per payer rules (follow payer-specific rules)."
+  ],
+  "frequency_limitations": "There is no universal numeric frequency limit for C2635 — limits depend on medical necessity (number of seeds must match planning/dosimetry) and payer coverage policies. Medicare and commercial payers may require prior authorization for brachytherapy supplies or limit payment to specific clinical indications (e.g., localized prostate cancer). Payment and pass‑through/APC status can change periodically; verify current OPPS/ASC/Carrier edits and local coverage determinations (LCDs) before billing.",
+  "typical_settings": [
+    "Hospital outpatient department (OPPS) — during operative implantation or outpatient radiation oncology procedures",
+    "Ambulatory surgical center (ASC) when permanent seed implantation is performed in that setting and payer allows billing for radioactive sources",
+    "Free‑standing radiation oncology centers or urology clinics that supply seeds for in‑office or OR implant procedures"
+  ]
+}

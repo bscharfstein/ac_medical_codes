@@ -1,0 +1,40 @@
+{
+  "code": "0137U",
+  "short_description": "Palb2 mrna seq alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0137U is a PLA (proprietary laboratory) molecular diagnostic code that describes sequencing analysis of PALB2 mRNA to evaluate transcript-level effects (for example, to detect aberrant splicing or altered transcript structure). The service covers laboratory extraction of RNA from an appropriate specimen, reverse transcription, sequencing of PALB2 transcripts, and analytic/clinical interpretation of results.",
+  "clinical_context": "PALB2 (partner and localizer of BRCA2) is a gene associated with hereditary breast and pancreatic cancer risk; mRNA sequencing is performed when DNA-level testing identifies a variant that may affect splicing (e.g., intronic or near-exon variants) or when transcript-level confirmation is needed to clarify pathogenicity. The test helps reclassify variants of uncertain significance (VUS), guide clinical management (surveillance, risk-reducing options), and inform cascade testing of family members.",
+  "common_use_cases": [
+    "Evaluation of a DNA-identified PALB2 variant suspected to alter splicing (e.g., intronic variant near exon-intron boundary) to determine its effect on transcript structure.",
+    "Follow-up testing for a PALB2 variant of uncertain significance (VUS) to obtain functional evidence for reclassification.",
+    "Investigation of suspected hereditary breast cancer when DNA testing is negative/inconclusive but clinical suspicion remains and RNA testing may reveal cryptic splice defects.",
+    "Clarification of transcript consequences prior to clinical decision-making (surgical planning, targeted therapy, or intensified surveillance)."
+  ],
+  "example_scenarios": [
+    "A 42-year-old woman with early-onset breast cancer had germline DNA testing showing a PALB2 c.3113-7T>G variant of uncertain significance. PALB2 mRNA sequencing is ordered to determine whether the variant causes exon skipping or abnormal transcripts that would support pathogenic classification.",
+    "A 36-year-old patient with a strong family history of breast and pancreatic cancer has a novel intronic PALB2 variant found on panel testing. The laboratory performs PALB2 mRNA sequencing from blood-derived RNA to assess for aberrant splicing and assist genetic counseling.",
+    "A patient with a borderline splice-site change in PALB2 on DNA testing and discordant in-silico predictions undergoes mRNA sequencing to provide experimental evidence for or against a splice-altering effect before recommending prophylactic surgery."
+  ],
+  "related_diagnoses": [
+    "Z15.01 — Genetic susceptibility to malignant neoplasm of breast",
+    "Z80.3 — Family history of malignant neoplasm of breast",
+    "C50.9 — Malignant neoplasm of breast, unspecified",
+    "Z15.09 — Genetic susceptibility to other malignant neoplasms (use for non-breast hereditary cancer suspicion)",
+    "R97.2 — Elevated tumor markers (used sometimes when tumor profiling leads to germline follow-up)"
+  ],
+  "billing_considerations": "0137U is a PLA/molecular laboratory code and typically billed by the performing laboratory. Payers may require prior authorization and documentation of medical necessity (e.g., prior DNA testing results, clinical indication). Common denials arise from lack of documentation that the test is likely to change management, or when payers expect multi-gene panel codes rather than single-gene RNA testing. Check payer policy for whether RNA reflex testing is covered and whether the test should be reported with other molecular codes (avoid unbundled reporting of overlapping services). Some payers may require the ordering provider to document prior genetic counseling. If the laboratory is acting as a reference lab, modifier 90 (reference lab) may be required by some payers.",
+  "documentation_requirements": "Order with clinical indication and sign-off by an authorized provider; copy of prior DNA/genetic test results that prompted RNA testing; specimen source and collection date; informed consent for genetic testing if required by institution/payer; laboratory report including methods (RNA extraction, RT-PCR/sequencing platform), quality metrics, transcript results, variant interpretation using ACMG/AMP (or lab-specific) criteria, and clinical interpretation/recommendation; documentation of genetic counseling or plan for result disclosure as applicable.",
+  "common_modifiers": [
+    "90 — Reference laboratory (use when a referring laboratory or facility sends specimen to another laboratory for testing and payer requires this modifier).",
+    "26 — Professional component (rare; use only if billing physician separately documents professional interpretation distinct from lab billing and payer accepts split billing).",
+    "TC — Technical component (rare; used if the facility bills the technical component separately and payer allows split billing between technical and professional services).",
+    "59 — Distinct procedural service (use cautiously and only when required to indicate a separate and distinct service performed the same day; avoid inappropriate use that could trigger audits)"
+  ],
+  "frequency_limitations": "There is no universal national frequency limit specific to 0137U; coverage and allowable frequency vary by payer and local coverage determinations. In practice, RNA testing for a given variant is typically a one-time diagnostic/follow-up test unless new clinical information emerges. Many payers require demonstration that prior DNA testing was performed and that RNA testing is medically necessary before approving repeat testing.",
+  "typical_settings": [
+    "Reference molecular diagnostic laboratories (commercial or academic)",
+    "Hospital or health-system molecular pathology laboratories",
+    "Specialty genetic testing centers and university diagnostic labs",
+    "Outpatient clinics that collect specimens and send to centralized labs (oncology/genetics)"
+  ]
+}

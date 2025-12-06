@@ -1,0 +1,38 @@
+{
+  "code": "86985",
+  "short_description": "Split blood or products",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 86985 describes the blood bank service of splitting a unit of whole blood or a blood component into smaller aliquots or separate bags (pediatric or multiple aliquots) for transfusion or storage. The code represents the physical preparation and labeling of split blood products performed by a transfusion service or blood bank technologist prior to transfusion.",
+  "clinical_context": "Splitting blood products is performed when a full unit is not appropriate for a single transfusion (for example, neonatal or pediatric patients who require small-volume aliquots) or when one donor unit is allocated for use by more than one recipient (subject to safety and compatibility rules). It supports safe, efficient use of limited blood resources and helps tailor transfusions to patient size and clinical needs.",
+  "common_use_cases": [
+    "Preparing pediatric aliquots from a unit of packed red blood cells for neonatal or infant transfusion",
+    "Dividing a platelet or plasma unit into multiple smaller-dose bags when institution protocol allows",
+    "Creating split units to accommodate dose-sparing in rare-donor or in limited inventory situations"
+  ],
+  "example_scenarios": [
+    "A 2-week-old premature infant (neonatal anemia) requires a 15 mL/kg packed red blood cell transfusion. The hospital blood bank splits an adult PRBC unit into several small aliquots for multiple neonatal transfusions over time — CPT 86985 is reported for the split preparation.",
+    "An oncology patient with transfusion needs during chemotherapy has smaller-volume transfusions ordered. The blood bank splits a unit to provide two separate, appropriately sized aliquots for two same-day transfusions.",
+    "A surgical department requests two 100 mL aliquots from a single platelet/plasma donation to transfuse two different pediatric patients during the same operative billing episode; the blood bank documents preparation of split products."
+  ],
+  "related_diagnoses": [
+    "D62 - Acute posthemorrhagic anemia",
+    "D64.9 - Anemia, unspecified",
+    "D63.1 - Anemia in chronic kidney disease",
+    "P61.9 - Neonatal anemia, unspecified",
+    "D50.9 - Iron deficiency anemia, unspecified"
+  ],
+  "billing_considerations": "Payers often consider split-unit preparation part of the overall transfusion or blood bank service; some payers bundle it with other blood bank procedures or transfusion administration and may not reimburse separately. Verify payer policy: commercial plans and Medicare contractors can differ on separate-payment allowances. Common denials arise from lack of medical necessity (no indication documented for splitting), missing blood bank records (unit numbers, aliquot volumes), or when the service is considered included in the charge for the transfusion administration or component charge. Check NCCI edits and local coverage determinations (LCDs) for bundling rules. If billing separately, ensure the service is not already included in any billed blood product HCPCS/CPT codes and use appropriate place-of-service and revenue codes when filing UB-04/837I claims.",
+  "documentation_requirements": "Medical record must include: physician order specifying need for split/unit aliquoting and indication (e.g., neonatal transfusion), documentation of donor unit ID(s), dates/times of split preparation, aliquot volumes, unique identifiers for each aliquot bag, compatibility testing results and crossmatch/antibody screen if applicable, name/credentials of blood bank technologist, and transfusion consent (when applicable). Laboratory logs and blood bank worksheets should be retained to substantiate billing and traceability.",
+  "common_modifiers": [
+    "TC (Technical Component) — when only the technical component is being billed by the performing facility/lab, if payer allows separate TC billing",
+    "26 (Professional Component) — rarely used, only when a distinct professional interpretation or supervisory component is billed separately and payer policy permits",
+    "59 (Distinct Procedural Service) — to indicate a separate, distinct procedure only if documentation supports that the split preparation is separate from other billed services and to bypass NCCI edits when appropriate"
+  ],
+  "frequency_limitations": "Many payers require clear medical necessity for each split event and may limit separate payment to once per donor unit or per aliquot prepared; Medicare Administrative Contractors (MACs) and commercial carriers vary in whether they permit separate payment at all. Facilities should check payer-specific policies and local coverage articles — medical necessity must be documented (e.g., neonatal requirements, multiple recipients). Rebilling for routine splitting without documented justification risks denial.",
+  "typical_settings": [
+    "Hospital blood bank / transfusion service (inpatient and hospital outpatient)",
+    "Regional or hospital-based transfusion centers",
+    "Ambulatory surgical centers or outpatient infusion centers with on-site blood bank services (when available)",
+    "Specialty pediatric hospitals / neonatal intensive care units (preparation often done in central blood bank)"
+  ]
+}

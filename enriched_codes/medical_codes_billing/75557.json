@@ -1,0 +1,40 @@
+{
+  "code": "75557",
+  "short_description": "Cardiac MRI for morph",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 75557 describes magnetic resonance imaging (MRI) of the heart performed primarily for morphological (anatomic) evaluation of cardiac structures. The service documents anatomic imaging sequences (including gated cardiac sequences) to evaluate chambers, valves, myocardium, pericardium and great vessels; it is commonly performed with or without intravenous contrast depending on the clinical question and payer rules.",
+  "clinical_context": "Cardiac MRI for morphology is used when high‑resolution anatomic detail of the heart is required beyond what echocardiography or CT can provide. It is commonly used to characterize congenital heart disease, intracardiac masses or thrombus, pericardial disease, complex valve and chamber anatomy, and structural abnormalities in cardiomyopathies. The study complements functional and flow sequences (which may be reported with separate MRI codes) and can guide diagnosis, surgical planning, and longitudinal management.",
+  "common_use_cases": [
+    "Evaluation of suspected intracardiac mass or thrombus when echocardiography is inconclusive",
+    "Anatomic assessment in patients with congenital heart disease (pre‑ or post‑operative planning)",
+    "Detailed anatomic characterization of cardiomyopathy (e.g., nonischemic vs. infiltrative processes) when additional morphologic detail is needed",
+    "Assessment of pericardial thickening, constriction, or complex pericardial anatomy"
+  ],
+  "example_scenarios": [
+    "A 45‑year‑old with a newly detected intracardiac mass on transthoracic echo: physician orders cardiac MRI morphology (75557) with contrast to differentiate tumor versus thrombus and to define attachment and extent prior to surgical consultation.",
+    "A 16‑year‑old with repaired tetralogy of Fallot undergoing surveillance imaging: cardiac MRI morphology is ordered to delineate RV outflow tract anatomy and conduit/patch anatomy for potential re‑intervention planning.",
+    "A 62‑year‑old with progressive dyspnea and left ventricular hypertrophy of unknown etiology: cardiac MRI morphology requested to evaluate for infiltrative disease (e.g., amyloid) and to characterize ventricular wall thickness and chamber relationships."
+  ],
+  "related_diagnoses": [
+    "I50.9 - Heart failure, unspecified",
+    "I42.9 - Cardiomyopathy, unspecified",
+    "Q21.1 - Atrial septal defect",
+    "I31.9 - Disease of pericardium, unspecified",
+    "R94.31 - Abnormal results of cardiac imaging (used as supporting indication when appropriate)"
+  ],
+  "billing_considerations": "Verify payer-specific CPT descriptor and policy before billing. 75557 may be reported with professional (26) and technical (TC) components where applicable; many payers require preauthorization and have specific medical‑necessity criteria for cardiac MRI. Check for bundling/ordering rules with other cardiac MRI CPTs (e.g., flow/velocity mapping or perfusion/viability codes) — some sequences are reported separately while others may be considered inclusive; follow CPT guidance and local NCCI edits. Common denial reasons include inadequate documentation of medical necessity, use of incorrect cardiac MRI code for the performed sequences, missing authorization, and incorrect component billing (billing both 26 and TC when the payer expects a global facility charge). If contrast is used, confirm payer rules for billing contrast agent HCPCS; some payers bundle the contrast into the global MRI payment.",
+  "documentation_requirements": "The medical record should include: a signed order with a clear clinical indication and relevant history; prior imaging or tests that justify MRI (e.g., inconclusive echo); documentation of informed consent for contrast if used; details of MRI technique (gating method, sequences performed, contrast agent and dose when applicable); a final signed radiology/cardiac MRI report with measurements, description of findings relevant to the indication, and comparison to prior exams; technologist and interpreting physician identification and dates. Retain images consistent with facility and payer retention policies.",
+  "common_modifiers": [
+    "26 (Professional component) - use when billing only the physician interpretation/report",
+    "TC (Technical component) - use when billing only facility/equipment/technologist portion",
+    "59 (Distinct procedural service) - use cautiously and only if an unrelated distinct service is performed on the same day; ensure documentation supports distinctness",
+    "GA/GY (payer‑specific) - GA for documented preauthorization absence when required by payer; GY if item/service statutorily noncovered (follow payer rules)"
+  ],
+  "frequency_limitations": "There is no single national Medicare frequency edit specific to 75557, but many payers require medical necessity documentation for repeat studies and may deny routine surveillance scans without interval change or specific clinical justification. Local Coverage Determinations (LCDs) or national medical policies commonly impose prior authorization and define acceptable indications (congenital anomalies, masses, complex anatomy, suspected infiltrative disease). For follow‑up imaging, document clinical change or therapeutic impact to support repeat exams.",
+  "typical_settings": [
+    "Hospital outpatient radiology or cardiology MRI suite",
+    "Independent or hospital-based outpatient imaging center (ambulatory imaging center)",
+    "Academic medical center with dedicated cardiac MRI program",
+    "Large cardiology practices with access to MRI services (billing commonly through facility or contracted imaging center)"
+  ]
+}

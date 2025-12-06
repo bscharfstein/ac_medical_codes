@@ -1,0 +1,49 @@
+{
+  "code": "0299U",
+  "short_description": "Onc pan tum whl gen opt mapg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0299U is a proprietary laboratory analytic code (PLA) that identifies a clinical laboratory test performing whole-genome optical mapping–based oncologic genomic analysis. The assay is intended to detect genome-wide structural variants (large insertions/deletions, translocations, and copy number changes) and produce a comprehensive genomic map of tumor DNA to inform diagnosis, prognosis, or therapeutic decision-making in oncology.",
+  "clinical_context": "Whole-genome optical mapping is used in oncology when detection of large structural variants, complex rearrangements, or copy-number alterations is required but may be missed by short-read next-generation sequencing or conventional cytogenetics. It is used in workups of hematologic malignancies, sarcomas, and selected solid tumors where structural variants impact diagnosis, risk stratification, or eligibility for targeted therapies/clinical trials. Results can complement NGS, FISH, and karyotype testing to provide a more complete genomic characterization of a tumor.",
+  "common_use_cases": [
+    "Evaluation of hematologic malignancies with complex karyotypes (e.g., acute myeloid leukemia) where precise structural variant characterization affects prognosis and therapy selection.",
+    "Characterization of sarcomas or soft-tissue tumors suspected of having gene fusions or complex rearrangements not identified by targeted NGS panels or FISH.",
+    "Workup of solid tumors with negative/ inconclusive targeted NGS but ongoing clinical suspicion for structural rearrangements driving oncogenesis.",
+    "Pre-treatment genomic profiling to identify structural variants that may determine eligibility for clinical trials or targeted therapies.",
+    "Assessment of tumor evolution or relapse to identify newly acquired structural variants not present at diagnosis."
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with newly diagnosed acute myeloid leukemia has an inconclusive conventional karyotype due to poor mitotic index; whole-genome optical mapping (0299U) is ordered to detect cryptic translocations and large structural abnormalities to guide prognosis and transplant decisions.",
+    "A 45-year-old patient with an undifferentiated soft-tissue mass has negative targeted fusion panel and FISH; the oncology team orders whole-genome optical mapping (0299U) to search for novel or complex gene fusions that could change diagnosis and therapy.",
+    "A patient with relapsed solid tumor (previously negative NGS panel) is being evaluated for trial enrollment requiring documentation of structural rearrangement; the lab performs whole-genome optical mapping (0299U) to identify actionable structural variants."
+  ],
+  "related_diagnoses": [
+    "C92.10 - Acute myeloblastic leukemia, not having achieved remission (example frequent hematologic indication)",
+    "C49.9 - Malignant neoplasm of connective and soft tissue, unspecified (sarcoma indications)",
+    "C50.912 - Malignant neoplasm of unspecified site of right female breast (solid tumor example)",
+    "C34.90 - Malignant neoplasm of unspecified part of unspecified bronchus or lung (solid tumor example)",
+    "C71.9 - Malignant neoplasm of brain, unspecified (tumor profiling example)"
+  ],
+  "billing_considerations": "0299U is a PLA/proprietary laboratory code; many commercial payers and Medicare contractors treat such tests as advanced or new technology and may require prior authorization or consider the service investigational. Common denials arise from missing medical necessity documentation, payer policies labeling the test experimental, or use of a non-specific unlisted molecular code instead of 0299U. Do not duplicate bill with other tests that bill for the exact same service; some payers may bundle portions of genomic testing (e.g., if the payer considers parts of the analysis as professional interpretation already included). Ensure billing uses the exact PLA code rather than a generic molecular pathology code (81479 or 88399) to avoid mispricing or incorrect adjudication. Verify whether the performing lab bills as the reporting (reference) lab — if another entity collects specimen and sends to the performing lab, use modifier 90 as appropriate per payer rules.",
+  "documentation_requirements": "Medical record must include: (1) rationale/clinical indication for whole-genome structural analysis (diagnostic question, prior test limitations, or therapeutic/clinical trial eligibility), (2) relevant prior genomic/cytogenetic/FISH/NGS results showing why this test is needed, (3) specimen type and adequacy, (4) signed order by the treating physician, and (5) final laboratory report with interpreted results and clinical significance. For payer audits include prior authorization reference (if obtained), clinical notes showing how results will affect management, and pathology reports when applicable.",
+  "common_modifiers": [
+    {
+      "modifier": "90",
+      "when_to_use": "Reference (outside) laboratory performing the test when another billing provider collected the specimen and billed for the service; follow payer-specific rules."
+    },
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic laboratory test on the same specimen when necessary for validation or quality control and payer accepts repeat testing modifier."
+    },
+    {
+      "modifier": "59",
+      "when_to_use": "Distinct procedural service modifier when reporting another separately identifiable service/procedure on the same day that is not bundled; use with caution and document distinctness."
+    }
+  ],
+  "frequency_limitations": "Coverage and frequency are payer dependent. Many payers require demonstration of medical necessity and may limit testing to once per episode of care, at key diagnostic timepoints (e.g., at diagnosis or relapse), or at set intervals (commonly no more than once per 12 months unless clinically justified). Medicare Local Coverage Determinations (LCDs) and commercial policies should be checked for limits, preauthorization requirements, and whether the service is considered investigational for specific indications.",
+  "typical_settings": [
+    "Reference/Commercial molecular pathology laboratory (testing performed off-site)",
+    "Academic medical center molecular/cytogenetics laboratory",
+    "Hospital outpatient laboratory when part of comprehensive tumor profiling",
+    "Specialty oncology clinics that send specimens to a centralized testing lab"
+  ]
+}

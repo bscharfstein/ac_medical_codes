@@ -1,0 +1,39 @@
+{
+  "code": "0466U",
+  "short_description": "Crd cad dna gwas 564856 snp",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0466U describes a proprietary laboratory genomic assay that assesses coronary artery disease (CAD) risk by genotyping a genome‑wide panel of 564,856 single nucleotide polymorphisms (SNPs) to generate a polygenic risk score or CAD genetic risk metric. It represents a single, specific laboratory test (often performed by a commercial/reference lab) that returns a risk estimate or report used for clinical risk stratification or decision support.",
+  "clinical_context": "This test is used to estimate inherited genetic susceptibility to coronary artery disease beyond traditional risk factors, informing primary prevention, risk stratification, and potentially guiding intensity of lifestyle or pharmacologic interventions (for example, earlier initiation of statin therapy in high genetic risk individuals). It is typically applied in asymptomatic patients with family history or borderline conventional risk, or in patients where additional individualized risk information may change management.",
+  "common_use_cases": [
+    "Asymptomatic adult with family history of premature coronary artery disease seeking more individualized lifetime risk assessment.",
+    "Patient with intermediate 10‑year ASCVD risk (eg, borderline/near‑threshold scores) where additional genetic risk information could influence decision to start statin therapy.",
+    "Clinical research or precision‑medicine programs assessing polygenic risk contributions to CAD in cohorts.",
+    "Patients with early‑onset coronary disease with unclear monogenic causes where a polygenic burden assessment is requested as adjunct information."
+  ],
+  "example_scenarios": [
+    "A 45‑year‑old man with a father who had myocardial infarction at age 48 and an otherwise low Framingham risk score. The clinician orders the 0466U assay to quantify polygenic CAD risk to inform preventive therapy decisions.",
+    "A 52‑year‑old woman with LDL cholesterol borderline for statin initiation and an intermediate 10‑year ASCVD risk. Her clinician orders the CAD GWAS‑based SNP panel (0466U) to determine whether a high genetic risk would favor starting statin therapy.",
+    "A cardiology translational research clinic enrolls participants to correlate polygenic risk scores with coronary imaging; the lab uses 0466U to provide standardized genomic risk results for study subjects."
+  ],
+  "related_diagnoses": [
+    "Z13.6 (Encounter for screening for cardiovascular disorders)",
+    "Z82.49 (Family history of ischemic heart disease and other diseases of the circulatory system)",
+    "I25.10 (Atherosclerotic heart disease of native coronary artery without angina pectoris)",
+    "E78.5 (Hyperlipidemia, unspecified)",
+    "I20.9 (Angina pectoris, unspecified)"
+  ],
+  "billing_considerations": "0466U is a Proprietary Laboratory Analyses (PLA) code and represents a single, specific laboratory test; coverage and payment vary widely by payer. Many commercial and public payers characterize polygenic risk tests as investigational or not covered unless supported by specific medical necessity criteria — prior authorization is commonly required. Medicare/Medicaid policies may not automatically cover PLA genomic risk assays; confirm local coverage determinations. Do not bundle this code with other genetic tests that duplicate the same SNP content; duplicate testing or reporting the same analyte under multiple codes can cause denials. Common denial reasons include lack of documented medical necessity, absence of prior authorization, testing performed without appropriate informed consent or genetic counseling (if required by payer), and billing the PLA code when a different test or panel was actually performed.",
+  "documentation_requirements": "Order requisition with specific clinical indication and relevant history (eg, family history of premature CAD, borderline ASCVD risk); provider note documenting medical necessity and how results will impact management; signed informed consent if required by institution/payer for genetic testing; documentation of pre‑ or post‑test genetic counseling when indicated; laboratory report detailing methodology (GWAS platform), SNP count (564,856), algorithm/score generation, performance characteristics/validation, interpretation, and recommended clinical actions; CLIA certification of performing laboratory and specimen tracking information.",
+  "common_modifiers": [
+    "26 (Professional component) — if the professional interpretive component is billed separately by the lab/provider (rare for reference labs that bill globally).",
+    "TC (Technical component) — if the technical component (laboratory processing) is billed separately by the facility/lab.",
+    "59 (Distinct procedural service) — infrequently used to indicate a distinct testing service when multiple lab tests are performed on the same day and payer requires separation; use cautiously and per payer guidance."
+  ],
+  "frequency_limitations": "No universal frequency rule—payers typically limit repeat testing unless there is a documented change in clinical management rationale or new validated version of the assay. Many payers consider polygenic risk testing a one‑time assessment per lifetime for risk stratification; others deem it investigational and deny coverage. Always check payer policy and obtain prior authorization if required. Repeating the identical assay within a short interval without clear justification commonly triggers denials.",
+  "typical_settings": [
+    "Commercial/reference clinical molecular genetics laboratories",
+    "Hospital outpatient laboratory (send‑out specimen) or health system molecular lab",
+    "Specialty cardiology clinics or preventive cardiology programs (specimen collection on site, testing performed by reference lab)",
+    "Clinical research laboratories within academic centers (when used in study protocols)"
+  ]
+}

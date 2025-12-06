@@ -1,0 +1,40 @@
+{
+  "code": "78433",
+  "short_description": "Myocrd img pet 2rtracer ct",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78433 describes myocardial imaging using positron emission tomography (PET) performed with two radiotracers and includes the computed tomography (CT) portion used for attenuation correction/localization. It covers acquisition and interpretation of PET myocardial studies that use a two‑tracer protocol (for example, perfusion plus metabolic/viability imaging or rest and stress with distinct radiopharmaceuticals) on a PET/CT system.",
+  "clinical_context": "Myocardial PET with two radiotracers is used to evaluate myocardial perfusion and/or viability and to detect ischemia, infarction, and metabolic activity in patients with known or suspected coronary artery disease. It is often chosen when higher spatial/quantitative accuracy is needed compared with SPECT (e.g., obese patients, equivocal prior testing, pre‑revascularization viability assessment) and plays a role in risk stratification and therapeutic planning.",
+  "common_use_cases": [
+    "Evaluation of myocardial ischemia when prior noninvasive testing (stress ECG or SPECT) is equivocal or non-diagnostic",
+    "Assessment of myocardial viability (perfusions vs metabolic imaging) prior to revascularization in patients with ischemic cardiomyopathy",
+    "Rest and stress perfusion PET using different radiotracers to quantify ischemic burden and myocardial blood flow",
+    "Patients with complex coronary disease or prior CABG where high‑resolution perfusion imaging is required for management decisions"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old man with prior CABG and persistent exertional angina undergoes a PET study using a perfusion tracer for stress imaging and F‑18 FDG for metabolic viability assessment to determine whether dysfunctional segments are viable and would benefit from repeat revascularization.",
+    "A 54‑year‑old obese woman with a nondiagnostic SPECT stress test (attenuation artifacts) is referred for PET rest/stress perfusion imaging (two distinct tracer injections for rest and stress) to accurately assess ischemia.",
+    "A 70‑year‑old with ischemic cardiomyopathy and reduced LVEF undergoes PET perfusion imaging plus metabolic imaging to guide decision making about viability and potential benefit from CABG."
+  ],
+  "related_diagnoses": [
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I20.9 - Angina pectoris, unspecified",
+    "I21.4 - Non-ST elevation (NSTEMI) myocardial infarction (use when assessing extent after recent MI)",
+    "I50.9 - Heart failure, unspecified (when assessing ischemic contribution/viability)",
+    "R07.9 - Chest pain, unspecified (when used as presenting symptom prompting ischemia evaluation)"
+  ],
+  "billing_considerations": "Confirm payer policy and preauthorization requirements before performing PET myocardial studies; many commercial and Medicare contractors require documentation of prior testing and specific indications. The CT portion used solely for attenuation correction and localization is typically included in the PET code and should not be billed separately; however, if a diagnostic CT (with diagnostic contrast/diagnostic parameters) is performed, a separate CT code may be appropriate with clear documentation and payer approval. Bill radiopharmaceutical supply codes/charges (HCPCS) per payer rules. Common denials arise from lack of medical necessity documentation, missing prior testing, billing CT separately when only low‑dose attenuation CT was done, or incorrect linkage of ICD‑10 codes to the service. Verify whether the two‑tracer descriptor applies (some payers interpret rest/stress as single‑tracer repeated versus two distinct radiopharmaceuticals).",
+  "documentation_requirements": "Indication for the study and relevant clinical history (symptoms, prior tests), referring physician order, pre‑procedure consent if required, details of the tracers used (agents, doses, times), stress protocol (pharmacologic or exercise) and agent/duration, image acquisition parameters and CT attenuation technique, comparison to prior imaging if available, structured interpretation/report with findings and impression, and the interpreting physician’s signature and credentials. If a diagnostic CT is performed, document diagnostic intent and technical parameters.",
+  "common_modifiers": [
+    "26 - Professional component (use when reporting only physician interpretation and not technical component)",
+    "TC - Technical component (use when reporting only the technical portion/equipment and technologist services)",
+    "59 (or X{EPS}RA variants) - Distinct procedural service (use cautiously to indicate a separate, distinct service when appropriate and supported by documentation)",
+    "76/77 - Repeat procedure by same/another physician (when the study is repeated the same day or at different times for a clinical reason)",
+    "52 - Reduced services (when a limited or incomplete study is performed and properly documented)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers may require documentation of prior noninvasive testing or specific clinical indications and may limit repetition of PET myocardial studies to situations with a new clinical change. Frequency limits vary by LCD/MAC and commercial policy — preauthorization is commonly required for PET myocardial imaging and repeat imaging without interval clinical change is frequently denied.",
+  "typical_settings": [
+    "Hospital outpatient imaging center (hospital outpatient department)",
+    "Freestanding PET/CT imaging center accredited for cardiac PET",
+    "Academic medical center/cardiology imaging lab"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "77290",
+  "short_description": "Set radiation therapy field",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77290 represents the professional/technical service of setting up radiation therapy fields prior to delivery of treatment. It covers activities required to define and position the treatment fields (including patient immobilization, placement of marks/tattoos, and portal verification steps) so that prescribed radiation is accurately delivered to the target while minimizing dose to normal tissues. This code is typically reported per field or per setup as specified by payer policy.",
+  "clinical_context": "Field setup is performed as part of radiation therapy for malignancies (definitive, adjuvant or palliative) and some benign conditions where precise targeting is required. Accurate field setup ensures reproducible patient positioning and verification of beam geometry relative to the treatment plan, playing a critical role in both curative-intent treatments (e.g., head/neck, breast, lung cancers) and palliative treatments (e.g., painful bone metastases). It is integral to safe delivery of fractionated therapy and to reducing geographic misses and normal tissue complications.",
+  "common_use_cases": [
+    "Initial setup for a new treatment course to define and verify one or more radiation fields after simulation and planning",
+    "Setup for an additional boost field distinct from primary fields (e.g., tumor bed boost after whole-breast tangents)",
+    "Re-setup and verification after a significant anatomic change (weight loss, tumor shrinkage, new immobilization device)",
+    "Per-field verification when separate treatment fields require individual positioning and portal checks prior to delivery"
+  ],
+  "example_scenarios": [
+    "A 62-year-old woman with left-sided breast cancer who completed CT simulation and planning; the therapist performs and documents the setup of two tangential fields (immobilization, tattoos, field borders and portal images) prior to each treatment fraction.",
+    "A 55-year-old man with locally advanced non-small cell lung cancer requires a separate boost field to a nodal target; the radiation therapist performs a distinct setup and portal verification for the boost field prior to delivery.",
+    "A 70-year-old patient with painful metastasis to the right femur receives palliative radiotherapy; the radiation team creates and documents an immobilization and setup for the single treatment field and acquires verification images before treatment."
+  ],
+  "related_diagnoses": [
+    "C50.912 - Malignant neoplasm of unspecified site of left female breast",
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung, unspecified",
+    "C61 - Malignant neoplasm of prostate",
+    "C71.9 - Malignant neoplasm of brain, unspecified",
+    "C79.51 - Secondary malignant neoplasm of bone"
+  ],
+  "billing_considerations": "Payers vary in how they reimburse and define 77290. Common considerations: many insurers bundle field setup/portal verification into the primary radiation delivery codes (77401–77416) or into simulation codes (77261–77263) unless documentation supports separate, distinct setup per field. Medicare and commercial payers may limit billing to one initial setup per course unless there is documented change or medical necessity for additional setups. Lack of clear documentation tying the billed setup to a distinct field or to a change in treatment plan is a common denial reason. Confirm whether the payer requires separate reporting or considers the service included in technical components of treatment delivery; some payers require modifier usage to indicate professional vs technical component or laterality.",
+  "documentation_requirements": "Medical record must include the treating radiation oncologist's order/prescription for the fields, description of the field(s) (field borders, gantry/collimator angles, energy, any apertures), immobilization devices used, setup/positioning notes, date/time of setup, verification images (portal/CBCT) with interpretation or verification by qualified personnel, indication of which field(s) were set up (if multiple), and medical necessity justification if multiple/repeat setups are billed during a course of therapy. Staff performing the setup should be identified in the record and any changes to the plan should be documented and signed.",
+  "common_modifiers": [
+    "26 - Professional component (when split-billing professional interpretation/verification separate from technical component)",
+    "TC - Technical component (when billing only the technical portion of the service)",
+    "RT - Right side (when laterality tracking is required by payer)",
+    "LT - Left side (when laterality tracking is required by payer)",
+    "59 - Distinct procedural service (when the setup is separate and distinct from another billed service; use cautiously and only if documentation supports)"
+  ],
+  "frequency_limitations": "Most payers recognize one initial setup per course of radiation without special justification; additional setups typically require documented clinical change (e.g., new immobilization, re-simulation, anatomic change) and medical necessity documentation. Medicare contractors and many commercial payers may deny repeated per-field setup claims when they deem the work included in daily treatment delivery codes; check local payer policy for limits and for whether the code is reported per field, per day, or per course.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Free-standing radiation oncology center / cancer center",
+    "Academic medical center radiation therapy clinic",
+    "Ambulatory care facility where radiation therapy is provided (when permitted)"
+  ]
+}

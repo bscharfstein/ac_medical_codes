@@ -1,0 +1,41 @@
+{
+  "code": "90746",
+  "short_description": "Hepb vaccine 3 dose adult im",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 90746 describes the Hepatitis B vaccine (adult formulation) administered intramuscularly as part of a 3-dose series. This is the product code used to report the vaccine itself (not the administration) when documenting and billing for an adult Hepatitis B immunization according to the standard 3-dose schedule.",
+  "clinical_context": "Hepatitis B vaccination prevents infection with hepatitis B virus (HBV), which can cause acute and chronic liver disease, cirrhosis, and hepatocellular carcinoma. The vaccine is given to susceptible adults based on risk factors (e.g., healthcare personnel, dialysis patients, people with multiple sexual partners) and public health recommendations; completing the 3-dose series (commonly 0, 1, 6 months) confers long-term protection for most recipients.",
+  "common_use_cases": [
+    "Routine adult immunization for previously unvaccinated adults who have risk factors for HBV or as part of catch-up immunization.",
+    "Vaccination of healthcare workers, emergency responders, or other employees with occupational exposure risk to blood/body fluids.",
+    "Immunization for patients with end-stage renal disease (dialysis) or other conditions for which payers/ACIP recommend Hepatitis B immunization.",
+    "Post-exposure prophylaxis when indicated (vaccine given in conjunction with immune globulin per public health guidance).",
+    "Vaccination offered during preventive or travel medicine visits when patient history indicates susceptibility to HBV."
+  ],
+  "example_scenarios": [
+    "A 28-year-old nurse who has never completed the Hep B series receives the first dose; the clinic bills CPT 90746 for the vaccine product and an appropriate administration code for the injection.",
+    "A 55-year-old patient on maintenance hemodialysis is started on the Hepatitis B 3-dose adult series; each visit the clinic bills 90746 for the vaccine product (with documentation of indication for dialysis).",
+    "A 35-year-old male with a recent needlestick exposure receives Hepatitis B vaccine as part of post-exposure management (along with immune globulin if indicated); 90746 is billed for the vaccine dose given."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization",
+    "Z20.9 - Contact with and (suspected) exposure to unspecified communicable disease (use as appropriate for exposure situations)",
+    "N18.6 - End stage renal disease (indication for vaccine coverage by some payers/Medicare Part B)",
+    "D66 - Hereditary factor VIII deficiency (example of bleeding disorder which may increase priority for vaccination)",
+    "Z71.89 - Other specified counseling (e.g., vaccine counseling documented in the chart)"
+  ],
+  "billing_considerations": "90746 is the vaccine product code only — you must also report the correct vaccine administration CPT code(s) on the same claim (commonly 90471 for the first vaccine administration and 90472 for each additional vaccine administration given at the same encounter; verify current CPT guidance and payer rules). Many payers (and state immunization registries) require reporting vaccine NDC, manufacturer, lot number, and CVX code on the claim or in electronic data submissions. Medicare coverage: Hepatitis B vaccine may be covered under Medicare Part B for certain high-risk beneficiaries (e.g., ESRD, hemophilia, health care personnel) and otherwise under Part D — verify beneficiary coverage before billing. Common denials arise from missing administration codes, missing NDC/lot/manufacturer data, incorrect payer (billing to Part B when Part D is primary), lack of documented medical necessity for non-routine indications, or duplicate billing for the product.",
+  "documentation_requirements": "Document patient consent, clinical indication/medical necessity or that this is routine immunization, vaccination date, vaccine product (brand/manufacturer), lot number, expiration date, dose (e.g., 10 mcg), route (IM), anatomical site (e.g., left deltoid), name/title of person who administered the vaccine, and counseling provided (if applicable). Record prior Hep B doses and the planned schedule for subsequent doses (dates given and due dates). For Medicare or other payers that require it, include NDC/CVX codes on the claim or in electronic reporting and upload or maintain vaccination administration records per state immunization registry rules.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable E/M service on the same day (use when a separate office visit is medically necessary and documented in addition to the vaccine administration)",
+    "59 (or X{EPSU}) - Distinct procedural service (rare for vaccine product; use only if another procedure is distinct and properly supported by documentation)",
+    "GA or GY (certification-related) - GA to indicate an ABN signed if service is expected to be denied by Medicare, GY when provider expects the service is not covered (follow payer and local rules)"
+  ],
+  "frequency_limitations": "Standard adult Hepatitis B vaccine is typically a 3-dose series (0, 1, 6 months) — payers generally expect adherence to series dosing and may limit payment to those medically indicated; boosters are not routinely recommended for immunocompetent adults. Medicare Part B coverage is limited to beneficiaries meeting high-risk criteria — other beneficiaries may have coverage under Part D. Some payers require prior authorization or have age/indication limits; check individual payer policies for frequency and coverage rules.",
+  "typical_settings": [
+    "Physician office / primary care clinic",
+    "Public health clinics / community vaccination sites",
+    "Hospital outpatient clinics and emergency departments (for post-exposure or occupational exposures)",
+    "Dialysis centers (on-site vaccination for ESRD patients)",
+    "Occupational health clinics / urgent care centers"
+  ]
+}

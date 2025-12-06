@@ -1,0 +1,39 @@
+{
+  "code": "0460U",
+  "short_description": "Onc whl bld/bucc rtpcr 24gen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0460U is a proprietary laboratory test code for a 24-gene reverse transcription PCR (RT‑PCR) panel performed on whole blood or buccal (cheek) specimens to generate an oncology-related gene expression profile. The service covers laboratory processing, RT‑PCR amplification and quantitation of the specified 24 genes, and delivery of a report that interprets the gene expression signature in the context of the test’s intended oncologic use.",
+  "clinical_context": "This assay is used to obtain molecular gene-expression information to support oncologic risk stratification, prognostic assessment, or therapeutic decision-making when tumor tissue is unavailable or when a blood/buccal-based signature is specifically indicated. It may be offered as a non-invasive alternative or adjunct to tissue-based molecular testing and is intended to inform clinicians about disease biology, likelihood of recurrence, or potential need for systemic therapy depending on the test’s validated clinical claims.",
+  "common_use_cases": [
+    "Prognostic risk stratification for a patient with newly diagnosed cancer when tumor tissue is unavailable or inadequate for tissue-based profiling",
+    "Monitoring or surveillance in a patient with a history of malignancy where a blood/buccal gene‑expression signature is used to help detect recurrence or guide follow-up intensity",
+    "Adjunct molecular information to guide adjuvant therapy decisions in oncology when the treating team uses a validated circulating/buccal gene panel for management decisions",
+    "When a physician orders a proprietary 24‑gene RT‑PCR panel offered by a CLIA-certified laboratory as part of a personalized oncology evaluation"
+  ],
+  "example_scenarios": [
+    "A 63-year-old woman with newly diagnosed invasive breast carcinoma but insufficient tumor tissue for standard genomic assays; the oncologist orders a whole‑blood 24‑gene RT‑PCR panel to obtain additional prognostic information to discuss adjuvant chemotherapy.",
+    "A 58-year-old man previously treated for colorectal cancer with rising tumor markers but no radiographic evidence of disease; the clinician orders the 24‑gene blood RT‑PCR panel as part of an investigational surveillance strategy to assess molecular recurrence risk.",
+    "A 47-year-old patient with suspected hereditary or molecular subtype questions where a buccal swab–based 24‑gene expression assay is requested because prior tissue sampling was non-diagnostic and the test laboratory offers a validated buccal specimen workflow."
+  ],
+  "related_diagnoses": [
+    "C50.9 — Malignant neoplasm of breast, unspecified",
+    "C18.9 — Malignant neoplasm of colon, unspecified",
+    "C34.90 — Malignant neoplasm of unspecified bronchus or lung, unspecified",
+    "C79.9 — Secondary malignant neoplasm of unspecified site",
+    "Z85.* — Personal history of malignant neoplasm (used when monitoring/surveillance)"
+  ],
+  "billing_considerations": "0460U is a proprietary laboratory (PLA/Category III style) test code and payer coverage is frequently variable; many commercial payers and Medicare contractors require prior authorization and/or consider the assay investigational unless supported by an LCD. The performing CLIA-certified laboratory is typically the billing provider; avoid duplicate billing for substantially similar gene panels (bundling) and ensure the correct PLA code is used rather than generic molecular panel codes. Common denial reasons include lack of documented medical necessity, use of an inappropriate diagnosis code, missing or incorrect CLIA billing information, and billing when the test is considered investigational by the payer.",
+  "documentation_requirements": "Medical record must contain a signed order for the specific 24‑gene test, clear clinical indication and rationale for testing (how results will affect management), specimen type and collection details (whole blood or buccal), pathology/tumor history when applicable, laboratory accession and report including methodology, gene list, results and interpretation, and documentation of informed consent for genetic testing if required by state law or the lab’s policy.",
+  "common_modifiers": [
+    "90 — Reference laboratory billing (used by some payers when another provider furnishes the technical component; payer-specific rules apply and many payers discourage or disallow 90)",
+    "91 — Repeat clinical diagnostic laboratory test (used when the same test is repeated on the same day for verification; only apply per payer rules)",
+    "59 or -XU — Rarely used to indicate distinct procedural service when billing alongside another unrelated service, only if truly distinct and supported by documentation"
+  ],
+  "frequency_limitations": "Coverage and frequency limits are payer-dependent. Many payers limit proprietary gene-expression panels to a single test per diagnosis or once per defined time period (for example, once per lifetime or once per 12 months) unless a clear clinical change supports repeat testing. Prior authorization and demonstration that results will change management are commonly required to establish medical necessity.",
+  "typical_settings": [
+    "CLIA-certified commercial reference laboratory (test performed and billed by the reference lab)",
+    "Hospital or health-system molecular pathology/laboratory with send-out or in‑house RT‑PCR capability",
+    "Outpatient oncology or physician office (specimen collection and send-out to performing lab)",
+    "Specialty diagnostic laboratories that provide remote testing services and reporting to treating clinicians"
+  ]
+}

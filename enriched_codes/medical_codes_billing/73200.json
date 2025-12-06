@@ -1,0 +1,42 @@
+{
+  "code": "73200",
+  "short_description": "Ct upper extremity w/o dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 73200 describes a computed tomography (CT) scan of the upper extremity performed without intravenous contrast material. The service includes acquisition of axial CT images (and reconstructions as appropriate) of the specified anatomic portion(s) of the upper extremity to evaluate bony structures and related pathology.",
+  "clinical_context": "CT of the upper extremity without contrast is performed when high-resolution cross-sectional imaging of bones, joints, and complex anatomy is needed — for example to evaluate fractures not clearly seen on radiographs, assess fracture displacement or comminution, plan surgical fixation, evaluate hardware, or detect bony lesions. It is less sensitive than MRI for soft-tissue/marrow abnormalities but superior for detailed bony architecture and surgical planning.",
+  "common_use_cases": [
+    "Evaluation of complex or intra-articular fractures (wrist, elbow, shoulder) when radiographs are inconclusive",
+    "Preoperative planning for fracture fixation, corrective osteotomy, or hardware placement",
+    "Assessment of suspected nonunion or malunion and evaluation of existing hardware",
+    "Detection and characterization of small or occult fractures (e.g., scaphoid) after negative or equivocal x-rays",
+    "Characterization of cortical bony lesions or traumatic bone fragments"
+  ],
+  "example_scenarios": [
+    "A 35-year-old male falls on outstretched hand, has wrist pain and swelling; plain x-rays are inconclusive for scaphoid fracture — CT 73200 is ordered to detect an occult scaphoid fracture and define fragment displacement.",
+    "A 62-year-old female with prior ORIF of distal radius presents with persistent pain and decreased function; radiographs suggest possible hardware loosening — CT 73200 is obtained to evaluate hardware position and bony healing.",
+    "A 45-year-old patient with a displaced intra-articular proximal humerus fracture on x-ray requires detailed preoperative planning; a non-contrast CT 73200 is used to assess fracture lines and comminution for surgical approach."
+  ],
+  "related_diagnoses": [
+    "S52.501A — Unspecified fracture of lower end of right radius, initial encounter for closed fracture",
+    "S62.001A — Fracture of scaphoid bone of right wrist, initial encounter for closed fracture",
+    "M25.511 — Pain in right shoulder",
+    "M79.641 — Pain in right hand",
+    "M86.671 — Osteomyelitis of humerus"
+  ],
+  "billing_considerations": "73200 is the code for CT upper extremity performed without contrast; if CT is performed with IV contrast report 73201, and if both without and with contrast are performed report 73202. Radiology services may be split into professional (modifier 26) and technical (modifier TC) components when applicable. Use laterality modifiers (RT/LT) per payer policy; do not use modifier 50 for CT — report RT/LT instead. Common denials occur for lack of documented medical necessity (e.g., no prior x-rays when required by payer policy), missing prior authorization when required, or billing 73200 when contrast-enhanced study codes are more appropriate. Verify local coverage determinations (LCDs) for specific documentation or prior authorization rules. Avoid unbundling: if additional CT services (e.g., CT angiography) are performed, bill appropriate CTA codes rather than attempting to append unrelated CT codes.",
+  "documentation_requirements": "Medical record must include: clinical indication (signs/symptoms and suspected diagnosis), relevant history (trauma details, prior surgeries/hardware), prior imaging and why CT is needed (e.g., inconclusive x-rays), anatomic area scanned (e.g., wrist, elbow), technique specifying 'without IV contrast,' date/time, comparison studies if available, signed radiology report with findings and impression, and any pre-authorization number if required by the payer.",
+  "common_modifiers": [
+    "26 — Professional component (use when billing only the physician interpretation separate from the technical component)",
+    "TC — Technical component (use when billing only the technical portion, e.g., facility owns the equipment)",
+    "RT / LT — Right or left side (use to indicate laterality per payer rules)",
+    "59 — Distinct procedural service (rare; only when a separate, distinct CT service to a different anatomic region or distinct service is performed and documentation supports separate service)",
+    "76 / 77 — Repeat procedure by same/different physician (use when a repeat non-contrast CT is medically necessary during the same encounter)"
+  ],
+  "frequency_limitations": "There is no single national frequency edit for CPT 73200, but many payers (including Medicare contractors) require medical necessity documentation and may expect prior plain radiographs before advanced imaging; some payers require prior authorization for CT imaging. Repeated CT scans without clear clinical indication (e.g., within a short interval without new symptoms) are commonly denied. Check the payer's LCD/NCD and prior authorization rules for CT frequency and necessity requirements.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding outpatient imaging center",
+    "Emergency department imaging suite",
+    "Office-based imaging (physician office with CT capability)"
+  ]
+}

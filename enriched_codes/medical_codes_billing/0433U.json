@@ -1,0 +1,38 @@
+{
+  "code": "0433U",
+  "short_description": "Onc prst8 5 dna reg mrk pcr",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA 0433U is a proprietary molecular laboratory test that uses PCR-based methodology to evaluate a panel of five DNA-repair–related gene markers in prostate tissue (or submitted tumor DNA) to provide prognostic and/or predictive information for prostate cancer management. The report typically quantifies presence/alteration or expression of these DNA repair markers to aid in risk stratification and therapeutic decision-making.",
+  "clinical_context": "This assay is performed in the context of prostate cancer diagnosis, risk stratification, or treatment selection. Results can inform decisions such as active surveillance versus definitive local therapy, or identification of patients who may benefit from targeted therapies (for example, therapies directed at DNA-repair pathway defects). It is intended to augment pathology, PSA, and clinical stage information rather than replace standard diagnostic tests.",
+  "common_use_cases": [
+    "Newly diagnosed localized prostate adenocarcinoma to refine risk stratification and guide active surveillance vs definitive treatment.",
+    "Patients with biochemical recurrence or rising PSA to evaluate tumor biology and potential for targeted therapy.",
+    "Selection of patients for PARP inhibitor or other DNA-repair targeted therapy trials or off-label consideration, when DNA-repair defects are suspected.",
+    "Refining prognosis when conventional clinical/pathologic indicators are discordant (e.g., low-grade biopsy but concerning imaging or PSA kinetics)."
+  ],
+  "example_scenarios": [
+    "A 65-year-old man with newly diagnosed Gleason 3+4 prostate adenocarcinoma, PSA 7.8 ng/mL, and clinical stage T1c; the clinician orders the 5-gene DNA-repair PCR panel to help decide between active surveillance and definitive therapy.",
+    "A 72-year-old man with prior prostatectomy now has a rising PSA and biopsy-proven local recurrence; the oncology team orders the test on recurrent tumor tissue to assess DNA-repair marker status to determine eligibility for targeted therapy or clinical trials.",
+    "A 68-year-old patient with intermediate-risk prostate cancer and comorbidities where the treating physician wants additional molecular information to counsel the patient on the risks and benefits of radiation plus ADT versus surveillance."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "Z85.46 - Personal history of malignant neoplasm of prostate",
+    "R97.2 - Elevated prostate specific antigen [PSA]",
+    "N40.0 - Enlarged prostate with lower urinary tract symptoms (when distinguishing benign vs malignant processes may be part of workup)"
+  ],
+  "billing_considerations": "0433U is a proprietary/PLA molecular pathology assay code and payer policies vary widely. Verify payer coverage and prior authorization before testing — many commercial payers and Medicare contractors require documented medical necessity and may consider such tests investigational or limit coverage to specific indications. Ensure the performing laboratory is CLIA-certified and that the lab's billing practices follow payer requirements (some payers require the performing lab to bill under its CLIA number). Common denial reasons: lack of supporting diagnosis or documentation, test considered experimental/investigational by the payer, incorrect specimen type, and failure to obtain prior authorization. Check for local coverage determinations (LCDs) or laboratory-specific coverage policies. This code generally represents a complete test (no separate technical/ professional split for the ordering provider), but when a reference lab performs the test, use payer-specific instructions for reference lab billing (e.g., modifier 90) if applicable.",
+  "documentation_requirements": "Order must include clinical indication and relevant clinical information (PSA, biopsy/Gleason score, clinical stage). The medical record should contain the pathology/biopsy report confirming prostate adenocarcinoma (or recurrent tumor), the signed test order, specimen accession/chain-of-custody, and the laboratory report with interpretation. Documentation of how the test result will affect management (treatment decision, trial eligibility, or surveillance strategy) supports medical necessity. Maintain records of prior authorizations and patient consent if required by payer or the lab.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: used by some payers when the performing/reference lab bills separately; follow payer guidance.",
+    "91 - Repeat clinical diagnostic laboratory test: when an identical test is repeated on the same specimen or within a short interval and payer allows repetition.",
+    "NEVER 26/TC typically not applicable for standalone lab/PLA codes since the performing lab bills the global service; verify payer-specific modifier rules."
+  ],
+  "frequency_limitations": "There is no universal Medicare frequency limit specific to 0433U; frequency is payer-dependent. Many payers limit such molecular prognostic/predictive tests to one baseline test per diagnosis or per course of disease and will only allow repeat testing for new tissue specimens (new biopsy or metastatic sample) or clinically justified changes. Prior authorization is commonly required and payers may require documentation showing that results will change management.",
+  "typical_settings": [
+    "Reference clinical molecular laboratory (centralized testing facility)",
+    "Hospital outpatient laboratory (sent-out specimen processing)",
+    "Oncology clinic / physician office (specimen collection and order placement)",
+    "Pathology laboratory that coordinates tissue handling and shipment to performing lab"
+  ]
+}

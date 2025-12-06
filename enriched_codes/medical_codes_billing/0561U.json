@@ -1,0 +1,40 @@
+{
+  "code": "0561U",
+  "short_description": "Onc mrd gsa cfdna subsequent",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0561U is an HCPCS temporary (U-) code that describes a proprietary clinical laboratory assay for oncology minimal residual disease (MRD) testing using a comprehensive genomic sequencing approach on circulating cell-free DNA (cfDNA) for subsequent/follow-up monitoring. The code is used when the laboratory performs the follow-up MRD/cfDNA test (rather than the initial or baseline assay) and generally includes analytic sequencing and generation of a variant report used to assess residual disease or molecular recurrence.",
+  "clinical_context": "This assay is performed in oncology care to detect or quantify tumor-derived cfDNA (circulating tumor DNA) after initial diagnosis or therapy to monitor treatment response, detect minimal residual disease, and identify molecular recurrence or emerging resistance mutations earlier than imaging. It is used across solid tumors and some hematologic malignancies as a surveillance tool to inform clinical decision-making (e.g., continue/stop therapy, investigate progression, or order confirmatory imaging/biopsy).",
+  "common_use_cases": [
+    "Serial surveillance testing after an initial (baseline) tumor-informed or tumor-agnostic MRD cfDNA assay to monitor for molecular recurrence following curative-intent therapy.",
+    "Assessment of molecular response to ongoing systemic therapy (to detect decreasing or rising variant allele fractions indicating response or progression).",
+    "Monitoring for emergence of acquired resistance mutations during targeted therapy to guide potential therapy changes.",
+    "Post‑transplant or post‑remission monitoring in hematologic malignancies to detect early molecular relapse (when a cfDNA MRD approach is clinically validated)."
+  ],
+  "example_scenarios": [
+    "A 58-year-old patient with stage II colon adenocarcinoma who completed surgical resection and adjuvant chemotherapy; the oncologist orders a subsequent cfDNA MRD test (0561U) three months after the baseline assay to detect any molecular evidence of residual disease.",
+    "A 67-year-old patient with EGFR-mutant metastatic non–small cell lung cancer on targeted therapy; after 2 cycles of therapy a subsequent cfDNA MRD test is ordered to monitor response and check for the emergence of resistance mutations to guide next-line treatment.",
+    "A 45-year-old patient with diffuse large B-cell lymphoma in clinical remission; scheduled subsequent cfDNA MRD monitoring is performed to identify early molecular relapse prior to radiologic changes."
+  ],
+  "related_diagnoses": [
+    "C50.9 - Malignant neoplasm of breast, unspecified",
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung",
+    "C61 - Malignant neoplasm of prostate",
+    "C92.00 - Acute myeloblastic leukemia not having achieved remission (example hematologic malignant disease where MRD monitoring may apply)",
+    "C79.9 - Secondary malignant neoplasm of unspecified site (metastatic disease monitoring)"
+  ],
+  "billing_considerations": "0561U is a temporary HCPCS (U) code for a proprietary laboratory test; payers vary in coverage and reimbursement. The performing laboratory typically bills the test (global charge) to the payer under the CLIA‑regulated lab billing mechanism. Common payer requirements include evidence of prior baseline testing (if this is a subsequent test), documentation that results will affect management, and prior authorization for serial MRD testing. Frequent denials arise from insufficient documentation of medical necessity, testing performed too frequently, or billing a subsequent-code without an appropriate baseline test on record. Some payers require testing at specified intervals or limit testing to certain tumor types; overlap/bundling denials can occur when multiple broad genomic assays are billed for the same clinical episode. Check payer-specific LCDs, national coverage determinations, and commercial policies for coverage criteria and reimbursement methodology.",
+  "documentation_requirements": "Medical record must include a written order indicating the test and clinical indication (surveillance, response monitoring, suspected recurrence), diagnosis supporting medical necessity, documentation of prior baseline MRD or tumor profiling (if this is a subsequent test), date of specimen collection and specimen type (e.g., plasma cfDNA), CLIA-certified performing laboratory identity, the test report with variant allele fractions and interpretation, and clinician notes describing how results will or did affect patient management. Include consent when required by institutional policy and any prior authorization documentation.",
+  "common_modifiers": [
+    "TC - Technical component, when the performing laboratory bills only the technical component (rare for centralized proprietary labs which usually bill globally).",
+    "26 - Professional component, when an independent professional (e.g., pathologist or molecular geneticist) separately bills the interpretation/reporting component.",
+    "90 - Reference laboratory; when the ordering/testing physician bills and indicates the test was performed by an outside/reference lab (many payers prefer the performing lab to bill directly).",
+    "91 - Repeat clinical diagnostic laboratory test, used when a repeat test is performed on the same day for a valid clinical reason (use cautiously and per payer rules)."
+  ],
+  "frequency_limitations": "There is no universal national frequency limit for 0561U; frequency is payer-dependent. Many Medicare contractors and commercial payers require documentation that serial MRD testing is medically necessary and may restrict intervals (commonly monthly to quarterly) and total number of tests unless clear clinical justification is provided. Prior authorization is often required for routine surveillance testing. Tests ordered more frequently than supported by documentation or policy may be denied as not medically necessary.",
+  "typical_settings": [
+    "Reference/central commercial molecular diagnostic laboratories",
+    "Hospital outpatient laboratories (when sent to or performed by the hospital lab)",
+    "Oncology clinics and infusion centers (specimen collection with testing performed by a central lab)",
+    "Academic medical centers with molecular pathology/molecular oncology labs"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "code": "A9538",
+  "short_description": "Tc99m pyrophosphate",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9538 is an HCPCS Level II supply code that identifies the radiopharmaceutical technetium-99m (Tc-99m) pyrophosphate used for diagnostic nuclear medicine imaging. The code represents the drug/supply component (the radiotracer) administered to the patient; it does not represent the imaging acquisition or interpretation procedure, which are billed separately using CPT nuclear medicine/procedural codes.",
+  "clinical_context": "Tc-99m pyrophosphate is used as a nuclear imaging agent to localize and visualize tracer uptake in tissues — most commonly employed now for noninvasive imaging to detect transthyretin (ATTR) cardiac amyloidosis and historically for certain bone/myocardial scintigraphy indications. Its role in patient care is to provide molecular-level information to support diagnosis, guide further testing (e.g., need for biopsy/genetic testing), and help determine appropriate therapy.",
+  "common_use_cases": [
+    "Noninvasive evaluation for suspected transthyretin (ATTR) cardiac amyloidosis (planar and/or SPECT imaging of the heart).",
+    "Nuclear medicine studies where Tc-99m pyrophosphate is used as the radiotracer for myocardial or bone-related scintigraphy when clinically indicated.",
+    "When a referring clinician requires scintigraphic confirmation of cardiac amyloid deposition to avoid endomyocardial biopsy in appropriate clinical context."
+  ],
+  "example_scenarios": [
+    "An 80-year-old male with progressive dyspnea on exertion, preserved LVEF, increased LV wall thickness on echocardiogram, and low-voltage ECG — Tc-99m PYP is administered and planar/SPECT imaging is performed to evaluate for ATTR cardiac amyloidosis.",
+    "A 72-year-old female with new heart failure with preserved ejection fraction and unexplained concentric hypertrophy on echo — ordering physician requests Tc-99m PYP nuclear imaging to assess for transthyretin-related amyloid deposition prior to genetic testing.",
+    "A patient with prior non-diagnostic endomyocardial biopsy and persistent clinical suspicion for ATTR — repeat nuclear imaging using Tc-99m PYP is performed to provide additional data."
+  ],
+  "related_diagnoses": [
+    "E85.4 - Organ-limited amyloidosis (includes cardiac amyloidosis presentations)",
+    "I50.9 - Heart failure, unspecified (used when HF symptoms prompt evaluation for infiltrative cardiomyopathy)",
+    "I42.8 - Other cardiomyopathies (used when cardiomyopathy of unclear etiology is being worked up)",
+    "E85.0-E85.9 - Other/unspecified amyloidosis codes may be used depending on documentation (e.g., E85.81 if payer-specific code for ATTR is available)"
+  ],
+  "billing_considerations": "A9538 bills for the radiopharmaceutical supply only and should be submitted alongside the appropriate nuclear medicine imaging CPT codes (for planar and/or SPECT acquisition) and the interpretation. Payers vary on separate payment for radiopharmaceuticals — some bundle the agent into the facility technical fee while others reimburse it separately; check payer policy and local coverage determinations. Common denials arise from lack of documented medical necessity (e.g., no clinical suspicion of ATTR), missing linkage between the HCPCS supply code and the imaging CPT on the claim, absent NDC/lot/dose details (if required by payer), billing the radiopharmaceutical when it is included in the global package, or failing to obtain prior authorization when required. Use of national or local LCDs should be verified before billing.",
+  "documentation_requirements": "Medical record must support medical necessity: physician order with indication, relevant clinical history (symptoms, echo/ECG findings, biomarkers), documentation of informed consent if required, dose administered (activity in mCi), route, date/time of administration, lot number and manufacturer, NDC if requested, name of radiopharmaceutical (Tc-99m pyrophosphate), imaging acquisition details (planar/SPECT views and times), interpretation report with findings/conclusion, and any adverse reactions. Correlation with prior testing and rationale for the study (e.g., to avoid biopsy) should be present when seeking coverage for amyloid imaging.",
+  "common_modifiers": [
+    "JW - Product discarded/not administered (use when part of unit dose is wasted and payer requires reporting of discarded portion)",
+    "TC / 26 - While A9538 itself is a drug/supply code, the associated imaging CPTs may require TC (technical component billed by facility) or 26 (professional component for interpretation) when components are split between providers",
+    "59 (or X{EPSU}) - Rarely used; only when billing a distinct separate imaging service that is not normally reported together and documentation supports a distinct procedural service"
+  ],
+  "frequency_limitations": "Coverage and frequency are payer-dependent. Many payers and Medicare LCDs require documentation of clinical suspicion for ATTR and will limit repeat studies to situations with new/worsening clinical findings or to assess response to treatment; arbitrary repeat scanning without clear medical necessity is frequently denied. Prior authorization is commonly required for cardiac amyloid imaging — verify local policy. There are no universal Medicare global frequency rules specific to A9538, so confirm with local coverage determinations.",
+  "typical_settings": [
+    "Hospital outpatient radiology/nuclear medicine department",
+    "Freestanding outpatient imaging center or diagnostic radiology clinic with nuclear medicine capability",
+    "Cardiology clinics or specialty centers that perform nuclear cardiac imaging (when equipped and credentialed)"
+  ]
+}

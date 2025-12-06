@@ -1,0 +1,39 @@
+{
+  "code": "A9505",
+  "short_description": "TL201 thallium",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS Level II code A9505 identifies Thallium-201 (TL-201), a diagnostic radiopharmaceutical used in nuclear medicine. It represents the supply/agent (the radiopharmaceutical) used for myocardial perfusion and viability imaging rather than the imaging service itself.",
+  "clinical_context": "Thallium-201 is used primarily for myocardial perfusion imaging (stress/rest nuclear cardiac scans) and myocardial viability studies to detect ischemia, infarction, and assess myocardial blood flow and viability. It is administered intravenously and imaged with a gamma camera as part of a nuclear cardiology exam to guide diagnosis and management of coronary artery disease and to risk-stratify patients.",
+  "common_use_cases": [
+    "Stress (exercise or pharmacologic) myocardial perfusion imaging to evaluate suspected or known ischemic heart disease",
+    "Rest/stress imaging combination studies to localize and quantify ischemia and infarcted myocardium",
+    "Myocardial viability assessment after prior myocardial infarction to determine viable myocardium for revascularization planning",
+    "Preoperative cardiac risk assessment for non-cardiac surgery in patients with limited functional capacity or high cardiac risk"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with exertional chest pain and an abnormal exercise ECG undergoes pharmacologic stress myocardial perfusion imaging; the nuclear lab administers Thallium-201 for the study — A9505 would be billed for the radiopharmaceutical.",
+    "A 74-year-old woman with prior inferior myocardial infarction is evaluated for persistent heart failure symptoms to determine myocardial viability prior to CABG; Thallium-201 is used during the viability imaging protocol — A9505 is reported for the isotope.",
+    "A 68-year-old diabetic patient with atypical chest pain and nondiagnostic ECG undergoes rest/stress nuclear perfusion imaging for ischemia evaluation and receives Thallium-201 — the facility or radiopharmacy bills A9505 for the agent."
+  ],
+  "related_diagnoses": [
+    "I20.9 - Angina pectoris, unspecified",
+    "I21.9 - Acute myocardial infarction, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina",
+    "R07.9 - Chest pain, unspecified",
+    "I50.9 - Heart failure, unspecified (when assessing viability/ischemia in heart failure patients)"
+  ],
+  "billing_considerations": "A9505 represents the radiopharmaceutical supply and is billed separately from the nuclear medicine imaging procedure (CPT) and professional interpretation. Often billed by the radiopharmacy or facility that supplies/dispenses the radiopharmaceutical rather than by the interpreting physician. Common payer issues include: missing link between the radiopharmaceutical claim and the imaging procedure, lack of a documented diagnosis/medical necessity, incorrect units or failure to report discarded amount (see JW), and payer-specific rules about coverage and reimbursement of particular isotopes. Verify whether the payer requires billing by NDC on the claim or allows HCPCS A-code only. Some payers may prefer other radiopharmaceuticals (e.g., technetium agents) or have specific coverage edits — check payer policy for frequency, coverage of thallium vs technetium, and reimbursement methods.",
+  "documentation_requirements": "Order or prescription for the radiopharmaceutical with clinical indication and diagnosis; documentation of dose administered (activity in mCi), lot number, expiration date, NDC (if required by payer), date/time and route of administration, name/title of person who prepared and administered the isotope; linkage in the medical record to the nuclear medicine procedure report and signed interpreting physician report including stress protocol (exercise or pharmacologic), images obtained, findings, and interpretation; evidence of medical necessity (symptoms, prior testing, or preoperative evaluation) as required by payer.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/not administered (use when part of the prepared dose was wasted and payer requires reporting discarded portion)",
+    "NU/24/25 - Not typically applicable to A-codes (these are more common on CPT services), but ensure correct facility/professional billing lines; check payer guidance",
+    "59/XS/XE - Rarely used directly on the A-code; may be used on associated procedure codes to indicate distinct services when clinically appropriate"
+  ],
+  "frequency_limitations": "Payers frequently require demonstration of medical necessity for repeat myocardial perfusion studies; some payers limit routine repeat perfusion imaging within a specific timeframe (e.g., months) unless there is a significant change in clinical status, new symptoms, or post-intervention reassessment. Medicare and commercial carriers may have program-specific frequency edits and may prefer technetium agents in some circumstances; verify local coverage determinations (LCDs) and payer policies before repeat imaging.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine department",
+    "Freestanding nuclear cardiology or imaging center",
+    "Ambulatory surgery center with nuclear medicine capability (less common)",
+    "Radiopharmacy or supplier (dispensing the radiopharmaceutical for on-site use)"
+  ]
+}

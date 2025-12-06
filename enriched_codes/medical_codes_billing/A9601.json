@@ -1,0 +1,39 @@
+{
+  "code": "A9601",
+  "short_description": "Flortaucipir inj 1 millicuri",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS A9601 represents flortaucipir F‑18 (trade name Tauvid) radiopharmaceutical, billed per millicurie. It covers the supply of the radiotracer used for PET imaging to visualize aggregated tau neurofibrillary tangles in the brain; the code is reported in addition to the PET imaging procedure codes.",
+  "clinical_context": "Flortaucipir PET is performed to assess the density and distribution of aggregated tau protein in adult patients with cognitive impairment being evaluated for Alzheimer disease (AD) as part of the diagnostic workup. The scan can help differentiate AD-type tau pathology from non‑AD causes of cognitive decline, inform diagnosis when clinical testing is equivocal, and support treatment or trial eligibility decisions; it is not a standalone diagnostic test and must be interpreted in clinical context.",
+  "common_use_cases": [
+    "Evaluation of an adult patient with progressive cognitive decline and unclear diagnosis after history, exam and cognitive testing (e.g., MMSE/MoCA).",
+    "Differentiating Alzheimer-type neurofibrillary tau pathology from other causes of dementia (e.g., frontotemporal dementia, vascular cognitive impairment) when clinical features are atypical.",
+    "Pre‑screening or eligibility assessment for clinical trials of anti‑tau therapies where demonstration of tau pathology is required.",
+    "Supplemental imaging when amyloid PET or MRI results are inconclusive and additional diagnostic clarity is needed."
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old with 2 years of progressive episodic memory loss and equivocal cognitive testing; clinician orders flortaucipir PET to assess for tau deposition to support or refute Alzheimer disease as the primary etiology.",
+    "A 59‑year‑old with early‑onset behavioral and language changes where clinical features could represent atypical Alzheimer disease versus frontotemporal lobar degeneration; flortaucipir PET is used to help distinguish tau distribution consistent with AD.",
+    "A 72‑year‑old being considered for enrollment in a tau‑targeting clinical trial; flortaucipir PET is performed to document presence and pattern of tau pathology required by the trial protocol."
+  ],
+  "related_diagnoses": [
+    "G30.0 (Alzheimer's disease with early onset)",
+    "G30.1 (Alzheimer's disease with late onset)",
+    "G30.9 (Alzheimer's disease, unspecified)",
+    "G31.84 (Mild cognitive impairment, so stated)",
+    "F02.80 (Dementia in other diseases classified elsewhere without behavioral disturbance)"
+  ],
+  "billing_considerations": "A9601 is billed per millicurie — document the exact activity supplied and/or administered and report units accordingly (some payers expect units = millicuries supplied, others may expect rounded units; verify payer rules). The radiopharmaceutical is billed separately from the PET imaging CPT codes; facilities and suppliers should confirm whether the radiopharmaceutical is reimbursed separately or bundled into the facility imaging fee for that payer. Common denial reasons include lack of medical necessity documentation (no cognitive impairment or inadequate clinical testing), incorrect units or missing activity documentation, missing prior authorization when required, and billing the radiopharmaceutical twice or billing both supplier and facility for the same charge. Radioactive decay, dose waste, and multi‑patient vials can affect billed amount — if billing for discarded portion, use the appropriate discarded drug modifier (see modifiers).",
+  "documentation_requirements": "Medical record must include: clinical indication and reason for imaging (symptoms, duration), relevant cognitive testing results (MMSE, MoCA, other neuropsych testing), specialty of ordering clinician (neurology, geriatrics, psychiatry), prior relevant imaging/diagnostics and how flortaucipir PET will alter management, informed consent for radiopharmaceutical administration, exact radiotracer lot number, activity administered in millicuries, time/date of administration, amount wasted (if any) and disposal documentation, and the final PET report with interpretation and comparison to prior studies as applicable. Retain supply invoices and manufacturer documentation if required by payer.",
+  "common_modifiers": [
+    "26 — professional component (use when physician interpretation is billed separately from technical component)",
+    "TC — technical component (used on the imaging CPT when billing the facility/technical portion; radiopharmaceutical is often billed separately)",
+    "JW — drug amount discarded/unadministered (applies when a portion of the radiopharmaceutical is wasted and the payer allows billing of discarded amount)"
+  ],
+  "frequency_limitations": "Frequency and coverage vary by payer; many payers require documentation of clinical necessity and often prior authorization. Typical policies restrict use to patients with cognitive impairment under evaluation for AD and prohibit screening or routine surveillance imaging. Repeat flortaucipir PET is generally only allowed with new or changed clinical information and must be justified; specific time limits (e.g., not repeated within a set number of months) are payer‑dependent — always check the applicable Medicare LCD or commercial policy.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine or PET center",
+    "Freestanding PET/CT imaging centers",
+    "Academic medical centers and memory disorder clinics with PET capability",
+    "Integrated radiopharmacy facilities that prepare and supply radiopharmaceuticals"
+  ]
+}

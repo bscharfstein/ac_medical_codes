@@ -1,0 +1,42 @@
+{
+  "code": "74022",
+  "short_description": "X-ray exam complete abdomen",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 74022 is the radiologic examination of the abdomen coded as a \"complete\" study and is used when a minimum complete series of abdominal radiographic views are obtained (typically three or more projections). It represents the technical acquisition and/or professional interpretation of a multi‑view abdominal x‑ray series used to evaluate intra‑abdominal gas patterns, dilated bowel, radiopaque foreign bodies, or free intraperitoneal air when appropriate.",
+  "clinical_context": "An abdominal radiographic series is ordered to evaluate acute abdominal signs and symptoms such as pain, distension, vomiting, suspected bowel obstruction, ileus, constipation, or to localize radiopaque foreign bodies. Although CT has largely supplanted plain films for many indications, a complete abdominal series remains useful for initial screening in the emergency department, for follow‑up of known obstruction/constipation, and when radiographic evaluation of bowel gas or a radiopaque foreign body is clinically relevant.",
+  "common_use_cases": [
+    "Evaluation of suspected small or large bowel obstruction (documenting bowel‑gas pattern and air‑fluid levels)",
+    "Assessment of severe constipation or fecal impaction when plain radiography is sufficient/screening",
+    "Initial imaging for acute abdominal pain in settings where CT is not immediately available or contraindicated (pregnancy, unstable patient)",
+    "Localization of radiopaque foreign body in the abdomen/GI tract",
+    "Follow‑up radiographic assessment of ileus or postoperative bowel function"
+  ],
+  "example_scenarios": [
+    "Elderly patient in the ED with 48 hours of progressive abdominal distension, obstipation, and bilious vomiting; clinician orders a complete abdominal series (74022) to look for dilated loops and air‑fluid levels consistent with obstruction.",
+    "Adult with severe chronic constipation presenting with worsening abdominal pain; a complete abdominal radiograph series is obtained to document stool burden and support conservative management decisions.",
+    "Child with history of swallowing a coin; after initial AP/lat neck and chest films, abdominal complete series is performed to localize a radiopaque foreign body in the stomach or lower GI tract."
+  ],
+  "related_diagnoses": [
+    "R10.9 - Abdominal pain, unspecified",
+    "K56.6 - Paralytic ileus",
+    "K56.69 - Other intestinal obstruction",
+    "K59.00 - Constipation, unspecified",
+    "T18.9 - Foreign body in alimentary tract, part unspecified"
+  ],
+  "billing_considerations": "Code selection depends on the number of views obtained: 74022 is for a complete abdominal series (minimum three views); use single‑view (74000) or two‑view (74018) codes when fewer views are performed. Separate professional (26) and technical (TC) components may be billed if radiologist and facility bill separately. Watch for NCCI edits and payer policies that may bundle chest radiographs or additional projections — many payers consider an \"acute abdominal series\" that includes a chest x‑ray (for free air) as separate services only when medically necessary and documented; otherwise denials for unbundling can occur. Common denials arise from mismatched documentation (fewer views than billed), lack of medical necessity, duplicate imaging without justification, and incorrect modifier usage.",
+  "documentation_requirements": "Medical record must document clinical indication/reason for exam (symptoms/signs), date/time of service, views obtained (number and projection: e.g., AP supine, upright, left lateral decubitus), findings and impression by the interpreting physician, comparison films if used, name and credentials of interpreting radiologist, and any justification for repeat/serial imaging if performed within a short interval.",
+  "common_modifiers": [
+    "26 - Professional component (when billing only the radiologist interpretation)",
+    "TC - Technical component (when billed by the facility that owned/operated the equipment)",
+    "76 - Repeat procedure by same physician (when a repeat abdominal series is medically necessary and performed by the same provider)",
+    "77 - Repeat procedure by another physician (if repeat study performed by different provider; ensure documentation explains reason)",
+    "59 or X{U,S} modifiers - Distinct procedural service (rare and only when separate anatomic or service distinctness is clearly documented; use with caution because of NCCI edits)"
+  ],
+  "frequency_limitations": "There is no universal fixed frequency limit for 74022, but payers (including Medicare) require medical necessity for each exam. Repeats of abdominal radiographs on the same day or within a short interval frequently require documentation of clinical change or therapeutic monitoring; otherwise denials as duplicate services are common. Check local coverage determinations (LCDs) for payer‑specific guidance on imaging frequency and indications.",
+  "typical_settings": [
+    "Hospital emergency department / hospital outpatient radiology",
+    "Ambulatory imaging center / freestanding radiology facility",
+    "Physician office or clinic with on‑site radiography",
+    "Urgent care centers equipped for plain film radiography"
+  ]
+}

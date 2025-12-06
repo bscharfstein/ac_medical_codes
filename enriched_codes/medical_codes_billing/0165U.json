@@ -1,0 +1,38 @@
+{
+  "code": "0165U",
+  "short_description": "Peanut allg asmt epi",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0165U is a proprietary clinical laboratory test code representing a molecular/epitope-based assay to assess peanut allergy by measuring specific IgE binding to defined peanut allergen components or epitopes (multiplexed epitope mapping). The result is used to characterize sensitization patterns and help risk-stratify patients for clinical reactivity or to monitor changes (for example, during/after immunotherapy).",
+  "clinical_context": "This test is performed when clinicians need more refined laboratory information than total peanut-specific IgE or single-component testing (e.g., Ara h components) — for example to better predict reaction severity, persistent vs transient allergy, or to track response to therapy. It complements clinical history, skin testing, specific IgE component testing, and oral food challenges in the diagnosis and management of peanut allergy and desensitization programs.",
+  "common_use_cases": [
+    "Evaluation of a patient with suspected peanut allergy when standard sIgE or skin tests are equivocal",
+    "Risk stratification for severity of peanut allergy (helps predict likelihood of systemic/anaphylactic reactions)",
+    "Monitoring immunologic changes during or after oral immunotherapy (OIT) or other desensitization therapies",
+    "Differentiating sensitization (positive IgE) from clinically relevant allergy when history is unclear"
+  ],
+  "example_scenarios": [
+    "A 3-year-old with a history of hives after peanut exposure but negative-to-low peanut sIgE; clinician orders the epitope mapping assay (0165U) to determine whether epitope-binding pattern suggests likely clinical reactivity before deciding on an oral food challenge.",
+    "A 10-year-old participant in an oral immunotherapy program has serial testing to document immunologic change; provider orders the epitope-based peanut assay to monitor changes in epitope-specific IgE over time to support continuation or adjustment of therapy.",
+    "An adult with a remote childhood history of peanut allergy and current ambiguous symptoms after accidental exposure; epitope mapping is ordered to help determine if the patient remains at high risk for systemic reactions and whether supervised challenge is reasonable."
+  ],
+  "related_diagnoses": [
+    "T78.01 - Anaphylactic reaction due to peanuts (food-induced anaphylaxis) (use appropriate encounter/extension per clinical documentation)",
+    "T78.0XXA - Anaphylactic reaction due to food, initial encounter (category-level for food-induced anaphylaxis may be used depending on documentation)",
+    "Z91.01 - Food allergy status (peanut allergy documented as history/status)",
+    "R21 / L50.x - Urticaria/allergic skin reaction (when testing follows cutaneous allergic reactions)",
+    "Z15.09 or other codes for genetic/family history of allergy (use when family history contributes to testing rationale)"
+  ],
+  "billing_considerations": "0165U is a proprietary laboratory (PLA/unique) code and payer coverage varies; many payers require documented medical necessity and prior authorization. Common denial reasons include lack of medical necessity, insufficient clinical documentation, billing when equivalent component testing or prior tests already performed without clinical change, or when the test is considered investigational by the payer. It may not be covered if the payer considers standard component testing (e.g., Ara h 2 sIgE) sufficient. Some payers require the specimen collection charge and test charge be billed separately (collection CPT vs laboratory test code) and may require the performing/reference lab NPI and CLIA number on claims. Check payer policy for bundling rules with other allergy assays and for whether the test must be sent to a designated reference lab.",
+  "documentation_requirements": "Order must include clinical indication (history of reaction, symptoms, or monitoring rationale), prior relevant testing (skin test results, total and component sIgE results) and why additional epitope-based testing is needed, date and signature of ordering provider, specimen source and collection date/time, and documentation of how results will affect management (e.g., plan for oral food challenge, initiation/adjustment of OIT, avoidance counseling). If Medicare/Medicaid or commercial payer requires prior authorization, keep approval documentation in the chart. If patient informed consent or an ABN is required by payer, document accordingly.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (use when specimen is sent to an outside/reference laboratory and billing rules require indicating reference lab)",
+    "91 - Repeat clinical diagnostic laboratory test (use when repetition of the exact same assay is medically necessary and payer requires repeat-test modifier)",
+    "GA - Waiver of Liability (use when service is expected to be non-covered and patient has signed ABN; applicability depends on payer)"
+  ],
+  "frequency_limitations": "Frequency limits are payer-specific. Many payers will only approve epitope/multiplex testing once at initial diagnostic evaluation or when there is a documented change in clinical status (e.g., new reactions, before/after immunotherapy). Medicare and some commercial plans may deem repeat testing investigational or non-covered unless there is clear medical necessity (e.g., monitoring OIT or significant clinical change). Obtain prior authorization when available and document medical necessity for repeats.",
+  "typical_settings": [
+    "Reference/Commercial clinical laboratories (test performance and billing by a reference lab)",
+    "Hospital outpatient or ambulatory clinics that collect and send specimens to reference labs",
+    "Allergy/immunology physician offices (specimen collection onsite, testing performed by reference lab)"
+  ]
+}

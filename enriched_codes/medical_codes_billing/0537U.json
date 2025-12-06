@@ -1,0 +1,40 @@
+{
+  "code": "0537U",
+  "short_description": "Onc clrct ca cfdna >2500 dmr",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0537U is a PLA/HCPCS laboratory code that represents a proprietary circulating tumor (cell‑free) DNA (cfDNA/ctDNA) assay for oncologic use in colorectal cancer that reports a quantitative result above a predefined threshold (greater than 2,500 digital molecular reads/units). The code is used to bill the performance and reporting of that specific quantitative ctDNA test (analytic and interpretive components as defined by the performing laboratory).",
+  "clinical_context": "This assay is used in the management of colorectal cancer (CRC) to detect and quantify tumor-derived cell‑free DNA in plasma for purposes such as minimal residual disease (MRD) detection after curative‑intent surgery, early recurrence surveillance, and assessment of treatment response or residual disease when imaging is equivocal. A high cfDNA/ctDNA value above the specified threshold can indicate persistent or recurrent disease and influence decisions about adjuvant therapy, intensified surveillance, or further diagnostic workup.",
+  "common_use_cases": [
+    "Post‑operative MRD assessment in a patient with stage II–III colorectal cancer to guide adjuvant chemotherapy decisions.",
+    "Surveillance monitoring after definitive therapy to detect early molecular recurrence before radiologic evidence.",
+    "Assessment of response to systemic therapy in metastatic colorectal cancer when ctDNA dynamics are being used as a biomarker.",
+    "Evaluation of equivocal imaging findings (e.g., indeterminate lesion on CT/PET) where a high ctDNA level would support presence of active disease."
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old patient with stage III colon cancer 4 weeks post‑colectomy: the oncologist orders the colorectal ctDNA assay to determine MRD status and help decide whether to proceed with adjuvant chemotherapy. The test returns >2500 dMR, indicating molecular residual disease.",
+    "A 55‑year‑old patient with prior resection of rectal cancer undergoing routine surveillance at 6 months: a rising cfDNA ctDNA level above 2500 dMR is detected and prompts expedited cross‑sectional imaging and biopsy to confirm recurrence.",
+    "A 68‑year‑old patient on second‑line systemic therapy for metastatic colorectal cancer with mixed radiologic response: serial ctDNA testing demonstrates persistent high cfDNA (>2500 dMR), supporting change in treatment regimen."
+  ],
+  "related_diagnoses": [
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C19 - Malignant neoplasm of rectosigmoid junction",
+    "C20 - Malignant neoplasm of rectum",
+    "Z85.038 - Personal history of malignant neoplasm of large intestine",
+    "C77.8 - Secondary and unspecified malignant neoplasm of other specified sites (used when metastasis suspected)"
+  ],
+  "billing_considerations": "This is a PLA/HCPCS laboratory code; payers vary widely in coverage and reimbursement. Many commercial and Medicare contractors require documentation of medical necessity (e.g., post‑operative MRD assessment, change in management potential) and may deny routine screening use. PLA codes can be subject to contractor-specific pricing and coverage policies; confirm local coverage determinations and payer policies prior to billing. Common denial reasons include lack of documented indication, testing performed too frequently without interval change in management, missing specimen or laboratory accession documentation, or submission of a PLA code without the laboratory's necessary manufacturer/test information on the claim. This test may be billed only by the performing laboratory (or the entity that performed the analytic portion); if professional and technical components are split, check payer policy for accepted modifiers and payment split rules.",
+  "documentation_requirements": "Medical record must include a signed physician order stating the clinical indication (e.g., MRD assessment, surveillance, treatment monitoring), relevant oncology history (tumor type, stage, surgery date, prior therapies), date and type of specimen collection, laboratory requisition/report, and documentation of how the result will affect patient management. Include prior imaging or pathology reports if used to justify testing, and any prior ctDNA results if serial monitoring. Retain laboratory final report in the chart. If payer requires, include documentation that alternative proven tests are not appropriate and that the test is expected to change management.",
+  "common_modifiers": [
+    "90 - Reference laboratory (used when the service is performed by a lab other than the billing provider, check payer acceptance)",
+    "91 - Repeat clinical diagnostic laboratory test (used when a repeat test is reported for the same patient on the same day or to indicate repeated measurement; follow payer rules)",
+    "59 - Distinct procedural service (rarely used; only when multiple distinct services on same day need differentiation and supported by documentation)",
+    "NU/AN - (Not typically used for lab PLA codes) — note: many labs do not accept 26/TC for proprietary tests; check payer and lab billing guidance before applying professional/technical split modifiers"
+  ],
+  "frequency_limitations": "Frequency limits are payer‑specific. Medicare contractors and commercial payers often restrict serial ctDNA testing to clinically actionable intervals (for example, baseline post‑op and then at defined intervals or when a change in management is anticipated). Routine, very frequent surveillance testing without documented change in clinical status is commonly denied. Prior authorization may be required for serial testing; obtain payer‑specific guidance on allowable intervals and medical necessity criteria.",
+  "typical_settings": [
+    "Reference molecular oncology laboratory (most common performing setting)",
+    "Hospital outpatient laboratory / hospital pathology molecular lab",
+    "Oncology clinic (specimen collection with send‑out to reference lab)",
+    "Major cancer center / academic medical center molecular diagnostics lab"
+  ]
+}

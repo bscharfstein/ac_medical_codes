@@ -1,0 +1,40 @@
+{
+  "code": "77407",
+  "short_description": "Radiation tx delivery lvl 2",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77407 represents a single fraction of external beam radiation therapy (EBRT) delivered at an intermediate complexity level (level 2). It describes the professional/technical service of set‑up, immobilization, dose delivery and immediate verification for one treatment session to one or more regions as defined in the radiation prescription.",
+  "clinical_context": "This service is part of definitive or palliative radiation treatment courses used to control or palliate neoplastic disease or other radiation‑responsive conditions. It is used when the planned delivery does not require the highest complexity techniques (such as stereotactic radiosurgery/stereotactic body RT or specialized IMRT/VMAT services billed under specific advanced delivery codes), but requires more than a very basic/simple setup (for example, individualized immobilization, multi‑field arrangements or moderate imaging verification). It complements the radiation therapy planning and on‑treatment management services provided by the radiation oncologist.",
+  "common_use_cases": [
+    "Daily fraction of external beam radiotherapy for a localized malignancy where intermediate complexity (multifield 3D conformal technique) is used (e.g., post‑lumpectomy breast tangents with additional field-in-field adjustments).",
+    "Palliative external beam treatment to relieve pain from a single symptomatic bone metastasis using a multi‑field arrangement that requires personalized immobilization.",
+    "Fractionated treatment of a thoracic or pelvic tumor where field shaping and moderate image/portal verification are performed prior to delivery."
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old woman with stage IIB breast cancer receives daily adjuvant EBRT to the whole breast after lumpectomy. Immobilization with a breast board and multi‑field 3D conformal planning are used; each daily fraction is billed with 77407.",
+    "A 70‑year‑old man with a painful metastatic lesion in the left femur receives a course of palliative EBRT using a small multi‑field plan and individualized leg immobilization — each treatment day is billed with 77407.",
+    "A 58‑year‑old patient with locally advanced rectal cancer undergoes fractionated pelvic radiotherapy using conformal fields and daily port verification; each daily delivery is reported with 77407."
+  ],
+  "related_diagnoses": [
+    "C50.912 — Malignant neoplasm of unspecified site of left female breast",
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung",
+    "C61 — Malignant neoplasm of prostate",
+    "C18.9 — Malignant neoplasm of colon, unspecified",
+    "C79.51 — Secondary malignant neoplasm of bone"
+  ],
+  "billing_considerations": "77407 is billed per delivered fraction. Radiation treatment planning (simulation and dosimetry) and treatment management (weekly management visits) are typically reported with separate CPT codes and not included in the fraction delivery code. Verify payer rules regarding whether image‑guided procedures (portal imaging or daily IGRT) are bundled into the delivery code or payable separately — payer policies vary. Common denials occur for lack of a signed radiation prescription, missing treatment plan or simulation documentation, discrepancies between doses/fractions billed and those documented/authorized, or billing delivery on days without documented treatment (or duplicate billing for the same fraction). When the facility bills the technical component and the physician bills a professional component, appropriate TC/26 or global billing rules must be followed per payer policy.",
+  "documentation_requirements": "Medical record must include: a signed radiation prescription (total dose, dose per fraction, number of fractions, target volumes), simulation and planning documentation (CT simulation images, contours, plan summary, dose‑volume data), daily treatment records showing date/time of delivery, delivered dose per fraction, beam parameters, immobilization devices used, verification images or portal checks performed, any on‑treatment (weekly) visit notes by the radiation oncologist, and informed consent addressing the procedure and risks. Documentation should support medical necessity for the number of fractions and complexity level billed.",
+  "common_modifiers": [
+    "TC — Technical component (used when the facility bills only the technical portion)",
+    "26 — Professional component (used when the physician bills only the professional interpretation/oversight portion, if allowed by payer)",
+    "RT / LT — Right side / Left side when laterality reporting is required by payer",
+    "59 — Distinct procedural service (rare; may be used when separate treatment regions or services are distinct and meet modifier 59 criteria)",
+    "76 / 77 — Repeat procedure by same/different physician (if a fractional delivery was repeated on the same day for legitimate reasons)"
+  ],
+  "frequency_limitations": "CPT 77407 is reportable once per delivered fraction. Medicare and other payers expect the total number of fractions billed to match the treatment course and documented prescription; excessive or duplicate fractions may be denied. Some payers require prior authorization for definitive or extended fractionation regimens, and many have separate policies for palliative vs definitive fraction limits. Check local payer medical necessity rules for fractionation schemes and pre‑certification requirements.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation therapy center / cancer center",
+    "Academic medical center radiation oncology clinic",
+    "Comprehensive community cancer center"
+  ]
+}

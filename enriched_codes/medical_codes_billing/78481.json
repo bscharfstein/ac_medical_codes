@@ -1,0 +1,40 @@
+{
+  "code": "78481",
+  "short_description": "Heart first pass single",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78481 describes a nuclear medicine first‑pass radionuclide cardiac study (single study). It covers rapid serial imaging of the heart immediately following an intravenous bolus of radiopharmaceutical to assess cardiac chamber filling and ventricular function during the first transit of tracer through the heart.",
+  "clinical_context": "First‑pass radionuclide ventriculography is used to evaluate ventricular function, relative chamber transit times, intracardiac shunting, and bolus passage dynamics. It is commonly used when a fast assessment of left and/or right ventricular function is needed (including baseline or follow‑up evaluation for cardiotoxic therapies), or when bolus transit information is required and a gated equilibrium (MUGA) or perfusion study is not appropriate.",
+  "common_use_cases": [
+    "Baseline left ventricular function assessment prior to initiating potentially cardiotoxic chemotherapy (anthracyclines, trastuzumab)",
+    "Rapid evaluation of suspected acute ventricular dysfunction or heart failure when an immediate quantitative EF estimate or bolus transit information is needed",
+    "Assessment for suspected intracardiac shunt or abnormal first‑pass transit",
+    "Post‑myocardial infarction assessment of global ventricular function when a quick, bolus‑based study is preferred"
+  ],
+  "example_scenarios": [
+    "A 55‑year‑old woman scheduled to start doxorubicin chemotherapy requires a baseline radionuclide assessment of left ventricular ejection fraction; a first‑pass study (single) is ordered to obtain the EF before initiating therapy.",
+    "A 76‑year‑old man presents with new onset dyspnea and suspected acute heart failure; the team requests a rapid first‑pass radionuclide study to estimate left ventricular function and assess bolus transit.",
+    "A 48‑year‑old patient with unexplained cyanosis undergoes a first‑pass radionuclide study to evaluate for a right‑to‑left intracardiac shunt by assessing abnormal early tracer appearance in systemic circulation."
+  ],
+  "related_diagnoses": [
+    "I50.9 - Heart failure, unspecified",
+    "I21.9 - Acute myocardial infarction, unspecified",
+    "I20.9 - Angina pectoris, unspecified",
+    "I42.0 - Dilated cardiomyopathy",
+    "Z51.11 - Encounter for antineoplastic chemotherapy (as indication for baseline or surveillance cardiac function testing)"
+  ],
+  "billing_considerations": "Report TC (technical component) and/or 26 (professional component) as appropriate; many facilities bill the TC while interpreting physicians bill -26. Confirm payer policies about bundling: first‑pass studies may be subject to NCCI edits or payer restrictions when billed with other nuclear cardiac procedures (for example, myocardial perfusion imaging or gated equilibrium studies) on the same day — medical necessity for each service must be clearly documented. Common denials arise from lack of documented medical necessity, wrong code choice (confusing first‑pass with gated equilibrium/MUGA), missing professional vs technical component separation, and incorrect use of CPT codes when an alternative nuclear cardiac study would be more appropriate. Obtain prior authorization if required by the payer, particularly for surveillance studies (e.g., chemo monitoring).",
+  "documentation_requirements": "Order with clinical indication and relevant history, indication why first‑pass technique is chosen, date/time of study, radiopharmaceutical name, dose, route and lot number, injection technique (bolus), image acquisition parameters, quantitative results (e.g., ejection fraction with method of calculation), comparison with prior studies if available, interpretation and impression, and performing/interpreting provider signature and credentials. For serial surveillance (e.g., chemo), document treatment regimen and schedule to justify frequency.",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when billing only the physician portion",
+    "TC - Technical component when billing only facility/equipment/procedure without interpretation",
+    "59 or XU - Distinct procedural service when appropriate and supported by documentation (use cautiously due to NCCI edits)",
+    "52 - Reduced services if the study was performed but limited or incomplete (document reason)"
+  ],
+  "frequency_limitations": "There is no universal national Medicare frequency limit specific to CPT 78481, but payers often require strong medical necessity documentation for repeated studies (e.g., baseline and periodic monitoring for chemotherapy). Many commercial payers and Medicare Administrative Contractors require prior authorization or limit surveillance studies to guideline‑based intervals. Check specific payer/local coverage determination for limits and documentation expectations.",
+  "typical_settings": [
+    "Hospital outpatient imaging / nuclear medicine department",
+    "Ambulatory imaging center / freestanding nuclear cardiology lab",
+    "Inpatient hospital (performed in nuclear medicine or intensive care setting if needed)",
+    "Physician office or clinic with nuclear medicine capability (less common)"
+  ]
+}

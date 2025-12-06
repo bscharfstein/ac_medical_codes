@@ -1,0 +1,41 @@
+{
+  "code": "0857T",
+  "short_description": "Opto-acoustic img breast uni",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 0857T is a Category III temporary code that describes opto‑acoustic (photoacoustic) imaging of the breast, unilateral, typically performed as tomographic/photoacoustic imaging that combines pulsed light (optical) with ultrasound detection to visualize optical absorption contrast (eg, hemoglobin/vascularity) within breast tissue. The code represents the acquisition and interpretation of this advanced adjunct imaging study for one breast.",
+  "clinical_context": "Opto‑acoustic/photoacoustic breast imaging is an adjunct, non‑invasive diagnostic tool used to characterize breast lesions by assessing vascularity and optical absorption properties that can help differentiate benign from malignant processes and to evaluate therapy response. It is performed when conventional imaging (mammography and/or ultrasound) is inconclusive, in dense breasts where mammography sensitivity is reduced, or when additional physiologic/functional information about a lesion's vascularity is clinically valuable.",
+  "common_use_cases": [
+    "Further characterization of a BI‑RADS 4 lesion on mammogram/diagnostic ultrasound to assess lesion vascularity and help triage need for biopsy",
+    "Problem-solving adjunct imaging in patients with dense breast tissue where mammography is limited",
+    "Assessment of treatment response during neoadjuvant chemotherapy for known breast cancer (functional/vascular changes)",
+    "Evaluation of a palpable breast mass when initial imaging is inconclusive"
+  ],
+  "example_scenarios": [
+    "A 52‑year‑old woman with a screening mammogram showing a focal asymmetry (BI‑RADS 0 → diagnostic mammogram/ultrasound inconclusive). Opto‑acoustic imaging of the affected (right) breast is ordered to provide additional vascular/functional characterization prior to recommending biopsy.",
+    "A 38‑year‑old woman with very dense breasts and a new palpable lump; diagnostic mammography is limited by density. The breast surgeon orders unilateral opto‑acoustic imaging to augment ultrasound findings and determine urgency of tissue sampling.",
+    "A 60‑year‑old patient with biopsy‑proven breast cancer undergoing neoadjuvant chemotherapy has serial opto‑acoustic imaging of the involved breast to monitor changes in tumor vascularity as an early indicator of response."
+  ],
+  "related_diagnoses": [
+    "N63 — Unspecified lump in breast",
+    "R92.1 — Abnormal findings on diagnostic imaging of breast (eg, abnormal mammogram)",
+    "R92.8 — Other abnormal and inconclusive findings on diagnostic imaging of breast",
+    "C50.9 — Malignant neoplasm of breast of unspecified site (used when cancer evaluation/monitoring is the reason)",
+    "Z85.3 — Personal history of malignant neoplasm of breast (for surveillance/monitoring contexts)"
+  ],
+  "billing_considerations": "0857T is a Category III (temporary) CPT code; many commercial payers and Medicare contractors consider Category III procedures investigational or experimental and may deny coverage—check payer policy and obtain prior authorization when appropriate. Determine whether the payer expects reporting with technical (TC) and professional (26) components — some carriers accept separate reporting while others expect a global charge. Use laterality modifiers (RT/LT) because 0857T is unilateral; do not report the unilateral code twice without appropriate documentation for a bilateral study (check whether a bilateral Category III code exists or payer billing rules). Common denials arise from lack of documented medical necessity, insufficient prior imaging/clinical correlation, or labeling as investigational. Verify bundling rules: opto‑acoustic imaging may be scrutinized if billed on same day as diagnostic ultrasound or mammography — document why additional functional information was required beyond standard imaging.",
+  "documentation_requirements": "Include clinical indication and presenting complaint, prior imaging studies and results (eg, mammogram/US) and why those were insufficient, laterality (right/left breast), detailed procedure note (device used, imaging protocol, parameters), images stored in PACS, interpreted report with structured findings and impression correlating to clinical question, name and credentials of interpreting physician, and documentation of informed consent if required by institution or payer because of investigational status. For serial studies (eg, treatment monitoring), document date of prior study and specific comparison statements.",
+  "common_modifiers": [
+    "RT — Right side (use because code is unilateral)",
+    "LT — Left side (use because code is unilateral)",
+    "26 — Professional component (when interpretation only is billed separately and accepted by the payer)",
+    "TC — Technical component (when the facility or imaging center bills only the equipment/tech portion and payer permits separate billing)",
+    "59 or XE/XS — Distinct procedural service or separate encounter (use cautiously and only when documentation supports that this imaging was separate and distinct from other imaging studies billed the same day)"
+  ],
+  "frequency_limitations": "There is no uniform Medicare national coverage for opto‑acoustic imaging; many payers require demonstration of medical necessity on a per‑case basis and may limit frequency to diagnostic episodes or to intervals appropriate for monitoring response (eg, limited to baseline and designated follow‑up studies). Prior authorization is commonly required. Repeat imaging within a short interval without clear clinical change or documentation of necessity is a frequent cause of denial.",
+  "typical_settings": [
+    "Hospital outpatient imaging center/breast imaging center",
+    "Dedicated breast clinic or multidisciplinary breast center",
+    "Academic medical centers/research centers offering advanced imaging",
+    "Ambulatory diagnostic radiology or physician office with specialized equipment"
+  ]
+}

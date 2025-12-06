@@ -1,0 +1,41 @@
+{
+  "code": "0515U",
+  "short_description": "Gi ibd ia quan deter ifx lvl",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0515U is a proprietary laboratory test code used to report a quantitative assay that measures infliximab (IFX) drug concentration in a patient’s serum or plasma, usually for therapeutic drug monitoring (TDM) in gastrointestinal inflammatory bowel disease (IBD). The test provides a numeric trough or steady-state drug level to help guide dosing decisions and to assess whether symptoms are due to subtherapeutic drug exposure or other causes such as immunogenicity.",
+  "clinical_context": "Therapeutic drug monitoring of infliximab is performed for patients with Crohn’s disease or ulcerative colitis who are receiving IFX to optimize dosing, identify secondary loss of response, or evaluate suspected anti-drug antibody-mediated treatment failure. Measured trough levels (and often anti-drug antibody testing performed separately) help clinicians decide whether to escalate dose/frequency, switch to another biologic, or investigate non-pharmacologic causes of disease activity.",
+  "common_use_cases": [
+    "Patient on infliximab with loss of clinical response in order to distinguish low drug level from active inflammation despite adequate drug concentrations",
+    "Routine assessment prior to adjusting dose or frequency (dose optimization) when clinical or biomarker data are equivocal",
+    "Evaluation of suspected immunogenicity or infusion reaction (often performed alongside anti-drug antibody testing)",
+    "Baseline trough level check before switching to a biosimilar or changing treatment strategy",
+    "Monitoring during induction or after dose escalation to verify attainment of target trough concentration"
+  ],
+  "example_scenarios": [
+    "A 28-year-old with Crohn’s disease treated with infliximab every 8 weeks develops increased abdominal pain and diarrhea midway between infusions. A physician orders a trough infliximab level (0515U) drawn immediately prior to the next scheduled infusion to determine if the symptoms are due to subtherapeutic drug level.",
+    "A 42-year-old with ulcerative colitis on maintenance infliximab has partially improved but still elevated fecal calprotectin. The clinician orders a quantitative infliximab level to decide whether to increase dose frequency or investigate alternative causes.",
+    "A 55-year-old receiving infliximab reports an infusion reaction and loss of prior response. The clinician orders 0515U for infliximab concentration and a separate anti-infliximab antibody assay to assess immunogenicity before planning a switch to a different biologic."
+  ],
+  "related_diagnoses": [
+    "K50.90 - Crohn’s disease, unspecified",
+    "K50.919 - Crohn’s disease, unspecified, with unspecified complications (or use specific Crohn’s codes as applicable)",
+    "K51.90 - Ulcerative colitis, unspecified",
+    "Z79.899 - Long term (current) use of other drugs (to indicate chronic biologic therapy)",
+    "T88.1 - Other complications following infusion, transfusion and therapeutic injection (when applicable for infusion reactions)"
+  ],
+  "billing_considerations": "0515U is a Proprietary Laboratory Analyses (PLA)/specific lab test code; coverage and payment are payer-dependent. Common considerations: confirm payer recognition of PLA codes (some payers or Medicare contractors may not accept proprietary codes or require crosswalks to existing CPT codes), verify whether anti-drug antibody testing is billed separately (different PLA/CPT codes) and avoid duplicate billing for the same analyte, and obtain prior authorization when required by the insurer. Common denials arise from lack of documented medical necessity (no IBD diagnosis or unclear clinical indication), incorrect timing of specimen (not a trough sample when required), missing documentation of last dose/infusion date/time, or billing both infliximab concentration and an overlapping panel when bundled. Check payer-specific rules about separate payment for professional (interpretive) and technical components; many reference labs bill globally.",
+  "documentation_requirements": "Medical record should document: indication for testing (symptoms, loss of response, dose adjustment rationale), specific medication (infliximab) and dosing schedule, date/time of last infusion or dose and timing of specimen relative to dosing (trough definition), ordering provider’s signed order, specimen type and collection time, and clinical interpretation/plan tied to the result (dose change, switch biologic, additional testing). If anti-drug antibody testing is performed, document rationale for both assays.",
+  "common_modifiers": [
+    "TC - Technical component (if the lab separates technical vs professional billing and the technical component is billed separately by the performing laboratory)",
+    "26 - Professional component (if an interpreting physician bills the professional interpretation separately; less common for automated quantitative assays)",
+    "91 - Repeat clinical lab test (use when a repeat measurement is performed within a short interval and payer requires a repeat modifier)",
+    "59 or XS - Distinct procedural service (rare; may be used if payer requires separation from another unrelated billed service on the same date)"
+  ],
+  "frequency_limitations": "There are no universal CPT-based frequency limits; payers commonly expect testing to be clinically indicated (e.g., change in symptoms, prior to dose change, or at specific induction/maintenance milestones). Medicare and commercial plans may require medical necessity documentation for repeated tests and may restrict routine repeat testing without clinical change. Labs and clinicians should follow payer-specific local coverage determinations and prior authorization rules.",
+  "typical_settings": [
+    "Independent/reference clinical laboratory (most common performing lab)",
+    "Hospital outpatient laboratory (testing ordered by gastroenterology clinics)",
+    "Infusion center (specimen drawn there and sent to a reference lab)",
+    "Gastroenterology clinic or physician office (ordering, specimen collection; testing usually performed off-site)"
+  ]
+}

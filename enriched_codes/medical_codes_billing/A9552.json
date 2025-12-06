@@ -1,0 +1,40 @@
+{
+  "code": "A9552",
+  "short_description": "F18 fdg",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9552 is a HCPCS (Level II) code that identifies the radiopharmaceutical fluorine-18 fluorodeoxyglucose (F‑18 FDG), the glucose analog tracer used for positron emission tomography (PET) imaging. This code is used to report the drug/supply component (the FDG dose) associated with PET studies and is distinct from the PET imaging procedure and interpretation CPT codes.",
+  "clinical_context": "F‑18 FDG PET imaging is performed to visualize metabolic activity in tissues; it is widely used in oncology for initial staging, restaging, and treatment response assessment, and is also used in certain inflammatory/infectious and neurologic indications. The radiopharmaceutical (A9552) is the injectable tracer that accumulates in metabolically active cells and enables the PET camera to generate functional images that guide diagnosis and management.",
+  "common_use_cases": [
+    "Pre‑treatment staging of known or suspected malignancy (e.g., lung cancer staging)",
+    "Restaging or surveillance for recurrent/metastatic cancer after therapy",
+    "Assessment of treatment response to chemotherapy, radiation, or immunotherapy",
+    "Evaluation of fever of unknown origin or suspected occult infection/inflammation when localized by PET"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old smoker with a newly diagnosed 3.5 cm right upper lobe lung mass undergoes a PET/CT to stage for distant metastases prior to surgical planning — the imaging center bills CPT PET/CT codes plus A9552 for the F‑18 FDG dose.",
+    "A 45‑year‑old patient with diffuse large B‑cell lymphoma after 3 cycles of chemotherapy receives an interim PET to assess metabolic response; the radiopharmacy dispenses and documents a dose of F‑18 FDG billed under A9552.",
+    "A 70‑year‑old with unexplained weight loss and focal bone pain where conventional imaging is inconclusive; a PET is ordered to search for an occult primary or metastatic disease and the facility bills A9552 for the tracer."
+  ],
+  "related_diagnoses": [
+    "Malignant neoplasm of lung (e.g., C34.x) — staging and restaging",
+    "Lymphoma (C81‑C85) — staging, restaging, treatment response",
+    "Secondary malignant neoplasm/metastatic disease (C79.x)",
+    "Unexplained fever or suspected occult infection/inflammation (R50.x, A41.x)",
+    "Neurodegenerative disorders or focal seizure evaluation where FDG PET is indicated (G30.x, G40.x)"
+  ],
+  "billing_considerations": "A9552 represents the radiopharmaceutical supply and should be billed separately from the PET imaging CPT codes; however, payer policies vary — some payers reimburse the radiopharmaceutical separately while others bundle it into a global payment for the PET service. Common pitfalls include: billing the radiopharmaceutical twice (supplier plus imaging facility), failing to document NDC/cost for the drug when requested, not appending a JW modifier for discarded portion of a single‑use dose when required, and submitting PET studies without adequate medical necessity documentation leading to denials. Always check payer LCD/NCD and the contract terms for whether radiopharmaceuticals are separately payable and required billing units (e.g., per dose vs. per mCi).",
+  "documentation_requirements": "Medical record must include a signed physician order with indication and relevant history, documentation of medical necessity for the PET study, radiopharmacy dispensing record (dose [mCi], lot number, expiration, NDC), patient weight (for dose calculation), date/time of administration, injection site and any waste/discard documentation (if applicable), and the PET/CT procedural report and final interpretation supporting the clinical indication.",
+  "common_modifiers": [
+    "JW — reported when a portion of a single‑use radiopharmaceutical dose is discarded (document discarded amount and reason)",
+    "JZ — (if applicable) indicates no drug was administered (use only when appropriate per payer guidance)",
+    "GA / GY — used on related services when advance beneficiary notice (ABN) applies or service is expected to be noncovered (check payer rules)",
+    "TC / 26 — typically used on the PET procedure CPTs to indicate technical (TC) vs professional (26) components; these modifiers apply to the imaging CPTs, not usually to the radiopharmaceutical HCPCS code itself"
+  ],
+  "frequency_limitations": "Coverage and frequency are payer‑dependent. Medicare and many commercial payers require documentation of medical necessity and restrict PET use to specific indications (initial staging, restaging, evaluation of treatment response, selected infection/inflammation and neurologic indications). Routine surveillance PET for asymptomatic patients without new findings is often not covered. Repeat scans typically require justification (change in clinical status, treatment response, suspected recurrence) — check local coverage determinations (LCDs/NCDs) for explicit frequency limitations.",
+  "typical_settings": [
+    "Hospital outpatient radiology/nuclear medicine departments",
+    "Freestanding PET or imaging centers (nuclear medicine facilities)",
+    "Academic medical centers with PET/CT services",
+    "Inpatient hospital nuclear medicine for select indications"
+  ]
+}

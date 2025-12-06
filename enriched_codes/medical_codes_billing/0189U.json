@@ -1,0 +1,40 @@
+{
+  "code": "0189U",
+  "short_description": "Gypa gnotyp ntrns 1 5 exon 2",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0189U is a proprietary laboratory analysis (PLA) code describing molecular genotyping of the GYPA (glycophorin A) locus, targeting specified exons/introns (e.g., exons 1–5 and exon 2) to determine GYPA sequence variants that define M/N and related blood group antigens. The service covers laboratory sequencing or targeted variant analysis used to predict erythrocyte antigen status when serologic typing is inconclusive or when DNA-based typing is clinically indicated.",
+  "clinical_context": "GYPA genotyping is performed in transfusion medicine and maternal–fetal medicine to resolve blood group antigen discrepancies, predict fetal/neonate risk for hemolytic disease of the fetus/newborn (HDFN), and guide transfusion for alloimmunized or repeatedly transfused patients. It plays a role when serologic typing is unreliable (recent transfusion, positive direct antiglobulin test, or variant alleles) or when precise molecular antigen determination is required for complex antibody identification and compatible blood selection.",
+  "common_use_cases": [
+    "Patient with recent transfusion or positive DAT where serologic typing for M/N antigens is unreliable and molecular typing is needed to determine true antigen status.",
+    "Pregnant patient with an antibody where fetal/neonatal risk assessment requires paternal or fetal GYPA genotype (to assess risk of HDFN related to M/N antigens).",
+    "Chronically transfused patients (e.g., sickle cell disease, thalassemia) requiring extended antigen matching to prevent alloimmunization.",
+    "Investigation of discrepant or weak serologic reactivity for M/N blood group antigens or suspected variant GYPA alleles."
+  ],
+  "example_scenarios": [
+    "A 28-year-old pregnant woman with an identified anti-M antibody and inconclusive paternal serology; GYPA genotyping is ordered to determine whether the fetus is at risk for clinically significant hemolysis.",
+    "A 35-year-old sickle cell patient with multiple prior transfusions and a history of alloantibodies; molecular GYPA testing is requested to define M/N antigen status for extended donor matching.",
+    "A newborn with hemolytic anemia and weak/discordant serologic typing for M/N antigens; neonatal GYPA sequencing is performed to confirm antigen genotype and guide transfusion decisions."
+  ],
+  "related_diagnoses": [
+    "O36.0 - Maternal care for isoimmunization (suspected/known erythroblastosis fetalis)",
+    "D59.1 - Other autoimmune hemolytic anemias (or D59.9 Hemolytic anemia, unspecified)",
+    "D57.0 - Sickle-cell anemia with crisis (or chronic transfusion-dependent hemoglobinopathies such as D56.- thalassemia)",
+    "Z51.89 - Encounter for other specified aftercare (when ordering for transfusion management/antibody workup)",
+    "R71.0 - Elevated reticulocyte count (context of hemolysis workup)"
+  ],
+  "billing_considerations": "0189U is a PLA/proprietary lab code and may be reimbursed only when payer policy allows PLA codes; many payers require prior authorization and documentation of medical necessity. It must not be billed in lieu of standard serologic testing when serology is adequate; payers commonly deny if molecular testing is duplicative or lacks supporting clinical indication. Labs should verify payer-specific policies for genetic testing, bundle rules (some payers consider genotyping part of broader transfusion workup or panels), and whether separate billing for technical (TC) and professional (26) components is required. Common denials arise from lack of medical necessity, missing prior serology or antibody identification attempts, incorrect use of PLA vs CPT molecular codes, or absence of appropriate ICD-10 linkage to justify the test.",
+  "documentation_requirements": "Medical record must document clinical indication (e.g., recent transfusion history, positive DAT, antibody specificity, pregnancy with identified alloantibody), prior serologic test results and why they are insufficient, ordering provider’s rationale, specimen source and collection date/time, consent if required by local policy, and a final laboratory report describing method (e.g., sequencing), variants detected, genotype/phenotype interpretation, and implications for transfusion or obstetric management.",
+  "common_modifiers": [
+    "26 — Professional component (when a separate physician interpretation is billed by the pathologist or director)",
+    "TC — Technical component (when the performing laboratory bills only the technical processing)",
+    "90 — Reference laboratory (used by sending/ordering facility when testing performed at an outside reference lab)",
+    "91 — Repeat clinical diagnostic laboratory test (used when a repeat of the same test is medically necessary within a short timeframe)"
+  ],
+  "frequency_limitations": "Frequency and medical necessity rules vary by payer; many carriers limit molecular blood group genotyping to a single lifetime test per patient for determining genotype unless there is a change in clinical status (e.g., new transfusion, new antibody) or pregnancy. Medicare and commercial payers commonly require documentation that serologic testing was attempted and was inadequate. Prior authorization is often required.",
+  "typical_settings": [
+    "Reference clinical molecular laboratories / blood bank reference labs",
+    "Hospital transfusion service (hospital outpatient/hospital inpatient laboratory)",
+    "Academic medical centers with molecular hematology/transfusion medicine services",
+    "Specialty prenatal clinics when managing isoimmunized pregnancies"
+  ]
+}

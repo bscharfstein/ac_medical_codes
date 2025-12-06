@@ -1,0 +1,42 @@
+{
+  "code": "A9579",
+  "short_description": "\"Gad-base MR contrast NOS,1ml \"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9579 is an HCPCS Level II supply code that represents gadolinium-based magnetic resonance (MR) contrast agent, not otherwise specified (NOS), billed per 1 milliliter. This code is used to report the contrast agent itself (the drug/supply) and is billed separately from the MRI procedure CPT code when the payer allows separate payment.",
+  "clinical_context": "Gadolinium-based MR contrast agents are administered intravenously during MRI studies to enhance visualization of vascular structures, breakdown of the blood–brain barrier, inflammation, tumors, and lesion characterization across organ systems. They are used when unenhanced MRI is insufficient for diagnosis or staging, and their use requires assessment of renal function and consideration of gadolinium safety (e.g., risk of nephrogenic systemic fibrosis and gadolinium retention).",
+  "common_use_cases": [
+    "Contrast-enhanced brain MRI to evaluate suspected primary brain tumor, metastasis, or active demyelinating lesions",
+    "Contrast-enhanced spine MRI to assess suspected epidural abscess, tumor, or inflammatory/infectious processes",
+    "Liver or abdomen MRI with contrast for characterization of focal liver lesions (HCC vs cyst vs metastasis)",
+    "MR angiography (MRA) or perfusion studies where gadolinium is required to opacify vessels or evaluate tissue perfusion",
+    "Follow-up MRI to evaluate treatment response (e.g., post-operative or post-treatment tumor surveillance) where contrast is indicated"
+  ],
+  "example_scenarios": [
+    "A 62-year-old with known lung cancer presents with new-onset headaches. The ordering physician requests a contrast-enhanced brain MRI to evaluate for metastatic disease; 15 mL of gadolinium-based contrast is administered and A9579 would be billed for 15 units (15 mL).",
+    "A 45-year-old with progressive lower extremity weakness and sensory changes is referred for a contrast-enhanced thoracic spine MRI to evaluate for an intradural/extradural mass; 10 mL of gadolinium is used and billed with A9579 (10 units).",
+    "A 58-year-old with an indeterminate liver lesion on ultrasound undergoes a contrast-enhanced liver MRI for lesion characterization; 20 mL of gadolinium agent is administered and reported using A9579 (20 units) if payer allows separate drug reporting."
+  ],
+  "related_diagnoses": [
+    "C71.9 - Malignant neoplasm of brain, unspecified (primary brain tumor)",
+    "C79.31 - Secondary malignant neoplasm of brain (metastatic disease to brain)",
+    "G35 - Multiple sclerosis (demyelinating disease requiring contrast to detect active lesions)",
+    "K76.9 - Liver disease, unspecified (used when characterizing liver lesions with contrast-enhanced MRI)",
+    "M48.06 / M51.27 (representative spinal disorders) - spinal stenosis / intervertebral disc disease when contrast is used to evaluate complications or secondary lesions"
+  ],
+  "billing_considerations": "A9579 bills the drug per milliliter; units reported must equal the total number of mL administered. This HCPCS code describes the agent (NOS) and many payers prefer or require a product-specific HCPCS or NDC information—use of NOS codes can trigger denials. Some payers (and hospital outpatient prospective payment systems) bundle contrast into the global imaging payment and will not separately reimburse the agent; others will pay the drug separately—verify payer policy. Report JW (discarded/disposed portion) when part of the vial is wasted and the payer requires it; use JZ when no waste. Common denials: missing NDC/lot number documentation, use of NOS instead of product-specific code, incorrect units (mL vs vial), lack of medical necessity for contrast, and bundling policy conflicts with the imaging procedure claim.",
+  "documentation_requirements": "Medical record must include: the clinical indication/medical necessity for contrast-enhanced MRI; the specific contrast agent name (if available) and manufacturer; total volume administered (mL) and number of units billed; lot number and NDC if available; time/date/route of administration and name/signature of administering clinician; pre-procedure renal function (e.g., recent serum creatinine or eGFR) when indicated; allergy history and informed consent for contrast if required; and documentation of any discarded/unused volume if reporting JW/JZ.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/not administered (use when a portion of the drug is wasted and payer requires reporting of waste)",
+    "JZ - No drug waste (use when there is zero discarded amount, alternative to reporting JW when applicable)",
+    "Q0 / Q1 - Clinical trial related modifiers (use if the study drug or service is related to clinical research and payer requires these modifiers)",
+    "None - No standard radiology modifiers (26, TC) are typically appended to HCPCS drug codes; do not append professional/technical modifiers to the drug code itself"
+  ],
+  "frequency_limitations": "There is no universal HCPCS per-mL frequency cap, but payers often require medical necessity for repeat contrast-enhanced studies within short intervals (e.g., repeated brain MRI within 30 days). Medicare and many commercial payers may bundle contrast into the imaging payment in certain settings, limiting separate reimbursement. For patients with severe renal impairment (eGFR below payer-specific thresholds), gadolinium use must be justified and documented due to NSF/gadolinium retention concerns; some payers require prior authorization for repeated or high-frequency contrast administrations.",
+  "typical_settings": [
+    "Hospital outpatient radiology departments (may be separately billable or bundled under OPPS rules)",
+    "Freestanding outpatient imaging centers / independent diagnostic testing facilities (IDTFs)",
+    "Ambulatory surgery centers for MR procedures performed in that setting when applicable",
+    "Physician office-based imaging suites (if MRI capability exists) where the drug may be billed under Part B/physician claims depending on payer",
+    "Inpatient hospitals (contrast administration is usually part of the inpatient stay and payment is bundled into the DRG, not separately paid)"
+  ]
+}

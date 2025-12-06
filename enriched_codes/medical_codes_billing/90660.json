@@ -1,0 +1,37 @@
+{
+  "code": "90660",
+  "short_description": "LAIV3 vaccine intranasal",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "CPT 90660 describes the influenza virus vaccine, live, attenuated, for intranasal use (trivalent formulation, historically marketed as LAIV3). This code represents the vaccine product itself (not the administration service) when a live, intranasal influenza vaccine is supplied and given to an eligible patient.",
+  "clinical_context": "LAIV3 is used for active immunization against seasonal influenza in eligible, non-pregnant, generally healthy persons (historically ages 2–49) as an alternative to injectable inactivated influenza vaccine. It is intended to stimulate mucosal and systemic immunity to reduce the risk of influenza infection, decrease influenza-related complications, and reduce transmission during influenza season. Clinical use must follow current ACIP recommendations and product labeling, including contraindications (e.g., pregnancy, certain chronic medical conditions, immunocompromise).",
+  "common_use_cases": [
+    "Seasonal influenza vaccination campaign for a healthy pediatric patient (age-eligible) who is appropriate for intranasal live vaccine",
+    "School or community vaccination clinic offering a needle-free influenza vaccine option to eligible children/young adults",
+    "Primary care or pediatric well visit where a healthy, age-eligible patient receives the intranasal LAIV instead of an injectable influenza vaccine"
+  ],
+  "example_scenarios": [
+    "A 4-year-old previously healthy child presents for a well-child visit in October. Parents decline injectable vaccines because of needle fear; clinician administers LAIV (90660) after confirming no contraindications.",
+    "A 22-year-old college student with no chronic medical conditions receives the intranasal live attenuated influenza vaccine at a campus health clinic during the seasonal immunization drive.",
+    "A healthy 10-year-old receives LAIV during a school-based vaccine clinic; the clinic documents vaccine manufacturer, lot number, route (intranasal), and parent consent in the chart before billing 90660."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization",
+    "Z00.129 - Encounter for routine child health examination without abnormal findings (when given at well-child visit)",
+    "Z00.00 - Encounter for general adult medical examination without abnormal findings (when given at adult preventive visit)",
+    "Z71.89 - Other specified counseling (if specific vaccine counseling documented)"
+  ],
+  "billing_considerations": "90660 is the vaccine product code only; administration is billed separately with the appropriate immunization administration CPT (e.g., 90460–90474 or 90471/90472) unless a payer-specific billing mechanism applies. Medicare Part B historically uses G0008 for influenza vaccine administration (and may have separate rules for vaccine product reimbursement), so check Medicare/Medicaid and commercial payer guidance. Do not bill 90660 if a quadrivalent intranasal product (90672) was given — using an incorrect product code is a common cause of denials. Verify payer coverage and age/seasonal recommendations — some seasons ACIP/payers have restricted use of LAIV due to effectiveness concerns. Common denials arise from: lack of documentation (NDC/lot/manufacturer), vaccination given to contraindicated patient (pregnant or immunocompromised), incorrect application of administration vs product codes, or duplicate vaccine billing within the same influenza season.",
+  "documentation_requirements": "Medical record must include: date/time of vaccination; vaccine name/manufacturer; CPT vaccine code (90660) and NDC number; lot number and expiration date; route of administration (intranasal) and site (both nostrils); dose given; identity and credentials of vaccinator; indication for vaccination and consent; screening for contraindications/precautions (e.g., pregnancy, immunosuppression, recent antiviral use); any patient education/counseling provided and documented adverse reaction instructions.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable evaluation and management service on the same day as the vaccine administration (apply to E/M code, not the vaccine product)",
+    "59 - Distinct procedural service (rare; use only when another unrelated procedure on same day requires separation)",
+    "RT/LT - Not typically used with intranasal vaccine (not applicable to route), but may be used for paired procedure reporting where laterality applies to another billed service"
+  ],
+  "frequency_limitations": "Influenza vaccines are typically administered once per influenza season (annual). Medicare and most commercial payers cover one influenza vaccine per season; documentation should support medical necessity if multiple doses are given (e.g., specific clinical guidance for certain pediatric age groups historically required two doses in the first season of vaccination, but this is product/age-dependent). Verify current ACIP guidance and payer policy for age restrictions and seasonal recommendations for LAIV.",
+  "typical_settings": [
+    "Physician / pediatric office",
+    "Public health / community vaccination clinics and school-based clinics",
+    "Retail pharmacies and urgent care centers (where state law and payer policy allow)",
+    "College health clinics and student health centers"
+  ]
+}

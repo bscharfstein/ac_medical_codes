@@ -1,0 +1,38 @@
+{
+  "code": "0103U",
+  "short_description": "Hered ova ca pnl 24 genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0103U is a Proprietary Laboratory Analysis (PLA) code that represents a multi-gene hereditary ovarian cancer panel analyzing 24 genes associated with increased risk of ovarian, fallopian tube, and primary peritoneal cancers. The service covers sequencing and analysis of those genes to identify pathogenic or likely pathogenic variants that inform cancer risk assessment and management.",
+  "clinical_context": "This panel is performed when there is clinical suspicion of inherited ovarian cancer predisposition — for example in patients with personal or family histories of ovarian or early-onset breast cancer or known ancestry-associated founder mutations. Results can guide risk-reducing strategies (e.g., prophylactic salpingo-oophorectomy), targeted surveillance, systemic therapy decisions for affected patients, and cascade testing of at-risk relatives.",
+  "common_use_cases": [
+    "A woman with newly diagnosed epithelial ovarian cancer undergoing tumor-normal or germline testing to identify actionable hereditary mutations (e.g., BRCA1/2, other homologous recombination genes).",
+    "An unaffected individual with a strong family history of ovarian and early-onset breast cancer seeking risk assessment and management recommendations.",
+    "A patient with previously negative BRCA1/2 testing but persistent family history prompting expanded multi-gene testing to identify non-BRCA hereditary causes.",
+    "Testing to identify a hereditary mutation that may influence therapy selection (PARP inhibitor eligibility) or enrollment in clinical trials."
+  ],
+  "example_scenarios": [
+    "A 46-year-old woman diagnosed with high-grade serous ovarian carcinoma; oncologist orders the 24-gene germline panel to detect BRCA1/2 and other actionable germline alterations that may affect systemic therapy and family counseling.",
+    "A 38-year-old woman with two first-degree relatives (mother and sister) diagnosed with ovarian cancer in their 40s; genetic counselor documents a 3-generation pedigree and orders the 24-gene panel to clarify hereditary risk and guide recommendations for prophylactic surgery.",
+    "A 50-year-old woman previously tested negative for BRCA1/2 via single-gene testing but with a continued strong family history of breast and ovarian cancer; clinician orders the 24-gene panel to evaluate other genes (e.g., RAD51C, RAD51D, BRIP1) associated with ovarian cancer risk."
+  ],
+  "related_diagnoses": [
+    "C56.9 - Malignant neoplasm of ovary",
+    "Z80.3 - Family history of malignant neoplasm of breast",
+    "Z80.41 - Family history of malignant neoplasm of ovary",
+    "Z15.09 - Genetic susceptibility to other malignant neoplasm"
+  ],
+  "billing_considerations": "0103U is a PLA (U-code) and payer recognition varies; many commercial payers and Medicare contractors require documentation of medical necessity, prior authorization, and may have specific LCD/NCD criteria for hereditary cancer testing. Common pitfalls: billing without documented personal/family history or without pre-test genetic counseling, submitting an overlapping panel code in the same timeframe (potential denials for duplicate testing), and using an incorrect diagnosis code. Some payers require use of a specific CPT/HCPCS or proprietary test identifier and may deny if the lab's test name doesn't match the claim. Duplicate or reflex testing (e.g., ordering this panel after single-gene testing without justification) can be denied. Verify each payer’s molecular testing policy and local coverage determinations before billing.",
+  "documentation_requirements": "Clinical note documenting indication for testing (personal and detailed family history with degrees and ages of onset), documentation of pre-test genetic counseling and informed consent (including discussion of potential implications), signed test requisition, specimen source and date, ordering clinician NPI, and final laboratory report with interpretation and recommended follow-up. Document how results will affect management (e.g., surgical recommendations, therapy selection) to support medical necessity.",
+  "common_modifiers": [
+    "26 - Professional component (use only if professional interpretation is billed separately from the performing laboratory)",
+    "TC - Technical component (use if only the technical portion is billed by the performing entity and the professional component is billed elsewhere)",
+    "91 - Repeat clinical diagnostic laboratory test (use when an identical test is repeated on the same patient within a short timeframe and payer allows this modifier)"
+  ],
+  "frequency_limitations": "Frequency and coverage are payer-specific. Many payers (including some Medicare contractors via LCDs) allow multi-gene hereditary cancer panels when criteria are met and generally do not approve repeat panels without new or changed clinical information. Some insurers limit testing to once per lifetime for unaffected individuals or require new clinical events to justify retesting. Always check payer LCDs, coverage policies, and prior authorization requirements.",
+  "typical_settings": [
+    "Independent commercial molecular/genetic testing laboratories (reference labs)",
+    "Hospital outpatient molecular pathology laboratories",
+    "Genetic counseling clinics and specialty oncology clinics (ordering and coordinating testing)",
+    "Academic medical center molecular diagnostic laboratories"
+  ]
+}

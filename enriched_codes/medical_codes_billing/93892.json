@@ -1,0 +1,56 @@
+{
+  "code": "93892",
+  "short_description": "Tcd emboli detect w/o inj",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 93892 describes transcranial Doppler (TCD) monitoring for detection of cerebral microembolic signals (MES) performed without use of an injected contrast agent. The service uses Doppler ultrasound insonation of intracranial arteries to identify and quantify spontaneous or procedure-related emboli over a monitoring period and documents the timing and character of embolic signals.",
+  "clinical_context": "TCD emboli detection without injection is performed to detect real‑time microembolic signals that may indicate an ongoing embolic source (cardiac, proximal arterial, or procedural). It is used in the acute stroke/TIA workup, peri‑procedural monitoring during carotid or cardiac interventions, and in surveillance when embolization is suspected; findings can guide further diagnostic testing or urgent therapeutic decisions.",
+  "common_use_cases": [
+    "Workup of acute ischemic stroke or recurrent transient ischemic attacks to identify ongoing cerebral embolization",
+    "Intraoperative or peri‑procedural monitoring during carotid endarterectomy or carotid artery stenting to detect procedure‑related emboli",
+    "Monitoring after cardiac procedures (eg, valve replacement, left‑sided cardiac catheterization) when embolic events are suspected",
+    "Surveillance in patients with known high‑grade carotid stenosis or proximal arterial disease to document embolic burden"
+  ],
+  "example_scenarios": [
+    "A 72‑year‑old with sudden right‑sided weakness and MRI confirming a left MCA infarct undergoes TCD emboli monitoring to assess for ongoing ipsilateral microembolic signals that would suggest an active embolic source.",
+    "A 66‑year‑old scheduled for carotid endarterectomy has continuous intraoperative TCD monitoring without contrast to detect embolic signals during plaque manipulation; detected MES prompt changes in operative technique.",
+    "A 58‑year‑old post‑mitral valve replacement develops new neurologic deficits; bedside TCD emboli monitoring is performed to look for microemboli as a potential cause while further imaging is arranged."
+  ],
+  "related_diagnoses": [
+    "I63.9 - Cerebral infarction, unspecified",
+    "G45.9 - Transient cerebral ischemic attack, unspecified",
+    "I65.21 - Occlusion and stenosis of right carotid artery",
+    "I48.91 - Unspecified atrial fibrillation",
+    "Z95.2 - Presence of prosthetic heart valve"
+  ],
+  "billing_considerations": "Confirm whether the payer recognizes separate professional (26) and technical (TC) components for this CPT; some payers reimburse global only. Do not bill 93892 for TCD bubble (contrast) studies — those typically require the corresponding 'with injection' code (eg, 93893 when applicable). Check NCCI edits and local coverage determinations for bundling with carotid duplex (eg, codes for extracranial cerebrovascular duplex) and for intraoperative monitoring rules. Common denial reasons include lack of documented medical necessity, insufficient documentation of monitoring period or findings, and billing both injection and non‑injection TCD codes for the same encounter. For facility vs professional claims, ensure correct place‑of‑service and component billing per payer rules.",
+  "documentation_requirements": "Indication/clinical reason for the test (eg, suspected embolization, peri‑procedural monitoring), date/time and total duration of monitoring, arteries insonated (eg, MCA, ACA, PCA), technical parameters (probe, insonation windows), number and description of microembolic signals (timing, intensity, unilaterality/bilaterality), comparison to prior studies if available, interpreter's impression and conclusion, and the performing/reading provider's signature. If used for intraoperative monitoring, document correlation with procedural events and any surgical responses to detected MES.",
+  "common_modifiers": [
+    {
+      "modifier": "26",
+      "when_to_use": "Professional component (interpretation) billed separately from the facility/technical component when payer allows separate billing."
+    },
+    {
+      "modifier": "TC",
+      "when_to_use": "Technical component (equipment, technician) billed separately when the performing facility bills for the technical portion and payer allows split‑billing."
+    },
+    {
+      "modifier": "76",
+      "when_to_use": "Repeat procedure or service by same physician on the same day (eg, repeat monitoring session) when clinically appropriate and documented."
+    },
+    {
+      "modifier": "77",
+      "when_to_use": "Repeat procedure or service by another physician on the same day when applicable and documented."
+    },
+    {
+      "modifier": "59",
+      "when_to_use": "Distinct procedural service; used cautiously and only when documentation supports that 93892 is distinct and separate from other reported vascular ultrasound services on the same day."
+    }
+  ],
+  "frequency_limitations": "There is no universally fixed numeric frequency limit for 93892, but Medicare and many commercial payers require clear medical necessity for each study. Repeated same‑day or frequent monitoring without documented change in clinical status or new indication is commonly denied. For peri‑procedural monitoring, contemporaneous documentation of the procedure and need for monitoring is required. Always check payer local coverage articles for specific frequency or prior‑authorization requirements.",
+  "typical_settings": [
+    "Hospital inpatient (ICU/ward) for acute stroke or post‑operative monitoring",
+    "Hospital outpatient vascular or neurosonology laboratory",
+    "Operating room or procedural/surgical suite for intraoperative monitoring",
+    "Ambulatory clinic or emergency department when bedside monitoring is indicated"
+  ]
+}

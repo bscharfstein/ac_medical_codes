@@ -1,0 +1,39 @@
+{
+  "code": "C9067",
+  "short_description": "Gallium ga-68 dotatoc",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "C9067 is a HCPCS temporary C-code that identifies the radiopharmaceutical Gallium Ga-68 DOTATOC supplied for diagnostic PET imaging. It represents the tracer dose (radiopharmaceutical) used to perform somatostatin-receptor PET/CT or PET imaging studies that detect somatostatin receptor–expressing lesions, billed separately from the imaging procedure itself. This code is used by hospitals and suppliers to report the drug component of the PET study on outpatient claims.",
+  "clinical_context": "Ga-68 DOTATOC is used to image somatostatin receptor–positive neuroendocrine tumors (NETs) and other SSTR-expressing lesions. It helps localize primary NETs, stage or restage disease, detect metastatic deposits (often in liver, bone, or lymph nodes), and determine suitability for somatostatin-receptor–targeted therapies such as peptide receptor radionuclide therapy (PRRT). Its role in patient care is to provide high-sensitivity whole-body functional imaging complementary to cross-sectional imaging and biochemical markers.",
+  "common_use_cases": [
+    "Initial staging of a confirmed or suspected neuroendocrine tumor to define extent of disease",
+    "Localization of an occult primary in a patient with metastatic neuroendocrine tumor of unknown primary",
+    "Restaging or surveillance for recurrent or progressive NET when prior imaging or biomarkers indicate possible disease progression",
+    "Assessment of somatostatin receptor expression to determine eligibility for PRRT (theranostic selection)"
+  ],
+  "example_scenarios": [
+    "A 58-year-old patient with biopsy-proven metastatic well-differentiated neuroendocrine tumor of uncertain primary origin undergoes Ga-68 DOTATOC PET/CT to localize the primary tumor and map hepatic and nodal metastases prior to surgical or interventional planning.",
+    "A 45-year-old patient with recurrent flushing and diarrhea and elevated chromogranin A, with inconclusive CT/MRI, undergoes Ga-68 DOTATOC PET to identify somatostatin receptor–positive lesions and guide further management.",
+    "A 67-year-old patient with progressive metastatic NET being considered for PRRT receives Ga-68 DOTATOC PET/CT to confirm adequate somatostatin receptor uptake in target lesions prior to authorization for therapy."
+  ],
+  "related_diagnoses": [
+    "Malignant neuroendocrine tumor (NET) — C7A.xx (site-specific malignant neuroendocrine tumor codes) or clinical label: neuroendocrine tumor (NET)",
+    "Carcinoid tumor (site-specific carcinoid ICD-10 codes, e.g., small intestine or lung carcinoid)",
+    "Metastatic disease from NET (e.g., secondary malignant neoplasm of liver C78.7 or other C78.x metastasis codes)",
+    "Symptoms/biochemical suspicion of NET (e.g., elevated chromogranin A, carcinoid syndrome) when supported by clinical documentation"
+  ],
+  "billing_considerations": "C9067 reports the radiopharmaceutical itself and is typically billed separately from the PET imaging CPT/HCPCS procedure codes (the imaging facility bills the technical/professional components as appropriate). For Medicare outpatient hospital claims, C-codes are used under OPPS; hospitals should confirm whether the radiopharmaceutical is paid as a pass-through or packaged item under current OPPS rules. Common denials arise when the radiopharmaceutical line is not linked to an appropriate PET procedure, when medical necessity (indication) is not documented, or when preauthorization is required but not obtained. Payers differ on coverage (some restrict to FDA‑approved agents or specific indications); verify payer-specific policies and preauthorization requirements before scheduling. Include NDC, dose, lot number, and manufacturer on hospital drug detail records as some payers request these for audit. Ensure the imaging CPT (and 26/TC split) is billed correctly—do not duplicate billing for the same service between hospital and physician.",
+  "documentation_requirements": "Medical record must include a signed order specifying the indication and the specific radiopharmaceutical requested, clinical rationale/medical necessity (symptoms, prior imaging results, pathology, tumor markers), preauthorization/denial documentation if required, and the PET/CT or PET report with interpretation connecting findings to the indication. Radiopharmacy/manufacturing documentation must record the dose administered, date/time of administration, lot number, manufacturer, NDC (if available), patient weight (if dose is weight-based), and any waste/discarded drug documentation if JW modifier is used. If physician interpretation is billed separately, include an interpretation report with signature and time/date.",
+  "common_modifiers": [
+    "JW — Drug or biological discarded (used when a portion of the radiopharmaceutical is wasted and payer requires reporting of discarded portion)",
+    "26 — Professional component (apply to the physician interpretation CPT code when billing the professional portion separately from the facility)",
+    "TC — Technical component (apply to the facility CPT code for the technical component of the imaging study; note that the radiopharmaceutical itself is billed separately with C9067)",
+    "GA/GF/GY — Use payer-specific modifiers where preauthorization or coverage exceptions are relevant (e.g., GA for waived services, GY for item not reimbursed), per payer guidance"
+  ],
+  "frequency_limitations": "Coverage frequency is payer-dependent. Medicare and many commercial payers require demonstration of medical necessity for repeated studies; repeat PET DOTATOC/DOTATATE is commonly allowed for documented progression or change in management, but routine surveillance imaging without new symptoms or biomarker change may be denied. Preauthorization is commonly required for coverage of Ga-68 PET agents and for PRRT eligibility workup; check payer medical policy for intervals (e.g., some payers limit to one study per 3–6 months unless justified).",
+  "typical_settings": [
+    "Hospital outpatient departments (radiology/nuclear medicine) under OPPS",
+    "Freestanding PET/CT imaging centers or independent nuclear medicine clinics",
+    "Academic medical centers and tertiary care cancer centers",
+    "Outpatient diagnostic imaging centers affiliated with oncology practices (where PET/CT services are available)"
+  ]
+}

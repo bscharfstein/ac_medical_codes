@@ -1,0 +1,38 @@
+{
+  "code": "0436U",
+  "short_description": "Onc lng plsm alys 388 prtn",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0436U is a proprietary clinical laboratory (PLA/U-) code that describes a high-complexity plasma proteomic assay for oncology focused on lung disease, measuring a panel of approximately 388 proteins. The code is used to report the performance and reporting of the laboratory analytic service (testing, analysis, and interpretive report) from a CLIA-certified laboratory performing the multi-analyte proteomic test.",
+  "clinical_context": "This test is performed to aid in the detection, characterization, prognostication, or management of lung cancer (for example, non–small cell lung cancer) when proteomic biomarkers provide information beyond standard histology and genomic tests. It may be used when tissue biopsy is limited or to monitor systemic disease/treatment response, and its role is typically as an adjunctive diagnostic or monitoring tool rather than a standalone diagnostic standard.",
+  "common_use_cases": [
+    "Evaluation of a patient with an indeterminate pulmonary nodule or suspicious lesion when noninvasive biomarker data may alter the need for biopsy",
+    "Molecular/proteomic profiling to assist prognosis or therapy selection in newly diagnosed or recurrent non–small cell lung cancer",
+    "Monitoring systemic treatment response or detecting biochemical changes that precede radiographic progression during targeted therapy or immunotherapy",
+    "Enrollment or stratification of patients into clinical trials requiring specific proteomic biomarker profiles"
+  ],
+  "example_scenarios": [
+    "A 68-year-old smoker with a 1.5 cm solitary pulmonary nodule on CT where percutaneous biopsy carries high procedural risk — clinician orders the plasma 388‑protein lung assay to help risk-stratify and guide need for invasive biopsy or surveillance.",
+    "A 59-year-old patient with metastatic non–small cell lung cancer receiving targeted therapy — provider orders the plasma proteomic panel to monitor treatment response and look for early signs of progression that might prompt therapy change.",
+    "A 72-year-old with prior resected lung cancer and new symptoms/equivocal imaging — clinician orders the proteomic assay to help distinguish recurrence vs benign post-treatment change and determine need for additional imaging or biopsy."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "C34.10 - Malignant neoplasm of upper lobe, bronchus or lung, unspecified",
+    "R91.1 - Solitary pulmonary nodule",
+    "Z85.118 - Personal history of malignant neoplasm of bronchus and lung"
+  ],
+  "billing_considerations": "0436U is a proprietary/PLA-style laboratory code and reimbursement, coverage, and billing rules vary by payer. Common considerations: many commercial payers and Medicare contractors require prior authorization or explicit medical necessity documentation; Medicare local coverage determinations (LCDs) may not cover novel proteomic assays or may classify them as investigational. Do not bill duplicate laboratory analytic codes for the same specimen; the performing laboratory usually bills the U-code (not the ordering provider). Venipuncture (e.g., CPT 36415) and specimen handling/transport may be bundled by the performing laboratory or billed separately depending on contractual arrangements—confirm payer policy. Common denials arise for lack of documented medical necessity, use in screening rather than diagnostic/management situations, missing order or specimen chain-of-custody, or billing both the lab and the referring provider for the same analytic service. If the ordering provider sends the specimen to a reference lab, use of modifier 90 (reference lab) may be required by some payers when reporting other services; follow payer-specific guidance for PLA/U‑code reimbursement.",
+  "documentation_requirements": "Medical record must include a dated, signed physician order indicating the specific test and clinical indication; relevant history and physical exam findings supporting medical necessity (e.g., imaging results, biopsy contraindication, symptoms); specimen details (type = plasma, collection date/time, collection technique, labeling), chain-of-custody/shipping documentation when applicable; the final laboratory report with quantitative/qualitative results and interpretive comments; documentation of how results influenced clinical decision-making (treatment change, decision to biopsy, surveillance plan) if used to justify medical necessity for coverage or audit.",
+  "common_modifiers": [
+    "90 — Reference laboratory: used by billing provider when testing is performed by an outside laboratory (payer-specific; many labs bill directly so modifier often not used)",
+    "91 — Repeat clinical diagnostic laboratory test: when an identical test on the same patient is repeated on the same date and the payer allows billing for repeat testing (use per payer rules)",
+    "GQ/GT — Not generally applicable to lab analytic reporting (telehealth/telecommunication modifiers for remote services); include only if payer specifically requires for remote ordering/reporting workflows"
+  ],
+  "frequency_limitations": "Coverage and allowable frequency vary by payer. Many payers limit repeat testing to occasions where there is a clear change in clinical status, new therapy initiation/change, or inadequate prior sample/result; routine serial testing without documented clinical rationale is commonly denied. Medicare coverage for novel proteomic assays may be limited or absent; prior authorization and formal documentation of medical necessity are commonly required. Always check current payer LCD/NCD, local payer policies, and any manufacturer-specific coverage statements.",
+  "typical_settings": [
+    "Reference/central specialty clinical laboratory (performing lab)",
+    "Hospital outpatient laboratory (sample collection often at hospital or clinic; testing performed off-site)",
+    "Physician office or outpatient clinic (specimen collection) with testing sent to the centralized lab",
+    "Academic medical centers or specialty oncology clinics participating in trials that require centralized proteomic testing"
+  ]
+}

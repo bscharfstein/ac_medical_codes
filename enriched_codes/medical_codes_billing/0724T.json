@@ -1,0 +1,40 @@
+{
+  "code": "0724T",
+  "short_description": "Qmrcp w/dx mri same anatomy",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 0724T is a Category III (temporary) radiology code that describes performance and interpretation of a quantitative MR cholangiopancreatography (quantitative MRCP) performed together with a diagnostic MRI of the same anatomic region. The code is intended to capture reporting of quantitative MRCP metrics (e.g., ductal caliber/volume flow or other quantitative measurements) when a diagnostic MRI of the same anatomy is obtained at the same session.",
+  "clinical_context": "Quantitative MRCP + diagnostic MRI is used to evaluate biliary and pancreatic ductal anatomy and pathology with both morphologic (diagnostic MRI sequences) and quantitative MRCP measures. It is performed when clinicians require objective, quantitative information about ductal obstruction, stricture severity, biliary leak, or ductal flow dynamics to guide diagnosis, intervention planning (ERCP, stent placement, surgery), or longitudinal monitoring.",
+  "common_use_cases": [
+    "Evaluation of suspected choledocholithiasis or biliary obstruction when objective measurements of duct caliber or flow are desired in addition to diagnostic MRI anatomy",
+    "Assessment of suspected primary sclerosing cholangitis or biliary strictures where serial quantitative measurements are used to follow disease progression",
+    "Pre‑ and post‑intervention assessment (e.g., after ERCP or biliary stenting) to document ductal diameter and function along with diagnostic MRI anatomy",
+    "Investigation of recurrent pancreatitis of unclear etiology when pancreatic ductal anatomy and quantitative duct measurements may influence management"
+  ],
+  "example_scenarios": [
+    "A 54‑year‑old patient with obstructive jaundice and elevated alkaline phosphatase: the referring hepatobiliary surgeon orders an MR study to obtain diagnostic MRI sequences and quantitative MRCP measurements to confirm level of obstruction and to plan ERCP versus surgical bypass.",
+    "A 38‑year‑old patient with known primary sclerosing cholangitis undergoing surveillance imaging: radiologist performs diagnostic liver MRI plus quantitative MRCP to compare ductal diameters and quantify progression compared with prior exams.",
+    "A 65‑year‑old postoperative patient with persistent bile leak after cholecystectomy: combined diagnostic MRI and quantitative MRCP are ordered to localize leak and provide objective measurements to aid interventional radiology planning."
+  ],
+  "related_diagnoses": [
+    "K80.1 - Calculus of bile duct with obstruction (choledocholithiasis)",
+    "K83.0 - Cholangitis",
+    "K83.1 - Other cholestasis (includes biliary obstruction/stricture)",
+    "K86.1 - Chronic pancreatitis",
+    "R17 - Unspecified jaundice"
+  ],
+  "billing_considerations": "0724T is a Category III (temporary) CPT code. Many payers, including some Medicare contractors, treat Category III codes as investigational or non‑reimbursable or require special billing pathways—check each payer's policy and local Medicare contractor guidance before billing. Because the short description specifies 'with diagnostic MRI same anatomy,' this code generally represents the combined service (quantitative MRCP plus diagnostic MRI) and you must not separately bill the standard diagnostic MRI CPT code(s) for the same anatomic study unless the payer explicitly allows separate reporting. Report technical (TC) and professional (26) components separately only if the payer requires/accepts component billing. Be aware of NCCI/CCI edits and bundling rules that may deny payment if a separate MRI code for the same anatomy is reported. Common denials occur for lack of medical necessity, reporting both the Category III code and a conventional MRI code for the same anatomic region, or insufficient documentation of the quantitative component.",
+  "documentation_requirements": "The medical record must support medical necessity (order and clinical indication), and the radiology report must document: the quantitative MRCP methodology and results (measurements, units, any calculations), diagnostic MRI sequences performed and findings, comparison with prior imaging when available, interpretation and impression linking the quantitative results to clinical decision‑making, and the performing/interpreting provider's signature. Include date/time, facility where images were acquired, and whether professional/technical components were billed separately. Retain images and any measurement screenshots or DICOM metadata to support the quantitative measurements.",
+  "common_modifiers": [
+    "26 - Professional component (when the interpreting physician bills separately from the facility)",
+    "TC - Technical component (when the facility bills only the technical portion)",
+    "RT / LT - Right or left side (if laterality is applicable and payer requires it)",
+    "59 (or NCCI X{EPSU} modifiers: XE/XP/XS/XU) - Distinct procedural service (only when a separate, unrelated procedure to a different anatomic site is legitimately performed and documented; use with caution because many payers bundle MRI services of the same anatomic region)"
+  ],
+  "frequency_limitations": "There is no universally published numeric frequency limit for 0724T, but payers commonly require that repeat imaging be justified by change in clinical status or post‑procedure follow‑up; repetitive, routine surveillance without clinical justification is frequently denied. Prior authorization is commonly required by private payers. Because this is a Category III code, many payers may not provide a separate payment or may require additional documentation of investigational/advanced technique and medical necessity.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Independent or hospital‑owned outpatient imaging center / ambulatory imaging center (ASC)",
+    "Academic medical centers and tertiary care hepatobiliary programs",
+    "Large physician group radiology practices"
+  ]
+}

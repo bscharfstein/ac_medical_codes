@@ -1,0 +1,41 @@
+{
+  "code": "C8001",
+  "short_description": "3D anat seg imaging preop",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "C8001 refers to a billable code used to report preoperative 3‑dimensional anatomic segmentation imaging — the advanced post‑processing service that converts source imaging (CT, MRI, or high‑resolution ultrasound) into segmented 3D models and provides an interpreted report to support surgical planning. The service typically includes image segmentation, 3D rendering, measurement/quantification of anatomical structures, and an interpretive/surgical planning report or dataset delivered to the treating surgeon.",
+  "clinical_context": "This service is performed when complex anatomy or pathology must be visualized in three dimensions to guide operative approach, determine resection margins, plan reconstruction, or design patient‑specific implants/guides. It is commonly used in oncologic resections (tumor relationship to vessels/ducts), complex orthopedic reconstruction (pelvis, acetabulum, spine), neurosurgery (tumor/epilepsy mapping), and cardiovascular/pediatric congenital heart surgery. The 3D segmentation augments conventional 2D image review by isolating structures of interest and allowing measurements, virtual resections, or export of models for 3D printing.",
+  "common_use_cases": [
+    "Preoperative planning for complex hepatic tumor resection to map tumor‑to‑vessel relationships and calculate future liver remnant",
+    "Neurosurgical planning for resection of an intracranial mass adjacent to eloquent cortex or intracranial vessels",
+    "Orthopedic reconstruction for complex pelvic or acetabular fractures and planning of patient‑specific implants or cutting guides",
+    "Congenital or complex cardiac surgery planning to delineate intracardiac anatomy and relationships for corrective procedures"
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old patient with a central hepatocellular carcinoma on contrast CT scheduled for partial hepatectomy — 3D segmentation is requested to identify tumor involvement with the portal and hepatic veins and to plan the resection margin.",
+    "A 45‑year‑old with a left temporal lobe tumor adjacent to language cortex — MRI segmentation and 3D reconstruction are created for surgical approach planning and neuronavigation integration.",
+    "A 28‑year‑old with a complex congenital heart defect (double outlet right ventricle) requiring staged repair — cardiac MRI data are segmented into chambers, valves, and vessels to assist the surgical team in preoperative planning."
+  ],
+  "related_diagnoses": [
+    "C71.9 — Malignant neoplasm of brain, unspecified",
+    "C22.0 — Liver cell carcinoma (hepatocellular carcinoma) or other hepatic neoplasm",
+    "Q20–Q28 — Congenital malformations of the circulatory system (e.g., complex congenital heart disease)",
+    "M16.1 / M17.1 — Primary osteoarthritis requiring joint reconstruction (hip/knee) or complicated arthropathy",
+    "S32.* / S72.* — Complex pelvic or acetabular fractures or femur fractures requiring reconstructive planning"
+  ],
+  "billing_considerations": "Many payers consider advanced 3D post‑processing a separately reportable service only when it is medically necessary and not routine image reconstruction; it is frequently billed in conjunction with the underlying imaging study (CT/MRI). CMS and some commercial payers may view 3D post‑processing as bundled into the primary imaging service unless a distinct, documented clinical need exists — in which case CPT codes such as 76376/76377 (3D rendering services) are commonly referenced. C‑series HCPCS codes (like C8001) may be hospital outpatient or pass‑through reporting codes; confirm whether the code maps to OPPS payment or whether the hospital must bill a different CPT/HCPCS. Common denials arise from lack of prior authorization, insufficient documentation of medical necessity, lack of separate interpretation/report, or billing when the 3D work is considered routine/technical post‑processing included in the imaging acquisition fee.",
+  "documentation_requirements": "Clinical order/request documenting the specific preoperative planning indication and how 3D segmentation will affect surgical management; source imaging date and modality (CT/MRI) used for segmentation; detailed radiology/processing report describing segmentation techniques, structures segmented, measurements, and findings; documentation of delivery of the 3D dataset or model (electronic files, DICOM object, or 3D print) to the surgeon; correlation notes or surgeon’s preoperative plan referencing the segmented model when applicable; prior authorization or payer approval when required.",
+  "common_modifiers": [
+    "26 (professional component) — when reporting only the interpreting physician’s service separate from facility/technical component",
+    "TC (technical component) — when reporting the technical processing component separate from the interpreting physician",
+    "59 (distinct procedural service) — when 3D segmentation is a separately identifiable service from other imaging or procedures on the same day (use cautiously and only when documentation supports distinct service)",
+    "RT/LT — when laterality is relevant (e.g., right vs left organ/joint) and the payer requires laterality reporting"
+  ],
+  "frequency_limitations": "There is no universal frequency rule for this service; most payers require demonstration of new or changed clinical circumstances to support repeated 3D segmentation for the same surgical site. Insurers commonly limit payment to a single preoperative segmentation per surgical episode unless additional segmentation is justified by new imaging or a significant change in patient condition. Prior authorization policies vary by payer — check individual medical policy for frequency and medical necessity criteria.",
+  "typical_settings": [
+    "Hospital outpatient radiology/advanced imaging departments",
+    "Freestanding imaging centers with 3D post‑processing capability",
+    "Tertiary/specialty surgical centers that perform complex oncology, cardiac, neurosurgical, or orthopedic procedures",
+    "Ambulatory surgery centers (ASCs) when preoperative planning is performed by or provided to the operating surgeon",
+    "Academic medical centers where 3D modeling and 3D printing services are integrated into preoperative workflows"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "A9580",
+  "short_description": "Sodium fluoride F-18",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9580 is an HCPCS Level II code for the radiopharmaceutical sodium fluoride F-18 used for diagnostic imaging of the skeleton. It represents the drug/agent (the radiotracer) administered to perform a PET bone imaging study and is billed separately from the imaging procedure and professional interpretation.",
+  "clinical_context": "Sodium fluoride F-18 PET is used to evaluate bone metabolism and detect skeletal lesions with high sensitivity (commonly for detection of osseous metastases, equivocal conventional bone scans, or staging/restaging malignancy). Its role is to provide high-resolution, whole-body assessment of bone turnover to guide staging, treatment planning, or further diagnostic workup.",
+  "common_use_cases": [
+    "Detection of suspected bone metastases in patients with known primary malignancy (e.g., prostate, breast, lung cancer).",
+    "Clarification of equivocal or non-diagnostic findings on conventional Tc-99m MDP bone scan or plain radiographs.",
+    "Staging or restaging of cancers with high predilection for osseous spread, particularly when skeletal involvement would change management.",
+    "Assessment of unexplained focal bone pain with negative or inconclusive conventional imaging."
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with prostate cancer and rising PSA after definitive therapy; NaF F-18 PET is ordered to evaluate for osseous metastatic disease prior to systemic therapy.",
+    "A 55-year-old woman with treated breast cancer has multiple foci on a planar bone scan that are indeterminate—NaF F-18 PET is obtained to differentiate degenerative disease from metastases.",
+    "A 62-year-old patient with persistent focal hip pain and normal X-ray/CT; clinician orders NaF PET to evaluate for occult stress fracture versus metastatic lesion when clinical suspicion remains high."
+  ],
+  "related_diagnoses": [
+    "C79.51 — Secondary malignant neoplasm of bone",
+    "C61 — Malignant neoplasm of prostate (prostate cancer with suspected bone metastasis)",
+    "C50.* — Malignant neoplasm of breast (used when evaluating for bone metastases)",
+    "C34.* — Malignant neoplasm of bronchus and lung (staging for osseous metastases)",
+    "R52 / M25.50 — Unspecified bone or musculoskeletal pain (when imaging for unexplained focal bone pain)"
+  ],
+  "billing_considerations": "A9580 bills for the radiopharmaceutical agent and is typically submitted in addition to the imaging procedure CPT/HCPCS codes and interpretation (professional component). Who bills A9580 can vary: suppliers, imaging centers, or hospitals may bill separately for the drug. Check payer policy for whether units are 'per study dose' or billed by millicurie and whether the payer requires submission of dose and lot information. Common denials arise from lack of documented medical necessity (no supporting indication), missing administered dose/lot information, wrong units billed, duplicate billing for the same study, or payer noncoverage/limited coverage of NaF PET for certain indications. Many payers require prior authorization for NaF PET; Medicare/local coverage policies may restrict routine coverage—verify local/NCD/LCD policies before ordering.",
+  "documentation_requirements": "Medical record must include: clinical indication and relevant history (e.g., cancer type, symptoms, prior imaging), physician order/authorization, documentation of prior authorization when required, radiopharmaceutical details (agent name A9580, manufacturer, lot number), administered dose (activity in mCi or units as required by payer), date/time of administration, route of administration, patient weight (if required for dosing), imaging procedure performed (CPT code), complete signed imaging report with interpretation and correlation, and any adverse reactions or discarded remainder documentation if applicable.",
+  "common_modifiers": [
+    "TC — Technical component (when billing only the facility/technical portion of the imaging study)",
+    "26 — Professional component (when billing only the physician interpretation/report)",
+    "JW — Drug amount discarded/not administered (use if part of a multidose vial is wasted; check payer guidance)",
+    "59 or X{EPSU} — Distinct procedural service (rarely used with radiopharmaceutical billing; use only when reporting separate, distinct services per payer rules)"
+  ],
+  "frequency_limitations": "Frequency limits and medical necessity rules vary by payer. Many payers require documentation that the study will change management (e.g., rising tumor markers, new focal pain, equivocal prior imaging) and may limit NaF PET to one study per clinical episode unless new/worsening indications appear. Medicare and some commercial plans have specific coverage determinations or LCDs that may limit routine use—obtain prior authorization and review local payer coverage before scheduling.",
+  "typical_settings": [
+    "Hospital outpatient imaging department / PET center",
+    "Freestanding nuclear medicine or PET imaging centers",
+    "Comprehensive cancer centers or oncology clinics with PET capability",
+    "Ambulatory imaging centers (where PET is available)"
+  ]
+}

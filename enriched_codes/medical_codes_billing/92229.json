@@ -1,0 +1,39 @@
+{
+  "code": "92229",
+  "short_description": "Img rta detc/mntr ds poc aly",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 92229 describes remote (store-and-forward) interpretation and report of ocular imaging performed for detection or monitoring of retinal or other posterior segment disease. It represents the professional component (interpretation and diagnostic report) of remotely acquired ocular images used to screen or follow ocular disease when the images are transmitted to a qualified clinician for review.",
+  "clinical_context": "This service is performed when images of the eye (commonly fundus/retinal photographs or similar posterior segment imaging) are acquired remotely (for example, in a primary care office, screening van, or by a technician) and later reviewed by an ophthalmologist or optometrist to detect or monitor disease. It is commonly used for diabetic retinopathy screening programs, surveillance of known retinal disease (eg, macular degeneration, retinal edema), or triage of patients who may need in-person ophthalmic care.",
+  "common_use_cases": [
+    "Asynchronous diabetic retinopathy screening where non-mydriatic retinal photos are taken at a primary care clinic and later read by an eye care specialist.",
+    "Monitoring progression of known diabetic macular edema or age-related macular degeneration using remotely acquired images.",
+    "Triage of urgency in a community screening program (images captured in a mobile clinic and interpreted later to determine need for same-day ophthalmology referral).",
+    "Interpretation of images captured by a trained technician during a teleophthalmology visit when the specialist is not onsite."
+  ],
+  "example_scenarios": [
+    "A 58-year-old patient with type 2 diabetes has non-mydriatic fundus photographs taken at a primary care clinic. The images are electronically transmitted to an ophthalmologist the next day who reviews them and documents mild nonproliferative diabetic retinopathy — CPT 92229 billed for the interpretation/report.",
+    "A community health screening van obtains retinal images on multiple older adults. A remote retina specialist later reviews and documents findings of intermediate AMD in one patient and recommends follow-up; CPT 92229 is used to report the remote interpretation and report."
+  ],
+  "related_diagnoses": [
+    "E11.9 — Type 2 diabetes mellitus without complications (used when screening for diabetic retinopathy)",
+    "H35.81 — Retinopathy, diabetic",
+    "H35.32x — Macular edema",
+    "H35.31x / H35.33x — Age-related macular degeneration (nonexudative/exudative)",
+    "H35.89 — Other specified retinal disorders"
+  ],
+  "billing_considerations": "Verify payer policy because some payers place limits on coverage of asynchronous retinal image interpretation or require specific program enrollment (eg, teleophthalmology diabetic screening programs). Determine whether the facility (technical component) and the physician (professional component) are billed separately; use TC/26 appropriately. Common denials arise from lack of documentation that images were of diagnostic quality, no documentation that images were transmitted/received, or lack of medical necessity (eg, screening frequency exceeded). Some payers bundle retinal imaging interpretation with in-person ophthalmic services or with other imaging codes (eg, 92250 fundus photography or OCT 92134) — check local coverage articles/medical policies for bundling rules.",
+  "documentation_requirements": "Record must include: reason for imaging (screening vs monitoring), identity of modality and whether images were obtained remotely, date/time of image acquisition and transmission, laterality of images, statement of image quality (diagnostic or non-diagnostic), the interpreting clinician's findings and impression, comparison to prior images when applicable, and follow-up recommendations. Documentation should also indicate who captured the images and how/when they were transmitted to the interpreting clinician.",
+  "common_modifiers": [
+    "26 — Professional component (when only the interpretation/report is furnished and billed separately from the technical component)",
+    "TC — Technical component (if the facility that acquired/transmitted the images bills the technical component separately)",
+    "RT / LT — Right or left side (apply if payer requires laterality and the code is billed per eye)",
+    "59 or XS — May be used when distinct procedural service rules apply (use cautiously and per payer guidance)"
+  ],
+  "frequency_limitations": "Medicare and commercial payers may limit frequency (for example, annual screening for diabetic retinopathy unless clinical changes justify more frequent imaging). Medical necessity must be documented for more frequent surveillance. Some payers require enrollment in an approved teleophthalmology program or adherence to a specified screening protocol for payment.",
+  "typical_settings": [
+    "Ophthalmology/retina or optometry clinics (remote review of images acquired on-site or off-site)",
+    "Primary care offices participating in teleophthalmology screening programs",
+    "Mobile/community screening vans or public health screening events",
+    "Hospital outpatient departments with store-and-forward imaging workflows"
+  ]
+}

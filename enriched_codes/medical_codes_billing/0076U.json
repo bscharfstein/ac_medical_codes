@@ -1,0 +1,42 @@
+{
+  "code": "0076U",
+  "short_description": "Cyp2d6 3' gene dup/mlt",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0076U is a proprietary laboratory analysis (PLA) code that describes molecular testing to detect CYP2D6 3' gene duplications/multiplications (copy number variants) that affect CYP2D6 enzyme activity. The test identifies increases in gene copy number at the 3' region of the CYP2D6 locus to help determine altered metabolizer status that influences drug metabolism for medications metabolized by CYP2D6.",
+  "clinical_context": "This assay is used in pharmacogenomic evaluation to predict a patient’s CYP2D6 metabolizer phenotype (e.g., ultrarapid metabolizer due to gene duplication), which can change drug selection or dosing for therapies metabolized by CYP2D6 (antidepressants, certain opioids, tamoxifen, some antiarrhythmics). It is performed when clinicians need genotypic information to guide safe and effective prescribing, especially after treatment failure, adverse drug reaction, or prior to initiating medications with narrow therapeutic indices that are CYP2D6 substrates.",
+  "common_use_cases": [
+    "Pharmacogenomic testing to guide antidepressant selection or dosing after inadequate response or adverse effects to prior agents.",
+    "Assessing CYP2D6 copy number prior to or during tamoxifen therapy in breast cancer patients to evaluate activation of tamoxifen to endoxifen.",
+    "Determining metabolizer status before prescribing codeine, tramadol, or other opioid prodrugs where ultrarapid metabolism increases toxicity risk.",
+    "Part of an expanded pharmacogenetic panel where separate CNV testing for CYP2D6 copy number is required to complete genotype interpretation.",
+    "Clarifying genotype after ambiguous or discordant results from allele-specific genotyping that do not account for gene duplications/multiplications."
+  ],
+  "example_scenarios": [
+    "A 42-year-old woman with ER+ breast cancer is planned to start tamoxifen; her oncologist orders CYP2D6 copy number testing because duplications can create an ultrarapid metabolizer phenotype that influences tamoxifen activation.",
+    "A 28-year-old patient with major depressive disorder who failed two selective serotonin reuptake inhibitors is being considered for alternative antidepressants; clinician orders CYP2D6 duplication testing to determine if ultrarapid metabolism contributed to therapeutic failure.",
+    "A 55-year-old man with chronic back pain is being evaluated for codeine therapy; provider orders CYP2D6 copy-number testing to identify duplications that would increase risk of opioid toxicity if converted rapidly to morphine."
+  ],
+  "related_diagnoses": [
+    "F32.9 - Major depressive disorder, single episode, unspecified (antidepressant pharmacogenomics)",
+    "C50.919 - Malignant neoplasm of unspecified site of right female breast (tamoxifen therapy monitoring)",
+    "M54.5 - Low back pain (chronic pain management where opioids may be considered)",
+    "Z13.79 - Encounter for screening for other genetic and chromosomal anomalies (preemptive pharmacogenomic screening)",
+    "Z15.89 - Genetic susceptibility to other diseases (documented genetic risk where drug selection is influenced)"
+  ],
+  "billing_considerations": "0076U is a PLA (proprietary laboratory) code; billing rules vary by payer. Some payers accept PLA codes as billed by the performing CLIA-certified laboratory; others require mapping to CPT molecular pathology codes or may deny if the test is considered investigational or not medically necessary. Common denials arise from lack of documented medical necessity, absence of a relevant ICD-10 code linking the test to therapeutic decision-making, prior testing for the same gene without clinical change, or when the test is part of a bundled panel already billed. Ensure correct performer/provider NPI and CLIA number are on claims. If a laboratory performs only the technical component and a physician bills the interpretation, check payer policy on using modifier 26 or billing separate interpretation fees—many payers expect the lab to bill the entire service. Prior authorization may be required for pharmacogenomic testing under some commercial plans or Medicare Advantage; check local coverage determinations (LCDs) and specialty lab policies (e.g., MolDX).",
+  "documentation_requirements": "Medical record must include: (1) a clear clinical indication and rationale linking the test to management (e.g., medication change, adverse reaction, therapy selection), (2) signed test order with date, (3) relevant medication history and prior therapy failures or adverse events, (4) informed consent when required for genetic testing or when test results may have germline implications, (5) specimen type and collection details, and (6) the laboratory report documenting method, results (copy number and allelic interpretation), genotype-to-phenotype translation (e.g., ultrarapid metabolizer), and specific therapy recommendations or interpretation to support medical necessity.",
+  "common_modifiers": [
+    "26 - Professional component: used when a physician or qualified practitioner bills for interpretation separate from the performing laboratory (rare for most clinical labs; verify payer rules).",
+    "TC - Technical component: used if the performing entity bills only the technical component; generally the performing CLIA lab bills the service in total and TC is uncommon.",
+    "90 - Reference laboratory: used by some payers to indicate testing performed by an outside reference laboratory when required by policy (payer-dependent).",
+    "59 - Distinct procedural service: rarely applicable, but may be used if two separate, unrelated tests are performed the same day and payer requires separation (use cautiously and follow payer rules)."
+  ],
+  "frequency_limitations": "Many payers limit copy-number or pharmacogenetic testing for a given gene to once per lifetime or once per clinical episode unless there is a documented change in clinical status that could alter genotype interpretation (e.g., hematopoietic stem cell transplant). Prior authorization requirements and coverage criteria vary—some policies cover testing only when results will inform current or imminent drug therapy; others categorize broader preemptive testing as investigational. Check payer-specific LCDs, national coverage articles, and commercial plan policies for frequency and medical necessity criteria.",
+  "typical_settings": [
+    "Reference/Commercial molecular diagnostic laboratories (performing lab bills PLA code)",
+    "Hospital outpatient laboratory or molecular pathology lab",
+    "Oncology clinics when testing is required for cancer therapy decisions",
+    "Psychiatry or pain management clinics ordering pharmacogenomic testing prior to or during therapy",
+    "Genetics clinics or pharmacogenomics programs embedded in health systems"
+  ]
+}

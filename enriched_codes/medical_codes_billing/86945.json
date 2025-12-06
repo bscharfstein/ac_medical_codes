@@ -1,0 +1,41 @@
+{
+  "code": "86945",
+  "short_description": "Blood product/irradiation",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 86945 describes the irradiation of blood products (e.g., red blood cells, platelets) to inactivate lymphocytes and reduce the risk of transfusion-associated graft-versus-host disease (TA-GVHD). This code is reported for the technical service of irradiating a blood component prior to transfusion and is typically reported per unit or per component processed as specified by the payer.",
+  "clinical_context": "Irradiation of cellular blood components is performed when recipients are at increased risk for TA-GVHD — a rare but often fatal complication when donor lymphocytes engraft and attack the host. Common clinical contexts include hematopoietic stem cell transplant recipients, patients with severe cellular immunodeficiency, recipients of blood from a family member, certain neonatal transfusions, and patients receiving intensive chemotherapy. Irradiated products help make transfusion safer for these vulnerable patients.",
+  "common_use_cases": [
+    "Allogeneic hematopoietic stem cell (bone marrow) transplant recipients receiving red cells or platelets",
+    "Patients with congenital or acquired cellular immunodeficiencies (e.g., severe combined immunodeficiency, profound T-cell defects)",
+    "Neonates and low birth-weight infants when indicated (e.g., intrauterine transfusion, neonatal transfusion policies)",
+    "Recipients of blood from a first- or second-degree relative or HLA-matched donor",
+    "Patients undergoing intensive cytotoxic chemotherapy leading to severe lymphopenia where institutional guidelines call for irradiation"
+  ],
+  "example_scenarios": [
+    "A 42-year-old allogeneic stem cell transplant patient is admitted with anemia; the transfusion service receives an order to irradiate two units of packed red blood cells prior to transfusion — 86945 would be reported for the irradiation of each unit as appropriate.",
+    "A neonate in the NICU (extremely low birth weight) requires a red blood cell transfusion. Per hospital protocol and physician order, the blood bank irradiates the unit to prevent TA-GVHD — the blood bank documents irradiation and bills 86945.",
+    "A 60-year-old patient receiving aggressive fludarabine-based chemotherapy develops symptomatic thrombocytopenia and requires platelet transfusion. Because of severe T-cell suppression, the transfusion service irradiates platelets before release — 86945 is used to report that service."
+  ],
+  "related_diagnoses": [
+    "D70.9 - Neutropenia, unspecified (frequent in oncology patients receiving chemotherapy who may require modified blood products)",
+    "D84.9 - Immunodeficiency, unspecified (used when a documented immunodeficiency is the reason for product irradiation)",
+    "D61.9 - Aplastic anemia, unspecified (bone marrow failure patients who may be transfusion-dependent and immunocompromised)",
+    "Z51.11 - Encounter for antineoplastic chemotherapy (identifies patients receiving cytotoxic therapy who may need irradiated products)",
+    "Z94.81 - Bone marrow transplant status (post-transplant status indicating need for special transfusion precautions)"
+  ],
+  "billing_considerations": "Payers vary on whether 86945 is payable separately or bundled into blood product/transfusion charges. Many commercial and some Medicare contractors will pay when billed by the entity that performed the irradiation and when medical necessity is documented; others bundle it into blood bank/revenue center charges. Common denial reasons include lack of documented medical necessity (no supporting diagnosis or physician order), missing unit numbers or documentation that irradiation was actually performed, and billing for irradiation of products that do not require it. Verify payer-specific guidance: some payers require one code per unit (report per unit irradiated) and some require reporting under hospital revenue codes (e.g., blood products) instead. Do not report a professional component modifier (26) for this technical-only service unless payer instructions explicitly allow it.",
+  "documentation_requirements": "Medical record must include: a clear physician or authorized provider order requesting irradiation and the clinical indication; patient identifiers; description and number of blood component units irradiated (unit numbers/labels); date/time of irradiation and transfusion; method/equipment used (gamma or X-ray irradiator) and irradiation dose if available; name/credentials or ID of performing technologist; unique blood bank/transfusion service record entry confirming irradiation and release; and any relevant transplanted/stem cell or immunodeficiency status documentation to support medical necessity.",
+  "common_modifiers": [
+    "Do not append modifier 26 (no separate professional component) — 86945 represents a technical blood bank procedure.",
+    "TC (technical component) — typically unnecessary because the code itself describes a technical service; use only per payer guidance.",
+    "59 or XS (distinct procedural service) — seldom used; may be applied if a payer requires separation of services that would otherwise be bundled, but must be justified in documentation.",
+    "76/77 (repeat procedure same/different physician) — use only if the same service is repeated for a distinct clinical event and payer allows separate billing."
+  ],
+  "frequency_limitations": "Most payers expect 86945 to be billed per unit or per component irradiated; check payer policy for per-unit reporting and limits. Medical necessity must be documented for each patient and often for each transfusion episode; some payers will deny routine irradiation without clear indication (e.g., otherwise immunocompetent adult). Prior authorization is rarely required specifically for irradiation but may be required for high-cost or repeated transfusion-related services under some commercial plans — confirm with payer.",
+  "typical_settings": [
+    "Hospital transfusion service/blood bank (inpatient and hospital outpatient departments)",
+    "Oncology infusion centers (hospital or freestanding) where blood products are prepared before administration",
+    "Neonatal intensive care units (NICU) — blood bank services supporting NICU transfusions",
+    "Ambulatory surgical centers or clinics that coordinate and perform transfusions (if they have in-house irradiation capability or contract with a blood bank)"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "code": "0035U",
+  "short_description": "Neuro csf prion prtn qual",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0035U is a Proprietary Laboratory Analysis (PLA) code that describes a qualitative cerebrospinal fluid (CSF) assay for detection of abnormal prion protein associated with prion diseases (eg, Creutzfeldt–Jakob disease). The test typically refers to a laboratory-based seeding amplification assay such as RT‑QuIC performed on CSF to determine presence/absence of disease-associated prion protein and reported as a qualitative result.",
+  "clinical_context": "This test is ordered when clinicians suspect a transmissible spongiform encephalopathy (prion disease) in a patient with rapidly progressive dementia, myoclonus, characteristic MRI/EEG findings, or other neurologic decline. It supports diagnostic confirmation (or exclusion) of prion disease, guides infection-control/public-health reporting, and can help direct prognosis and counseling for patients and families.",
+  "common_use_cases": [
+    "Evaluation of a patient with rapidly progressive dementia and neurologic decline where prion disease (eg, CJD) is in the differential",
+    "Workup of unexplained myoclonus with compatible MRI diffusion-weighted imaging (cortical ribboning) or EEG demonstrating periodic sharp wave complexes",
+    "Confirmatory testing when initial clinical, imaging, or EEG findings strongly suggest prion disease prior to notifying public health authorities or implementing special infection-control precautions",
+    "When a specialist (neurology/infectious disease) requires laboratory confirmation to differentiate prion disease from other causes of subacute neurodegeneration"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient develops rapidly progressive cognitive decline over 8 weeks with new myoclonus; brain MRI shows cortical ribboning on DWI. Neurology orders CSF prion protein qualitative testing (0035U) to evaluate for sporadic Creutzfeldt–Jakob disease.",
+    "A 45-year-old patient presents with subacute behavioral changes and ataxia; EEG demonstrates periodic complexes and the clinician orders CSF prion RT‑QuIC (0035U) because prion disease is suspected and confirmation is needed for infection-control planning.",
+    "An elderly patient with rapidly progressive dementia and no clear metabolic or infectious cause; after other tests (metabolic panel, infectious CSF studies) are unrevealing, the neurologist orders 0035U for definitive evaluation of prion disease."
+  ],
+  "related_diagnoses": [
+    "A81.0 - Creutzfeldt-Jakob disease",
+    "A81.89 / A81.9 - Other/unspecified prion disease (or listed as 'prion disease, unspecified')",
+    "R41.3 / R41.82 - Other amnesia / Rapidly progressive cognitive decline (use with caution; pair with specific neurologic/neurodegenerative codes)",
+    "G31.84 - Mild cognitive impairment (when documenting progressive cognitive change prior to definitive diagnosis)"
+  ],
+  "billing_considerations": "0035U is a PLA (proprietary/lab-specific) code typically billed by the performing CLIA-certified laboratory. Many payers review this test for medical necessity and some may consider it investigational; prior authorization may be required. Ensure correct specimen billing (CSF) and that the performing/reference lab's CLIA number and tax ID are used; modifier 90 (reference lab) is often used if the sending laboratory bills differently. Common denials arise from lack of documentation of medical necessity (eg, no documentation of rapidly progressive dementia or relevant neurologic findings), incorrect specimen type, or payer policy excluding the assay as experimental.",
+  "documentation_requirements": "Clinical notes should document the indication (eg, rapidly progressive dementia, new myoclonus, MRI/EEG findings), date and time of lumbar puncture, specimen type (CSF), ordering provider, the reason medical necessity supports testing, and the laboratory result with interpretation. If required by payer, include prior authorization information and any public-health reporting or special handling/chain-of-custody documentation when applicable.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (use when another lab performs the test and bills separately)",
+    "91 - Repeat clinical diagnostic laboratory test (use when an immediate repeat test is performed and payer allows repeat testing)",
+    "None/Not typically used - professional component (26) and technical component (TC) modifiers are generally not applicable to standalone laboratory PLA codes"
+  ],
+  "frequency_limitations": "Coverage and frequency rules vary by payer. Many payers will approve a single test per diagnostic episode when clinical criteria are documented; repeats are allowed only if clinically justified (eg, initial specimen compromised or substantially changed clinical picture). Some payers may require prior authorization or consider the assay investigational and deny coverage without demonstration of medical necessity.",
+  "typical_settings": [
+    "Hospital inpatient (CSF obtained during admission; testing performed by reference/central lab)",
+    "Hospital outpatient/ED (LP performed in ED or outpatient infusion/procedure area and specimen sent to reference lab)",
+    "Neurology outpatient clinic (ordering provider sends CSF to commercial/reference laboratory)",
+    "Specialty/academic reference laboratories that perform high-complexity molecular or seeding-amplification assays"
+  ]
+}

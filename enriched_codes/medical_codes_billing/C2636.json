@@ -1,0 +1,39 @@
+{
+  "code": "C2636",
+  "short_description": "\"Brachy linear, non-str,P-103\"",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "C2636 is an HCPCS C-code describing a brachytherapy radioactive source: non-stranded palladium-103 (Pd-103) seeds used for permanent low-dose-rate (LDR) interstitial brachytherapy implants. The code reports the supply/device (individual or per-unit seed) component of a brachytherapy implant and is typically billed in addition to the procedural CPT code for seed placement and associated professional/technical services.",
+  "clinical_context": "Pd-103 LDR brachytherapy seeds are used to deliver highly localized radiation to a tumor while minimizing dose to surrounding normal tissues; this approach is commonly applied for localized malignancies such as prostate cancer and certain ocular or head/neck tumors. The implanted seeds provide continuous radiation over weeks to months as part of definitive local therapy or as salvage treatment, often in conjunction with external beam radiation or as primary monotherapy for appropriately staged disease.",
+  "common_use_cases": [
+    "Permanent LDR prostate brachytherapy for localized prostate adenocarcinoma using Pd-103 seeds.",
+    "Plaque/targeted brachytherapy for small ocular tumors (e.g., choroidal melanoma) where Pd-103 seeds are used in the plaque.",
+    "Brachytherapy boost combined with external beam radiation for select head and neck or soft-tissue tumors.",
+    "Salvage local therapy for isolated local recurrence where focal seed implantation with Pd-103 is indicated."
+  ],
+  "example_scenarios": [
+    "A 68-year-old male with clinically localized prostate adenocarcinoma (Gleason 3+4, PSA 7.2) elects definitive LDR brachytherapy; the radiation oncologist implants multiple Pd-103 non-stranded seeds—CPT codes for the implant are reported by the physician/facility and each Pd-103 seed is reported to the payer using C2636 with the appropriate quantity.",
+    "A 56-year-old patient with a small choroidal melanoma undergoes plaque brachytherapy where Pd-103 seeds are placed into the plaque; the facility bills C2636 for the Pd-103 seeds used, alongside the surgical and brachytherapy procedure codes.",
+    "A patient with a localized recurrent soft-tissue sarcoma receives a focal LDR brachytherapy implant with Pd-103 seeds as a salvage/local control measure; the implanted seeds are reported with C2636 and accompanied by documentation of the treatment plan and dosimetry."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate (primary indication for Pd-103 LDR seed implants)",
+    "C69.3 - Malignant neoplasm of choroid (ocular melanoma treated with plaque brachytherapy)",
+    "C41.9 - Malignant neoplasm of bone/soft tissue, unspecified site (selected soft tissue tumors treated with brachytherapy)",
+    "C44.9 - Malignant neoplasm of skin, unspecified (selected skin malignancies treated with interstitial brachytherapy)"
+  ],
+  "billing_considerations": "C2636 reports the radioactive source/device (non-stranded Pd-103 seed) and is typically billed as a supply line item under OPPS or facility billing; the implant procedure itself is billed with CPT codes (physician and facility components). Verify payer policy: some payers bundle brachytherapy sources into the procedure payment and will deny separate C-code charges, while others reimburse the device separately. Accurately report the quantity of seeds used, unit price, and link to the corresponding CPT procedure and revenue codes. Common denials arise from missing documentation of the number of seeds implanted, lack of a procedural CPT code or professional claim, missing NRC/written directive or treatment plan, or payer rules that require prior authorization. Hospitals must follow OPPS/APC reporting guidance and Medicare Hospital Outpatient policies for C-codes; some C-codes may be packaged depending on the APC assignment.",
+  "documentation_requirements": "Medical record must include: indication and diagnosis justifying brachytherapy; written treatment plan and dosimetry (pre- and/or post-implant); number, isotope (Pd-103) and lot numbers of seeds ordered and actually implanted; operative/procedure note describing implantation technique and number of seeds placed; radiation safety documentation and Nuclear Regulatory Commission (NRC) written directive when applicable; informed consent specific to brachytherapy; imaging guidance records (ultrasound/CT/MRI) and post-implant scans verifying seed placement; and dispositional documentation for unused/returned radioactive material.",
+  "common_modifiers": [
+    "26 - Professional component: used when reporting the physician's professional component (interpretation/planning/delivery) separate from the facility technical component.",
+    "TC - Technical component: used when the facility bills the technical component (equipment, supplies) separate from the physician's professional component.",
+    "59 - Distinct procedural service: may be used in limited situations to indicate a distinct service that is separate from another service on the same date (use with caution and payer-specific guidance).",
+    "LT/RT - Left/Right: rarely applicable but used when payer requires laterality reporting for the associated procedure (not for the device itself unless instruction specifies)."
+  ],
+  "frequency_limitations": "Frequency is determined by the treatment plan; Medicare and many commercial payers require medical necessity documentation and prior authorization for brachytherapy supplies in some cases. Payers may limit reimbursement to the number of seeds documented as implanted and may not cover additional unused or discarded seeds without justification. Some payers have limits on repeat courses, requiring documentation of recurrence or failure of prior therapy for repeat implants. Check individual Medicare Administrative Contractor (MAC) and commercial payer policies for any per-patient limits or prior authorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department (OPPS billing)",
+    "Ambulatory surgery center (ASC) when allowed by payer rules",
+    "Academic medical center or cancer center with brachytherapy programs",
+    "Hospital inpatient setting (rare, for combined procedures or complicated cases)"
+  ]
+}

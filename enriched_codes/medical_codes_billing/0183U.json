@@ -1,0 +1,41 @@
+{
+  "code": "0183U",
+  "short_description": "Di gnotyp slc4a1 exon 19",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0183U is a proprietary laboratory analytic (PLA) code that represents a targeted genotyping assay of the SLC4A1 gene focused on variants in exon 19. The code is used to bill for a laboratory molecular diagnostic test that detects specific sequence variants (single nucleotide variants, small insertions/deletions) in exon 19 of SLC4A1 relevant to inherited red blood cell membrane disorders and some forms of renal tubular acidosis.",
+  "clinical_context": "Testing of SLC4A1 exon 19 is performed when a clinician suspects a genetic etiology for hereditary hemolytic anemia (for example hereditary spherocytosis, hereditary stomatocytosis or Southeast Asian ovalocytosis) or when features suggest SLC4A1-related distal renal tubular acidosis. The result helps confirm diagnosis, guide genetic counseling, inform family testing, and may influence clinical management such as monitoring for hemolysis, transfusion planning, or referral to a hematologist/geneticist.",
+  "common_use_cases": [
+    "Evaluation of unexplained hemolytic anemia after initial laboratory workup (CBC, reticulocyte count, peripheral smear, bilirubin, haptoglobin) suggests a membrane defect.",
+    "Confirmatory testing in a patient with a family history of SLC4A1-related hereditary hemolytic anemia or known familial SLC4A1 pathogenic variant.",
+    "Investigation of recurrent metabolic acidosis with hypokalemia when distal renal tubular acidosis due to SLC4A1 mutation is suspected.",
+    "Reflex or targeted testing following abnormal results on broader hemolysis/gene panels that identify a variant of interest in SLC4A1 exon 19.",
+    "Pre-test or post-test genetic counseling context where a targeted exon-level assay is chosen for a suspected variant hotspot."
+  ],
+  "example_scenarios": [
+    "A 6-year-old child presents with chronic mild anemia, splenomegaly, increased MCHC and spherocytes on peripheral smear. Initial hemolysis labs suggest extravascular hemolysis; the clinician orders targeted SLC4A1 exon 19 genotyping (0183U) to confirm suspected hereditary spherocytosis and guide family testing.",
+    "A 28-year-old woman with a family history of hemolytic anemia in multiple relatives has an affected relative with a known SLC4A1 exon 19 pathogenic variant. The provider orders targeted exon 19 genotyping (0183U) to determine carrier/affected status for reproductive counseling.",
+    "A patient with recurrent non-anion gap metabolic acidosis and hypokalemia with suspected distal renal tubular acidosis after nephrology workup. The nephrologist orders SLC4A1 exon 19 testing (0183U) because particular exon 19 variants have been associated with autosomal dominant distal RTA."
+  ],
+  "related_diagnoses": [
+    "D58.0 - Hereditary spherocytosis",
+    "D58.8/D58.9 - Other/unspecified hereditary hemolytic anemias",
+    "D59.9 - Hemolytic anemia, unspecified (when etiology pending)",
+    "N25.8 - Other disorders resulting from impaired renal tubular function / Distal renal tubular acidosis (clinical condition association)",
+    "Z83.7 - Family history of other blood disorders (used to support family testing/anticipatory guidance)"
+  ],
+  "billing_considerations": "0183U is a PLA/molecular diagnostic lab code and should generally be billed by the performing CLIA-certified laboratory. Payers may require prior authorization or documentation of medical necessity; many carriers will deny testing billed as screening or without evidence of symptoms, abnormal lab findings, or family history. Common denial reasons include lack of documented medical necessity, billing by the wrong provider (physician office instead of the reference lab), failure to use the lab's specific PLA code when required, and ordering duplicate or overlapping testing when a broader gene panel was previously performed. If the same specimen is reflexed to a broader panel, check payer rules — some payers consider reflex or confirmatory sequencing bundled. Verify local payer policies for coverage of targeted exon testing vs. multi-gene panels and for whether the test must be performed by a specific contracted lab.",
+  "documentation_requirements": "Medical record must document: indication for testing (signs/symptoms, abnormal hemolysis labs, family history), prior relevant test results (CBC, peripheral smear, hemolysis panel, prior genetic tests), the specific test ordered (targeted SLC4A1 exon 19 genotyping), signed informed consent for genetic testing if required by state/payer, ordering provider's credentials and NPI, and the laboratory report with methodology, detected variant(s) with interpretation (pathogenic/likely pathogenic/variant of uncertain significance/negative), and recommendations for follow-up or family testing.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (used when the test is performed by an outside reference lab)",
+    "91 - Repeat clinical diagnostic laboratory test (used if repeat testing on same patient meets payer criteria; check payer rules)",
+    "59 - Distinct procedural service (rarely used for lab tests; only if payer requires to indicate distinct testing event separate from other billed services)",
+    "None/Do not use 26/TC - Typically not applicable for laboratory PLA codes since they represent full lab services billed by the performing laboratory"
+  ],
+  "frequency_limitations": "Many payers require documentation of medical necessity for initial testing and will not cover routine repeat testing unless there is new clinical information, a change in clinical status, or family cascade testing indications. Some payers limit genetic tests to one per lifetime for diagnostic confirmation unless additional testing is clinically justified. Check individual payer and Medicare local coverage determinations (LCDs) for molecular diagnostic testing policies and any specific limits for SLC4A1 testing.",
+  "typical_settings": [
+    "Reference molecular genetics laboratory / commercial clinical lab",
+    "Hospital outpatient laboratory (molecular diagnostics department)",
+    "Specialty genetics clinic or hematology clinic that sends specimens to a reference lab",
+    "Academic medical center molecular pathology laboratory"
+  ]
+}

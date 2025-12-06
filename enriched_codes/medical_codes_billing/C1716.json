@@ -1,0 +1,36 @@
+{
+  "code": "C1716",
+  "short_description": "\"Brachytx, non-str, Gold-198\"",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "C1716 describes a hospital/outpatient brachytherapy radioactive source item: non‑stranded (loose) seeds or sources composed of Gold‑198 (Au‑198) used for interstitial or intracavitary implantation. The code reports the physical radioactive source (supply component) of a brachytherapy procedure rather than the physician technical/ professional services for placement or planning.",
+  "clinical_context": "Gold‑198 non‑stranded seeds are implanted directly into or adjacent to tumor tissue to deliver localized radiotherapy (brachytherapy) with rapid dose falloff to spare surrounding normal structures. This therapy is used for definitive treatment of small, localized malignancies or for local palliation when external beam radiotherapy is less desirable; the hospital bills the brachytherapy source (C1716) while the practitioner bills the implantation and planning services separately.",
+  "common_use_cases": [
+    "Permanent interstitial seed implantation for localized prostate cancer using Au‑198 seeds when chosen by the radiation oncologist",
+    "Interstitial implantation of Gold‑198 seeds for small hepatic or soft tissue metastases for local control or palliation",
+    "Interstitial brachytherapy for select head and neck or gynecologic tumors where non‑stranded (loose) seeds are indicated"
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old man with low‑risk, localized prostate adenocarcinoma undergoes permanent interstitial brachytherapy. The hospital supplies and bills for Gold‑198 non‑stranded seeds under C1716 while the radiation oncologist bills the implant procedure and dosimetry separately.",
+    "A 59‑year‑old woman with a solitary 2.5 cm liver metastasis not amenable to resection receives percutaneous interstitial implantation of Gold‑198 seeds for local tumor control; the facility bills the seeds using C1716 and documents the number of seeds, activity, lot numbers, and implantation site.",
+    "A patient with a recurrent soft‑tissue sarcoma of the extremity receives intraoperative placement of Gold‑198 loose seeds for adjuvant local control; the operating hospital bills the non‑stranded Gold‑198 sources with C1716."
+  ],
+  "related_diagnoses": [
+    "C61 — Malignant neoplasm of prostate",
+    "C22.0 — Liver cell carcinoma (or other primary liver malignancy requiring local therapy)",
+    "C79.89 — Secondary malignant neoplasm of other specified sites (e.g., metastatic deposit targeted with brachytherapy)",
+    "C49.9 — Malignant neoplasm of connective and soft tissue, unspecified site (soft tissue tumors treated with interstitial brachytherapy)"
+  ],
+  "billing_considerations": "C1716 is a HCPCS temporary (C‑code) item typically billed on hospital outpatient (UB‑04) claims under OPPS. Payment and packaging depend on Medicare/APC status and on whether the source has pass‑through status; check current OPPS tables because C‑code payment policies change. The brachytherapy source (C1716) is separate from physician CPT charges for implantation, planning, and dosimetry — ensure the facility does not double‑bill the same supply. Common denials occur when documentation does not specify isotope, number of seeds, lot numbers, or when the payer expects a different isotope code (e.g., I‑125 or Pd‑103). Some payers require prior authorization for interstitial brachytherapy supplies and may limit coverage by diagnosis or lesion size.",
+  "documentation_requirements": "Medical record must include: (1) indication/diagnosis supporting medical necessity; (2) signed treatment plan/dosimetry prescription specifying isotope (Gold‑198), total activity/dose, number of seeds and planned placement geometry; (3) operative/procedure note documenting actual number of seeds implanted, activity per seed, lot numbers/serial numbers, implant site, date/time, and personnel; (4) informed consent referring to brachytherapy and radioactive source; (5) any disposal/waste documentation if portion of radioactive material was unused (for JW reporting where applicable); and (6) attending physician signature and corroborating imaging or guidance documentation.",
+  "common_modifiers": [
+    "RT / LT — laterality modifiers if a payer requires laterality reporting for the implant site",
+    "JW — discarded drug amount (if payer requires reporting of unused radioactive material and the payer accepts JW for radiopharmaceuticals/sources)",
+    "59 or XS — used rarely to indicate a distinct procedural service or supply when payers ask to distinguish unrelated services (use cautiously and only when documentation supports a separate service)"
+  ],
+  "frequency_limitations": "There are no universal CPT‑like frequency caps for a supply code like C1716, but Medicare and other payers expect the number of sources billed to match the medical necessity and documented implant plan. Many payers require prior authorization or medical review for repeat implants or for brachytherapy when alternative treatments are reasonable. Hospitals should confirm local Medicare Administrative Contractor/ commercial payer policies for pass‑through status, APC assignment, and any required pre‑certification.",
+  "typical_settings": [
+    "Hospital outpatient department (radiation oncology / operating room) — most common",
+    "Ambulatory surgical center (ASC) when ASCs are equipped/approved for brachytherapy implants",
+    "Free‑standing radiation oncology centers or brachytherapy suites affiliated with hospitals"
+  ]
+}

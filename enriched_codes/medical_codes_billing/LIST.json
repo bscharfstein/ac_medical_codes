@@ -1,0 +1,43 @@
+{
+  "code": "LIST",
+  "short_description": "OF CPT1/HCPCS CODES USED TO DEFINE CERTAIN DESIGNATED HEALTH SERVICE CATEGORIES2 UNDER SECTION 1877 OF THE SOCIAL SECURITY ACT",
+  "category": "Unknown",
+  "detailed_description": "This entry is not a single billable CPT/HCPCS procedure but a regulatory list that identifies which CPT/HCPCS codes are used to define the categories of \"Designated Health Services\" (DHS) under Section 1877 (Stark Law) of the Social Security Act. The list maps specific procedure and service codes (e.g., clinical laboratory, imaging, radiation therapy, durable medical equipment, home health, physical therapy, and outpatient prescription drugs) to the DHS categories so payers and providers can determine whether a physician referral triggers self‑referral rules or falls within a Stark exception.",
+  "clinical_context": "The DHS code list exists to support regulatory review of physician referrals and financial relationships rather than to describe a clinical procedure. It is used when patients need services such as diagnostic imaging, laboratory testing, durable medical equipment, dialysis, or outpatient therapy — services that are commonly referred by physicians and therefore may be subject to Stark restrictions. Correct use of the list helps ensure patient access while maintaining compliance with anti‑referral and anti‑kickback requirements.",
+  "common_use_cases": [
+    "Compliance reviews: identifying services that fall into DHS categories during internal audits of physician financial relationships.",
+    "Contract and joint venture analysis: determining whether a proposed ownership or compensation arrangement implicates Stark because it involves DHS.",
+    "Claims adjudication and payer audits: matching billed CPT/HCPCS codes to DHS categories to evaluate referral compliance.",
+    "Credentialing and privileging: confirming that referrals for high‑cost DHS (imaging, DME, dialysis) are documented and appropriate.",
+    "Provider education: training referring clinicians about which services may require special documentation or exceptions."
+  ],
+  "example_scenarios": [
+    "A primary care physician refers a patient with acute low back pain (M54.5) for lumbar MRI. The billing/compliance team checks the DHS CPT/HCPCS list to confirm MRI codes are in a DHS imaging category and reviews the physician's ownership interest in the imaging center for Stark compliance.",
+    "A nephrology practice that owns an interest in a dialysis center schedules a patient with ESRD (N18.6) for hemodialysis. The practice uses the DHS list to confirm dialysis services are classified as DHS and evaluates whether an applicable Stark exception (e.g., whole hospital or ownership exception) applies.",
+    "An orthopedic surgeon refers a patient with chronic knee pain (M25.561) to an in‑office physical therapy provider within the same group. The group checks the DHS code list (therapy CPTs) to determine whether the in‑office ancillary services exception requirements are met and documents medical necessity."
+  ],
+  "related_diagnoses": [
+    "M54.5 (Low back pain) — frequently associated with diagnostic imaging (MRI, CT, X‑ray) DHS codes",
+    "M25.561 (Pain in right knee) — commonly leads to imaging, injections, or DME referrals",
+    "I25.10 (Atherosclerotic heart disease of native coronary artery) — may trigger cardiac imaging/cath DHS codes",
+    "N18.6 (End stage renal disease) — associated with dialysis facility services (DHS)",
+    "R92.8 (Other abnormal and inconclusive findings on diagnostic imaging of breast) — may prompt additional radiology DHS services"
+  ],
+  "billing_considerations": "The LIST entry itself is not billed; instead it is used to classify billable CPT/HCPCS codes as DHS for Stark Law compliance evaluations. Billing considerations include: verifying medical necessity for the underlying CPT/HCPCS codes (medical necessity denials are common); separating technical (TC) and professional (26) components correctly; ensuring proper use of place of service and ordering/referring NPI; confirming whether an in‑office ancillary services exception, ownership exception, or other Stark exception applies; checking payer‑specific bundling rules and local coverage determinations (LCDs); and using ABNs when Medicare non‑coverage is expected. Common denials stem from missing or insufficient documentation of the referral/order, lack of medical necessity, or payer audit findings related to prohibited referrals under Stark or Anti‑Kickback rules.",
+  "documentation_requirements": "To support use of any CPT/HCPCS code that appears on the DHS list, the medical record should include: a dated, signed physician order or referral that identifies the requested service and the reason; clinical documentation establishing medical necessity (history, exam, relevant prior imaging/labs); documentation of the face‑to‑face encounter when required by payer rules; explicit documentation of any applicable Stark exception or a copy of the compensation/ownership arrangement and evidence it meets exception criteria; technical/professional component split when applicable; and, if Medicare might deny coverage, a properly completed ABN (GA/GZ) where appropriate.",
+  "common_modifiers": [
+    "26 (Professional component) — when billing only the physician/interpretive portion of radiology/pathology services",
+    "TC (Technical component) — when billing only equipment, supplies, and technical staff portion",
+    "RT/LT (Right/Left) — when laterality is required for imaging or procedure codes",
+    "59 / X{E,S,U} (Distinct procedural service) — when services are separate and distinct by modifier rules; use with caution and meet documentation standards",
+    "GA / GZ / GY (Medicare ABN/coverage indicators) — GA = ABN on file, GZ = no ABN, GY = statutorily non‑covered"
+  ],
+  "frequency_limitations": "The DHS list itself does not impose frequency limits; frequency and medical necessity rules depend on the individual CPT/HCPCS codes and payer policies. Medicare and many commercial payers have specific frequency limits for services such as screening mammography, DEXA, certain imaging studies, and therapy visits — always check CMS NCDs/LCDs and payer policy for per‑service frequency limits and medical necessity criteria.",
+  "typical_settings": [
+    "Hospital outpatient department (imaging, radiation therapy, outpatient procedures)",
+    "Physician office (in‑office ancillary services such as clinical lab, imaging, therapy when applicable)",
+    "Independent diagnostic testing facilities (IDTF) and freestanding imaging centers",
+    "Ambulatory surgery centers (for outpatient procedural DHS codes)",
+    "Dialysis centers, DME suppliers, and home health agencies (for respective DHS categories)"
+  ]
+}

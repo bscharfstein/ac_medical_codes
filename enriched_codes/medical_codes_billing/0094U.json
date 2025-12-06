@@ -1,0 +1,39 @@
+{
+  "code": "0094U",
+  "short_description": "Genome rapid sequence alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0094U is a proprietary (\"U\") clinical laboratory test code used to report a rapid whole genome sequencing (rWGS) assay — a comprehensive, expedited sequencing and bioinformatic analysis of the patient’s genome to identify single nucleotide variants, small indels and often copy-number variants for diagnostic purposes. The service covers sequencing, analysis, interpretation and a clinical report delivered on an accelerated turnaround time intended to inform urgent inpatient care decisions.",
+  "clinical_context": "Rapid whole genome sequencing is performed when a fast, comprehensive genetic diagnosis could materially affect acute management — most commonly in critically ill neonates and children in NICU/PICU, or other hospitalized patients with unexplained, severe multi-system disease, congenital anomalies, or refractory seizures. It shortens time-to-diagnosis compared with stepwise testing (single-gene, panels, or standard WES/WGS) and can guide immediate treatment, avoid unnecessary procedures, or inform palliative decisions.",
+  "common_use_cases": [
+    "Critically ill neonate or infant with unexplained seizures, hypotonia, metabolic disturbance, or multiple congenital anomalies where rapid diagnosis may change acute management.",
+    "Pediatric patient in the ICU with suspected inborn error of metabolism or sepsis-like illness where genetic etiology (e.g., metabolic or immunodeficiency) needs rapid exclusion or confirmation.",
+    "Hospitalized child with progressive organ dysfunction (cardiac, hepatic, neurologic) and nondiagnostic standard testing, where a rapid genomic result may direct targeted therapy or organ-specific interventions.",
+    "Prenatal/neonatal situations where rapid diagnosis would alter immediate delivery-room interventions or therapeutic choices (e.g., enzyme replacement, hematologic support)."
+  ],
+  "example_scenarios": [
+    "A 3-day-old NICU infant with refractory seizures, hypotonia, elevated lactate, and no clear metabolic or infectious cause — rWGS is ordered to rapidly identify treatable metabolic or channelopathy variants.",
+    "A 2-week-old newborn with multisystem congenital anomalies (cardiac defect, dysmorphic features, feeding intolerance) where a fast genomic diagnosis would guide prognosis and surgical planning.",
+    "A 6-month-old previously healthy infant admitted to PICU with fulminant liver failure and suspected metabolic disorder — rWGS is ordered to detect a genetic cause that would alter treatment (e.g., urgent transplant vs medical therapy)."
+  ],
+  "related_diagnoses": [
+    "P90 - Convulsions of newborn (neonatal seizures)",
+    "R56.9 - Unspecified convulsions/seizure disorder",
+    "Q87.1 - Congenital malformation syndromes predominantly involving facial appearance (representative of congenital anomaly syndromes)",
+    "E74.0 - Disorder of carbohydrate metabolism (representative of inborn errors of metabolism)",
+    "P36.9 - Bacterial sepsis of newborn, unspecified (sepsis-like presentations prompting genetic evaluation for immunodeficiency/metabolic disease)"
+  ],
+  "billing_considerations": "0094U is a proprietary/PLA lab test code and typically reimbursed under the Clinical Laboratory Fee Schedule or payer-specific molecular/genetics policies. Many commercial and government payers have narrow coverage criteria for rapid WGS (for example limited to critically ill inpatient neonates/infants or when results will change acute management) and may require prior authorization. Common denial reasons: inadequate documentation of medical necessity (age, acuity, prior testing performed), failure to obtain preauthorization where required, duplicate billing with other sequencing tests (avoid billing both rWGS and other large-panel sequencing for the same clinical episode), or submission with inappropriate place-of-service. Verify whether the lab bills globally or splits technical/professional components; payer edits may treat some genomic tests as non-covered or require genetic counseling documented.",
+  "documentation_requirements": "Order signed by treating physician with clear clinical question and urgency; contemporaneous clinical notes documenting patient’s acuity, signs/symptoms, prior diagnostic workup and why rWGS is expected to impact immediate management; informed consent for genomic testing when required by payer/institution; specimen collection details (date/time, source), lab test requisition specifying rapid turnaround; final lab report including methods, variants detected, interpretation, clinical significance, and recommended follow-up; documentation of how results influenced treatment decisions (for retrospective appeal of denials).",
+  "common_modifiers": [
+    "90 (Reference laboratory) — when test performed by an outside/reference laboratory (use payer rules; not universally accepted).",
+    "91 (Repeat clinical diagnostic laboratory test) — only when an exact repeat of the same test is clinically indicated and permitted by payer rules.",
+    "59 (Distinct procedural service) — rarely used; only when clinically justified to indicate a distinct service unrelated to other billed tests (use with caution due to high edit scrutiny)."
+  ],
+  "frequency_limitations": "Coverage/frequency limits vary by payer. Many Medicare/Medicaid and commercial carriers limit rapid WGS coverage to a single test per acute hospitalization or to infants/neonates under a specific age group, and require demonstration that results will influence immediate care. Prior authorization is common and denials may be issued if testing is requested repeatedly without new clinical information. Always check the payer’s molecular diagnostics/genetic testing policy or local coverage determination before ordering.",
+  "typical_settings": [
+    "Hospital inpatient — NICU and PICU (most common setting for rapid WGS)",
+    "Hospital-based molecular/reference laboratories (testing performed by specialized genomic labs)",
+    "Tertiary/academic medical centers with on-site genomics programs and rapid-result logistics",
+    "Occasionally hospital outpatient clinics when urgent genomic information is needed and payer allows outpatient rWGS"
+  ]
+}

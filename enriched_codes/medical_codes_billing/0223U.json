@@ -1,0 +1,39 @@
+{
+  "code": "0223U",
+  "short_description": "Nfct ds 22 trgt sars-cov-2",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0223U is a Proprietary Laboratory Analyses (PLA) molecular infectious disease test code that represents a 22-target SARS‑CoV‑2 assay. It is used to report a multiplex molecular method (for example RT‑PCR or targeted NGS/multiplex PCR) that detects SARS‑CoV‑2 RNA across multiple genomic targets and may provide target‑specific or variant‑informative results.",
+  "clinical_context": "This test is performed to diagnose active SARS‑CoV‑2 infection in patients with compatible signs and symptoms, to assist clinical management (isolation, antiviral therapy decisions), and for variant/target surveillance when more than simple qualitative detection is needed. It plays a role in confirming infection, in outbreak control, and in some clinical situations where multi‑target results or mutation/marker information can influence treatment or infection control.",
+  "common_use_cases": [
+    "Symptomatic patient with fever, cough, shortness of breath where confirmation of active SARS‑CoV‑2 infection is required",
+    "Hospitalized patient with pneumonia where multi‑target molecular testing is ordered for definitive diagnosis and potential variant information",
+    "Surveillance or public‑health sequencing programs that require a multi‑target assay to detect/track variants or confirm targets across the viral genome",
+    "Pre‑treatment testing when clinicians need comprehensive molecular target coverage to guide antiviral or monoclonal antibody use (where payer allows)"
+  ],
+  "example_scenarios": [
+    "A 58‑year‑old hospitalized patient presents with hypoxia and bilateral infiltrates on chest x‑ray. The clinician orders a multiplex 22‑target SARS‑CoV‑2 molecular assay (0223U) to confirm infection and to provide target information that may inform infection control and therapy.",
+    "A symptomatic outpatient (fever, sore throat, anosmia) is tested with a high‑sensitivity 22‑target molecular SARS‑CoV‑2 assay to detect infection and reduce false negatives that can occur with single‑target tests.",
+    "A public health laboratory running enhanced surveillance on positive samples uses the 22‑target assay to detect multiple genomic regions of SARS‑CoV‑2 to help identify potential variants of interest prior to reflex sequencing."
+  ],
+  "related_diagnoses": [
+    "U07.1 - COVID-19",
+    "J12.82 - Pneumonia due to coronavirus disease 2019",
+    "Z20.822 - Contact with and (suspected) exposure to COVID-19",
+    "R05 - Cough",
+    "R50.9 - Fever, unspecified"
+  ],
+  "billing_considerations": "0223U is a PLA/laboratory reporting code; payers treat it as a standalone lab test. Verify local Medicare/Medicaid and commercial payer policy for coverage, payment rates, and whether the test is payable under the Clinical Laboratory Fee Schedule (CLFS) or under contract pricing. Common payer issues include denials for lack of medical necessity (especially for asymptomatic screening), denials when a payer prefers a different COVID test code or bundles molecular COVID testing into broader panels, and duplication denials if multiple SARS‑CoV‑2 molecular tests are billed for the same patient and encounter without clinical justification. Specimen collection codes may be bundled or separately payable depending on payer; many Medicare contractors consider specimen collection included. If the test is performed by a reference lab, ensure the performing lab NPI and CLIA certificate number are on the claim. Prior authorization is rarely required for diagnostic testing but some commercial plans may require it for surveillance or repeated testing—check payer policy.",
+  "documentation_requirements": "The medical record should include: the clinician's test order specifying the test and medical indication; a clinical note documenting signs/symptoms, exposure, or reason for surveillance; specimen source and date/time of collection; the laboratory report with method and result (including units, targets detected, and interpretive comments if provided); performing laboratory name, NPI and CLIA number; and documentation supporting medical necessity for repeat tests or asymptomatic testing when applicable.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: use when the performing laboratory is different from the billing/ordering provider",
+    "91 - Repeat clinical diagnostic laboratory test: use when a separate repeat test is ordered and performed on the same specimen for verification (document reason)",
+    "59 - Distinct procedural service: rarely used to indicate a distinct test/service when payer requires separation of multiple services on same day (document rationale)"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer. Medicare generally covers SARS‑CoV‑2 diagnostic testing when medically necessary for symptomatic patients or exposure-based testing; some contractors limit repetitive testing without new clinical justification. Commercial payers may restrict screening/asymptomatic testing or require specific criteria (exposure, symptoms, pre-procedural orders). Repeated testing for the same episode of illness may be denied without documentation of change in clinical status or exposure. Always check current payer local coverage determinations (LCDs) and policy bulletins for precise frequency rules.",
+  "typical_settings": [
+    "Independent/reference laboratories",
+    "Hospital outpatient laboratories and inpatient hospital settings",
+    "Public health laboratory and surveillance programs",
+    "Large physician office/health system laboratories or centralized testing facilities"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "0543U",
+  "short_description": "Onc sol tum ngs dna 517 gens",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0543U is a PLA/HCPCS-style laboratory code that represents a comprehensive tumor somatic DNA next-generation sequencing (NGS) panel covering 517 genes. It describes a laboratory service that sequences and analyzes DNA from a solid tumor specimen to detect somatic variants (single nucleotide variants, indels, selected copy number alterations and/or fusions as specified by the performing laboratory) used for oncology profiling and therapeutic decision-making.",
+  "clinical_context": "This test is performed to identify actionable somatic genomic alterations in patients with known or suspected malignant solid tumors to guide targeted therapy selection, prognosis, eligibility for clinical trials, and to detect mechanisms of acquired resistance. It is part of precision oncology workups when broad genomic profiling is indicated because single-gene testing would not capture the range of relevant alterations.",
+  "common_use_cases": [
+    "Comprehensive genomic profiling of an advanced/metastatic solid tumor when multiple potential targeted therapies or clinical trials are being considered",
+    "Reflex testing at diagnosis for cancers (e.g., NSCLC, colorectal, melanoma) where guideline-directed targeted therapy selection depends on identification of multiple possible alterations",
+    "Testing at disease progression to identify acquired resistance mutations after targeted therapy",
+    "When initial limited panel testing was non-diagnostic or insufficient and a broader panel is required for therapy selection or trial enrollment"
+  ],
+  "example_scenarios": [
+    "A 64-year-old patient with newly diagnosed stage IV non–small cell lung cancer: clinician orders the 517-gene tumor NGS panel to identify actionable drivers (EGFR, ALK, ROS1, MET exon 14, BRAF, KRAS, RET, etc.) and potential clinical-trial matches.",
+    "A 58-year-old patient with metastatic colorectal cancer who progressed on first-line therapy: broad tumor NGS is ordered to look for HER2 amplification, BRAF V600E, KRAS/NRAS mutations, and other targets to guide second-line targeted options or trial enrollment.",
+    "A 47-year-old patient with recurrent ovarian carcinoma after PARP inhibitor exposure: the comprehensive panel is used to assess for secondary resistance mutations and to evaluate other actionable alterations for targeted agents or trials."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung",
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C50.912 - Malignant neoplasm of unspecified site of left female breast",
+    "C79.51 - Secondary malignant neoplasm of liver and intrahepatic bile duct",
+    "C77.9 - Secondary and unspecified malignant neoplasm of lymph node"
+  ],
+  "billing_considerations": "0543U is a laboratory-proprietary/PLA-level NGS panel code; payers vary widely in coverage—many require prior authorization, documentation of medical necessity, and that testing will inform treatment. Common pitfalls: billing this code in addition to other overlapping NGS or single-gene CPT codes for the same specimen (risk of duplicate payment), failing payer-specific requirements (e.g., Lab must be CLIA-certified and payer may require CAP/CLIA/MolDx validation), or submitting without supporting documentation (pathology report, clinical indication). Some Medicare contractors use MolDx LCDs that limit coverage to certain clinical circumstances and may require a list of genes tested; other payers may consider large panels experimental/investigational. Denials commonly occur for lack of documented clinical utility, testing performed for screening/risk assessment rather than somatic tumor profiling, or if the specimen is inadequate or the test was previously performed within payer-specified timeframes.",
+  "documentation_requirements": "Order requisition with clinical indication and suspected/confirmed cancer diagnosis, pathology report with tumor type and percentage of tumor nuclei (tumor cellularity), specimen source and collection date, prior molecular test results (if any), medical record notes showing how results will impact treatment, informed consent if required by payer/lab, final lab report with methodology, genes assayed (gene list or panel name), analytic sensitivity, detected variants and clinical interpretation/recommendations, and billing/coding crosswalk documented in the lab report to support 0543U.",
+  "common_modifiers": [
+    "26 - Professional component: used if the interpreting pathologist bills separately for the interpretation when allowed by payer",
+    "TC - Technical component: used if billing only for the laboratory/technical component and the payer allows split billing",
+    "59 - Distinct procedural service: rarely appropriate, but may be used when two unrelated molecular tests are performed on separate specimens or distinct clinical questions (ensure medical necessity and documentation)",
+    "91 - Repeat clinical diagnostic laboratory test: used when a repeat test is clinically indicated and payer allows (document reason for repeat, e.g., progression or prior inadequate result)"
+  ],
+  "frequency_limitations": "Frequency limits are payer-specific. Many Medicare contractors and private payers permit broad NGS panels once per cancer diagnosis or when results will directly inform a change in management; additional testing may be covered at progression or when new therapeutic questions arise. Pre-authorization is commonly required; document clinical justification for repeat testing (e.g., acquired resistance after targeted therapy). Always check applicable LCDs (MolDx/Palmetto) and individual payer policies for timing/frequency rules.",
+  "typical_settings": [
+    "Reference/central CLIA-certified molecular diagnostic laboratories (send-out)",
+    "Hospital or academic molecular pathology laboratories",
+    "Hospital outpatient departments (specimen collection, send-out testing)",
+    "Oncology clinics that collect specimens and send to specialized labs for NGS"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "78130",
+  "short_description": "Red cell survival study",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 78130 describes a red blood cell (RBC) survival study — a laboratory procedure in which a patient’s RBCs are labeled (historically with Cr-51 or with modern nonradioactive labels such as biotin), reinfused, and serially measured over time to determine RBC survival/half‑life and percent survival at specified time points. The test quantifies in vivo RBC lifespan to diagnose or characterize hemolytic processes or to evaluate the effectiveness/persistence of transfused red cells.",
+  "clinical_context": "This study is used when clinicians need objective measurement of RBC longevity to evaluate suspected hemolytic anemia, to distinguish between increased peripheral destruction versus decreased production, or to assess survival of transfused donor cells (for example after multiple transfusions or in post‑transfusion non‑clearance). It helps guide diagnosis (autoimmune, drug‑induced, splenic sequestration, inherited membrane/enzyme defects) and management decisions such as need for transfusion support, immunosuppression, or splenectomy.",
+  "common_use_cases": [
+    "Workup of unexplained hemolytic anemia when routine hemolysis labs (reticulocyte count, LDH, haptoglobin, direct antiglobulin test) are inconclusive",
+    "Assessment of survival of transfused RBCs (post‑transfusion poor increment or suspected accelerated destruction)",
+    "Evaluation of suspected splenic sequestration or hypersplenism contributing to shortened RBC lifespan",
+    "Differentiation of intrinsic (membrane or enzyme defects) vs extrinsic (autoimmune or drug‑induced) hemolysis when other tests are equivocal"
+  ],
+  "example_scenarios": [
+    "A 28‑year‑old woman with progressive anemia, elevated reticulocyte count and indirect bilirubin, negative DAT; clinician orders RBC survival study to document shortened red cell lifespan and distinguish hemolysis type.",
+    "A 65‑year‑old man with multiple recent transfusions has low post‑transfusion hemoglobin increment; an RBC survival study with labeled donor cells is requested to determine whether transfused RBCs are being rapidly destroyed.",
+    "A patient with suspected splenic sequestration after splenomegaly is diagnosed and the hematologist orders a red cell survival test to quantify sequestration versus hemolytic destruction to guide need for splenectomy."
+  ],
+  "related_diagnoses": [
+    "D59.1 - Other autoimmune hemolytic anemias",
+    "D59.0 - Drug‑induced autoimmune hemolytic anemia",
+    "D57.0 / D57.* - Sickle cell disease (hemolytic processes associated with sickle cell disorders)",
+    "D64.9 - Anemia, unspecified (when initial evaluation requires specialized testing)",
+    "R71.0 - Elevated reticulocyte count (as supporting indication)"
+  ],
+  "billing_considerations": "This is a specialized laboratory procedure that may be performed only by labs with appropriate capability/CLIA certification; many facilities refer to reference laboratories. Verify payer coverage and medical necessity — many payers (including Medicare contractors) require documentation of prior standard hemolysis workup before authorizing this specialized test. CPT 78130 is typically billed as a standalone lab service; check for payer-specific bundling rules with nuclear medicine or transfusion services. Common denials arise from lack of documented medical necessity, missing orders, or if the performing lab is not CLIA‑certified for the test. If the test is performed by a reference laboratory, use modifier 90 per payer rules where appropriate and ensure the performing lab’s NPI and CLIA number are on claim forms as required by payers.",
+  "documentation_requirements": "Medical record must include: clinical indication and necessity for RBC survival testing (signs/labs suggesting hemolysis), written order specifying test and labeling method (e.g., Cr‑51 vs biotin), informed consent if radioactive labeling is used, details of labeling and reinfusion (dates/times), serial sampling times and raw activity counts, calculation method and survival curve or survival percentages with interpretation, correlation with other hemolysis studies (DAT, reticulocyte count, haptoglobin, bilirubin), and the performing laboratory’s accreditation/CLIA information if a reference lab performed the test.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (use when another laboratory performs the test and payer requires this modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (used when same test is repeated on the same day for verification per payer rules)",
+    "None/Not typically used - TC/26, 59, RT/LT generally are not applicable for standard lab CPT 78130; use per payer guidance only"
+  ],
+  "frequency_limitations": "No universal national frequency limit, but Medicare and many commercial payers require justification of medical necessity for repeat testing. Payers may limit repeat testing to clinically appropriate intervals (e.g., not repeated routinely unless clinical status changes or for documented transfusion follow‑up). Prior authorization may be required by some carriers for non‑routine specialized tests.",
+  "typical_settings": [
+    "Hospital clinical laboratory with nuclear medicine or hematology specialization",
+    "Reference or specialty hematology laboratories (often offsite)",
+    "Academic medical centers and transplant centers",
+    "Large outpatient/ambulatory clinics with access to specialized lab services"
+  ]
+}

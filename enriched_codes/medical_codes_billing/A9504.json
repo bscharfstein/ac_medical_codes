@@ -1,0 +1,40 @@
+{
+  "code": "A9504",
+  "short_description": "Tc99m apcitide",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9504 is an HCPCS Level II code for the radiopharmaceutical technetium-99m apcitide used for diagnostic nuclear medicine imaging. It represents the drug supply (the Tc-99m labeled peptide) that is administered intravenously to localize thrombi by binding to activated platelets for subsequent gamma camera imaging.",
+  "clinical_context": "Tc-99m apcitide is used in nuclear medicine studies to detect and localize acute thromboembolic disease (for example deep vein thrombosis or pulmonary embolism) when anatomic imaging is inconclusive or contraindicated. Its role is as a diagnostic adjunct to ultrasound, CT, or ventilation–perfusion imaging, particularly when distinguishing acute (platelet-rich) thrombus from chronic clot or scar.",
+  "common_use_cases": [
+    "Evaluation of suspected acute deep venous thrombosis when duplex ultrasound is nondiagnostic or technically limited (e.g., obesity, casts, extensive postoperative changes).",
+    "Assessment for acute thrombus in patients with contraindication to CT contrast (renal impairment, contrast allergy) or when CT/venography are not feasible.",
+    "Differentiation of new versus chronic/resolved thrombus in patients with recurrent leg swelling or pain.",
+    "Adjunct imaging in complex cases of suspected pulmonary embolism when conventional imaging is inconclusive or as part of a multi-modality workup."
+  ],
+  "example_scenarios": [
+    "A 68-year-old immobile patient with unilateral leg swelling and pain has an inconclusive duplex ultrasound due to extensive soft-tissue edema; the clinician orders Tc-99m apcitide imaging to evaluate for acute DVT.",
+    "A 55-year-old with severe contrast allergy presents with sudden dyspnea and suspicion for pulmonary embolus; CT angiography is contraindicated, so Tc-99m apcitide venous imaging is performed as an alternative diagnostic tool.",
+    "A 45-year-old with history of prior DVT reports new leg symptoms; ultrasound demonstrates chronic changes and cannot confirm new thrombus—Tc-99m apcitide is used to detect platelet-rich acute thrombus versus chronic scar."
+  ],
+  "related_diagnoses": [
+    "I82.401 - Acute embolism and thrombosis of deep veins of right lower extremity (example)",
+    "I82.409 - Acute embolism and thrombosis of unspecified deep veins of lower extremity",
+    "I26.99 - Other pulmonary embolism without acute cor pulmonale / I26.9 - Pulmonary embolism, unspecified",
+    "Z86.718 - Personal history of other venous thrombosis and embolism",
+    "R60.0 - Localized edema (used when presenting symptom is limb swelling)"
+  ],
+  "billing_considerations": "A9504 bills for the radiopharmaceutical supply only and should be billed in addition to the appropriate nuclear medicine procedure CPT code for the imaging study; do not duplicate-charge the radiopharmaceutical if it is included in a bundled facility charge. Payers vary on coverage — prior authorization is commonly required and Medicare/local coverage determinations may restrict use to cases where standard modalities are inconclusive or contraindicated. Common denials arise from missing medical necessity documentation, failure to report NDC/lot/dose when required, incorrect facility vs supplier billing, and billing multiple studies without clear clinical justification. If a portion of the dose is discarded, follow payer-specific guidance for reporting waste (e.g., JW modifier where applicable).",
+  "documentation_requirements": "Medical record must document the clinical indication and symptoms, prior imaging and why that imaging was inconclusive or contraindicated, written/prescribed order for Tc-99m apcitide, dose administered (activity in millicuries), route and time of administration, radiopharmaceutical lot number and NDC (if payer requires), name and credentials of person administering, contemporaneous imaging report with findings and interpretation, and any informed consent or ABN when needed for non-covered services.",
+  "common_modifiers": [
+    "JW - Amount discarded/not administered (when payer permits reporting drug waste for HCPCS drug codes)",
+    "GA - Waiver of liability statement on file (Medicare) when service is expected to be non-covered but patient accepted financial responsibility",
+    "GZ - Item or service expected to be denied as not reasonable and necessary (used when no ABN is on file)",
+    "26 / TC - Professional (26) and technical (TC) modifiers apply to the associated imaging CPT, not to the radiopharmaceutical code itself; note separation of drug supply (A9504) from procedure components."
+  ],
+  "frequency_limitations": "There is no universally fixed numeric frequency in CPT/HCPCS, but payers (including Medicare) commonly limit repeat Tc-99m apcitide studies to situations with new clinical change or where prior imaging is nondiagnostic; repeat studies in a short interval typically require strong medical justification and prior authorization. Coverage policies may restrict use to acute suspected thrombus and exclude routine surveillance.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine / radiology department",
+    "Freestanding nuclear medicine or imaging center",
+    "Emergency department with nuclear medicine capability",
+    "Physician office or clinic with authorized nuclear medicine services (where radiopharmaceuticals are administered and imaged)"
+  ]
+}

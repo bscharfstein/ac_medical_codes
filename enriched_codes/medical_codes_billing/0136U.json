@@ -1,0 +1,39 @@
+{
+  "code": "0136U",
+  "short_description": "Atm mrna seq alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0136U is a PLA (Proprietary Laboratory Analyses) molecular diagnostic code that describes ATM mRNA sequencing analysis. The assay sequences ATM transcripts to detect aberrant splicing events (exon skipping, cryptic splice sites, intron retention) typically caused by DNA variants that may affect messenger RNA processing and contribute to disease states.",
+  "clinical_context": "This test is performed when a DNA variant in the ATM gene (often a variant of uncertain significance near canonical splice sites or deep intronic changes) needs functional assessment to determine whether it alters splicing and produces abnormal transcripts. Results inform variant classification (benign vs pathogenic), influence management of hereditary cancer risk (notably breast/ovarian predisposition) and can clarify diagnosis of ATM-related disorders such as ataxia-telangiectasia in appropriate clinical contexts.",
+  "common_use_cases": [
+    "Evaluation of a germline ATM variant of uncertain significance (VUS) near a splice site identified on next-generation sequencing panel",
+    "Functional confirmation that a suspicious intronic or exonic ATM variant leads to exon skipping or aberrant transcript(s) to support variant reclassification",
+    "Clarifying molecular diagnosis in a patient with clinical features of ATM-related disease (e.g., early-onset breast cancer or neurodegenerative features) when DNA testing alone is inconclusive",
+    "When a clinician needs transcript-level evidence to guide clinical management (surveillance, prophylactic measures, cascade testing)"
+  ],
+  "example_scenarios": [
+    "A 42-year-old woman with strong family history of breast cancer underwent hereditary cancer panel testing that identified a heterozygous ATM variant located at the +5 position of intron 12 classified as a VUS. The clinician orders ATM mRNA sequencing (0136U) on patient blood RNA to determine if the variant causes exon 12 skipping, which would support pathogenic classification and affect surveillance recommendations.",
+    "A 10-year-old child with progressive ataxia and immunodeficiency has two ATM variants on genomic sequencing, one of which is deep intronic and suspected to create a new splice acceptor. The laboratory performs ATM mRNA sequencing to detect aberrant transcripts, helping confirm a diagnosis of ataxia-telangiectasia.",
+    "A patient with a previously reported likely pathogenic ATM splice-region variant has discordant family segregation data. ATM mRNA sequencing is performed to directly demonstrate the splicing consequence and strengthen evidence for clinical decision-making and family testing."
+  ],
+  "related_diagnoses": [
+    "Z15.01 (Genetic susceptibility to malignant neoplasm of breast)",
+    "C50.919 (Malignant neoplasm of unspecified site of unspecified female breast)",
+    "G11.3 (Ataxia-telangiectasia)",
+    "Z83.3 (Family history of other malignant neoplasm)",
+    "R79.89 (Other specified abnormal findings of blood chemistry) -- e.g., abnormal tumor markers prompting genetic evaluation"
+  ],
+  "billing_considerations": "0136U is a PLA/molecular diagnostic code typically billed by the performing CLIA-certified laboratory. Payors vary widely in coverage—some accept PLA codes for payment, others require submission under local molecular pathology policies or deny if test considered investigational. Common denials: lack of documented medical necessity (no relevant phenotype, family history, or prior inconclusive DNA testing), missing prior authorization, or when the test is considered duplicated by a broader panel already billed. Do not bill separately for pre-analytic steps (RNA extraction) or bundled procedures if the lab's price includes them; check payer rules for bundling and for whether the assay is considered part of a multi-gene panel (in which case single-gene billing may be disallowed). Ensure correct ICD-10 linkage that supports medical necessity.",
+  "documentation_requirements": "Provider order with clinical indication and justification (e.g., VUS near splice site, phenotype consistent with ATM disease), relevant prior genetic test reports, family history/genetic counseling notes, specimen type and collection details (date/time, tissue—blood/lymphoblastoid), informed consent for genetic testing if required by payor/state, laboratory CLIA certification and test methodology in the report, final test report with interpretation and impact on variant classification, and notes documenting how results will influence management.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — when reporting from an outside or reference laboratory (payer-specific acceptance varies)",
+    "91 (Repeat clinical diagnostic laboratory test) — when an identical test is repeated on the same day for the same patient (use per payer rules)",
+    "59 (Distinct procedural service) — rarely used; only if another distinct, separately payable service was performed the same day and documentation justifies separate reporting (payer scrutiny expected)"
+  ],
+  "frequency_limitations": "No universal CPT frequency limit; coverage and frequency are payer-specific. Many payers require clear medical necessity and may limit testing to one time per clinical episode or only when results would change management. Medicare/local coverage determinations (LCDs) may not cover PLA codes uniformly—obtain preauthorization when required and attach prior genetic testing or counseling documentation to support repeat testing or panel vs single-gene testing.",
+  "typical_settings": [
+    "Reference/independent molecular diagnostic laboratories",
+    "Hospital/academic molecular pathology laboratories",
+    "Specialty genetics clinics and hereditary cancer centers (lab performed off-site)",
+    "Commercial clinical genetic testing laboratories"
+  ]
+}

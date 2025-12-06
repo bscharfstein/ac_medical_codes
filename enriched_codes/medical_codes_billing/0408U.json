@@ -1,0 +1,39 @@
+{
+  "code": "0408U",
+  "short_description": "Iaad blk ac wv bsnsr sarscv2",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "Code 0408U is a proprietary laboratory analyte/test code assigned for a specific SARS‑CoV‑2 diagnostic assay using a manufacturer-specific biosensor technology. It represents a lab-performed in vitro diagnostic test for detection of SARS‑CoV‑2 (viral material or antigen as defined by the particular assay's labeling) and is reported by the performing clinical laboratory under Clinical Laboratory Services.",
+  "clinical_context": "This test is performed to detect current infection with SARS‑CoV‑2 to support diagnosis, infection control, patient triage, and public health reporting. It may be used in symptomatic patients, for exposure assessment, pre‑procedural screening or surveillance depending on the assay's intended use and any EUA/FDA clearance. The assay's role is to provide laboratory-confirmed evidence of infection to guide clinical management (isolation, antiviral decisions, hospitalization) and public health interventions.",
+  "common_use_cases": [
+    "Diagnostic testing of a symptomatic patient presenting with fever, cough, shortness of breath or other COVID‑19 symptoms.",
+    "Testing of an asymptomatic person after a known exposure to confirm infection or to end isolation per public health guidance.",
+    "Pre‑procedure or pre‑admission screening when the facility or payer requires laboratory confirmation of SARS‑CoV‑2 status.",
+    "Surveillance or outbreak investigation in congregate settings (e.g., long‑term care, workplace) when the assay is validated for such use according to the manufacturer and public health guidance."
+  ],
+  "example_scenarios": [
+    "A 45‑year‑old patient presents to urgent care with 2 days of fever, cough and anosmia; clinician orders a SARS‑CoV‑2 biosensor test and the performing lab reports results under 0408U to document an acute infection.",
+    "A nursing home resident exposed to a confirmed COVID‑19 case is tested as part of post‑exposure screening; the facility arranges lab testing and the reference lab bills the specific biosensor SARS‑CoV‑2 test using 0408U.",
+    "A patient scheduled for elective surgery undergoes a pre‑operative SARS‑CoV‑2 screening test per hospital policy; the hospital lab runs the manufacturer’s biosensor assay and reports the service using 0408U."
+  ],
+  "related_diagnoses": [
+    "U07.1 — COVID-19",
+    "Z20.822 — Contact with and (suspected) exposure to COVID-19",
+    "J12.82 — Pneumonia due to coronavirus (when respiratory infection documented)",
+    "R05 — Cough (symptom that may prompt testing)",
+    "R50.9 — Fever, unspecified"
+  ],
+  "billing_considerations": "0408U is a proprietary/PLA‑type clinical laboratory code tied to a specific manufacturer/test; carriers may have unique payment policies. Verify payer coverage, whether the test requires an EUA or FDA clearance, and whether the performing lab is enrolled/approved for payment. Common denials occur when the submitted HCPCS/CPT does not match the lab's billed test name, when medical necessity is not documented (especially for screening versus diagnostic testing), or when specimen/ordering provider information is missing. If testing is performed by a reference lab but billed by the ordering/practitioner lab, use of modifier 90 may be required per payer rules. Check local coverage determinations for any limits on coverage for asymptomatic screening or surveillance testing.",
+  "documentation_requirements": "Medical record must include the ordering provider’s request, clinical indication/diagnosis or exposure history supporting medical necessity, specimen type and collection date/time, performing laboratory name and CLIA ID, test method/manufacturer or EUA/FDA authorization details (if applicable), and the laboratory result report with interpretation. For payer audits, retain copy of the laboratory report and manufacturer/assay labeling that defines intended use (diagnostic, screening, surveillance).",
+  "common_modifiers": [
+    "90 — Reference laboratory (when test performed and billed by a different laboratory than the ordering provider; follow payer rules)",
+    "91 — Repeat clinical diagnostic laboratory test (when the exact same test is repeated on the same day and payer allows billing for repeat tests)",
+    "59 — Distinct procedural service (rare; only if separate, unrelated service is performed on same date and documentation supports distinct service)"
+  ],
+  "frequency_limitations": "Frequency restrictions depend on payer policy and the assay's labeled intended use. Medicare and many commercial insurers limit routine asymptomatic screening and may only cover testing for symptomatic patients, known exposures, or pre‑procedure testing when medically necessary. Repeated testing policies (e.g., for return‑to‑work or serial surveillance) vary; document clinical justification. Always check current CMS and commercial payer COVID‑19 testing guidance for temporary or emergency rules that may alter frequency allowances.",
+  "typical_settings": [
+    "Reference/public health laboratory",
+    "Hospital clinical laboratory (inpatient and outpatient departments)",
+    "Independent commercial/reference laboratory",
+    "Ambulatory clinic or urgent care with specimen collection (testing often performed offsite at a central lab)"
+  ]
+}

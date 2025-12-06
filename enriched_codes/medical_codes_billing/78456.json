@@ -1,0 +1,41 @@
+{
+  "code": "78456",
+  "short_description": "Acute venous thrombus image",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "This code represents an imaging study performed to evaluate for an acute venous thrombus (deep venous thrombosis, DVT), typically resulting in diagnostic images and an official interpretation. In clinical practice the service is most commonly performed using duplex (compression) ultrasonography of the affected extremity with Doppler flow assessment to identify occlusive or non-occlusive thrombus and evaluate venous compressibility and flow.",
+  "clinical_context": "Imaging for suspected acute venous thrombus is ordered when patients present with signs or risk factors for DVT (leg pain, unilateral swelling, erythema, recent surgery, immobilization, active cancer, central venous catheter for upper extremity). The test confirms or excludes thrombus, guides anticoagulation decisions, informs need for further imaging (e.g., CT venography) or interventions (thrombectomy, IVC filter), and is used for monitoring progression or resolution of known thrombus.",
+  "common_use_cases": [
+    "Unilateral lower-extremity swelling and calf pain after recent immobilization or surgery to evaluate for DVT",
+    "New upper-extremity swelling and pain in a patient with a central venous catheter or port to assess for catheter-related thrombosis",
+    "Evaluation of suspected recurrent DVT in a patient with prior history of DVT and new symptoms",
+    "Pre-operative workup in patients with clinical signs consistent with acute venous thrombosis prior to planned surgery or invasive procedure"
+  ],
+  "example_scenarios": [
+    "A 65-year-old man 7 days after total hip replacement presents with acute right calf swelling and tenderness; clinician orders a venous duplex ultrasound to rule out DVT.",
+    "A 45-year-old woman with a newly placed PICC line reports progressive swelling and pain in the right arm; bedside duplex Doppler ultrasound is performed to evaluate for catheter-associated upper-extremity DVT.",
+    "A 58-year-old cancer patient on chemotherapy develops sudden unilateral leg swelling; an urgent venous duplex is obtained to confirm an acute thrombus and start therapeutic anticoagulation if positive."
+  ],
+  "related_diagnoses": [
+    "I82.401 - Acute embolism and thrombosis of deep veins of right lower extremity",
+    "I82.402 - Acute embolism and thrombosis of deep veins of left lower extremity",
+    "I82.403 - Acute embolism and thrombosis of deep veins of bilateral lower extremities",
+    "I82.801 - Acute embolism and thrombosis of unspecified vein of lower extremity",
+    "I26.9 - Pulmonary embolism, unspecified (associated condition)"
+  ],
+  "billing_considerations": "Ensure the imaging study is billed with the correct CPT for venous duplex studies (site- and laterality-appropriate codes) rather than a generic radiology code. Common denial reasons include lack of documented clinical indication or order, use of a complete rather than limited code (or vice versa) not supported by documentation, duplicate billing for the same encounter, and absence of technologist or physician signatures. Payers may require prior authorization for repeated studies or for certain indications; Medicare often expects medical necessity documentation and may scrutinize very frequent repeat studies without new findings. If the facility bills the technical component and a physician bills the professional component, use correct TC/26 split billing.",
+  "documentation_requirements": "Documenting physician order/indication, presenting symptoms and risk factors (e.g., immobilization, recent surgery, catheter), focused physical exam findings (swelling, calf tenderness, Homan sign if documented), exact anatomic site(s) imaged and laterality, type of study performed (compression ultrasound with Doppler/duplex), comparison to prior imaging if available, detailed imaging findings (compressibility, intraluminal echogenic material, absence/reduction of flow), final interpretation/conclusion by the performing physician, date/time of service, performing technologist, and physician signature.",
+  "common_modifiers": [
+    "26 - Professional component (when billing only the interpretive/reporting portion)",
+    "TC - Technical component (when billing only the equipment/tech portion or facility bills technical component)",
+    "RT / LT - Right or left side modifiers for laterality when using unilateral codes",
+    "76 / 77 - Repeat procedure by same / different physician (for repeated imaging on same day or during same episode when clinically justified)",
+    "52 - Reduced services (if a limited study was performed but a complete study code is used inappropriately)"
+  ],
+  "frequency_limitations": "There is no universal single-frequency limit; payers require documentation of medical necessity for repeat studies. Common payer practice: repeat duplex within a short interval (e.g., 7–14 days) without new or worsening signs/symptoms or a specific clinical rationale is frequently denied. Some commercial plans or outpatient prospective payment systems may require prior authorization for recurrent or surveillance imaging.",
+  "typical_settings": [
+    "Hospital emergency department / inpatient radiology or vascular lab",
+    "Dedicated vascular laboratory or ultrasound suite",
+    "Hospital outpatient imaging center",
+    "Physician office with accredited vascular ultrasound capability"
+  ]
+}

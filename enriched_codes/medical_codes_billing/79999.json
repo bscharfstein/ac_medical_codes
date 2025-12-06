@@ -1,0 +1,39 @@
+{
+  "code": "79999",
+  "short_description": "Nuclear medicine therapy",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 79999 is an unlisted procedure code used to report a nuclear medicine therapy or other nuclear medicine procedures that are not described by a specific CPT code. It is a catch‑all code intended for therapies or administrations of radiopharmaceuticals, radionuclide treatments, or other nuclear medicine therapeutic procedures for which there is no existing, descriptive CPT code.",
+  "clinical_context": "This code is used when a patient receives a nuclear medicine therapeutic procedure (administration of a radiopharmaceutical or other radionuclide treatment) that does not have an assigned CPT code. Such therapies are performed to treat conditions like thyroid disease, certain metastatic cancers, bone pain palliation, or novel/experimental radionuclide therapies; the procedure’s role is therapeutic rather than purely diagnostic, delivering targeted radiation to treat or palliate disease.",
+  "common_use_cases": [
+    "Administration of a novel or compounded radiopharmaceutical for which no CPT code exists (e.g., investigational targeted radionuclide therapy)",
+    "A unique route or method of radiopharmaceutical administration (e.g., intra-arterial or intralesional) not described by an existing nuclear medicine therapy code",
+    "Custom high‑dose or individualized radionuclide therapy protocols (e.g., dose tailored by dosimetry) not specifically listed",
+    "Radiopharmaceutical therapy performed under compassionate use or expanded access when no CPT descriptor matches"
+  ],
+  "example_scenarios": [
+    "A patient with metastatic neuroendocrine tumor receives an investigational alpha-emitter radiopharmaceutical as part of a single‑center therapeutic protocol; no specific CPT exists for that agent, so 79999 is reported with supporting documentation.",
+    "A patient with refractory hyperthyroidism receives a nonstandard administration of a radiopharmaceutical compounded and delivered intra‑arterially to a thyroid remnant; because the administration method and agent are not described by a specific CPT, the facility reports 79999 and provides an itemized procedure description.",
+    "An oncology patient is treated with an individualized, high‑dose bone‑targeting radiopharmaceutical that is newly introduced at the institution and has no assigned CPT; the provider bills 79999 with full justification and dosage details."
+  ],
+  "related_diagnoses": [
+    "C73 – Malignant neoplasm of thyroid (used when radionuclide therapy is for thyroid cancer)",
+    "E05.90 – Thyrotoxicosis, unspecified without thyrotoxic crisis (used for hyperthyroidism treated with radionuclide)",
+    "C79.51 – Secondary malignant neoplasm of bone (used with bone‑targeted radionuclide therapy for metastatic disease)",
+    "C7A.09 – Neuroendocrine tumor of other sites, malignant (used when treating NETs with targeted radiopharmaceuticals)"
+  ],
+  "billing_considerations": "Because 79999 is an unlisted procedure code, payers commonly require a thorough narrative/procedure description, itemized charges, dosage and NDC for radiopharmaceuticals, and justification for why an existing CPT code is not appropriate. Always check whether a specific CPT or HCPCS code exists before using 79999; many radionuclide therapies have dedicated CPT/HCPCS codes and using 79999 instead can trigger denial. Submit prior authorization when required — many commercial plans and Medicare contractors require PA for novel radionuclide therapies. Common denials arise from insufficient operative/procedure documentation, failure to submit an itemized supply/drug list and NDC, lack of medical necessity justification, or billing both professional and technical components without proper modifiers. Also be aware of bundling and CCI edits: certain ancillary services (imaging, dosimetry) may be bundled or require separate reporting with appropriate modifiers.",
+  "documentation_requirements": "Include a complete procedure report in the medical record: indication and diagnosis, informed consent, full description of the procedure and technique, name of radiopharmaceutical (generic/trade), NDC and lot number, administered activity (mCi or MBq), route of administration, date/time of administration, personnel (supervising physician and administering technologist), dosimetry calculations if performed, pre/post care instructions, any immediate complications, and an explanation why no specific CPT/HCPCS code applies. Provide itemized charges for drugs, supplies, and device costs and attach protocol or peer‑reviewed literature if the agent is investigational.",
+  "common_modifiers": [
+    "26 – Professional component (when physician professional services are billed separately from the technical component)",
+    "TC – Technical component (when facility or technical component is billed separately from the professional interpretation/procedure)",
+    "59 (or X{E,P,S,U}) – Distinct procedural service (when an unlisted nuclear medicine therapy is separate and distinct from other services on the same day; use carefully per payer policy)",
+    "22 – Unusual procedural services (if the service required substantially greater work than usual; document reasons and attach supporting documentation)"
+  ],
+  "frequency_limitations": "Frequency limits and medical necessity rules vary by payer. Medicare and many commercial plans often require prior authorization for radionuclide therapies and will review medical necessity for repeat administrations; some payers limit frequency to evidence‑based intervals (e.g., single or few administrations depending on indication). Because 79999 denotes an unlisted service, expect increased scrutiny; confirm prior authorization, submit justification for repeated treatments, and follow payer‑specific utilization policies.",
+  "typical_settings": [
+    "Hospital outpatient department (radiation oncology or nuclear medicine clinic)",
+    "Academic medical centers and cancer centers where novel radionuclide therapies are delivered",
+    "Freestanding nuclear medicine or outpatient infusion clinics with appropriate radiation safety and credentialing",
+    "Occasionally in ambulatory surgery centers or specialty outpatient facilities if the center meets radiation safety and regulatory requirements"
+  ]
+}

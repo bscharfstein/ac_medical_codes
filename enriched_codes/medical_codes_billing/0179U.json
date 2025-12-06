@@ -1,0 +1,48 @@
+{
+  "code": "0179U",
+  "short_description": "Onc nonsm cll lng ca alys 23",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0179U is a proprietary clinical laboratory (PLA) code representing a 23‑gene molecular analysis performed on tumor tissue from patients with non–small cell lung cancer (NSCLC). The test typically reports gene expression/molecular findings used to help characterize tumor biology and inform prognosis and therapeutic decision‑making.",
+  "clinical_context": "This multigene assay is ordered in the workup or management of patients with suspected or confirmed NSCLC to provide additional molecular characterization beyond single‑gene tests (e.g., EGFR, ALK). Results can influence prognosis, stratify risk, or guide selection of targeted therapies or enrollment in clinical trials. It is used as an adjunct to histopathology and conventional biomarker testing.",
+  "common_use_cases": [
+    "Initial molecular profiling of a newly diagnosed non–small cell lung cancer to inform prognosis and treatment planning.",
+    "Further characterization of tumor biology in advanced/recurrent NSCLC when initial single‑gene tests are negative or inconclusive.",
+    "Selection of patients for targeted therapy or clinical trial eligibility based on a multigene expression signature.",
+    "Risk stratification following surgical resection to assess need for adjuvant systemic therapy (when supported by evidence)."
+  ],
+  "example_scenarios": [
+    "A 65‑year‑old patient with biopsy‑proven stage IIIB adenocarcinoma of the lung: treating oncologist orders the 23‑gene NSCLC panel to refine prognosis and to guide first‑line systemic therapy choices.",
+    "A 58‑year‑old patient with recurrent NSCLC after platinum‑based chemotherapy and no actionable single‑gene mutations: an expanded 23‑gene assay is ordered to identify additional molecular markers and potential clinical trial options.",
+    "A 72‑year‑old post‑lobectomy patient with stage IB NSCLC: surgeon and oncologist request the 23‑gene assay on the resection specimen to inform the need for adjuvant chemotherapy."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified part of unspecified bronchus or lung",
+    "C34.11 — Malignant neoplasm of upper lobe, right bronchus or lung (example for NSCLC location‑specific coding)",
+    "C34.31 — Malignant neoplasm of lower lobe, left bronchus or lung",
+    "Z85.118 — Personal history of malignant neoplasm of bronchus and lung (for surveillance/recurrence workup)",
+    "C34.91 — Malignant neoplasm of unspecified part of left bronchus or lung"
+  ],
+  "billing_considerations": "0179U is a PLA (proprietary laboratory) code; payer coverage and reimbursement vary widely. Many commercial payers and Medicare contractors require documented medical necessity and may have specific LCD/NCD or policy language for multigene panels. Common denial reasons include lack of documentation of NSCLC diagnosis, prior authorization not obtained (when required), testing already performed on the same specimen (duplicate testing), or use of a proprietary PLA code not recognized by the payer. Be aware that some payers request the performing laboratory name, CLIA number, and NPI on the claim; others may map PLA codes to existing molecular pathology or sequencing codes for payment. If the test is performed by a reference laboratory, check whether modifier -90 (reference lab) or payer‑specific reporting is needed.",
+  "documentation_requirements": "Include a signed, dated test order that specifies the clinical indication (e.g., NSCLC, staging, recurrence, therapy selection); pathology report confirming histologic diagnosis and specimen source; date of specimen collection and type (biopsy vs resection); relevant prior molecular test results; clinical notes showing how test results will impact management (e.g., treatment decisions or trial eligibility); CLIA‑certified performing lab name and report with methodology, genes analyzed, results, interpretive comment, and date of report. Retain evidence of pre‑test counseling/consent if required by institutional or payer policy.",
+  "common_modifiers": [
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic laboratory test on the same day for the same patient (if payer accepts modifier 91). Use only when repeat testing is clinically indicated and documented."
+    },
+    {
+      "modifier": "90",
+      "when_to_use": "Reference laboratory; some payers request this modifier when the service is performed by a reference lab. Payer acceptance is variable—check payer guidance."
+    },
+    {
+      "modifier": "59 (or XU/XS)",
+      "when_to_use": "Rarely appropriate for lab PLA codes; only when distinct procedural service rules apply and supported by documentation. Use cautiously—many payers do not accept 59 for tests on same specimen."
+    }
+  ],
+  "frequency_limitations": "Frequency limits are payer‑dependent. Medicare and commercial carriers often require that multigene panels be medically necessary and may limit repeat testing to clinically meaningful intervals (e.g., change in disease status or treatment planning). Prior authorization may be required; multiple tests on the same specimen or within a short time frame are commonly denied as duplicative. Always check payer LCDs, NCDs, and medical policy for specific frequency and coverage rules.",
+  "typical_settings": [
+    "Reference or specialty molecular diagnostics laboratories (most common)",
+    "Hospital outpatient laboratory or pathology department",
+    "Oncology clinics that send specimens to commercial/central labs",
+    "Academic medical centers with in‑house molecular pathology labs"
+  ]
+}

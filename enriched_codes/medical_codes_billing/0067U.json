@@ -1,0 +1,56 @@
+{
+  "code": "0067U",
+  "short_description": "Onc brst imhchem prfl 4 bmrk",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0067U is a Proprietary Laboratory Analyses (PLA) code for an immunohistochemistry (IHC) based oncology breast panel that reports a profile of four biomarkers on breast tumor tissue. The test qualitatively/semiquantitatively assesses expression of key breast cancer biomarkers (commonly ER, PR, HER2 and a proliferation marker such as Ki-67) to inform diagnosis, prognostic assessment, and therapeutic decision-making.",
+  "clinical_context": "This IHC profile is performed on breast tumor specimens (core biopsy, excision, or metastatic biopsy) to establish hormone receptor and HER2 status and to provide proliferation information that guides systemic therapy choices (endocrine therapy, HER2-targeted agents, chemotherapy) and prognosis. It is used at initial diagnosis, for assessment of residual disease after neoadjuvant therapy, and when receptor status is suspected to have changed in recurrent/metastatic disease.",
+  "common_use_cases": [
+    "Initial workup of newly diagnosed invasive breast carcinoma to determine ER/PR/HER2 and proliferation status for treatment planning.",
+    "Evaluation of a metastatic/recurrent breast lesion to assess potential receptor conversion and guide systemic therapy.",
+    "Pre-neoadjuvant therapy assessment on core biopsy to select neoadjuvant systemic therapy.",
+    "Repeat testing when prior results were equivocal or technically unsatisfactory (e.g., incomplete HER2 assessment)."
+  ],
+  "example_scenarios": [
+    "A 58-year-old woman presents with a palpable breast mass. Core needle biopsy confirms invasive ductal carcinoma; the pathologist orders a 4-biomarker IHC panel to determine ER/PR/HER2 status and Ki-67 index to guide adjuvant therapy — 0067U is billed by the performing lab.",
+    "A 64-year-old patient with history of ER-positive breast cancer develops a liver lesion. Biopsy of the liver lesion is performed because systemic therapy choice depends on current receptor status; the lab performs a 4-marker IHC profile to detect any receptor conversion and bills 0067U.",
+    "A patient receives neoadjuvant chemotherapy and has residual tumor at surgery; the pathology lab runs a 4-biomarker IHC profile on the surgical specimen to re-evaluate HER2 and proliferation status prior to additional adjuvant treatment planning."
+  ],
+  "related_diagnoses": [
+    "C50.911 - Malignant neoplasm of unspecified site of right female breast",
+    "C50.912 - Malignant neoplasm of unspecified site of left female breast",
+    "C50.919 - Malignant neoplasm of unspecified site of unspecified breast",
+    "D05.90 - Unspecified type of carcinoma in situ of breast",
+    "N63 - Unspecified lump in breast"
+  ],
+  "billing_considerations": "0067U is a PLA (U) code and may not be recognized or covered uniformly across payers; some payers require submission of supporting methodologic documentation or medical necessity rationale. Do not double-bill the same analytes using both individual IHC CPT codes (e.g., 88342) and the PLA panel — that will trigger denials for duplicate billing. Verify CLIA certification and that the performing lab's billing NPI is used. Common denial reasons include lack of medical necessity (no supporting diagnosis), missing pathology specimen documentation, inappropriate use when previous adequate testing is already documented without change in clinical status, and payer noncoverage of PLA codes. Some payers require prior authorization or consider alternative CPT IHC codes for payment.",
+  "documentation_requirements": "Pathology report must include specimen source/type (core, excision, metastatic biopsy), date of collection, clinical indication/diagnosis, the specific biomarkers tested, methodology (IHC) and platform if required by payer, clear results (qualitative and, when applicable, percent staining/score), interpretation/diagnostic conclusion, ordering provider, and correlation with prior testing if applicable. Keep requisition/order showing medical necessity and any prior test results if repeat testing is performed.",
+  "common_modifiers": [
+    {
+      "modifier": "TC",
+      "when_to_use": "Use if only the technical component (laboratory processing) is being billed separately by the performing lab and payer accepts component billing."
+    },
+    {
+      "modifier": "26",
+      "when_to_use": "Use when billing only the professional component (pathologist interpretation) separately and payer accepts split billing."
+    },
+    {
+      "modifier": "90",
+      "when_to_use": "Use when the specimen was sent out to a reference lab and the billing arrangement requires indicating a reference laboratory service (payer-specific)."
+    },
+    {
+      "modifier": "91",
+      "when_to_use": "Use for repeat/duplicate testing performed on the same day on the same patient when payer requires explicit modifier for repeat tests (use sparingly and only when clinically justified)."
+    },
+    {
+      "modifier": "59",
+      "when_to_use": "Use to indicate a distinct procedural service if another unrelated procedure is reported on the same date and payer requires separation; apply cautiously as labs/payers may prefer other modifier codes."
+    }
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require medical necessity for each instance; routine repeat testing without change in clinical status is commonly denied. Re-testing is generally accepted for new diagnoses, documented recurrence/metastasis, or prior equivocal/unsatisfactory results. Check payer policies for PLA code acceptance and any preauthorization requirements; some payers limit frequency unless there is documentation of new clinical circumstances.",
+  "typical_settings": [
+    "Hospital-based pathology laboratories (hospital outpatient departments)",
+    "Independent/reference clinical laboratories that perform specialty IHC panels",
+    "Academic medical centers with specialized tumor pathology services",
+    "Outpatient surgical centers and physician offices that send specimens to a reference lab"
+  ]
+}

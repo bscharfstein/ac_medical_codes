@@ -1,0 +1,40 @@
+{
+  "code": "0889T",
+  "short_description": "Prsnlz trgt dvl arhfcmrigtbs",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 0889T is a Category III (temporary) CPT code that—based on the provided short text—appears to describe a personalized, targeted delivery procedure performed under imaging guidance (likely the image-guided administration of a targeted therapeutic or radiopharmaceutical with individualized dosing/delivery planning). Because 0889T is a temporary code, exact descriptor language and status should be confirmed with the current AMA CPT codebook and payer policy prior to billing.",
+  "clinical_context": "This type of service is performed when a therapeutic agent (often a radiopharmaceutical or intra-arterial therapy) is delivered directly to a lesion or organ using image guidance and individualized planning/dosing (theranostic or precision delivery). The procedure is used to maximize tumor/lesion dose while limiting exposure to normal tissue, commonly for liver-directed therapies, peptide receptor radionuclide therapy (PRRT), selective internal radiation therapy (SIRT), or other targeted intra-arterial or intralesional treatments. Its role in patient care is to provide a precision-targeted therapeutic option when systemic therapy is inadequate, resection is not feasible, or when a radiology-guided targeted approach is indicated.",
+  "common_use_cases": [
+    "Image-guided intra-arterial delivery of a radiotherapeutic agent to hepatic tumors with individualized dosimetry",
+    "Personalized dosimetry-guided peptide receptor radionuclide therapy (PRRT) administration to neuroendocrine tumors",
+    "Image-guided targeted delivery of chemotherapeutic or embolic agents to a focal lesion (e.g., chemoembolization with individualized delivery planning)",
+    "Precision delivery of an investigational or recently introduced targeted radiopharmaceutical under a structured protocol or registry"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with multiple hepatic metastases from neuroendocrine tumor undergoes pre-procedure dosimetry planning followed by image‑guided intra‑arterial administration of a radiopharmaceutical with individualized activity selection to maximize tumor dose and minimize normal liver exposure — provider bills 0889T (as the personalized targeted delivery service) in addition to facility/angiography codes as appropriate.",
+    "A patient with unresectable hepatocellular carcinoma undergoes selective internal radiation therapy (SIRT) planning with personalized mapping and targeted microcatheter infusion of Y-90 microspheres under fluoroscopic and cone-beam CT guidance; 0889T may be used to report the personalized targeted delivery/dosimetry component while angiographic and infusion codes are reported separately per payer rules."
+  ],
+  "related_diagnoses": [
+    "C22.0 — Hepatocellular carcinoma",
+    "C78.7 — Secondary malignant neoplasm of liver",
+    "Malignant neuroendocrine tumors (e.g., NETs) — often coded from the C7A.* block depending on primary site",
+    "C71.* / C79.* — Brain metastasis or metastasis to other specific sites when targeted intracranial delivery is performed",
+    "Benign but refractory focal lesions (e.g., symptomatic benign liver lesions) when targeted therapy is clinically indicated (payer-specific)"
+  ],
+  "billing_considerations": "Because 0889T is a Category III (temporary) code, many payers treat it as investigational or require prior authorization and/or additional documentation to support medical necessity. Common considerations: confirm active acceptance of the T-code by the payer (some payers deny Category III codes or require use of unlisted/procedure codes instead), separately report professional (26) and technical (TC) components only when appropriate and supported by documentation, avoid unbundling (verify bundling/packaging with angiography, infusion, dosimetry, and imaging codes), and check for edits that may deny payment when other therapeutic or imaging codes are billed on the same date. Common denials arise from use of a temporary T-code without prior authorization, insufficient documentation of individualized dosimetry/planning, lack of clear medical necessity, or billing a bundled service separately.",
+  "documentation_requirements": "Medical record must contain: clear indication and diagnosis supporting the targeted delivery; pre-procedure individualized planning/dosimetry documentation (how dose/activity was calculated and individualized); informed consent describing the personalized delivery; details of the image guidance modality(s) used (e.g., fluoroscopy, cone-beam CT, PET/CT), route and site of administration, agent name, total activity/dose, lot numbers if applicable, and injection technique; procedural start/stop times and personnel present (physician, advanced practice provider, technologist); post-procedure imaging or monitoring and immediate complications or lack thereof; and any pre-authorization or protocol/registry identifiers if the service is investigational or performed under a study.",
+  "common_modifiers": [
+    "26 — Professional component (use if physician bills the professional interpretation/oversight separate from facility/technical component)",
+    "TC — Technical component (use if billing the facility/technical component separately and payer allows split billing)",
+    "59 or X{E,P,S,T} — Distinct procedural service (if another procedure same date is separate and documentation supports distinctness; use carefully and per payer guidance)",
+    "52 — Reduced services (if only part of the procedure was performed)",
+    "53 — Discontinued procedure (if aborted for clinical reasons)"
+  ],
+  "frequency_limitations": "No universal Medicare frequency limit for Category III codes exists — coverage and frequency are payer-specific. Many commercial payers and Medicare contractors may deny or limit coverage for temporary/Category III services unless clear medical necessity and prior authorization are documented. For repeat treatments (e.g., multiple cycles of PRRT or repeat embolizations) document clinical rationale and interval since prior procedure; obtain prior authorization when required.",
+  "typical_settings": [
+    "Hospital outpatient interventional radiology suite",
+    "Academic medical centers and specialty cancer centers",
+    "Outpatient infusion centers affiliated with institutions (when authorized)",
+    "Ambulatory surgery centers (ASC) only if the facility and payer allow the specific targeted delivery procedure in that setting"
+  ]
+}

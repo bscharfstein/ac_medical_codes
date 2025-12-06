@@ -1,0 +1,40 @@
+{
+  "code": "78814",
+  "short_description": "PET image w/ct lmtd",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78814 describes a limited-area positron emission tomography (PET) study performed with a concurrently acquired CT used for attenuation correction and anatomic localization. It covers PET imaging of a single, specified body region (not whole-body) using an injected radiopharmaceutical (commonly F-18 FDG) with CT performed specifically for attenuation correction/anatomic localization rather than a diagnostic CT.",
+  "clinical_context": "This service is performed to evaluate metabolic activity of a focused region when targeted information will change diagnosis or management — for example, characterization/staging of a focal tumor, assessment of a localized suspected recurrent lesion, focused brain PET for seizure or dementia evaluation, or cardiac viability in a defined cardiac study. It provides complementary metabolic data to anatomical imaging and can guide biopsy, therapy planning, or treatment response assessment.",
+  "common_use_cases": [
+    "FDG PET/CT limited to the chest to evaluate a solitary pulmonary nodule or suspected localized lung cancer.",
+    "Brain-limited PET/CT (eg, FDG brain PET with CT localization) for evaluation of seizures, focal cortical dysplasia, or dementia subtyping.",
+    "Cardiac-limited FDG PET/CT to assess myocardial viability or inflammatory cardiac disease (sarcoidosis) focused to the thorax.",
+    "Pre-surgical localization of a single hypermetabolic head & neck lesion to guide biopsy or resection."
+  ],
+  "example_scenarios": [
+    "A 62-year-old smoker with a 1.8 cm solitary right upper lobe pulmonary nodule on CT; ordering physician requests a chest-limited FDG PET/CT to determine metabolic activity prior to biopsy — billing 78814 for PET limited to chest with concurrently acquired CT for localization.",
+    "A 45-year-old with refractory focal epilepsy being evaluated for epilepsy surgery undergoes an FDG brain-limited PET/CT to localize the seizure focus and assist surgical planning — appropriate use of 78814.",
+    "A patient with known ischemic cardiomyopathy and new heart failure symptoms undergoes a limited FDG PET/CT of the thorax to assess myocardial viability in a defined region to decide revascularization; report and radiopharmaceutical documentation support 78814."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung",
+    "C71.9 — Malignant neoplasm of brain, unspecified",
+    "G40.909 — Epilepsy, unspecified, not intractable, without status epilepticus",
+    "I25.10 — Atherosclerotic heart disease of native coronary artery without angina pectoris (used for myocardial viability assessments)",
+    "R91.1 — Solitary pulmonary nodule"
+  ],
+  "billing_considerations": "Do not bill 78814 when a whole-body PET (CPT 78815) is performed; these codes are distinct and not both reportable for the same acquisition. PET services commonly require separate reporting of radiopharmaceutical supply (eg, HCPCS A9575 for F-18 FDG) and may be split into technical (TC) and professional (26) components when applicable. Medicare and other payers have LCD/NCD medical necessity criteria for PET — verify coverage indications (cancer staging, certain neurologic/cardiac indications). Common denials stem from lack of documented medical necessity, billing limited-area code when whole-body was imaged, missing radiopharmaceutical HCPCS, or incorrect component/ modifier usage.",
+  "documentation_requirements": "Required documentation includes the signed order with clinical indication and relevant history, prior imaging summaries, the region imaged and rationale for limited vs whole-body PET, radiopharmaceutical name/dose/time of administration, CT acquisition purpose (attenuation correction/anatomic localization), scan technique and findings, comparison studies, final interpreted report with signature of interpreting physician, and technologist notes/quality control logs. Documentation must support medical necessity and the limited scope of the study.",
+  "common_modifiers": [
+    "26 — Professional component: when billing only the physician interpretation",
+    "TC — Technical component: when billing only the equipment, technologist and supplies",
+    "59 — Distinct procedural service: when a separately identifiable procedure or different anatomic area is imaged the same day (use cautiously; follow payer guidance)",
+    "RT/LT — Right/Left modifiers: when laterality reporting is applicable (rare for PET but used if payer requires)"
+  ],
+  "frequency_limitations": "No universal CPT frequency limit; coverage and frequency depend on payer LCD/NCD policies. Medicare Coverage Determinations list specific indications and may limit repeat PETs to situations with disease progression or change in management; some payers limit PET studies to specific intervals (eg, staging vs restaging). Always check payer-specific medical necessity criteria and prior authorization requirements before scheduling.",
+  "typical_settings": [
+    "Hospital outpatient imaging department/radiology",
+    "Freestanding PET/CT imaging center",
+    "Oncology centers with PET capability",
+    "Ambulatory imaging centers affiliated with hospitals"
+  ]
+}

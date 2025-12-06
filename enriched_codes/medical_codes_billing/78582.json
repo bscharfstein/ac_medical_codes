@@ -1,0 +1,40 @@
+{
+  "code": "78582",
+  "short_description": "Lung ventilat&perfus imaging",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78582 describes a nuclear medicine lung ventilation and perfusion (V/Q) imaging study — a diagnostic radionuclide scan that images both pulmonary ventilation (airflow) and perfusion (blood flow) to the lungs. The service includes administration of the appropriate radiopharmaceutical(s) (eg, Tc-99m MAA for perfusion; Tc-99m DTPA aerosol, Xe-133 or Kr-81m for ventilation), image acquisition (planar and/or SPECT as clinically indicated), and interpretation with a formal report.",
+  "clinical_context": "V/Q imaging is performed to evaluate mismatches between ventilation and perfusion that can indicate pulmonary embolism (acute or chronic) and to assess regional lung function prior to lung resection or transplant. It is used when CT pulmonary angiography is contraindicated (eg, contrast allergy, renal insufficiency, pregnancy) or when regional perfusion quantification is needed for preoperative planning or chronic thromboembolic disease evaluation.",
+  "common_use_cases": [
+    "Evaluation for suspected acute pulmonary embolism when CTA is contraindicated or nondiagnostic (eg, contrast allergy, renal failure, pregnancy)",
+    "Preoperative quantitative assessment of regional lung perfusion before lobectomy or pneumonectomy to estimate postoperative pulmonary function",
+    "Assessment of chronic thromboembolic pulmonary hypertension (CTEPH) to detect segmental perfusion defects",
+    "Patients with unexplained hypoxemia or dyspnea when V/Q mismatch is suspected and ventilation/perfusion characterization will change management"
+  ],
+  "example_scenarios": [
+    "A 72-year-old man with acute onset dyspnea and hypoxemia who has stage 4 chronic kidney disease (eGFR 18) — CTA contraindicated; a V/Q scan is ordered to evaluate for pulmonary embolism.",
+    "A 58-year-old woman scheduled for right upper lobectomy for lung cancer — preoperative quantitative perfusion imaging ordered to estimate contribution of the right lung to overall perfusion and predict postoperative FEV1.",
+    "A 35-year-old pregnant patient (second trimester) with sudden pleuritic chest pain and low oxygen saturation — V/Q scan performed because ionizing radiation to the maternal breast and fetal exposure from CTA would be higher."
+  ],
+  "related_diagnoses": [
+    "I26.99 - Other pulmonary embolism without acute cor pulmonale",
+    "I26.90 - Pulmonary embolism without acute cor pulmonale, unspecified",
+    "R06.02 - Shortness of breath (dyspnea)",
+    "J44.9 - Chronic obstructive pulmonary disease, unspecified (for evaluation of causes of dyspnea)",
+    "I27.24 - Chronic thromboembolic pulmonary hypertension (CTEPH)"
+  ],
+  "billing_considerations": "78582 is a nuclear medicine procedural code that can be billed with the professional component modifier (26) for interpretation and with TC for the technical component when appropriate; many facilities bill the TC and ordering physician bills 26. Radiopharmaceuticals are reported separately with HCPCS codes for the specific tracer(s) and doses when required by the payer. Common denials stem from lack of documented medical necessity (eg, no clinical history supporting PE or pre-op need), missing documentation of contraindication to CTA when CTA would otherwise be the standard of care per payer policy, or incomplete documentation of radiopharmaceutical and dose. Some payers require prior authorization for V/Q scans or prefer CTA for initial PE workup; others specifically prefer V/Q for pregnancy or renal failure. Ensure correct CPT selection if only perfusion or only ventilation is performed—billing the combined V/Q when only one component was done can be rejected. Avoid duplicate billing if additional nuclear lung procedures or SPECT/CT are done that have separate codes—check bundling edits and payer rules for SPECT vs planar reporting.",
+  "documentation_requirements": "Medical record must include: clinical indication and relevant signs/symptoms (eg, suspected PE, dyspnea, pre-op evaluation), contraindications to CTA if applicable, informed consent for radiopharmaceutical administration when required, radiopharmaceutical(s) used and administered activity/dose, imaging technique (ventilation agent, perfusion agent, planar vs SPECT, number and type of views), quality of images and any technical limitations, comparison studies if available, a signed interpretive report with findings and an impression that answers the clinical question, and ordering provider and date/time of service. For preoperative studies, documentation should state that results will influence surgical planning (eg, predicted postoperative FEV1).",
+  "common_modifiers": [
+    "26 - Professional component (use when billing only the interpreting physician’s professional charge)",
+    "TC - Technical component (use when billing the facility/technical portion only)",
+    "59 or X{EPSU} - Distinct procedural service (rarely used; only if another reportable distinct imaging service was performed the same day and payer requires separation)",
+    "GA/GY - Use payer-specific modifiers for prior authorization exceptions or services not covered where applicable (eg, GA when ABN applies and MAC accepts GA)"
+  ],
+  "frequency_limitations": "There is no universal CPT frequency limitation, but Medicare and many commercial payers require clear medical necessity for repeated V/Q studies; repeat studies are typically allowed only if there is a significant change in clinical condition or as clinically warranted for pre/postoperative assessment. Prior authorization may be required for initial or repeat scans in some plans; repeated surveillance imaging for chronic conditions (eg, CTEPH) may be limited or require justification. Document change in clinical status to support repeats.",
+  "typical_settings": [
+    "Hospital outpatient radiology / nuclear medicine department",
+    "Freestanding imaging center / outpatient nuclear medicine center",
+    "Emergency department (when inpatient imaging unavailable or CTA contraindicated)",
+    "Inpatient hospital (portable or in-department nuclear medicine studies if patient cannot be transported)"
+  ]
+}

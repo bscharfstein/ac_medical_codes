@@ -1,0 +1,42 @@
+{
+  "code": "74160",
+  "short_description": "Ct abdomen w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 74160 describes a computed tomography (CT) scan of the abdomen performed with administration of contrast material (typically IV contrast and/or enteric contrast as indicated). The code denotes the complete abdominal CT study interpreted by the radiologist and includes the image acquisition of the abdomen in the contrast-enhanced phase(s).",
+  "clinical_context": "CT abdomen with contrast is ordered to better delineate vascularized structures, characterize masses, detect abscesses or inflammation, evaluate trauma-related organ injury, and stage or follow known malignancy. Contrast enhancement improves lesion conspicuity, helps separate soft-tissue structures, and is essential when vascular detail or lesion characterization (e.g., liver lesions, pancreatic masses, inflammatory processes) is required for diagnosis and management.",
+  "common_use_cases": [
+    "Evaluation of a suspected abdominal mass or staging/surveillance of intra-abdominal malignancy (e.g., colorectal cancer with suspected liver metastases).",
+    "Workup of focal abdominal pain with concern for inflammatory or infectious processes (e.g., suspected hepatic abscess, complicated diverticulitis) where contrast improves detection.",
+    "Assessment of blunt abdominal trauma in hemodynamically stable patients to evaluate solid-organ lacerations or active vascular extravasation.",
+    "Preoperative planning or post-operative complication assessment (e.g., suspected postoperative abscess or vascular complication).",
+    "Characterization of indeterminate lesions seen on ultrasound or non-contrast CT that require enhancement patterns for diagnosis."
+  ],
+  "example_scenarios": [
+    "A 62-year-old with history of colorectal cancer presents for restaging after rising CEA. The clinician orders a CT abdomen with IV contrast to look for hepatic or peritoneal metastases.",
+    "A 48-year-old presents with fevers and persistent right upper quadrant pain. Ultrasound is inconclusive. A CT abdomen with IV contrast is ordered to evaluate for hepatic abscess or complicated cholecystitis.",
+    "A 35-year-old involved in a motor vehicle collision is hemodynamically stable but has significant abdominal tenderness. A CT abdomen with contrast is performed to evaluate for splenic or hepatic laceration and active bleeding."
+  ],
+  "related_diagnoses": [
+    "R10.9 - Unspecified abdominal pain",
+    "K35.80 - Acute appendicitis (if contrast used to assess complication or atypical presentation)",
+    "C18.9 - Malignant neoplasm of colon, unspecified (staging/surveillance)",
+    "K57.32 - Diverticulitis of large intestine with perforation and abscess",
+    "S36.039A - Unspecified injury of liver (trauma evaluation)"
+  ],
+  "billing_considerations": "74160 is a single CT abdomen study code that includes contrast administration; do not separately bill routine IV contrast injection as an additional CT imaging code. If both non-contrast and contrast phases are performed, use the 'without and with contrast' code (CPT 74170) rather than billing 74150 + 74160. If abdomen and pelvis are imaged together, use the appropriate combined abdomen/pelvis codes (e.g., 74177/74178 series) per CPT rather than two separate single-region codes. Report the professional component (modifier 26) and/or technical component (modifier TC) appropriately if billed separately. Common denials arise from lack of documented medical necessity, incorrect code choice (e.g., billing abdomen-only code when abdomen+pelvis was done), missing prior authorization, or missing documentation of renal function/contrast safety when required by payer policy.",
+  "documentation_requirements": "The medical record should include: (1) a signed/dated order with specific clinical indication and relevant history; (2) documentation of prior imaging if relevant; (3) informed consent for IV contrast when required and documentation of contrast agent, dose, route, lot number, and time; (4) pre-procedure renal function (e.g., serum creatinine or eGFR) when required by facility/payer policy and any steps taken to mitigate risk (e.g., hydration); (5) radiology technical details (scanner, phases performed, slice thickness, pre/post contrast timing); (6) the radiologist's dictated and finalized report with findings and impression; and (7) documentation and management of any contrast reaction if it occurred.",
+  "common_modifiers": [
+    "26 - Professional component: used when only the radiologist's interpretation/report is billed by the physician.",
+    "TC - Technical component: used when only the facility/technical portion (imaging acquisition) is billed.",
+    "59 - Distinct procedural service: rarely used but may be required if a separate, distinct CT service was medically necessary the same day (document clear rationale).",
+    "52 - Reduced service: if the study was performed but substantially reduced (e.g., truncated acquisition due to patient intolerance) with appropriate documentation.",
+    "53 - Discontinued procedure: if the CT exam was started but discontinued for documented medical reasons."
+  ],
+  "frequency_limitations": "There is no universal CPT-imposed frequency limit, but Medicare and many commercial payers require documented medical necessity for repeated CT abdomen exams and may require prior authorization for surveillance or routine imaging. Some payers apply look-back or day-suppression edits (e.g., repeat CT of same region within 24–72 hours or within a short interval may be denied without new indications). Many payers require up-to-date renal function (eGFR) documentation within a specific timeframe before IV contrast administration, and imaging in pregnancy requires documentation of risk/benefit discussion.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Emergency department (ED) imaging service",
+    "Freestanding imaging center / independent diagnostic testing facility (IDTF)",
+    "Inpatient hospital radiology service"
+  ]
+}

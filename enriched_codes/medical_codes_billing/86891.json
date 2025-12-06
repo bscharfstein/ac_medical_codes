@@ -1,0 +1,38 @@
+{
+  "code": "86891",
+  "short_description": "Autologous blood op salvage",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 86891 represents the clinical laboratory/transfusion service associated with processing and salvage of autologous blood collected during an operative procedure (intraoperative cell salvage). It covers the technical processing steps (collection, anticoagulation/filtration, centrifugation/washing if applicable, and preparation for reinfusion) of a patient’s own shed blood for return during the same operative episode.",
+  "clinical_context": "Intraoperative autologous blood salvage is performed to reduce or avoid allogeneic blood transfusion when significant blood loss is anticipated or occurs (for example in major orthopedic, cardiac, vascular, or obstetric surgery). The service supports hemodynamic stability by returning the patient’s red cells, lowers exposure to donor blood and associated risks (alloimmunization, infection), and is part of blood conservation strategies in perioperative care.",
+  "common_use_cases": [
+    "Total hip or knee arthroplasty with anticipated moderate-to-major blood loss where cell salvage is used to reduce allogeneic transfusion.",
+    "Cardiac surgery (e.g., CABG, valve replacement) using intraoperative salvage and reinfusion.",
+    "Major vascular surgery such as repair of an abdominal aortic aneurysm with potential for large blood loss.",
+    "Obstetric hemorrhage or cesarean delivery complicated by heavy bleeding where autologous salvage is implemented (note: some programs have restrictions for salvage in malignancy or amniotic fluid contamination)."
+  ],
+  "example_scenarios": [
+    "A 68-year-old undergoing revision total hip arthroplasty expected to have substantial blood loss; intraoperative cell salvage is set up, 800 mL of blood is processed and 600 mL of washed red cells are reinfused during the same operation — CPT 86891 billed for the processing/reinfusion.",
+    "A 74-year-old with ruptured abdominal aortic aneurysm taken emergently to OR; shed blood is suctioned into a cell-salvage machine, processed, and retransfused intraoperatively to stabilize hemodynamics — CPT 86891 reported for the autologous blood salvage service."
+  ],
+  "related_diagnoses": [
+    "O72.0 - Postpartum hemorrhage",
+    "I71.3 - Ruptured abdominal aortic aneurysm",
+    "S72.001A - Fracture of unspecified femur, initial encounter (hip/femur fracture requiring surgery)",
+    "M16.11 - Unilateral primary osteoarthritis, right hip (example diagnosis leading to total hip arthroplasty where cell salvage may be used)"
+  ],
+  "billing_considerations": "Verify payer policy for coverage of intraoperative cell salvage; many payers allow but may have documentation requirements or exclude routine use in certain cancer surgeries. Common issues: (1) Billing this service when it is considered bundled into the global surgical package — some payers consider cell-salvage processing part of the operative service and deny separate payment; (2) Lack of documentation showing autologous blood actually collected/processed/reinfused leads to denials; (3) Failure to report correct professional (26) vs technical (TC) component if applicable; (4) Supply/device rental charges and disposable kits may have separate HCPCS or vendor billing rules—ensure not double-billed. Check NCCI edits for mutually exclusive or bundled codes with the primary surgical CPT and local coverage determinations (LCDs).",
+  "documentation_requirements": "Medical record must include: (1) preoperative order/indication for autologous blood salvage; (2) signed informed consent addressing autologous transfusion when applicable; (3) operative/procedure note documenting use of cell salvage (time in/out, device used), volumes collected, processed, and reinfused; (4) device/circuit logs and blood bank/transfusion service records showing processing details and labeling; (5) clinician notes describing medical necessity (anticipated or actual blood loss, reasons to avoid allogeneic transfusion).",
+  "common_modifiers": [
+    "26 - Professional component (use if reporting only the physician/medical direction component when applicable)",
+    "TC - Technical component (use if billing only the technical component of the processing/lab equipment)",
+    "59 - Distinct procedural service (when required to indicate the salvage service is separate from other billed procedures and not bundled)",
+    "76/77 - Repeat procedure same physician/same day or different physician (if the service is performed more than once and payer rules permit separate reporting)"
+  ],
+  "frequency_limitations": "Most payers expect CPT 86891 to be reported per operative episode when autologous blood is actually salvaged and reinfused; some contractors require documentation of a minimum volume processed or clinical necessity (e.g., anticipated blood loss threshold). Medicare/local coverage determinations may vary — check payer-specific LCDs for frequency, coverage limitations in cancer cases, and whether routine use in ASCs is allowed.",
+  "typical_settings": [
+    "Hospital operating room (inpatient and outpatient procedures)",
+    "Ambulatory surgical center (ASC) when permitted by payer policy",
+    "Trauma centers/level I/II centers for emergent hemorrhage management",
+    "Labor and delivery/obstetric operating rooms for management of obstetric hemorrhage"
+  ]
+}

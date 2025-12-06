@@ -1,0 +1,39 @@
+{
+  "code": "0342U",
+  "short_description": "Onc pncrtc ca mult ia eclia",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0342U is a proprietary laboratory analytical (PLA) code for a multi‑analyte immunoassay panel performed by electrochemiluminescence immunoassay (ECLIA) methodology intended to evaluate biomarkers associated with pancreatic (pancreatic ductal) carcinoma. The code represents a specific commercial laboratory test (manufacturer‑defined panel) that quantitatively measures multiple serum or plasma tumor markers and reports a composite or individual analyte results used to support diagnosis, prognosis, or disease monitoring.",
+  "clinical_context": "This multi‑marker ECLIA panel is used in the clinical evaluation of patients with suspected or known pancreatic malignancy to aid in differential diagnosis, establish a pre‑treatment baseline, monitor response to therapy, and surveil for recurrence. It complements imaging and histopathology by providing tumor marker data (for example CA 19‑9 and other manufacturer‑selected markers), which may help guide management decisions when correlated with clinical findings and radiology.",
+  "common_use_cases": [
+    "Initial diagnostic workup of a patient with imaging (CT/MRI) findings suspicious for pancreatic mass to support clinical impression and guide further testing",
+    "Baseline assessment of tumor marker profile prior to initiating chemotherapy or surgery for confirmed pancreatic adenocarcinoma",
+    "Serial monitoring of disease response or progression during systemic therapy or after resection to detect recurrence or treatment failure",
+    "Adjunctive evaluation in patients with nonspecific symptoms (jaundice, weight loss, abdominal pain) where pancreatic malignancy is in the differential diagnosis"
+  ],
+  "example_scenarios": [
+    "A 64‑year‑old patient presents with progressive painless jaundice and a 3‑cm pancreatic head mass on CT. The ordering physician sends a pancreatic cancer multi‑marker ECLIA panel to support the working diagnosis and establish baseline tumor marker levels prior to planning surgical or oncologic therapy.",
+    "A 58‑year‑old patient with biopsy‑proven pancreatic adenocarcinoma undergoing first‑line chemotherapy has the multi‑analyte ECLIA panel ordered every 6–8 weeks to monitor tumor marker trends alongside periodic imaging to assess response to treatment.",
+    "A 70‑year‑old patient previously resected for pancreatic cancer in surveillance presents with rising nonspecific abdominal pain. The clinician orders the ECLIA multi‑marker panel as part of recurrence surveillance to compare to prior baseline values."
+  ],
+  "related_diagnoses": [
+    "C25.9 - Malignant neoplasm of pancreas, unspecified",
+    "C25.0 - Malignant neoplasm of head of pancreas",
+    "Z85.07 - Personal history of malignant neoplasm of pancreas",
+    "R97.1 - Elevated tumor markers (when tumor marker elevation is the clinical reason for testing)",
+    "K86.3 - Cyst of pancreas (when differentiating cystic lesions vs neoplasm)"
+  ],
+  "billing_considerations": "0342U is a PLA/HCPCS‑style laboratory code tied to a specific manufacturer’s test and payers may apply unique coverage, reimbursement, and prior‑authorization rules. Ensure the performing laboratory is CLIA‑certified for high‑complexity testing and that the payer recognizes the PLA code — some payers require submission under a different code or will deny if the PLA code is unknown. Common denial reasons: lack of documented medical necessity (no relevant diagnosis or clinical indication), absence of a signed order, performance outside of a CLIA‑certified lab, or use of the test for screening without coverage. Check payer policies for bundling with other tumor marker tests (some payers may deny as duplicate testing if overlapping analytes are billed separately) and for whether the test is payable under Medicare Part B versus commercial laboratory benefit rules.",
+  "documentation_requirements": "Medical record must include a signed order from an appropriate ordering practitioner, the clinical indication/diagnosis supporting medical necessity (symptoms, imaging findings, pathology), specimen source and collection date/time, laboratory report with quantitative results and reference ranges, interpretation or clinical correlation where applicable, and documentation showing how results influenced patient management (treatment decisions, surveillance plan). Maintain CLIA certification and chain‑of‑custody records as required by the performing laboratory.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (use when the test is performed by an outside/reference lab and payer requires this modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (use when the exact same test is repeated on the same day and payer allows reporting with modifier 91)",
+    "TC/26 - Generally not used for most clinical laboratory PLA tests because the single code typically includes technical and professional components; use only if payer instructs splitting components"
+  ],
+  "frequency_limitations": "Coverage and frequency limits are payer‑specific. Many payers and Medicare LCDs require documentation of medical necessity for each repeat test and may limit routine surveillance testing intervals (for example, restricting serial tumor marker testing to clinically appropriate intervals or denying testing performed solely for screening). Prior authorization may be required for initial or repeat testing for some payers. Always verify the patient’s medical policy for PLA code 0342U or the equivalent test before ordering.",
+  "typical_settings": [
+    "Independent/reference clinical laboratories (central labs)",
+    "Hospital outpatient laboratory or hospital clinical laboratory",
+    "Oncology clinics that send specimens to commercial/reference labs",
+    "Large ambulatory/physician group practices with arrangements with reference labs"
+  ]
+}

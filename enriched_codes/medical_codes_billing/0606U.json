@@ -1,0 +1,38 @@
+{
+  "code": "0606U",
+  "short_description": "Hem red cll memb do rbc oge",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0606U is a Proprietary Laboratory Analysis (PLA) code for an osmotic gradient ektacytometry assay performed on red blood cells to evaluate red cell membrane mechanical properties and deformability. The test generates an RBC deformability profile across an osmotic gradient to detect and characterize red cell membrane disorders (for example hereditary spherocytosis, elliptocytosis) and help differentiate membrane/cytoskeletal hemolytic anemias from other causes of hemolysis.",
+  "clinical_context": "Osmotic gradient ektacytometry is used when clinicians suspect a hereditary or acquired red cell membrane disorder as the cause of hemolytic anemia, unexplained reticulocytosis, or abnormal peripheral smear morphology. The assay clarifies the underlying biophysical defect in RBCs, guides diagnostic classification (membrane vs enzymatic vs immune hemolysis), supports genetic testing decisions, and can influence management choices such as consideration of splenectomy or family screening.",
+  "common_use_cases": [
+    "Workup of chronic hemolytic anemia with negative or inconclusive direct antiglobulin (Coombs) test",
+    "Evaluation of patients with spherocytes or elliptocytes on peripheral smear to distinguish hereditary membrane disorders from autoimmune hemolysis",
+    "Diagnostic confirmation in patients with family history of hereditary spherocytosis/elliptocytosis",
+    "Pre-splenectomy evaluation when hereditary membrane disorder is suspected to document baseline RBC deformability"
+  ],
+  "example_scenarios": [
+    "A 19-year-old woman with lifelong mild anemia, intermittent jaundice, splenomegaly, elevated reticulocyte count, and negative direct antiglobulin test — osmotic gradient ektacytometry is ordered to confirm hereditary spherocytosis.",
+    "A 6-year-old child with recurrent neonatal jaundice and a father with known hereditary elliptocytosis — clinician orders the RBC osmotic gradient ektacytometry to characterize membrane deformability and support a diagnosis prior to genetic testing.",
+    "A 45-year-old man presenting with hemolysis and spherocytes on peripheral smear but fluctuating DAT results — the test is used to distinguish an intrinsic RBC membrane defect from intermittent autoimmune hemolysis."
+  ],
+  "related_diagnoses": [
+    "D58.0 - Hereditary spherocytosis",
+    "D58.1 - Hereditary elliptocytosis",
+    "D59.9 - Hemolytic anemia, unspecified",
+    "D64.9 - Anemia, unspecified"
+  ],
+  "billing_considerations": "0606U is a PLA/HCPCS-level laboratory code and must be billed as the specific test performed; payer coverage and reimbursement vary widely because PLA codes are newer and many payers require prior authorization or prepayment validation. The test must be performed in a CLIA-certified laboratory; specimen collection and handling must meet payer and lab requirements. Common denial reasons include lack of documented medical necessity (missing prior baseline testing such as CBC/reticulocyte count or DAT), incorrect use of general lab CPT codes instead of the PLA code, or failure to obtain prior authorization from commercial payers. This assay is typically billed as a single laboratory service (no 26/TC split) and may be paid only when performed by or referred to an appropriate reference laboratory; some payers require submission with modifier 90 (reference lab). Check individual payer policies for pricing, coverage rules, and bundling (some payers may bundle certain hemolysis workup panels).",
+  "documentation_requirements": "Medical record should include: clinical indication and signs/symptoms (jaundice, splenomegaly, family history), prior laboratory data supporting hemolysis (CBC, reticulocyte count, bilirubin, haptoglobin, LDH), direct antiglobulin (Coombs) test results, date/time and type of specimen collected, signed physician order for the specific test, and clinical interpretation/plan tied to the test result. For reimbursement, document why OGE is necessary (e.g., non-diagnostic routine testing) and any prior authorization approvals when required.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (when the performing laboratory is different from ordering/rendering provider)",
+    "91 - Repeat clinical diagnostic laboratory test (when a repeat test on the same patient is clinically indicated and not for quality control)",
+    "59 - Distinct procedural service (rarely used; only when billing distinct lab services that payers otherwise bundle and clinical documentation supports separate services)"
+  ],
+  "frequency_limitations": "No universal Medicare frequency limit is published specifically for 0606U; payers commonly require that repeat testing be medically necessary and documented (e.g., a change in clinical status or to confirm a prior unexpected result). Some commercial payers limit advanced diagnostic hemolysis assays to once per diagnostic episode or annually unless clear justification is provided. Always check payer-specific medical necessity policies and obtain prior authorization if required.",
+  "typical_settings": [
+    "Reference or specialty hematology laboratory",
+    "Academic medical center clinical laboratories",
+    "Hospital outpatient laboratory (when specialized testing is available)",
+    "Independent commercial diagnostic laboratory (sent-out testing from physician office or hospital)"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "77285",
+  "short_description": "Set radiation therapy field",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77285 describes the professional and/or technical service of setting radiation therapy fields using simulation (typically CT or fluoroscopic simulation) for complex treatment setups. It documents the process of localization, immobilization, beam arrangement and field marking required to prepare a patient for delivery of external beam radiation therapy when the simulation complexity exceeds the simple level.",
+  "clinical_context": "This service is performed as part of radiation oncology care to accurately localize the target and critical normal structures and to define beam geometry before delivering therapeutic radiation. It is used for cancer treatments (and occasionally benign conditions) where precise field placement and immobilization are required to maximize tumor dose while minimizing normal tissue exposure.",
+  "common_use_cases": [
+    "CT-based simulation and field setting for 3D conformal radiation therapy or IMRT that requires multiple beams/isocenters or complex immobilization",
+    "Simulation for tumors in anatomically complex regions (e.g., head and neck, pelvis with internal organ motion) requiring reproducible immobilization and image localization",
+    "Resimulation when there is a significant anatomic change (tumor shrinkage, weight loss, surgical change) necessitating new field settings and planning",
+    "Simulation with respiratory motion management or gating that requires additional setup and verification"
+  ],
+  "example_scenarios": [
+    "A 58-year-old woman with left-sided stage II breast cancer undergoes CT simulation with custom immobilization and field marking for 3D conformal radiation prior to whole-breast external beam therapy.",
+    "A 67-year-old man with prostate adenocarcinoma requires CT simulation with bladder/rectal protocol and fiducial marker localization to establish complex pelvic fields for IMRT.",
+    "A 45-year-old patient with oropharyngeal squamous cell carcinoma undergoes stereotactic/conformal simulation using thermoplastic mask immobilization and multi-field isocenter setup prior to definitive radiotherapy."
+  ],
+  "related_diagnoses": [
+    "C50.9 — Malignant neoplasm of breast, unspecified",
+    "C61 — Malignant neoplasm of prostate",
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung, unspecified",
+    "C71.9 — Malignant neoplasm of brain, unspecified",
+    "C20 — Malignant neoplasm of rectum"
+  ],
+  "billing_considerations": "Simulation codes are often subject to payer-specific rules: many payers allow one simulation per course of radiation therapy and require documentation that the simulation is distinct from treatment delivery. Some carriers bundle simulation into radiation delivery/planning packages or require modifier usage for separate billing of professional vs technical components. Common denials arise from missing or inadequate documentation (no simulation report, no immobilization details), billing a repeat simulation without clinical justification, or failing to obtain required prior authorization. Verify local Medicare/carrier policies for bundling with treatment planning (e.g., codes for radiation treatment delivery or dosimetry) and whether separate payment for the technical (TC) and professional (26) components is permitted.",
+  "documentation_requirements": "Medical record should include: the radiation prescription (dose/fractionation), indication/diagnosis, reason for complex simulation, date/time and personnel performing the simulation, immobilization devices used, imaging studies (CT images or fluoroscopic images) and reports, detailed description of field(s) and beam arrangement (isocenters, field size, angles), markings or tattoos placed, any motion management/gating procedures, and justification for re-simulation if applicable. Signed physician documentation demonstrating medical necessity is essential.",
+  "common_modifiers": [
+    "26 (professional component) — when billing the physician’s professional component separately",
+    "TC (technical component) — when billing only the technical/institutional component",
+    "59 (distinct procedural service) — when required to indicate a distinct simulation procedure on the same day as another unrelated service (use with caution per payer rules)",
+    "RT / LT — when payers require laterality reporting for the treated site (if applicable)"
+  ],
+  "frequency_limitations": "Most payers expect one simulation (simple or complex) per course of radiation; additional simulations should be supported by documentation of significant clinical change or a new course of therapy. Many carriers require prior authorization for complex simulation and may deny repeated simulations without clear medical necessity. Check Medicare and commercial payer policies for specific timeframes and reuse/bundling rules.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology center / clinic",
+    "Physician office-based radiation therapy suite (where applicable)"
+  ]
+}

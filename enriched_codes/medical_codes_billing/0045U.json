@@ -1,0 +1,38 @@
+{
+  "code": "0045U",
+  "short_description": "Onc brst dux carc is 12 gene",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0045U is a Proprietary Laboratory Analysis (PLA) code for the Oncotype DX DCIS 12‑gene expression assay. The test is a multigene RT‑PCR assay performed on formalin‑fixed, paraffin‑embedded (FFPE) breast tissue from ductal carcinoma in situ (DCIS) to generate a numeric risk score that estimates the likelihood of local recurrence and helps guide adjuvant treatment decisions (for example, adjuvant radiotherapy or endocrine therapy).",
+  "clinical_context": "This assay is used in patients with pathologically confirmed DCIS to refine recurrence risk beyond standard histopathologic features (grade, margin status, size, age, ER status) and to inform shared decision‑making about adjuvant radiotherapy or surveillance after breast‑conserving surgery. It addresses clinical uncertainty in low‑ to intermediate‑risk DCIS where the benefit of radiation or additional therapy is borderline and may change management.",
+  "common_use_cases": [
+    "Post‑lumpectomy DCIS (ER‑positive or ER status variable) where the clinician and patient are weighing adjuvant radiotherapy versus omission.",
+    "Borderline clinicopathologic features (eg, intermediate grade, close margins, small tumor size) where a genomic score may change recommendation for radiation or endocrine therapy.",
+    "Older patients or those with significant comorbidities where avoiding radiotherapy is desirable if recurrence risk is low.",
+    "Clinical trials or institutional protocols that require a genomic risk score to stratify DCIS patients for treatment pathways."
+  ],
+  "example_scenarios": [
+    "A 58‑year‑old woman with a 1.2 cm, ER‑positive, intermediate‑grade DCIS after wide local excision. Margins are clear but close. The surgeon and radiation oncologist order the 12‑gene DCIS assay to estimate local recurrence risk and determine whether radiation can be safely omitted.",
+    "A 72‑year‑old woman with a 0.8 cm low‑grade DCIS who is frail with cardiac comorbidities. The team orders the assay to support a decision for active surveillance or omit adjuvant radiotherapy if the genomic risk is low.",
+    "A 46‑year‑old with multifocal DCIS of uncertain cumulative extent after breast‑conserving surgery. The multidisciplinary team orders the assay to help decide whether to recommend whole‑breast irradiation versus mastectomy or closer surveillance."
+  ],
+  "related_diagnoses": [
+    "D05.1 - Intraductal (in situ) carcinoma of breast",
+    "D05.0 - Lobular carcinoma in situ of breast",
+    "D05.9 - Carcinoma in situ of breast, unspecified",
+    "Z85.3 - Personal history of malignant neoplasm of breast (when prior breast cancer history is relevant to testing)"
+  ],
+  "billing_considerations": "0045U is a PLA (proprietary laboratory) code reported by the performing laboratory and typically paid under the Clinical Laboratory Fee Schedule or contractually by commercial payers. Many payers require documentation of medical necessity (pathology report confirming DCIS and a statement that results will affect management) and prior authorization. Do not report multiple overlapping genomic assays on the same specimen for the same clinical question — payers commonly deny duplicate genomic panel testing. Common denial reasons include lack of clinical indication, absence of pathology confirming DCIS, insufficient tissue, and billing with inappropriate diagnosis codes. Confirm payer policy for PLA codes (some carriers require claim submission with the performing laboratory’s NPI and may have unique billing requirements).",
+  "documentation_requirements": "Order showing test indication and treating clinician signature; surgical pathology report confirming DCIS (including specimen ID, tumor size, grade, margin status); documentation in the medical record that the test result will or did influence treatment decisions (eg, radiation oncology notes referencing the assay result); lab requisition and consent as required by the performing laboratory; specimen accession/tracking to show the submitted FFPE block/case corresponds to the patient.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory service: used when a performing/reference laboratory conducts the test and a different billing provider ordered it (check payer rules as modifier 90 usage is variable).",
+    "91 - Repeat clinical diagnostic laboratory test: used for repeat testing on the same patient when clinically indicated (many payers deny routine repeat genomic testing).",
+    "GA/GY/GZ - Payer‑specific advance notice/denial modifiers: used where required to indicate expected or actual denial for lack of medical necessity or when an ABN/ADV notice has been issued (follow payer/Medicare local policy)."
+  ],
+  "frequency_limitations": "Most payers limit this assay to one test per unilateral DCIS event; repeat testing is rarely covered unless new primary disease or clear change in clinical circumstance. Medicare and many commercial carriers require documentation of medical necessity showing that results will impact management (eg, decision about adjuvant radiotherapy). Check individual payer policies for explicit frequency limitations and prior‑authorization requirements.",
+  "typical_settings": [
+    "Reference molecular pathology / specialty diagnostic laboratory (performing lab)",
+    "Hospital outpatient pathology / cancer center laboratories (specimen origination and coordination)",
+    "Academic medical centers and multidisciplinary breast clinics (ordering and decision‑making)",
+    "Commercial laboratory specimen collection sites (physician office or outpatient surgical centers send FFPE blocks)"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "72132",
+  "short_description": "Ct lumbar spine w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 72132 describes a computed tomography (CT) examination of the lumbar spine performed with intravenous contrast (dye) to enhance visualization of vascular structures, soft tissues, infection, neoplasm, or areas of enhancement. The code represents the combined imaging procedure (image acquisition) and interpretation for a contrast-enhanced CT of the lumbar spine unless billed as separate professional (26) and technical (TC) components.",
+  "clinical_context": "A CT lumbar spine with contrast is performed when enhanced delineation of soft-tissue lesions, epidural abscess, neoplasm, inflammatory change, postoperative complications, or vascular abnormalities is required and MRI is contraindicated or unavailable. It complements clinical evaluation for radiculopathy, focal neurologic deficit, focal infection, or suspected metastatic disease and helps in surgical planning, biopsy guidance, or assessment of enhancement patterns.",
+  "common_use_cases": [
+    "Evaluation for spinal infection or epidural abscess in a patient with fever and focal back pain when MRI is contraindicated",
+    "Assessment of suspected spinal neoplasm or metastasis to characterize lesion enhancement and cortical bone involvement",
+    "Postoperative assessment for suspected complication (e.g., recurrent compression or epidural collection) when enhanced study will help identify fluid/abscess",
+    "Further characterization of an indeterminate lesion seen on non-contrast CT or radiographs where contrast enhancement will change management"
+  ],
+  "example_scenarios": [
+    "A 62-year-old male with known prostate cancer complains of new progressive low back pain and focal tenderness. MRI is not possible due to a non-MRI-compatible pacemaker; the provider orders a CT lumbar spine with contrast to evaluate for metastatic involvement.",
+    "A 45-year-old diabetic patient presents with fever, severe low back pain, and elevated inflammatory markers. MRI is unavailable; the ED physician requests a CT lumbar spine with IV contrast to evaluate for an epidural abscess.",
+    "A 38-year-old postoperative patient with lumbar fusion has new neurologic deficits and concern for a postoperative collection. A contrast-enhanced CT lumbar spine is ordered to assess for enhancing fluid collections and mass effect."
+  ],
+  "related_diagnoses": [
+    "M54.5 - Low back pain",
+    "M51.16 / M51.26 / M51.36 series - Lumbar intervertebral disc disorder with radiculopathy (use specific code as appropriate)",
+    "M48.06 - Spinal stenosis, lumbar region",
+    "M46.4 - Discitis, unspecified or M46.2 - Osteomyelitis of vertebra (use specific code for spinal infection)",
+    "C79.51 - Secondary malignant neoplasm of bone (lumbar vertebrae) or other codes for metastatic disease"
+  ],
+  "billing_considerations": "The CPT descriptor for 72132 denotes a contrast-enhanced CT of the lumbar spine; the global code includes image acquisition and interpretation unless billing professional (26) and technical (TC) components separately. Do not bill both a non-contrast and a contrast CT code separately for the same anatomic region; if both non-contrast and contrast-enhanced images are performed in the same session, select the CPT code that describes 'without and with' contrast per CPT guidance (or follow payer instructions). Contrast agent administration and supplies may be bundled by many payers; some payers allow separate reporting of contrast material or injection codes—verify payer policy. Common denials stem from lack of documented medical necessity (e.g., routine uncomplicated low back pain without red flags), missing radiology order, failure to document prior contrast allergy screening or consent, and incorrect use of modifiers (e.g., billing both with- and without-contrast codes). When multiple imaging studies of overlapping anatomy are performed same day, check bundling and global service edits to avoid unbundling denials.",
+  "documentation_requirements": "Order with clinical indication and relevant history (symptoms, neurologic findings, prior imaging, contraindications to MRI), documented review for contrast allergies and renal function if required by facility policy, informed consent for IV contrast when applicable, IV access and contrast agent (type, dose, lot) recorded, technical details (scan protocol, planes, slice thickness, contrast timing), comparison studies if available, radiologist’s signed report with findings and impression, and date/time of study.",
+  "common_modifiers": [
+    "26 - Professional component: use when billing only the radiologist’s interpretation",
+    "TC - Technical component: use when billing only the facility/technical portion (scanner, technologist, contrast supplies)",
+    "59 or XS/XU - Distinct procedural service: use cautiously if another distinct CT of a separate region is performed same day and clinically justified (follow payer guidance)",
+    "QX or GC - If applicable per payer for services requiring advanced notice or supervision documentation (use per payer rules)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require medical necessity documentation for repeat CT imaging; routine repeat scans without change in clinical status are frequently denied. There are no universal CPT-based numeric frequency limits, but local coverage determinations (LCDs) and payer policies may restrict repeat imaging intervals and require evidence of changed clinical status or new findings. Prior authorization may be required by some payers, especially for oncology surveillance or high-cost imaging.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding outpatient imaging center / independent diagnostic testing facility (IDTF)",
+    "Emergency department (hospital-based)",
+    "Inpatient hospital radiology suite (for admitted patients)"
+  ]
+}

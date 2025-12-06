@@ -1,0 +1,39 @@
+{
+  "code": "A9542",
+  "short_description": "\"In111 ibritumomab, dx\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS A9542 is the level II code for the diagnostic radiopharmaceutical Indium-111 (In-111) labeled ibritumomab tiuxetan used for nuclear medicine imaging. It represents the radiolabeled antibody product administered to visualize biodistribution and dosimetry (scintigraphic imaging) prior to therapeutic radioimmunotherapy (e.g., Y-90 ibritumomab).",
+  "clinical_context": "In-111 ibritumomab is used to image CD20-positive B‑cell lymphomas to assess antibody targeting, biodistribution, and marrow involvement before proceeding with therapeutic radioimmunotherapy (Y-90 ibritumomab/Zevalin). The diagnostic scan helps determine suitability and safety of treatment by identifying unexpected sequestration, abnormal uptake, or marrow involvement that would alter the therapeutic plan.",
+  "common_use_cases": [
+    "Pre-therapeutic imaging/dosimetry prior to administration of Y-90 ibritumomab to confirm target localization and rule out contraindicating biodistribution.",
+    "Assessment of suspected abnormal radiopharmaceutical localization (e.g., unexpected liver or lung uptake) that may preclude radioimmunotherapy.",
+    "Evaluation of extent of CD20+ B‑cell lymphoma involvement (e.g., bone marrow or extranodal disease) when planning targeted radioimmunotherapy.",
+    "Repeat diagnostic imaging when prior therapy, surgery, or anatomic change may alter biodistribution and affect safety of planned radiotherapeutic dose."
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient with relapsed, CD20-positive diffuse large B‑cell lymphoma is being considered for Y-90 ibritumomab. The nuclear medicine physician injects In-111 ibritumomab and obtains planar/SPECT images to confirm tumor targeting and acceptable biodistribution prior to Y-90 therapy.",
+    "A 55-year-old patient with follicular lymphoma who has had prior splenectomy is scheduled for radioimmunotherapy; In-111 ibritumomab imaging is performed to ensure there is no unexpected pulmonary or hepatic sequestration that would increase risk of toxicity.",
+    "A 72-year-old patient previously treated with rituximab shows atypical tracer uptake on a preliminary scan; In-111 ibritumomab diagnostic imaging is performed to evaluate whether altered biodistribution contraindicates proceeding with Y-90 administration."
+  ],
+  "related_diagnoses": [
+    "C83.30 (Diffuse large B-cell lymphoma, unspecified site)",
+    "C82.90 (Follicular lymphoma, unspecified site)",
+    "C85.80 (Other specified types of non-Hodgkin lymphoma)",
+    "Z85.79 (Personal history of other malignant neoplasm of lymphoid tissue)"
+  ],
+  "billing_considerations": "A9542 is a HCPCS level II code for a diagnostic radiopharmaceutical and is billed separately from the imaging procedure (CPT) that captures the images. Ensure the associated nuclear medicine procedure CPT codes (technical and professional components) are billed correctly — TC/26 split may apply to those CPT codes, not typically to the A‑code itself. Common denials occur for lack of documented medical necessity (e.g., no documentation of intent to evaluate suitability for Y‑90 therapy), missing prior authorization when required by payer, duplicate billing (billing both diagnostic radiopharmaceutical and therapeutic product when not appropriate), or failure to document lot/dose/route. Some payers require that In‑111 imaging be performed only when specific criteria are met (e.g., documented CD20 positivity); check payer LCD/NCD and local prior‑authorization rules. Also verify whether the radiopharmaceutical is billable separately under the payer's packaging rules (some hospital outpatient prospective payment systems bundle radiopharmaceuticals into APC payments).",
+  "documentation_requirements": "Order specifying indication and intent (e.g., pre‑therapy biodistribution assessment prior to Y-90 ibritumomab), patient consent, CD20 status or rationale for imaging, date/time of administration, administered activity/dose and units, lot number and manufacturer, route of administration, radiation safety/logistics records, image acquisition details (views, time points), formal nuclear medicine interpretive report with findings and impression addressing biodistribution and suitability for planned therapy, and any communications documenting therapeutic plan modification based on imaging.",
+  "common_modifiers": [
+    "JW — to report discarded drug or biological when only a portion of a single‑use vial is administered (document amount administered and amount discarded).",
+    "26 — professional component for the associated nuclear medicine imaging CPT when the reading physician bills separately (applies to CPT image interpretation, not typically to A9542 itself).",
+    "TC — technical component for the associated imaging CPT (applies to nuclear medicine facility billing for camera/time and technologist services).",
+    "59 / XS / XE — when a distinct procedural service or separate encounter needs to be reported for the associated imaging CPT codes (use per payer guidance)."
+  ],
+  "frequency_limitations": "Medicare and many payers expect In‑111 ibritumomab diagnostic imaging to be performed only when medically necessary for planning radioimmunotherapy; routine repeat studies are generally not supported without a new clinical change. Local coverage determinations or payer policies may require prior authorization and may limit frequency (e.g., once prior to a given course of Y‑90 therapy), so confirm payer-specific LCD/NCD and prior‑auth rules before repeat imaging.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine/same‑day clinics",
+    "Freestanding nuclear medicine or diagnostic imaging centers",
+    "Academic medical centers with nuclear pharmacy/radiopharmacy capability",
+    "Outpatient oncology infusion centers with nuclear medicine support"
+  ]
+}

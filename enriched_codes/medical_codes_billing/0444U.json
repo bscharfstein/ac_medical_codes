@@ -1,0 +1,41 @@
+{
+  "code": "0444U",
+  "short_description": "Onc sld orgn neo tgsap 361",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0444U is a Proprietary Laboratory Analyses (PLA) code for a high‑plex targeted next‑generation sequencing (NGS) panel performed on tumor (solid organ) tissue that interrogates a 361‑gene set for somatic variants, copy number alterations, and selected fusions relevant to oncology. The test report typically provides analytical methods, genes/regions covered, detection limits, variant classifications, and an interpretation to inform diagnosis, prognosis, and therapeutic or clinical trial selection.",
+  "clinical_context": "This assay is used in precision oncology to profile solid tumors for actionable genomic alterations that can guide targeted therapy selection, immunotherapy eligibility (when combined with other biomarkers), prognostication, or enrollment in genotype‑driven clinical trials. It is most often ordered for patients with advanced, recurrent, metastatic, relapsed, or stage III/IV solid malignancies or when initial testing for single gene alterations is negative or insufficient.",
+  "common_use_cases": [
+    "Comprehensive somatic profiling of a newly diagnosed metastatic solid tumor to identify targetable alterations and clinical trial options.",
+    "Assessment of resistance mechanisms in a patient with progressive disease after targeted therapy to guide subsequent treatment decisions.",
+    "When prior single‑gene tests were nondiagnostic or tissue is limited and a broad panel is needed to maximize yield.",
+    "Molecular profiling to clarify tumor lineage or subtype in cases of carcinoma of unknown primary or mixed histology.",
+    "Pre‑treatment workup for enrollment eligibility in a precision medicine clinical trial requiring broad genomic characterization."
+  ],
+  "example_scenarios": [
+    "A 68‑year‑old man with newly diagnosed metastatic lung adenocarcinoma (stage IV) — clinician orders the 361‑gene NGS tumor panel to detect EGFR, ALK, ROS1, BRAF, MET, RET, NTRK, and other actionable alterations to select targeted therapy or clinical trials.",
+    "A 54‑year‑old woman with metastatic colorectal cancer that progressed on anti‑EGFR therapy — the oncologist orders the broad tumor panel to identify acquired RAS mutations, HER2 amplifications, or other resistance mechanisms and potential alternative targeted options.",
+    "A 47‑year‑old patient with carcinoma of unknown primary after standard workup — broad NGS panel is used to find lineage‑defining alterations or actionable mutations that could direct site‑specific therapy or trial enrollment."
+  ],
+  "related_diagnoses": [
+    "C34.90 — Malignant neoplasm of unspecified part of bronchus or lung (lung cancer, metastatic)",
+    "C18.9 — Malignant neoplasm of colon, unspecified (colorectal cancer)",
+    "C50.919 — Malignant neoplasm of unspecified site of breast, female (breast cancer)",
+    "C71.9 — Malignant neoplasm of brain, unspecified (primary brain tumors/metastases profiling)",
+    "C77.0 — Secondary and unspecified malignant neoplasm of lymph nodes of head, face and neck (metastatic workup)"
+  ],
+  "billing_considerations": "0444U is a PLA (U‑code) billed by the performing laboratory. Verify the performing lab’s payer contracts and coverage policies before billing; many commercial payers and Medicare have specific coverage criteria for broad NGS panels. Common denial reasons include lack of documented medical necessity (e.g., early‑stage disease without indication), failure to meet coverage criteria for Medicare NGS (Medicare typically requires advanced/recurrent/metastatic disease and CLIA certification), lack of prior authorization where required, duplicate billing when a panel and overlapping single‑gene tests are billed separately, or missing specimen adequacy documentation. Do not bill both this panel and other molecular tests that are considered components of the same analysis unless the payer’s policy allows separate payment. Some payers require use of an approved NGS test list or prior authorization for large panels.",
+  "documentation_requirements": "Order must state clinical indication and how results will inform treatment/management (e.g., advanced/metastatic disease, progression after therapy). The record should include pathology report (tumor type, stage), specimen source and adequacy (tumor cellularity, tissue block/slide identifiers), informed consent if germline findings possible, CLIA/CAP lab performing the test, test method and gene list (often provided in the lab report), variant reporting with classification and clinical interpretation, and evidence that the results were reviewed by the treating clinician and used to guide care (treatment change, trial enrollment, or documented multidisciplinary tumor board discussion). Retain prior authorization documentation if obtained.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory (use when testing is performed by a third‑party reference lab and payer requires the modifier)",
+    "91 — Repeat clinical diagnostic laboratory test (use cautiously when an identical test is repeated on the same day for quality control or confirmatory reasons and payer policy permits)",
+    "RT/LT — Generally not applicable for molecular lab tests; use only if payer specifically requires anatomical modifiers for laterality (rare)"
+  ],
+  "frequency_limitations": "Medicare national and local coverage determinations generally cover NGS testing for patients with recurrent, relapsed, refractory, metastatic, or advanced stage III/IV solid tumors when performed in a CLIA‑certified lab and when results are used to guide treatment; coverage policies may restrict frequency (commonly one comprehensive NGS test per primary tumor unless a new primary or clinically justified repeat testing). Commercial payers vary widely — many require prior authorization and may limit panels by gene count or require step therapy (single gene testing first) or coverage only if treatment decisions will be affected. Check payer‑specific policies for limits and documentation standards.",
+  "typical_settings": [
+    "Independent/referral molecular diagnostic/reference laboratories (commercial NGS labs)",
+    "Hospital or health‑system clinical molecular pathology laboratories (hospital outpatient or inpatient specimens processed by in‑house lab)",
+    "Academic medical center core labs supporting oncology clinics and tumor boards",
+    "Hospital outpatient clinic or oncology practice (specimen collection and ordering; testing performed offsite)",
+    "Specialty cancer centers and precision oncology programs (including clinical trial screening)"
+  ]
+}

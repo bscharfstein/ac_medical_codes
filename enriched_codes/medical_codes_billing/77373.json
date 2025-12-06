@@ -1,0 +1,39 @@
+{
+  "code": "77373",
+  "short_description": "Sbrt delivery",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77373 describes the delivery of stereotactic body radiation therapy (SBRT) and is reported per fraction for treatment to a single target/site. It represents the actual administration of highly conformal, high‑dose, image‑guided radiation (extracranial stereotactic radiotherapy) delivered in a fractionated SBRT regimen.",
+  "clinical_context": "SBRT is used to deliver very precise, high biological-dose radiation to small extracranial targets while minimizing dose to surrounding normal tissues. It is commonly used for early-stage primary tumors (e.g., inoperable lung cancer), oligometastatic disease (liver, spine, adrenal), recurrent tumors, or lesions where a high ablative dose in few fractions provides local control with limited toxicity. Delivery is tightly linked to advanced immobilization, image guidance and a prior SBRT-specific planning process.",
+  "common_use_cases": [
+    "Curative-intent SBRT for early-stage non–small cell lung cancer in a patient who is not a surgical candidate (reported per fraction).",
+    "Ablative treatment of a solitary liver metastasis using a 3–5 fraction SBRT regimen (77373 billed per fraction/site).",
+    "Palliative or local control SBRT to a painful or progressive spinal metastasis where high-dose focused fractions are delivered.",
+    "SBRT for a small primary pancreatic lesion or oligoprogression in select patients when SBRT is clinically indicated."
+  ],
+  "example_scenarios": [
+    "An 78-year-old patient with a 2.5 cm peripheral T1a non–small cell lung cancer is medically inoperable. The radiation oncologist prescribes SBRT 54 Gy in 3 fractions; the clinic bills CPT 77373 three times (one unit per fraction) for delivery of each fraction to that single lesion.",
+    "A 65-year-old with a solitary 3 cm liver metastasis receives SBRT 45 Gy in 5 fractions. The facility bills 77373 for each of the five delivered fractions to that site, with accompanying documentation of image-guidance and immobilization.",
+    "A patient with a painful thoracic vertebral metastasis undergoes SBRT 24 Gy in 2 fractions for local control; 77373 is reported for each fraction delivered to the vertebral target, with daily image-guidance records retained."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung",
+    "C22.0 - Hepatocellular carcinoma",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile ducts",
+    "C79.51 - Secondary malignant neoplasm of bone",
+    "C61 - Malignant neoplasm of prostate"
+  ],
+  "billing_considerations": "77373 is billed per fraction per treatment site; confirm payer policy whether multiple targets treated same day require separate units and what modifiers are required. Separate professional and technical components may be reported when applicable (use of -26 or -TC per payer rules). Do not double-bill SBRT delivery with treatment‑planning/physics codes that are distinct services (e.g., complex planning codes). Common denials arise from lack of SBRT-specific planning documentation, missing fractionation/verification records, or billing multiple fractions without corresponding delivery dates. Check Medicare/contractor Local Coverage Determinations (LCDs) and payer medical necessity criteria — some payers limit SBRT use for certain indications or require prior authorization.",
+  "documentation_requirements": "Medical record must include: signed radiation oncology treatment plan specifying target(s), dose and fractionation; simulation and immobilization records; target volumes (GTV/CTV/PTV) and dose constraints; SBRT-specific planning/physics documentation; daily delivery records with fraction dates/times; image-guidance/verification images (CBCT/planar) and verification logs; physician progress notes documenting intent and response; informed consent for SBRT. Documentation should clearly link each billed fraction (77373) to the specific treatment date and target site.",
+  "common_modifiers": [
+    "26 - Professional component (when physician bills only the professional portion and payer allows split billing)",
+    "TC - Technical component (when facility bills only the technical/facility portion)",
+    "59 or XU/XR/XS - Distinct procedural service or separate anatomic site (when multiple SBRT targets/sites treated and payer requires a modifier to indicate distinct site)",
+    "RT/LT - Right/Left (rarely used unless payer requires laterality reporting for a specific site)"
+  ],
+  "frequency_limitations": "No universal CPT frequency limit; 77373 is reported once per delivered fraction per target. Many payers require specific medical necessity for SBRT and may limit total fractions or indications (commonly 1–5 fractions for many SBRT regimens). Prior authorization is frequently required; check local Medicare contractor LCDs and commercial payer policies for site‑specific restrictions and documentation expectations.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Free-standing radiation oncology center (hospital-affiliated or independent)",
+    "Academic medical center / tertiary care radiation oncology clinic"
+  ]
+}

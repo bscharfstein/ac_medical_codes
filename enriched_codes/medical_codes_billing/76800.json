@@ -1,0 +1,56 @@
+{
+  "code": "76800",
+  "short_description": "Us exam spinal canal",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 76800 describes a limited or follow-up real-time ultrasound examination of the spinal canal and its contents with image documentation. It is used to obtain focused sonographic assessment (not a complete spinal ultrasound study) typically when a targeted question exists or when serial/repeat imaging is needed.",
+  "clinical_context": "This service is most commonly performed in neonates and young infants while the posterior elements of the spine are not yet ossified, allowing ultrasound visualization of the spinal canal and cord. It helps evaluate suspected spinal dysraphism, tethered cord, meningocele/meningomyelocele sequelae, or focal fluid collections and can be used for short-interval follow-up of previously identified abnormalities.",
+  "common_use_cases": [
+    "Newborn with a sacral dimple and risk stigmata where a focused exam is needed to exclude tethered cord or dysraphism",
+    "Follow-up or interval ultrasound to monitor a known abnormality (e.g., previously seen subcutaneous fluid collection or low-lying conus)",
+    "Targeted assessment for suspected CSF collection or postoperative monitoring in an infant after repair of spinal dysraphism",
+    "Focused exam when a complete spinal ultrasound is not necessary or when only a specific portion of the canal needs reassessment"
+  ],
+  "example_scenarios": [
+    "A 2-week-old infant born with a sacral dimple and tuft of hair: the pediatrician orders a limited spinal canal ultrasound to evaluate for an underlying tethered cord prior to referral.",
+    "A 1-month-old with a previously identified low-lying conus on initial ultrasound undergoes a limited follow-up ultrasound (76800) to document stability after conservative management.",
+    "An infant 3 weeks post-repair of a meningomyelocele has a focused ultrasound to assess for postoperative fluid collection at the surgical site."
+  ],
+  "related_diagnoses": [
+    "Spinal dysraphism / spina bifida (e.g., myelomeningocele) - clinical condition commonly investigated",
+    "Tethered cord syndrome / low-lying conus medullaris - reason for initial or follow-up imaging",
+    "Sacral dimple or cutaneous stigmata of occult spinal dysraphism - screening indication",
+    "Postoperative evaluation after repair of spinal dysraphism or meningomyelocele - surveillance indication",
+    "Diastematomyelia or other congenital vertebral anomalies - targeted assessment"
+  ],
+  "billing_considerations": "76800 is a limited/follow-up ultrasound code; do not bill 76800 in addition to a complete spinal ultrasound (complete code for spinal canal ultrasound is considered the comprehensive study) for the same encounter — payers typically allow either limited or complete, not both. Bill the technical and professional components appropriately (use TC and 26 modifiers) if performed in a split-billing scenario. Common denials occur for lack of documented medical necessity (e.g., routine screening without risk factors), use beyond the age window when ultrasound is unreliable (older infants where MRI is the accepted modality), or when image storage/interpretation documentation is missing. Some payers have specific prior-authorization or medical policy rules for imaging neonates with sacral dimples — verify local coverage determinations (LCDs) and carrier policies.",
+  "documentation_requirements": "Record of the clinical indication and presenting signs/symptoms (e.g., sacral dimple, neurologic deficit), patient age (important to support use of ultrasound), ordering provider and date/time of order; focused ultrasound report with description of technique and findings, measurements as applicable (e.g., level of conus), comparison to prior imaging when relevant, and interpretation signed by the performing/reading provider. Permanent image storage (PACS) or image documentation must be available. For split billing, document which component was provided (technical vs professional) and include time/staffing notes if applicable.",
+  "common_modifiers": [
+    {
+      "modifier": "26",
+      "when_to_apply": "Professional component (interpretation) only when billing separately from the technical component."
+    },
+    {
+      "modifier": "TC",
+      "when_to_apply": "Technical component (equipment/technologist) only when billing separately from the professional component."
+    },
+    {
+      "modifier": "52",
+      "when_to_apply": "Reduced services — use when a limited exam is performed and payer allows this modifier (exercise caution; more commonly the limited CPT itself represents a reduced service)."
+    },
+    {
+      "modifier": "76 / 77",
+      "when_to_apply": "Repeat procedure by same provider (76) or by a different provider (77) on the same day, if clinically necessary."
+    },
+    {
+      "modifier": "59 / XE / XS",
+      "when_to_apply": "Rarely used; only if another distinct procedure is separately reportable and documentation supports distinct and separate service per payer rules."
+    }
+  ],
+  "frequency_limitations": "Ultrasound visualization of the spinal canal is generally useful in neonates and young infants — most effective in the first 3 months of life and often considered up to about 6 months depending on ossification and clinical judgment; after that MRI is typically the preferred modality. Payers may deny repeat studies without clear interval change or specific clinical justification; check local coverage policies for frequency or prior-auth requirements. Repeated exams should be supported by documentation of change in clinical status or need for monitoring.",
+  "typical_settings": [
+    "Hospital outpatient radiology / pediatric imaging center",
+    "Neonatal Intensive Care Unit (NICU) or inpatient pediatric ward",
+    "Pediatrician or pediatric specialty office equipped with ultrasound",
+    "Ambulatory surgery centers only for perioperative or targeted postoperative assessments when indicated"
+  ]
+}

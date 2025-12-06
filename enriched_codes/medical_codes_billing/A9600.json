@@ -1,0 +1,40 @@
+{
+  "code": "A9600",
+  "short_description": "Sr89 strontium",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "A9600 is an HCPCS Level II code that specifically identifies strontium-89 radiopharmaceutical material (Sr-89) used for therapeutic purposes. It represents the injectable radiotherapeutic agent supplied for systemic administration to relieve pain from osteoblastic bone metastases; units should be reported to reflect the quantity/dose actually furnished (commonly in millicuries).",
+  "clinical_context": "Strontium-89 is a beta-emitting radiopharmaceutical used for palliative treatment of painful bone metastases, typically from cancers such as prostate or breast carcinoma. It is used when pain is multifocal or refractory to analgesics and localized radiation therapy, and its purpose is symptom control rather than cure; clinicians must weigh expected pain relief against the risk of bone marrow suppression.",
+  "common_use_cases": [
+    "Palliation of diffuse painful osteoblastic bone metastases from prostate cancer when multiple sites are involved",
+    "Relief of widespread bone pain in metastatic breast cancer not controlled by analgesics or focal external-beam radiation",
+    "Palliative management when patient has multifocal bone metastases making localized radiotherapy impractical",
+    "Use as part of a multidisciplinary palliative plan when systemic therapy is unlikely to rapidly reduce bone pain"
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with metastatic castrate-resistant prostate cancer presents with progressive, severe pain at multiple skeletal sites despite opioid therapy and prior focal radiation; the oncologist orders Sr-89 therapy and the clinic bills A9600 for the dose supplied.",
+    "A 55-year-old woman with widely metastatic breast cancer has diffuse axial skeleton pain that is not amenable to targeted external-beam treatment; Sr-89 is administered for palliation and A9600 is used to report the radiopharmaceutical material provided."
+  ],
+  "related_diagnoses": [
+    "C79.51 - Secondary malignant neoplasm of bone",
+    "C79.52 - Secondary malignant neoplasm of bone marrow",
+    "C61 - Malignant neoplasm of prostate (with secondary bone metastases)",
+    "C50.911/C50.919 - Malignant neoplasm of breast (with secondary bone metastases)",
+    "M25.5x / pain codes may be used as secondary supporting codes for pain documentation (e.g., R52)"
+  ],
+  "billing_considerations": "A9600 represents the drug/radiopharmaceutical supply and is typically billed separately from the administration procedure; payers vary on bundling and reimbursement (some bundle the drug into a global APC for nuclear medicine services). Report units accurately to reflect millicuries given; many payers require reporting of wasted amounts and use JW (discarded) or JZ (no waste) modifiers when applicable. Prior authorization is common — obtain payer-specific coverage policy for strontium-89, as some payers limit use or require documentation of prior therapies. Common denials arise from lack of documented medical necessity (no record of painful bone metastases), missing dose/units or lot information, or billing the drug without an associated administration/consult note when required by the payer.",
+  "documentation_requirements": "Medical record must include diagnosis and clear documentation of painful bone metastases (sites, severity, pain scores), prior/concurrent treatments and why Sr-89 is indicated, informed consent discussing benefits/risks, prescribed dose (mCi) and date/time of administration, lot number and manufacturer of the radiopharmaceutical, route and site of administration, baseline labs (CBC to establish marrow reserve) and follow-up plan for monitoring blood counts and pain response. If waste occurs, document actual amount administered and amount discarded with reason.",
+  "common_modifiers": [
+    "JW - Drug amount discarded/not administered (when a portion of the dose is wasted); requires documentation",
+    "JZ - No drug or biological waste (use when entire dispensed dose is administered)",
+    "GA - Waiver of liability statement on file (when item/service is expected to be denied and patient has signed an ABN or equivalent)",
+    "GY - Item or service statutorily excluded, does not meet the definition of any Medicare benefit (payer-specific use)",
+    "59 or XS - Occasionally used to indicate distinct procedural services if administration is reported separately from other services (use cautiously and only when policy supports)"
+  ],
+  "frequency_limitations": "There is no universal Medicare-mandated numeric frequency for A9600, but clinical practice and many payer policies limit repeat Sr-89 dosing because of cumulative bone marrow toxicity; repeat dosing is uncommon and typically requires documentation of benefit and acceptable marrow function (intervals of months are typical if repeated). Prior authorization and documented medical necessity are frequently required for initial and any subsequent doses.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine or radiation oncology department",
+    "Outpatient cancer center/oncology infusion clinic with nuclear medicine capability",
+    "Specialized outpatient nuclear medicine facility",
+    "Occasionally in physician offices that are properly licensed and equipped for radiopharmaceutical therapeutic administration"
+  ]
+}

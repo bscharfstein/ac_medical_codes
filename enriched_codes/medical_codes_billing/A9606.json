@@ -1,0 +1,38 @@
+{
+  "code": "A9606",
+  "short_description": "Radium Ra223 dichloride ther",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "HCPCS A9606 describes Radium Ra-223 dichloride (therapeutic radiopharmaceutical) billed per unit activity (per microcurie). It represents the radiotherapeutic agent administered intravenously for targeted alpha-particle therapy to metastatic bone lesions and is reported based on the actual activity dispensed/administrated.",
+  "clinical_context": "Radium-223 dichloride is a bone-seeking alpha-emitting radiopharmaceutical used primarily to treat castration-resistant prostate cancer (CRPC) with symptomatic bone metastases and no known visceral metastatic disease; it reduces bone-related morbidity and can palliate bone pain. Its role is targeted radiotherapy to metastatic bone lesions with limited systemic marrow exposure compared with beta-emitters; dosing is weight-based and typically given as a series of injections administered at intervals per prescribing information.",
+  "common_use_cases": [
+    "Treatment of symptomatic bone metastases from castration-resistant prostate cancer (CRPC) without visceral metastases",
+    "Palliation of bone pain in patients with metastatic prostate cancer confined to bone",
+    "Therapy for patients with elevated bone biomarkers (e.g., alkaline phosphatase) and imaging-confirmed osseous metastases",
+    "Administration as part of a multidisciplinary management plan after oncology review and appropriate lab/imaging clearance"
+  ],
+  "example_scenarios": [
+    "A 72-year-old man with metastatic castration-resistant prostate cancer has multiple osteoblastic lesions on technetium bone scan, progressive bone pain despite androgen-deprivation therapy; radium-223 is ordered and administered—A9606 billed per microcurie for the activity administered.",
+    "A 68-year-old man with CRPC previously treated with docetaxel presents with new symptomatic bone metastases on PET/CT and preserved organ function; provider orders a course of radium-223 (weight-based dosing every 4 weeks x up to 6 doses) — A9606 billed for each dose based on measured microcurie activity dispensed and administered."
+  ],
+  "related_diagnoses": [
+    "C61 – Malignant neoplasm of prostate",
+    "C79.51 – Secondary malignant neoplasm of bone",
+    "C79.52 – Secondary malignant neoplasm of bone marrow",
+    "C79.89 – Secondary malignant neoplasm of other specified sites (when applicable)"
+  ],
+  "billing_considerations": "A9606 is reported per unit of radioactivity (per microcurie); bill units must match the actual amount dispensed/ administered and the facility's medication administration record. Many payers require prior authorization and will limit treatment to the product-label regimen (weight-based dosing every 4 weeks for up to 6 injections). Apply JW (drug amount discarded) when part of a vial is wasted and JZ when no waste occurs if the payer requires these modifiers. Common denials arise from incorrect units billed (mismatch between MAR and claim), missing prior authorization, absence of documentation of bone-only disease or symptomatic metastases, lack of required baseline labs (CBC/platelets/renal function), and billing more than the allowed number of cycles. Check payer policy for separate reimbursement of administration/infusion codes—some payers bundle administration into the drug payment or require specific CPT/HCPCS administration codes for nuclear medicine/radiopharmaceuticals. Ensure accurate NDC/lot/expiration reporting per payer requirements.",
+  "documentation_requirements": "Medical record must include: indication and clinical rationale (CRPC with symptomatic bone metastases and absence of visceral disease), imaging supporting bone metastases (bone scan, PET/CT, MRI), weight used to calculate dose, prescriber’s signed order with activity ordered in microcuries (or converted units) and dosing schedule, informed consent addressing risks (myelosuppression, radiation precautions), baseline and periodic labs (CBC with differential/platelets, renal and hepatic function), date/time of administration, actual activity dispensed and administered (microcuries), lot number and NDC of the product, infusion/administration record (route, rate, any adverse events), prior authorization documentation if required, and documentation of concurrent therapies and rationale for combination or sequencing.",
+  "common_modifiers": [
+    "JW – Drug amount discarded/not administered (use when part of the single-dose vial is wasted and payer accepts JW)",
+    "JZ – No drug was discarded (use when entire amount billed was administered and payer accepts JZ)",
+    "59 or XU/XS/XE/XV – Distinct procedural service modifiers (rare; use only when another separately reportable service is furnished and payer requires modifier to bypass bundling)",
+    "GA/GZ/GC – Administrative/benefit-related modifiers (used per payer instructions for advance beneficiary notice or when service is expected/ not expected to be covered)"
+  ],
+  "frequency_limitations": "Manufacturer labeling and most payer policies support 6 intravenous injections administered approximately every 4 weeks (one dose per 4-week interval) as the standard course; documentation of medical necessity is required for retreatment beyond label. Prior authorization is commonly required; repeat dosing outside the recommended schedule, treatment for visceral metastases, or billing more frequent doses than one per 4 weeks are frequent causes for denial.",
+  "typical_settings": [
+    "Hospital outpatient department (infusion/nuclear medicine clinic)",
+    "Specialty oncology infusion center",
+    "Radiation oncology department with nuclear medicine capability",
+    "Academic medical centers performing radiopharmaceutical therapy"
+  ]
+}

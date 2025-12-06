@@ -1,0 +1,39 @@
+{
+  "code": "0613U",
+  "short_description": "Onc uc dna mthyltn&mut 6bmrk",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0613U is a proprietary laboratory analytic (PLA) code that describes a multi-marker molecular assay performing DNA methylation and mutation analysis of six biomarkers for oncologic evaluation of urothelial carcinoma (UC). The test analyzes tumor-derived DNA (typically from urine or other urothelial specimens) to aid diagnosis, surveillance, or risk stratification of bladder/urothelial cancer.",
+  "clinical_context": "This assay is used in the evaluation of patients with suspected or known urothelial (bladder) cancer — for example, to help triage patients with hematuria, to evaluate indeterminate urine cytology, or to monitor for recurrence after treatment. It is intended as an adjunct to standard diagnostics (cystoscopy, imaging, cytology) to increase noninvasive detection sensitivity or provide molecular information on recurrence risk.",
+  "common_use_cases": [
+    "Evaluation of patients presenting with gross or microscopic hematuria when noninvasive molecular testing is desired as part of the workup.",
+    "Adjunct testing when urine cytology is atypical/indeterminate to help decide need for cystoscopy or biopsy.",
+    "Surveillance for recurrence in patients with history of non‑muscle invasive bladder cancer following TURBT (transurethral resection).",
+    "Risk stratification or monitoring after intravesical therapy to detect molecular evidence of persistent or recurrent disease."
+  ],
+  "example_scenarios": [
+    "A 68-year-old male with new-onset gross hematuria and normal renal ultrasound; the urologist orders a urine-based DNA methylation + mutation 6-biomarker assay to supplement cytology prior to cystoscopy scheduling.",
+    "A 72-year-old female with prior non–muscle-invasive bladder cancer undergoing routine surveillance has atypical urine cytology; the clinician orders the 6-marker methylation/mutation assay to help determine need for early cystoscopic evaluation.",
+    "A 59-year-old patient treated with TURBT and intravesical therapy presents for follow-up. The provider orders the molecular 6-marker urine test to augment cystoscopic surveillance and look for early molecular recurrence."
+  ],
+  "related_diagnoses": [
+    "R31.0 — Gross hematuria",
+    "R31.9 — Hematuria, unspecified",
+    "C67.9 — Malignant neoplasm of bladder, unspecified",
+    "D09.0 — Carcinoma in situ of bladder",
+    "Z85.51 — Personal history of malignant neoplasm of bladder"
+  ],
+  "billing_considerations": "0613U is a PLA code (proprietary lab test) and must be billed exactly as the PLA CPT code provided by the developer; include the laboratory performing the test and test name on the claim per payer requirements. Verify CLIA certification and the performing lab's NPI; many payers require that the performing/reference laboratory be identified on the claim (modifier 90 or billing provider assignment may be relevant). Reimbursement and coverage vary widely — check Medicare MAC Local Coverage Determinations (LCDs) and private payer policies for medical necessity criteria and frequency limits. Common denial reasons: lack of documented medical necessity (no hematuria, no prior cytology/cystoscopy context), incorrect specimen type, missing order or signature, or submitting the test under a generic molecular panel leading to bundling denials. If multiple molecular tests are ordered on the same specimen, check NCCI edits and payer rules for bundling or separate payment.",
+  "documentation_requirements": "Medical record must contain: clinical indication for testing (e.g., hematuria, surveillance after bladder cancer), signed clinician order for the specific test, specimen type and collection date/time, relevant prior studies (cytology, cystoscopy, imaging, prior pathology), documentation that results will influence management (e.g., decision to perform cystoscopy/biopsy), and the laboratory test report with interpretation. For prior authorization, retain approval documentation in the chart. Ensure CLIA certification and performing lab identity are available.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory (use when the performing lab is different from billing provider and payer requires identification of reference lab).",
+    "91 — Repeat clinical diagnostic laboratory test (use when exact repeat is medically necessary and payer allows repeat within defined time frame).",
+    "59 or XU — Distinct procedural service (rare; only if another unrelated procedure/test would otherwise be bundled; use with caution and supporting documentation)."
+  ],
+  "frequency_limitations": "Coverage and allowable frequency are payer-specific. Many payers require demonstration of medical necessity and may limit repeat testing (common practical intervals: not more often than every 3–12 months for routine surveillance unless clinically indicated). Medicare MACs and private payers may require defined indications (hematuria workup, indeterminate cytology, post-treatment surveillance) before payment — always check the applicable LCD/NCD and payer policy for exact frequency limits and prior authorization rules.",
+  "typical_settings": [
+    "Outpatient physician office or urology clinic (specimen collection; testing performed at reference lab)",
+    "Reference/central clinical laboratory (analysis performed at CLIA-certified lab)",
+    "Hospital outpatient laboratory sending specimens to a reference lab",
+    "Specialty molecular diagnostic laboratory (commercial vendor) with clinician-collected specimens"
+  ]
+}

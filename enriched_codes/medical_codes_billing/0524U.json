@@ -1,0 +1,40 @@
+{
+  "code": "0524U",
+  "short_description": "Ob pe sflt-1/plgf ia srm/pls",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0524U is a proprietary laboratory analytics (PLA) style code that describes a quantitative laboratory assay measuring the soluble fms‑like tyrosine kinase‑1 (sFlt‑1) and placental growth factor (PlGF) values and reporting their ratio from maternal serum or plasma. The test result (sFlt‑1/PlGF ratio) is used to help assess risk or support diagnosis of preeclampsia and to aid short‑term prognostic decision making in pregnant patients with suspected hypertensive disorders of pregnancy.",
+  "clinical_context": "sFlt‑1 is an antiangiogenic protein and PlGF is a proangiogenic protein; an increased sFlt‑1/PlGF ratio reflects angiogenic imbalance associated with placental dysfunction and preeclampsia. Clinicians order this test when a pregnant patient has new or worsening hypertension, suspected preeclampsia, or signs/symptoms (edema, proteinuria, abnormal liver tests, thrombocytopenia, headache, visual symptoms) to risk‑stratify, guide need for monitoring or admission, and assist timing of delivery. It is used alongside clinical assessment, blood pressure, urine testing and other labs, not as a standalone diagnostic test.",
+  "common_use_cases": [
+    "Pregnant patient >20 weeks gestation with new onset hypertension and equivocal proteinuria to help rule in/out preeclampsia.",
+    "Evaluation of pregnant patient with chronic hypertension who develops worsening blood pressure to assess for superimposed preeclampsia.",
+    "Short‑term risk stratification in the ED or outpatient obstetric triage to decide on admission versus outpatient management.",
+    "Assessment when clinical signs of severe features are absent but clinician needs objective evidence to escalate surveillance or consider delivery planning."
+  ],
+  "example_scenarios": [
+    "A 32‑year‑old at 33 weeks gestation presents with blood pressure 150/98 and trace protein on dipstick. The clinician orders 0524U (sFlt‑1/PlGF ratio) to help determine whether outpatient monitoring is reasonable or if inpatient observation and steroids/delivery planning are indicated.",
+    "A 29‑year‑old with known chronic hypertension at 28 weeks develops worsening headaches and a rise in BP to 160/100; the maternal‑fetal medicine team orders the sFlt‑1/PlGF ratio to evaluate for superimposed preeclampsia and inform the need for magnesium sulfate or expedited delivery.",
+    "A patient at 35 weeks presents to triage with mild edema and atypical symptoms but no documented proteinuria. The obstetrician orders 0524U to clarify risk and avoid unnecessary admissions if the ratio is low."
+  ],
+  "related_diagnoses": [
+    "O14.90 — Unspecified pre‑eclampsia, unspecified trimester",
+    "O13.9 — Gestational (pregnancy‑induced) hypertension without significant proteinuria, unspecified trimester",
+    "O10.2X0 — Pre‑existing hypertension complicating pregnancy, unspecified trimester (codes for chronic hypertension with pregnancy; use appropriate 4th/5th characters)",
+    "O14.11 — Mild pre‑eclampsia, first trimester (use appropriate trimester code as indicated)",
+    "O14.24 — Severe pre‑eclampsia with severe features, second trimester (use correct trimester)"
+  ],
+  "billing_considerations": "0524U is a proprietary laboratory test code (PLA/unique test code) and is typically billed by the performing laboratory. Coverage, payment and coding policies vary by payer: many commercial payers require documentation of clinical signs/symptoms and gestational age; some require prior authorization. Medicare policies for pregnancy‑related testing vary by contractor; check Local Coverage Determinations (LCDs). Common denials arise from lack of documented medical necessity (no hypertension or signs), wrong gestational age (many assays validated only after 20 weeks and up to a manufacturer‑specified gestational age), or when the test is billed as part of a bundled global obstetric service without distinct laboratory billing rules. If a lab does not use the manufacturer PLA code, miscoding with unlisted lab codes (e.g., 84999) can cause denials or audits. Ensure claims include the performing lab's CLIA certification and that the sending/provider NPI is present if required.",
+  "documentation_requirements": "Medical record should document: ordering provider, reason for test (signs/symptoms or abnormal vitals/labs), gestational age at testing, relevant vital signs (blood pressure readings), urine protein results or reason proteinuria cannot be assessed, how results will influence management (admission, monitoring, delivery planning), specimen type (serum vs plasma), date/time of collection and result, and CLIA/certification or reference lab identification when sent out. For repeat testing, document change in clinical status and justification for repeat.",
+  "common_modifiers": [
+    "26 — Professional component (use if the professional interpretation component is billed separately by the pathologist/physician).",
+    "TC — Technical component (use if the performing laboratory bills only the technical component and the professional interpretation is billed separately).",
+    "90 — Reference laboratory (used when a different laboratory performs the test; payer acceptance varies).",
+    "91 — Repeat clinical diagnostic laboratory test (used when same test is repeated to obtain serial values for monitoring — verify payer rules before use)."
+  ],
+  "frequency_limitations": "Frequency and medical necessity determinations are payer‑specific. Many payers allow one baseline sFlt‑1/PlGF ratio per clinical episode of suspected preeclampsia unless clinical change justifies repeat testing; some limit use to specific gestational age windows (commonly >20 weeks and often up to 36–37 weeks depending on assay validation). Repeated routine screening without documented clinical change is frequently denied. Prior authorization may be required by some commercial plans.",
+  "typical_settings": [
+    "Hospital outpatient laboratory (perinatal clinics and outpatient obstetric clinics) for send‑out testing",
+    "Reference/central laboratory (performing laboratory bills the test)",
+    "Emergency department or obstetric triage when rapid risk stratification is needed",
+    "Maternal‑fetal medicine practices and tertiary care centers"
+  ]
+}

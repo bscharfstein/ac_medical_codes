@@ -1,0 +1,39 @@
+{
+  "code": "0129U",
+  "short_description": "Hered brst ca rltd do panel",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0129U is a PLA (proprietary laboratory analyte) molecular laboratory code that describes a multigene hereditary breast cancer–related disorder panel performed by a specific laboratory. The service typically consists of sequencing and/or deletion/duplication analysis of multiple genes associated with hereditary breast and related cancer risk (germline testing) and includes laboratory analytic methods, variant calling, and a written report with interpretation.",
+  "clinical_context": "This test is ordered to evaluate individuals for germline genetic variants that confer increased risk of breast and related cancers (for example BRCA1/BRCA2 and other high-, moderate-, or low-penetrance genes). Results inform cancer risk assessment, surveillance recommendations, consideration of risk-reducing surgery, targeted therapy eligibility, and cascade testing of at-risk family members. It is performed when personal or family history suggests an inherited cancer predisposition or when results will change management.",
+  "common_use_cases": [
+    "Patient with invasive breast cancer diagnosed at a young age (e.g., <50) to determine hereditary risk and targeted therapy implications",
+    "Individual with a strong family history of breast and/or ovarian cancer seeking risk assessment and management guidance",
+    "Personal history of bilateral breast cancer or multiple primary related tumors where a hereditary syndrome is suspected",
+    "Unaffected relative of a known gene-positive family member who wants cascade testing to clarify their own risk"
+  ],
+  "example_scenarios": [
+    "A 34-year-old woman diagnosed with triple-negative breast cancer requests germline testing to evaluate likelihood of a BRCA1/BRCA2 pathogenic variant that may affect systemic therapy choices and surgical decisions.",
+    "A 45-year-old woman with two first-degree relatives (mother and sister) diagnosed with breast cancer before age 50 undergoes a hereditary breast cancer panel to identify an actionable familial mutation and guide surveillance.",
+    "A 60-year-old man with breast cancer and a family history of breast/ovarian cancer is tested to determine if a hereditary mutation explains the family pattern and to inform relatives about testing needs."
+  ],
+  "related_diagnoses": [
+    "Z15.01 — Genetic susceptibility to malignant neoplasm of breast",
+    "Z80.3 — Family history of malignant neoplasm of breast",
+    "C50.9 — Malignant neoplasm of breast (site-specific codes C50.0–C50.9 may apply)",
+    "Z84.81 — Family history of breast cancer (if applicable for family-history-only testing)"
+  ],
+  "billing_considerations": "0129U is a PLA (proprietary) lab code and must be billed exactly as reported by the performing laboratory. Coverage and payment vary by payer; many commercial carriers require prior authorization and specific medical necessity criteria (pedigree, age at diagnosis, family history). Medicare and some payers may not cover PLA codes universally and may process under local MAC policy or deny as experimental if criteria are not met. Common denials arise from insufficient documentation of medical necessity (lack of relevant family history or personal cancer history), prior testing of the same genes (duplicate testing), or testing done without documented genetic counseling. Do not unbundle to report multiple single-gene codes for the same panel; follow payer rules regarding panel reporting vs individual gene codes. If both tumor (somatic) and germline testing are performed, ensure appropriate separation of services and documentation, since payers may have different rules for somatic versus germline testing.",
+  "documentation_requirements": "Order and indication for testing with specific clinical rationale, detailed three-generation family history or pedigree (including ages at diagnosis), copy of pathology or cancer diagnosis when applicable, informed consent for genetic testing, documentation of pre-test genetic counseling (or notation of counseling referral), the laboratory report containing methodology, genes analyzed, detected variants with clinical interpretation and classification (pathogenic/likely pathogenic/VUS), and post-test counseling/management plan documenting how results will impact care.",
+  "common_modifiers": [
+    "26 — Professional component (if a separate physician interpretation/report is billed separately from the laboratory technical component)",
+    "TC — Technical component (if reporting only the laboratory technical component under unusual payer arrangements)",
+    "90 — Reference laboratory (used by some payers when the test is performed by an outside/reference laboratory; payer-specific use varies)",
+    "59 — Distinct procedural service (rare; only if an unrelated, distinct procedure/service is performed the same day and documentation supports distinctness)"
+  ],
+  "frequency_limitations": "Many payers consider comprehensive hereditary panels medically necessary only once per lifetime for a given indication unless new clinical information emerges (e.g., new cancer diagnosis, new affected relative, prior testing was incomplete or earlier technology missed relevant analysis). Prior authorization is commonly required; repeat testing is often denied if prior adequate testing covered the same genes unless a change in clinical status or technology (e.g., prior testing only included single genes) is clearly documented.",
+  "typical_settings": [
+    "Reference molecular diagnostic laboratory (testing performed and billed by the lab)",
+    "Hospital outpatient laboratory / cancer center molecular diagnostics",
+    "Genetics clinic or hereditary cancer program (order and counseling originate here)",
+    "Oncology or breast surgery clinics ordering testing with specimen sent to a reference lab"
+  ]
+}

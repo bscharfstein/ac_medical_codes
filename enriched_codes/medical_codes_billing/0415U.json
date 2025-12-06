@@ -1,0 +1,40 @@
+{
+  "code": "0415U",
+  "short_description": "Cv ds acs bld alg 5 yr score",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0415U is a proprietary clinical laboratory code that describes a blood-based algorithmic assay that reports a 5-year cardiovascular risk (often for recurrent events after an acute coronary syndrome or for risk stratification in coronary artery disease). The test combines measured biomarkers and an algorithm to generate a numeric or categorical 5-year risk score intended to assist clinical decision-making about secondary prevention and follow-up intensity.",
+  "clinical_context": "This assay is used in the context of ischemic heart disease and acute coronary syndrome (ACS) care to stratify medium‑term (5‑year) risk of major adverse cardiovascular events and guide secondary prevention intensity (medical therapy, lifestyle interventions, surveillance). It is typically ordered by cardiologists or primary care clinicians following an ACS event, after revascularization, or when there is clinical uncertainty about prognosis and need for more aggressive therapy or monitoring.",
+  "common_use_cases": [
+    "Risk stratification after hospitalization for NSTEMI/STEMI to inform secondary prevention and follow-up planning",
+    "Post-percutaneous coronary intervention (PCI) or coronary artery bypass grafting (CABG) assessment to refine 5-year event risk and guide medical therapy intensity",
+    "Outpatient cardiology visit for a patient with known coronary artery disease (CAD) when clinicians seek additional prognostic data to personalize therapy",
+    "When objective biomarker-driven risk estimate is needed to support prior authorization or justify escalation of therapy (e.g., advanced lipid-lowering agents, ICD placement deliberation for borderline indications)"
+  ],
+  "example_scenarios": [
+    "A 62-year-old male discharged 2 weeks after NSTEMI and successful PCI; clinician orders the 0415U assay to quantify 5-year risk and determine whether to intensify lipid-lowering and antithrombotic therapy.",
+    "A 70-year-old female with stable ischemic heart disease and prior CABG with borderline clinic risk estimates; cardiologist orders the test during outpatient follow-up to help decide on referral to advanced heart disease clinic and frequency of surveillance.",
+    "A 55-year-old patient presenting after an ACS where standard clinical risk scores are discordant; the treating team orders the assay to provide an additional objective prognostic estimate to inform shared decision-making."
+  ],
+  "related_diagnoses": [
+    "I21.3 - ST elevation (STEMI) myocardial infarction of unspecified site (STEMI)",
+    "I21.4 - Non-ST elevation (NSTEMI) myocardial infarction",
+    "I20.0 - Unstable angina",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I25.110 - Atherosclerotic heart disease of native coronary artery with unstable angina"
+  ],
+  "billing_considerations": "0415U is a PLA/proprietary laboratory code and coverage/payment vary by payer. Many commercial payers and Medicare contractors treat novel/algorithmic lab tests as investigational unless there is an LCD/NCD supporting medical necessity; prior authorization may be required. The performing laboratory must be CLIA-certified; tests performed as Laboratory Developed Tests (LDTs) may face additional payer scrutiny. Report specimen collection (e.g., CPT 36415) separately when applicable. Common denials occur for lack of documented medical necessity, use for screening rather than post-ACS risk stratification, duplicate testing within an unsupported interval, or when the test is considered investigational. Verify local coverage determinations (LCDs) and payer policy and submit accompanying clinical rationale when needed.",
+  "documentation_requirements": "Record the clinical indication for testing (e.g., recent ACS, post‑PCI follow‑up), relevant history (MI/ACS date, revascularization details), the ordering provider's rationale linking results to anticipated management changes, specimen type and collection date/time, test result with interpretation, and how the result influenced treatment or follow-up. Retain the laboratory report in the medical record. For Medicare/commercial payers, documentation should demonstrate medical necessity and rationale if the test is not yet widely covered.",
+  "common_modifiers": [
+    "TC — Technical component: used if billing entity is only providing the technical component (rare for standalone reference labs; verify payer guidance)",
+    "26 — Professional component: used when a physician bills only for professional interpretation components (uncommon for fully automated proprietary lab algorithms)",
+    "90 — Reference laboratory: used when the service was performed by a laboratory other than the billing provider (some payers request modifier 90 rather than billing by the performing lab)",
+    "91 — Repeat clinical diagnostic laboratory test: used when repeat testing on the same patient is clinically required within a short period (use cautiously and per payer rules)"
+  ],
+  "frequency_limitations": "There are no universally established CPT frequency limits for 0415U; however, many payers will limit testing to once per ACS episode or a defined interval (commonly once per 12 months or only when clinical status changes). Medicare/local coverage determinations may require demonstration of medical necessity for repeated testing. Always check the specific payer LCD/NCD and prior authorization rules before ordering repeat assays.",
+  "typical_settings": [
+    "Hospital outpatient laboratory / cardiology clinic (specimen drawn onsite and sent to reference lab)",
+    "Reference / commercial molecular or specialty laboratory (performed centrally)",
+    "Outpatient cardiology or primary care clinic with specimen collection and send-out",
+    "Post-acute care clinics or multidisciplinary heart disease programs"
+  ]
+}

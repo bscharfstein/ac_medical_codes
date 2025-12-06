@@ -1,0 +1,36 @@
+{
+  "code": "Q0249",
+  "short_description": "Tocilizumab for covid-19",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "Q0249 is a temporary HCPCS Level II code used to report administration of the biologic drug tocilizumab when provided specifically for the treatment of COVID‑19. It is intended to identify the drug product (tocilizumab/Actemra) supplied for COVID‑19 therapy so payers can track utilization and payment rules distinct from usual J‑codes for the same drug.",
+  "clinical_context": "Tocilizumab is an interleukin‑6 (IL‑6) receptor antagonist used as an immunomodulatory therapy for patients with severe or rapidly worsening COVID‑19 with systemic inflammation, cytokine release, or respiratory decompensation. It is used as adjunctive therapy to reduce inflammation and progression to mechanical ventilation in select hospitalized patients; use should follow current clinical guidance (e.g., NIH/IDSA) and documented medical necessity.",
+  "common_use_cases": [
+    "Hospitalized patient with severe COVID‑19 pneumonia and elevated inflammatory markers (e.g., high CRP, ferritin) receiving IV tocilizumab to prevent respiratory deterioration.",
+    "Patient with COVID‑19 on supplemental oxygen or high‑flow nasal cannula showing rapid respiratory decline where tocilizumab is ordered as adjunctive immunomodulatory therapy.",
+    "Patient with COVID‑19‑associated cytokine release syndrome/acute respiratory distress syndrome (ARDS) receiving tocilizumab in an inpatient or hospital outpatient infusion setting."
+  ],
+  "example_scenarios": [
+    "A 62‑year‑old male admitted for COVID‑19 pneumonia, oxygen saturation 86% on room air, escalating oxygen needs and CRP 220 mg/L; the admitting team orders a single IV dose of tocilizumab and documents indication — Q0249 billed for the drug product provided under COVID‑19 program.",
+    "A 45‑year‑old female with confirmed SARS‑CoV‑2 infection on high‑flow oxygen and rising inflammatory markers despite corticosteroids; tocilizumab is administered in the hospital infusion unit and the facility bills Q0249 for the drug separate from infusion administration charges."
+  ],
+  "related_diagnoses": [
+    "U07.1 - COVID‑19",
+    "J12.82 - Pneumonia due to coronavirus disease 2019",
+    "J80 - Acute respiratory distress syndrome (when due to COVID‑19)",
+    "R65.21 - Severe sepsis with septic shock (if present with COVID‑19 complications)"
+  ],
+  "billing_considerations": "Q0249 may be required by some payers or federal programs to identify tocilizumab provided specifically for COVID‑19; however, other payers may require the standard J‑code for tocilizumab (e.g., J3262) if the provider purchased the drug. Do not bill Q0249 simultaneously with a J‑code for the same drug unit — this creates duplicate drug billing. Inpatient services under Medicare Part A are generally bundled into the DRG and the drug cost is not billed separately; Part B outpatient and physician‑administered drug billing differ. Prior authorization rules vary by payer; lack of documented medical necessity, incorrect code choice (Q‑code vs J‑code), missing COVID‑19 diagnosis, or inadequate documentation of severity/indication are common denial reasons.",
+  "documentation_requirements": "Medical record must include: confirmed COVID‑19 diagnosis and relevant ICD‑10 code, treating clinician's order for tocilizumab with indication, dose/amount administered, NDC/lot number if required by payer or program, date/time and route of administration, administration record (infusion start/stop, nurse notes), relevant supporting clinical data (oxygen requirement, respiratory status, inflammatory markers), and any consent or emergency use authorization (EUA) documentation if applicable.",
+  "common_modifiers": [
+    "GP/GC - When applicable to identify part of therapy or professional component (payer-specific use).",
+    "59 or XU - To indicate a distinct service when necessary for separate billable services (use with caution and payer guidance).",
+    "JW - Drug amount discarded (if drug billed with a J‑code elsewhere and discard needs to be reported) — confirm applicability with payer (may not apply to Q‑codes)."
+  ],
+  "frequency_limitations": "Payer medical necessity reviews typically limit to the evidence‑based dosing regimen (often a single dose or a limited number of doses separated by a defined interval); repeated courses require documented clinical justification. Medicare and commercial payers may require documentation that the patient met severity criteria (e.g., oxygen requirement, inflammatory markers) consistent with national guidance before payment is approved.",
+  "typical_settings": [
+    "Inpatient hospital wards and intensive care units (ICU)",
+    "Hospital outpatient infusion centers (Part B)",
+    "Emergency departments (when administered prior to admission or transfer)",
+    "Physician office or ambulatory infusion centers for selected outpatient administrations"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "A9584",
+  "short_description": "Iodine I-123 ioflupane",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "HCPCS A9584 identifies the radiopharmaceutical Iodine I-123 ioflupane (commonly marketed as DaTSCAN) supplied for diagnostic use. It covers the radioactive tracer product used to perform SPECT imaging of presynaptic dopamine transporters in the brain as part of a DaT SPECT study.",
+  "clinical_context": "I-123 ioflupane SPECT is used to evaluate the integrity of presynaptic dopamine nerve terminals and to assist in differentiating neurodegenerative Parkinsonian syndromes (which show reduced striatal uptake) from conditions without presynaptic dopaminergic loss such as essential tremor or drug-induced parkinsonism. It is an adjunctive imaging test that informs diagnosis, prognosis and management decisions in patients with equivocal clinical examinations.",
+  "common_use_cases": [
+    "Differentiating idiopathic Parkinson disease or other neurodegenerative parkinsonism from essential tremor in a patient with ambiguous motor signs",
+    "Evaluating cognitive decline with parkinsonian features to help distinguish dementia with Lewy bodies from Alzheimer disease",
+    "Assessing suspected presynaptic dopaminergic deficit when clinical exam and history are inconclusive prior to initiating or changing dopaminergic therapy",
+    "Pre-procedural or research imaging when SPECT dopamine transporter imaging is indicated by protocol or trial"
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient presents with a 1-year history of resting tremor and mild bradykinesia but has atypical features and unclear response to levodopa; physician orders DaT SPECT with I-123 ioflupane to clarify diagnosis.",
+    "A 75-year-old patient with progressive cognitive decline, recurrent visual hallucinations and parkinsonian signs where the clinician needs imaging to support a diagnosis of dementia with Lewy bodies versus Alzheimer disease.",
+    "A 60-year-old patient developed Parkinsonian symptoms after starting antipsychotic medication and the clinician needs to distinguish drug-induced parkinsonism from an underlying neurodegenerative process."
+  ],
+  "related_diagnoses": [
+    "G20 - Parkinson's disease",
+    "G31.83 - Dementia with Lewy bodies",
+    "G25.0 - Essential tremor",
+    "R25.1 - Tremor, unspecified",
+    "G30.9 - Alzheimer's disease, unspecified"
+  ],
+  "billing_considerations": "A9584 is a HCPCS supply/drug code for the radiopharmaceutical and is billed in addition to the nuclear medicine/procedural code for the DaT SPECT imaging. Confirm payer policy on separate reimbursement vs inclusion in the technical component; some facilities bill the radiopharmaceutical within the global technical component and others bill it separately. Preauthorization is commonly required; common denials stem from lack of documented medical necessity (no differential diagnosis or inadequate clinical history), incorrect linkage to the imaging procedure code, billing wrong units or dose, or failure to follow payer frequency rules. If only part of the dose is administered and the payer accepts discarded drug reporting, document and bill discard (JW) per payer requirements where applicable. Ensure the supplier/NPI and place of service are correct and match claim expectations for drugs vs facility billing.",
+  "documentation_requirements": "Order/indication stating the differential diagnosis to be addressed (e.g., rule out Parkinson disease vs essential tremor), pertinent neurological exam findings, prior therapies and imaging, informed consent for radiopharmaceutical administration, administered dose (mCi or MBq), lot number and expiration, time of injection and imaging acquisition times, SPECT imaging procedure note, formal radiology/nuclear medicine report with interpretation and the interpreting physician's signature. If preauthorization was obtained, include the approval reference number.",
+  "common_modifiers": [
+    "26 — Professional component (when billing the interpreting physician's service separately)",
+    "TC — Technical component (when facility bills technical portion including equipment and technologist)",
+    "JW — Drug or biological amount discarded (use only if payer accepts JW reporting for this radiopharmaceutical and documentation supports discarded amount)",
+    "GA — Waiver of liability (used when non-coverage is known and an Advance Beneficiary Notice is on file, per payer rules)"
+  ],
+  "frequency_limitations": "Many payers, including Medicare local coverage determinations, require documentation of specific clinical indications and typically consider DaT SPECT reasonable when used once to resolve an unclear diagnosis; routine repeat studies are usually not covered without significant change in clinical status. Prior authorization is frequently required; check the payer's LCD/LCD policy for explicit frequency or coverage limitations.",
+  "typical_settings": [
+    "Hospital outpatient radiology/nuclear medicine department",
+    "Freestanding outpatient nuclear medicine or imaging center",
+    "Academic medical center or specialty movement disorder clinic with SPECT capability",
+    "Selected physician-owned imaging suites with appropriate licensure and radiation safety controls"
+  ]
+}

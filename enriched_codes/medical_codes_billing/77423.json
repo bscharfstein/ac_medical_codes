@@ -1,0 +1,40 @@
+{
+  "code": "77423",
+  "short_description": "Neutron beam tx complex",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77423 is reported for delivery of complex external beam radiation therapy per treatment day. It represents a daily fraction of radiation where the treatment delivery requires complex field arrangements, special immobilization, customized blocking/compensators, multiple isocenters or extended treatment fields (for example craniospinal or total body irradiation), and increased technical and professional resources beyond routine treatments.",
+  "clinical_context": "This service is used when a patient requires radiation therapy that is technically complex due to the disease location, field size/arrangement, or need for specialized immobilization and dosimetric management. Complex delivery is commonly required for tumors that cross standard field boundaries (e.g., craniospinal axis for medulloblastoma), mantle fields for Hodgkin lymphoma, or total body irradiation prior to hematopoietic stem cell transplant. The code documents the daily delivery component of a comprehensive radiation therapy course and works in conjunction with separate simulation and planning services.",
+  "common_use_cases": [
+    "Craniospinal irradiation for medulloblastoma or other posterior fossa tumors requiring multiple fields and junction management.",
+    "Total body irradiation (TBI) used as conditioning for hematopoietic stem cell transplantation.",
+    "Mantle field or extended-field radiation for Hodgkin lymphoma requiring larger field arrangements and customized blocking.",
+    "Complex multi-isocenter treatments where field matching and special immobilization are required."
+  ],
+  "example_scenarios": [
+    "A 9-year-old child with medulloblastoma receives daily craniospinal radiation with matched fields and junction shifts; each treatment day, the radiation therapist bills 77423 for the complex delivery.",
+    "A 45-year-old patient undergoing total body irradiation as part of conditioning for a bone marrow transplant receives daily TBI fractions; 77423 is reported for each TBI treatment session due to the extensive field setup and special dosimetry.",
+    "A 30-year-old patient with bulky Hodgkin lymphoma treated with a mantle field and customized blocking devices requiring careful field matching and immobilization — daily complex delivery is billed with 77423."
+  ],
+  "related_diagnoses": [
+    "C71.9 — Malignant neoplasm of brain, unspecified (e.g., posterior fossa tumors/medulloblastoma)",
+    "C81.9 — Hodgkin lymphoma, unspecified",
+    "C91.0 — Acute lymphoblastic leukemia (when TBI is used for transplant conditioning)",
+    "C85.9 — Non-Hodgkin lymphoma, unspecified",
+    "C79.9 — Secondary malignant neoplasm of unspecified site (for palliative complex fields)"
+  ],
+  "billing_considerations": "77423 is a per-fraction code and is typically billed once per treatment day (per fraction). It should not duplicate billing for treatment planning, simulation, or separate special procedures; those services are reported with their own codes. Many payers allow splitting into professional (26) and technical (TC) components when the professional interpretation and technical delivery are billed separately by different entities. Common denials arise when complexity is not documented, when a payer believes a simpler delivery code would be appropriate, or when stereotactic/brachytherapy services (which have distinct codes) are inappropriately billed with 77423. Confirm payer policy for coverage of total body irradiation and for multiple fractions on the same day — prior authorization may be required for some indications.",
+  "documentation_requirements": "Medical record must include: a physician’s radiation prescription (total dose, dose per fraction, number of fractions, target volumes), simulation and immobilization documentation, a written or electronic treatment plan and dosimetry calculations, daily record-and-verify data showing delivered dose and fields, image guidance/portal images when used, notes describing complexity-specific setup or field matching/junction management, and documentation of medical necessity (diagnosis and rationale for complex delivery).",
+  "common_modifiers": [
+    "26 — Professional component (use when physician charges only the professional portion of the service)",
+    "TC — Technical component (use when the facility/equipment charge only the technical portion)",
+    "59 — Distinct procedural service (rare; use cautiously and only when another service that would normally bundle is truly separate and distinct)",
+    "RT / LT — Right or left side modifiers when laterality reporting is required by payer (less commonly applicable for midline/field-based treatments)"
+  ],
+  "frequency_limitations": "This code is intended to be reported per treatment fraction; Medicare and most commercial payers expect one unit per day/fraction. Multiple units for the same day typically are not allowed unless clinical documentation supports medically necessary multiple distinct treatment sessions on the same date (and payer policy permits). Prior authorization or documentation of medical necessity may be required for uncommon uses such as total body irradiation or extended-field palliative treatments.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology centers/clinics",
+    "Academic medical center radiation oncology departments",
+    "Inpatient hospital when delivery is provided for hospitalized patients (technical component billed by facility)"
+  ]
+}

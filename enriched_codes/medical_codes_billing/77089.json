@@ -1,0 +1,41 @@
+{
+  "code": "77089",
+  "short_description": "Tbs dxa cal w/i&r fx risk",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 77089 describes vertebral fracture assessment (VFA) performed using a DXA (dual-energy X-ray absorptiometry) system: acquisition, interpretation and report of lateral images of the thoracic and lumbar spine to detect prevalent vertebral compression fractures. This CPT captures the VFA study (distinct from central DXA bone mineral density measurement codes) and is used when imaging of vertebral anatomy for fracture identification is clinically indicated.",
+  "clinical_context": "VFA is performed in the evaluation and management of patients at risk for osteoporotic vertebral compression fractures. It is used as an adjunct to bone mineral density testing to identify unsuspected vertebral fractures that change fracture risk stratification and treatment decisions (for example initiating or escalating osteoporosis therapy). VFA provides lower-radiation, convenient imaging at the time of DXA BMD testing and is often used when height loss, kyphosis, prior low-trauma fractures, or long-term glucocorticoid therapy raise concern for vertebral fracture.",
+  "common_use_cases": [
+    "Postmenopausal woman with low BMD on central DXA and reported or measured height loss to screen for vertebral compression fractures",
+    "Patient on chronic systemic glucocorticoids undergoing osteoporosis evaluation to assess for asymptomatic vertebral fractures",
+    "Male or female with prior low-trauma non-vertebral fracture or high FRAX score where vertebral fracture status would alter management",
+    "Patient with new or progressive thoracic/lumbar spine pain or new kyphosis where VFA is an appropriate low-dose evaluation for compression fractures",
+    "Concomitant imaging when a central DXA (77080) is performed and the clinician requests VFA to assess vertebral integrity"
+  ],
+  "example_scenarios": [
+    "A 72-year-old woman has a screening DXA (77080) demonstrating T-score -2.6 at the femoral neck. The ordering physician documents 2 cm height loss and requests VFA (77089) to assess for possible vertebral compression fractures before deciding on pharmacologic therapy.",
+    "A 58-year-old man is on chronic prednisone 10 mg daily for interstitial lung disease. During osteoporosis evaluation the clinician orders VFA (77089) at the time of DXA to look for occult vertebral fractures that would influence treatment.",
+    "A 68-year-old woman presents with progressive thoracic kyphosis and new mid-back pain. The clinician documents concern for vertebral compression fracture and orders VFA (77089) for imaging and interpretation."
+  ],
+  "related_diagnoses": [
+    "M81.0 - Age-related osteoporosis without current pathological fracture",
+    "M80.x - Osteoporosis with current pathologic fracture (e.g., vertebral fracture subcodes)",
+    "M48.5x / M48.6x - Collapsed vertebrae / vertebral column disorders (site-specific subcodes)",
+    "Z79.52 - Long term (current) use of systemic steroids (risk factor for osteoporosis)",
+    "R29.6 / R63.4 (clinical descriptors) - Height loss / loss of stature or clinical findings prompting vertebral evaluation"
+  ],
+  "billing_considerations": "77089 is billed for VFA acquisition with interpretation and is distinct from central DXA codes (77080/77081). Many payers allow 77089 to be billed in addition to 77080 when VFA is performed the same day; confirm payer-specific policies as some carriers bundle or limit separate payment. Use of professional (26) and technical (TC) component modifiers applies when appropriate; ensure not to double-bill the interpretation if the performing physician also reports the central DXA interpretation unless documentation supports separate services. Common denials arise from lack of documented medical necessity (e.g., screening with no supporting risk factors), billing 77089 as an add-on when payer considers it included with DXA, or missing order/physician signature. Verify local coverage determinations (LCDs) and private payer policies for coverage rules and frequency limits.",
+  "documentation_requirements": "Medical record must include a signed order for the VFA or combined DXA/VFA, the clinical indication (e.g., height loss, glucocorticoid therapy, prior fracture, back pain, kyphosis), relevant history and risk factors, the imaging report with description of vertebral levels imaged and fracture assessment, and the identity of the interpreting clinician. If billed separately from 77080, documentation should justify the need for VFA (reason VFA was performed in addition to BMD). Maintain the acquisition images and technical parameters in the imaging record to support the study.",
+  "common_modifiers": [
+    "26 - Professional component (use when billing interpretation only)",
+    "TC - Technical component (use when billing only acquisition/equipment)",
+    "59 or X{EPSU} - Distinct procedural service (rare; used only if payer requires proof that VFA is distinct from other imaging services billed the same day)",
+    "GA/GX - When payer-specific attestations or advanced beneficiary notices are required (if patient may be liable and payer noncovered)"
+  ],
+  "frequency_limitations": "Coverage and frequency limits vary by payer. Medicare and many carriers generally cover bone mass measurement (DXA) at intervals (commonly every 24 months) but allow more frequent studies when medically necessary; VFA is generally allowed when clinically indicated (e.g., recent height loss or suspected fracture) and often performed same day as DXA. Check local coverage determinations (LCDs) and private payer policies for exact frequency and documentation criteria; lack of demonstrated medical necessity is a frequent reason for denial when VFA is repeated without new indication.",
+  "typical_settings": [
+    "Hospital outpatient radiology/imaging department",
+    "Freestanding imaging centers or DXA centers",
+    "Physician office-based DXA facilities",
+    "Mobile DXA units (when VFA-capable equipment is available)"
+  ]
+}

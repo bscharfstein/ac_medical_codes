@@ -1,0 +1,41 @@
+{
+  "code": "74183",
+  "short_description": "Mri abdomen w/o & w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 74183 describes a magnetic resonance imaging (MRI) study of the abdomen performed both without and then with intravenous contrast (gadolinium-based agent) during the same encounter. The code represents the complete MRI service (technical and/or professional component as reported) including acquisition of pre-contrast and post-contrast sequences, image interpretation, and the contrast administration when applicable.",
+  "clinical_context": "MRI abdomen without and with contrast is used to characterize soft-tissue lesions, evaluate focal liver, pancreas, biliary, adrenal or renal pathology, and stage or follow-up known malignancy when contrast enhancement information is needed. It is chosen when high soft-tissue contrast is required or when ionizing radiation should be avoided or when CT findings are inconclusive.",
+  "common_use_cases": [
+    "Characterization of a focal liver lesion found on ultrasound or CT (differentiate cyst, hemangioma, metastasis, HCC).",
+    "Staging or restaging of known abdominal malignancy (e.g., pancreatic or hepatic tumors) where contrast enhancement patterns affect staging and treatment planning.",
+    "Further evaluation of indeterminate pancreatic or biliary masses or ductal abnormalities detected on other imaging.",
+    "Assessment of complicated renal or adrenal masses where contrast enhancement pattern helps determine management.",
+    "Problem-solving for persistent or unexplained abdominal pain when prior imaging (US/CT) is nondiagnostic and contrast information is required."
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient has a 2.5 cm indeterminate lesion in the right lobe of the liver on ultrasound; the clinician orders MRI abdomen without and with contrast (74183) to characterize the lesion and assess enhancement pattern.",
+    "A 57-year-old with history of colorectal cancer has a new suspicious hepatic lesion on surveillance CT; MRI abdomen w/o & w/ contrast is ordered to confirm whether this represents metastatic disease and to help surgical planning.",
+    "A 48-year-old presents with jaundice and an equivocal pancreatic head mass on CT; MRI abdomen w/o & w/ contrast is obtained to assess tumor extent and vascular involvement."
+  ],
+  "related_diagnoses": [
+    "R10.9 - Abdominal pain, unspecified",
+    "K76.9 - Liver disease, unspecified",
+    "C25.9 - Malignant neoplasm of pancreas, unspecified",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct",
+    "K83.1 - Obstruction of bile duct"
+  ],
+  "billing_considerations": "Contrast administration for MRI is included in the MRI code (no separate CPT for IV contrast administration should be billed in most cases). Report technical component (TC) and professional component (26) separately only when appropriate (e.g., facility bills TC, radiologist bills 26). Prior authorization is commonly required by commercial insurers and many Medicare Advantage plans—verify payer-specific policies. Ensure you are not unbundling services improperly; if both abdomen and pelvis are imaged, check payer guidance on whether a single combined code or two regional codes should be billed and whether modifiers are required. Common denials arise from lack of documented medical necessity, missing prior authorization, inadequate documentation of indication, or missing renal function data when patient at risk for gadolinium-related complications.",
+  "documentation_requirements": "Indication for the study (clinical history and symptoms), relevant prior imaging and comparison dates, exact MRI technique (sequences performed, pre- and post-contrast notation), type and dose of contrast agent, documentation of contrast consent and any eGFR/creatinine results when indicated (especially in patients with renal impairment), image interpretation with findings and clear impression, ordering provider name/signature, and the date/time of service. If billing professional and technical components separately, document who provided each component.",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when the physician bills only the read",
+    "TC - Technical component when the facility bills only equipment/staff costs",
+    "59 - Distinct procedural service (use cautiously) when a separate unrelated procedure/study is performed the same day and supported by documentation",
+    "76/77 - Repeat procedure by same/other physician when the MRI is legitimately repeated (e.g., technologist error or urgent repeat)"
+  ],
+  "frequency_limitations": "Many payers require demonstration of medical necessity and may impose frequency limits (e.g., limiting advanced imaging to once within a specified interval unless clinical change is documented). Medicare LCDs and commercial payers often require prior authorization for MRI abdomen with contrast—repeating the same study without new clinical indication is frequently denied. For gadolinium use, documentation of renal function (eGFR) or rationale for proceeding in patients with renal impairment may be required.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding outpatient imaging center (facility)",
+    "Inpatient hospital (ordered by inpatient teams; technical component billed by hospital)",
+    "Emergency department setting (when clinically indicated)"
+  ]
+}

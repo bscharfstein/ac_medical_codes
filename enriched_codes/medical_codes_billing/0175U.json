@@ -1,0 +1,40 @@
+{
+  "code": "0175U",
+  "short_description": "Psyc gen alys panel 15 genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0175U is a proprietary laboratory (PLA) code for a multi-gene psychiatric pharmacogenomic analysis that reports variants across a 15-gene panel to inform psychotropic drug selection and dosing. The test typically analyzes pharmacokinetic (e.g., CYP enzymes) and pharmacodynamic gene variants and returns genotype/phenotype interpretations intended to guide medication choice and reduce adverse drug reactions.",
+  "clinical_context": "This pharmacogenomic panel is ordered when clinicians need genetic information to guide selection, dosing, or monitoring of antidepressants, antipsychotics, mood stabilizers, or other psychotropic medications. It addresses issues such as poor treatment response, drug intolerance, unusual side effects, and complex polypharmacy, and can be used as part of personalized medicine strategies to improve efficacy and safety.",
+  "common_use_cases": [
+    "Patient with major depressive disorder who has failed two or more adequate trials of antidepressants (treatment-resistant depression) to help choose next medication or dosing.",
+    "Patient with history of severe adverse reactions or intolerable side effects to antidepressants or antipsychotics to identify metabolic or pharmacodynamic risk factors.",
+    "Prior to initiating a new psychotropic in a patient on multiple medications to assess drug–drug and gene–drug interaction risk and guide safer prescribing.",
+    "Primary care or psychiatry clinic seeking objective data to support medication changes and reduce trial-and-error prescribing."
+  ],
+  "example_scenarios": [
+    "A 45-year-old patient with recurrent major depressive disorder (F33.1) has not responded to two SSRI trials and reports severe nausea and dizziness; the clinician orders the 15-gene psychiatric panel to evaluate CYP2D6/CYP2C19 metabolizer status and pharmacodynamic variants before selecting a third-line agent.",
+    "A 72-year-old patient on multiple medications presents with pronounced side effects after starting a low-dose antipsychotic; the psychiatrist orders the panel to check for poor metabolizer status or variants that increase sensitivity to the drug, to guide dose reduction or alternative therapy.",
+    "A 28-year-old patient with generalized anxiety disorder (F41.1) and prior serotonin syndrome-like reaction during SSRI therapy—provider orders the panel to identify genetic risk factors and assist in selecting a safer pharmacotherapy."
+  ],
+  "related_diagnoses": [
+    "F32.9 - Major depressive disorder, single episode, unspecified",
+    "F33.1 - Major depressive disorder, recurrent, moderate",
+    "F41.1 - Generalized anxiety disorder",
+    "F31.9 - Bipolar disorder, unspecified",
+    "F20.9 - Schizophrenia, unspecified"
+  ],
+  "billing_considerations": "0175U is a PLA/proprietary laboratory code and payer coverage is highly variable; many commercial payers and Medicare contractors require documented medical necessity and may classify broad panels as investigational if evidence of clinical utility is not established. Common denial reasons include lack of prior treatment history or documentation of why results would change management, duplicate testing for genes previously analyzed, absence of CLIA-certified laboratory documentation, and incorrect or missing ICD-10 linkage. Some payers require use of test-specific ICD-10 codes or adherence to local coverage determinations (LCDs) and may request pre-authorization. Avoid billing conflicting genetic tests for the same genes in the same patient episode, as bundling or duplication denials are frequent.",
+  "documentation_requirements": "Order must include clear clinical indication (diagnosis and specific reason for testing), summary of prior medication trials and responses/intolerances, how results are expected to influence management, informed consent if required by the lab or state law, specimen collection details (date/time, type), CLIA certification of performing lab, and the interpreted result report uploaded to the medical record with documentation of any treatment changes resulting from the test.",
+  "common_modifiers": [
+    "26 - Professional component (when the reporting physician bills separately for interpretation and the lab bills the technical component)",
+    "TC - Technical component (when the performing lab bills only the technical component and another provider bills interpretation)",
+    "90 - Reference laboratory (used when service performed by an outside/reference lab; payer-specific acceptance varies)",
+    "59 or XU - Distinct procedural service modifier may be used rarely if multiple unrelated genetic tests are performed on the same date and payer requires separation (use with caution and proper justification)"
+  ],
+  "frequency_limitations": "Many payers limit repeat testing: typically a single baseline pharmacogenomic panel per lifetime or per major treatment episode unless there is a clear change in clinical status or new drug therapy that cannot be informed by prior results. Medicare/local coverage determinations vary; preauthorization may be required and some payers require documentation of inadequate response or adverse reaction to prior therapies before approving panel testing.",
+  "typical_settings": [
+    "Outpatient psychiatry clinic with specimen sent to a reference or commercial molecular lab",
+    "Primary care office when initiating or managing psychotropic therapy",
+    "Hospital outpatient laboratory or clinical laboratory associated with a medical center",
+    "Independent clinical reference laboratory (commercial lab) performing genetic testing"
+  ]
+}

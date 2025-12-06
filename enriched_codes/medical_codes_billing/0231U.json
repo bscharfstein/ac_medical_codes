@@ -1,0 +1,39 @@
+{
+  "code": "0231U",
+  "short_description": "Cacna1a full gene analysis",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0231U is a proprietary laboratory analysis (PLA) code that describes full-gene analysis of the CACNA1A gene. The service typically refers to sequencing of the gene (coding regions and relevant splice junctions) to detect pathogenic variants associated with disorders caused by CACNA1A alterations; some tests may also include copy-number analysis if specified by the performing lab.",
+  "clinical_context": "CACNA1A encodes a neuronal voltage-gated calcium channel subunit; pathogenic variants are implicated in familial hemiplegic migraine type 1 (FHM1), episodic ataxia type 2 (EA2), spinocerebellar ataxia type 6 (SCA6) and related channelopathies. Full-gene analysis is performed when a clinician suspects a CACNA1A-related disorder based on clinical presentation, family history, or when earlier targeted testing was negative; results can guide diagnosis, prognosis, genetic counseling, and family cascade testing.",
+  "common_use_cases": [
+    "Diagnostic evaluation of a patient with recurrent hemiplegic migraine or migraine with motor weakness where a CACNA1A variant is suspected",
+    "Investigation of episodic cerebellar ataxia (paroxysmal ataxia) or progressive cerebellar ataxia with onset in childhood or adulthood",
+    "Testing in a patient with a family history of a confirmed CACNA1A pathogenic variant to determine affected status or for predictive testing",
+    "Unexplained progressive gait instability, dysarthria or other cerebellar signs when hereditary ataxia is suspected"
+  ],
+  "example_scenarios": [
+    "A 28-year-old woman presents with recurrent migraine attacks that include transient hemiparesis and family history of similar attacks in a parent — clinician orders CACNA1A full-gene analysis to confirm familial hemiplegic migraine.",
+    "A 10-year-old boy has episodic episodes of imbalance, vertigo, and transient nystagmus triggered by stress; after neurologic evaluation excludes structural causes, the neurologist orders CACNA1A full-gene testing to evaluate for episodic ataxia type 2.",
+    "A 55-year-old man with slowly progressive cerebellar signs and a family history of adult-onset ataxia (unknown genetic cause) — clinician orders CACNA1A full-gene sequencing to evaluate for SCA6 or other CACNA1A-related variants."
+  ],
+  "related_diagnoses": [
+    "Familial hemiplegic migraine (clinical suspicion of FHM)",
+    "Episodic ataxia, recurrent paroxysmal ataxia (suspicion of EA2)",
+    "Spinocerebellar ataxia / progressive cerebellar degeneration",
+    "Unexplained early-onset ataxia or gait instability",
+    "Family history of CACNA1A-related disorder (for cascade/predictive testing)"
+  ],
+  "billing_considerations": "0231U is a PLA (U-code) representing a specific laboratory's test; many payers require prior authorization and may request the lab's test description/methodology and associated clinical utility. PLA codes are billed as single tests — do not append them to general molecular pathology CPT codes. Many payers will deny if documentation does not support medical necessity (e.g., missing relevant signs/symptoms or family history). Some payers or Medicare contractors may map the PLA to a molecular pathway or deny if an equivalent test already performed (duplicate testing). Modifier -90 (reference lab) is sometimes requested by commercial carriers if the performing lab is external; do not routinely use -26/TC for CLIA-certified lab proprietary tests unless payer instructions explicitly require splitting professional/technical components. Common denials include lack of prior authorization, insufficient clinical indication, testing considered investigational by the payer, or testing ordered for general screening without symptoms or family history.",
+  "documentation_requirements": "Medical record must include: a clear clinical indication (signs/symptoms and how results will impact management), pertinent family history (affected relatives, ages at onset), relevant prior genetic testing results (if any), signed laboratory test requisition and informed consent for genetic testing when required, ordering provider name and specialty, and documentation of pre-test genetic counseling or counseling referral when applicable. The lab report (final result) should be incorporated into the chart and accompany any claims as needed for appeals.",
+  "common_modifiers": [
+    "90 — Reference laboratory (used when payer requires identification of external lab performing the test)",
+    "91 — Repeat clinical diagnostic laboratory test (used only when same test is repeated for a valid clinical reason; payer policies vary)",
+    "59 — Distinct procedural service (rare; only when another unrelated procedure is performed same day and payer requires distinction)"
+  ],
+  "frequency_limitations": "Genetic diagnostic testing for a specific gene is generally a one-time diagnostic event per patient unless there is new clinical information, suspected mosaicism requiring additional testing, or family member testing/cascade testing. Many payers require demonstration of medical necessity and prior authorization for coverage and may have policy-specific limits (e.g., covering single-gene testing only when phenotype is consistent or when a panel is not appropriate). Repeat testing is frequently denied unless there is a documented clinical change or technology/assay difference that justifies re-testing.",
+  "typical_settings": [
+    "Reference/clinical molecular genetics laboratories (commercial or academic)",
+    "Hospital outpatient molecular pathology labs",
+    "Genetics clinics or multidisciplinary neurology/genetics centers (test ordered by specialists)",
+    "Outpatient neurology practices (sample sent to external lab)"
+  ]
+}

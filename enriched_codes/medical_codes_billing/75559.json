@@ -1,0 +1,41 @@
+{
+  "code": "75559",
+  "short_description": "Cardiac MRI w/stress img",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 75559 is the code used for cardiac magnetic resonance (CMR/MRI) performed with stress imaging; it documents an MRI study of the heart obtained during pharmacologic or exercise stress to assess myocardial perfusion and ventricular function. The study commonly includes stress sequences (and frequently rest sequences for comparison), cine imaging for left ventricular ejection fraction and wall motion, and may include use of contrast when indicated.",
+  "clinical_context": "Stress cardiac MRI is performed to evaluate suspected or known ischemic heart disease, to localize inducible myocardial ischemia or infarction, and to assess ventricular function and viability. It is used when noninvasive functional assessment (perfusion under stress vs rest) or more detailed tissue characterization is needed (e.g., to guide revascularization decisions, assess unexplained cardiomyopathy, or evaluate ischemia in patients with nondiagnostic prior testing).",
+  "common_use_cases": [
+    "Evaluation of suspected coronary artery disease in a patient with intermediate pretest probability when SPECT or stress echo are equivocal or contraindicated",
+    "Assessment of inducible ischemia and myocardial perfusion prior to coronary revascularization in patients with prior abnormal noninvasive testing",
+    "Evaluation of myocardial viability and scar assessment in patients with ischemic cardiomyopathy and reduced EF being considered for revascularization",
+    "Assessment of chest pain with nondiagnostic ECG and inability to perform or poor quality prior stress imaging (e.g., obesity or poor acoustic windows for echo)",
+    "When a patient has contraindications to ionizing radiation or nuclear tracers and requires stress perfusion imaging"
+  ],
+  "example_scenarios": [
+    "A 62-year-old male with exertional chest pain and an intermediate pretest probability for CAD; prior nuclear stress test was indeterminate due to attenuation artifact — a pharmacologic stress CMR (75559) is ordered to evaluate inducible ischemia and guide management.",
+    "A 58-year-old female with ischemic cardiomyopathy (LVEF 30%), prior MI, and new worsening dyspnea — stress CMR with perfusion and viability sequences (75559) is performed to determine the amount of viable myocardium for possible revascularization.",
+    "A 70-year-old patient with chronic kidney disease who cannot receive iodinated CT contrast needs non-ionizing stress imaging for suspected CAD — stress MRI (75559) using a tailored protocol is performed with careful consideration of gadolinium use."
+  ],
+  "related_diagnoses": [
+    "I20.9 - Angina pectoris, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I21.9 - Acute myocardial infarction, unspecified",
+    "I50.9 - Heart failure, unspecified",
+    "R07.9 - Chest pain, unspecified"
+  ],
+  "billing_considerations": "75559 typically represents the stress component of a cardiac MRI study and often includes rest/stress comparison; do not duplicate-bill a separate rest-only cardiac MRI code if the stress study includes rest sequences. Many payers require documentation of medical necessity for stress imaging and prior authorization; verify payer-specific bundling rules for contrast agent supply or drug administration. Common denials arise from lack of documented indication for stress testing, failure to document the stress agent or protocol, or submission of redundant functional testing (e.g., billing stress nuclear and stress MRI for the same clinical episode without justification). Facilities and physicians must bill professional (26) and technical (TC) components appropriately when reporting separately. Check payer edits for unbundling of 75557/75559 — some carriers disallow reporting both for the same service.",
+  "documentation_requirements": "Medical record must include the clinical indication and reason for stress CMR, pre-test risk assessment, documentation of informed consent for stress (and for contrast if used), type and dose of stress agent (e.g., adenosine, regadenoson, dobutamine) or exercise details, vital signs/monitoring during stress, imaging sequences obtained (stress and rest), comparison images if performed, quantitative results (LVEF, wall motion abnormalities, perfusion defects, scar/late gadolinium enhancement if obtained), final impression with correlation to clinical question, and any complications or adverse reactions.",
+  "common_modifiers": [
+    "26 - Professional component (when physician interprets and bills separately)",
+    "TC - Technical component (when facility or imaging center bills equipment/staffing separately)",
+    "59 - Distinct procedural service (rare; only when another unrelated procedure was performed same day and documentation supports distinctness)",
+    "QS or GZ - (payer-specific modifiers for services not related to other imaging components; check local Medicare/contractor rules)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require documentation of medical necessity and typically expect stress cardiac imaging only when clinically indicated; repeat stress CMRs are usually limited — payers often require an interval change in clinical status or specific justification for repetition (no routine repeat within 3–12 months without new symptoms or treatment change). Prior authorization is frequently required for stress MRI; verify local coverage determinations for specific frequency or clinical criteria.",
+  "typical_settings": [
+    "Hospital outpatient radiology/cardiology imaging centers",
+    "Freestanding outpatient imaging centers with MRI capability",
+    "Academic medical centers and hospital-based cardiac MRI programs",
+    "Large cardiology practices with access to MRI facilities (physician professional component billing)"
+  ]
+}

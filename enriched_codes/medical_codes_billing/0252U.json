@@ -1,0 +1,39 @@
+{
+  "code": "0252U",
+  "short_description": "Ftl aneuploidy str alys dna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0252U is a proprietary laboratory analysis (PLA) code for a cell-free DNA (cfDNA)–based fetal aneuploidy screening test performed on maternal plasma. It specifically represents a laboratory assay that analyzes fetal-derived DNA fragments in maternal blood to screen for common fetal chromosomal aneuploidies (for example, trisomies 21, 18, 13) and, depending on the specific assay, may include sex chromosome aneuploidies or selected microdeletions.",
+  "clinical_context": "This test is used in prenatal care to noninvasively screen pregnancies for chromosomal abnormalities using maternal blood (typically from about 9–10 weeks gestation onward). It is intended as a screening tool (not diagnostic) to stratify risk: a high-risk (positive) result prompts counseling and consideration of diagnostic testing such as chorionic villus sampling or amniocentesis. Indications commonly include advanced maternal age, abnormal serum or ultrasound screening results, prior pregnancy with aneuploidy, or patient-requested enhanced screening.",
+  "common_use_cases": [
+    "Pregnant patient ≥35 years seeking noninvasive screening for trisomies",
+    "Patient with a positive first‑trimester combined serum screen requesting cfDNA testing for confirmation of risk",
+    "Ultrasound finding (eg, increased nuchal translucency) prompting noninvasive aneuploidy screening",
+    "Pregnant patient with prior pregnancy affected by a chromosomal anomaly requesting screening",
+    "Routine cfDNA screening for aneuploidy in singleton pregnancies where payer policy allows"
+  ],
+  "example_scenarios": [
+    "A 38-year-old woman at 11 weeks' gestation requests noninvasive prenatal screening for trisomy 21; the clinician orders the cfDNA assay (0252U) on maternal plasma.",
+    "A 30-year-old woman has a positive first‑trimester combined screen; provider orders a cfDNA aneuploidy screening (0252U) to better estimate the risk prior to considering diagnostic amniocentesis.",
+    "Ultrasound at 12 weeks demonstrates increased nuchal translucency; provider orders cfDNA testing (0252U) to screen for possible chromosomal aneuploidy while planning further diagnostic evaluation."
+  ],
+  "related_diagnoses": [
+    "Encounter for antenatal screening for chromosomal anomalies (Z36.4) or documented indication such as:",
+    "Suspected fetal chromosomal abnormality / maternal care for (suspected) fetal chromosomal abnormality (O35.0 series)",
+    "Advanced maternal age (maternal age ≥35 years) or high‑risk pregnancy due to maternal age",
+    "Positive/abnormal first‑trimester/second‑trimester serum screen or abnormal fetal ultrasound findings (e.g., increased nuchal translucency)"
+  ],
+  "billing_considerations": "0252U is a PLA (proprietary laboratory) code and should be billed by the performing laboratory. Check payer policy because coverage varies: many commercial plans and Medicaid have specific medical‑necessity criteria (eg, advanced maternal age, abnormal screening/ultrasound, previous affected pregnancy) and some permit testing in average‑risk pregnancies only under certain circumstances. This is a screening test — a positive result should lead to diagnostic confirmation; do not report diagnostic procedure codes as a substitute. Common denials arise from lack of documented medical necessity, incorrect ordering provider documentation, wrong patient gestational age, bundling issues when another cfDNA or overlapping analyte code was submitted for the same pregnancy, or missing CLIA/licensure information. CPT modifiers for technical/professional components may not be appropriate if the performing lab bills as a single entity; check payer guidance for use of modifier -90 (reference lab) or -91 (repeat test) if applicable. Do not bill multiple cfDNA PLA codes for the same specimen/pregnancy unless separate, distinct assays were legitimately performed and supported by documentation.",
+  "documentation_requirements": "Medical record should document: gestational age at time of draw (weeks), clinical indication for testing (eg, maternal age, abnormal serum screen, ultrasound findings, prior affected pregnancy, or patient request), signed informed consent or counseling note indicating testing is screening (not diagnostic) and plan for confirmatory testing if positive, ordering provider name and signature, date/time of specimen collection, lab requisition with test name, and the lab result report with method used. Keep documentation of payer-specific prior authorization if required. If testing repeated or reflex testing performed, document the reason and timing.",
+  "common_modifiers": [
+    "Modifier -90 (Reference laboratory) — used by some providers when a specimen is sent to an outside/reference lab (payer-dependent; many payers discourage/deny this modifier)",
+    "Modifier -91 (Repeat clinical diagnostic laboratory test) — when an exact repeat of the same test is performed on the same patient within a short time period (use per payer rules)",
+    "Modifier -TC / -26 — generally not used when the performing laboratory bills the PLA as a single global service; only use if the professional/technical components are explicitly separated and allowed by the payer"
+  ],
+  "frequency_limitations": "Many payers limit cfDNA aneuploidy screening to once per pregnancy or once per indication (eg, one screen in the first trimester) unless there is a new, documented clinical reason to repeat. Payers often require that testing occur after a minimum gestational age (commonly ≥9–10 weeks). Commercial plans and Medicaid vary widely on coverage for average‑risk women; prior authorization is commonly required. Because this is a screening assay, recurrent testing without new clinical indication is often denied as not medically necessary.",
+  "typical_settings": [
+    "Outpatient prenatal clinic / obstetrics (ordering provider) with specimen sent to reference laboratory",
+    "Independent clinical reference laboratory performing the assay (billing laboratory)",
+    "Hospital outpatient laboratory or hospital outpatient department (specimen collection and send‑out)",
+    "OB/GYN office or maternal-fetal medicine clinic (phlebotomy and ordering)"
+  ]
+}

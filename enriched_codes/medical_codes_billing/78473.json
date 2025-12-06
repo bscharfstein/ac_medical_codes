@@ -1,0 +1,39 @@
+{
+  "code": "78473",
+  "short_description": "Gated heart multiple",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78473 is an add‑on nuclear medicine code used to report each additional gated (multiple gated acquisition, MUGA) ventricular function study performed in the same encounter/session in conjunction with the primary gated heart study (report the primary code 78472 for the first study). It covers acquisition and quantitative analysis of additional gated blood‑pool imaging studies to assess ventricular function or wall motion beyond the initial study.",
+  "clinical_context": "Gated blood‑pool (MUGA) studies measure left and/or right ventricular ejection fraction and wall motion using radionuclide imaging. They are performed to evaluate cardiac function in patients with suspected or known cardiomyopathy, to quantify systolic function before and during cardiotoxic chemotherapy, to assess ventricular function after myocardial infarction, or when echocardiography is indeterminate. This code documents additional gated acquisitions obtained during the same session (for example, rest and stress or serial gated studies).",
+  "common_use_cases": [
+    "Baseline and follow‑up LVEF monitoring in a patient receiving potentially cardiotoxic chemotherapy (e.g., doxorubicin) where multiple gated acquisitions are obtained in the same visit",
+    "Rest and post‑stress gated ventricular function studies performed during a single nuclear cardiology session where more than one gated acquisition is required",
+    "Serial gated acquisitions to quantify left ventricular ejection fraction pre‑ and post‑therapeutic intervention (e.g., before and after initiation of heart failure therapy) during the same appointment"
+  ],
+  "example_scenarios": [
+    "A 56‑year‑old woman starting doxorubicin chemotherapy receives a baseline MUGA scan with gated acquisitions at rest and an additional gated acquisition for reproducibility — the first gated study reported with the primary code and the second as 78473 (add‑on).",
+    "A 72‑year‑old man with ischemic cardiomyopathy undergoing a nuclear stress test has a gated acquisition at rest and another gated acquisition after pharmacologic stress; the post‑stress gated study is reported using 78473 in addition to the primary gated study code.",
+    "A 65‑year‑old hospitalized patient with an acute MI has an initial gated blood‑pool study and, later the same day, a repeat gated acquisition to evaluate changes in ventricular performance; the repeat study is reported with 78473 (with the primary code for the first study)."
+  ],
+  "related_diagnoses": [
+    "I50.9 – Heart failure, unspecified",
+    "I21.9 – Acute myocardial infarction, unspecified",
+    "I25.10 – Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I42.0 – Dilated cardiomyopathy",
+    "Z51.11 – Encounter for antineoplastic chemotherapy (monitoring cardiac function during chemotherapy)"
+  ],
+  "billing_considerations": "78473 is an add‑on code and should never be reported alone; it must be billed only in conjunction with the primary gated ventricular function code (e.g., 78472) for the first study. Confirm payer-specific policies—some payers limit the number of gated studies allowed per encounter or require rationale for multiple acquisitions. Report TC and 26 modifiers as appropriate (technical vs professional component). Common denials occur when 78473 is submitted without the primary code, when medical necessity for additional gated studies is not documented, or when bundling edits indicate the additional acquisition is part of the primary service. Check local coverage determinations (LCDs) for chemotherapy monitoring frequency rules and documentation expectations.",
+  "documentation_requirements": "Record the clinical indication for multiple gated studies (e.g., baseline chemo monitoring, rest and post‑stress comparison, change in clinical status), signed interpretive report with quantitative results (LVEF, RVEF if measured), radionuclide agent and dose, acquisition parameters, time stamps for each gated acquisition, comparison to prior studies when available, and the reporting physician’s signature. Ensure documentation clearly links the additional gated acquisition(s) to the primary study and justifies medical necessity.",
+  "common_modifiers": [
+    "26 — Professional component (interpretation) when physician component billed separately",
+    "TC — Technical component when only equipment/technical portion billed",
+    "59 — Distinct procedural service, only when an additional procedure is separately identifiable and payer requires a distinct‑service modifier (use cautiously and per payer rules)",
+    "QW/QS — (if applicable per payer) for certain diagnostic radiopharmaceutical services (check payer policy before use)"
+  ],
+  "frequency_limitations": "There is no universally fixed CPT frequency limit for 78473; payers require medical necessity for each additional gated acquisition. Medicare and many commercial payers will accept repeat or additional gated studies when clinically indicated (e.g., baseline and periodic chemo monitoring, acute change in clinical status). Review local coverage determinations (LCDs) and payer medical policy for specific interval restrictions (some payers require documentation to justify repeats within short timeframes).",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine or cardiology imaging department",
+    "Freestanding nuclear cardiology / imaging center",
+    "Hospital inpatient setting (when performed for inpatient management)",
+    "Physician office with onsite nuclear medicine capability or contracted imaging services"
+  ]
+}

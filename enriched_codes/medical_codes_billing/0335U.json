@@ -1,0 +1,39 @@
+{
+  "code": "0335U",
+  "short_description": "Rare ds whl gen seq feta",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0335U describes whole genome sequencing (WGS) of fetal genomic DNA performed to detect rare genetic variants and structural changes underlying suspected Mendelian or other rare fetal disorders. The code covers sequencing, primary bioinformatic processing, variant calling, and clinical interpretation specifically directed at fetal samples (for example, amniotic fluid or chorionic villus sampling) to aid prenatal diagnosis and management.",
+  "clinical_context": "This test is used in the prenatal setting when standard cytogenetic tests (karyotype, chromosomal microarray) are non-diagnostic or when a broad, hypothesis-free genomic evaluation is required because of multiple congenital anomalies on ultrasound, rapidly progressive fetal disease, or a strong family history of an inherited disorder. Results can change pregnancy management, guide counseling about prognosis and recurrence risk, and inform perinatal planning.",
+  "common_use_cases": [
+    "Fetus with multiple structural anomalies on ultrasound where chromosomal microarray and karyotype are negative or inconclusive",
+    "Recurrent pregnancy losses or previous child with an undiagnosed genetic disorder prompting fetal genomic evaluation",
+    "Suspected monogenic disorder in the fetus suggested by family history or phenotype that is not explained by targeted testing",
+    "Unexplained severe fetal growth restriction or neurodevelopmental malformations where broad genomic analysis is clinically indicated"
+  ],
+  "example_scenarios": [
+    "A 22-week anatomy ultrasound shows ventriculomegaly and cardiac defects. Maternal serum screening and CMA/karyotype are normal. Amniocentesis with whole genome sequencing is ordered (0335U) to search for a causative rare genetic variant.",
+    "Parents with a previously affected child with a suspected autosomal recessive syndrome present in a subsequent pregnancy with abnormal fetal limb development on ultrasound. CVS is performed and WGS (0335U) is requested to attempt definitive prenatal molecular diagnosis.",
+    "A fetus presents with severe skeletal dysplasia on ultrasound. Rapid WGS from amniotic fluid is ordered to identify a pathogenic variant that could alter delivery planning and neonatal management."
+  ],
+  "related_diagnoses": [
+    "O35.0XX0 - Maternal care for (suspected) malformation of fetus (used generically for fetal anomaly evaluation)",
+    "O28.89 - Other specified abnormal findings of antenatal screening of mother (e.g., abnormal prenatal screening results prompting further testing)",
+    "Q90.9 - Down syndrome, unspecified (example of chromosomal abnormality often initially screened, though WGS targets rare monogenic causes)",
+    "Q04.9 - Congenital malformation of brain, unspecified (example phenotype that may prompt genomic testing)",
+    "Q78.8 - Other specified congenital malformation syndromes affecting multiple systems (represents multisystem anomalies prompting WGS)"
+  ],
+  "billing_considerations": "0335U is a Category III / clinical laboratory service code for advanced genomic testing; payer coverage is variable and many payers consider WGS investigational unless strict clinical criteria are met. Common payer requirements include prior authorization, documentation of failed or non-diagnostic first-tier testing (karyotype/CMA), and evidence of genetic counseling. Do not bill 0335U together with other broad sequencing codes for the same specimen (duplicate billing). Be aware of local coverage articles and molecular pathology policies—some payers will only reimburse exome sequencing (CPT 81415/81416) under certain conditions or require stepwise testing. Frequent denials arise from lack of documented medical necessity, incomplete documentation of prior testing, missing informed consent/genetic counseling, or incorrect use of professional/technical component modifiers.",
+  "documentation_requirements": "Medical record should include: 1) clear clinical indication and description of fetal findings (e.g., ultrasound abnormalities), 2) gestational age and sample type (amniocentesis/CVS), 3) results of prior genetic tests (karyotype, CMA, targeted panels) with dates, 4) evidence of pre-test genetic counseling and informed consent discussing scope of WGS and possible incidental findings, 5) ordering provider’s rationale for WGS and how results will affect management, and 6) final laboratory report with methodology, variant classification, and clinical interpretation.",
+  "common_modifiers": [
+    "26 - Professional component: use if billing separately for interpretation by a physician or laboratory director when payer requires split billing (rare for most reference lab WGS services)",
+    "TC - Technical component: use if billing only the technical (sequencing) portion when interpretation is billed separately",
+    "59 - Distinct procedural service: may be used when another unrelated procedure is billed same day and documentation supports distinct services (use cautiously per payer rules)"
+  ],
+  "frequency_limitations": "Many payers limit WGS to once per pregnancy or once per clinical indication; policies often require prior negative/ non-diagnostic karyotype and chromosomal microarray before approving WGS. Medicare and commercial plans may require documented medical necessity and prior authorization; repeat testing is generally denied unless there is a new clinical development or testing methodology change that justifies repeat WGS.",
+  "typical_settings": [
+    "Maternal-fetal medicine (MFM) clinics associated with tertiary care centers",
+    "Hospital outpatient clinics and prenatal diagnostic centers",
+    "Reference/central molecular genetics laboratories (testing performed by specialized labs after specimen referral)",
+    "Academic medical centers providing advanced prenatal genetics services"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "code": "0438U",
+  "short_description": "Rx metab advrs vrnt alys 33",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0438U is a proprietary/molecular laboratory (HCPCS U-code) for a multi-gene pharmacogenomic panel that analyzes 33 genes associated with drug metabolism and adverse drug response. The test identifies germline genetic variants (single nucleotide variants, small indels and/or copy-number changes as specified by the performing laboratory) that influence drug selection and dosing to reduce the risk of adverse drug events and improve therapeutic efficacy.",
+  "clinical_context": "Pharmacogenomic testing is performed to predict a patient’s metabolic phenotype and susceptibility to adverse drug reactions or therapeutic failure for medications metabolized by enzymes or transported by proteins encoded by the assessed genes. It is used in personalized medicine across psychiatry, cardiology, pain management, oncology supportive care and primary care to inform initial drug choice, dosing, and when unexplained prior drug intolerance has occurred.",
+  "common_use_cases": [
+    "Pre-emptive pharmacogenomic screening for patients with polypharmacy or at high risk for drug–gene interactions before initiating multiple chronic medications",
+    "Guiding antidepressant selection and dosing in patients with major depressive disorder or anxiety disorders to reduce trial-and-error prescribing",
+    "Guiding anticoagulant/antiplatelet therapy (e.g., warfarin, clopidogrel) when genetic variants affect drug metabolism or activation",
+    "Evaluating patients with a history of unexplained adverse drug reactions or treatment failures suspected to be pharmacogenomic in origin"
+  ],
+  "example_scenarios": [
+    "A 55-year-old patient with recurrent major depressive disorder who failed two SSRIs — the clinician orders the 33-gene pharmacogenomic panel to identify variants (CYP2D6, CYP2C19, etc.) that could explain poor response or risk of adverse effects and to guide selection of the next antidepressant.",
+    "An elderly patient on multiple chronic medications is about to start a new antiplatelet for coronary artery disease; clinician orders the panel to evaluate CYP2C19 status to assess clopidogrel activation and consider alternative therapy if a loss-of-function allele is detected.",
+    "A patient experienced severe adverse effects after a prior analgesic/opioid exposure; the multi-gene panel is ordered to assess metabolic genes (e.g., CYP2D6) and transporter variants to inform safer pain management options."
+  ],
+  "related_diagnoses": [
+    "Z13.79 - Encounter for other genetic and chromosomal screening (pre-emptive pharmacogenomic testing)",
+    "F32.9 - Major depressive disorder, single episode, unspecified (psychotropic medication guidance)",
+    "I48.91 - Unspecified atrial fibrillation (anticoagulant/antiplatelet pharmacogenomics)",
+    "T88.7XXA - Unspecified adverse effect of drug or medicament, initial encounter (evaluation after adverse drug reaction)",
+    "Z79.01 - Long term (current) use of anticoagulants (ongoing management/monitoring)"
+  ],
+  "billing_considerations": "0438U is a temporary/proprietary molecular test code; coverage and reimbursement are payer-specific. Prior authorization is commonly required and many payers require documentation of medical necessity (e.g., history of adverse reaction, medication change, or indication tied to actionable genes). Common denial reasons include lack of medical necessity documentation, using the code without payer-specific recognition of the U-code, billing duplicate tests (same gene content reported separately), or missing CLIA certification details. Do not report this U-code concurrently with other codes that describe the identical gene content/result (avoid duplicate billing). Check Medicare Administrative Contractor (MAC) and commercial payer policies and laboratory-specific billing guidance for bundling, allowed place-of-service, and reimbursement rates.",
+  "documentation_requirements": "Medical record must document: clinical indication and rationale for testing (specific medications or adverse reactions targeted), relevant medication history and current drug list, signed informed consent if required by state or payer, ordering provider identity and clinical interpretation request, specimen type and date/time of collection, and the laboratory report including genes tested, methodology, analytic sensitivity/specificity, detected variants with classification and interpretation, recommended therapeutic implications, and CLIA/CAP certification of the performing lab.",
+  "common_modifiers": [
+    {
+      "modifier": "90",
+      "when_to_apply": "Reference laboratory — used when the performing laboratory bills separately and the test was sent to an outside/reference lab (payer rules vary)."
+    },
+    {
+      "modifier": "91",
+      "when_to_apply": "Repeat clinical diagnostic laboratory test — when the exact same test is repeated on the same patient for confirmation or monitoring within a short interval (use per payer rules)."
+    },
+    {
+      "modifier": "59",
+      "when_to_apply": "Distinct procedural service — rarely used; only when a separately identifiable service is performed on the same day and supported by documentation (use cautiously and with payer guidance)."
+    }
+  ],
+  "frequency_limitations": "Frequency/coverage limits vary by payer. Many payers allow testing once per lifetime or once per major medication class unless a clinical change or new medication makes retesting medically necessary. Medicare/local coverage determinations and commercial policies may specify indicated diagnoses, documentation, or step-therapy prerequisites; prior authorization is common. Repeat testing is rarely covered unless there is a clear clinical reason (e.g., new gene content, prior indeterminate result, or change in clinical status).",
+  "typical_settings": [
+    "Outpatient physician offices (specimen collection with testing performed at a reference laboratory)",
+    "Independent/contract reference clinical laboratories and specialty molecular diagnostic labs",
+    "Hospital outpatient laboratories that send specimens to a performing lab",
+    "Genetics or pharmacogenomics clinics and ambulatory specialty clinics (psychiatry, cardiology, pain management)"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "0612U",
+  "short_description": "Onc lvr alys >1000 mr cfdna",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0612U is a proprietary laboratory (\"U-code\") for an oncology-focused circulating cell-free DNA (cfDNA) assay intended to analyze tumor-derived DNA related to liver malignancy. The shorthand \">1000 MR cfDNA\" in the descriptor indicates the assay reports results using an internal quantitative threshold (often expressed as read counts or molecular reads) rather than describing a procedure-type CPT; it is billed as a distinct molecular laboratory test performed by a CLIA-certified reference laboratory.",
+  "clinical_context": "This test is used in the oncologic management of patients with primary hepatic malignancies (e.g., hepatocellular carcinoma) or liver metastases (most commonly from colorectal, neuroendocrine, or breast primaries). It assists with noninvasive detection of tumor-derived mutations, estimation of tumor burden, monitoring treatment response, detecting emerging resistance mutations, and surveillance for recurrence when tissue biopsy is impractical or risky. Results are interpreted in conjunction with imaging, pathology, and clinical course.",
+  "common_use_cases": [
+    "Baseline molecular profiling for patients with known liver metastases when tissue biopsy is unavailable or insufficient",
+    "Monitoring systemic therapy response in metastatic colorectal cancer with predominant liver disease using serial cfDNA measurements",
+    "Post-operative surveillance after hepatic metastasectomy or ablation to detect molecular evidence of residual disease or early recurrence",
+    "Identification of acquired resistance mutations in a patient on targeted therapy when progressive disease is suspected"
+  ],
+  "example_scenarios": [
+    "A 62-year-old with metastatic colorectal cancer and multiple bilobar liver metastases cannot undergo repeat liver biopsy; the oncologist orders the cfDNA liver-focused assay (0612U) to identify actionable RAS/NRAS or BRAF mutations to guide systemic therapy.",
+    "A 55-year-old with hepatocellular carcinoma on systemic immunotherapy has rising tumor markers and equivocal imaging; serial cfDNA assay (0612U) is ordered to assess increasing tumor-derived cfDNA burden and look for resistance variants.",
+    "A 48-year-old who underwent hepatic metastasectomy for colorectal cancer has normal imaging at 3 months but elevated tumor markers; physician orders the cfDNA assay (0612U) to detect molecular recurrence earlier than radiographic changes."
+  ],
+  "related_diagnoses": [
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct",
+    "C22.0 - Hepatocellular carcinoma",
+    "C18.9 - Malignant neoplasm of colon, unspecified (common primary for liver metastases)",
+    "Z85.038 - Personal history of malignant neoplasm of large intestine (surveillance context)",
+    "K76.9 - Liver disease, unspecified (when used in differential diagnostic evaluation)"
+  ],
+  "billing_considerations": "0612U is a proprietary/molecular diagnostic code and payers treat it variably: many commercial insurers and Medicare contractors will require specific medical necessity documentation, prior authorization, or may adjudicate payment under miscellaneous laboratory benefit rules. Because it is a unique 'U' code, reimbursement may be denied or limited if the payer considers the assay investigational or if a similar molecular test was already billed (potential bundling). Common denials arise from: lack of a documented relevant diagnosis, failure to show why tissue testing was not feasible/insufficient, testing performed too frequently without new clinical indication, or absence of prior authorization when required. Facilities should verify payer policy for molecular diagnostics and submit the exact test name/manufacturer and specimen/CLIA information on the claim when allowed.",
+  "documentation_requirements": "Essential documentation to support billing includes: a signed test order specifying the clinical indication, relevant clinical notes describing the diagnosis and reason for noninvasive cfDNA testing (e.g., biopsy contraindicated or insufficient tissue), recent imaging/pathology reports if available, prior treatments and why repeat tissue testing is not feasible, date/time of specimen collection and shipping, the laboratory's report with quantitative results and interpretation, and any prior authorization or pre-certification correspondence if required by the payer.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: use when the performing lab is an external CLIA-certified reference laboratory billing through a different entity",
+    "91 - Repeat clinical diagnostic laboratory test: use when the identical test is repeated on the same day for verification (document clinical rationale — payer policies vary)",
+    "Q0 - Investigational clinical service provided in the context of a clinical research study: apply when the test is part of an approved clinical trial and payer policy allows the modifier"
+  ],
+  "frequency_limitations": "Payers commonly impose frequency controls and medical necessity criteria for high-cost molecular assays; typical policies limit testing to baseline and then at clinically justified intervals (e.g., upon disease progression, treatment change, or suspected recurrence). Medicare contractor/local coverage determinations (LCDs) and commercial policies differ — some payers require prior authorization or limit coverage to specific diagnoses or clinical scenarios. Always check the individual payer LCD/NCD and commercial medical policy before ordering.",
+  "typical_settings": [
+    "Reference/central molecular laboratory (CLIA-certified, CAP-accredited)",
+    "Hospital outpatient laboratory with specimen sent to reference lab",
+    "Oncology clinic/physician office (specimen collection, with testing performed at external lab)",
+    "Academic medical center molecular pathology laboratory"
+  ]
+}

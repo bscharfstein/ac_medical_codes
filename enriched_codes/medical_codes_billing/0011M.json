@@ -1,0 +1,48 @@
+{
+  "code": "0011M",
+  "short_description": "Onc prst8 ca mrna 12 gen alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0011M is a proprietary molecular diagnostic (PLA) code describing a prostate cancer gene expression assay that measures mRNA expression of a 12-gene panel using extracted tumor tissue and applies an algorithm to generate a genomic prostate score. The result is reported as a numerical score used to quantify tumor biology and estimate risk of adverse pathology or disease progression to inform management decisions for localized prostate cancer.",
+  "clinical_context": "This assay is performed for men with newly diagnosed localized prostate cancer (typically low- or favorable-intermediate risk) to improve risk stratification beyond conventional clinical and pathologic factors (PSA, clinical stage, Gleason/Grade Group). The genomic score helps clinicians and patients decide between active surveillance and definitive therapy (surgery or radiation) and may influence the intensity of follow-up or adjuvant treatment planning. It is not intended for assessment of metastatic disease or as a screening test.",
+  "common_use_cases": [
+    "Newly diagnosed prostate cancer (biopsy-proven) with Gleason 3+3 (Grade Group 1) or Gleason 3+4 (Grade Group 2) where active surveillance vs definitive treatment is being considered.",
+    "Risk stratification after diagnostic biopsy when clinical features are discordant (e.g., low PSA but higher-risk histology) to guide treatment planning.",
+    "Preoperative counseling to estimate likelihood of adverse pathology at prostatectomy (extraprostatic extension, seminal vesicle invasion) to inform surgical planning.",
+    "Adjunct to shared decision-making in intermediate-risk patients to decide on escalation (adjuvant therapy) vs observation."
+  ],
+  "example_scenarios": [
+    "62-year-old male with PSA 6.1 ng/mL and biopsy Gleason 3+3 in 2 of 12 cores; patient and urologist request additional genomic risk information to decide whether active surveillance is appropriate — 0011M ordered on biopsy tissue.",
+    "68-year-old male with PSA 9.0 ng/mL, clinical T2a, biopsy Gleason 3+4 in multiple cores; genomic 12-gene assay performed to help decide between radical prostatectomy and radiation with androgen deprivation therapy.",
+    "59-year-old male with borderline clinical findings (small volume 3+3 disease but high PSA density); physician orders the 12-gene prostate mRNA algorithm to refine risk estimate prior to recommending definitive therapy."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "Z12.5 - Encounter for screening for malignant neoplasm of prostate (when used in screening/diagnostic evaluation contexts)",
+    "R97.20 - Elevated prostate specific antigen [PSA] (unspecified) (as reason for diagnostic workup)",
+    "Z85.46 - Personal history of malignant neoplasm of prostate (when assessing risk after prior treated disease)",
+    "N40 - Benign prostatic hyperplasia (BPH) (occasionally used when documenting prostate-related symptoms leading to evaluation)"
+  ],
+  "billing_considerations": "0011M is a PLA (proprietary laboratory analysis) molecular pathology code; it is typically billed by the performing CLIA-certified reference laboratory. Check payer-specific policies — many commercial plans require prior authorization and specific clinical indications (e.g., Gleason/GG criteria) and Medicare/Medicare Advantage coverage varies by contractor and local coverage determinations. Common denials occur for lack of documentation of prostate cancer diagnosis, use in metastatic disease, absence of biopsy tissue source, or missing evidence that test results would impact management. Avoid billing duplicate genomic tests for the same clinical decision; when multiple molecular assays are performed on the same specimen, some payers may bundle or deny as redundant. Do not append professional/technical component modifiers unless the payer specifically requires them; some payers accept modifier -90 (reference lab) if physician billing systems require it — confirm payer guidance. Be aware of correct payer-specific pricing for PLA codes, and do not substitute generic codes (e.g., 81479/81599) without documenting why the proprietary test is not available.",
+  "documentation_requirements": "Medical record must include: indication for the test (diagnosis and clinical question), biopsy or surgical pathology report identifying tissue source and tumor presence, PSA value(s), Gleason score/Grade Group and clinical stage, documentation that test results will influence treatment decisions (e.g., active surveillance vs definitive therapy), signed test order/requisition, and final laboratory report with numeric genomic score and interpretation. Retain reports showing CLIA-certified performing laboratory and date of specimen collection/receipt. Prior authorization documentation should be retained when required by payer.",
+  "common_modifiers": [
+    {
+      "modifier": "90",
+      "when_to_use": "Reference (outside) laboratory; used on physician or facility claims when the test is performed by another laboratory and payer requires this modifier. Not universally accepted — verify payer policy."
+    },
+    {
+      "modifier": "91",
+      "when_to_use": "Repeat clinical diagnostic laboratory test; used if an identical test is repeated on the same patient on the same day for quality controls or confirmatory testing per payer rules."
+    },
+    {
+      "modifier": "59",
+      "when_to_use": "Distinct procedural service; rarely applicable for molecular lab tests but may be used if another unrelated procedure is performed the same day and payer requires separation—use with caution and supporting documentation."
+    }
+  ],
+  "frequency_limitations": "Most payers limit use to a single test at initial diagnosis or biopsy and consider repeat testing not medically necessary unless there is a new, documented clinical change (e.g., new biopsy after interval progression). Prior authorization often specifies allowable clinical scenarios and frequency; Medicare contractor policies vary and some may consider the test investigational or limited to certain indications. Always verify payer-specific medical necessity criteria before ordering.",
+  "typical_settings": [
+    "Independent/reference molecular diagnostic laboratories (most common)",
+    "Hospital outpatient laboratory with molecular pathology services",
+    "Specialty urology clinics that send specimens to reference labs (ordering location)",
+    "Academic medical centers with in-house validated molecular pathology labs"
+  ]
+}

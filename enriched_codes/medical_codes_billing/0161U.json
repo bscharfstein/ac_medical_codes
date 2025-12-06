@@ -1,0 +1,40 @@
+{
+  "code": "0161U",
+  "short_description": "Pms2 mrna seq alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0161U is a proprietary laboratory analysis (PLA) code for PMS2 mRNA sequencing analysis. It represents sequencing-based evaluation of PMS2 transcript(s) to detect abnormal splicing, exon usage, or expression changes attributable to pathogenic variants (including deep intronic/splice-altering variants) that may not be detectable by routine genomic DNA testing. The test is typically performed on patient-derived RNA (blood or tumor) and reported as a molecular diagnostic result by a CLIA-certified laboratory.",
+  "clinical_context": "PMS2 is one of the DNA mismatch repair (MMR) genes implicated in Lynch syndrome and MMR-deficient tumors; mRNA sequencing is used when DNA-based testing (germline or tumor DNA sequencing) is inconclusive or when immunohistochemistry (IHC) shows loss/reduction of PMS2 protein but no pathogenic DNA variant is identified. The test helps clarify the functional consequence of suspected splice-site or deep intronic variants, supports diagnosis of hereditary cancer predisposition (Lynch syndrome), and can inform cancer surveillance, cascade testing of relatives, and therapeutic decisions in MMR-deficient cancers (e.g., eligibility for immunotherapy in some contexts).",
+  "common_use_cases": [
+    "Patient with colorectal or endometrial cancer showing isolated loss of PMS2 on IHC but negative or inconclusive germline DNA sequencing for PMS2 variants.",
+    "Suspected splice-site or intronic variant of uncertain significance (VUS) in PMS2 identified on DNA testing where RNA analysis is needed to determine effect on splicing.",
+    "Family with multiple early-onset colorectal/endometrial cancers where prior DNA testing was nondiagnostic and further functional testing for PMS2 is clinically indicated.",
+    "Tumor with microsatellite instability-high (MSI-H) or loss of MMR by IHC when additional molecular characterization is needed to determine germline vs somatic cause."
+  ],
+  "example_scenarios": [
+    "A 42-year-old woman with endometrial carcinoma has IHC showing isolated loss of PMS2; germline panel testing returns no pathogenic PMS2 DNA variants. Provider orders PMS2 mRNA sequencing (0161U) to detect aberrant splicing that would confirm a germline pathogenic effect.",
+    "A 35-year-old man with early-onset colorectal cancer has a candidate intronic variant in PMS2 classified as VUS on DNA testing. RNA sequencing of PMS2 is performed to assess whether the variant causes exon skipping or cryptic splice site activation.",
+    "A patient with a strong family history of Lynch-syndrome–type cancers has prior negative DNA panel testing; tumor testing shows MMR deficiency limited to PMS2. PMS2 mRNA sequencing is ordered to pursue a functional diagnosis that would enable cascade testing of relatives."
+  ],
+  "related_diagnoses": [
+    "Z15.01 (Genetic susceptibility to malignant neoplasm of gastrointestinal tract)",
+    "Z80.0 (Family history of malignant neoplasm of digestive organs)",
+    "C18.9 (Malignant neoplasm of colon, unspecified)",
+    "C54.1 (Malignant neoplasm of endometrium)",
+    "Z15.09 (Genetic susceptibility to other malignant neoplasm)"
+  ],
+  "billing_considerations": "0161U is a PLA (proprietary laboratory) code and must be billed by the performing CLIA-certified laboratory. Payers commonly require prior authorization and demonstration of medical necessity (e.g., prior IHC/MSI results, DNA test reports). Common denial reasons include lack of documentation of prior testing (IHC/MSI or DNA results), testing not being medically necessary (screening without indication), incorrect specimen type or quality, and billing by non-CLIA providers. Check payer-specific molecular pathology LCDs and coverage policies; some Medicare contractors require use of tiered molecular CPT codes or have local crosswalks rather than paying PLA codes. Ensure the ordering provider and billing entity meet payer requirements for genetic testing claims.",
+  "documentation_requirements": "Record of clinical indication and medical necessity (e.g., IHC showing loss of PMS2, MSI result, family history), prior relevant testing results (germline and tumor DNA sequencing, IHC, MSI), signed informed consent for genetic testing when required by payer or state law, specimen source and collection/handling documentation, and the laboratory report with methodology, limitations, and interpretation. For Medicare/Medicaid, retain any prior authorization or pre-certification documentation and documentation of why alternate tests were insufficient.",
+  "common_modifiers": [
+    "-59 (Distinct procedural service): Rarely used if multiple molecular tests are billed the same day and payer requires clarification that services are distinct; use cautiously and only if documentation supports distinctness.",
+    "-91 (Repeat clinical diagnostic laboratory test): Used only when an identical test is legitimately repeated on a new specimen or for technical reasons; payer-dependent and often scrutinized.",
+    "-90 (Reference laboratory): Occasionally used to indicate testing performed by a reference lab, but many payers (including Medicare) do not require or prefer -90—check payer policy.",
+    "Note: -26 and -TC are typically not applicable to standalone laboratory PLA codes because the laboratory service is generally a technical and professional integrated service billed by the performing lab."
+  ],
+  "frequency_limitations": "Coverage and frequency vary by payer; many payers limit testing to once per diagnostic episode or require new clinical justification for repeat testing. Medicare contractors and private insurers may require prior authorization and restrict testing to situations where prior DNA testing or IHC/MSI results indicate need. Repeating the same mRNA analysis without new indications is often denied.",
+  "typical_settings": [
+    "Independent CLIA-certified molecular reference laboratory (send-out testing)",
+    "Hospital or academic medical center molecular pathology laboratory",
+    "Oncology clinics or genetics clinics that collect specimens and send to a reference lab",
+    "Integrated health-system laboratories performing diagnostic genetic testing"
+  ]
+}

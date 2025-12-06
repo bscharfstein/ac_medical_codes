@@ -1,0 +1,39 @@
+{
+  "code": "0101U",
+  "short_description": "Hered colon ca do 15 genes",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0101U is an AMA Proprietary Laboratory Analyses (PLA) CPT U-code that represents a commercially developed multigene germline panel for hereditary colorectal cancer (analysis of 15 genes). The test uses sequence analysis (and where applicable deletion/duplication analysis) to detect pathogenic or likely pathogenic variants in genes associated with inherited colorectal cancer and polyposis syndromes.",
+  "clinical_context": "This assay is ordered when there is suspicion of a hereditary colorectal cancer syndrome (for example Lynch syndrome, familial adenomatous polyposis, MUTYH-associated polyposis, or other hereditary polyposis/CRC predisposition conditions). Results guide patient management (surveillance intervals, risk-reducing surgery, targeted therapy considerations in some cases) and enable cascade testing of at-risk relatives.",
+  "common_use_cases": [
+    "Patient diagnosed with colorectal cancer at a young age (typically <50 years) to evaluate for hereditary predisposition",
+    "Patient with multiple (adenomatous) colorectal polyps or polyposis phenotype to assess for APC, MUTYH, or other polyposis genes",
+    "Abnormal tumor testing (MSI-high or loss of MMR protein expression on IHC) prompting germline testing for Lynch syndrome genes",
+    "Strong family history of colorectal or related cancers (multiple first-/second-degree relatives) where multigene panel is indicated"
+  ],
+  "example_scenarios": [
+    "A 38-year-old man diagnosed with stage II colon adenocarcinoma. Tumor IHC shows loss of MLH1 and PMS2; germline 15-gene hereditary colorectal cancer panel (0101U) is ordered to evaluate for Lynch syndrome.",
+    "A 45-year-old woman with >20 adenomatous polyps on colonoscopy; clinician orders the 15-gene hereditary colorectal cancer panel to evaluate for APC, MUTYH, and other polyposis-related genes.",
+    "A 52-year-old whose mother and maternal aunt were both diagnosed with colon cancer before age 60; clinician orders multigene hereditary colorectal cancer testing to assess familial risk and need for cascade testing."
+  ],
+  "related_diagnoses": [
+    "Z15.09 - Genetic susceptibility to other malignant neoplasm (used when ordering due to known or suspected genetic susceptibility)",
+    "Z80.0 - Family history of malignant neoplasm of digestive organs (positive family history)",
+    "C18.9 - Malignant neoplasm of colon, unspecified (personal history of colon cancer prompting testing)",
+    "K63.5 - Polyp of colon (multiple polyps / polyposis phenotype)",
+    "D12.6 - Benign neoplasm of colon (adenomatous polyps as indication for hereditary testing)"
+  ],
+  "billing_considerations": "0101U is a PLA (U-code) tied to a proprietary commercial test; coverage and payment are payer- and policy-specific. Many payers require prior authorization and documentation of medical necessity (young age at diagnosis, number of polyps, pattern of family history, or abnormal tumor testing). Medicare contractors and commercial payers may have Local Coverage Determinations (LCDs) or Molecular Diagnostic policies that restrict coverage to cases meeting defined criteria; denial reasons commonly include lack of documented medical necessity, absence of genetic counseling or informed consent, duplicate testing (testing previously performed or testing with overlapping panels), and sending specimens to a non-CLIA lab. Do not bill a separate molecular pathology stacked code set if the PLA code defines the entire panel—using both may result in denials. Verify whether the performing/reference lab or ordering provider should bill; some payers require the performing CLIA laboratory to bill directly.",
+  "documentation_requirements": "Medical record must include: (1) a clearly stated clinical indication and medical necessity (personal history of early-onset CRC, polyposis, abnormal tumor MSI/IHC, or a compelling family history), (2) signed test order with specimen type and date of collection, (3) documentation of pre-test genetic counseling or informed consent for germline testing, (4) relevant family history/pedigree and prior tumor testing results if applicable, and (5) final laboratory report with methodology, genes tested, and variant interpretations (pathogenic/likely pathogenic/VUS) with recommendations and documentation of post-test counseling when actionable results are returned.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — used rarely if the ordering/billing provider is billing but testing was performed by an outside CLIA-certified lab; payer-specific and often discouraged when the performing lab should bill directly",
+    "91 (Repeat clinical diagnostic laboratory test) — if an identical test is legitimately repeated on the same patient and payer allows; use sparingly and document reason",
+    "59 (Distinct procedural service) — generally not applicable to laboratory panel codes but may be used in rare circumstances to indicate distinct services; verify payer policy"
+  ],
+  "frequency_limitations": "Many payers limit germline hereditary cancer panel testing to once per lifetime unless there is new clinical information, new technology that meaningfully increases diagnostic yield, or new family information. Insurers commonly require that tumor-based screening (MSI/IHC) be used as a triage in some cases (e.g., for Lynch) before germline testing, or otherwise require specific clinical criteria be met. Prior authorization is commonly required; always check the payer's molecular diagnostics policy/LCD for frequency and coverage criteria.",
+  "typical_settings": [
+    "Reference commercial genetic testing laboratories (test performed and billed by the CLIA lab)",
+    "Hospital outpatient setting and hospital-associated genetic counseling clinics (ordering and coordinating testing)",
+    "Academic medical center hereditary cancer clinics/genetics departments",
+    "Community physician offices (e.g., gastroenterology, oncology, or genetics) where testing is ordered (specimen sent to reference lab)"
+  ]
+}

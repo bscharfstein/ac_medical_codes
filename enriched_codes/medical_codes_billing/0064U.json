@@ -1,0 +1,41 @@
+{
+  "code": "0064U",
+  "short_description": "Antb tp total&rpr ia qual",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0064U is a laboratory (PLA/U) code that describes a qualitative immunoassay that simultaneously detects total treponemal antibodies (Treponema pallidum total antibody) and a rapid plasma reagin (RPR) component as part of a combined syphilis screening algorithm. The test reports qualitative (reactive/non-reactive) results for the treponemal and the nontreponemal (RPR) components and is intended for use as an initial screen or reflex combination in syphilis diagnosis and monitoring.",
+  "clinical_context": "This combined treponemal total antibody + RPR immunoassay is used in the evaluation and screening for syphilis. It supports diagnosis of active infection (when RPR is reactive) as well as past or treated infection (treponemal antibody positive with nonreactive RPR) and plays a role in prenatal screening, sexual health clinics, symptomatic evaluation of suspected syphilis (eg, genital lesions, rash), and public health screening campaigns. The combined format can streamline laboratory workflows by providing both treponemal and nontreponemal information in one assay or reflex algorithm.",
+  "common_use_cases": [
+    "Prenatal syphilis screening at first prenatal visit (and repeat in third trimester if indicated)",
+    "Initial STD clinic screening for patients at increased risk for sexually transmitted infections",
+    "Evaluation of a patient with signs/symptoms suggestive of syphilis (eg, chancre, secondary rash, unexplained neurologic or ocular symptoms)",
+    "Public health contact tracing and screening of persons exposed to a known syphilis case",
+    "Reflex testing when a treponemal screen is positive and an RPR is ordered automatically (or vice versa) to assess activity"
+  ],
+  "example_scenarios": [
+    "A 26-year-old pregnant woman at her first prenatal visit receives routine prenatal labs including a syphilis screen. The lab performs the combined treponemal total antibody and RPR immunoassay and bills 0064U to report the qualitative treponemal and RPR results.",
+    "A 32-year-old man presents to an STD clinic with a painless genital ulcer. The clinician orders syphilis testing; the reference lab performs the combined treponemal total antibody + RPR immunoassay (0064U) to provide both treponemal and nontreponemal results as part of the diagnostic workup.",
+    "A public health department screens contacts of a confirmed syphilis case. Because rapid throughput and both treponemal and RPR information are desired, the lab runs the combined immunoassay and bills 0064U for each specimen."
+  ],
+  "related_diagnoses": [
+    "A53.9 - Syphilis, unspecified",
+    "Z11.3 - Encounter for screening for infections with a predominantly sexual mode of transmission",
+    "Z20.2 - Contact with and (suspected) exposure to infections with a predominantly sexual mode of transmission",
+    "A50.- (congenital syphilis codes) when evaluating neonates for congenital infection",
+    "O98.8 or O98.89 (maternal infectious disease complicating pregnancy) — use pregnancy-specific codes as appropriate"
+  ],
+  "billing_considerations": "0064U is a PLA/U-type lab code and payer recognition varies; confirm whether the payer recognizes the specific U-code or requires use of alternate CPT or local lab codes. Some payers will bundle components if treponemal and nontreponemal tests are performed as part of a single algorithm — do not bill separately for individual treponemal or RPR tests if the combined assay covers both components unless payer policy allows. Common denial reasons: lack of medical necessity (screening without coverage criteria outside pregnancy/risk groups), missing or ambiguous order, failure to document pregnancy or risk status where required, or use of a nonrecognized U-code. If testing is performed at a reference laboratory, include appropriate reference-lab billing practices (modifier 90 if required by payer) and ensure labs are CLIA-certified.",
+  "documentation_requirements": "The medical record must include the clinician's lab order specifying the reason for testing (screening, symptomatic evaluation, prenatal care, exposure), patient demographics and pregnancy status when applicable, signs/symptoms or exposure history supporting medical necessity, specimen type and date/time of collection, the laboratory report with qualitative treponemal and RPR results and interpretation, and any reflex or confirmatory testing plans (eg, TP-PA, FTA-ABS) if applicable. Maintain CLIA certificate and lab method information in laboratory records as payers may request.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory service (when another lab performs the test and payer requires modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (for repeat testing on same date of service when clinically indicated; ensure documentation of reason)",
+    "59 - Distinct procedural service (rare for lab testing; use only if billing separate distinct services that meet payer criteria)",
+    "QW - CLIA-waived test modifier (only if the specific assay is CLIA-waived and payer requires this modifier)"
+  ],
+  "frequency_limitations": "Payers (including Medicare and Medicaid) may limit frequency based on screening guidelines: routine syphilis screening generally covered for pregnant patients at first prenatal visit and again in the third trimester/at delivery for high-risk or in high-prevalence areas; routine population screening frequencies for asymptomatic patients vary by payer and documented risk. Medical necessity documentation is required for repeat testing outside guideline-supported intervals or for confirmations/follow-up testing. Check individual payer policies for coverage of PLA/U codes and any specified frequency limits.",
+  "typical_settings": [
+    "Hospital outpatient laboratory / hospital reference lab",
+    "Independent/reference diagnostic laboratory",
+    "Public health clinics and STD clinics",
+    "Physician office or clinic laboratory (if CLIA-certified to perform the assay)"
+  ]
+}

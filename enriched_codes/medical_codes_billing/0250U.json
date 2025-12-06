@@ -1,0 +1,40 @@
+{
+  "code": "0250U",
+  "short_description": "Onc sld org neo dna 505 gene",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA 0250U describes a next-generation sequencing (NGS) based DNA panel assay performed on solid organ neoplasm (tumor) tissue that analyzes 505 cancer-related genes for somatic sequence variants, insertions/deletions, copy number alterations and selected structural rearrangements. The test is a comprehensive tumor genomic profiling service used to identify actionable, prognostic, or diagnostic molecular alterations to guide targeted therapy, clinical trial selection, or resistance mechanism evaluation.",
+  "clinical_context": "This assay is performed when molecular characterization of a solid tumor is needed to identify driver mutations, predictive biomarkers for targeted therapies or immunotherapies, and mechanisms of acquired resistance. It is used across many solid malignancies (lung, colorectal, breast, melanoma, etc.) to inform systemic therapy selection, eligibility for precision oncology clinical trials, and to refine prognosis/diagnosis when histology is ambiguous. Results should be integrated with pathology, clinical history, and prior molecular testing to guide patient management.",
+  "common_use_cases": [
+    "Initial molecular profiling of a newly diagnosed or metastatic solid tumor to identify actionable mutations for targeted therapy or clinical trial enrollment",
+    "Re-biopsy/re-testing of a tumor at progression to detect resistance mutations after targeted therapy",
+    "Comprehensive workup when multiple single-gene tests are negative or when a broad panel is more efficient than sequential single-gene testing",
+    "When tumor histology is atypical or when molecular results are needed to help refine tumor classification or prognosis",
+    "Testing to identify biomarkers that may predict response to immunotherapy (e.g., tumor mutational burden if reported by the panel)"
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with newly diagnosed metastatic lung adenocarcinoma: tissue is submitted for comprehensive tumor profiling (0250U) to detect EGFR, ALK, ROS1, BRAF and other actionable alterations to guide first-line targeted therapy.",
+    "A 55-year-old patient with metastatic colorectal cancer who progressed on anti-EGFR therapy: recurrent tumor biopsy submitted for 0250U to look for RAS, BRAF, and other secondary resistance mutations that would change systemic therapy.",
+    "A 48-year-old patient with metastatic melanoma previously negative on limited testing: broad 505-gene panel (0250U) ordered to identify rare actionable alterations and to consider eligibility for a genotype-matched clinical trial."
+  ],
+  "related_diagnoses": [
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung, unspecified",
+    "C18.9 - Malignant neoplasm of colon, unspecified",
+    "C50.919 - Malignant neoplasm of unspecified site of unspecified female breast",
+    "C79.9 - Secondary malignant neoplasm of unspecified site",
+    "C71.9 - Malignant neoplasm of brain, unspecified"
+  ],
+  "billing_considerations": "0250U is a Proprietary Laboratory Analyses (PLA) code for a specific commercial NGS panel. Verify payer coverage and prior authorization policies before ordering — many payers require demonstration of medical necessity and limit coverage to certain clinical indications or lines of therapy. Do not bill duplicate molecular tests for the same indication (overlapping panels or repeat testing without justification) as payers commonly deny as not medically necessary. Some payers will not accept U-codes and may require billing under an appropriate CPT molecular pathology code (e.g., 81479) or deny reimbursement; check each payer’s policy. Be cautious about bundling: separate single-gene tests or reflex tests previously performed may be considered inclusive of a panel if the panel reports overlapping targets. Common reasons for denial include insufficient clinical indication, lack of prior authorization, missing pathology confirmation of adequate tumor content, and claims submitted with incorrect provider/lab identifiers.",
+  "documentation_requirements": "Medical record must include (and be retained): ordering physician’s clinical indication/diagnosis and rationale for testing, prior relevant molecular testing results (if any), pathology report confirming tumor type and specimen source and tumor cell percentage, informed consent when germline testing or incidental hereditary findings are possible (per lab policy), documentation of specimen collection, date and type of specimen, CLIA-certified laboratory performing the test, the detailed test report with detected variants (including interpretation, clinical significance, and recommended actionability per AMP/ASCO/CAP classification). For payer audits, include evidence that results impacted or could impact patient management (treatment plan, enrollment in clinical trial, or change in therapy).",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory: occasionally used when the performing lab is an external reference lab (note: many payers discourage/ignore modifier 90; follow payer guidance).",
+    "91 - Repeat clinical diagnostic laboratory test: used if an exact repeat of the same test is performed on the same patient under appropriate circumstances (e.g., technical failure) — document reason for repeat.",
+    "26 / TC - Professional component (26) and Technical component (TC): rarely applicable for PLA codes billed globally, but some payers may allow splitting professional and technical components if the lab/provider documents and the payer’s policy permits splitting."
+  ],
+  "frequency_limitations": "Frequency limits vary by payer and by clinical scenario. Many payers limit comprehensive NGS panels to once per diagnosis or once per tumor progression unless there is a clear change in clinical status (e.g., acquired resistance, new primary tumor) that would alter management; prior authorization is commonly required. Medicare/Local Coverage Determinations differ by region — confirm LCDs and local policies for repeated testing, and ensure documentation supports medical necessity for repeat or serial testing.",
+  "typical_settings": [
+    "Reference commercial molecular diagnostics laboratories (send-out testing)",
+    "Hospital or health-system molecular pathology / genomics laboratories (hospital outpatient and inpatient specimens)",
+    "Academic medical center or cancer center molecular diagnostic labs",
+    "Specialty oncology clinics that send tumor tissue to centralized testing labs"
+  ]
+}

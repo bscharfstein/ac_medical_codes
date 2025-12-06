@@ -1,0 +1,40 @@
+{
+  "code": "Q9983",
+  "short_description": "Florbetaben f18 diagnostic",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "Q9983 is the HCPCS temporary code that identifies florbetaben F-18, a PET radiopharmaceutical used for diagnostic amyloid imaging of the brain. This code represents the drug component (the radiotracer dose) supplied and administered for a PET study to visualize beta-amyloid plaque deposition in vivo and is billed separately from the PET imaging procedure and professional interpretation.",
+  "clinical_context": "Florbetaben F-18 (amyloid PET) is performed when clinicians need in vivo information about cerebral beta-amyloid plaque burden to assist in the evaluation of cognitive impairment and suspected Alzheimer disease (AD) pathology. The scan helps differentiate AD-type neurodegenerative processes from other causes of dementia or cognitive decline and is used when the results will influence diagnosis or management (e.g., treatment decisions, counseling, or eligibility for amyloid-targeting therapies or clinical trials).",
+  "common_use_cases": [
+    "Evaluation of unexplained or progressive cognitive decline to determine presence or absence of amyloid pathology when results will affect patient management",
+    "Differentiation between Alzheimer disease and other dementia syndromes (e.g., frontotemporal dementia) when clinical assessment and standard imaging are inconclusive",
+    "Assessment of patients being considered for anti-amyloid therapy or enrollment in clinical trials that require confirmation of amyloid pathology",
+    "Cases of early-onset dementia or atypical presentations where confirmation of amyloid deposition would alter diagnostic confidence or care planning"
+  ],
+  "example_scenarios": [
+    "A 68-year-old patient with 2 years of progressive episodic memory loss and ambiguous MRI findings: treating neurologist orders amyloid PET with florbetaben to help confirm or exclude Alzheimer disease pathology before initiating disease-specific therapy.",
+    "A 57-year-old with rapidly progressive behavioral changes and language disturbance where frontotemporal dementia and Alzheimer pathology are both considerations; an amyloid PET using florbetaben is ordered because the result will influence diagnostic classification and management decisions.",
+    "A 73-year-old with atypical parkinsonism and cognitive impairment where the clinician needs to document amyloid burden to determine eligibility for an amyloid-targeting clinical trial."
+  ],
+  "related_diagnoses": [
+    "G30.9 - Alzheimer disease, unspecified",
+    "G30.0 - Alzheimer disease with early onset",
+    "G31.84 - Mild cognitive impairment, so stated",
+    "F03.90 - Unspecified dementia without behavioral disturbance",
+    "G31.0/G31.1 (other degenerative diseases of nervous system) - when mixed or uncertain neurodegenerative diagnoses are considered"
+  ],
+  "billing_considerations": "Q9983 is the radiopharmaceutical/drug component and should be billed separately from the PET imaging CPT code(s) and the professional interpretation. Verify payer policy for coverage—many commercial payers and some Medicare contractors impose strict medical necessity criteria or prior authorization and may consider amyloid PET investigational except under defined circumstances. Common denial reasons include insufficient documentation of cognitive impairment, lack of demonstrated impact on management, missing prior authorization, or billing the radiopharmaceutical as included in the technical component when the payer requires separate reporting. Use appropriate drug units/NDC/lots and follow payer-specific requirements for HCPCS drug billing (units, rounding rules, and coverage edits).",
+  "documentation_requirements": "Medical record must support medical necessity: documented history of cognitive impairment (symptoms, onset, progression), results of cognitive testing (MMSE, MoCA, or equivalent), neurologic evaluation/referral note stating how amyloid PET will influence management, signed order from the referring clinician, and informed consent if required. For the radiopharmaceutical administration include date/time of administration, dose (mCi) administered, lot number and NDC if available, route (IV), patient weight if required by institutional protocol, adverse events, and a finalized PET imaging report with description of findings and interpretive impression referencing amyloid status.",
+  "common_modifiers": [
+    "26 - professional component (applies to the physician interpretation CPT line item; not typically appended to the drug HCPCS but commonly present on the overall claim)",
+    "TC - technical component (applies to the imaging CPT claim for the PET scanner/staff; the radiopharmaceutical Q-code is billed separately from the TC/26 split)",
+    "JW - drug amount discarded/not administered to any patient (use when some of a single-use vial is discarded; follow payer rules for reporting discarded amounts)",
+    "JZ - used by some payers to indicate no drug wastage (when applicable and accepted by the payer)"
+  ],
+  "frequency_limitations": "Frequency and coverage are payer-dependent. Many payers restrict amyloid PET to a single study per disease episode or lifetime unless there is a clear new clinical indication; repeat studies are rarely covered. Prior authorization is commonly required and payers may require documentation that the result will affect management. Medicare contractor and commercial policies should be checked for specific frequency or CED (Coverage with Evidence Development) requirements.",
+  "typical_settings": [
+    "Hospital outpatient imaging/nuclear medicine departments",
+    "Freestanding PET/CT centers or specialty nuclear medicine imaging centers",
+    "Academic medical centers and tertiary care hospitals with neurology and dementia specialty programs",
+    "Some multispecialty outpatient imaging clinics affiliated with neurology practices"
+  ]
+}

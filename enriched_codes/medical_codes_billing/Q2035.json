@@ -1,0 +1,41 @@
+{
+  "code": "Q2035",
+  "short_description": "\"Afluria vacc, 3 yrs & >, im\"",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "Q2035 is an HCPCS temporary (Q-) code that identifies the influenza vaccine product Afluria given intramuscularly for patients aged 3 years and older. This code represents the vaccine product (the biological) itself — not the administration — and is used when billing the vaccine dose supplied to the patient.",
+  "clinical_context": "Seasonal influenza vaccination is performed to prevent influenza infection and reduce complications, hospitalizations, and mortality from influenza. Afluria (inactivated influenza vaccine) is one of several products recommended by ACIP for annual immunization of eligible persons; it is used as part of routine preventive care and targeted protection for persons with chronic medical conditions or high-risk status.",
+  "common_use_cases": [
+    "Annual seasonal influenza vaccination for an adult or child ≥3 years during flu season",
+    "Vaccination of high-risk patients (e.g., COPD, diabetes, heart disease) to lower risk of influenza-related complications",
+    "Community or workplace flu clinics where Afluria is the selected vaccine product",
+    "Catch-up vaccination in a pediatric patient ≥3 years who requires influenza vaccine this season"
+  ],
+  "example_scenarios": [
+    "A 45-year-old patient presents for their yearly preventive care visit in October and requests the influenza shot; the clinic administers Afluria IM and bills Q2035 for the vaccine product and an appropriate administration CPT (e.g., 90471).",
+    "A 72-year-old Medicare beneficiary with COPD receives an influenza vaccine in the physician office during flu season; the practice bills Q2035 for the Afluria product and reports the influenza vaccine administration code to Medicare Part B (noting that Medicare Part B covers influenza vaccine and administration).",
+    "A 6-year-old child (age ≥3) needs influenza vaccination and receives Afluria IM as part of a community clinic; the site documents two-dose series instructions if indicated and bills Q2035 for the vaccine product."
+  ],
+  "related_diagnoses": [
+    "Z23 - Encounter for immunization (most common primary diagnosis for vaccine encounters)",
+    "J44.9 - Chronic obstructive pulmonary disease, unspecified (common comorbidity prompting vaccination)",
+    "E11.9 - Type 2 diabetes mellitus without complications (common comorbidity prompting vaccination)",
+    "J45.909 - Asthma, unspecified, uncomplicated (respiratory disease increasing influenza risk)",
+    "I10 - Essential (primary) hypertension (frequent comorbid condition seen at vaccination visits)"
+  ],
+  "billing_considerations": "Q2035 is a product code only — you must also bill the appropriate vaccine administration CPT (e.g., 90471 for first intramuscular vaccine given to a patient on that date). Confirm payer-specific guidance: some payers prefer CPT vaccine product codes (906xx) or require mapping of NDC to HCPCS; Medicare Part B covers influenza vaccine and its administration once per influenza season for beneficiaries (ensure Part B billing, not Part D). Common denials arise from missing administration code, missing or mismatched NDC/manufacturer/lot mapping, billing for wrong age range, billing more units than doses given, or attempting to bill more than the payer's seasonal frequency limit. If an E/M visit is billed same day, document a distinct, separately identifiable service and append modifier 25 per payer rules when appropriate.",
+  "documentation_requirements": "Record patient identifiers, date/time of vaccination, vaccine product name (Afluria) and HCPCS code (Q2035), manufacturer, lot number, NDC, dose and volume, route (IM) and injection site (e.g., left deltoid), VIS (Vaccine Information Statement) provided and date, who administered the vaccine (name/title), informed consent, any observed immediate adverse reaction, and rationale if billing medical necessity for off-label or additional doses.",
+  "common_modifiers": [
+    "25 - Significant, separately identifiable E/M service on same day as vaccine administration (use when documentation supports a separate visit-level service)",
+    "59 (or X{E,P,S}) - Distinct procedural service (rare; only when another reportable procedure unrelated to the vaccine was performed and documented)",
+    "JW - Drug amount discarded (used when documenting discarded portion of a single-use vial where payer policies require reporting of discarded biologicals; follow payer/CMS guidance)",
+    "GA - Signed ABN (when beneficiary refused standard Medicare-covered service and signed an ABN; rarely applicable for influenza because Medicare Part B covers it)"
+  ],
+  "frequency_limitations": "Most payers (including Medicare Part B) cover one influenza vaccine and its administration per influenza season per beneficiary. Pediatric patients who are vaccine-naïve (per ACIP guidance) may require two doses in the same season — document medical necessity and follow payer rules for billing an additional dose. Verify commercial payer policies and seasonal definitions (dates) before billing multiple doses.",
+  "typical_settings": [
+    "Physician office / primary care clinic",
+    "Pharmacy-based immunization clinics",
+    "Hospital outpatient clinic",
+    "Community health / public health flu clinics",
+    "School-based or employer-sponsored vaccination clinics"
+  ]
+}

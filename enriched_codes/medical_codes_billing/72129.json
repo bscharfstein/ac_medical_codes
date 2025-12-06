@@ -1,0 +1,43 @@
+{
+  "code": "72129",
+  "short_description": "Ct chest spine w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 72129 describes a computed tomography (CT) examination of the thoracic spine and covers CT imaging of the thoracic vertebrae performed with contrast material, without contrast material, or a combined exam performed without and then with contrast. The code reports the radiologic service that produces cross-sectional axial images (and typically multiplanar reconstructions) of the thoracic spinal anatomy for diagnostic evaluation of bone, soft tissue and/or vascular structures.",
+  "clinical_context": "CT of the thoracic spine is performed to evaluate acute trauma (fracture, malalignment), suspected infection or abscess, tumor/metastatic disease involving vertebral bodies, and when advanced anatomic detail is needed for surgical planning or assessment of the spinal canal and neural foramina. Use of intravenous contrast improves visualization of soft tissue, epidural space, paraspinal soft tissues, and vascular structures; non-contrast CT emphasizes bone detail and acute hemorrhage.",
+  "common_use_cases": [
+    "Acute thoracic spine trauma to assess for vertebral fractures, retropulsion, or spinal instability",
+    "Staging or follow-up of known malignancy with suspected vertebral metastases or lytic lesions",
+    "Evaluation of suspected spinal infection/epidural abscess or postoperative complication (contrast often used)",
+    "Preoperative planning when detailed bone and soft-tissue anatomy of the thoracic spine is required",
+    "Assessment of unexplained thoracic back pain with neurologic deficits when x‑ray is non-diagnostic and MRI is contraindicated"
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with a history of prostate cancer presents with progressive mid-back pain and new lower extremity weakness. The ordering clinician requests a CT thoracic spine with IV contrast to evaluate for metastatic vertebral involvement and possible epidural compression.",
+    "A 35-year-old woman presents after a motor vehicle collision with severe mid‑thoracic pain and localized tenderness. A non-contrast CT thoracic spine is ordered emergently to identify vertebral fractures and bony fragment retropulsion.",
+    "A 52-year-old post‑operative patient with rising inflammatory markers and fever has focal thoracic back pain; CT thoracic spine with contrast is ordered to evaluate for an epidural or paraspinal abscess."
+  ],
+  "related_diagnoses": [
+    "M54.6 - Pain in thoracic spine",
+    "S22.00xA - Fracture of thoracic vertebra, initial encounter (use specific 7th character and level)",
+    "M51.16 - Intervertebral disc disorders with radiculopathy, thoracic region",
+    "M48.04 - Spinal stenosis, thoracic region",
+    "M49.25 - Infection of the spine (e.g., vertebral osteomyelitis/discitis of thoracic region)"
+  ],
+  "billing_considerations": "CT spine CPT codes represent the imaging study; many payers treat IV contrast material administration and supplies as included in the technical component of the CT and do not allow separate billing for contrast unless specific HCPCS/J‑codes for contrast agents or facility supply billing is permitted. Radiology services are often split between professional (26) and technical (TC) components — bill the appropriate component codes/charges. Common denials arise from: incorrect anatomic level coding (billing cervical or lumbar code instead of thoracic), lack of documented medical necessity (no supporting history or symptoms), failure to preauthorize when required, and incorrect use of modifiers when multiple imaging studies are performed the same day. When multiple separate CT studies to distinct anatomic areas are done in one session, use appropriate distinct procedural modifiers (e.g., -59 or the more specific X{U,S,P} modifiers) only when documentation supports separate and distinct services per payer rules.",
+  "documentation_requirements": "Medical record must include a written order with specific clinical indication (symptoms, trauma, suspicion of infection/malignancy), relevant history and physical findings, comparison studies if available, the type of exam requested (CT thoracic spine) and whether contrast is indicated, documentation of informed consent when IV contrast is used (if facility/payer requires), renal function (eGFR/creatinine) prior to iodinated contrast when required by facility/payer, details of contrast agent used (agent, dose, route), and a signed, dated radiology report with findings and impression by the interpreting physician.",
+  "common_modifiers": [
+    "26 - Professional component (when billing only the interpreting physician fee)",
+    "TC - Technical component (when billing only the facility/technical portion)",
+    "59 or XU/XS - Distinct procedural service (when another unrelated procedure was performed in the same session and documentation supports distinct service; use payer-preferred modifier guidance)",
+    "76/77 - Repeat procedure by same/different physician (when study is repeated)",
+    "52 - Reduced services (if a limited exam was performed and documented)"
+  ],
+  "frequency_limitations": "Payers (including Medicare LCDs) may require demonstration of medical necessity and prior conservative management for non‑traumatic back pain before authorizing advanced imaging; preauthorization may be required for CT or for contrast use depending on the payer. Some payers restrict repeat imaging frequency unless there is a new clinical indication (e.g., new trauma, worsening neurology). For iodinated contrast, many facilities require recent renal function (eGFR) within a specified timeframe (commonly within 7–30 days) when clinically indicated.",
+  "typical_settings": [
+    "Hospital outpatient radiology department (hospital-based outpatient imaging)",
+    "Independent outpatient imaging center/ambulatory radiology facility",
+    "Emergency department/trauma center (hospital inpatient setting)",
+    "Some large physician offices or specialty clinics with on‑site CT capability (less common)",
+    "Ambulatory surgery center (if clinically indicated and equipped)"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "code": "0480U",
+  "short_description": "Nfct ds csf metag ngs alys",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT PLA code 0480U describes a metagenomic next‑generation sequencing (mNGS) analysis performed on cerebrospinal fluid (CSF) to detect and identify infectious agents (bacteria, viruses, fungi, and parasites) using unbiased sequencing and bioinformatics. The service includes laboratory extraction, sequencing, and computational pathogen detection/reporting to support diagnosis of central nervous system (CNS) infections.",
+  "clinical_context": "This test is performed when a patient has signs or symptoms suggestive of CNS infection (meningitis, encephalitis, or ventriculitis) and routine directed microbiologic tests (Gram stain, culture, targeted PCR panels) are negative, inconclusive, or cannot explain the clinical presentation. mNGS on CSF plays a role in identifying unexpected, rare, atypical, or multiple co‑infections and can guide targeted antimicrobial therapy, infection control, and prognosis in critically ill or immunocompromised patients.",
+  "common_use_cases": [
+    "Patient with suspected meningitis/encephalitis and negative routine CSF bacterial/fungal cultures and standard viral PCR panels",
+    "Immunocompromised patient (transplant, chemotherapy, HIV) with unexplained neurologic decline and CSF abnormalities when targeted testing is non‑diagnostic",
+    "Post‑neurosurgical patient with culture‑negative ventriculitis or shunt infection where broad pathogen detection is required",
+    "When clinicians need to evaluate for rare or unexpected pathogens (e.g., atypical bacteria, novel viruses, or parasitic infections) not included on standard panels"
+  ],
+  "example_scenarios": [
+    "A 45‑year‑old previously healthy adult presents with fever, headache, and altered mental status. CSF shows pleocytosis but Gram stain, bacterial culture, and HSV/VZV PCR are negative. The clinician orders CSF mNGS (0480U) to search for uncommon viral, bacterial, or fungal pathogens.",
+    "A 60‑year‑old renal transplant recipient develops subacute cognitive decline and seizures. Routine CSF testing is non‑diagnostic. CSF metagenomic NGS is ordered to detect opportunistic or atypical infections that would change immunosuppression and antimicrobial management."
+  ],
+  "related_diagnoses": [
+    "G03.9 — Meningitis, unspecified (meningitis syndromes where testing is indicated)",
+    "G04.90 — Encephalitis, unspecified (encephalitis of unclear etiology)",
+    "G00.9 — Bacterial meningitis, unspecified (culture‑negative presentations may prompt mNGS)",
+    "A87.9 — Viral meningitis, unspecified (when standard viral PCRs are negative)",
+    "T85.2xxA / postoperative infection codes — Suspected post‑surgical CNS infection (e.g., shunt/ventricular catheter infections)"
+  ],
+  "billing_considerations": "0480U is a PLA (Proprietary Laboratory Analyses) code and may be subject to payer‑specific coverage policies; many payers review mNGS for medical necessity and some consider it investigational absent documented prior negative targeted testing. Common denial reasons include lack of documented prior testing, insufficient clinical indication, incorrect specimen type, or absence of evidence that results will change management. This code is reported by the performing laboratory; typical physician office claims should not separately bill technical components. Check payer contracts for payment policies, preauthorization requirements, and whether bundled into other lab services specific to the laboratory performing the test.",
+  "documentation_requirements": "Record of clinical signs/symptoms prompting the test (fever, altered mental status, seizures, focal deficits), CSF findings (cell counts, glucose, protein), results of prior targeted microbial tests (cultures, Gram stain, PCR panels) and rationale for ordering mNGS, specimen source and collection time, ordering provider signature, and final laboratory report including methodology (mNGS platform, bioinformatics pipeline), detected organisms with read counts/interpretation, and clinical correlation or recommendations. If payer requires, document why testing is expected to influence management and include any prior authorizations.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory (may be used if billing entity differs from ordering provider; follow payer rules)",
+    "91 — Repeat clinical diagnostic laboratory test (use when repeat testing of the exact same analyte is clinically necessary within a short interval)",
+    "59 / X{E,S,T} — Distinct procedural service (rarely applicable; use only when documentation supports a distinct and separate service and payer allows modifier on lab PLA codes)"
+  ],
+  "frequency_limitations": "Many payers (including Medicare contractors and private insurers) apply medical necessity review and may limit testing frequency to a single evaluation per distinct infectious episode unless there are new symptoms or clinical changes; requirements often include documentation of prior negative or non‑diagnostic conventional testing. Preauthorization may be required by some payers. Frequency rules vary by payer and local coverage determinations.",
+  "typical_settings": [
+    "Hospital inpatient (especially ICU, neurology, infectious disease consults)",
+    "Hospital outpatient/ER when CSF is collected and sent to a reference lab",
+    "Reference/central commercial laboratories and academic medical center labs",
+    "Specialty infectious disease or transplant centers"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": "0395T",
+  "short_description": "Hdr elctr ntrst/ntrcv brchtx",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "0395T is a Category III CPT code that describes delivery of high-dose-rate (HDR) electronic brachytherapy using interstitial or intracavitary applicators. The code represents the actual treatment delivery of HDR electronic (x-ray source) brachytherapy to a localized target (per treatment/fraction), distinct from isotope-based HDR or separate planning services.",
+  "clinical_context": "Electronic HDR brachytherapy is used to deliver a concentrated, highly localized radiation dose directly within or adjacent to a tumor cavity or body cavity without use of radioactive isotopes. It is commonly applied as adjuvant therapy (for example, vaginal cuff or breast tumor bed boosts), definitive treatment for select localized tumors, or palliation for recurrent or symptomatic lesions; it reduces exposure to surrounding normal tissues compared with external beam therapy.",
+  "common_use_cases": [
+    "Intracavitary vaginal cuff brachytherapy after hysterectomy for endometrial cancer (adjuvant treatment)",
+    "Interstitial brachytherapy as a boost to the lumpectomy cavity after breast-conserving surgery",
+    "Interstitial treatment of small recurrent soft-tissue or head and neck tumors where a localized high dose is desired",
+    "Palliative delivery to painful or fungating superficial recurrences not suitable for external beam radiation"
+  ],
+  "example_scenarios": [
+    "A 68-year-old woman with stage I endometrial carcinoma undergoes hysterectomy and is referred for adjuvant vaginal cuff HDR electronic intracavitary brachytherapy (provider delivers one fraction of electronic HDR intracavitary brachytherapy billed with 0395T as each fraction delivered).",
+    "A 55-year-old woman following lumpectomy for early-stage breast cancer receives a planned interstitial electronic HDR brachytherapy boost to the tumor bed over multiple fractions; each administered fraction is billed under 0395T.",
+    "A 72-year-old man with a recurrent superficial soft-tissue mass of the cheek not amenable to more surgery undergoes interstitial electronic HDR brachytherapy for local control and symptom relief; each treatment fraction is reported with 0395T."
+  ],
+  "related_diagnoses": [
+    "C54.1 - Malignant neoplasm of endometrium (endometrial cancer)",
+    "C50.9 - Malignant neoplasm of breast, unspecified (breast cancer/lumpectomy boost)",
+    "C53.9 - Malignant neoplasm of cervix uteri, unspecified (gynecologic intracavitary use)",
+    "C44.9 - Malignant neoplasm of skin, unspecified (superficial/interstitial lesions)",
+    "C76.9 - Malignant neoplasm of overlapping sites of ill-defined, secondary and unspecified sites (selected recurrent tumors)"
+  ],
+  "billing_considerations": "0395T is a Category III (temporary) CPT code; payer acceptance varies—many commercial payers and Medicare contractors may deny or require prior authorization. Confirm whether the payer accepts Category III reporting and whether the service is considered experimental for the specific diagnosis. Bill once per delivered fraction when the code is described as per treatment/fraction; do not duplicate with isotope-based HDR brachytherapy codes for the same treatment event. Separate charges may exist for applicator devices, anesthesia, simulation/planning (if not bundled), and image guidance—verify local payer bundling rules. Common denials arise from missing prior authorization, use for non-covered indications, lack of documentation of fractionation/target, or billing both electronic brachytherapy and external beam for same time period without documented medical necessity.",
+  "documentation_requirements": "Medical record must include: signed informed consent referencing electronic HDR brachytherapy, indication and medical necessity tied to diagnosis, detailed treatment plan (target volumes, dose per fraction, total planned fractions), applicator type/size and insertion procedure notes, image guidance documentation (fluoroscopy/CT/US) used for applicator positioning, dose delivered and fraction number, personnel (physician/physicist) names and signatures, and any pre/post procedure notes (anesthesia, complications). For payer audits, include prior authorization and justification if required.",
+  "common_modifiers": [
+    "RT / LT - to indicate laterality when applicable (e.g., skin/soft tissue sites)",
+    "59 - Distinct procedural service when another unrelated procedure is performed same day (use cautiously and document distinctness)",
+    "76 / 77 - Repeat procedure by same/different physician on same day (if additional fraction or additional delivery is performed and payer requires repetition modifiers)",
+    "XE / XS / XP - if needed to indicate a separate encounter, separate practitioner, or separate site (payer-dependent)"
+  ],
+  "frequency_limitations": "Frequency is typically per fraction—bill once for each fraction delivered. Many payers require documentation of the total number of planned fractions and medical necessity for each fraction; some payers limit the number of fractions or the indications for which electronic brachytherapy is covered. Because this is a Category III code, Medicare/contractor coverage is variable; prior authorization and local coverage determinations should be checked before scheduling.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology center or clinic",
+    "Ambulatory surgery center (for procedures requiring anesthesia and applicator placement)",
+    "Specialized brachytherapy centers within academic medical centers"
+  ]
+}

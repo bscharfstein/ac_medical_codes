@@ -1,0 +1,40 @@
+{
+  "code": "A9610",
+  "short_description": "\"Xe129 xenon, diagnostic\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "A9610 is an HCPCS Level II supply code that describes xenon-129 (Xe-129) used as a diagnostic imaging agent. It represents the provision of hyperpolarized xenon-129 gas (or other Xe-129 diagnostic formulation) administered to a patient to enable specialized pulmonary MRI/ventilation imaging and physiologic assessment of lung function.",
+  "clinical_context": "Hyperpolarized Xe-129 MRI or Xe-129–based ventilation imaging is performed to evaluate regional lung ventilation and gas-exchange abnormalities that are not well visualized with standard CT or conventional MRI. It is used in assessment of obstructive airway disease, small airways disease, pre-surgical regional lung function planning, and advanced research applications; many payers currently consider Xe-129 imaging experimental/ investigational except in approved research or select specialized clinical programs.",
+  "common_use_cases": [
+    "Advanced pulmonary ventilation imaging to map regional ventilation defects in COPD or severe asthma when conventional tests are inconclusive",
+    "Preoperative regional lung-function assessment prior to lung volume reduction surgery or lobectomy to predict post‑operative ventilation",
+    "Research or clinical-trial imaging to quantify alveolar gas exchange or track response to novel pulmonary therapeutics",
+    "Evaluation of unexplained dyspnea with normal chest radiograph/CT to identify small‑airways dysfunction or regional ventilation heterogeneity"
+  ],
+  "example_scenarios": [
+    "A 68-year-old with severe COPD being evaluated for lung volume reduction surgery undergoes hyperpolarized Xe-129 MRI to determine which lobes contribute least to ventilation and would be appropriate targets for resection.",
+    "A 35-year-old with persistent exertional dyspnea and normal CT/bronchoscopy is referred for Xe-129 ventilation MRI to evaluate for small airways disease that may not be detected on standard imaging.",
+    "A patient enrolled in a clinical trial of a new CF therapy undergoes serial Xe-129 MRIs to quantitatively measure changes in regional ventilation and gas-exchange over time."
+  ],
+  "related_diagnoses": [
+    "J44.9 - Chronic obstructive pulmonary disease, unspecified",
+    "J45.909 - Unspecified asthma, uncomplicated",
+    "R06.02 - Shortness of breath",
+    "J98.4 - Other disorders of lung (e.g., small airways disease, ventilation abnormalities)",
+    "Z90.2 - Acquired absence of lung (pre/postoperative regional function assessment)"
+  ],
+  "billing_considerations": "A9610 is a HCPCS A‑code for a diagnostic agent/supply and should be billed separately from imaging procedure CPT codes (for example, MRI or ventilation-imaging procedure codes); verify payer policy for separate payment vs. bundling. Many commercial payers and Medicare consider hyperpolarized Xe-129 imaging investigational or experimental — preauthorization is often required and claims may be denied as not medically necessary if documentation is insufficient. Confirm whether the payer requires a specific CPT/HCPCS pair (procedure + agent) and whether an NDC, lot number, and quantity must be reported. If the service is performed under an approved clinical trial, use appropriate trial modifiers/coding and attach protocol information as required. Common denials arise from lack of prior authorization, classification as investigational, missing physician order/medical necessity rationale, or omission of drug/supply details (dose/lot).",
+  "documentation_requirements": "Document the clinical indication and medical necessity (why standard imaging is insufficient), signed physician order for Xe-129 administration, informed consent (if required), date/time, dose/volume administered, lot number and NDC (if supplied), route/method of administration, supervising physician/radiologist name, imaging procedure note and final imaging interpretation linking findings to administration of Xe-129, and any pre-authorization or coverage determination reference if applicable. For research/clinical trial use, include trial protocol and IRB approval and trial ID.",
+  "common_modifiers": [
+    "GA - Waiver of liability statement on file (if Medicare ABN used for noncovered service)",
+    "Q0 - Investigational clinical service provided in a clinical research study that is in an approved clinical trial (when applicable)",
+    "JW - Drug amount discarded/not administered (if payer requires reporting of discarded portion and JW is accepted for this HCPCS by payer)",
+    "59 / XE / XP / XS - Distinct procedural service (may be used on the imaging procedure CPT when the Xe-129 administration is distinct from other services) - use with caution and only when documentation supports distinct service"
+  ],
+  "frequency_limitations": "There are no generally established national Medicare frequency edits specific to A9610, but many payers restrict use to specific clinical indications or limit frequency (e.g., only when clinically necessary or within trial protocols). Prior authorization is commonly required; repeat studies may require justification (worsening symptoms, change in management). Because coverage is variable and often limited to research centers, obtain payer coverage policy and preauthorization before scheduling.",
+  "typical_settings": [
+    "Hospital outpatient radiology or MRI departments (tertiary centers)",
+    "Academic medical centers and specialized pulmonary imaging centers",
+    "Clinical research centers conducting pulmonary imaging trials",
+    "Selected specialty imaging laboratories with hyperpolarization equipment"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "code": "72158",
+  "short_description": "Mri lumbar spine w/o & w/dye",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 72158 describes a magnetic resonance imaging (MRI) study of the lumbar spine performed both without and with intravenous contrast material during the same session. The code covers acquisition of non-contrast and post-contrast sequences, interpretation, and reporting of the lumbar spinal canal, nerve roots, vertebrae and paraspinal soft tissues to evaluate pathology that benefits from contrast enhancement.",
+  "clinical_context": "This combined non-contrast and contrast lumbar spine MRI is used when initial non-contrast sequences may be insufficient to characterize pathology — for example to differentiate recurrent disc herniation from postoperative scar, detect neoplasm, infection/abscess, or evaluate inflammatory processes/vascularized lesions. It plays a key role in diagnosis, surgical planning, and monitoring treatment response when contrast enhancement provides additional diagnostic information.",
+  "common_use_cases": [
+    "Evaluation of new or progressive lumbar radiculopathy with neurologic deficit where contrast will help identify nerve root enhancement or tumor",
+    "Postoperative back pain to distinguish recurrent disc herniation (nonenhancing) from epidural scar/granulation tissue (enhancing)",
+    "Suspected spinal infection or epidural abscess where contrast helps demonstrate enhancement of inflammatory tissue or abscess capsule",
+    "Workup of suspected spinal neoplasm or metastasis to assess lesion vascularity and extent",
+    "When prior non-contrast MRI was inconclusive and contrast is required during the same session"
+  ],
+  "example_scenarios": [
+    "A 62-year-old with progressive left-sided lower extremity weakness and severe back pain after a history of prostate cancer; the clinician orders an MRI lumbar spine without and with contrast to evaluate for metastatic disease and nerve root compression.",
+    "A 45-year-old patient 6 months after lumbar discectomy presents with recurrent radicular pain; the surgeon requests an MRI lumbar spine without and with contrast to differentiate recurrent disc from epidural scar before considering revision surgery.",
+    "A 38-year-old with fever, severe focal lumbar pain, and elevated inflammatory markers; MRI lumbar spine without and with contrast is ordered to evaluate for vertebral osteomyelitis and possible epidural abscess."
+  ],
+  "related_diagnoses": [
+    "M54.16 - Radiculopathy, lumbar region",
+    "M54.5 - Low back pain",
+    "M51.26 - Other intervertebral disc displacement, lumbar region",
+    "M48.06 - Spinal stenosis, lumbar region",
+    "M46.3 - Infection of intervertebral disc (spondylodiscitis) / spinal infection"
+  ],
+  "billing_considerations": "72158 represents a single MRI exam that includes both non-contrast and contrast-enhanced sequences; do not separately bill 72148 (MRI lumbar without contrast) or 72149 (MRI lumbar with contrast only) for the same anatomic study and encounter. Report professional (26) and technical (TC) components appropriately when billed separately. Contrast material may require separate HCPCS/J-code billing depending on agent and payer. Common denials arise from lack of documented medical necessity, missing prior authorization where required, incorrect sequencing of CPTs (billing both non-contrast and combined-contrast CPTs), or failure to document contrast administration. Some payers have local coverage determinations (LCDs) that require documentation of conservative management or red-flag symptoms prior to approval for advanced imaging in uncomplicated low back pain.",
+  "documentation_requirements": "Medical record must include the clinical indication (symptoms, neurologic findings, cancer history, post-op status, suspected infection), relevant prior imaging for comparison, note of informed consent if contrast administered (including allergy history), type and amount of contrast agent administered and time, description of imaging technique and sequences performed, detailed radiology findings and impression, and the reporting clinician's signature. For coverage, documentation should demonstrate medical necessity (e.g., focal neurologic deficit, systemic signs of infection, prior imaging inconclusive, or failed conservative therapy if required by payer policy).",
+  "common_modifiers": [
+    "26 - Professional component: use when only the interpreting physician service is billed separately from the technical component",
+    "TC - Technical component: use when only the facility/technical portion (scanner, technologist, contrast) is billed",
+    "76 - Repeat procedure by same physician: for a repeat MRI of the lumbar spine performed again the same day or subsequent same provider encounter when clinically necessary",
+    "77 - Repeat procedure by another physician: similar to 76 when a different physician repeats the service",
+    "59 (or X{EPSU} modifiers per payer) - Distinct procedural service: only applicable in rare cases where a separate, distinct anatomic/diagnostic study was performed and documented (use cautiously and per payer guidance)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers may require prior authorization and often limit advanced imaging for uncomplicated low back pain until conservative therapy (e.g., 6 weeks) has failed unless red-flag symptoms (progressive neurologic deficit, suspected infection, malignancy, trauma) are present. Frequency limitations and LCDs vary by payer and jurisdiction — check payer-specific policies for repeat imaging intervals and prior authorization requirements.",
+  "typical_settings": [
+    "Hospital outpatient radiology department",
+    "Freestanding outpatient imaging center / MRI center",
+    "Ambulatory surgery center (less common for diagnostic MRI)",
+    "Large multispecialty physician practices with on-site MRI capability"
+  ]
+}

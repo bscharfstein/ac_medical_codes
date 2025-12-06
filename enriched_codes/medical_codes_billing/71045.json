@@ -1,0 +1,43 @@
+{
+  "code": "71045",
+  "short_description": "X-ray exam chest 1 view",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 71045 describes a radiologic examination of the chest consisting of a single view (one projection), commonly performed as a single frontal (AP or PA) radiograph. The code covers acquisition of the image and, depending on billing, may be reported with either the global service or separated into technical (TC) and professional (26) components.",
+  "clinical_context": "A single-view chest x-ray is used to rapidly evaluate or screen for cardiopulmonary conditions, confirm placement of lines or tubes in certain situations, or provide a limited assessment when more comprehensive imaging is not necessary or feasible (e.g., portable imaging in the ED or bedside). It assists in diagnosing conditions such as pneumonia, congestive heart failure exacerbations, pneumothorax, and acute respiratory symptoms, and is often the first-line imaging in acute care.",
+  "common_use_cases": [
+    "Initial rapid assessment of acute respiratory symptoms (cough, shortness of breath) when a single frontal view is clinically sufficient",
+    "Portable AP single-view chest x-ray for patients who cannot be transported (ED, ICU, nursing facility)",
+    "Post-procedural bedside check to confirm position of a central line, endotracheal tube or chest tube when a single frontal view is adequate",
+    "Follow-up single-view radiograph to evaluate change/worsening when limited imaging is indicated",
+    "Screening or triage imaging in urgent care or ED when limited information will guide immediate management"
+  ],
+  "example_scenarios": [
+    "An 82-year-old nursing home resident with new onset shortness of breath and hypoxia who cannot be transported; a portable single-view AP chest x-ray is obtained to evaluate for consolidation or pulmonary edema (71045).",
+    "A postoperative ICU patient with a newly placed central venous catheter; a bedside AP single-view chest x-ray is ordered to document catheter tip position and to rule out immediate pneumothorax (71045).",
+    "An adult presents to urgent care with a 24-hour history of cough and low-grade fever; clinician orders a single PA or AP chest radiograph to look for focal consolidation suspicious for pneumonia (71045)."
+  ],
+  "related_diagnoses": [
+    "J18.9 - Pneumonia, unspecified organism",
+    "R06.02 - Shortness of breath",
+    "R05 - Cough",
+    "R07.9 - Chest pain, unspecified",
+    "J96.0x - Acute respiratory failure (as indication to evaluate lungs)"
+  ],
+  "billing_considerations": "71045 represents one view; if additional projections are taken, use 71046 (two views) or 71047 (three views) instead. Radiology services may be split into professional (26) and technical (TC) components—facility/facility-based provider typically bills TC and the interpreting physician bills 26. Common denials occur when documentation does not support medical necessity (routine pre-op chest x-ray without symptoms) or when a facility bills 71045 but the study was performed and interpreted by another billing entity. Do not bill 71045 when multiple views were performed or when payer-specific rules require different codes for portable or pediatric imaging. Verify payer policies for bundled services (e.g., ED visit bundles that include imaging) and for facility-based blanket charges.",
+  "documentation_requirements": "Medical record must include a dated, signed order for the chest x-ray with clinical indication and relevant history/symptoms; documentation of the performed technique (AP vs PA, upright vs supine, portable), number of views, date/time of exam, and the radiology report including findings and impression. For post-procedural imaging, document the procedure performed and the reason for imaging (e.g., line placement), and any immediate actions taken based on the film. If billed as 26/TC, include documentation of interpretation and technical performance by separate entities.",
+  "common_modifiers": [
+    "26 - Professional component: use when physician bills only the interpretation/report",
+    "TC - Technical component: use when the facility or imaging center bills only the equipment/technologist portion",
+    "76 - Repeat procedure by same physician: when the same service is repeated for a new clinical reason on the same day",
+    "77 - Repeat procedure by another physician: when a repeat is performed by a different physician for a new clinical reason",
+    "QW - CLIA waived test modifier: not typically used for radiology; included only if payer-specific policies reference lab modifiers (rare)"
+  ],
+  "frequency_limitations": "Medicare and many commercial payers consider routine preoperative chest x-rays without symptoms not medically necessary; check local coverage determinations. Repeated chest x-rays for monitoring require documentation of clinical change or specific clinical need; indiscriminate daily chest x-rays may be denied. Payers may limit payment for multiple same-day chest x-rays unless separate, documented clinical indications exist.",
+  "typical_settings": [
+    "Hospital emergency department (portable or radiology dept.)",
+    "Inpatient ward/ICU (bedside/portable radiography)",
+    "Outpatient radiology/imaging center",
+    "Urgent care or physician office with radiography capability",
+    "Skilled nursing facility (portable imaging services)"
+  ]
+}

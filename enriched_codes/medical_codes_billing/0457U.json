@@ -1,0 +1,38 @@
+{
+  "code": "0457U",
+  "short_description": "Pfas 9 cmpnd lcms/ms pls/sr",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA 0457U is a laboratory test code for quantitative measurement of nine per- and polyfluoroalkyl substances (PFAS) in human plasma or serum using liquid chromatography tandem mass spectrometry (LC-MS/MS). The code represents a multi-analyte PFAS panel reported as individual concentrations for each of nine targeted PFAS compounds and is performed in a high-complexity clinical/reference laboratory.",
+  "clinical_context": "PFAS testing is performed to document internal burden following known or suspected environmental or occupational exposure (for example contaminated drinking water or AFFF use) and may be used for exposure assessment, clinical monitoring, or epidemiologic investigations. It is not a diagnostic test for a specific disease but can support medical management when clinical signs or exposure history raise concern for PFAS-related health effects (e.g., lipid abnormalities, thyroid dysfunction, adverse pregnancy outcomes). Results may inform counseling, exposure mitigation, and longitudinal surveillance.",
+  "common_use_cases": [
+    "Baseline or follow-up assessment of residents after community drinking water contamination with PFAS",
+    "Occupational exposure follow-up for firefighters or workers exposed to aqueous film‑forming foam (AFFF)",
+    "Clinical evaluation of a patient with documented environmental exposure and symptoms potentially related to PFAS (e.g., unexplained dyslipidemia, thyroid dysfunction) when physician documents medical necessity",
+    "Public health surveillance or enrollment in remediation/monitoring programs (often as part of a controlled program rather than routine screening)"
+  ],
+  "example_scenarios": [
+    "A 42-year-old woman living in a town with municipal well contamination by PFAS requests testing after public health notification; her clinician orders the 9-compound PFAS LC-MS/MS panel to establish baseline serum concentrations.",
+    "A 35-year-old firefighter with a history of heavy AFFF use during emergency responses has persistently elevated cholesterol and asks for PFAS testing as part of an occupational exposure evaluation; the occupational medicine provider orders the 0457U panel and documents exposure history and clinical concerns.",
+    "A pediatric clinic is participating in a community surveillance program after a manufacturing spill; an exposed adolescent’s clinician orders PFAS plasma testing (0457U) to document levels for public health follow-up and potential enrollment in monitoring."
+  ],
+  "related_diagnoses": [
+    "Z77.29 — Contact with and (suspected) exposure to other hazardous substances (used for suspected environmental exposures)",
+    "Z57.8 — Occupational exposure to other risk factors (used for workplace exposures such as AFFF)",
+    "Z13.820 — Encounter for screening for environmental pollutants (used when testing is performed for exposure/screening purposes)",
+    "T65.9X1A — Toxic effect of unspecified substance, accidental (initial encounter) (used only when acute toxic effects are suspected and documented)"
+  ],
+  "billing_considerations": "PFAS testing is frequently subject to payer medical necessity review and many payers consider PFAS panels investigational without clear exposure documentation; prior authorization is often recommended. This PLA/unique lab code is typically billed as a standalone laboratory test (not bundled into routine chemistry panels). Common denial reasons include lack of documented exposure or clinical indication, wrong specimen type, missing CLIA demonstration for the performing lab, and billing for both individual PFAS analytes and the panel (duplicate billing). Verify payer policy for PLA codes and whether the laboratory must bill as an outside reference lab (modifier 90) or under a specific molecular/lab benefit.",
+  "documentation_requirements": "Order must include: reason for testing (exposure history or clinical indication), specimen type (plasma or serum) and collection date/time, source of exposure (e.g., contaminated water, occupational AFFF), signs/symptoms or objective findings if testing for medical management, informed consent if part of research/surveillance per local rules, and laboratory report with numeric results, units, reference intervals or limits of detection. Maintain chain-of-custody/collection details if required by public health programs.",
+  "common_modifiers": [
+    "90 — Reference (outside) laboratory (when testing is performed by an independent/reference lab and billed through a different provider)",
+    "91 — Repeat clinical diagnostic laboratory test (used when repeat testing is clinically necessary within a short time frame and the payer allows it)",
+    "59 — Distinct procedural service (rare; used only when clinical circumstances require separate reporting of a distinct lab service and it meets payer criteria)"
+  ],
+  "frequency_limitations": "There are no universally accepted frequency rules for PFAS testing; most payers require documentation of ongoing exposure or clinical change for repeat testing (e.g., baseline and periodic monitoring every 6–12 months) and may limit coverage to one test per exposure incident or per predefined time period. Many Medicare contractors and commercial payers consider PFAS testing investigational without documented exposure and will deny routine population screening — always check local coverage determinations (LCDs) / payer policies and obtain prior authorization when available.",
+  "typical_settings": [
+    "Clinical/reference laboratories with LC-MS/MS capability (often as a send‑out test)",
+    "Hospital outpatient laboratories (as a reference or send-out service)",
+    "Occupational medicine clinics (samples commonly sent to reference labs)",
+    "Public health laboratory programs and environmental health clinics (for community surveillance and remediation follow-up)"
+  ]
+}

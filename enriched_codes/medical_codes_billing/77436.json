@@ -1,0 +1,42 @@
+{
+  "code": "77436",
+  "short_description": "Surf radj ther tx planning",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77436 represents treatment planning for superficial (surface) radiation therapy. It is reported for the professional and/or technical work required to design and document a radiation treatment plan specifically for surface irradiation (orthovoltage or superficial X-ray therapy), including dose calculations, field design, bolus or shielding specifications, and any special immobilization or setup instructions.",
+  "clinical_context": "This service is performed when a clinician prescribes radiation directed to lesions located on or near the skin surface (e.g., non-melanoma skin cancers, keloids, superficial sarcomas or palliative superficial lesions). The planning step translates the prescribed dose and fractionation into a reproducible treatment setup and delivery parameters to maximize tumor control while minimizing dose to adjacent normal tissue. Accurate planning is critical to ensure correct field size, depth dose, bolus placement, and reproducible daily setup for safe and effective superficial radiation therapy.",
+  "common_use_cases": [
+    "Treatment planning for definitive superficial radiation therapy of basal cell or squamous cell carcinoma of the face when surgery is contraindicated or declined",
+    "Planning superficial X-ray therapy for treatment of a keloid or hypertrophic scar after surgical excision",
+    "Designing a superficial radiation plan for palliation of a painful or bleeding cutaneous metastasis",
+    "Complex setups requiring custom bolus, shields, or immobilization for large or irregularly shaped superficial lesions",
+    "Separate planning for multiple distinct skin lesions when each requires its own field design and calculations"
+  ],
+  "example_scenarios": [
+    "An 82-year-old patient with a 1.5 cm basal cell carcinoma on the nasal tip who declines Mohs surgery. The radiation oncologist documents prescription (total dose and fractions), defines field edges, prescribes bolus and shielding, and performs dose calculations — CPT 77436 is reported for the planning.",
+    "A 45-year-old patient with a recurrent keloid on the earlobe after excision. The radiation oncologist prepares a superficial radiation plan including bolus selection and fractionation to reduce recurrence risk — CPT 77436 is billed for the planning service.",
+    "A patient with a painful cutaneous metastasis on the anterior chest undergoes planning for superficial orthovoltage therapy to provide local palliation; the plan documents field size, energy selection and dose per fraction — CPT 77436 supports this planning."
+  ],
+  "related_diagnoses": [
+    "C44.9 — Malignant neoplasm of skin, unspecified (used for non-melanoma skin cancers when site unspecified)",
+    "D04.9 — Carcinoma in situ of skin, unspecified",
+    "L91.0 — Keloid",
+    "C44.3x / C44.2x (e.g., carcinoma of skin of face or scalp) — malignant neoplasms of skin at specific sites commonly treated with superficial RT",
+    "C79.2 — Secondary malignant neoplasm of skin (cutaneous metastasis)"
+  ],
+  "billing_considerations": "77436 is a treatment planning code specific to surface/superficial radiation and is typically billed once per course of treatment for a given lesion or setup. It should not be unbundled with routine radiation delivery codes that are separately reported (e.g., daily treatment delivery codes) if payer policy bundles planning into other services. Many payers require that planning be distinct from standard simulation codes (check local payer guidance). Common denials arise from insufficient documentation of medical necessity, missing prescription (dose/fractionation), lack of clear field/bolus/shielding specifications, or billing duplicate planning for the same course. Verify payer-specific coverage for superficial/orthovoltage treatments — some commercial plans and Medicare LCDs have specific criteria or may not cover SRT for benign indications without prior authorization. When planning is provided by both a physician and a technical facility, use the correct component billing (professional 26 / technical TC) per payer rules.",
+  "documentation_requirements": "Medical record must include: the treating physician's prescription (diagnosis, total dose, dose per fraction, number of fractions), rationale/medical necessity for superficial RT (including why alternatives were not used if applicable), detailed field definitions (size, shape, margins), energy/beam type, bolus or shielding requirements, immobilization instructions, dose calculations or isodose documentation, images or simulation documentation (if performed), and dated signature of the treating physician. If multiple lesions or separate setups are planned, document each lesion and justify separate planning services.",
+  "common_modifiers": [
+    "26 — Professional component: when billing only the physician work component of the planning",
+    "TC — Technical component: when the facility bills only technical resources used in planning",
+    "59 / XS — Distinct procedural service: when an additional separate planning service is performed for a distinct lesion or separate anatomic area (use per payer rules)",
+    "LT / RT — Left or Right: when laterality is relevant to distinguish procedures on different sides",
+    "52 — Reduced services: when a reduced planning service was provided (use cautiously and document reason)"
+  ],
+  "frequency_limitations": "Typically billed once per course of superficial radiation therapy per lesion/setup. Payers may not allow repeated billing for the same course unless there is a documented, new, distinct plan (for example a new lesion or a replan due to significant anatomical change). Prior authorization is commonly required for non-melanoma skin cancer or benign conditions on some commercial plans; Medicare contractors may have local coverage rules that restrict indications. Check individual payer policies for limits on coverage for benign lesions (e.g., keloids) and for requirements around re-planning or multiple lesions.",
+  "typical_settings": [
+    "Radiation oncology department — hospital outpatient",
+    "Freestanding radiation oncology center",
+    "Dermatology office offering in-office superficial/orthovoltage radiation therapy",
+    "Ambulatory care clinics that provide surface radiation therapy (where equipment is available)"
+  ]
+}

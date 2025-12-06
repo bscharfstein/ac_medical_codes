@@ -1,0 +1,42 @@
+{
+  "code": "G0435",
+  "short_description": "Oral HIV-1/HIV-2 screen",
+  "category": "Preventive Screening and Vaccines",
+  "detailed_description": "G0435 is a HCPCS G-code for a screening test that detects antibodies to HIV-1 and HIV-2 using an oral fluid specimen processed by an immunoassay (commonly a point-of-care rapid oral test such as OraQuick). The code represents a qualitative screening procedure (non-confirmatory) performed to identify individuals who may have HIV infection and who require confirmatory diagnostic testing and linkage to care.",
+  "clinical_context": "This service is performed to screen asymptomatic and at-risk individuals for HIV infection (early identification for treatment and prevention, public health surveillance, and reduction of transmission). It is used in settings where rapid, non‑invasive testing is desired (emergency departments, urgent care, STD clinics, community outreach, prenatal intake when venipuncture is refused). A reactive (positive) oral-screen result requires confirmatory testing (laboratory-based antibody/antigen testing and/or nucleic acid testing) and appropriate counseling and linkage to care.",
+  "common_use_cases": [
+    "Routine annual screening for sexually active patients or patients identified as high risk (e.g., multiple partners, injection drug use) where a quick, noninvasive test is appropriate",
+    "Rapid screening in the emergency department or urgent care after a possible occupational or sexual exposure when immediate results are needed",
+    "Community, mobile, or outreach testing events where venipuncture is impractical and an oral rapid test is offered",
+    "Intake screening in correctional facilities or public health clinics when point-of-care oral testing is used",
+    "Prenatal intake when a pregnant patient declines blood draw but consents to oral rapid HIV screening"
+  ],
+  "example_scenarios": [
+    "A 24-year-old female presents for her annual exam and requests HIV screening; the clinic offers an oral rapid HIV-1/HIV-2 immunoassay and bills G0435 after performing the oral test.",
+    "A healthcare worker presents to occupational health after a needlestick; an oral rapid HIV screen is performed in the ED for immediate assessment and documented; G0435 is billed for the test.",
+    "A community outreach van offers walk-up testing at a public event; a participant accepts an oral fluid rapid HIV screen performed on-site and the program bills G0435 for the screening service."
+  ],
+  "related_diagnoses": [
+    "Z11.4 (Encounter for screening for human immunodeficiency virus [HIV])",
+    "Z20.6 (Contact with and (suspected) exposure to HIV)",
+    "R75 (Inconclusive laboratory evidence of human immunodeficiency virus [HIV])",
+    "O98.7 (HIV disease complicating pregnancy, childbirth and the puerperium) — used in pregnancy-related contexts",
+    "B20 (Human immunodeficiency virus [HIV] disease) — relevant when screening leads to confirmed diagnosis"
+  ],
+  "billing_considerations": "G0435 is a screening code for an oral immunoassay; confirmatory diagnostic tests (and their appropriate CPT/HCPCS codes) must be billed separately for reactive screens. Verify payer policy — some payers prefer CPT lab codes (e.g., 87389, 86701/86703) for HIV antibody testing or will not reimburse oral-specimen tests. Ensure the performing entity is authorized to bill laboratory services (and has appropriate CLIA certificate). Common denials occur when: wrong code is used for blood specimen testing, no documented patient consent (where state law requires it), lack of CLIA certification documentation for waived tests, billing more frequently than payer allows, or failure to follow required confirmatory testing pathways for reactive results. If funding or public health programs subsidize testing, coordination of billing and reporting requirements is needed. Check state laws for separate HIV consent or reporting requirements.",
+  "documentation_requirements": "Include: indication for screening (routine, exposure, prenatal, high-risk), informed consent or opt-out documentation if required by state law, specimen source documented as oral fluid, test name/manufacturer and lot number (for POC tests), CLIA certificate number (if applicable), date/time of test, name/credentials of person who performed/tested/interpreted the result, documented result (nonreactive/reactive/invalid), counseling provided (risk reduction, linkage to care), plan for confirmatory testing for reactive results (tests ordered and when), and any reporting to public health as required.",
+  "common_modifiers": [
+    "QW — CLIA waived test (used by some payers/labs to indicate test performed under a CLIA waiver; check payer rules)",
+    "91 — Repeat clinical diagnostic laboratory test (used when the same test is repeated on the same day or within a short interval where payer allows)",
+    "25 — Used on an E/M service billed the same day when a significant, separately identifiable E/M visit is provided in addition to the screening test (attach to the E/M CPT code, not to G0435)",
+    "26 / TC — Rare for G-codes; generally not used because laboratory services are billed as a complete service. If splitting professional and technical components is required, use per payer guidance"
+  ],
+  "frequency_limitations": "Frequency rules vary by payer. Medicare generally covers at least one HIV screening for beneficiaries and more frequently for those at increased risk (annual screening commonly allowed for high‑risk individuals); many commercial payers follow USPSTF guidance (screen persons aged 15–65 at least once, and high‑risk individuals annually). Pregnant patients are typically screened at first prenatal visit and again in the third trimester if risk factors are present. Some payers do not reimburse oral‑fluid tests or limit coverage to blood-based testing — verify specific payer and state Medicaid policies prior to billing.",
+  "typical_settings": [
+    "Physician office / primary care clinic (point-of-care testing)",
+    "Emergency department and urgent care centers (rapid screening after exposures or acute visits)",
+    "Public health/STD clinics, community/mobile testing units and outreach programs",
+    "Prenatal intake clinics and obstetric practices (when oral testing is used)",
+    "Correctional facilities and intake screening programs"
+  ]
+}

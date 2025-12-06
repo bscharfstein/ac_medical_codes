@@ -1,0 +1,37 @@
+{
+  "code": "61797",
+  "short_description": "SRS cran les simple addl",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 61797 is an add-on code used to report stereotactic radiosurgery (SRS) for an additional simple cranial lesion treated in the same SRS session. It is reported in addition to the primary SRS code for the first lesion to reflect treatment of each extra discrete lesion during the same encounter.",
+  "clinical_context": "Stereotactic radiosurgery delivers a single (or very few) high-dose, highly conformal radiation fractions to intracranial targets using precise immobilization and image guidance. It is performed to control or ablate small brain lesions such as metastases, selected benign tumors, vascular malformations, or functional targets (e.g., trigeminal neuralgia) while minimizing dose to surrounding normal brain.",
+  "common_use_cases": [
+    "Single-session SRS treating multiple small brain metastases where the first lesion is billed with the primary SRS code and each additional lesion is reported with 61797.",
+    "Same-day Gamma Knife or linac-based SRS treatment when two or more discrete, simple intracranial lesions are targeted.",
+    "When performing single-fraction SRS for one primary lesion and adding treatment of one or more additional small lesions during the same immobilization and planning session."
+  ],
+  "example_scenarios": [
+    "A 62-year-old patient with metastatic non-small cell lung cancer has three intracranial metastases (each <2 cm). The treatment team bills the primary SRS code for the first lesion and 61797 twice (one unit for each additional lesion) to account for lesions #2 and #3.",
+    "A 48-year-old with a small, symptomatic meningioma and a separate incidental small metastasis undergoes single-session SRS. The meningioma is reported with the primary SRS code and the incidental metastasis is reported with 61797 as an additional simple lesion."
+  ],
+  "related_diagnoses": [
+    "C79.31 — Secondary malignant neoplasm of brain (brain metastasis)",
+    "C71.* — Malignant neoplasm of brain (primary brain tumor)",
+    "Benign intracranial neoplasms (e.g., meningioma, selected pituitary lesions)",
+    "Trigeminal neuralgia or other functional targets where single-fraction SRS is indicated (clinical diagnosis codes such as G50.0 may apply)"
+  ],
+  "billing_considerations": "61797 is an add-on code and must be billed in conjunction with the primary cranial SRS procedure code for the first lesion (it is not reported alone). Verify payer policy for add-on SRS codes and whether they require separate line items documenting dose/target per lesion. Common denials arise from: billing 61797 without the primary SRS code, insufficient documentation that the lesions are distinct and separately targeted, lack of preauthorization for multiple lesions, or inappropriate bundling with fractionated stereotactic radiotherapy codes. Some payers have limits or different reimbursement for multiple lesion treatments—check local Medicare Administrative Contractor (MAC) and commercial payer guidance.",
+  "documentation_requirements": "Medical record must document: indication/diagnosis and medical necessity for SRS, number of lesions treated and each lesion's location and measurements, imaging used for targeting (MRI/CT) and registration, treatment plan details (dose, fractionation, isodose lines), immobilization and targeting method, device used (e.g., Gamma Knife, linac), informed consent, and a contemporaneous procedure note documenting that multiple distinct lesions were treated in the same session. Include treatment worksheets/plans that show separate contours and dose per lesion.",
+  "common_modifiers": [
+    "26 — Professional component (when billing only the physician's professional interpretation/planning separate from the technical delivery)",
+    "TC — Technical component (when billing only the facility/technical component of delivery)",
+    "QS or LT/RT generally are not applicable for multiple distinct cranial lesions; do not use laterality modifiers to report additional lesions — use the add-on code instead",
+    "59/XS — Not routinely appropriate merely to indicate an additional lesion; use only if payer requests a distinct procedural service modifier in exceptional circumstances and documentation supports a distinct procedural service"
+  ],
+  "frequency_limitations": "There is no universal CPT frequency limit for 61797, but many payers require medical necessity justification for multiple lesions and may require prior authorization when multiple additional lesions are billed. Medicare and commercial payers may apply utilization review for sessions treating multiple metastases—confirm individual payer policies and local coverage determinations.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology centers (linac-based SRS)",
+    "Dedicated stereotactic radiosurgery centers (Gamma Knife centers)",
+    "Academic medical centers performing radiosurgery"
+  ]
+}

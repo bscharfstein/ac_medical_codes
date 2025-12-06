@@ -1,0 +1,40 @@
+{
+  "code": "49412",
+  "short_description": "Ins device for rt guide open",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 49412 describes the open surgical insertion of a device intended to guide or deliver radiation therapy (for example placement of brachytherapy applicators/catheters or an implantable guidance device during an open procedure). The code is used when the device is placed via an open surgical approach (not percutaneous or simple external placement) as part of preparation for or delivery of targeted radiation therapy.",
+  "clinical_context": "This procedure is performed to position a radiation delivery or guidance device directly into or adjacent to a tumor site to permit accurate, localized radiation dosing (brachytherapy or intraoperative radiation guidance). It is commonly used for cancers where focused high-dose radiation is required (e.g., gynecologic, prostate, pelvic, head & neck, or soft tissue tumors) or when an open approach is needed because of anatomy, prior surgery, or concomitant resection.",
+  "common_use_cases": [
+    "Open placement of interstitial brachytherapy catheters during a laparotomy for pelvic malignancy",
+    "Open insertion of applicators or implantable guidance devices during tumor resection to permit intraoperative radiation or subsequent brachytherapy",
+    "Placement of multiple brachytherapy catheters in the prostate bed or pelvic sidewall when percutaneous placement is not feasible"
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with recurrent prostate cancer undergoing open salvage prostatectomy has multiple brachytherapy catheters placed intraoperatively to allow post-operative focused radiation; CPT 49412 is reported for the open insertion of those devices.",
+    "A 55-year-old woman with advanced cervical cancer undergoes open pelvic debulking with intraoperative placement of brachytherapy applicators to be used for high-dose-rate brachytherapy; the open insertion of those applicators is coded with 49412.",
+    "A 48-year-old patient with a soft-tissue sarcoma of the thigh undergoes an open resection and the surgeon places intraoperative radiation guidance catheters into the tumor bed for later HDR treatment; the open insertion is reported with 49412."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "C53.x - Malignant neoplasm of cervix uteri",
+    "C54.x - Malignant neoplasm of corpus uteri / C56 - Ovary (when gynecologic brachytherapy is indicated)",
+    "C49.x - Malignant neoplasm of connective and soft tissue (e.g., soft tissue sarcoma)",
+    "C32.x - Malignant neoplasm of larynx / other head & neck sites"
+  ],
+  "billing_considerations": "Verify payer policy for brachytherapy and device placement: many payers distinguish between device insertion, source placement, and radiation delivery (separate CPT codes). Do not duplicate-bill for the same service under percutaneous or closed-placement codes. Confirm global surgical period implications if the insertion is performed at time of a resection (some payers bundle into the major procedure). Anesthesia, operating room, and facility fees are billed separately. Common denials arise from insufficient documentation that the approach was open (vs percutaneous), lack of medical necessity for brachytherapy, or bundling edits with subsequent radiation delivery codes. Some payers require preauthorization for brachytherapy or intraoperative radiation procedures.",
+  "documentation_requirements": "Operative report describing: indication for device placement, approach (explicitly state 'open' and the incision), description and number/type/model of device(s)/applicators/catheters placed, anatomic locations/depths, any imaging guidance used intraoperatively, surgeon rationale for open approach, laterality if applicable, estimated blood loss/complications, informed consent for radiation-device insertion, and plan for subsequent radiation delivery (eg, HDR schedule or source insertion plan). Include pathology/radiation oncology notes that support medical necessity.",
+  "common_modifiers": [
+    "59 - Distinct procedural service (when insertion is distinct from other services on same day and payer requires 59 to override bundling)",
+    "76/77 - Repeat procedure by same/another physician (if device insertion is repeated on same patient on a different date)",
+    "78 - Unplanned return to the OR for related procedure during global period (if applicable)",
+    "79 - Unrelated procedure or service by the same physician during global period (if unrelated)",
+    "RT/LT - Right/Left anatomical modifiers if applicable for laterality reporting"
+  ],
+  "frequency_limitations": "Payers often expect device insertion codes for brachytherapy to be billed only once per treatment episode unless clinically justified; Medicare/local coverage determinations may require documentation of medical necessity and prior authorization. Repeated insertions may be limited and must be clearly justified (e.g., catheter displacement, staged procedures). Check individual payer policies for limits on number of applicators/catheters covered per episode.",
+  "typical_settings": [
+    "Hospital operating room (inpatient or outpatient)",
+    "Ambulatory surgery center (ASC) when permitted by payer",
+    "Tertiary cancer center/specialty surgical oncology service",
+    "Hospital outpatient department (when performed without inpatient admission)"
+  ]
+}

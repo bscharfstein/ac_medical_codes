@@ -1,0 +1,55 @@
+{
+  "code": "51020",
+  "short_description": "Cystotomy/cystostomy w/fulg [only when cystotomy/cystostomy includes insertion of radioactive material]",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 51020 describes a surgical cystotomy or cystostomy procedure in which radioactive material is placed into the bladder (intracavitary brachytherapy) as part of the therapeutic intervention. This code is reported only when the cystotomy/cystostomy specifically includes placement or insertion of radioactive material for treatment purposes.",
+  "clinical_context": "This service is used when localized delivery of radiation to the bladder or adjacent tissues is required — commonly for local control of bladder malignancy, for palliation of refractory hematuria, or as part of multimodality therapy when external beam radiation is insufficient or contraindicated. The intracavitary approach allows high-dose radiation to a localized area while limiting exposure to surrounding healthy tissue.",
+  "common_use_cases": [
+    "Placement of temporary radioactive sources into the bladder lumen during an open cystotomy for localized bladder cancer brachytherapy.",
+    "Insertion of radioactive material through a cystostomy tract to control severe, refractory hematuria from bladder malignancy (palliative intent).",
+    "Intraoperative placement of radioactive seeds or applicators into the bladder wall or lumen when external beam therapy is not feasible or as a boost to surgery."
+  ],
+  "example_scenarios": [
+    "A 72-year-old male with recurrent, localized transitional cell carcinoma of the bladder (C67.9) undergoes cystotomy with placement of temporary radioactive sources into the bladder wall to deliver a focal brachytherapy boost.",
+    "A 68-year-old female with advanced bladder cancer and persistent, transfusion-dependent hematuria has a cystostomy performed and a radioactive applicator inserted to control bleeding and provide local palliation.",
+    "A 60-year-old patient undergoing pelvic tumor resection has an intraoperative cystotomy so an applicator with radioactive seeds can be positioned in the bladder for targeted postoperative brachytherapy."
+  ],
+  "related_diagnoses": [
+    "C67.9 Malignant neoplasm of bladder, unspecified",
+    "C67.2 Malignant neoplasm of trigone of bladder",
+    "D09.0 Carcinoma in situ of bladder",
+    "R31.9 Hematuria, unspecified",
+    "Z85.51 Personal history of malignant neoplasm of bladder"
+  ],
+  "billing_considerations": "Report 51020 only when insertion of radioactive material is documented as part of the cystotomy/cystostomy; do not report if cystotomy/cystostomy is performed without radioactive material. Brachytherapy supply charges or radioactive source charges may be billed separately depending on payer rules and facility arrangements; some payers bundle isotope/device costs into the facility fee. Verify whether the payer requires use of radiation oncology brachytherapy codes for planning and delivery (e.g., separate CPT® codes for radiation therapy planning, dosimetry, or afterloader services) to avoid duplicate billing. Common denials occur when documentation does not clearly state radioactive material insertion, when an incorrect surgical code is used, or when the service is billed without appropriate radiation oncology planning/therapy codes if required. Some payers require prior authorization for brachytherapy procedures or have specific place-of-service restrictions (e.g., some ASCs may not be approved for certain brachytherapy services). Ensure correct facility vs. physician billing: the operating surgeon bills the procedure; facility bills facility fee and, when allowed, separate supply charges.",
+  "documentation_requirements": "Operative report must describe indication for procedure, detailed description of cystotomy/cystostomy, explicit statement that radioactive material (specify isotope/type) was inserted, number and type of sources or applicator used, exact placement site, dwell times or intended duration (temporary vs permanent), and who performed insertion. Include signed patient consent for both the surgical procedure and radiotherapy. Radiation safety documentation and radioactive material inventory logs, physician directive/orders for brachytherapy, nursing notes on postoperative monitoring, and any imaging used to confirm source placement should be included. If palliative intent, document goals of care and medical necessity.",
+  "common_modifiers": [
+    {
+      "modifier": "59",
+      "when_to_use": "Distinct procedural service — when another procedure performed at same session is distinct and separately reportable (use with caution; consider RT/LT or XS/XS/LP more specific modifiers per payer)."
+    },
+    {
+      "modifier": "78",
+      "when_to_use": "Unplanned return to the operating room by the same physician during the post-op period for a related procedure."
+    },
+    {
+      "modifier": "79",
+      "when_to_use": "Unrelated procedure by the same physician during the postoperative period (if unrelated to original surgery)."
+    },
+    {
+      "modifier": "76",
+      "when_to_use": "Repeat procedure by same physician — if the same procedure is repeated on same day."
+    },
+    {
+      "modifier": "RT/LT",
+      "when_to_use": "Anatomic modifier to indicate right or left side, when payer requires laterality reporting (rarely applicable for bladder but used if required)."
+    }
+  ],
+  "frequency_limitations": "Medicare and many commercial payers require documentation of medical necessity; frequency is generally based on clinical need rather than an arbitrary limit, but repeat implantations require clear justification. Many payers require prior authorization for brachytherapy procedures; confirm payer-specific rules. There may be facility restrictions on performing radioactive material insertions in ASCs depending on licensing and radiation safety compliance.",
+  "typical_settings": [
+    "Hospital operating room (inpatient or outpatient surgical department)",
+    "Ambulatory surgical center (if compliant with radioactive material handling and approved by payer)",
+    "Radiation oncology department or hybrid OR where brachytherapy services are provided",
+    "Specialty cancer center with nuclear/radiation safety infrastructure"
+  ]
+}

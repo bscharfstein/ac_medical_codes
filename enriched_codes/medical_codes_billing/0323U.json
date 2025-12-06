@@ -1,0 +1,39 @@
+{
+  "code": "0323U",
+  "short_description": "Iadna cns pthgn next gen seq",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0323U describes a proprietary next-generation sequencing (NGS)–based laboratory test for comprehensive detection and identification of pathogens (bacteria, viruses, fungi, parasites) from central nervous system (CNS) specimens (for example cerebrospinal fluid or CNS tissue). The code is used when a laboratory performs NGS pathogen detection and reporting as a single, distinguishable laboratory service under the PLA/U code designation.",
+  "clinical_context": "This NGS-based CNS pathogen test is used to diagnose infectious causes of meningitis, encephalitis, and other CNS infections, especially when routine microbiology (culture, Gram stain), targeted PCR panels, or serology are negative or when a broad, unbiased approach is needed (e.g., immunocompromised patients or atypical presentations). The test can guide targeted antimicrobial/antiviral therapy and infection-control or public-health actions by identifying uncommon or unexpected pathogens.",
+  "common_use_cases": [
+    "Patient with suspected meningitis/encephalitis and negative routine CSF bacterial culture and targeted PCR testing",
+    "Immunocompromised patient with neurologic decline and unclear etiology after standard testing",
+    "Post‑neurosurgical or device‑associated CNS infection where conventional culture is negative or prior antibiotic exposure limits culture sensitivity",
+    "Suspected atypical, granulomatous, or travel‑related CNS infection where broad pathogen detection may reveal unusual organisms"
+  ],
+  "example_scenarios": [
+    "A 45‑year‑old immunosuppressed transplant recipient presents with fever, headache, and confusion. CSF shows pleocytosis but Gram stain and bacterial/fungal cultures are negative. The clinician orders an NGS CNS pathogen panel (0323U) to look for viral, fungal, or unusual bacterial pathogens.",
+    "An otherwise healthy 28‑year‑old with acute onset seizures and MRI findings consistent with encephalitis; standard HSV/VZV PCR and routine CSF studies are negative. An unbiased NGS test on CSF (0323U) is sent to detect rare viral or parasitic causes.",
+    "A patient after craniotomy develops subacute meningitis symptoms; prior broad‑spectrum antibiotics have sterilized cultures. A CNS NGS pathogen panel (0323U) is performed to identify residual or atypical organisms not recovered by culture."
+  ],
+  "related_diagnoses": [
+    "G03.9 (Meningitis, unspecified)",
+    "G04.90 (Encephalitis, unspecified)",
+    "G00.9 (Bacterial meningitis, unspecified)",
+    "B00.4 (Herpesviral encephalitis)",
+    "A87.9 (Viral meningitis, unspecified)"
+  ],
+  "billing_considerations": "0323U is a PLA/‘U’ laboratory code and should be billed as a lab test by the performing CLIA‑certified laboratory. Payers vary in coverage — many require documentation of prior negative/insufficient standard testing or strong clinical necessity; some consider broad NGS pathogen panels investigational/experimental and may deny. Check for local coverage determinations (LCDs) or payer policies; prior authorization is commonly required. Do not duplicate-bill targeted molecular tests that are included in the panel (billing both the panel and individual test codes can lead to denials). If the laboratory is billing as an outside reference lab, use appropriate facility/provider identifiers and, when applicable, modifier -90 (reference laboratory).",
+  "documentation_requirements": "Order should state clinical indication (signs/symptoms, suspected CNS infection), specimen type and collection date/time, prior diagnostic testing performed (results of Gram stain, culture, targeted PCRs, imaging) and why broader NGS testing is needed, treating clinician’s signature, and the laboratory report with pathogen identification and interpretation must be filed in the medical record. For payer medical necessity reviews include prior test results that failed to identify etiology or documentation of immunosuppression or atypical presentation.",
+  "common_modifiers": [
+    "-90 (Reference laboratory) — when an outside laboratory performs the test on behalf of the ordering provider",
+    "-91 (Repeat clinical diagnostic laboratory test) — when the same test is repeated for verification per payer rules (use only when clinically justified and allowed)",
+    "-59 (Distinct procedural service) — rarely used; may be applied if billing requires separation of distinct services but use with caution (payers scrutinize modifier 59)"
+  ],
+  "frequency_limitations": "No universal Medicare national frequency limit for PLA codes; coverage often requires medical necessity per clinical episode. Many payers will approve a single baseline NGS CNS pathogen panel per infectious episode and will deny routine repeat testing unless there is a new clinical change, treatment failure, or new exposure. Prior authorization may define allowed frequency.",
+  "typical_settings": [
+    "Hospital inpatient (CSF collected in ED or inpatient unit; testing often sent to reference lab)",
+    "Hospital outpatient/ED when rapid comprehensive pathogen ID is needed but testing done by external lab",
+    "Academic medical center/reference molecular diagnostics laboratory",
+    "Specialty clinics (infectious disease, neurology) ordering testing to guide management"
+  ]
+}

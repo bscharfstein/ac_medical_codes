@@ -1,0 +1,43 @@
+{
+  "code": "93896",
+  "short_description": "Vsrctv std tcd icr art compl",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 93896 describes a complete transcranial Doppler (TCD) study of the intracranial arteries. It is a noninvasive ultrasound exam that evaluates cerebral blood flow velocities and waveforms in major intracranial vessels (e.g., middle cerebral arteries, anterior cerebral arteries, posterior cerebral arteries, vertebral and basilar arteries) to detect stenosis, vasospasm, embolic signals, or collateral flow.",
+  "clinical_context": "TCD is performed to assess intracranial hemodynamics when there is concern for ischemia, stenosis, embolic phenomena, or vasospasm (commonly after subarachnoid hemorrhage). It is used for stroke/TIA evaluation and monitoring, screening for stroke risk in sickle cell disease, intra- and peri-procedural monitoring (e.g., during carotid or cardiac surgery), and serial surveillance of vasospasm in neurocritical care. Results guide clinical decisions about medical therapy, interventions, and further imaging.",
+  "common_use_cases": [
+    "Monitoring cerebral vasospasm in a patient after aneurysmal subarachnoid hemorrhage (serial daily TCDs to detect rising velocities).",
+    "Stroke/TIA workup when intracranial stenosis or occlusion is suspected or when CT/MRI findings and clinical exam are discordant.",
+    "Transcranial emboli detection during or after cardiac or vascular procedures to document microembolic signals.",
+    "Screening and surveillance for elevated stroke risk in children with sickle cell disease (pediatric screening protocol).",
+    "Assessing collateral flow patterns in patients with known extracranial carotid occlusion or symptomatic intracranial atherosclerotic disease."
+  ],
+  "example_scenarios": [
+    "A 55-year-old woman admitted for aneurysmal subarachnoid hemorrhage on post-bleed day 3 develops new confusion and decreased responsiveness; serial TCDs (CPT 93896) are ordered to evaluate for cerebral vasospasm and rising MCA velocities that would indicate ischemic risk.",
+    "A 9-year-old boy with hemoglobin SS sickle cell disease is referred for annual stroke risk screening; a complete TCD (CPT 93896) is performed to measure time-averaged mean velocities in the intracranial arteries per stroke prevention protocols.",
+    "A 67-year-old man with recurrent TIAs and an indeterminate intracranial stenosis on CTA undergoes a complete transcranial Doppler study (CPT 93896) to noninvasively assess intracranial flow velocities and confirm hemodynamically significant stenosis before planning endovascular therapy."
+  ],
+  "related_diagnoses": [
+    "I60.9 - Subarachnoid hemorrhage, unspecified (monitoring for vasospasm)",
+    "I63.9 - Cerebral infarction, unspecified (stroke/TIA evaluation)",
+    "G45.9 - Transient cerebral ischemic attack, unspecified",
+    "D57.0 (or D57.1/D57.8 depending on type) - Sickle-cell disease (screening/surveillance for stroke risk)",
+    "I67.2/I65.x - Other cerebrovascular disease / Occlusion and stenosis of carotid artery (when assessing collateral/intracranial flow)"
+  ],
+  "billing_considerations": "Verify payer policy for TCD coverage — some payers restrict screening without established indications. CPT 93896 is the complete study; a limited study (often CPT 93895) may be reported when fewer vessels/windows are examined—document reason for limited study. Separate technical (TC) and professional (26) components may be billed if services are split and the payer allows; include modifier TC or 26 as appropriate. Be prepared to justify medical necessity if billed same day as carotid duplex (93880–93882) — document distinct clinical indications if both are performed. Common denials arise from lack of documented medical necessity, missing interpretation, incomplete documentation of vessels evaluated, or performing routine screening outside guideline recommendations (e.g., adult asymptomatic screening without risk factors).",
+  "documentation_requirements": "Order/purpose and clinical indication; date/time of exam; arteries and windows evaluated (MCA, ACA, PCA, vertebral, basilar, etc.); measured velocities (peak systolic, end-diastolic, mean/MBFV) with side (right/left) and vessel-specific values; presence/absence of microembolic signals or pulsatility indices; comparison to prior studies if available; interpretation and impression with recommended clinical action; name/credentials of interpreting physician and sonographer/technologist; notation if study was limited and why.",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when billing interpretation separately",
+    "TC - Technical component when billing only the technical portion (equipment/technologist)",
+    "RT / LT - Right/Left when applicable and payer requires laterality reporting (used primarily if code descriptor or payer requires laterality reporting for limited exams)",
+    "59 or XS - Distinct procedural service when needed to indicate a separate and distinct procedure performed on the same day (use with caution and per payer guidance)",
+    "52 - Reduced services if an abbreviated study is performed but documentation supports reduced service"
+  ],
+  "frequency_limitations": "No single universal frequency limit — medical necessity governs frequency. Payer-specific policies vary; e.g., TCD screening in sickle cell disease is typically performed annually in children age 2–16 per established protocols, while vasospasm monitoring may be repeated daily or as clinically indicated in neuro-ICU. Medicare/local coverage determinations may limit routine screening in asymptomatic adults—check commercial and Medicare LCD/NCDs for specific frequency and coverage rules.",
+  "typical_settings": [
+    "Hospital inpatient (neurocritical care / neurology floor)",
+    "Hospital outpatient vascular or neurosonology lab",
+    "Emergency department (acute stroke/TIA evaluation)",
+    "Ambulatory/office-based vascular or neurology clinics with ultrasound capability",
+    "Pre- or intra-operative monitoring areas (cardiac or vascular operating rooms) when portable TCD is used"
+  ]
+}

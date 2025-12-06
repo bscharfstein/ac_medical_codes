@@ -1,0 +1,40 @@
+{
+  "code": "77437",
+  "short_description": "Surf radj ther supfc<=150kv",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77437 represents delivery of superficial radiation therapy using low-energy X-rays (≤150 kilovolts) directed to skin or other superficial tissues. It is reported for each treatment/fraction of surface or superficial radiation therapy when delivered as part of a radiation course and documents the technical act of delivering the prescribed dose to the treatment site.",
+  "clinical_context": "Surface (superficial) radiation therapy is used to treat lesions confined to the epidermis and superficial dermis where low-energy X-rays provide adequate dose deposition with rapid fall-off in depth. Common indications include non-melanoma skin cancers (when surgery is contraindicated or for cosmetic preservation), keloids or hypertrophic scars refractory to other therapies, and select superficial cutaneous metastases. This procedure is part of a prescribed radiation treatment regimen with a defined dose per fraction and total dose.",
+  "common_use_cases": [
+    "Primary treatment of basal cell carcinoma of the face in a patient who declines or is not a surgical candidate",
+    "Definitive or adjuvant therapy for squamous cell carcinoma of the skin in cosmetically sensitive areas",
+    "Treatment of recurrent keloid scars after excision (adjuvant postoperative superficial RT)",
+    "Palliative treatment for superficial cutaneous metastases causing pain or bleeding"
+  ],
+  "example_scenarios": [
+    "Elderly patient with a 1.2 cm basal cell carcinoma on the nasal ala who is high surgical risk; radiation oncology prescribes superficial radiation using ≤150 kV in daily fractions — each delivered fraction is billed with 77437.",
+    "Middle-aged patient with a recurrent painful keloid on the earlobe after excision; radiation oncology prescribes postoperative superficial RT to the earlobe with a standard fractionation; each treatment session uses 77437 to report delivery.",
+    "Patient with multiple small superficial cutaneous metastases on the forearm causing bleeding; radiation oncology delivers superficial X-ray therapy to the affected field in multiple fractions, billing 77437 for each fraction delivered."
+  ],
+  "related_diagnoses": [
+    "C44.9 — Malignant neoplasm of skin, unspecified (non-melanoma skin cancer)",
+    "D04.9 — Carcinoma in situ of skin, unspecified",
+    "L57.0 — Actinic keratosis",
+    "L91.0 — Hypertrophic scar and keloid",
+    "D23.9 — Benign neoplasm of skin, unspecified"
+  ],
+  "billing_considerations": "Verify payer policy: some payers have specific coverage criteria or prior authorization requirements for superficial radiation therapy. Do not simultaneously bill other radiation delivery codes for the same anatomic site and fraction (check payer edit/bundling rules). Confirm whether services are payable separately or included with a course-of-treatment package; some plans bundle technical delivery with treatment planning/simulation (e.g., 77261–77263, 77300–77334) or with weekly management codes. Common denials arise from lack of documented medical necessity (e.g., using superficial RT for conditions not covered by policy), missing or incomplete treatment prescriptions, or failure to obtain authorization when required. Check whether the payer requires use of professional (26) vs technical (TC) components or facility-specific billing.",
+  "documentation_requirements": "Medical record must contain: a written radiation prescription with target site, energy (≤150 kV stated), dose per fraction and total dose, and fractionation schedule; documentation of informed consent; simulation/field mapping or treatment setup records; treatment plan and dosimetry (field size, applicator, SSD or SAD as applicable); daily treatment records showing machine settings and fraction delivered; physician notes documenting on-treatment visits, response, and any toxicity management; and final treatment summary. If billing professional and technical components separately, documentation must support the component billed.",
+  "common_modifiers": [
+    "26 — Professional component: used if reporting only the physician’s professional portion (interpretation/planning/management) when payer allows split billing",
+    "TC — Technical component: used if reporting only the facility/technical delivery when provider bills the technical portion separately",
+    "RT/LT — Right or left side designations when laterality applies to the treatment site",
+    "59 — Distinct procedural service: use cautiously and only when another separately identifiable, unrelated procedure is performed at a different anatomic site or session (verify payer guidance)"
+  ],
+  "frequency_limitations": "Coverage and frequency are payer-dependent. Medicare and many commercial payers require that the number of fractions and total dose be medically necessary and supported by the treatment plan; prior authorization may be required for courses of superficial RT. Reimbursement edits may prevent billing more than one delivery code per fraction for the same target site; verify local coverage determinations (LCDs) and payer-specific policies for limits and required documentation.",
+  "typical_settings": [
+    "Radiation oncology outpatient clinic or dedicated dermatologic radiation therapy suite",
+    "Hospital outpatient department (OPD) radiation therapy center",
+    "Freestanding cancer center or physician office with approved superficial X-ray therapy equipment",
+    "Ambulatory surgical center in select cases when postoperative adjuvant surface RT services are offered"
+  ]
+}

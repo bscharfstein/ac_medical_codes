@@ -1,0 +1,39 @@
+{
+  "code": "0351U",
+  "short_description": "Nfct ds bct/viral trail ip10",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0351U is a proprietary laboratory analysis (PLA) code for a host-response infectious disease assay that measures biomarkers (including TRAIL and IP-10, typically in combination with CRP) to help differentiate bacterial from viral infections. The test is performed on a patient blood specimen and yields an algorithm-derived result intended to support clinical decision making about the likelihood of bacterial versus viral etiology.",
+  "clinical_context": "This assay is used when clinicians need additional information to distinguish bacterial from viral causes of acute infection (respiratory or systemic) to guide antibiotic prescribing and patient management. It is useful in settings with diagnostic uncertainty (e.g., febrile patients, respiratory infections) where reducing unnecessary antibiotic use or identifying patients likely to benefit from antibiotics is a clinical priority.",
+  "common_use_cases": [
+    "Acute febrile respiratory illness where clinician uncertainty exists about bacterial versus viral etiology (to guide antibiotic decisions).",
+    "Emergency department presentation with fever and non-specific symptoms where rapid host-response testing could alter disposition or treatment.",
+    "Pediatric patient with fever and ambiguous exam/lab results where avoiding unnecessary antibiotics is important.",
+    "Assessment of suspected sepsis/or systemic infection when early differentiation might influence empiric therapy decisions."
+  ],
+  "example_scenarios": [
+    "A 6-year-old child presents to urgent care with 2 days of fever, cough, and rhinorrhea; rapid strep and influenza tests are negative and the clinician orders the host-response assay (0351U) to help decide whether antibiotics are indicated.",
+    "A 45-year-old adult arrives to the ED with fever, productive cough and chest x-ray equivocal for pneumonia; the attending orders the TRAIL/IP-10 host-response test to support the decision to start or withhold antibiotics.",
+    "An elderly patient with chronic lung disease has increased dyspnea and fever; standard cultures are pending and the provider orders the host-response assay to help guide initial antibiotic therapy."
+  ],
+  "related_diagnoses": [
+    "R50.9 - Fever, unspecified",
+    "J18.9 - Pneumonia, unspecified organism",
+    "J06.9 - Acute upper respiratory infection, unspecified",
+    "A41.9 - Sepsis, unspecified organism",
+    "R05 - Cough"
+  ],
+  "billing_considerations": "0351U is a PLA/proprietary laboratory code and should be billed by the performing CLIA-certified laboratory. Coverage and reimbursement are payer-specific; many commercial payers require documentation of medical necessity and may treat the test as experimental/investigational until a coverage policy exists. Common denial reasons: lack of documented diagnostic uncertainty, absence of signs/symptoms justifying the test, missing physician order, or payer policy excluding the assay. If the lab refers testing to an external reference lab, consider modifier 90 (reference laboratory). Avoid unbundling improper ancillary charges; the assay is billed as a single analyte/algorithm service and not separately for each biomarker if the PLA description includes them.",
+  "documentation_requirements": "Medical record must include a dated physician order for the test, clinical indication and signs/symptoms (e.g., fever, cough, respiratory distress), relevant physical exam findings and prior point-of-care test results (if applicable), specimen type and collection date/time, laboratory result and interpretation, and documentation of how the result affected clinical management (e.g., decision to start/withhold antibiotics). Include CLIA certificate number and performing laboratory identity on lab reports.",
+  "common_modifiers": [
+    "90 - Reference laboratory (use when the performing lab is outside the billing entity).",
+    "91 - Repeat clinical diagnostic laboratory test (use when repeat testing is clinically indicated within a short interval and payer allows).",
+    "59 - Distinct procedural service (rare; use only if another unrelated procedure/service on the same day legitimately requires separation and payer accepts)."
+  ],
+  "frequency_limitations": "There is no universal Medicare national frequency limit published for 0351U; frequency and medical necessity limits are payer-dependent. Expect payers to permit one test per acute illness episode and to require justification for repeats. Check specific payer medical policies/LCDs for coverage criteria, preauthorization requirements, and allowable intervals.",
+  "typical_settings": [
+    "Hospital outpatient laboratory / Emergency department",
+    "Independent commercial reference laboratory",
+    "Urgent care clinics",
+    "Physician office laboratory (if CLIA-certified and capable)"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "code": "0259U",
+  "short_description": "Neph ckd nuc mrs meas gfr",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0259U is a proprietary laboratory analysis (PLA) code describing a measured glomerular filtration rate (mGFR) assay performed using a specific nuclear medicine or MR spectroscopy–based analytic method. The test provides a laboratory-derived quantitative GFR (mL/min/1.73 m2) for assessment of kidney function distinct from estimated GFR (eGFR) calculated from serum creatinine or cystatin C.",
+  "clinical_context": "Measured GFR is used when precise assessment of kidney filtration is required — for example, discrepant or unreliable eGFR (extreme body habitus, unstable creatinine, interfering medications, or altered muscle mass), pre-kidney-donor evaluation, transplant assessment, or when accurate drug dosing is required for nephrotoxic/high-risk agents. mGFR informs CKD staging, prognosis, dose adjustments, and perioperative or transplant decision-making.",
+  "common_use_cases": [
+    "Pre-donation evaluation for a living kidney donor where an accurate GFR is needed to confirm donor suitability",
+    "Confirmatory testing when eGFR and clinical picture conflict (e.g., low muscle mass, acute changes, or rapidly changing creatinine)",
+    "Drug dosing decision for chemotherapeutic agents or other renally cleared medications where exact GFR is required",
+    "Evaluation of kidney transplant candidates or post-transplant function when precise measurement is needed for management"
+  ],
+  "example_scenarios": [
+    "A 45-year-old potential living kidney donor with normal serum creatinine but borderline eGFR by MDRD; ordering provider requests mGFR (0259U) to confirm donor eligibility before proceeding with evaluation.",
+    "A 72-year-old cachectic patient with advanced malignancy has a low serum creatinine that likely overestimates true renal function; oncology requests a measured GFR to guide cisplatin dosing.",
+    "A 30-year-old patient with rapidly rising creatinine after nephrotoxic antibiotic exposure — measured GFR is ordered to quantify functional decline and guide dialysis decision-making."
+  ],
+  "related_diagnoses": [
+    "N18.3 - Chronic kidney disease, stage 3 (moderate)",
+    "N18.4 - Chronic kidney disease, stage 4 (severe)",
+    "N18.5 - Chronic kidney disease, stage 5",
+    "Z94.0 - Kidney transplant status",
+    "E11.22 - Type 2 diabetes mellitus with diabetic chronic kidney disease"
+  ],
+  "billing_considerations": "0259U is a PLA/proprietary laboratory code and is billed as a laboratory service. The performing laboratory must be CLIA-certified and the claim should be submitted by the performing/referring laboratory per payer rules. Many payers treat PLA codes as high-cost specialty tests and may require prior authorization or specific LCD/MolDx coverage criteria; lack of documented medical necessity is a common denial reason. Verify whether the payer bundles measured GFR with other renal function panels or considers it distinct; do not bill duplicate tests (e.g., an iohexol or radionuclide mGFR if another method already performed for the same clinical episode) unless clinically justified. Reimbursement may vary widely; check local coverage determinations and company-specific payer contracting for pricing and coverage.",
+  "documentation_requirements": "Order must include a clear clinical indication/medical necessity (e.g., donor evaluation, discrepant eGFR, drug dosing). Document prior renal function data (recent serum creatinine/eGFR), relevant comorbidities or factors affecting creatinine (cachexia, amputation), specimen type and collection time, assay method (if available), and the final laboratory report with numeric mGFR and interpretation. If the test involves radiopharmaceuticals or contrast, document informed consent and any contraindications. Keep evidence of prior authorization if required by the payer.",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory (when reporting the service was performed by another laboratory) — use per payer rules",
+    "91 - Repeat clinical diagnostic laboratory test (the same lab test performed on the same date to confirm a result) — use when a repeat result is medically required",
+    "59 - Distinct procedural service (rare) — only if another procedural service on same day is distinct and meets modifier 59 policy; use cautiously and supported by documentation"
+  ],
+  "frequency_limitations": "There is no universal national frequency limit for 0259U; frequency is determined by medical necessity. Many Medicare contractors and commercial payers will require a demonstrated clinical change or specific indication for repeat measured GFR within a short interval (often weeks to months). Prior authorization is commonly required for repeat testing; routine, frequent repeats without documented change in clinical status or specific indication are frequently denied.",
+  "typical_settings": [
+    "Independent/reference clinical laboratory",
+    "Hospital outpatient nuclear medicine or clinical laboratory",
+    "Transplant center evaluation clinic",
+    "Specialty nephrology or pharmacokinetic clinic sending specimens to a reference lab"
+  ]
+}

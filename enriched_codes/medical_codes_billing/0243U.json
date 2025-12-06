@@ -1,0 +1,40 @@
+{
+  "code": "0243U",
+  "short_description": "Ob pe biochem assay pgf alg",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "0243U is a Proprietary Laboratory Analyses (PLA) CPT code for a biochemical algorithmic assay that uses placental growth factor (PlGF)–based analyte(s) to assess risk or aid in the diagnosis of preeclampsia in pregnant patients. The code represents the laboratory test/algorithm result (often a ratio or risk score derived from PlGF alone or combined with other markers such as sFlt-1) rather than routine chemistry or immunoassay panels.",
+  "clinical_context": "This assay is used in obstetric care to help evaluate pregnant patients with suspected preeclampsia, new-onset hypertension in pregnancy, or concerning symptoms (e.g., severe headache, visual changes, right upper quadrant pain) where objective biochemical information about placental dysfunction can inform triage and management. It complements clinical assessment (blood pressure, proteinuria, labs) and imaging, helping to stratify short-term risk of developing severe preeclampsia or adverse maternal–fetal outcomes and to guide decisions such as admission, observation interval, or expedited delivery.",
+  "common_use_cases": [
+    "Triage of a pregnant patient (typically 20–37 weeks gestation) presenting to ED or clinic with new hypertension or symptoms concerning for preeclampsia to inform need for admission or expedited delivery.",
+    "Risk stratification for pregnant patients with equivocal or borderline blood pressure and/or proteinuria where additional biochemical evidence of placental dysfunction would alter management.",
+    "Assessment of women with suspected placental insufficiency or unexplained fetal growth restriction to aid in overall evaluation (as adjunct to fetal surveillance).",
+    "Differentiating chronic hypertension from superimposed preeclampsia in a patient with underlying hypertensive disease of pregnancy.",
+    "Monitoring clinical course in select high-risk patients when serial assessment of placental biomarkers is part of an institutional protocol (payer rules permitting)."
+  ],
+  "example_scenarios": [
+    "A 34-week pregnant patient presents to triage with two elevated blood pressure readings (150/95 and 152/98) and mild bilateral edema; urine protein by dipstick is 1+. The clinician orders the PlGF-based algorithm (0243U) to help determine whether this presentation represents evolving preeclampsia requiring inpatient management.",
+    "A 29-week patient with known chronic hypertension develops new headaches and visual disturbances. Proteinuria testing is borderline. The provider orders the PlGF algorithm (0243U) to help distinguish superimposed preeclampsia from exacerbation of chronic hypertension to guide timing of delivery.",
+    "A patient at 32 weeks with decreased fetal movements and ultrasound showing growth at the 6th percentile — as part of placental dysfunction workup, the obstetric team orders the PlGF-based test (0243U) to inform intensity of fetal surveillance and consideration of earlier delivery."
+  ],
+  "related_diagnoses": [
+    "O14.0 - Mild to moderate preeclampsia",
+    "O14.1 - Severe preeclampsia",
+    "O13 - Gestational (pregnancy-induced) hypertension without significant proteinuria",
+    "O14.9 - Preeclampsia, unspecified",
+    "O16 - Unspecified maternal hypertension"
+  ],
+  "billing_considerations": "0243U is a PLA (proprietary) laboratory code; payer coverage varies widely. Many commercial and Medicare contractors may require documented medical necessity (symptoms, gestational age, BP readings) and may deny as investigational if criteria are not met. Prior authorization may be required by some payers. This test is billed as a standalone laboratory analysis (CLIA-regulated) — it generally should not be bundled with routine chemistry/immunoassay panels, but payers may have specific edits. Common denials arise from lack of clinical indication, use outside specified gestational age windows, or routine screening claims. If the assay is performed by an outside/reference lab, include appropriate place-of-service and reference lab reporting per payer policy (some payers prefer -90 modifier; others disallow it). Reimbursement amounts and acceptance of PLA codes vary; always check payer-specific LCDs/NCDs and coding guidance.",
+  "documentation_requirements": "Medical record must document: patient gestational age, presenting signs/symptoms (e.g., elevated BP readings with dates/times, headaches, visual changes, RUQ pain), results of urine protein testing and other relevant labs, clinical question/indication for ordering the PlGF algorithm, the ordering provider’s signature, test result with interpretation and how it influenced clinical decision-making. If payer requires prior authorization, documentation of approved authorization number and criteria used should be present. For serial testing, document clinical justification for repeat measurements.",
+  "common_modifiers": [
+    "90 (Reference laboratory) — when the test is performed by an outside/reference laboratory and payer requires this modifier (payers differ; some no longer accept -90).",
+    "91 (Repeat clinical diagnostic laboratory test) — only when a repeat test is clinically justified and payer allows reporting; document reason and timing.",
+    "None/limited use of 26/TC — most PLA lab codes are reported as a single global laboratory service; professional/technical split modifiers are generally not used unless payer/supplier-specific guidance indicates otherwise."
+  ],
+  "frequency_limitations": "No universal Medicare national frequency limit; coverage and allowable frequency are payer-specific. Many payers restrict use to symptomatic patients and may limit testing to once per clinical episode or once per pregnancy unless clear clinical justification for repeat testing is documented. Using the assay for routine screening in asymptomatic patients is commonly non-covered. Verify each payer’s LCD/MIC and policy for PLA tests and any gestational-age restrictions.",
+  "typical_settings": [
+    "Hospital outpatient laboratory (including labor & delivery triage/ED)",
+    "Emergency department/labor & delivery triage areas",
+    "Obstetrics/gynecology clinics and maternal–fetal medicine specialty clinics",
+    "Reference/central clinical laboratories performing proprietary PlGF-based assays"
+  ]
+}

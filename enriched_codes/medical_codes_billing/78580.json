@@ -1,0 +1,41 @@
+{
+  "code": "78580",
+  "short_description": "Lung perfusion imaging",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 78580 describes a nuclear medicine lung perfusion imaging study that evaluates regional pulmonary blood flow using an injected radiopharmaceutical (commonly Tc-99m MAA). The procedure includes image acquisition and interpretation to detect perfusion defects in the lungs and is reported separately from ventilation imaging (CPT 78579) and from any radiopharmaceutical supply charges.",
+  "clinical_context": "Perfusion lung scans are performed to assess for pulmonary embolism (PE), identify regional perfusion deficits, and evaluate differential lung function prior to lung resection or other thoracic surgery. They are also used when CT pulmonary angiography is contraindicated (e.g., contrast allergy, renal insufficiency, pregnancy) or to evaluate chronic thromboembolic disease and follow-up of known PE.",
+  "common_use_cases": [
+    "Evaluation for acute pulmonary embolism when CTA is contraindicated or nondiagnostic",
+    "Preoperative quantitative perfusion mapping prior to lobectomy or pneumonectomy to estimate postoperative pulmonary reserve",
+    "Assessment of chronic thromboembolic pulmonary hypertension (CTEPH) or chronic perfusion defects",
+    "Post-treatment or follow-up imaging after documented pulmonary embolism to assess resolution (when clinically indicated)"
+  ],
+  "example_scenarios": [
+    "Emergency department patient with sudden onset dyspnea and hypoxemia; elevated D-dimer but contrast CT cannot be obtained due to severe iodinated contrast allergy — perfusion scan (78580) performed (with or without ventilation) to assess for PE.",
+    "67-year-old patient with lung cancer scheduled for lobectomy; perfusion imaging ordered to determine the predicted postoperative FEV1 contribution from the affected lobe and to guide surgical planning.",
+    "Patient with longstanding exertional dyspnea and suspected chronic thromboembolic pulmonary hypertension; perfusion imaging performed to identify segmental perfusion defects consistent with chronic thromboembolic disease."
+  ],
+  "related_diagnoses": [
+    "I26.9 - Pulmonary embolism (unspecified)",
+    "R06.02 - Shortness of breath",
+    "J44.9 - Chronic obstructive pulmonary disease, unspecified (often associated with preoperative assessments or chronic lung disease)",
+    "I27.20 - Pulmonary hypertension, unspecified (including chronic thromboembolic disease)",
+    "Preoperative assessment for lung resection (clinical condition)"
+  ],
+  "billing_considerations": "78580 is a nuclear medicine code; professional (interpretation) and technical (facility, camera, radiopharmaceutical administration) components can be reported separately using modifiers 26 and TC as appropriate. Ventilation scans are reported separately with CPT 78579; payers may review the medical necessity of doing both. Radiopharmaceuticals/supplies may be billed separately per payer/HCPCS rules. Common denials occur for lack of documented medical necessity (e.g., CTA available and not contraindicated), incomplete documentation of clinical indication, or when perfusion imaging is repeated without new justification. Verify payer-specific bundling and prior authorization requirements—some payers favor CTA over V/Q and require justification for choosing perfusion imaging.",
+  "documentation_requirements": "Order with specific clinical indication and pertinent history (symptoms, Wells score/D-dimer if used, contraindications to CTA or contrast), prior imaging results (CXR/CT), signed written request or electronic order, radionuclide and administered dose (agent, activity), imaging technique (views, exposures), date/time of study, complete interpretation with comparison to prior studies when available, and signature of interpreting physician. For preoperative mapping include surgical plan and how results will affect management.",
+  "common_modifiers": [
+    "26 - Professional component (interpretation) when billed separately from technical component",
+    "TC - Technical component (facility/camera, tech, radiopharmaceutical administration) when billed separately",
+    "52 - Reduced services (partial study) when a limited perfusion study is performed and appropriately documented",
+    "76 - Repeat procedure by same physician (e.g., repeat perfusion study during same episode when clinically indicated)",
+    "77 - Repeat procedure by another physician"
+  ],
+  "frequency_limitations": "There is no universally fixed frequency limit, but Medicare and many commercial payers require clear medical necessity for repeats and may deny repeated studies without new clinical indications. Prior authorization is common for non-emergent studies and for preoperative mapping in some plans. Perform repeat perfusion imaging only when there is a change in clinical status or treatment response that would affect management.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine / radiology department",
+    "Inpatient hospital (nuclear medicine for hospitalized patients)",
+    "Emergency department (through hospital imaging services)",
+    "Freestanding ambulatory imaging center with nuclear medicine capability"
+  ]
+}

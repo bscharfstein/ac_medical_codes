@@ -1,0 +1,38 @@
+{
+  "code": "78120",
+  "short_description": "Red cell mass single",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 78120 describes a red cell mass measurement using a single-sample technique to quantify the total circulating red blood cell mass (usually by labeling a sample of the patient's red cells with a radioisotope and measuring dilution). This test provides an objective numeric measurement of RBC mass (as opposed to hematocrit/hemoglobin concentration) to help distinguish true erythrocytosis from relative/concentrated blood loss states or to evaluate suspected decreased RBC mass.",
+  "clinical_context": "Red cell mass testing is performed when clinicians need to determine whether elevated hematocrit represents true increased red cell volume (absolute erythrocytosis/polycythemia) versus relative erythrocytosis from plasma volume contraction, or when anemia evaluation requires separation of decreased RBC mass from other causes. It is used in the diagnosis and management of conditions such as polycythemia vera, secondary erythrocytosis, and complex or refractory anemias where interpretation of hemoglobin/hematocrit alone is inadequate.",
+  "common_use_cases": [
+    "Differentiate true polycythemia (increased RBC mass) from relative polycythemia due to dehydration or plasma volume contraction",
+    "Confirm increased RBC mass in suspected polycythemia vera before initiating cytoreductive therapy",
+    "Clarify etiology of unexplained anemia when measurements of plasma volume or RBC mass are needed to distinguish true low RBC mass from dilutional/anemia of chronic disease scenarios",
+    "Evaluate erythrocytosis in chronic hypoxemic lung disease or in suspected ectopic EPO production to determine whether RBC mass is actually increased"
+  ],
+  "example_scenarios": [
+    "A 58-year-old man with persistent hematocrit 58% on multiple draws and mild pruritus; physician orders 78120 to confirm increased red cell mass and distinguish true polycythemia vera from hemoconcentration prior to hematology referral and therapy decisions.",
+    "A 45-year-old woman with chronic COPD and daytime hypoxemia presents with mild Hgb elevation; 78120 is ordered to determine whether erythrocytosis represents a true increase in RBC mass (secondary polycythemia) versus lab variation.",
+    "A 70-year-old patient with low hemoglobin but normal hematocrit after fluid resuscitation — clinician orders 78120 to measure red cell mass and differentiate true anemia from dilutional effects of recent transfusion/IV fluids."
+  ],
+  "related_diagnoses": [
+    "D45 - Polycythemia vera",
+    "Secondary erythrocytosis (e.g., due to chronic hypoxemia or EPO-secreting tumors)",
+    "Dehydration/plasma volume contraction (relative erythrocytosis)",
+    "Anemia, unspecified (D64.9) when differentiation of decreased RBC mass is required"
+  ],
+  "billing_considerations": "78120 is a laboratory test often performed by nuclear medicine or specialized clinical labs because it typically requires radiolabeling and measurement. Verify payer policies: some payers require prior authorization or limit use to specific clinical indications (e.g., confirmation of polycythemia). Ensure the performing facility/lab is CLIA-certified and able to bill for the technical component; when a separate physician interpretation is billed, use appropriate modifiers (26/TC). Common denials occur for lack of medical necessity, missing documentation that justifies the test, or when the test is considered investigational by the payer. Confirm whether the lab test should be submitted on a lab claim versus a hospital outpatient claim type; some payers bundle red cell mass with other blood volume studies or consider it part of an inpatient episode. Avoid billing duplicate studies within an unreasonably short interval without documented medical necessity.",
+  "documentation_requirements": "Medical record must include: clinical indication and justification for the red cell mass test (e.g., persistent elevated Hct, symptoms suggestive of PV, unexplained anemia), signed order from the ordering practitioner, informed consent for administration of radioactive tracer if required by facility policy, date/time of isotope administration and sample collection, technique used (single-sample), isotope used and activity, patient weight/height if used in calculations, contemporaneous hematocrit/hemoglobin values, calculation/results of RBC mass with comparison to normal reference values, and interpretation and follow-up recommendations by the ordering/interpreting clinician.",
+  "common_modifiers": [
+    "26 - Professional component (use when a physician interprets the study and bills separately from the performing laboratory/facility)",
+    "TC - Technical component (use when billing only the laboratory/technical portion of the test)",
+    "59 or X{EPSU} - Distinct procedural service (rare; only if billing multiple distinct tests/services on same day that would otherwise be bundled and documentation supports separate medically necessary services)"
+  ],
+  "frequency_limitations": "There is no universal CPT-mandated frequency; Medicare and commercial payers generally require medical necessity for repeat testing. Repeats are usually allowed only when clinical change justifies retesting (e.g., post-treatment reassessment) and must be documented. Some local coverage determinations (LCDs) or payer policies may require prior authorization or limit testing frequency; check the payer-specific LCD/NCD and medical policy before billing.",
+  "typical_settings": [
+    "Hospital outpatient nuclear medicine/radiology department",
+    "Inpatient hospital when ordered by treating team and performed by authorized nuclear medicine/lab services",
+    "Specialized clinical/reference laboratories with isotope handling capability",
+    "Academic medical centers or tertiary care centers with hematology/nuclear medicine services"
+  ]
+}

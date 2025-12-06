@@ -1,0 +1,40 @@
+{
+  "code": "0932T",
+  "short_description": "N-invs det hrt fail aug echo",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "CPT 0932T is a Category III (temporary) code describing a noninvasive echocardiographic procedure to determine heart-failure augmentation — i.e., assessment of cardiac contractile reserve/augmentation using echocardiography with an augmentation maneuver (pharmacologic agent, pacing or other stress). The service documents dynamic changes in ventricular function and hemodynamics beyond a resting transthoracic echo to guide management of heart failure.",
+  "clinical_context": "This test is used when clinicians need to determine whether a patient with systolic dysfunction or suspected low contractile reserve will respond to medical, device or surgical therapies (for example inotropic therapy, cardiac resynchronization therapy, revascularization or transplant evaluation). It helps evaluate myocardial contractile reserve/viability, guide therapy selection, and provide prognostic information in heart failure care.",
+  "common_use_cases": [
+    "Assessing contractile reserve in patients with reduced left ventricular ejection fraction being considered for cardiac resynchronization therapy (CRT) or advanced therapies",
+    "Evaluating myocardial viability/functional augmentation in ischemic cardiomyopathy to determine candidacy for revascularization",
+    "Testing inotropic responsiveness in patients with acute or chronic systolic heart failure when adjusting therapy or considering mechanical support",
+    "Objective evaluation of hemodynamic response to temporary pacing or pharmacologic augmentation in advanced heart-failure workups"
+  ],
+  "example_scenarios": [
+    "A 68-year-old male with ischemic cardiomyopathy (LVEF 25%) is being evaluated for revascularization; team requests noninvasive augmentation echocardiography with low-dose dobutamine to assess contractile reserve and viability prior to CABG.",
+    "A 72-year-old female with chronic systolic heart failure and wide QRS is being assessed for CRT; an augmented echocardiographic study is ordered to evaluate whether mechanical augmentation produces an improvement in stroke volume and mitral regurgitation.",
+    "A 56-year-old hospitalized patient with decompensated heart failure and borderline candidacy for temporary inotropic therapy undergoes echocardiographic assessment with pharmacologic augmentation to determine expected hemodynamic benefit before initiating therapy."
+  ],
+  "related_diagnoses": [
+    "I50.22 - Chronic systolic (congestive) heart failure",
+    "I50.21 - Acute systolic (congestive) heart failure",
+    "I50.9 - Heart failure, unspecified",
+    "I42.0 - Dilated cardiomyopathy",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris"
+  ],
+  "billing_considerations": "0932T is a Category III code (temporary/emerging technology) — reimbursement and acceptance vary widely by payer. Many payers, including some Medicare MACs, may not recognize or regularly reimburse Category III codes; prior authorization and local payer verification are recommended. This code may overlap or be considered experimental in relation to standard transthoracic echocardiography CPT codes (e.g., 93306, stress echo codes); document and justify why the augmentation procedure is distinct and medically necessary. Common denial reasons: lack of medical necessity, insufficient documentation of augmentation technique/results, bundling with a separately billed complete echo without clear distinct service, use in place of established stress-echo CPT codes without payer acceptance. Where payers allow professional/technical split, append modifier 26 (professional) or TC (technical) as applicable; use modifier 59 or X{EPSU} if required to report a distinct procedural service alongside another echo only when documentation clearly supports distinctness. Obtain prior authorization for Medicare Advantage and commercial payers where possible.",
+  "documentation_requirements": "Documented indication/diagnosis and clinical rationale for augmentation testing; specifics of augmentation method (agent, dose, pacing parameters or maneuver) and informed consent if applicable; baseline and augmented echocardiographic measurements (LVEF, stroke volume, wall motion scoring, valve function, hemodynamic estimates) with quantitative values and comparison to baseline; time-stamped images and archived loops; signed interpreted report by credentialed physician including conclusion and how results affect management; record of any adverse events and monitoring information during augmentation.",
+  "common_modifiers": [
+    "26 (professional component) - when only the physician interpretation/report is billed",
+    "TC (technical component) - when only the facility/equipment and technologist portion is billed",
+    "59 (distinct procedural service) or X{EPSU} - when billing with another echo code and service is separate and distinct (use judiciously and only if documentation supports)",
+    "52 (reduced services) - if the procedure was started but not completed as intended"
+  ],
+  "frequency_limitations": "There is no universally accepted national frequency guideline for this Category III code; coverage and allowable frequency are payer-dependent. Many commercial payers and Medicare Advantage plans require medical necessity documentation and may limit repetition (common payer practice: once per 3–12 months unless clinical change). Medicare traditional (CMS) may not have national payment for many Category III codes; always check local MAC guidance and obtain prior authorization when required.",
+  "typical_settings": [
+    "Hospital outpatient imaging/cardiac echo laboratory",
+    "Freestanding cardiac imaging centers",
+    "Cardiology clinic/office with advanced echocardiographic capabilities",
+    "Tertiary care centers evaluating advanced heart failure/transplant candidates"
+  ]
+}

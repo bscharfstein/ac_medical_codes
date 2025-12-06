@@ -1,0 +1,39 @@
+{
+  "code": "77299",
+  "short_description": "Radiation therapy planning",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "CPT 77299 is an unlisted procedure code in the Radiation Therapy Services section used to report radiation therapy planning or related radiation procedures that are not specifically described by another CPT code. It is used when a provider performs a planning service, simulation, or other radiation-related procedure for which no specific CPT code exists; submission must include a clear description and justification for use of an unlisted code.",
+  "clinical_context": "Radiation therapy planning defines the geometric and dosimetric approach to deliver therapeutic radiation to a target while sparing normal tissues. When a planning service or technique (for example, novel adaptive planning workflows, special 4D gating planning not described elsewhere, or custom dosimetric procedures for complex anatomies) cannot be accurately reported with existing CPT codes (77261–77295 or related physics/dosimetry codes), 77299 is used so the service can be billed and reviewed for medical necessity and payment.",
+  "common_use_cases": [
+    "Adaptive re-planning for a course of IMRT/VMAT where tumor change or anatomy change requires a new, complex planning method not captured by existing planning codes",
+    "Complex 4D gating or respiratory-correlated planning workflow that includes proprietary software/algorithms with no specific CPT match",
+    "Proprietary or research/novel dosimetry or treatment-planning service (e.g., individualized heterogenous dose painting using nonstandard planning steps) not described elsewhere",
+    "Specialized proton or heavy-ion planning steps not covered by available proton planning CPT codes as defined by the payer"
+  ],
+  "example_scenarios": [
+    "A patient with locally advanced lung cancer undergoes 4D respiratory-gated CT and a nonstandard deformable image registration-based planning workflow using proprietary software that changes target volumes and dose distribution; the clinic bills 77299 with a full technical description and time report because existing 4D planning codes do not describe the workflow.",
+    "A head-and-neck cancer patient has significant tumor shrinkage mid-course requiring an adaptive re-plan using a novel automated re-contouring and dose re-optimization process not represented by CPT 77261–77263; the radiation oncologist documents the new planning steps and bills 77299 with supporting documentation."
+  ],
+  "related_diagnoses": [
+    "C34.9 - Malignant neoplasm of bronchus and lung, unspecified",
+    "C50.912 - Malignant neoplasm of unspecified site of left female breast",
+    "C61 - Malignant neoplasm of prostate",
+    "C71.9 - Malignant neoplasm of brain, unspecified",
+    "C25.9 - Malignant neoplasm of pancreas, unspecified"
+  ],
+  "billing_considerations": "Because 77299 is unlisted, most payers require an itemized report describing the procedure, time units, complexity, and why an existing CPT code does not apply. Always include a comparison to the closest CPT code(s) and justification for additional resources/complexity. Common denial reasons: insufficient documentation, lack of prior authorization when required, using 77299 to bypass established codes (e.g., when 77261–77263 are actually appropriate), or billing for services bundled into a delivered treatment (delivery and many physics services may be bundled). Confirm payer-specific rules: some payers will not pay unlisted codes or require preauthorization/peer-to-peer review. Watch for NCCI edits and local Medicare contractor policies that may bundle planning into other radiation oncology services or limit payment to once per course.",
+  "documentation_requirements": "Medical record must include: patient identifiers and diagnosis; clinical indication for the unlisted planning service; detailed procedural description of steps performed (imaging, registration, contours, algorithms/software used, beam arrangements, dose constraints); physician time and involvement; technical time (if applicable); copies/summaries of the treatment plan (isodose distributions, DVHs, target and OAR contours); reason why existing CPT codes do not describe the service; itemized statement of services/charges; and treating physician signature and date. If billing professional and technical components separately, document the split.",
+  "common_modifiers": [
+    "26 - Professional component: when reporting the physician interpretation/planning component separately from the technical component",
+    "TC - Technical component: when reporting only the technical portion (equipment, dosimetry staff) separately",
+    "RT / LT - Right or left side: when laterality applies to the procedure and payer requires laterality reporting",
+    "59 - Distinct procedural service: if another procedure is performed on the same day and documentation supports a separate, distinct service (use cautiously and follow payer rules)"
+  ],
+  "frequency_limitations": "Radiation therapy planning is typically billed once per course of therapy; repeat planning should be supported by documented clinically significant changes in anatomy, target, or treatment objectives. Medicare and many commercial payers may deny multiple planning charges unless documentation clearly supports separate, necessary re-plans (e.g., adaptive re-planning). Prior authorization may be required for novel or high-cost planning workflows.",
+  "typical_settings": [
+    "Hospital outpatient radiation oncology department",
+    "Freestanding radiation oncology center / clinic",
+    "Academic medical center or comprehensive cancer center",
+    "Radiation oncology physician office with on-site planning/dosimetry services"
+  ]
+}

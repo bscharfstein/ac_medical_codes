@@ -1,0 +1,38 @@
+{
+  "code": "A9699",
+  "short_description": "Radiopharm rx agent noc",
+  "category": "Radiation Therapy Services",
+  "detailed_description": "A9699 is an HCPCS Level II miscellaneous code used to report a radiopharmaceutical (radioactive drug) that does not have a specific HCPCS code. It is used when a diagnostic or therapeutic nuclear medicine/radiation therapy agent is administered and no defined HCPCS/A- or J-code exists for that particular agent, formulation, or strength.",
+  "clinical_context": "Radiopharmaceuticals are used in diagnostic imaging (e.g., PET, SPECT) and in targeted radionuclide therapy to image, stage, or treat disease by delivering radioisotopes to specific tissues. A9699 is reported when a clinician uses a novel, custom-prepared, or otherwise unlisted radiopharmaceutical to answer a diagnostic question (staging, recurrence, metabolic activity) or to deliver targeted radionuclide therapy when no specific HCPCS code applies.",
+  "common_use_cases": [
+    "Administration of a newly marketed or investigational PET tracer that has no assigned HCPCS code for a diagnostic PET/CT study.",
+    "Use of a specialty or compounded radiopharmaceutical (unique formulation, unusual strength, or custom-labeled agent) not covered by an existing HCPCS code.",
+    "Administration of a therapeutic radionuclide under a compassionate use or limited availability program when no specific HCPCS or J-code exists."
+  ],
+  "example_scenarios": [
+    "A 68-year-old man with rising PSA after prostatectomy undergoes PSMA-PET/CT using a new PSMA ligand that does not yet have a permanent HCPCS code; the facility bills the radiopharmaceutical under A9699 along with the PET/CT procedure code.",
+    "A 75-year-old woman with rapidly progressive cognitive decline receives a novel amyloid-binding PET tracer under FDA provisional approval; the imaging center bills the unlisted radiopharmaceutical with A9699 and submits supporting documentation.",
+    "A 62-year-old patient with metastatic neuroendocrine tumor receives a bespoke radiolabeled therapeutic agent prepared by a specialty radiopharmacy for which there is no specific HCPCS code; the hospital bills the agent using A9699 and documents medical necessity."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate (e.g., for PSMA PET imaging)",
+    "C34.90 - Malignant neoplasm of unspecified part of bronchus or lung (staging PET)",
+    "G30.9 - Alzheimer disease, unspecified (amyloid PET imaging)",
+    "C71.9 - Malignant neoplasm of brain, unspecified (brain imaging with specialized tracers)",
+    "C78.7 - Secondary malignant neoplasm of liver and intrahepatic bile duct (staging or localization)"
+  ],
+  "billing_considerations": "A9699 is an unlisted/’not otherwise classified’ radiopharmaceutical code and is subject to heightened payer scrutiny. Many payers will deny or require prior authorization unless supported by a manufacturer invoice, NDC, lot number, dose/units, and clear linkage to the associated diagnostic or therapeutic procedure. Common pitfalls: billing A9699 when a specific HCPCS/J-code exists for the agent, failing to report NDC and units on institutional claims (UB-04), not appending required modifiers for wasted drug or investigational use, and failing to attach medical necessity documentation or a supplier invoice. For institutional claims, report appropriate revenue center and include NDC data on electronic claims per payer/Medicare rules. Always check payer-specific LCDs/NCDs for agent-specific coverage rules and frequency limits.",
+  "documentation_requirements": "Medical record must include: (1) physician order specifying the radiopharmaceutical (name, strength, dose), indication and expected benefit; (2) administration record with date/time, route, lot number, manufacturer and NDC, quantity administered and quantity discarded (if any), and patient weight if dosing is weight-based; (3) link to the diagnostic/therapeutic procedure (imaging report or therapy note) and the CPT code billed; (4) supplier/manufacturer invoice showing acquisition cost, NDC, and lot number to support reimbursement; and (5) for investigational/compassionate use agents, documentation of IRB approval or clinical trial identifiers and patient informed consent as applicable.",
+  "common_modifiers": [
+    "JW - Drug amount discarded (use when part of the vial/dose is wasted and payer requires reporting of discarded portion)",
+    "59 - Distinct procedural service (rarely used to unbundle when payer rules require distinguishing separate services; use cautiously and per payer guidance)",
+    "Q0 / Q1 (investigational service/drug modifiers) - used when payers require tagging of investigational or clinical trial-related drugs/services; follow payer-specific guidance"
+  ],
+  "frequency_limitations": "There is no universal frequency limit for A9699 because it represents various unlisted agents; coverage and frequency are determined by payer policy and medical necessity. Medicare and many commercial payers require medical necessity documentation and may limit payment to one dose per imaging study or per defined treatment cycle. Local Coverage Determinations (LCDs) and National Coverage Determinations (NCDs) for specific tracer types or indications should be reviewed; prior authorization is commonly required for novel agents.",
+  "typical_settings": [
+    "Hospital outpatient department / hospital outpatient imaging center",
+    "Freestanding PET/CT or nuclear medicine imaging center",
+    "Academic medical center or tertiary referral center (especially for investigational/novel tracers)",
+    "Radiation oncology or nuclear medicine clinic administering therapeutic radiopharmaceuticals"
+  ]
+}

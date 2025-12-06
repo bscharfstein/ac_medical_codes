@@ -1,0 +1,39 @@
+{
+  "code": "0462U",
+  "short_description": "Melatonin lvl tst slp std7/9",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT/PLA code 0462U represents a proprietary laboratory test that quantitatively measures melatonin levels using a standardized sleep-phase sampling protocol (commonly a multi-sample 7- or 9-point collection) to assess endogenous melatonin secretion and circadian phase. The result is used to determine dim light melatonin onset (DLMO) or overall nocturnal melatonin profile for evaluation or management of circadian rhythm and sleep disorders.",
+  "clinical_context": "This assay is ordered when clinicians need objective biochemical assessment of a patient’s circadian timing or melatonin production—situations include suspected circadian rhythm sleep-wake disorders (e.g., delayed sleep phase, non-24-hour sleep-wake disorder), unexplained insomnia with possible circadian etiology, and monitoring or titration of exogenous melatonin therapy. The test complements sleep diaries and actigraphy and helps guide timing of behavioral or chronotherapeutic interventions.",
+  "common_use_cases": [
+    "Evaluation of suspected delayed sleep phase disorder to determine circadian phase using evening melatonin profile (DLMO).",
+    "Assessment of melatonin secretion in blind patients or others suspected of non-24-hour sleep-wake disorder.",
+    "Objective biochemical confirmation and baseline measurement prior to initiating or adjusting melatonin therapy.",
+    "Investigations of refractory insomnia where a circadian abnormality is suspected despite normal polysomnography."
+  ],
+  "example_scenarios": [
+    "A 17-year-old with longstanding inability to fall asleep until 2–4 AM and morning difficulty: clinician orders a 7-sample evening salivary melatonin profile (0462U) to confirm delayed sleep phase and determine DLMO prior to light therapy scheduling.",
+    "A totally blind adult with progressive sleep–wake drifting: 9-sample overnight melatonin assay (0462U) is used to document absence of normal nocturnal melatonin rhythm supporting diagnosis of non-24-hour sleep-wake disorder and guiding melatonin treatment timing.",
+    "An adult with chronic insomnia who did not respond to CBT-I: clinician orders multi-point melatonin measurement (0462U) plus actigraphy to evaluate for circadian misalignment before considering chronotherapy or timed melatonin."
+  ],
+  "related_diagnoses": [
+    "G47.22 - Circadian rhythm sleep-wake disorder, delayed sleep phase type",
+    "G47.24 - Circadian rhythm sleep-wake disorder, non-24-hour sleep-wake type",
+    "G47.01 / G47.00 - Insomnia disorder / Insomnia, unspecified (depending on documentation)",
+    "F51.9 - Nonorganic sleep disorder, unspecified",
+    "G47.8 - Other sleep disorders (when circadian etiology is suspected)"
+  ],
+  "billing_considerations": "0462U is a Proprietary Laboratory Analysis (PLA/U-code) style laboratory code and may be subject to payer-specific coverage, prior authorization, or separate billing rules. Common issues: (1) some commercial payers and Medicare contractors may consider melatonin circadian profiling investigational or not medically necessary without clear documentation of signs/symptoms or prior therapy; (2) tests performed by a reference lab are typically billed by the performing laboratory (ordering physician should not re-bill the technical component unless contractually arranged); (3) bundling rules: if the lab performs multiple melatonin assays or panels, payers may bundle or deny duplicate testing if not medically necessary; (4) claim denials often occur for lack of supported diagnosis codes, missing indication, or incomplete collection/time documentation.",
+  "documentation_requirements": "Medical record must include: (1) specific clinical indication and relevant history (sleep timing, symptoms, prior treatments); (2) signed laboratory order specifying test and specimen type; (3) details of collection protocol (dates/times of each sample and confirmation of dim light conditions if DLMO is being assessed); (4) specimen type (saliva, serum, or plasma) and chain-of-custody/CLIA compliance information; (5) lab report with numeric results, reference intervals, DLMO interpretation and clinical correlation; (6) any supporting objective data such as sleep diary or actigraphy to justify medical necessity.",
+  "common_modifiers": [
+    "90 - Reference laboratory (use when test performed by an outside/referral laboratory and payer requires identification)",
+    "91 - Repeat clinical diagnostic laboratory test (use when same test is repeated on the same day and payer allows modifier 91)",
+    "59 or XE - Distinct procedural service (uncommonly used; only if another unrelated procedure on same day requires separation and documentation supports distinct service)"
+  ],
+  "frequency_limitations": "Frequency is payer-dependent. Typically a single baseline multi-sample melatonin profile is medically reasonable per evaluation; repeat testing is usually supported only for change in clinical status, after therapeutic intervention, or to reassess timing after treatment (document medical necessity). Many payers require demonstration of prior conservative management or objective symptoms before approving testing and may deny routine or screening use.",
+  "typical_settings": [
+    "Sleep medicine clinics (outpatient)",
+    "Clinical/diagnostic laboratories (reference labs or hospital labs)",
+    "Ambulatory care clinics and physician offices with home saliva collection kits",
+    "Specialty centers managing circadian rhythm disorders"
+  ]
+}

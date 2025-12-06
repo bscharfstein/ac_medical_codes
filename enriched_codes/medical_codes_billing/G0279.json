@@ -1,0 +1,39 @@
+{
+  "code": "G0279",
+  "short_description": "\"Tomosynthesis, mammo screen\"",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "G0279 is an HCPCS Level II code used to report screening digital breast tomosynthesis (DBT) performed as part of a screening mammography encounter. It is reported in addition to the primary screening mammography code (payer-dependent — e.g., G0202 or CPT 77067/77063) to indicate that tomosynthesis images were acquired and interpreted in addition to standard 2‑D screening images.",
+  "clinical_context": "Digital breast tomosynthesis (DBT or 3‑D mammography) acquires multiple low‑dose projection images through the breast to reconstruct a pseudo‑3D dataset improving lesion conspicuity and reducing tissue overlap. DBT is used in screening to improve cancer detection rates and reduce call‑backs/false positives, particularly in women with dense breasts or when prior imaging suggests an equivocal finding.",
+  "common_use_cases": [
+    "Annual screening mammogram in an average‑risk woman where DBT is performed in addition to 2‑D images",
+    "Screening mammogram for a woman with heterogeneously or extremely dense breasts to improve detection",
+    "Screening visit where the facility policy or radiologist judgement adds DBT to reduce likelihood of short‑interval follow‑up",
+    "Population screening programs or mobile mammography units that offer DBT as part of the screening package"
+  ],
+  "example_scenarios": [
+    "52‑year‑old asymptomatic woman presents for her routine annual screening mammogram; the breast imaging center performs both standard 2‑D digital mammography (77067/G0202) and DBT and bills the DBT add‑on code G0279.",
+    "46‑year‑old woman with dense breasts on prior mammography elects to have tomosynthesis at the time of her screening mammogram; the facility documents breast density and performs DBT in addition to the screening series and reports G0279 along with the primary screening code.",
+    "67‑year‑old Medicare beneficiary comes for annual screening; the radiology practice performs digital 2‑D mammography and tomosynthesis and submits the screening mammography code plus G0279 in accordance with Medicare/local carrier guidance."
+  ],
+  "related_diagnoses": [
+    "Z12.31 - Encounter for screening mammogram for malignant neoplasm of breast",
+    "Z80.3 - Family history of malignant neoplasm of breast (screening/surveillance context)",
+    "Z85.3 - Personal history of malignant neoplasm of breast (surveillance context rather than routine screening)",
+    "R92.8 - Other abnormal and inconclusive findings on diagnostic imaging of breast (when DBT used to clarify findings)"
+  ],
+  "billing_considerations": "G0279 is typically an add‑on/list‑separately code and should not be submitted alone; it is billed in addition to the primary screening mammography code (payer‑specific: e.g., G0202, 77067, or other). Payer policies vary: some payers reimburse DBT separately, others bundle DBT into the screening mammogram payment or require use of CPT 77063 (or local CPT equivalency). Common denials occur when G0279 is billed without the primary screening mammography CPT/HCPCS, when incorrect patient eligibility (e.g., not within screening frequency) is used, or when payer policy does not cover DBT for screening. Verify local Medicare/carrier guidance for whether G0279 or CPT 77063 is appropriate and whether separate professional/technical component billing is allowed.",
+  "documentation_requirements": "Order/request for screening mammography, clinical indication (screening; documented risk factors if applicable), informed consent if required by state/payer, documentation that DBT was performed (technique and laterality), images archived, radiologist interpretation report including BI‑RADS assessment and breast density, comparison images referenced (if available), technologist and facility identifiers, and separate documentation if professional (26) and technical (TC) components are billed.",
+  "common_modifiers": [
+    "26 - Professional component (use when the interpreting physician bills separately from the facility)",
+    "TC - Technical component (use when the facility bills only the equipment/technical portion)",
+    "RT/LT - Right/Left modifiers are generally not used for bilateral screening DBT; if a unilateral procedure is performed or anatomic-specific reporting is required, use appropriately per payer (note: G0279 commonly represents bilateral service)",
+    "59 (or X{E,S,EE,TS}) - Rarely appropriate; only use to indicate a distinct procedural service per documentation and payer guidance (many payers prefer more specific modifiers)"
+  ],
+  "frequency_limitations": "Most payers (including Medicare) cover screening mammography (and associated DBT if covered) on a roughly annual basis (once every 12 months) for average‑risk women — check specific payer policy for acceptable intervals. Coverage of DBT as part of screening may require it be performed with or added to a screening mammogram (not billed as a standalone screening DBT). Some payers require prior authorization or have age/risk‑based limitations; others may not cover DBT for screening at all. Always verify payer medical necessity and frequency rules before billing.",
+  "typical_settings": [
+    "Hospital outpatient radiology departments",
+    "Freestanding imaging centers / breast imaging centers",
+    "Physician offices with mammography equipment",
+    "Mobile mammography units providing community screening services"
+  ]
+}

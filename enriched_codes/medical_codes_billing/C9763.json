@@ -1,0 +1,41 @@
+{
+  "code": "C9763",
+  "short_description": "Cardiac mri seg dys stress",
+  "category": "Radiology and Imaging Services",
+  "detailed_description": "C9763 is a HCPCS C-code used in the hospital outpatient setting to identify a stress cardiac magnetic resonance imaging (cardiac MRI) examination specifically performed to evaluate segmental (regional) wall motion abnormalities or segmental dysfunction under physiologic or pharmacologic stress. The service typically includes acquisition of cine and stress images, monitoring during stress administration, and interpretation by a qualified physician to identify inducible ischemia or viability.",
+  "clinical_context": "Stress cardiac MRI is performed to detect inducible myocardial ischemia, assess myocardial viability, quantify regional wall motion abnormalities, and further risk-stratify patients with suspected or known coronary artery disease (CAD). It is used when ischemia needs to be localized with high spatial resolution, when other stress imaging modalities (nuclear stress testing, stress echo) are equivocal or contraindicated, or when radiation avoidance is preferred. Results influence decisions about invasive coronary angiography, revascularization, and medical management.",
+  "common_use_cases": [
+    "Patient with chest pain and inconclusive or non-diagnostic exercise treadmill test or nuclear stress test where further localization of ischemia is required.",
+    "Evaluation of known CAD with new or worsening exertional symptoms to determine presence and extent of inducible ischemia prior to considering coronary angiography.",
+    "Assessment of regional wall motion and viability in ischemic cardiomyopathy to guide revascularization decisions.",
+    "When transthoracic echocardiography windows are poor and a stress-based assessment of regional function is needed.",
+    "When a patient has contraindications to ionizing radiation or nuclear tracers and a stress MRI is preferred."
+  ],
+  "example_scenarios": [
+    "A 62-year-old man with diabetes and exertional chest tightness had an equivocal nuclear stress test. A stress cardiac MRI (C9763) is ordered to localize inducible ischemia and assess regional wall motion to determine need for invasive angiography.",
+    "A 55-year-old woman with prior inferior myocardial infarction and decreased ejection fraction presents with worsening dyspnea. A stress cardiac MRI is performed to assess regional wall motion abnormalities under dobutamine stress and to evaluate myocardial viability for revascularization planning.",
+    "A 70-year-old patient with chronic kidney disease and poor echocardiographic windows requires ischemia testing but should avoid ionizing radiation; pharmacologic stress cardiac MRI is used to evaluate segmental dysfunction."
+  ],
+  "related_diagnoses": [
+    "I20.9 - Angina pectoris, unspecified",
+    "I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris",
+    "I21.9 - Acute myocardial infarction, unspecified (for post-MI viability assessment)",
+    "R07.9 - Chest pain, unspecified",
+    "I50.9 - Heart failure, unspecified (evaluation of ischemic contribution/viability)"
+  ],
+  "billing_considerations": "C9763 is a hospital outpatient (OPPS) C-code used for APC assignment; coverage, payment, and bundling vary by payer. Contrast agent costs (IV gadolinium) and certain associated supplies/drugs may be billed separately or may be packaged under OPPS; verify payer packaging rules. Physician professional component (interpretation) may be billed separately by the radiologist/cardiologist using the appropriate CPT cardiac MRI codes (if payer requires CPT for professional claim) and modifier 26; the hospital bills the facility portion typically using the C-code. Prior authorization is commonly required by commercial payers and some Medicare Advantage plans; lack of authorization or insufficient medical necessity documentation is a frequent cause of denial. Another common denial cause is billing when stress is not performed or when documentation lacks proof of pharmacologic/physiologic stress protocol and monitoring.",
+  "documentation_requirements": "Medical record should document: clinical indication and relevant history (symptoms, risk factors), prior noninvasive test results (e.g., ETT, nuclear stress), reason for choosing stress MRI over alternatives, informed consent for MRI and stress agent, details of stress protocol (exercise vs pharmacologic), name/dose/times of pharmacologic agent if used, hemodynamic and ECG monitoring data during stress, contrast administration details (agent, dose) if used, complete imaging acquisition and reformats, radiologist/cardiologist signed interpretation with findings, comparison to prior imaging, and recommended next steps.",
+  "common_modifiers": [
+    "26 - Professional component: when only the physician interpretation/report is billed separately from the facility.",
+    "TC - Technical component: when the facility bills only the imaging acquisition/equipment portion (less common for hospital C-codes).",
+    "59 - Distinct procedural service: rarely used; only when another separately identifiable service is performed on same day and documentation supports distinctness.",
+    "76/77 - Repeat procedure by same/ different physician: when the study is repeated the same day for clinical reasons (document reason)."
+  ],
+  "frequency_limitations": "There is no single universal frequency rule for C9763; payers commonly require documentation of medical necessity for repeat studies and may limit repeat stress MRI to specific clinically justified intervals (for example, new or changed symptoms). Medicare Advantage and many commercial plans often require prior authorization and may consider non-urgent repeat testing not medically necessary if performed too frequently without new clinical indications.",
+  "typical_settings": [
+    "Hospital outpatient imaging department (OPD)",
+    "Hospital outpatient cardiac catheterization or stress testing suite",
+    "Tertiary care/academic medical centers with cardiac MRI capability",
+    "Freestanding outpatient imaging centers affiliated with hospitals (when credentialed and approved to bill OPPS services)"
+  ]
+}

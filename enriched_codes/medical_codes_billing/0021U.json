@@ -1,0 +1,41 @@
+{
+  "code": "0021U",
+  "short_description": "Onc prst8 detcj 8 autoantb",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "CPT 0021U is a proprietary clinical laboratory test code for a prostate cancer–related immunoassay that detects a panel of eight autoantibodies associated with oncologic processes of the prostate. The test is reported by the performing laboratory and is used as a diagnostic aid or risk‑stratification adjunct to standard prostate cancer evaluation (for example, alongside PSA and imaging).",
+  "clinical_context": "This assay is used to help identify immune responses (autoantibodies) that have been associated with prostate cancer and may be applied when clinicians need additional information to decide whether to biopsy, to risk‑stratify patients with borderline or rising PSA, or to support surveillance/monitoring decisions. It is an adjunctive laboratory tool and is not a stand‑alone diagnostic for prostate malignancy; its role and coverage depend on payer medical‑necessity policies and published evidence supporting clinical utility.",
+  "common_use_cases": [
+    "Patient with borderline or mildly elevated PSA to provide additional risk information prior to proceeding with prostate biopsy",
+    "Persistently elevated PSA with prior negative biopsy where additional noninvasive risk stratification is desired",
+    "Surveillance/monitoring of patients with a history of prostate cancer and concern for biochemical recurrence when used alongside PSA and imaging",
+    "Evaluation of a patient with suspicious prostate MRI findings to aid in biopsy decision making",
+    "Supplementary test for men at higher baseline risk (family history or African American ethnicity) when clinician seeks adjunctive data"
+  ],
+  "example_scenarios": [
+    "62‑year‑old man with PSA 6.3 ng/mL (age‑adjusted borderline) and no focal lesion on DRE: clinician orders the 8–autoantibody prostate panel (0021U) to better estimate cancer risk prior to recommending transrectal biopsy.",
+    "68‑year‑old male with persistent PSA elevation after one negative prostate biopsy and rising PSA over 12 months; the physician orders the 8‑autoantibody panel to assist in determining whether repeat biopsy or targeted MRI/biopsy is indicated.",
+    "70‑year‑old man previously treated for localized prostate cancer now with a rising PSA; clinician orders the autoantibody panel as part of a multimodal assessment to evaluate the likelihood of recurrent disease and to prioritize imaging or referral."
+  ],
+  "related_diagnoses": [
+    "C61 - Malignant neoplasm of prostate",
+    "R97.2 - Elevated prostate specific antigen [PSA]",
+    "Z12.5 - Encounter for screening for malignant neoplasm of prostate",
+    "Z85.46 - Personal history of malignant neoplasm of prostate",
+    "N40.0 - Benign prostatic hyperplasia with lower urinary tract symptoms (BPH) (when used to evaluate differential)"
+  ],
+  "billing_considerations": "0021U is a PLA/proprietary lab code and is billed by the performing CLIA‑certified laboratory (often as a send‑out). Many payers treat novel autoantibody panels as investigational or not medically necessary for routine screening — denials are common without documented clinical justification. Check local coverage determinations (LCDs) and payer policies before billing; prior authorization may be required. Ensure the correct performing lab NPI is on the claim and do not duplicate billing with other molecular or serologic panels that assay the same analytes. If a second laboratory provides interpretation or testing, use the proper billing conventions for reference labs per payer rules. Common denial reasons: lack of medical necessity, test considered experimental/investigational, missing clinical indication (PSA value/clinical notes), or billing by a non‑CLIA lab.",
+  "documentation_requirements": "Order must be supported by contemporaneous clinical documentation in the medical record: indication for testing (e.g., elevated PSA value with date and value), prior biopsy results or imaging reports if relevant, relevant history (previous prostate cancer, treatments), signed test order, specimen collection details (date/time/type), and final laboratory report. If payer requires prior authorization, keep authorization documentation and any rationale for medical necessity in the chart. Document how the test result influenced clinical management when possible (useful for appeal/medical‑necessity support).",
+  "common_modifiers": [
+    "90 - Reference (outside) laboratory service (when another laboratory performs the test and payer requires this modifier)",
+    "91 - Repeat clinical diagnostic laboratory test (when repeat testing is performed during a short interval and payer requires 91 to indicate repetition)",
+    "26 - Professional component (rare; only if separate physician interpretation/report component is billed separately and payer allows split billing)",
+    "TC - Technical component (rare; used only if technical and professional components are legitimately split and payer permits)"
+  ],
+  "frequency_limitations": "There is no universal CPT‑level frequency limit published for 0021U; coverage and frequency restrictions vary by payer. Many Medicare contractors and commercial payers may consider the test investigational or limit coverage to specific clinical scenarios (e.g., post‑treatment surveillance or when biopsy decisions are uncertain). Verify payer LCD/NCD and commercial policies and obtain prior authorization when required. Document clinical rationale for repeat testing; repeated billing without clear medical necessity or appropriate interval risks denial.",
+  "typical_settings": [
+    "Independent CLIA‑certified clinical reference laboratory (most common — billed as send‑out)",
+    "Hospital outpatient laboratory (if the hospital lab offers/testing performed in‑house)",
+    "Physician office as a send‑out specimen (ordered in clinic, processed by outside lab)",
+    "Specialty diagnostic laboratory or molecular testing center"
+  ]
+}

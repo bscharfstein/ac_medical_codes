@@ -1,0 +1,40 @@
+{
+  "code": "0102U",
+  "short_description": "Hered brst ca rltd do 17 gen",
+  "category": "Clinical Laboratory Services",
+  "detailed_description": "Category III code 0102U describes a laboratory-developed or newly introduced next-generation sequencing (NGS) multi-gene panel that assesses 17 genes associated with hereditary breast cancer susceptibility. The test typically includes sequence analysis and may include deletion/duplication (copy number) analysis as part of the reported panel, with a clinical report that interprets pathogenic and likely pathogenic variants relevant to breast cancer risk.",
+  "clinical_context": "This panel is ordered to evaluate inherited predisposition to breast (and often related ovarian) cancer when personal or family history suggests a hereditary cancer syndrome (for example early-onset breast cancer, multiple affected relatives, or known pathogenic variant in the family). Results inform risk assessment, medical management (enhanced surveillance, chemoprevention, prophylactic surgery), cascade testing of relatives, and sometimes treatment decisions (e.g., PARP inhibitor eligibility for certain pathogenic variants).",
+  "common_use_cases": [
+    "Unaffected individual with strong family history of breast and/or ovarian cancer seeking risk assessment and cascade testing guidance.",
+    "Patient diagnosed with breast cancer at a young age (commonly <50 years) to determine hereditary etiology and treatment implications.",
+    "Patient previously tested negative for single-gene BRCA1/BRCA2 testing but clinical suspicion remains — multi-gene panel ordered to evaluate additional susceptibility genes.",
+    "Relative of a proband with a known pathogenic variant in one of the panel genes for confirmation (predictive/cascade testing)."
+  ],
+  "example_scenarios": [
+    "A 38-year-old woman diagnosed with triple-negative breast cancer requests genetic testing; oncologist orders the 17‑gene hereditary breast cancer panel to evaluate for BRCA1/BRCA2 and other actionable genes that could affect therapy and family risk.",
+    "A 45-year-old woman with two first-degree relatives (mother and sister) diagnosed with breast cancer before age 50 seeks evaluation; a hereditary breast cancer 17‑gene panel is ordered to look for an inherited pathogenic variant.",
+    "A 52-year-old unaffected woman whose sister has a known pathogenic PALB2 variant wants targeted testing; the lab performs the panel or targeted analysis and reports variant status to guide cascade testing and management."
+  ],
+  "related_diagnoses": [
+    "Z15.01 (Genetic susceptibility to malignant neoplasm of breast)",
+    "Z80.3 (Family history of malignant neoplasm of breast)",
+    "C50.9 (Malignant neoplasm of breast, unspecified)",
+    "Z85.3 (Personal history of malignant neoplasm of breast)",
+    "Z13.79 (Encounter for screening for other specified genetic and chromosomal anomalies)"
+  ],
+  "billing_considerations": "0102U is a Category III (temporary) CPT code: many payers treat Category III codes as investigational or non-covered unless there is explicit policy coverage. Confirm payer policy and prior authorization requirements before testing. Medicare often does not cover Category III codes without an LCD specifying coverage; private payers vary. Ensure not to bill other molecular CPT codes for the same analytic work (avoid unbundling). Common denial reasons: lack of documented medical necessity (insufficient personal/family history), absence of pretest genetic counseling or informed consent, miscoding (using single-gene codes instead of the panel code), and failure to obtain prior authorization. If splitting professional and technical components, verify payer acceptance of -26/TC for this code and proper lab/physician billing relationships.",
+  "documentation_requirements": "Order must include clinical indication and sufficient personal and/or family history supporting medical necessity (age at diagnosis, number of affected relatives, relationship degree, tumor types). Document informed consent for genetic testing and evidence of pre-test genetic counseling or counseling performed by an appropriately credentialed provider. Include specimen collection details (date, type, accession number), test name/panel ordered, the laboratory performing the assay, and the test report with interpretation, variant classification, and recommended follow-up. For payer appeals, include pedigree and risk assessment notes.",
+  "common_modifiers": [
+    "26 (Professional component) — if the ordering physician bills for interpretation/counseling separate from the performing lab and payer allows split billing",
+    "TC (Technical component) — used by the performing laboratory when billing the technical portion and payer permits split billing",
+    "90 (Reference laboratory) — when the service is performed by an outside/reference laboratory and the ordering/practicing physician bills",
+    "91 (Repeat clinical diagnostic lab test) — when the identical test is repeated on the same patient to confirm result and payer accepts modifier 91"
+  ],
+  "frequency_limitations": "Coverage and frequency are payer-specific. Many payers will authorize testing once per lifetime for a given clinical indication unless there is a new clinical development (e.g., new primary tumor, changed family history, or updated testing methodology that materially changes the test). Prior authorization is commonly required; repeat testing is often denied without new medical necessity. Medicare contractors typically restrict use of Category III codes unless local coverage documents specifically allow them.",
+  "typical_settings": [
+    "Reference/independent molecular diagnostic laboratories",
+    "Hospital outpatient laboratories (when testing performed in-house or sent out)",
+    "Comprehensive cancer centers and oncology clinics",
+    "Genetic counseling clinics or specialty clinics that order send-out testing"
+  ]
+}
