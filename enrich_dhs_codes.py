@@ -457,7 +457,7 @@ def main():
     )
     parser.add_argument(
         "--model", "-m",
-        default="gpt-5-mini",
+        default="gpt-4o-mini",
         help="OpenAI model to use (default: gpt-5-mini)"
     )
     parser.add_argument(
